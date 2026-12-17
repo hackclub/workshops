@@ -3,7 +3,7 @@ title: Write a guide
 description: Add a guide to the library with one pull request.
 ---
 
-Every guide is one Markdown file. Copy the template, fill in the details at the top, write your guide and open a pull request. The site checks your file automatically and tells you if something is missing.
+Every guide is one Markdown file. Copy the template, fill in the details at the top, write your guide and open a pull request. When you open the pull request, the site is built and the build tells you if your file is missing something.
 
 ## 1. Make a file
 
@@ -31,8 +31,8 @@ Put images next to your guide and link them normally, like `![the finished board
 
 ## 3. Open a pull request
 
-The checks run on every pull request and show a preview of the site with your guide in it.
+The build runs on every pull request. If it fails, its log lists what to fix in your file. Run `npm run dev` to see your guide on your own computer first.
 
 :::tip[Just want to share a link?]
-If your guide lives somewhere else, add a file with `type: link` and `url:` pointing to it. It shows up in the library like any other guide.
+If your guide lives somewhere else, add a file with `type: link` and `url:` pointing to it. It shows up in the library like any other guide, and its card opens the link.
 :::
