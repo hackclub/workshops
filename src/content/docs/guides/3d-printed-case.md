@@ -7,6 +7,7 @@ topics: [CAD]
 languages: [Onshape]
 difficulty: beginner
 time: 2 hours
+thumbnail: /samples/3d-printed-case.jpg
 last_checked: 2026-12-01
 banner:
   content: Sample guide for the design preview. Real guides replace it during the move.

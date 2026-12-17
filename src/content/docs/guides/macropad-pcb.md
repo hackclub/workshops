@@ -7,6 +7,7 @@ topics: [Hardware]
 languages: [KiCad, QMK]
 difficulty: intermediate
 time: 4-6 hours
+thumbnail: /samples/macropad-pcb.jpg
 last_checked: 2026-10-12
 banner:
   content: Sample guide for the design preview. Real guides replace it during the move.

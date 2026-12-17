@@ -6,6 +6,7 @@ topics: [Games]
 languages: [Godot, GDScript]
 difficulty: beginner
 time: 3 hours
+thumbnail: /samples/godot-platformer.jpg
 last_checked: 2024-06-15
 banner:
   content: Sample guide for the design preview. Real guides replace it during the move.

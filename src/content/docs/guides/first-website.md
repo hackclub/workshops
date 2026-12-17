@@ -6,6 +6,7 @@ topics: [Web]
 languages: [HTML, CSS]
 difficulty: beginner
 time: 1 hour
+thumbnail: /samples/first-website.jpg
 last_checked: 2026-11-30
 banner:
   content: Sample guide for the design preview. Real guides replace it during the move.
