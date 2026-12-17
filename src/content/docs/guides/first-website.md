@@ -44,6 +44,8 @@ Make a file called `index.html`:
 
 ## Add some style
 
+Make a file called `style.css` next to it:
+
 ```css
 body {
   font-family: system-ui, sans-serif;
@@ -52,9 +54,14 @@ body {
 }
 ```
 
-Open `index.html` in your browser. It should look like this:
+Refresh the page and watch the text move into a calm column:
 
-![The finished page: a big "Hi, I'm Orpheus" heading over one line of text, centred on a white page](/samples/first-website-result.png)
+![The page without style.css, then with it: the text moves from the top-left corner into a centred column](/samples/first-website-style.mp4)
+
+It should look like this on a laptop and on a phone:
+
+![The finished page on a laptop: a big "Hi, I'm Orpheus" heading over one line of text, centred on a white page](/samples/first-website-result.png "On a laptop")
+![The same page on a phone, with the text filling the narrow screen](/samples/first-website-phone.png "On a phone")
 
 :::tip
 Change one thing at a time and refresh the page to see what it does.

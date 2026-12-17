@@ -33,9 +33,22 @@ Your guide starts here.
 
 Every guide ends with a Credits section built from these lines, plus a link to everyone who edited the file on GitHub.
 
-## 2. Add pictures
+## 2. Add pictures, videos and files
 
-Put images next to your guide and link them normally, like `![the finished board](./board.png)`. After your pull request is merged, a script moves them to cdn.hackclub.com for you.
+Put pictures next to your guide and use normal Markdown. After your pull request is merged, a script moves them to cdn.hackclub.com for you.
+
+- **A picture:** `![the finished board](./board.png)`. Write the alt text for someone who can't see it. Readers can tap any picture to see it full screen.
+- **A caption:** add it in quotes after the path: `![the finished board](./board.png "Mine took an hour to solder")`.
+- **Pictures side by side:** put two to four picture lines right under each other, with no empty line between them. They show as a row, and swipe as a gallery when opened.
+- **A short clip:** write an `.mp4` like a picture: `![the LED blinking](./blink.mp4)`. It loops quietly while it's on screen, like a GIF but much smaller. Keep clips under 10 seconds.
+- **Anything else:** paste the link on a line by itself, and it becomes the right thing:
+  - YouTube or Vimeo: a video that loads when someone presses play.
+  - A PDF: its pages, drawn right in the guide, with Open and Download buttons. Works on phones too.
+  - Google Slides or a PowerPoint link: the slides in the page.
+  - An `.stl` 3D model: a model readers can turn with a finger or the mouse.
+  - Other files (`.zip`, `.3mf`, `.step`, `.f3d`, KiCad, Gerber, `.uf2`, `.hex`, `.gcode`, `.dxf`): a download card with the file's size.
+
+Files you add to the repo go in `public/files/`, and you link them as `/files/your-file.pdf`.
 
 ## 3. Open a pull request
 

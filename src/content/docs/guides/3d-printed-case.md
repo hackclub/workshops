@@ -21,7 +21,9 @@ Draw a rectangle, give it exact dimensions and extrude it.
 
 ## Hollow it out
 
-Use the shell tool with a 2 mm wall.
+Use the shell tool with a 2 mm wall. Yours should look like this base, 60 × 40 × 20 mm. Drag to turn it:
+
+/files/case-base.stl
 
 ## Add the snap-fit lid
 
