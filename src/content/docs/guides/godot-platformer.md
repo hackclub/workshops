@@ -1,7 +1,14 @@
 ---
 title: Make a platformer in Godot
 description: A jumping character, a level and a goal, in one afternoon.
-author: Hack Club
+ysws: stardance
+authors:
+  - name: Hack Club
+    github: hackclub
+credits:
+  - name: Godot Engine
+    for: the free engine and its sample art
+    url: https://godotengine.org
 topics: [Games]
 languages: [Godot, GDScript]
 difficulty: beginner

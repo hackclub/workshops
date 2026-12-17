@@ -2,6 +2,11 @@
 title: Your first website
 description: Make a personal site with HTML and CSS and put it online for free.
 author: Hack Club
+ysws: stardance
+credits:
+  - name: MDN Web Docs
+    for: its HTML and CSS reference
+    url: https://developer.mozilla.org
 topics: [Web]
 languages: [HTML, CSS]
 difficulty: beginner
