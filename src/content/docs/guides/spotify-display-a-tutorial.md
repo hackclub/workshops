@@ -7,6 +7,7 @@ authors:
 credits:
   - { name: "Stasis", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/stasis" }
 url: "https://github.com/hackclub/stasis/blob/main/app/starter-projects/content/spotify-display.mdx"
+ysws: stasis
 topics: [Hardware, CAD]
 languages: ["C++"]
 difficulty: beginner

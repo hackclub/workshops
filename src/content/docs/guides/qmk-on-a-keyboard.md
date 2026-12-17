@@ -8,6 +8,7 @@ authors:
 credits:
   - { name: "Blueprint", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/blueprint" }
 url: "https://github.com/hackclub/blueprint/blob/main/docs/resources/qmk.md"
+ysws: blueprint
 topics: [Hardware]
 difficulty: beginner
 time: "1 hour"

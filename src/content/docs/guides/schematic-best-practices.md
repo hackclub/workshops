@@ -8,6 +8,7 @@ credits:
   - { name: "Highway", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/highway" }
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/schematic-practices.md"
 license: "MIT"
+ysws: highway
 topics: [Web]
 difficulty: beginner
 time: "30 minutes"

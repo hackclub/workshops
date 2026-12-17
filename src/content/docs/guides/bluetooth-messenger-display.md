@@ -7,6 +7,7 @@ authors:
 credits:
   - { name: "Stasis", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/stasis" }
 url: "https://github.com/hackclub/stasis/blob/main/app/starter-projects/content/bluetooth.mdx"
+ysws: stasis
 topics: [Hardware, CAD]
 difficulty: beginner
 time: "30 minutes"

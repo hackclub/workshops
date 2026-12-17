@@ -8,6 +8,7 @@ authors:
 credits:
   - { name: "Blueprint", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/blueprint" }
 url: "https://github.com/hackclub/blueprint/blob/main/docs/resources/bom.md"
+ysws: blueprint
 topics: [Web]
 difficulty: beginner
 time: "30 minutes"

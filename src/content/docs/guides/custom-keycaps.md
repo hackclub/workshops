@@ -9,6 +9,7 @@ credits:
   - { name: "Highway", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/highway" }
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/custom-keycaps.md"
 license: "MIT"
+ysws: highway
 topics: [CAD]
 difficulty: beginner
 time: "1 hour"

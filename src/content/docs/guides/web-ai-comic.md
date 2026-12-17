@@ -79,7 +79,7 @@ Now, let's go into some specifics!
 ZSP is essentially giving the model no "training" before asking it a question. This "technique" is what most people use. 
 
 For example, try the following prompt, and come up with your own:
-```w!
+```text
 **User**
 Classify the text into neutral, negative or positive. 
 Text: I think the vacation is okay.
@@ -94,7 +94,7 @@ While this will work for common problems, it may fail on more unique prompts.
 ### Few-Shot Prompting
 > ❓ Using few-shot prompting, ask ChatGPT to output "yes" or "no", based on whether the following words are examples of physical activity. The words are "running" and "diving" However, you cannot tell ChatGPT that it needs to classify for physical activity. Come up with a few examples, like:
 
-```w!
+```text
 **User**
 Swimming | yes
 Walking | yes
@@ -105,7 +105,7 @@ Diving |
 
 FSP relies on the user providing a couple of examples of expected output to the model, before asking the model to produce its own. If you think about it, giving the model some training examples is very similar to how a human learns. For example:
 
-```w!
+```text
 **User**
 A "whatpu" is a small, furry animal native to Tanzania. An example of a sentence that uses
 the word whatpu is:
@@ -153,7 +153,7 @@ These two screenshots are one example of GKP.
 You can think of SFP as the model "teaching itself". First, the user asks the model to provide an initial solution. Next, the user asks the model for problems with its original solution. Afterward, the user prompts the model to address the problems in its solution. This process can repeat until the user is happy with the result.
 
 For example:
-```w!
+```text
 **User**
 come up with a short positive review for a cactus I bought from amazon
 
@@ -189,7 +189,7 @@ Absolutely thrilled with my Amazon cactus purchase! 🌵 The Golden Barrel cactu
 TOT is structured just like you think it would! First, the user asks the model to provide possible solutions to a problem. Next, the user asks the model to "run through" each of those solutions, to figure out the best one. 
 
 Here's an example of a [ToT prompt](https://www.promptingguide.ai/techniques/tot):
-```w!
+```text
 Imagine three different experts are answering this question.
 All experts will write down 1 step of their thinking,
 then share it with the group.
@@ -199,7 +199,7 @@ The question is...
 ```
 
 ChatGPT's response:
-```w!
+```text
 Expert 1: The ball is in the living room.
 
 Expert 2: The ball is in the kitchen.
@@ -247,7 +247,7 @@ Next, the club leader will share the responses spreadsheet. Please vote for the 
 <details>
     <summary>If you're interested, here's the prompt I used (using Chain of Thought prompting)</summary>
 
-```w!
+```text
 **User**
 generate 5 dad jokes for me. explain why each of them are funny and how you got to each one
 
@@ -498,12 +498,12 @@ You can also read more about prompt engineering for image generators on [towards
 However, since we've used ChatGPT to generate the comic outline so far, we might as well use it to also generate the images!
 
 Let's start with my first section:
-```w!
+```text
 Meet Alex, a passionate high school student in North Carolina who dreams of earning his private pilot license and is inspired by his aviation enthusiast father. He's determined to make his dream take flight and wants to prove himself both to his father and himself.
 ```
 
 We'll ask ChatGPT to generate a prompt for Stable Diffusion:
-```w!
+```text
 **User**
 Since I'm making the comic. I would like to generate pictures for each section. I'll be using Stable Diffusion to generate these pictures. For the first section: "Meet Alex, a passionate high school student in North Carolina who dreams of earning his private pilot license and is inspired by his aviation enthusiast father. He's determined to make his dream take flight and wants to prove himself both to his father and himself," can you please create a prompt for Stable Diffusion to generate the image?
 
