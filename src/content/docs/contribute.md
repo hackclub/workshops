@@ -16,7 +16,7 @@ description: Read temperature with an ESP32 and show it on a web page.
 authors:
   - name: your name
     github: your-github-username   # optional: shows your GitHub picture
-ysws: hackpad          # optional: the program this guide was made for
+ysws: forge            # optional: the program this guide was made for
 credits:               # optional: anyone else to thank
   - name: Orpheus
     for: the photos of the finished board
@@ -42,7 +42,7 @@ Put images next to your guide and link them normally, like `![the finished board
 The build runs on every pull request. If it fails, its log lists what to fix in your file. Run `npm run dev` to see your guide on your own computer first.
 
 :::note[Adding a YSWS program]
-Add `src/content/docs/ysws/<program>.mdx` and put its icon and wordmark in `public/programs/<program>/`. Set `icon`, `logo` and `color` (the background its logo sits on) under `program:`. The icon shows in the sidebar next to the program and its guides, and the logo shows on its card and on its guides. Look at `ysws/stardance.mdx` for an example.
+Add `src/content/docs/ysws/<program>.mdx` and put its icon and wordmark in `public/programs/<program>/`. Set `icon`, `logo` and `color` (the background its logo sits on) under `program:`. The icon shows in the sidebar next to the program and its guides, and the logo shows on its card and on its guides. Look at `ysws/tty.mdx` for an example.
 :::
 
 :::tip[Just want to share a link?]
