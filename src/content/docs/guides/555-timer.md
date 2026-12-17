@@ -18,6 +18,10 @@ You'll wire the 555 timer as an astable oscillator and change how fast the LED b
 
 - 555 timer, LED, 2 resistors, 1 capacitor, breadboard, 9 V battery
 
+The same list as a PDF, to print and take to the shop:
+
+/files/555-timer-parts.pdf
+
 ## Wire it up
 
 Connect pins 2 and 6, add the timing resistors and capacitor, and put the LED on pin 3.

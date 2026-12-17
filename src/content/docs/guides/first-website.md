@@ -52,6 +52,10 @@ body {
 }
 ```
 
+Open `index.html` in your browser. It should look like this:
+
+![The finished page: a big "Hi, I'm Orpheus" heading over one line of text, centred on a white page](/samples/first-website-result.png)
+
 :::tip
 Change one thing at a time and refresh the page to see what it does.
 :::
