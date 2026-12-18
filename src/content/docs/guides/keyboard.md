@@ -38,4 +38,3 @@ The final part is the case. Export your file from your pcb software in a format 
 And voilà! You have a keyboard (you just need to manufacture it...)
 
 
-Analog keyboard guide coming soon™.

@@ -24,13 +24,13 @@ Have you ever had a dream where you used Python's turtle library to draw snowmen
 
 <img src="https://i.pinimg.com/originals/69/3c/5e/693c5ec302f67ef040ad65f21bb25684.gif" width="380" alt="Snoopy Winter Gif">
 
-[Final Demo and Code](https://repl.it/@CosmicSnowman/Scalable-Snowman-Workshop#main.py)
+Final Demo and Code
 
-# Repl.it Setup
+# Code Editor Setup
 
-We're going to use [Repl.it](https://repl.it/~) to create the project. It is an online IDE! Think of it as writing code and running it on a website.
+We're going to use an online code editor, such as [vscode.dev](https://vscode.dev), to create the project. Think of it as writing code and running it on a website.
 
-Create a new Python project by going to [repl.it/languages/python3](https://repl.it/languages/python3).
+Create a new Python project in your editor.
 
 ## Initial Statements
 
@@ -581,6 +581,6 @@ turtle.mainloop()
 
 Here are some examples of ways you can take this project further:
 
-- [Random Colors](https://repl.it/@CosmicSnowman/Scalable-Snowman-Workshop-Expanded-1#main.py)
-- [Random Sizes](https://repl.it/@CosmicSnowman/Scalable-Snowman-Workshop-Expanded-2#main.py)
-- [Adding Trees](https://repl.it/@CosmicSnowman/Scalable-Snowman-Workshop-Expanded-3#main.py)
+- Random Colors
+- Random Sizes
+- Adding Trees

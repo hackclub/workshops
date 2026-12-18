@@ -14,7 +14,7 @@ thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-psj7hfkrk.vercel.a
 imported: true
 ---
 
-_Want to build this & get your arduino for free? High schoolers in the US can get an electronics kit for free through [The Bin](https://hackclub.com/bin)._
+_Want to build this & get your arduino for free? High schoolers in the US can get an electronics kit for free through The Bin._
 
 # Meme Songs with Arduino
 
@@ -56,13 +56,12 @@ Let's get started! Head over to [tinkercad](https://www.tinkercad.com) and regis
 
 Music, in general terms, can be described as sound. Very pleasant, bop-worthy sound! If we were to abstract sound even further, it can be thought of as waves that look like this: 
 
-![soundwaves](https://www.teachmeaudio.com/application/files/4115/8670/6247/sine-wave.svg)
 
 Basic science lesson time! The humps of the wave are called wave crests, and the valley are troughs.  Wavelength is the distance between two adjacent crests on the wave. The important part, though, is the [**frequency**](https://www.wikiwand.com/en/Frequency). This is how many times a wavelength passes a fixed point in a given amount of time--frequency is measured in [hertz](https://www.wikiwand.com/en/Hertz). 
 
 What's the point, you say? The frequency of the wave is directly related to what you hear! The higher the frequency, the higher the [pitch](https://www.wikiwand.com/en/Pitch_(music)), and vice versa. This forms the basis for [**music notes**](https://www.wikiwand.com/en/Musical_note). 
 
-This is important because Arduino has no idea what a music note is, and neither does the buzzer we'll be programming. To specify what note we want to play, we need to give Arduino the hertz value. For example, the note C4 is about 261.6 hz! For a full list of notes and their frequencies, check out [this link](https://pages.mtu.edu/~suits/notefreqs.html). We'll be using that list soon to arrange the coffin dance.
+This is important because Arduino has no idea what a music note is, and neither does the buzzer we'll be programming. To specify what note we want to play, we need to give Arduino the hertz value. For example, the note C4 is about 261.6 hz! For a full list of notes and their frequencies, check out this link. We'll be using that list soon to arrange the coffin dance.
 
 
 
@@ -157,7 +156,7 @@ void setup() {
 }
 ```
 
-There are multiple pin modes besides OUTPUT, we just won't use them for this workshop. To learn more, check out [this link](https://www.arduino.cc/reference/en/language/functions/digital-io/pinmode/). 
+There are multiple pin modes besides OUTPUT, we just won't use them for this workshop. To learn more, check out [this link](https://docs.arduino.cc/language-reference/en/functions/digital-io/pinMode/). 
 
 Let's try making some basic sounds! In the `loop()` function, add the following and hit the **Start Simulation** button when done. You should hear one note being played repeatedly!
 
@@ -253,7 +252,7 @@ Hit **Start Simulation** once more and you should see the sounds alternating fro
 
 ![woohoo](https://cdn.hackclub.com/rescue?url=https://cloud-62jdtr82i.vercel.app/tenor.gif)
 
-The hard part is done, let's make some music now! Referring to [this link](https://pages.mtu.edu/~suits/notefreqs.html) with all the possible notes and frequencies, here's how to play the coffin dance (replace `loop()` contents):
+The hard part is done, let's make some music now! Referring to this link with all the possible notes and frequencies, here's how to play the coffin dance (replace `loop()` contents):
 
 ```c
 void loop() {

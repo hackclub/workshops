@@ -179,4 +179,4 @@ Make a Github repo, and add all your files in!
 
 One last step before submission - please take a screenshot of your schematic, PCB, and 3D view (Press Control+3), then put it inside your README.md of your project! (Create a README if you don't have one.)
 
-Now, head on to [How to Submit](https://solder.hackclub.com/submit) to go through the submission flow!
+Solder has ended, so its submission flow no longer applies.

@@ -20,7 +20,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop you'll learn how to make a chart generator using [Chart.js](https://www.chartjs.org), a free open-source JavaScript library for data visualization. Follow along and see how easy it is!
 
-Here you can find a [live demo](https://chart-generator-def.wollygfx.repl.co) and here, you will find the [source code](https://repl.it/@wollygfx/Chart-generator-def#index.htmll).
+Here you can find a live demo and here, you will find the source code.
 
 ![Chart Generator](https://cdn.hackclub.com/rescue?url=https://cloud-d661yx1ei.vercel.app/0screen_recording_2020-12-11_at_10.42.35_pm.gif)
 
@@ -309,9 +309,9 @@ Now that you know how to use Chart.js, feel free to hack it and use it for your 
 ## Live demos
 
 Check out these charts made by other people using ChartJs:
-- [Pie chart generator](https://repl.it/@wollygfx/Chart-generator-demo-1#index.html)
-- [Line chart generator with custom animation](https://repl.it/@wollygfx/Chart-generator-demo-2#script.js)
-- [Fetching data from an external API and representing it with Chart Js](https://www.peekdata.io/examples/chartsjs.html)
+- Pie chart generator
+- Line chart generator with custom animation
+- Fetching data from an external API and representing it with Chart Js
 
 ## Resources
 

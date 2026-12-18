@@ -19,8 +19,8 @@ imported: true
 
 ( _This is a demo animation, this jam encourages to create your **own!**_ )
 
-[Demo Animation](https://hcjam.galaxygamingboy.repl.co)
-[Source Code of Demo](https://replit.com/@GalaxyGamingBoy/HCJam)
+Demo Animation
+Source Code of Demo
 
 **Note for leaders!**
 This jam will include a **gallery,** so you can **publish** your members animations in a form of a **playlist**. It will also include an online **tool** for merging **all** the videos together and adding music, till the website gets released you **must** create the playlist yourself.
@@ -50,7 +50,7 @@ You will have so much fun! You **can do it!**
 This is the first part of your wonderful journey to Three.js!
 The template includes assets that you might use in your lofi animation, everything will be lofi themed so feel free to use them!
 
-You will fork the [template from this link](https://replit.com/@GalaxyGamingBoy/VoxelAnimation-Template) from.
+You will fork the template on Replit. The original link to it is no longer available, so ask a mentor for the starter.
 
 After visiting the link on the right hand side of the screen there is a `FORK` button. Click it!
 After clicking enter your voxel animation name and click `FORK REPL`.
@@ -675,7 +675,7 @@ It looks like you wanted to learn more, let's start with 3D models.
 
 ### Creating your own 3D model
 
-I suggest using [this]([Goxel 0.10.5](https://goxel.xyz/live/)) tool for creating a 3D voxel model, because it is easy to use and it is **online**.
+I suggest using Goxel 0.10.5, an online tool, for creating a 3D voxel model, because it is easy to use and it is **online**.
 After creating a model follow this guide:
 ![export](https://cdn.hackclub.com/rescue?url=https://cloud-de7xkh2bp-hack-club-bot.vercel.app/0image.png)
 Instructions as show above:

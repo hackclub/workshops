@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/toolbox"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Build a **tool you’ll actually use**. Something that fixes a small, real annoyance in your own day!
 
 ## What counts

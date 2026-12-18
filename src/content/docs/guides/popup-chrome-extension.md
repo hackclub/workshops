@@ -12,10 +12,15 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-qyx3m9oc6.vercel.app/0image.png"
 imported: true
+last_checked: "2026-12-18"
 ---
 
+:::note
+Updated for Manifest V3 (current Chrome).
+:::
+
 :::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
 In this workshop, you will learn how to:
@@ -23,7 +28,7 @@ In this workshop, you will learn how to:
 - Build a [Chrome](http://chrome.com/) extension
   - Use [Chrome's API](https://developer.chrome.com/extensions/api_index) to save and access data
   - [Pack and unpack extensions](https://developer.chrome.com/extensions/getstarted) correctly to show up in your extensions pane
-- Use [HTML/CSS/JS]( HTML/CSS/JS) to make an interactive application
+- Use HTML/CSS/JS to make an interactive application
   - Using [Bootstrap's CSS](https://getbootstrap.com/docs/3.4/css/) library
   - Added complex [event listeners](https://www.w3schools.com/js/js_htmldom_eventlistener.asp) and tools to recognize button clicks and run API requests
 
@@ -33,9 +38,9 @@ You will be making a Chrome extension that allows you to save and access your Zo
 
 **Average time for completion:** You can complete this in <u>15-20 minutes</u>. You will need the following tools:
 
-- [Repl.it](https://repl.it/) online coding platform (no account necessary, but highly recommended)
+- Replit online coding platform (no account necessary, but highly recommended)
 - [Bootstrap CSS](https://getbootstrap.com/docs/4.4/getting-started/introduction/)
-- [Chrome API](https://developer.chrome.com/extensions/devguide)
+- Chrome API
 
 **Demo:** Test out what we'll be making by tinkering with this live demo!
 
@@ -61,11 +66,11 @@ There are a few parts to this workshop. I highly reccomend doing them in order b
 
 ## Setting up the project
 
-1. Go to to [Repl.it](https://repl.it/).
+1. Go to Replit.
 
 **The website will look a little like this:** 
 
-![Repl.it website)@2x](https://cdn.hackclub.com/rescue?url=https://cloud-cnenr6ov1.vercel.app/0image.png)
+![Replit website@2x](https://cdn.hackclub.com/rescue?url=https://cloud-cnenr6ov1.vercel.app/0image.png)
 
 2. Click the "Start coding" button on the top right
 
@@ -86,20 +91,20 @@ There are a few parts to this workshop. I highly reccomend doing them in order b
         └── messages.json
 ```
 
-![This is how you can set up your file structure in Repl.it ](https://cdn.hackclub.com/rescue?url=https://cloud-9bso257xg.vercel.app/0screenshot_taken_by_shrey_on_11-06-2020_at_17.11__57_.gif)
+![This is how you can set up your file structure in Replit](https://cdn.hackclub.com/rescue?url=https://cloud-9bso257xg.vercel.app/0screenshot_taken_by_shrey_on_11-06-2020_at_17.11__57_.gif)
 
 You can also see the file structure live here on the final Github repo: https://github.com/shreyfirst/zoom_bookmarks
 
 **NOTES about the file structure:** 
 
-1. `index.html` can be whatever Repl.it sets for you. You can <u>delete</u> the other standard Repl files (`style.css` and `script.js`)
+1. `index.html` can be whatever Replit sets for you. You can <u>delete</u> the other standard Repl files (`style.css` and `script.js`)
 2. `icon.png` can be any **square** PNG graphic that is 48x48px. You can download a sample `icon.png` here:  https://cdn.hackclub.com/rescue?url=https://cloud-mkf1ulf19.vercel.app/0bookmark.png
 
 #### Edit your `manifest.json`
 
 Every Chrome extension has a Manifest file. It essentially sets the scene for what your Chrome extension looks like to the end user. We will be following the style guide provided by Chrome here: https://developers.chrome.com/extensions/manifest
 
-There are a few mandatory items that we need to put like `manifest_version`,  `name`, and `version`. In addition, there are a few reccomended and optional items we put to make our extension work. Our app is a `browser action` Chrome extension. Learn more about different types of extensions here: https://developer.chrome.com/extensions
+There are a few mandatory items that we need to put like `manifest_version`,  `name`, and `version`. In addition, there are a few reccomended and optional items we put to make our extension work. Our app is an `action` Chrome extension. Learn more about different types of extensions here: https://developer.chrome.com/extensions
 
 Add the following code into your `manifest.json` file:
 
@@ -107,20 +112,20 @@ Add the following code into your `manifest.json` file:
 {
     "name": "Zoom Bookmarks Demo",
     "version": "0.0.1",
-    "manifest_version": 2,
+    "manifest_version": 3,
     "description": "Demo bookmarks app that allows you to save and open your Zoom links.",
     "homepage_url": "https://hackclub.com",
     "icons": {
         "48": "icon.png"
     },
     "default_locale": "en",
-    "browser_action": {
+    "action": {
         "default_icon": "icon.png",
         "default_title": "Zoom Bookmarks Demo",
         "default_popup": "index.html"
     },
     "permissions": [
-        "chrome://favicon/",
+        "favicon",
         "clipboardRead",
         "clipboardWrite",
         "contentSettings",
@@ -130,7 +135,6 @@ Add the following code into your `manifest.json` file:
         "management",
         "notifications",
         "tabs",
-        "background",
         "alarms",
         "storage"
     ]
@@ -158,11 +162,9 @@ We are going to use Bootstrap's UI components for our HTML/CSS. That means we ne
 
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="Content-Security-Policy" content="script-src 'self' https://* 'unsafe-inline' 'unsafe-eval' blob">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
     <title>Zoom Bookmarks Demo</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://beneficialcriticalcomputers.shreygupta1.repl.co/style.css">
     <script src="action.js"></script>
 </head>
 
@@ -239,7 +241,7 @@ Add this code inside of the `body` tag:
 <div id="add" class="features-boxed" style="height: 75px;width: none;min-width: none;padding-top:0px">
   <div class="container" style="text-align: center;width: 350px;padding-right: 0px;padding-left: 0px;">
     <div style="width:100%;">
-      <h4 class="text-center" style="margin-bottom: 20px;width: 350px;min-width: 350px;padding-top: 25px;font-size: 22px;">Create new bookmark<a id="open1" href="javascript:" style="color: #0077b6; padding-left: 10px;font-size: 22px;display: inline;">(+)</a></h4>
+      <h4 class="text-center" style="margin-bottom: 20px;width: 350px;min-width: 350px;padding-top: 25px;font-size: 22px;">Create new bookmark<a id="open1" href="#" style="color: #0077b6; padding-left: 10px;font-size: 22px;display: inline;">(+)</a></h4>
     </div>
     <form action="" id="main">
       <div class="box" style="padding: 0px;padding-bottom: 10px;margin-bottom: 10px;width: 350px;min-width: 350px;max-width: 350px;">
@@ -295,7 +297,7 @@ Now let's add the last part. This is the <u>see existing meeting</u>s section. A
 
   <div class="container" style="text-align: center;width: 350px;padding-right: 0px;padding-left: 0px;padding-bottom: 15px;">
     <div style="width:100%;">
-      <h4 class="text-center" style="margin-bottom: 25px;width: 350px;min-width: 350px;padding-top: 25px;font-size: 22px;">See all bookmarks<a id="open2" href="javascript:" style="color: #0077b6; padding-left: 10px;font-size: 22px;display: inline;"></a></h4>
+      <h4 class="text-center" style="margin-bottom: 25px;width: 350px;min-width: 350px;padding-top: 25px;font-size: 22px;">See all bookmarks<a id="open2" href="#" style="color: #0077b6; padding-left: 10px;font-size: 22px;display: inline;"></a></h4>
     </div>
 
     <div id="bookmarks" class="row">

@@ -11,6 +11,10 @@ time: "1 hour"
 source: "https://macondo.hackclub.com/docs/environment"
 ---
 
+:::caution[Macondo has ended]
+Macondo has finished, so the review and submission rules in this guide may no longer apply. Check current Hack Club guidance before you submit.
+:::
+
 **You need two free apps on your computer before you write any code: GitHub Desktop (to save and share your project) and VS Code (to write code in).** This page walks you through installing both from scratch, then links you to the Hackatime page so your hours get tracked. If you have never done this before, you are in the right place, follow the steps in order and you will be ready to build.
 
 > ### **You MUST use Hackatime for every software project.**

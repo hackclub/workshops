@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
-time: "20-30 minutes"
+time: "1-2 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-hj0zqh901.vercel.app/0summary_image.png"
 imported: true
 ---
@@ -23,8 +23,8 @@ In this workshop, you'll build a weather grapher program which will be able to g
 This is what you'll build by the end of this workshop:  
 ![Example Gif With End Result](https://cdn.hackclub.com/rescue?url=https://cloud-7seldit0m.vercel.app/0end_result.gif)    
 
-Live Demo with Code: [Repl](https://repl.it/@shayanhalder1/Weather-Grapher-Workshop#index.html)  
-Final Product (without code): [Live](https://weather-grapher-workshop.shayanhalder1.repl.co/)    
+Live Demo with Code: Repl  
+Final Product (without code): Live    
 
 ### Prerequisites  
 To complete this workshop you should have a basic understanding of the fundamentals of:  
@@ -42,7 +42,7 @@ If any of these concepts don't sound familiar to you, don't worry! We'll be lear
 Let's begin!
 
 # Getting started  
-We'll be using [repl.it](https://repl.it/) to make this project. Head on over to [https://repl.it/languages/HTML](https://repl.it/languages/HTML) to start coding. It's suggested that you make an account so you don't lose your code. 
+We'll be using an online code editor, such as [vscode.dev](https://vscode.dev), to make this project. Create a new HTML project to start coding. It's suggested that you make an account so you don't lose your code. 
 
 ## Loading Bootstrap and Chart.js
 We'll be using Bootstrap to quickly style our interface and give it a clean look. We're simply using a CDN, a content delivery network, to load Bootstrap and the Chart.js library so we can use it later. [*What's a CDN?*](https://www.sitepoint.com/what-is-a-cdn-and-how-does-it-work/)
@@ -382,26 +382,26 @@ Now it's your turn to apply what you know to make this project even more awesome
 
 In this version, you can graph the average temperature of multiple cities, not just one.
 
-- [Code](https://repl.it/@shayanhalder1/Weather-Grapher-Extended-Version-1)
-- [Live Demo](https://weather-grapher-extended-version-1.shayanhalder1.repl.co/)
+- Code
+- Live Demo
 
 #### Temperature Conversion
 In this version, you can convert the graph data between Fahrenheit and Celsius.
 
-- [Code](https://repl.it/@shayanhalder1/Weather-Grapher-Extended-Version-2)
-- [Live example](https://weather-grapher-extended-version-2.soshayanhalder1.repl.co/)
+- Code
+- Live example
 
 #### Bar Chart
 In this version, you can create bar charts of the monthly average temperature by inputting a specific range of months in a given year. 
 
-- [Code](https://repl.it/@shayanhalder1/Weather-Grapher-Extended-Version-3)
-- [Live example](https://weather-grapher-extended-version-3.shayanhalder1.repl.co/)
+- Code
+- Live example
 
 #### Average Dataset
 In this version, you can add a dataset to the graph that represents the average temperature of all the cities on the graph.
 
-- [Code](https://repl.it/@shayanhalder1/Weather-Grapher-Extended-Version-4)
-- [Live example](https://weather-grapher-extended-version-4.shayanhalder1.repl.co/)     
+- Code
+- Live example     
 
 In each of these examples, including this workshop, there is not much input validation. If we enter dates that aren't in chronological order, the program won't work. As an extra exercise, you can try to implement this input validation on your own. Happy hacking! 
 

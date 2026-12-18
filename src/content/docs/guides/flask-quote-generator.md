@@ -34,7 +34,7 @@ Flask is a web application framework for Python. With it, you can super-easily b
 
 ## Getting started
 
-We're going to be using [repl.it](https://repl.it), a free, online code editor, to write this workshop. To get started, visit the starter project [here](https://repl.it/@JubrilOyetunji/kanyerest). Your coding environment will spin up in a few seconds!
+We're going to be using [repl.it](https://repl.it), a free, online code editor, to write this workshop. To get started, visit the starter project here. Your coding environment will spin up in a few seconds!
 
 ### But where's the data?
 
@@ -55,7 +55,7 @@ On the first line, we import `Flask` and `render_template`. `render_template` al
 
 ## Creating your first Flask route
 
-A route in Flask is how we define paths on our app. An example would be http://hackclub.com/workshops — the route would be `/workshops`.
+A route in Flask is how we define paths on our app. An example would be http://hackclub.com/ — the route would be `/workshops`.
 
 Let's create an instance of `Flask` and create our first route. Under the first two lines you wrote, add:
 
@@ -291,8 +291,8 @@ Yay!!! You did it!!!!
 
 Check out what other Hack Clubbers have made!
 
-- [Khushraj Rathod](https://repl.it/@KhushrajRathod/RandomJokeGenerator#main.py) used the dad joke API to make a dad joke generator
-- [Jason Antwi-Appah](https://repl.it/@JasonAntwiAppah/kanyerest2#main.py) used a food API to build to build a food suggestion app
+- Khushraj Rathod used the dad joke API to make a dad joke generator
+- Jason Antwi-Appah used a food API to build to build a food suggestion app
 
 Check out [this](https://apilist.fun) list for other cool APIs you could build stuff with.
 

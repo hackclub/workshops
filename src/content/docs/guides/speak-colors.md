@@ -17,12 +17,12 @@ _Note: this workshop requires Google Chrome or another browser [supporting the 
 
 We’ll be using [p5.js](https://p5js.org/) & the p5.speech library to make something fun with web speech recognition! Say a color name out loud, & the screen will fill with that color.
 
-[**Live demo**](https://speak-colors.glitch.me/)  
-[**Final code**](https://glitch.com/edit/#!/speak-colors)
+**Live demo**  
+**Final code**
 
 ## Setup
 
-First, let’s make a new HTML project on [repl.it](https://repl.it/): [start one right here](https://repl.it/languages/html).
+First, let’s make a new HTML project in an online code editor, such as [vscode.dev](https://vscode.dev).
 
 Next, we need to import the p5 & p5.speech libraries. Because these are long URLs, just replace the file with this:
 

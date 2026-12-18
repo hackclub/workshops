@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/rhythm"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Make your own rhythm game! Click circles like in osu!, stomp on arrows like in Dance Dance Revolution, strum along like in Guitar Hero… anything where moving to the beat is the whole point.
 
 ## What counts

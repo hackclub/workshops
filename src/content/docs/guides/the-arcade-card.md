@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/arcade"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Make a game someone can actually sit down and play! A platformer, a puzzle, a tiny roguelike, a card game… if a friend can pick it up and have fun, it counts.
 
 ## What counts

@@ -1,6 +1,6 @@
 ---
 title: "Mastering the Matrix: Crafting Your Own Web-based AR App"
-description: "This guide outlines how to create a virtual reality scene using A-Frame, a web framework for building VR experiences. It discusses a component-based architecture to manage complexity and improve reusability."
+description: "This guide shows how to build a web AR scene with A-Frame and AR.js that places 3D models on markers, and how to add several models to one scene."
 type: jam
 authors:
   - { name: "DevIos01" }
@@ -11,11 +11,12 @@ difficulty: beginner
 time: "60 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-otgp3nnas-hack-club-bot.vercel.app/0000thumbnail-jam__1__50.webp"
 imported: true
+last_checked: 2026-12-18
 ---
 
 ![https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/7image.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/7image.gif)
 
-Imagine a universe where you hold the magic to create your own dimensions and craft the castles of your dreams. **Today, we'll embark on a journey through the heart of VR development by constructing our very own floating virtual lands and join forces by integrating them into a shared celestial town.**
+Imagine a universe where you hold the magic to create your own dimensions and craft the castles of your dreams. **Today, we'll embark on a journey into AR development by placing 3D models onto the real world, one marker at a time, until a whole scene comes alive on your screen.**
 
 ## Objective
 
@@ -36,7 +37,7 @@ You should have a basic understanding of HTML, CSS, and JavaScript. If you can s
 
 ## Getting Started
 
-1. Head over to [Argument Reality Template](https://replit.com/@DevIos01/WebBasedArgumentReality-Template) and click "fork". Then, sign up or sign in, which will load the new dashboard where you can do everything.
+1. Head over to Argument Reality Template and click "fork". Then, sign up or sign in, which will load the new dashboard where you can do everything.
 
 ![Gif of how to fork the project](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/5ar__1_.gif)
 

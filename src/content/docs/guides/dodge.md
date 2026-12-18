@@ -24,9 +24,9 @@ What you'll build:
 
 Links to a live demo and the final code below. This workshop should take around 1 hour and 15 minutes.
 
-[**Live Demo**](https://dodge--prophetorpheus.repl.co)
+**Live Demo**
 
-[**Final Code**](https://repl.it/@prophetorpheus/dodge)
+**Final Code**
 
 ---
 
@@ -35,7 +35,7 @@ In this workshop, we're going to build a simple, yet addictive, game using JavaS
 Previously when we've done web development, we've used HTML elements and things of that ilk to build what we see in the browser. Today we're going to do things a little differently and build our game using a new coding language, JavaScript, along with two great libraries called p5.js and p5.play.
 
 [p5.js](http://p5js.org/) is a library for making stuff in conjunction with the HTML canvas element. It is nothing more than JS code written to make commonly-desired functionality much more accessible. It is a JS port of Processing, a software for making pictures and visuals with code.
-[p5.play](http://p5play.molleindustria.org/) is another library, which itself uses p5.js, and adds easy-to-use functionality specifically tailored towards building games.
+p5.play is another library, which itself uses p5.js, and adds easy-to-use functionality specifically tailored towards building games.
 
 ## Table of contents:
 
@@ -151,7 +151,7 @@ function setup() {
 }
 ```
 
-[`createSprite()`](http://p5play.molleindustria.org/docs/classes/p5.play.html#method-createSprite) makes a placeholder for an image (meaning you can customize with your own!), and takes four arguments (horizontal and vertical coordinates, and width and height of sprite, respectively).
+`createSprite()` makes a placeholder for an image (meaning you can customize with your own!), and takes four arguments (horizontal and vertical coordinates, and width and height of sprite, respectively).
 
 We've placed our player in the horizontal center of the canvas (width/2), and at the bottom (height). `width` and `height` are variables that were automatically set for us by p5.js when we created the canvas, and they refer to the width and the height of the canvas, of course!
 
@@ -569,7 +569,7 @@ We're providing the following images and have already uploaded them to an image 
 
 <br/>
 
-p5.js has a function called [`loadImage()`](http://p5js.org/reference/#p5/loadImage) that takes URL of an image as an argument and gives us a loaded image ready to be used. p5.play sprites have the method [`addImage()`](http://p5play.molleindustria.org/docs/classes/Sprite.html#method-addImage) that we can give a loaded image to assign it to the sprite.
+p5.js has a function called [`loadImage()`](http://p5js.org/reference/#p5/loadImage) that takes URL of an image as an argument and gives us a loaded image ready to be used. p5.play sprites have the method `addImage()` that we can give a loaded image to assign it to the sprite.
 
 In addition to `setup()` and `draw()`, p5.js has a special function called `preload()`, which is run right when the page loads before `setup()`. `preload()` is generally used to load images and other resources (like sounds) into the game. Go ahead and declare `preload()` right before the `setup()` function.
 
@@ -708,7 +708,7 @@ In GIF of what we're aiming for, you'll notice that the asteroid (the `enemy`) i
 
 ![White dinosaur moving horizontally while brown asteroids fall from the sky](https://cdn.hackclub.com/rescue?url=https://cloud-en831u68d-hack-club-bot.vercel.app/1final_demo.gif)
 
-This is actually quite easy to implement using p5.play. The [`Sprite`](http://p5play.molleindustria.org/docs/classes/Sprite.html) class in p5.play has an attribute called [`rotationSpeed`](http://p5play.molleindustria.org/docs/classes/Sprite.html#prop-rotationSpeed), which we can set to have p5.play rotate the sprite every time `draw()` is called.
+This is actually quite easy to implement using p5.play. The `Sprite` class in p5.play has an attribute called `rotationSpeed`, which we can set to have p5.play rotate the sprite every time `draw()` is called.
 
 ```js
 // in the setup function...
@@ -751,6 +751,6 @@ Infinite possibilities await you! [p5.js documentation](http://p5js.org/referenc
 Thank you to the following people for making this workshop possible.
 
 - Lanea Zimmerman for the [Dirt Platformer Tiles](http://opengameart.org/content/dirt-platformer-tiles) tileset, which is used in the background image
-- The [Make Pixel Art](http://makepixelart.com) community for the [asteroid graphic](http://makepixelart.com/artists/anonymous/asteroid_33)
+- The [Make Pixel Art](http://makepixelart.com) community for the asteroid graphic
 - [p5.js](http://p5js.org/) community, for porting Processing to JS
 - Molleindustria, for the p5.play library

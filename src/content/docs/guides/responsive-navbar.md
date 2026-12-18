@@ -38,10 +38,10 @@ And this is what we'll be building today!
 
 Here's a sneak peek:
 
-[![sneak peek](https://cdn.hackclub.com/rescue?url=https://cloud-kezdm1i9q.vercel.app/workshop-nav.gif)](https://responsive-navbar.faisalsayed1.repl.co/)
+![sneak peek](https://cdn.hackclub.com/rescue?url=https://cloud-kezdm1i9q.vercel.app/workshop-nav.gif)
 
-Here's the [live demo](https://responsive-navbar.faisalsayed1.repl.co/).  
-Here's the [source code](https://repl.it/@FaisalSayed1/Responsive-Navbar).
+Here's the live demo.  
+Here's the source code.
 
 ## Part 1: Prerequisites
 
@@ -53,11 +53,9 @@ You should have a beginner understanding of:
 
 ## Part 2: Setup
 
-### Setting up your code environment on Repl.it
+### Setting up your code environment
 
-[Repl.it](https://repl.it) is an online code editor. You don't have to use Repl.it but I suggest you do as it sets everything up for you and you don't require any installations.
-
-To get started, go to [https://repl.it/languages/html](https://repl.it/languages/html). Your coding environment will spin up in just a few seconds!
+You can use any code editor. [vscode.dev](https://vscode.dev) and [CodeSandbox](https://codesandbox.io) run in your browser and don't require any installations. Create a new HTML project and start with an `index.html` file.
 
 You should see something like the following:
 
@@ -428,7 +426,7 @@ Explanation: Remember we placed our navbar offscreen? Yes, so to bring it back o
 
 Also, the next three classes are defined with the purpose of bringing an animation in the button when it is clicked. We will rotate the first and the third line of the burger button so that it will look like a close button (X). The middle line gets hidden as we scale it down to 0. This will also be toggled using JavaScript.
 
-Refer [here](https://repl.it/@FaisalSayed1/Responsive-Navbar#style.css) for the CSS code so far.
+Refer here for the CSS code so far.
 
 And with dozens of lines of CSS code, let's move on to JavaScript.
 
@@ -488,7 +486,7 @@ Explanation: Now, whenever the button will be clicked, the `toggler()` function 
 
 Now I hand this project to you! Its totally yours now!
 
-If you haven't created an account on [repl.it](https://repl.it), make sure you do so to save this wonderful piece of creation!
+If your editor asks you to create an account, make sure you do so to save this wonderful piece of creation!
 
 If you still face difficulties in signing up watch [this](https://www.youtube.com/watch?v=Mtqp4CUepk0).
 
@@ -503,11 +501,11 @@ Here are some things which you can do:
 4. Try to think of more unique ideas on how you can enhance this project.
 
 **Some more examples for you**
-- [Sidebar example](https://repl.it/@FaisalSayed1/Responsive-Navbar-Example-1)
+- Sidebar example
 
-- [Navbar popping from the top example 1](https://repl.it/@FaisalSayed1/Responsive-Navbar-Example-2)
+- Navbar popping from the top example 1
 
-- [Navbar popping from the top example 2](https://repl.it/@FaisalSayed1/Responsive-Navbar-Example-3)
+- Navbar popping from the top example 2
 
 Now that you have finished building this wonderful project, you should share your beautiful creation with other people! Remember, it's as easy as giving them your URL!
 

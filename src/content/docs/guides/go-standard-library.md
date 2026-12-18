@@ -284,4 +284,4 @@ mux.HandleFunc("GET /docs", func(w http.ResponseWriter, r *http.Request) {
 })
 ```
 
-Make sure to check the [requirements](https://raspapi.hackclub.com/guides/about) before submitting, and good luck!
+Good luck!

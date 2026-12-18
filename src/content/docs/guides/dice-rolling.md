@@ -22,7 +22,7 @@ Create the dice rolling simulation of your dreams with this workshop by using Py
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-8ogf0pnlo.vercel.app/0screenshot__1424_.png" width="900" alt="Dice Rolling Example">
 
-[Final demo and code](https://repl.it/@CosmicSnowman/Dice-Roll#main.py)
+Final demo and code
 
 ## Getting started
 
@@ -34,7 +34,6 @@ Create a new Python repl by going to [repl.it/languages/python3](https://repl.it
 
 ## Initial Statements
 
-<img src="https://thumbs.gfycat.com/SecondTartCygnet-max-1mb.gif" width="380" alt="Dice Rolling Gif">
 
 Time to start coding! Let's begin by importing the two libaries we'll need. Add this code to the `main.py` file:
 
@@ -542,8 +541,8 @@ def Die(x, y, size, radius, color1, color2):
 
 The fun doesn't stop here! Here a few ways you can hack on this project:
 
-- [Add Randomized Colors](https://repl.it/@CosmicSnowman/Dice-Roll-Extended-1#dice.py)
-- [Add Nine Possible Choices](https://repl.it/@CosmicSnowman/Dice-Roll-Extended-2#main.py)
-- [Choose the Number of Dice](https://repl.it/@CosmicSnowman/Dice-Roll-Extended-3#main.py)
+- Add Randomized Colors
+- Add Nine Possible Choices
+- Choose the Number of Dice
 
 Happy hacking!

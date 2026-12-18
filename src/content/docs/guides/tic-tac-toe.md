@@ -26,7 +26,7 @@ In this workshop, we will make the Tic Tac Toe game in Python that you can play 
 
 ## Getting started
 
-We are going to use [repl.it](http://repl.it) for this project. Just go to [https://repl.it/languages/python3](https://repl.it/languages/python3) to start coding. It's that easy! Creating an account will ensure you don't lose your code but you can do it after we finish this project. Let's start coding!
+We are going to use an online code editor, such as [vscode.dev](https://vscode.dev), for this project. Create a new Python project to start coding. It's that easy! Creating an account will ensure you don't lose your code but you can do it after we finish this project. Let's start coding!
 
 ### Printing the board
 
@@ -342,16 +342,16 @@ def TicTacToe():
 TicTacToe()
 ```
 
-You should now be able to play Tic Tac Toe with a friend in the terminal! You can run my code [here](https://repl.it/@prithul0218/Tic-Tac-Toe).
+You should now be able to play Tic Tac Toe with a friend in the terminal! You can run my code here.
 
 ## Hacking
 
 Now you have control on this code. Go ahead and tinker with it to see if you can find ways to make it more fun. Here are some ideas:
 
 - Change the first player between X and O each time player chooses to play again.
-- Add a play again option. *(hint: use [recursion](https://www.geeksforgeeks.org/recursion/))* [demo](https://repl.it/@prithul0218/Tic-Tac-Toe-Play-Again-Demo).
-- Add a score feature to record each players score across multiple games. [demo](https://repl.it/@prithul0218/Tic-Tac-Toe-Score-Demo).
-- Code an AI second player with the minimax algorithm. I and [@A.N.M. Noor](https://hackclub.slack.com/team/U01BLNA1H9S) made one here: [https://repl.it/@prithul0218/Tic-Tac-Toe-minimax](https://repl.it/@prithul0218/Tic-Tac-Toe-minimax)
+- Add a play again option. *(hint: use [recursion](https://www.geeksforgeeks.org/recursion/))* demo.
+- Add a score feature to record each players score across multiple games. demo.
+- Code an AI second player with the minimax algorithm. I and [@A.N.M. Noor](https://hackclub.slack.com/team/U01BLNA1H9S) made one before.
 
 While it may look like a tiny game with only 9 boxes, there are 255168 possible game of the Tic Tac Toe excluding symmetrical outcomes. The first player wins in 131184 of these, the second player wins 77904 games and the remaining 46080 are drawn. That's a lot of ways to win. Make sure to be the first player for some extra chance of winning. ;)
 

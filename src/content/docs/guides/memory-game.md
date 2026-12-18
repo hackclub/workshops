@@ -22,7 +22,7 @@ Memory Game, also known as Matching Game, is a simple card game where you need t
 
 ![Final Project](https://cdn.hackclub.com/rescue?url=https://cloud-lrj071vrh.vercel.app/0memory_game.gif)
 
-[Live demo](https://memory-game.giridharhackclu.repl.co/) and [source code](https://repl.it/@Giridharhackclu/Memory-Game#index.html).
+Live demo and source code.
 
 ## How to play...
 
@@ -43,13 +43,13 @@ You should have basic knowledge of HTML5, CSS3, and JavaScript. We will use some
 
 [Repl.it](https://repl.it) is an online code editor. There is no need to install anything, which makes coding simpler.
 
-Fork the starter repl [here](https://repl.it/@Giridharhackclu/Memory-game-starter#index.html). Your development environment will be ready in a few seconds!
+Fork the starter repl here. Your development environment will be ready in a few seconds!
 
 ![Repl](https://cdn.hackclub.com/rescue?url=https://cloud-oyhes1lns.vercel.app/0memory-game-starter.png)
 
 It contains an empty `index.html` file linked with `style.css` and `script.js` files.
 
-We will create a simple 3 x 4 memory card game in this workshop, using images as cards. Public links for the images will be provided along with the code. If you prefer local images, you can download them [here](https://drive.google.com/drive/folders/128S-rB27-86ciSyJvjkfK2NhJeoOmsB3?usp=sharing). You can also add your images. Please make sure that they are 100 x 100 px to avoid further styling.
+We will create a simple 3 x 4 memory card game in this workshop, using images as cards. Public links for the images will be provided along with the code. If you prefer local images, you can download them here. You can also add your images. Please make sure that they are 100 x 100 px to avoid further styling.
 
 After setting up, let's get going.
 
@@ -502,7 +502,6 @@ createBoard()
 
 You might notice that the cards are not random. So we have to shuffle the `cardArray` every time before creating the board, using the `sort()` method. The [sort()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) method sorts the elements of an array in place and returns the sorted array.
 
-![Non random board](https://cdn.hackclub.com/rescue?url=https://cloud-g7cpynxc4.vercel.app/1screenshot_2020-11-11_105448.png)
 
 Add the following piece of code just after the `cardArray`, before the constants we created.
 
@@ -514,7 +513,7 @@ Finally, we finished our memory game.
 
 ![Hooray!!!](https://cdn.hackclub.com/rescue?url=https://cloud-4ddhwjoi2.vercel.app/0hooray.gif)
 
-Check the final code [here](https://repl.it/@Giridharhackclu/Final-Memory-Game#script.js).
+Check the final code here.
 
 ![final output](https://cdn.hackclub.com/rescue?url=https://cloud-cz47beweb.vercel.app/0final-memory-game.gif)
 
@@ -536,8 +535,8 @@ After customizing, do share with me on slack as [@Giridhar](https://hackclub.sla
 These are some other projects to inspire you.
 
 - **Memory Game:** Full functionality Memory Game.<br>
-  [Demo](https://full-functional-memory-game.giridharhackclu.repl.co/). [Source Code](https://repl.it/@Giridharhackclu/Full-functional-Memory-Game#index.html).
+  Demo. Source Code.
 - **Memory game using animations:** The cards animate while flipping, making them 3D. Advanced CSS3 is used in this project.<br>
-  [Demo](https://memory-card.giridharhackclu.repl.co/). [Source Code](https://repl.it/@Giridharhackclu/Memory-Card#script.js).
+  Demo. Source Code.
 - **Two player Memory Game:** This memory card game can be played by two players.<br>
-  [Demo](https://two-player-memory-game.giridharhackclu.repl.co/). [Source Code](https://repl.it/@Giridharhackclu/Two-Player-Memory-Game#script.js).
+  Demo. Source Code.

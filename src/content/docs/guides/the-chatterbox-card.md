@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/chatterbox"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Make a chatbot that’s believable enough to hold a conversation, **without** using an AI model like ChatGPT or Claude!
 
 ## What counts

@@ -23,7 +23,7 @@ Love [Kahoot](https://kahoot.com/)? I do! Today we're making a Kahoot clone—Ku
 - [Socket.io](https://socket.io/), a [WebSocket protocol](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) library which lets our webpage maintain a persistent connection with the server, 
 - and [Node.js](https://nodejs.org/).
 
-Here's the [final code](https://github.com/khrj/hackclub-workshops/blob/main/showcase/Kuizzy/app.js) and [live demo](https://kuizzy.khushrajrathod.com).
+Here's the [final code](https://github.com/khrj/hackclub-workshops/blob/main/showcase/Kuizzy/app.js) and live demo.
 
 If you get stuck anywhere in this workshop, I'm @KhushrajRathod -- feel free to ping me.
 
@@ -43,11 +43,9 @@ Follow these steps:
 * Open https://repl.it/
 * Click "Sign up"
 
-![Arrow to sign up button on top right](https://cdn.hackclub.com/rescue?url=https://cloud-pq5lbfiab.vercel.app/9signup-step1.png)
 
 * Fill in some details
 
-![Arrow to "Username", "Email" and "Password" fields in center of screen](https://cdn.hackclub.com/rescue?url=https://cloud-91xu3gqm8.vercel.app/0signup-step2.png)
 
 * You now have a Repl.it account!
 
@@ -55,7 +53,6 @@ Follow these steps:
 
 <a href="https://www.youtube.com/watch?v=7alknyXs3E8">
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-d6nt45yqr.vercel.app/0replitbasics-workaround-no-i-wont-use-gifs-they-suck-if-youre-reading-this-you-know-the-answer-to-the-universe-that-is-ban-gifs.png" alt="Repl.it basics"></img>
 
 </a>
 
@@ -78,7 +75,6 @@ If you take a look at the starter code, you'll see the following:
 
 ## Part 3: Code
 
-![Cat frantically hitting keyboard](https://cdn.hackclub.com/rescue?url=https://cloud-c5sjja2wx.vercel.app/0giphy.gif)
 
 In your Server JavaScript file (from the previous section), enter:
 
@@ -97,7 +93,7 @@ Explanation:
 * First, we're importing [express](https://expressjs.com/), which lets us easily create a HTTP server in Node.js
 * Next, we create an express instance and initialize the http server
 * Following that we start socket.io which allows us to connect to our frontend using WebSockets
-* After that we import the built in events and create a new [EventEmitter](https://www.tutorialspoint.com/nodejs/nodejs_event_emitter) which we'll use later
+* After that we import the built in events and create a new EventEmitter which we'll use later
 
 Next, enter
 
@@ -379,7 +375,6 @@ Next, before the end of the `io.on("connection", ...)` in the Server JavaScript,
 ``` js
 socket.once("start", async () => {
     for (const question of questions) {
-        // TODO -- We'll add code here below
     }
 
     const sortedValues = Object.values(userPointsMap).sort(([, a], [, b]) => b - a)
@@ -653,7 +648,6 @@ socket.on("gameover", async (leaderboard) => {
 
 You should have a fully functional Kahoot clone, Kuizzy, ready!
 
-![Man celebrating](https://cdn.hackclub.com/rescue?url=https://cloud-ie2v1iz2x.vercel.app/03176028b92c680e1b07a159db36cc3a8.gif)
 
 ## What's next?
 

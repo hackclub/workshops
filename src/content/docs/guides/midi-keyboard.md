@@ -9,8 +9,8 @@ source: "https://github.com/hackclub/forge/blob/main/guides/midi/guide.md"
 license: "none"
 ysws: forge
 topics: [Hardware]
-languages: ["Python", "C#"]
-difficulty: beginner
+languages: ["Python"]
+difficulty: intermediate
 time: "2-3 hours"
 imported: true
 ---

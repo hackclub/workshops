@@ -152,7 +152,6 @@ Our `async` function is complete and we can now use the data we got from the API
 
 Now if we take a look at the value stored inside our state, we'll notice that it is a whole big array consisting of 100s of objects containing quotes! 
 
-![Image of the state containing 100s of quotes](https://cdn.hackclub.com/rescue?url=https://cloud-7drh3ecj9.vercel.app/0image.png)
 
 **NOTE:** You can check this in the codeSandbox's `React DevTools` (next to the console).
 
@@ -186,7 +185,6 @@ This will return us the object which is on the index of the `randomNo()`.
 
 Now only one random object containing the quote and the author will be stored inside the `quotes` state.
 
-![Only 1 quote getting stored in the state](https://cdn.hackclub.com/rescue?url=https://cloud-7drh3ecj9.vercel.app/1image.png)
 
 <details><summary>Your code so far:</summary>
 
@@ -338,10 +336,10 @@ Here are some tasks for you:
 Now that you know how to handle APIs in React, here are some APIs for you to play around with!
 
 1. [Weather API](https://openweathermap.org/api)  
-[Example](https://weatherer.fayd.me/) and [Source Code](https://github.com/faisalsayed10/weatherer).
+Example and [Source Code](https://github.com/faisalsayed10/weatherer).
 
 2. [Movies API](https://www.themoviedb.org/documentation/api)  
-[Example](https://binger.fayd.me/) and [Source Code](https://github.com/faisalsayed10/Movie-Search-App).
+Example and [Source Code](https://github.com/faisalsayed10/Movie-Search-App).
 
 3. [Hack Club API](https://scrapbook.hackclub.com/api/users/)  
 

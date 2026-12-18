@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/019e02f4-7451-7636-b837-01f2a2f64151/unknown.png"
+thumbnail: "/guides/3d-models-with-zdog.webp"
 imported: true
 ---
 
@@ -24,7 +24,7 @@ At the end of this workshop, you will be able to make 3D models like this one:
 
 ![examples](https://cdn.hackclub.com/rescue?url=https://cloud-5a0ya05fk.vercel.app/0large.gif)
 
-Here's a [live demo](https://repl.it/@wollygfx/Hack-Club-logo) of what we will make, you can also find the final code there.
+Here's a live demo of what we will make, you can also find the final code there.
 
 ![Hack Club 3D logo](https://cdn.hackclub.com/rescue?url=https://cloud-590c1rr82.vercel.app/0screen_recording_2020-10-21_at_7.00.53_am.gif)
 
@@ -181,7 +181,7 @@ If you want to try and make more complex models you will need to use multiple sh
 
 Making multiple shapes is very easy, it’s as simple as putting multiple shapes together until you get what you want. The hardest part of this is to put everything where it must be, we can do this using the property: “translate”. Let’s see how it works!
 
-I wanna try making the Hack Club logo, but you can make whatever you want! Click [here](https://repl.it/@wollygfx/Hack-Club-logo) to see the final code.
+I wanna try making the Hack Club logo, but you can make whatever you want! Click here to see the final code.
 
 First, let's change the class of our canvas in the `index.html` file from `model` to `hackclub`.
 
@@ -229,8 +229,6 @@ new Zdog.Box({
 5. The translate property moves the square -18 within the z-axis. You can interpret this as if you were giving a shape a depth, so the shape is moved backwards.
 
 When running these few lines, we will get this:
-
-![red square](https://s2.gifyu.com/images/hc-rotate.gif)
 
 That looks perfect! Now I will create the letter h, so I am gonna need 3 more boxes:
 

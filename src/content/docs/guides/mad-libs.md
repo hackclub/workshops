@@ -24,7 +24,7 @@ Mad Libs is a fun game to play with friends (KEEP THE RESPONSES PG!), so let's c
 
 <img src="https://media.tenor.com/images/2801410c4dff2f169ebedddacb55dc70/tenor.gif" width="400" alt="Kirby Gif">
 
-[Check out the demo and final code!](https://repl.it/@CosmicSnowman/Mad-Libs-Workshop#main.cs)
+Check out the demo and final code!
 
 ## Repl.it Setup
 
@@ -425,6 +425,6 @@ class Program
 
 Here are some ways to expand this code!
 
-- [Randomly Picked Prompts](https://repl.it/@CosmicSnowman/Mad-Libs-Expanded-1#main.cs)
-- [More Colors](https://repl.it/@CosmicSnowman/Mad-Libs-Expanded-2#main.cs)
-- [Player System](https://repl.it/@CosmicSnowman/Mad-Libs-Expanded-3#main.cs)
+- Randomly Picked Prompts
+- More Colors
+- Player System

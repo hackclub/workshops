@@ -25,7 +25,7 @@ Instead of "Learn to make a hacker card" or "Learn to make a digital level", we'
 
 ## Random part picker!
 
-You're going to go to this [magical part picker site](https://component-hat-site.hackclub.dev/), 
+You're going to go to this magical part picker site, 
 
 1. **First roll the dice** get a random input, output, and power source.
 2. **Come up with an idea** that combines the components into a fun useless gadget.

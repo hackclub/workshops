@@ -312,7 +312,7 @@ How can I save my project with Jupyter?
 
 **[Demo Code](https://gist.githubusercontent.com/datagy/a96789e1a6547cc25c234b6ebf7bf077/raw/25aa94e3a8de7a2a1250c07f74a7584467517721/covid-datagy1.py)**
 
-**OR** Follow full workshop using that covid-19 data with  [Visualizing Covid-19 Data](https://towardsdatascience.com/visualizing-covid-19-data-beautifully-in-python-in-5-minutes-or-less-affc361b2c6a)
+**OR** Follow full workshop using that covid-19 data with  Visualizing Covid-19 Data
 By: Nic Piepenbreier!!!
 
 ---

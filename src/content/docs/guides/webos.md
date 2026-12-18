@@ -7,7 +7,7 @@ authors:
 source: "https://jams.hackclub.com/batch/webOS"
 topics: [Web]
 languages: ["HTML", "JavaScript", "CSS"]
-difficulty: beginner
+difficulty: intermediate
 time: "5 hours"
 thumbnail: "https://cdn.hackclub.com/019d2a8c-64cf-7623-bb67-25fb4ebb4fa8/2026_03_26_0hg_Kleki%20(1).png"
 imported: true

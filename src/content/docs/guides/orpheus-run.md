@@ -22,7 +22,7 @@ You probably must have played Temple Run or the famous 404 Dino game! What if we
 
 ![Demo of our today's workshop](https://cdn.hackclub.com/rescue?url=https://cloud-da2q27sz3.vercel.app/01.gif)
 
-Here's the [source code](https://repl.it/@FaisalSayed1/Obstacle-Avoiding-Game).
+Here's the source code.
 
 This workshop should take 45 minutes to 1 hour to complete.
 
@@ -132,7 +132,7 @@ body {
 }
 ```
 
-Explanation: First, we simply import a font named `Montserrat Alternates` from [Google Fonts](fonts.google.com). Then, by using `*` which basically selects all the elements, we give a font family of `Montserrat Alternates`. We also remove the default margin and padding from all the elements. (Some elements such as divs and headings have a default value for their margin and padding)
+Explanation: First, we simply import a font named `Montserrat Alternates` from [Google Fonts](https://fonts.google.com). Then, by using `*` which basically selects all the elements, we give a font family of `Montserrat Alternates`. We also remove the default margin and padding from all the elements. (Some elements such as divs and headings have a default value for their margin and padding)
 
 Next, we select the `body` and set its display to `flex` so that by using the `align-items` and `justify-content` properties, we can align our elements to the center of the screen. For this we also require the `min-height` to be set to `100vh` (viewport height), so we exactly do that in the next line.
 
@@ -222,7 +222,7 @@ Explanation: If you remember the basics of CSS animations, you'll see that we fi
 
 What our animation simply does is changes its `left` position. At 0% of the animation, its left position will be 500px (it will be on the extreme right of our `game` div) and at 100% of the animation, its left position will be -20px! This will make it look like the obstacles are moving towards the left and beyond!
 
-Learn more about [CSS animations](https://www.script-tutorials.com/css-animation-guide-for-novices/).
+Learn more about CSS animations.
 
 Let's test this animation so that if you are confused, you'll get a very clear idea of how it works!
 
@@ -566,11 +566,11 @@ Here are some tasks for you:
 
 Check out these amaaaazing hacks!
 
-1. [Tanishq customised it and made it so beautiful!](https://mariotypegame.tanishqsoni.repl.co/)
+1. Tanishq customised it and made it so beautiful!
 
-2. [Khushraj converted it into the Dino game and also added a custom GAME OVER prompt!](https://repl.it/@KhushrajRathod/OrpheusRunner#index.html)
+2. Khushraj converted it into the Dino game and also added a custom GAME OVER prompt!
 
-3. [Keyboard support in the game!](https://repl.it/@FaisalSayed1/Orpheus-Run-Example-1)
+3. Keyboard support in the game!
 
 Now that you have finished building it, you should share your beautiful creation with other people! (I can't wait to see you ship this!)
 

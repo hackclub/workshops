@@ -106,7 +106,7 @@ import Discord from 'discord.js'
 
 // Read config from .env and login to the Discord API
 dotenv.config()
-const client = new Discord.Client()
+const client = new Discord.Client({ intents: [Discord.GatewayIntentBits.Guilds, Discord.GatewayIntentBits.GuildMessages, Discord.GatewayIntentBits.MessageContent] })
 client.login(process.env.TOKEN)
 
 // Listen for a 'ready' event and execute a callback when it's fired
@@ -301,7 +301,7 @@ import Discord from 'discord.js'
 import { isValid, genPyramid } from './util'
 
 dotenv.config()
-const client = new Discord.Client()
+const client = new Discord.Client({ intents: [Discord.GatewayIntentBits.Guilds, Discord.GatewayIntentBits.GuildMessages, Discord.GatewayIntentBits.MessageContent] })
 client.login(process.env.TOKEN)
 
 // Set bot activity

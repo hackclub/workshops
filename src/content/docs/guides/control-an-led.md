@@ -8,7 +8,7 @@ source: "https://workshops.hackclub.com/control_an_led/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
 difficulty: beginner
-time: "5 minutes"
+time: "30 minutes"
 imported: true
 ---
 
@@ -33,7 +33,7 @@ All equipment is available for purchase from most electronic retailers. A great 
 
 Turn on your Raspberry Pi and connect it to your network.
 
-Then download the Cayenne app from the [Google Play Store](https://play.google.com/store/apps/details?id=com.mydevices.cayenne&hl=en) or [Apple Store](https://itunes.apple.com/us/app/cayenne-iot-project-builder/id1057997711), or you can use the online version on their [website](http://cayenne.mydevices.com).
+Then download the Cayenne app from the Google Play Store or Apple Store, or you can use the online version on their [website](http://cayenne.mydevices.com).
 
 1. Create your free account.
 
@@ -53,7 +53,7 @@ Then download the Cayenne app from the [Google Play Store](https://play.google.c
 
 ![Looking for Devices](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/8looking_for_devices.png)
 
-5. Cayenne will automatically detect your Raspberry Pi. If it did not automatically connect you, you can also manually type in the IP address of your Pi. See [this workshop](https://hackclub.com/workshops/remote_viewing_raspi#find-the-ip-address-of-your-pi) for how to find your IP address.
+5. Cayenne will automatically detect your Raspberry Pi. If it did not automatically connect you, you can also manually type in the IP address of your Pi. See [this workshop](../remote-viewing-raspi/) for how to find your IP address.
 
 ![Your Raspberry Pi](https://cdn.hackclub.com/rescue?url=https://cloud-6hpcu9pdc-hack-club-bot.vercel.app/3your_raspi.png)
 

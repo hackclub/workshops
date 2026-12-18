@@ -24,13 +24,13 @@ Note to club leaders: This workshop is noisy, so **remind people to bring headph
 
 ## My Version
 
-[Live Version](https://synth.hcbjcentro.repl.co/) | [Source Code](https://repl.it/@hcbjcentro/synth)
+Live Version | Source Code
 
 ![Dragging across the Synth](https://cdn.hackclub.com/rescue?url=https://cloud-msd3socsg-hack-club-bot.vercel.app/0color_synth.gif)
 
 ## Getting Started
 
-Open up a new HTML project here: https://repl.it/languages/html
+Open up a new HTML project in an online code editor, such as [vscode.dev](https://vscode.dev).
 
 Delete _everything_. You should be left with a blank `index.html` file and that's it:
 
@@ -491,4 +491,4 @@ For reference, here's my whole `index.html` file at the end of writing this:
 </html>
 ```
 
-If you check out the "original" version I put at the top, you might notice a few differences—like pretty colors and a different sound. Check out my [source code](https://repl.it/@hcbjcentro/synth) to see how I did those, and try adding some new features of your own!
+If you check out the "original" version I put at the top, you might notice a few differences—like pretty colors and a different sound. Check out my source code to see how I did those, and try adding some new features of your own!

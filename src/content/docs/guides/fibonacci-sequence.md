@@ -34,7 +34,7 @@ You may also notice that the "Fibonacci graph" picture at the beginning of this 
 
 Sound interesting? Let's build it with Python!
 
-[Final demo and code](https://repl.it/@iamsid47/FibonacciV2)
+Final demo and code
 
 ## Getting started
 
@@ -127,7 +127,6 @@ If you run the above code by clicking the green "Run" button at the top, you'll 
 
 Yay! You've completed the first section of this project!
 
-![Golden Triangles](https://cdn.hackclub.com/rescue?url=https://cloud-97au21fhb.vercel.app/2fibonacci-test.png)
 
 Now, let's write some functions for creating the Golden Spiral.
 
@@ -220,7 +219,6 @@ And here is the golden curve it generates!
 
 ![Golden Curve with rectangles](https://cdn.hackclub.com/rescue?url=https://cloud-97au21fhb.vercel.app/0fibonacci-test2.png]
 
-![Without Rectangles](https://cdn.hackclub.com/rescue?url=https://cloud-97au21fhb.vercel.app/1golden_curve_alone.png)
 
 ## Invoking the functions
 
@@ -254,8 +252,8 @@ The fun doesn't stop here. Here are some ways you can take this project even fur
 
 ### Demos
 
-- In this [version](https://repl.it/@iamsid47/fibo-demo-1), you can first specify the number of elements (**nth value**) and the output will generate the Golden Spiral until that value only.
-- If you just wanted to generate the sequence instead of generating the Golden Spiral, you can refer to [this](https://repl.it/@iamsid47/fibo-demo2) version.
-- Ever wanted to count the number of Prime numbers in the Fibonacci Sequence? Here's a [demo](https://repl.it/@iamsid47/fibo-demo3) which can fetch that for you!
+- In this version, you can first specify the number of elements (**nth value**) and the output will generate the Golden Spiral until that value only.
+- If you just wanted to generate the sequence instead of generating the Golden Spiral, you can refer to this version.
+- Ever wanted to count the number of Prime numbers in the Fibonacci Sequence? Here's a demo which can fetch that for you!
 
 Happy Hacking ♥

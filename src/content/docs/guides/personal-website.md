@@ -15,7 +15,7 @@ imported: true
 
 _Build your site & [get a free bubble tea!](https://boba.hackclub.com)_
 
-Prophet Orpheus, [our mascot](https://hackclub.com/workshops/orpheus), is here to guide you through making your own personal website.
+Prophet Orpheus, our mascot, is here to guide you through making your own personal website.
 
 It will look something like this:
 
@@ -335,7 +335,7 @@ A good way to get ideas for what to add to your website is to look at other peop
 
 **Websites Made by Other Hack Club Hackers:**
 
-- [Zeyu (Peter) Yao](https://cytronicoder.com)
+- Zeyu (Peter) Yao
 - [Kognise](https://kognise.dev/)
 - [Celeste](https://celeste.exposed/)
 - [Sarthak Mohanty](https://sarthakmohanty.me/)

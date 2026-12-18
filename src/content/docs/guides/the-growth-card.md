@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/growth"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Make something that grows, mutates or changes with time! A plant that gets taller every day, a city that builds itself, a website that slowly falls apart…
 
 ## What counts
@@ -134,7 +139,7 @@ Open it with `#fast` and watch it go!
 
 ## Things to grow
 
-- **L-systems.** Tiny rules that rewrite a string over and over, which turns out to draw amazing plants. [The Algorithmic Beauty of Plants](http://algorithmicbotany.org/papers/#abop) is the book on them, and it’s free to read.
+- **L-systems.** Tiny rules that rewrite a string over and over, which turns out to draw amazing plants. The Algorithmic Beauty of Plants is the book on them, and it’s free to read.
 - **Cellular automata.** [Conway’s Game of Life](https://playgameoflife.com) is the famous one, but try inventing your own rules!
 - **Reaction-diffusion.** Two pretend chemicals that end up making coral, zebra stripes and fingerprints. [Karl Sims’ tutorial](https://www.karlsims.com/rd.html) is a lovely place to start.
 - **Evolution.** Creatures with genes, and the ones that find food get to have babies. Leave it running overnight and see who’s in charge by the morning.

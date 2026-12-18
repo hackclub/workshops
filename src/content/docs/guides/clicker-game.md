@@ -20,15 +20,15 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop, we'll be building a clicker game! By the end of this workshop, you'll have your own game like this one and learn more about React along the way.
 
-[Live demo](https://finished-clicker-game.jasonantwiappah.repl.co/)
+Live demo
 <br>
-[Final code](https://repl.it/@JasonAntwiAppah/finished-clicker-game#src/App.js) 
+Final code 
 
 ![A screenshot of a page with a red background and a number in the center](https://cdn.hackclub.com/rescue?url=https://cloud-hr9ez7m8r.vercel.app/0clicker.gif)
 
 ## Getting started
 
-We'll be using [Repl.it](http://repl.it) to write our code. Get started by opening the [starter repl here](https://repl.it/@JasonAntwiAppah/clicker-game-starter), and pressing the 'Fork' button at the top of the screen. Then go ahead and hit 'Run', and you should see something like this. Don't worry if you see any warnings in the console - we'll fix that later.
+We'll be using [Repl.it](http://repl.it) to write our code. Get started by opening the starter repl here, and pressing the 'Fork' button at the top of the screen. Then go ahead and hit 'Run', and you should see something like this. Don't worry if you see any warnings in the console - we'll fix that later.
 
 ![A screenshot of the clicker game project opened in the repl.it editor](https://cdn.hackclub.com/rescue?url=https://cloud-jo30cv8wy.vercel.app/0untitled.png)
 
@@ -179,6 +179,6 @@ If you run your repl now, you should see it working as intended!
 Yay! Everything works! Here are some ideas you could use to change up your game:
 
 - Change the background color every time you click, or when you reach a certain score (hint: look at the example component to get started!)
-- Add sounds every time you click (check out the [`use-sound` hook here](https://github.com/joshwcomeau/use-sound), and take a look at [this example](https://repl.it/@JasonAntwiAppah/finished-clicker-game-with-sound))
+- Add sounds every time you click (check out the [`use-sound` hook here](https://github.com/joshwcomeau/use-sound), and take a look at this example)
 - Create a [click per second (CPS) calculator](https://cpstest.org/)
 - Edit `App.css` to completely change the styling and give your game a theme, like [this cookie clicker game?](https://orteil.dashnet.org/cookieclicker/)

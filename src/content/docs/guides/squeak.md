@@ -7,7 +7,7 @@ authors:
 source: "https://github.com/hackclub/forge/blob/main/guides/squeak/guide.md"
 license: "none"
 ysws: forge
-topics: [CAD, Web]
+topics: [Hardware, CAD]
 difficulty: beginner
 time: "30 minutes"
 imported: true

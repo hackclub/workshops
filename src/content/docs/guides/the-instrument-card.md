@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/instrument"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Make an instrument! Anything that makes music when you play it: a synth, a guitar, a harp, a drum machine… Hardware and software both count.
 
 ## What counts

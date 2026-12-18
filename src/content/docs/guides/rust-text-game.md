@@ -10,7 +10,7 @@ license: "CC BY-SA 4.0"
 topics: [Games]
 languages: ["Rust", "Bash"]
 difficulty: beginner
-time: "30 minutes"
+time: "1-2 hours"
 imported: true
 ---
 
@@ -32,17 +32,17 @@ Welp, in that case, this workshop is just for you! It doesn't matter if you're a
 
 You can view a demonstration of an example we prepared on [asciinema.org](https://asciinema.org/a/8ZB2tvI4NlNkCpKdkY7Wrn8KC).
 
-The full code can be viewed [on GitHub](https://github.com/hackropolis/stickerquest) and [repl.it](https://repl.it/@hackropolis/stickerquest).
+The full code can be viewed [on GitHub](https://github.com/hackropolis/stickerquest).
 
 ## Part 1: Setup 🔰
 
-In order to get ourselves running quicker, we'll be using [repl.it](https://repl.it).
+We'll need a Rust project to get ourselves running quicker.
 
 ### Setting up your project
 
-Using repl.it is advantageous in the sense that you don't need anything apart from a web browser to use it. You can create an account [here](https://repl.it/signup) and create a new Rust project by going to https://repl.it/languages/rust:
+You can use any editor with a terminal, or an online Rust environment. Create a new empty project folder to start.
 
-After doing so, run `cargo init --name rust-text-app` in the Shell tab
+After doing so, run `cargo init --name rust-text-app` in the project's terminal
 
 ## Part 2: File structure and the Cargo package manager 🏗
 
@@ -145,7 +145,7 @@ cargo build
 
 If you're lucky enough, you should now see a gleeful piece of text reading `Hello, world!` on your screen!
 
-**Reminder:** If you're using repl.it, you can also just click on the "Run" button!
+**Reminder:** You can also run the program with `cargo run` from the terminal.
 
 ## Part 4: Writing the game ✍
 
@@ -423,7 +423,7 @@ Here are a few pointers:
 - [The Rust Programming Language - Patterns and Matching](https://doc.rust-lang.org/book/ch18-00-patterns.html)
 - [Are we game yet?](https://arewegameyet.rs)
 
-You can also check out [this remix](https://repl.it/@cfanoulis/stickerquest-params#main.rs) of this workshop's source code in case you get stuck, which implements some of the ideas:
+You can also check out this remix of this workshop's source code in case you get stuck, which implements some of the ideas:
 
 ### Part 6: Further Reading 📖
 

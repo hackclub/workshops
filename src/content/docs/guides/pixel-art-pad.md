@@ -22,14 +22,12 @@ Java has earned a bit of a negative reputation among young people. After all, ma
 
 Here's what it'll look like:
 
-[![homepage](https://cdn.hackclub.com/rescue?url=https://cloud-2qbyb4hwx.vercel.app/0pixelpad.png)](https://pixel-creator-2.19eucs071kumara.repl.co/)
+![homepage](https://cdn.hackclub.com/rescue?url=https://cloud-2qbyb4hwx.vercel.app/0pixelpad.png)
 
-[Live Demo][final_live_demo]
+Live Demo
 <br />
-[Final Code][final_code]
+Final Code
 
-[final_live_demo]: https://pixel-creator-2.19eucs071kumara.repl.co/
-[final_code]: https://repl.it/@19EUCS071KUMARA/Pixel-Art-Pad
 [repl_it]: https://repl.it
 
 This workshop will take about 45 minutes to complete.

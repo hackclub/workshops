@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/retro"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Make a game for an old console! Not a game that *looks* old, but one that actually runs on a Game Boy, an NES, a Sega Genesis…
 
 ## What counts

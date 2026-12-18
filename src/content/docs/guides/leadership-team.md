@@ -8,7 +8,7 @@ source: "https://workshops.hackclub.com/leadership_team/"
 license: "CC BY-SA 4.0"
 topics: [Clubs]
 difficulty: beginner
-time: "45 minutes"
+time: "15 minutes"
 imported: true
 ---
 

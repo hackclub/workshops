@@ -35,7 +35,7 @@ Okay, open them. While your eyes were closed, I transported you to a parallel un
 
 <img src="https://media4.giphy.com/media/l2Je4BuL5OnZaMrKM/200.gif" width="400" alt="Homer Simpson Betting Gif">
 
-[Final Code](https://repl.it/@CosmicSnowman/Craps-Simulator#main.cs)
+Final Code
 
 ## Getting started
 
@@ -148,7 +148,6 @@ while (true)
 
 ### Checking the input
 
-<img src="https://thumbs.gfycat.com/PreciousJitteryDotterel-max-1mb.gif" width="400" alt="Panda Gif">
 
 Take the user input and find out what it means!
 
@@ -595,8 +594,8 @@ class MainClass
 
 The fun doesn't stop here. Here are a few ways you can expand on this project:
 
-- [User Sets Balance](https://repl.it/@CosmicSnowman/Craps-Simulator-Expanded-1#main.cs)
-- [Calculate Win Rate](https://repl.it/@CosmicSnowman/Craps-Simulator-Expanded-2#main.cs)
-- [Simulate a Specific Number of Games](https://repl.it/@CosmicSnowman/Craps-Simulator-Expanded-3#main.cs)
+- User Sets Balance
+- Calculate Win Rate
+- Simulate a Specific Number of Games
 
 Happy hacking!
