@@ -23,28 +23,10 @@ Know some Python, new to ML? Start here.
 
 You need basic Python. Go top to bottom, or skip what you know.
 
-1. 1Read the data [Kaggle: PandasLoad train.csv, pick columns, find what's missing](https://www.kaggle.com/learn/pandas) [10 minutes to pandasThe official tour, for looking things up](https://pandas.pydata.org/docs/user_guide/10min.html)
-2. 2Your first model [Kaggle: Intro to Machine LearningPredict a number from a table and check your score: Week 1 in small](https://www.kaggle.com/learn/intro-to-machine-learning)
-3. 3Get better [Kaggle: Intermediate Machine LearningEmpty cells, text columns and XGBoost, all in train.csv](https://www.kaggle.com/learn/intermediate-machine-learning) [Kaggle: Feature EngineeringMake new columns, like lines of code per active day](https://www.kaggle.com/learn/feature-engineering) [Training on the log of the targetTrain on log(hours): it's how RMSLE scores](https://scikit-learn.org/stable/auto_examples/compose/plot_transformed_target.html) [House Prices on KagglePractice on a twin task: a table, a number, a log-scale score](https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques)
-4. 4Ship it [Git in VS CodeCommit your repo and publish it to GitHub](https://code.visualstudio.com/docs/sourcecontrol/overview)
-
-[![](https://assets.hackclub.com/icon-rounded.svg) haggle](https://haggle.hackclub.com/)
-
-[Ship](https://haggle.hackclub.com/competitions/caught-slacking/submit/)
-
-- [Home](https://haggle.hackclub.com/)
-- [Competitions](https://haggle.hackclub.com/competitions/)
-- [Leaderboard](https://haggle.hackclub.com/leaderboard/)
-- [Prizes](https://haggle.hackclub.com/prizes/)
-- [Shop](https://haggle.hackclub.com/shop/)
-- [Guides](https://haggle.hackclub.com/guides/)
-- Community
-- [Hack Club Slack](https://hackclub.slack.com/channels/haggle)
-- [Code of conduct](https://hackclub.com/conduct/)
-
-[![](https://assets.hackclub.com/flag-standalone.svg) A program by **Hack Club**](https://hackclub.com)
-
-[Guides](https://haggle.hackclub.com/guides/)
+1. **Read the data.** Load `train.csv` with [pandas](https://www.kaggle.com/learn/pandas), pick columns and find what's missing. Look things up in the [10 minutes to pandas tour](https://pandas.pydata.org/docs/user_guide/10min.html).
+2. **Your first model.** Predict a number from a table and check your score, with [Kaggle: Intro to Machine Learning](https://www.kaggle.com/learn/intro-to-machine-learning).
+3. **Get better.** Deal with empty cells and text columns, and try XGBoost, with [Kaggle: Intermediate Machine Learning](https://www.kaggle.com/learn/intermediate-machine-learning). Make new columns with [Kaggle: Feature Engineering](https://www.kaggle.com/learn/feature-engineering).
+4. **Ship it.** Commit your repo and publish it to GitHub with [Git in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview).
 
 # Your first ship
 
@@ -83,24 +65,6 @@ One row for every project in `test.csv`, each run done within 10 minutes, on CPU
 
 Ship as often as you like, up to 5 a day. From your second ship on, the form starts from your last one: say what you built or tried since, and what took the time. Once the week closes and every ship is in, a person reviews your projects, and you get coins for the hours they approve.
 
-[![](https://assets.hackclub.com/icon-rounded.svg) haggle](https://haggle.hackclub.com/)
-
-[Ship](https://haggle.hackclub.com/competitions/caught-slacking/submit/)
-
-- [Home](https://haggle.hackclub.com/)
-- [Competitions](https://haggle.hackclub.com/competitions/)
-- [Leaderboard](https://haggle.hackclub.com/leaderboard/)
-- [Prizes](https://haggle.hackclub.com/prizes/)
-- [Shop](https://haggle.hackclub.com/shop/)
-- [Guides](https://haggle.hackclub.com/guides/)
-- Community
-- [Hack Club Slack](https://hackclub.slack.com/channels/haggle)
-- [Code of conduct](https://hackclub.com/conduct/)
-
-[![](https://assets.hackclub.com/flag-standalone.svg) A program by **Hack Club**](https://hackclub.com)
-
-[Guides](https://haggle.hackclub.com/guides/)
-
 # Set up VS Code and Hackatime
 
 **Hackatime is required.** If Hackatime didn't track your hours, we can't count them and your ship can be rejected, so set it up before you write any code. **Record with Lapse too**, as a backup in case Hackatime misses notebook time. **Hours in Google Colab, Kaggle or any other browser notebook don't count**, so work in VS Code. Each step links to the official guide.
@@ -113,22 +77,6 @@ Ship as often as you like, up to 5 a day. From your second ship on, the form sta
 6. **Start your project.** Download `train.csv` from the [Data tab](https://haggle.hackclub.com/competitions/hour-detective/data/), put it in a new folder, open the folder in VS Code and create a notebook (a file ending in `.ipynb`). Install what you use, like `pip install pandas scikit-learn`.
 7. **Save and commit as you go.** Save often (**Ctrl + S**, or Cmd + S on a Mac): Hackatime notices notebook work when you save. **Commit every 30 minutes** ([Git in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)): more than 60 minutes of coding without a commit gets your ship disqualified.
 8. **Check it's tracked.** After a few minutes of coding, open [hackatime.hackclub.com](https://hackatime.hackclub.com): it shows how much you've logged today. If it shows nothing, fix it before you keep going.
-
-[![](https://assets.hackclub.com/icon-rounded.svg) haggle](https://haggle.hackclub.com/)
-
-[Ship](https://haggle.hackclub.com/competitions/caught-slacking/submit/)
-
-- [Home](https://haggle.hackclub.com/)
-- [Competitions](https://haggle.hackclub.com/competitions/)
-- [Leaderboard](https://haggle.hackclub.com/leaderboard/)
-- [Prizes](https://haggle.hackclub.com/prizes/)
-- [Shop](https://haggle.hackclub.com/shop/)
-- [Guides](https://haggle.hackclub.com/guides/)
-- Community
-- [Hack Club Slack](https://hackclub.slack.com/channels/haggle)
-- [Code of conduct](https://hackclub.com/conduct/)
-
-[![](https://assets.hackclub.com/flag-standalone.svg) A program by **Hack Club**](https://hackclub.com)
 
 ---
 

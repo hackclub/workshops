@@ -14,7 +14,7 @@ source: "https://github.com/purestellenium/phantom"
 ---
 
 ## Things to install :)
-- Download [VSCode](code.visualstudio.com/download)
+- Download [VSCode](https://code.visualstudio.com/download)
 - Install [Hackatime](https://hackatime.hackclub.com)
 
 [![wakatime](https://user-cdn.hackclub-assets.com/019d39a1-fb8a-7280-945d-a2e394a1801a/image%20(4).png)](link_url)
@@ -98,3 +98,33 @@ Once you have Pyinstaller installed, run this command in the location of your co
 ---
 
 *Adapted from the guides in [Phantom's repo](https://github.com/purestellenium/phantom) (MIT licence), which build on Hack Club's Horizons guides. The original authors are credited where they wrote the guide.*
+
+---
+
+## Licence
+
+This guide is adapted from the guides in [Phantom's repo](https://github.com/purestellenium/phantom). Those are MIT licensed, and the copyright and permission notice is kept here as the licence requires:
+
+```text
+MIT License
+
+Copyright (c) 2026 Hack Club
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
