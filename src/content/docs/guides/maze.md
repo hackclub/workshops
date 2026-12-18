@@ -34,7 +34,7 @@ Navigate your mouse through the maze without touching the walls:
 
 In this tutorial, instead of walking you through how to build everything from scratch, we give you the code for how to make the maze game shown above and your mission will be to make your own version of it.
 
-This workshop also, assumes that you have done the [Dodge](../dodge/) workshop. Make sure you do that workshop first.
+This workshop also, assumes that you have done the [Dodge](/guides/dodge/) workshop. Make sure you do that workshop first.
 
 ## 3. Setup
 
@@ -77,9 +77,9 @@ function draw() {
 
 For a refresher for how to do the following, see the corresponding sections from the Dodge workshop
 
-- [Creating a blank canvas](https://github.com/hackclub/hackclub/blob/master/workshops/dodge/blank_canvas.md)
-- [Adding a sprite](https://github.com/hackclub/hackclub/blob/master/workshops/dodge/add_player_sprite.md)
-- [Adding an image to your sprite](https://github.com/hackclub/hackclub/blob/master/workshops/dodge/player_image.md)
+- Creating a blank canvas
+- Adding a sprite
+- Adding an image to your sprite
 
 ### Game Over Condition
 

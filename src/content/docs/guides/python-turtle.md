@@ -21,7 +21,6 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Welcome! Using Python, with the help of the turtle library, we can create stunning visuals. First, I'm going to present to you the basics of the Python turtle library. Then I’ll share with you how to draw shapes like triangles, stars, and hexagons. Finally, you’ll create your own graphics.
 
-![Benzen ring with Turtle](https://cdn.hackclub.com/rescue?url=https://cloud-36kk4uh0h.vercel.app/turtle_benzene_ring.gif)
 
 ## Hello, Turtle!
 
@@ -74,7 +73,6 @@ forward(100)
 
 Click on Run Button. The output of this program will look like this:
 
-![Square](https://cdn.hackclub.com/rescue?url=https://cloud-36kk4uh0h.vercel.app/square.gif)
 
 The instructions in your program tell the "turtle" how to move. The turtle draws a line behind it as it moves. This program draws a square. The steps given to the program are:
 
@@ -237,7 +235,6 @@ pencil.forward(100)
 turtle.done()
 ```
 
-![Triangle](https://cdn.hackclub.com/rescue?url=https://cloud-36kk4uh0h.vercel.app/triangle.gif)
 
 **Star**<br />
 
@@ -253,7 +250,6 @@ for i in range(50):
 turtle.done()
 ```
 
-![Star](https://cdn.hackclub.com/rescue?url=https://cloud-36kk4uh0h.vercel.app/star.gif)
 
 **Hexagon**<br />
 
@@ -272,7 +268,6 @@ for i in range(num_sides):
 turtle.done()
 ```
 
-![Hexagon](https://cdn.hackclub.com/rescue?url=https://cloud-36kk4uh0h.vercel.app/hexagon.gif)
 
 ## Rainbow Benzene
 
@@ -290,7 +285,6 @@ for x in range(360):
     t.left(59)
 ```
 
-![Turtle Benzen ring](https://cdn.hackclub.com/rescue?url=https://cloud-36kk4uh0h.vercel.app/turtle_benzene_ring.gif)
 
 ## Drawing
 
@@ -389,8 +383,7 @@ There are endless ways to make this turtle completely your own! Go back through 
 
 Here are some examples to give you some ideas:
 
-- [Square spiral Demo and Code](https://repl.it/@YashKalbande/squarespiral#main.py)
-- [Geometrical Wheel Shape Demo and Code](https://repl.it/@YashKalbande/geometrical#main.py)
-- [Colorful Spiral Demo and Code](https://repl.it/@YashKalbande/spiral#main.py)
+- Square spiral Demo and Code
+- Geometrical Wheel Shape Demo and Code
+- Colorful Spiral Demo and Code
 
-![Turtle Spiral](https://cdn.hackclub.com/rescue?url=https://cloud-36kk4uh0h.vercel.app/spiral.gif)

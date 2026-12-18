@@ -6,15 +6,14 @@ authors:
   - { name: "sethtrei", github: "sethtrei" }
 source: "https://workshops.hackclub.com/github_pages/"
 license: "CC BY-SA 4.0"
-topics: [Web]
+topics: [Tools]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+last_checked: 2026-12-18
 ---
 
-:::caution[Some tools have changed]
-Cloud9 has closed, so use [GitHub Codespaces](https://github.com/features/codespaces) or [vscode.dev](https://vscode.dev) where it mentions Cloud9.
-:::
+Updated for current tools (checked 2026-12-18).
 
 _This workshop has been retired and is no longer maintained or recommended._
 
@@ -22,9 +21,9 @@ _This workshop has been retired and is no longer maintained or recommended._
 
 Welcome! In this workshop you will set up a GitHub Pages Website!
 
-To start you need to have completed the
-<a href="https://github.com/hackclub/hackclub/tree/master/workshops/cloud9" target="_blank">
-Cloud 9 Workshop</a>.
+To start you need a GitHub account and either a
+[GitHub Codespace](https://github.com/features/codespaces) or Git installed on
+your computer with an editor such as [VS Code](https://code.visualstudio.com).
 
 # What is GitHub Pages?
 
@@ -46,24 +45,17 @@ So if your username is `supersam`, your repository would be `supersam.github.io`
 
 > ![](https://cdn.hackclub.com/rescue?url=https://cloud-5a2wjgsux-hack-club-bot.vercel.app/2createrepo.gif)
 
-# Clone into Cloud9
+# Clone into Codespaces or Your Editor
 
-Go into your Cloud9 workspace and choose an area to clone your repository. You
-want to find the terminal that starts with "bash". If it isn't there open a new
-terminal. (Instructions directly below)
+Open your Codespace, or a terminal on your computer, and choose a folder to clone
+your repository into. Now that we have a place to put our code, we want to set up
+a way to edit our code.
 
-Now that we have a place to put our code, we want to set up a way to edit our
-code.
+1. Get the link for cloning. Click the green **Code** button on your repository
+   and copy the HTTPS link.
 
-1. Get the link for cloning. It is on the right side of your repository. If you
-   click the little icon, the link is now on your clipboard.
-
-   > ![](https://goo.gl/BCQIQP)
-
-2. Go into your Cloud9 workspace and open a new terminal (Alt+T, or Window > New
-   Terminal).
-
-   > ![](https://cdn.hackclub.com/rescue?url=https://cloud-5a2wjgsux-hack-club-bot.vercel.app/3openterm.gif)
+2. Open a terminal (in Codespaces or VS Code, press Ctrl and the backtick key,
+   the one above Tab, or go to Terminal > New Terminal).
 
 3. In the terminal type: `git clone [then the link you just copied]`
 
@@ -78,18 +70,18 @@ You should start creating the necessary files for a website. (`index.html`,
 
 # Part 2
 
-In this part of the workshop, you will learn how to sync your Cloud9 data into
+In this part of the workshop, you will learn how to sync your editor's files into
 your GitHub Repository.
 
 # Committing and Publishing to GitHub
 
-In this part of the workshop, you will learn how to put the code from Cloud9
+In this part of the workshop, you will learn how to put the code from your editor
 into your GitHub repository.
 
 ### Committing and Publishing to GitHub
 
-After you make changes to your site on Cloud9 you will need to put the changes on
-GitHub for the changes to show up on your site.
+After you make changes to your site in your editor you will need to put the
+changes on GitHub for the changes to show up on your site.
 
 1.  **Switch into your repo in the terminal**
 
@@ -110,17 +102,27 @@ GitHub for the changes to show up on your site.
         git push
 
     It will ask for your username and password.
-    Note: When you type your password it wont show up in the terminal.
+
+    :::note[Your password won't work here]
+    GitHub no longer accepts your account password for `git push`. When it asks
+    for your password, use a **personal access token** instead. Create one on
+    GitHub under **Settings** → **Developer settings** → **Personal access
+    tokens**, give it access to your repository, and paste it when git asks.
+    (You can also set up an [SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).)
+    In Codespaces you're usually signed in already.
+    :::
+
+    Note: When you type your token it won't show up in the terminal.
 
 # Let's Explain What you Just Did
 
-You just used git to push your repository on Cloud9 to your repository on
+You just used git to push your repository from your editor to your repository on
 GitHub.
 
 **GitHub and git?**
 
 Git is a tool for organizing the files in your repository, as well as moving
-your repository between Cloud9 and GitHub. Because Git is only controlled
+your repository between your editor and GitHub. Because Git is only controlled
 through the terminal, GitHub is a website that provides a user interface for git
 (buttons and pictures instead of just text).
 

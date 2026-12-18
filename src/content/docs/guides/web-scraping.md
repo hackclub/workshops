@@ -21,7 +21,7 @@ Web scraping can be broken down into two simple steps:
 1. Fetching the HTML source code of a website via an HTTP request or a headless browser
 2. Parsing the raw HMTL data to get the information that matters
 
-We'll look at both of these steps during this tutorial and writing our web scraper in [TypeScript](https://cometcode.io/posts/typescript/).
+We'll look at both of these steps during this tutorial and writing our web scraper in TypeScript.
 
 **Why Typescript?**
 We'll be writing this in Typescript because the typed nature of TypeScript makes it easier to catch bugs and write cleaner code.

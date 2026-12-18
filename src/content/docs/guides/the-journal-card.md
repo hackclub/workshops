@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/journal"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Ship your own digital blog, in your own corner of the internet! Somewhere to write about what you’re building, what you’re reading, or the weird bug that ate your whole weekend.
 
 ## What counts

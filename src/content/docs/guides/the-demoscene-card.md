@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/demoscene"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Make a show using **just code**! A short film, a music visualizer, anything you’d sit back and watch. Bonus points if the music is made with code too.
 
 ## What’s the demoscene?

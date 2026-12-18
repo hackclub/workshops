@@ -22,9 +22,8 @@ I like to draw, you like to draw, so let's create a drawing program with shapes 
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-r8adu66vb.vercel.app/0screenshot__1391_.png" width="580" alt="Drawing Example">
 
-<img src="https://thumbs.gfycat.com/FantasticFaintAmurminnow-small.gif" width="380" alt="Nice Gif">
 
-[Final demo and code](https://repl.it/@CosmicSnowman/Drawing-Turtle#main.py)
+Final demo and code
 
 ## Setting up
 
@@ -462,6 +461,6 @@ turtle.mainloop()
 
 The fun doesn't stop here! Here are some things you can do to take this project further:
 
-- [Get a Random Color Every Time](https://repl.it/@CosmicSnowman/Drawing-Turtle-Expanded-1#main.py)
-- [Create Even More Shapes](https://repl.it/@CosmicSnowman/Drawing-Turtle-Expanded-2#main.py)
-- [Add More Sizes for the Shapes](https://repl.it/@CosmicSnowman/Drawing-Turtle-Expanded-3#main.py)
+- Get a Random Color Every Time
+- Create Even More Shapes
+- Add More Sizes for the Shapes

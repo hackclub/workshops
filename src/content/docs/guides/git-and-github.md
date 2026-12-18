@@ -9,18 +9,17 @@ authors:
   - { name: "vaibhavyadaram", github: "vaibhavyadaram" }
 source: "https://workshops.hackclub.com/git_and_github/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: [Tools]
 languages: ["HTML"]
 difficulty: beginner
 time: "1 hour"
 imported: true
+last_checked: 2026-12-18
 ---
 
-:::caution[Some tools have changed]
-Cloud9 has closed, so use [GitHub Codespaces](https://github.com/features/codespaces) or [vscode.dev](https://vscode.dev) where it mentions Cloud9.
-:::
+Updated for current tools (checked 2026-12-18).
 
-_This workshop has been retired and is no longer maintained or recommended.\*\*_
+_This workshop has been retired and is no longer maintained or recommended._
 
 ---
 
@@ -43,50 +42,35 @@ _Note: If you already have a pre-existing workspace you can skip to the
 Git requires at least **one** file in your workspace to be used. The steps below
 will take you through setting the workspace up.
 
-1. Login to your Cloud9 homepage - https://c9.io/
+1. Open a workspace.
 
-- Register if you haven't already.
-  - We recommend signing up with your GitHub account - https://github.com/.
-- It should look like this:
-
-  ![Cloud9 dashboard](https://cdn.hackclub.com/rescue?url=https://cloud-i0dmikcsu-hack-club-bot.vercel.app/2cloud9_dashboard.png)
-
-2. Create a workspace!
-
-- Press the **create a new workspace** button.
-
-  ![create new workspace](https://cdn.hackclub.com/rescue?url=https://cloud-i0dmikcsu-hack-club-bot.vercel.app/3create_new_workspace.gif)
-
-- Give the workspace a good name that conveys what the workspace is used for
-  quickly, and concisely.
+- The easiest option is **GitHub Codespaces**. Create a new repository on
+  [GitHub](https://github.com/new), then click **Code** → **Codespaces** →
+  **Create codespace on main**.
+- Or use your own editor: install [VS Code](https://code.visualstudio.com) and
+  [Git](https://git-scm.com/downloads), then make a new folder for your project.
+- Give the repository a good name that conveys what it's used for quickly, and
+  concisely.
   - There are no spaces allowed in the name, use a dash (`-`) for spaces if
     you need them.
-- Add a short description, you'll thank yourself later!
-- Select public for the privacy settings, it'll make it easier for people to
+- Select public for the visibility settings, it'll make it easier for people to
   help you with your project.
-- If you already have a GitHub project with files and you want to have it
-  ready when you create the workspace you can add its link in the box
-  provided.
-- For the template you may choose either **Custom** or **HTML5**.
 
-  ![name new workshop](https://cdn.hackclub.com/rescue?url=https://cloud-9bugzpkc4-hack-club-bot.vercel.app/4name_new_workshop.gif)
+2. Get rid of the unnecessary junk.
 
-3. Get rid of the unnecessary junk.
-
-- On the left sidebar: Right click on `README.md` and `hello-world.html`.
-  - Select **"Delete"** and **Yes** to any warnings.
+- In the Explorer sidebar, right click on `README.md` or `hello-world.html` if
+  they're there.
+  - Select **"Delete"** and confirm any warnings.
     - You won't need these for your project.
-- Close the opened `README.md` as well.
+- Close any opened `README.md` as well.
 
-  ![close readme](https://cdn.hackclub.com/rescue?url=https://cloud-i0dmikcsu-hack-club-bot.vercel.app/1close_readme.gif)
+3. Create an `index.html` file.
 
-4. Create an `index.html` file.
-
-- On the left sidebar: Right click and press **"New File"**.
+- In the Explorer sidebar: Right click and press **"New File"**.
 - Name the file `index.html`.
 - Double-click and open it.
 
-5. Write your name in the `index.html` file.
+4. Write your name in the `index.html` file.
 
 - If you don't know how, you may use this pre-provided code:
 
@@ -100,15 +84,13 @@ will take you through setting the workspace up.
 </html>
 ```
 
-6. Save the `index.html` file.
+5. Save the `index.html` file.
 
 - Make sure the active file is the `index.html` file by either clicking on it
   on the sidebar or clicking anywhere in the code.
 - You may press <kbd>Ctrl+S</kbd> (Windows), <kbd>Cmd+S</kbd> (Mac) or go to File --> Save.
 
-  ![save in Cloud9](https://cdn.hackclub.com/rescue?url=https://cloud-9bugzpkc4-hack-club-bot.vercel.app/6save_in_cloud9.gif)
-
-7. Celebrate!
+6. Celebrate!
 
    Your workspace is now ready to be used with Git!
 
@@ -230,24 +212,20 @@ on their servers (https://pages.github.com/).
 - This is the conventional name of the main HTML file and GitHub Pages
   **won't host your files without one**
 
-2. You **provided** a **Git link** when you **made the workspace**:
-
-![clone from git into Cloud9](https://cdn.hackclub.com/rescue?url=https://cloud-i0dmikcsu-hack-club-bot.vercel.app/0clone_from_git_in_cloud9.png)
+2. Your workspace is connected to a **GitHub repository** (for example, a
+   Codespace you created from your repo).
 
 Nah, not familiar? Follow the steps in
-**[Git and GitHub Pages w/ provided link](#git-and-github-pages-w-provided-link)
+**[Git and GitHub Pages w/o provided link](#git-and-github-pages-wo-provided-link)
 in heading below**
 
 ### Using Git and GitHub
 
 1. Open your terminal
 
-- Depending on the workspace configuration you set, it might already be
-  opened.
-- Hit the "+" button in the bottom panel area OR on the top-bar click
-  "Window" and "New Terminal".
-
-  ![open new terminal](https://cdn.hackclub.com/rescue?url=https://cloud-9bugzpkc4-hack-club-bot.vercel.app/5new_terminal.gif)
+- Depending on your editor setup, it might already be opened.
+- In Codespaces or VS Code, press Ctrl and the backtick key (the one above Tab;
+  Cmd on Mac), or go to **Terminal** → **New Terminal**.
 
 2. Type the command: `git add [file]` OR `git add .`.
 
@@ -293,10 +271,17 @@ in heading below**
 
 ![GitHub username](https://cdn.hackclub.com/rescue?url=https://cloud-9bugzpkc4-hack-club-bot.vercel.app/2github_username.png)
 
-- The characters for the password not show up in the terminal for security
-  reasons — just keep typing!
+:::note[Your password won't work here]
+GitHub no longer accepts your account password for `git push`. Use a **personal
+access token** instead: on GitHub, go to **Settings** → **Developer settings** →
+**Personal access tokens**, create a token with access to your repository, and
+copy it. When git asks for your password, paste the token. (You can also set up
+an [SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
+instead.) In Codespaces you're usually signed in already.
+:::
 
-![git push password](https://cdn.hackclub.com/rescue?url=https://cloud-d76jv25xw-hack-club-bot.vercel.app/4git_push_password.gif)
+- The characters for the token won't show up in the terminal for security
+  reasons — just keep typing!
 
 5. Type: `git branch [branch-name]`.
 
@@ -319,8 +304,8 @@ in heading below**
 
 7. Go online to `https://[username].github.io/[reponame]`.
 
-- Your website is now online! Enter the URL using your credentials and it
-  should show up (wait 30 seconds or more if it doesn't).
+- Your website is now online! Open the URL and it should show up (wait 30
+  seconds or more if it doesn't).
   - E.g. `https://notbrian.github.io/example2`.
 - Note: The repo name is different from the branch name.
   - **The URL has is case sensitive - ensure the repo name is exactly the
@@ -331,18 +316,13 @@ in heading below**
 
 Congrats, now you're a Git (6) God!
 
-![Git (6) God](https://cdn.hackclub.com/rescue?url=https://cloud-9i6mz70ob-hack-club-bot.vercel.app/0LWvdiqA.gif)
-
 ## Git and GitHub Pages w/o provided link
 
 1. Open your terminal.
 
-- Depending on the workspace configuration you set, it might already be
-  opened!
-- Hit the "+" button in the bottom panel area OR on the top-bar click
-  "Window" (8th from the right) and "New Terminal".
-
-  ![new terminal in Cloud9](https://cdn.hackclub.com/rescue?url=https://cloud-9bugzpkc4-hack-club-bot.vercel.app/5new_terminal.gif)
+- Depending on your editor setup, it might already be opened!
+- In Codespaces or VS Code, press Ctrl and the backtick key (the one above Tab;
+  Cmd on Mac), or go to **Terminal** → **New Terminal**.
 
 2. In the terminal, type: `git init`.
 
@@ -378,7 +358,7 @@ Congrats, now you're a Git (6) God!
   **controller (remote)** with your **hand (local)** and it **changes** the
   channel one upon your **TV (remote repo)**.
 
-- Open your terminal on **Cloud9** and type the command:
+- Open your terminal and type the command:
   - `git remote add [remote-name] [link to repo]`
 - [remote-name] is where you name your remote.
 
@@ -430,10 +410,17 @@ Congrats, now you're a Git (6) God!
 
   ![GitHub username](https://cdn.hackclub.com/rescue?url=https://cloud-9bugzpkc4-hack-club-bot.vercel.app/2github_username.png)
 
-  - The characters for the password not show up in the terminal for security
-    reasons -- just keep typing!
+  :::note[Your password won't work here]
+  GitHub no longer accepts your account password for `git push`. Use a **personal
+  access token** instead: on GitHub, go to **Settings** → **Developer settings** →
+  **Personal access tokens**, create a token with access to your repository, and
+  copy it. When git asks for your password, paste the token. (You can also set up
+  an [SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
+  instead.)
+  :::
 
-  ![enter password git push](https://cdn.hackclub.com/rescue?url=https://cloud-d76jv25xw-hack-club-bot.vercel.app/4git_push_password.gif)
+  - The characters for the token won't show up in the terminal for security
+    reasons -- just keep typing!
 
 5. Type: `git branch [branch-name]`.
 
@@ -456,13 +443,13 @@ Congrats, now you're a Git (6) God!
 
 7. Go online to `https://[username].github.io/[reponame]`.
 
-- Your website is now online! Enter the URL using your credentials and it
-  should show up (wait 30 seconds or more if it doesn't).
-  - E.g. https://notbrian.github.io/example2
+- Your website is now online! Open the URL and it should show up (wait 30
+  seconds or more if it doesn't).
+  - E.g. `https://notbrian.github.io/example2`
 - Note: The repo name is different from the branch name.
   - **The URL has is case sensitive -- ensure the repo name is exactly the
     same one you put into your URL**.
-- **Example: https://jevinsidhu.github.io/Personal-Website**.
+- **Example: `https://jevinsidhu.github.io/Personal-Website`**.
 
 8. Celebrate!
 

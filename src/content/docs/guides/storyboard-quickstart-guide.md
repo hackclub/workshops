@@ -8,7 +8,7 @@ authors:
 source: "https://github.com/hackclub/storyboard/blob/v3/src/lib/docs/quickstart.md"
 license: "none"
 ysws: storyboard
-topics: [Web]
+topics: [Games]
 difficulty: beginner
 time: "1 hour"
 imported: true

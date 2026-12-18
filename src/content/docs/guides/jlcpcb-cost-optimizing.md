@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/JLC-cost-optimizing.md"
 license: "MIT"
 ysws: highway
-topics: [Hardware, Terminal]
+topics: [Hardware]
 difficulty: beginner
 time: "30 minutes"
 imported: true

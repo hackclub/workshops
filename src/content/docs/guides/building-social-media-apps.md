@@ -48,7 +48,7 @@ The foundation of any social media app is creating and loading some sort of post
 
 ## Setting up
 
-Please fork/clone [this Repl.it boilerplate](https://replit.com/@JadenHou1/JAM) to get started! We'll go over the files in a sec.
+Please fork/clone this Repl.it boilerplate to get started! We'll go over the files in a sec.
 
 ```
 index.html

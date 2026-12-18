@@ -26,7 +26,7 @@ RaspAPI was a Hack Club program that has ended, so its points, tiers and prizes 
 
 Let's get your API online with Hack Club's very own hosting platform, **Nest**! This is 100% free and can teach you a ton about how hosting works under the hood. It also supports custom domains, and all the other selfhosted options work as well here.
 
-Before we start with Nest, you'll want to make sure you have an SSH client and a keypair generated. I use my terminal for this, but you can also use a variety of other dedicated SSH clients, like Termius (cross-platform). Quick shoutout here to [ShhShell](https://apps.apple.com/us/app/shhshell/id6746970159), an SSH client for iOS made by Nihaal, another Hack Clubber.
+Before we start with Nest, you'll want to make sure you have an SSH client and a keypair generated. I use my terminal for this, but you can also use a variety of other dedicated SSH clients, like Termius (cross-platform). Quick shoutout here to ShhShell, an SSH client for iOS made by Nihaal, another Hack Clubber.
 
 For now, I'll be using the terminal for this walkthrough, but feel free to use whatever you're comfortable with! If you haven't already, in your terminal, run `ssh-keygen`. It'll prompt you to enter a file to save the key, and you can just hit enter to use the default. Add a passphrase, or don't, it doesn't really matter. After this, you'll want to get the public key it just generated. Run `cat ~/.ssh/id_ed25519.pub` on Mac/Linux or `type $env:USERPROFILE\.ssh\id_ed25519.pub` on Windows (Powershell) to get the contents of your public key. It'll look something like the below:
 
@@ -56,7 +56,7 @@ apt-get install git curl
 
 Awesome sauce! Now let's get our app running. For the purposes of this guide, we'll be deploying a FastAPI Python app, but it should work for others as well. Do note that for other languages, your startup commands may be slightly different.
 
-First, let's clone the repo. If your repository is public (as it should be for submission!) then it should be as simple as `git clone https://github.com/some/jellybeans`. Now, `cd` into that folder (e.g. ```cd jellybeans```) and run your startup command. For Python, using `uv` makes everything super simple. First, let's install `uv`.
+First, let's clone the repo. If your repository is public (as it should be for submission!) then it should be as simple as `git clone <your-repository-url>`. Now, `cd` into that folder (e.g. ```cd jellybeans```) and run your startup command. For Python, using `uv` makes everything super simple. First, let's install `uv`.
 
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh

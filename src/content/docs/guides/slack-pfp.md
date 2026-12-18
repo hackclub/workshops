@@ -67,7 +67,7 @@ Copy the generated token and store it in a safe space. Don't share it with anyon
 
 ## Building our program
 
-To get started you are going to want to create a new Node.js  [repl.it](http://repl.it/)  project, [click here to do so](https://repl.it/languages/nodejs).
+To get started you are going to want to create a new Node.js  repl.it  project, click here to do so.
 
 Let's get going by adding your Slack token to your environment variables. What are environment variables? These are super secret variables that you don't want to store publicly. 
 
@@ -309,7 +309,7 @@ Slack profile pictures are semi-unexplored territory but there's certainly a lot
 
 Here are a couple of examples of cool Slack profile picture hacks:
 
- - Build a web dashboard focused on your PFP. Here's [an example](http://change-my-pfp.now.sh) of one I made, here's [the source](https://github.com/sampoder/pfp).
+ - Build a web dashboard focused on your PFP. Here's an example of one I made, here's [the source](https://github.com/sampoder/pfp).
  - Have random photos on a cycle for your profile picture, check out [my Slack profile](https://hackclub.slack.com/archives/DT08DHJKF/) as an example and here's [the source](https://github.com/sampoder/pfp/blob/7e6294bfed50b6c7a0867e84c67b415f1213b179/pages/api/set-profile.js#L12).
  - Let others set your profile picture (WARNING: weird stuff can happen), [here's an example](https://draw.clb.li) made by Caleb and here's [the source](https://github.com/cjdenio/draw-on-avatar) for their app.
 

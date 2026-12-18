@@ -21,9 +21,9 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Links to a live demo and the final code below. This workshop should take around 1 hour.
 
-[**Live Demo**](https://easy--prophetorpheus.repl.co)
+**Live Demo**
 
-[**Final Code**](https://repl.it/@prophetorpheus/easy)
+**Final Code**
 
 ---
 
@@ -39,9 +39,9 @@ If this feels like an exorbitant amount of new tools -- you're absolutely right.
 
 ## Part I: Set-up
 
-### Getting ready to repl it on Repl.it
+### Getting ready
 
-First let's go onto Repl.it and [start a new HTML repl](https://repl.it/languages/html)
+First let's open an online code editor, such as [vscode.dev](https://vscode.dev), and start a new HTML project
 
 ![](https://cdn.hackclub.com/rescue?url=https://cloud-1gaxog6n9-hack-club-bot.vercel.app/3html_repl.png)
 
@@ -219,9 +219,7 @@ var thatWasEasy
 
 Go ahead and download our "That was easy" audio from the link below
 
-```
-https://easy--prophetorpheus.repl.co/that_was_easy.mp3
-```
+The original download link is no longer available, so ask a mentor for a copy of the audio file.
 
 Once you've downloaded the audio file, click on the three dots above the file tree and select the "Upload file" option
 

@@ -350,7 +350,7 @@ Read the following as one long sentence:
 
 > ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/6css_curly_braces.png) `{` `}` are called curly braces
 
-> ![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/portfolio/(https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/9css_property.png) the thing on the left side of the semicolon is called the `"property", in this case it is`width`
+>  the thing on the left side of the semicolon is called the `"property", in this case it is`width`
 
 > ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/8css_value.png) `50%` is what's known as the `"value"`
 

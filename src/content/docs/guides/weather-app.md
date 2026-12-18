@@ -24,7 +24,7 @@ Here's what the final version looks like:
 
 ![final_app](https://cdn.hackclub.com/rescue?url=https://cloud-fw0yxvsf2.vercel.app/0screenshot_from_2020-10-23_19-26-13.png)
 
-The [source code](https://github.com/gautamjajoo/BasicWeather) & [demo](https://Weather.gautamjajoo.repl.co) are hyperlinked here.
+The [source code](https://github.com/gautamjajoo/BasicWeather) & demo are hyperlinked here.
 
 By the end of this workshop, you'll have learned how to use web APIs, which you could expand to use even more creatively in future projects. You'll also learn some fundamentals of JavaScript, as well as some nice CSS tricks for making beautiful designs.
 
@@ -34,11 +34,11 @@ Some basic understanding of HTML, CSS and Javascript/JSON.
 
 If you don't know any of the above, don't worry! This workshop will guide you through it.
 
-## 2. Setting up the project on Repl.it
+## 2. Setting up the project
 
-We're going to be using [Repl.it](https://repl.it) for this workshop. Repl.it is a powerful collaborative online code editor.
+We're going to be using an online code editor for this workshop, such as [vscode.dev](https://vscode.dev).
 
-Start by creating a [new HTML/CSS repl.it project](https://repl.it/languages/html).
+Start by creating a new HTML/CSS project.
 
 You should see three files: `index.html`, `style.css`, and `script.js`.
 
@@ -621,9 +621,9 @@ Here are some things which you should consider to improve your knowledge of APIs
 
 ### Examples of Hacked Projects
 
-1. [Project](https://Weather1.gautamjajoo.repl.co/) including other details from the API like Humidity, Pressure etc.
+1. Project including other details from the API like Humidity, Pressure etc.
 
-2. [Project](https://weather2.gautamjajoo.repl.co/) with some icons based on the weather type of the place.
+2. Project with some icons based on the weather type of the place.
 
 Last but not the least, be as creative and dynamic as possible. This is only a headstart and I am sure after this workshop you will create
 some amazing projects.

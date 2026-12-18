@@ -142,7 +142,7 @@ Awesome work on this site! To wrap up, we suggest sharing your site in our [Slac
 
 Here's some cool stuff that Hack Clubbers have made:
 
-1. [Adrian De Gendt](https://github.com/Space1415/) made an amazing [solar system model](https://subsequent-thoughtful-tarantula.glitch.me/) 
+1. [Adrian De Gendt](https://github.com/Space1415/) made an amazing solar system model 
 ![solar system example from adrian de gendt](https://cdn.hackclub.com/rescue?url=https://cloud-1e2jtrqm9-hack-club-bot.vercel.app/0image.png)
 
 2. [Aayan Rahman](https://github.com/aayanrahman/) made [Bloxy](https://aayanrahman.github.io/HackaccinoGrant.github.io/), a block-game demo inspired by Minecraft 

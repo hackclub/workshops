@@ -25,7 +25,7 @@ This is what it will lool like:
 
 To see a live of demo of what you will be making visit this [link](https://hackideworkshopdemo.vercel.app/) and click on the RUN button to see the magic!
 
-This [link](https://repl.it/@HARSHBAJPAI1/hackidestarter-1#index.html) is to the final code. If you are stuck at any point then you can take help from this repl.
+This link is to the final code. If you are stuck at any point then you can take help from this repl.
 
 ## Prerequisites
 
@@ -393,7 +393,7 @@ KodKarate is an open source IDE powered by Judge Api with support for 21 program
 
 ![Kodkarate Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/kodkarate.gif)
 
-Visit: [https://www.kodkarate.in/](https://www.kodkarate.in/)
+Visit: https://www.kodkarate.in/
 
 Github: [https://github.com/bajpai244/Kodkarate](https://github.com/bajpai244/kodkarate)
 

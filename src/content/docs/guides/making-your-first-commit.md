@@ -5,7 +5,7 @@ type: link
 authors:
   - { name: "Hack Club", github: "hackclub" }
 url: "https://docs.google.com/presentation/d/1Bvlc6PLaPOWEu_K9H2rqyYPyxSbU_-iYkh6T2AW9Kf4/edit?slide=id.p#slide=id.p"
-topics: [Terminal]
+topics: [Tools]
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/4dfb349936d306e9_athena_award_-_git_workshop.png"
 imported: true
 ---

@@ -24,7 +24,7 @@ Do you like memes? Ever wanted to make your own, but didn't know which apps to i
 
 Let's get started!
 
-Source code can be found [here](https://repl.it/@aaryanporwal/Meme-generator).
+Source code can be found here.
 
 ## Part 1: Prerequisites
 
@@ -469,8 +469,8 @@ If you're having trouble signing up, ask your club leader or someone on the [Hac
 
 ### What Other Hack Club Hackers Made
 
-* [Sam Poder](https://beautiful-languid-passive.glitch.me/) used the Unsplash API to get an image based on the Bottom Text!
-* [Khushraj Rathod](https://repl.it/@aaryanporwal/MemeGenie#index.html) built a meme generator that uses the ImgFlip API to fetch random meme templates!
+* Sam Poder used the Unsplash API to get an image based on the Bottom Text!
+* Khushraj Rathod built a meme generator that uses the ImgFlip API to fetch random meme templates!
 
 ### Part 6: Sharing with the Community
 

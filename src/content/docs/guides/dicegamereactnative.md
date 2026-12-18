@@ -147,7 +147,7 @@ const styles = StyleSheet.create({
 
 - So here the text color of the component will be red while the background-color will be yellow! ( I know this color choice is really bad (: ).
 
-- To know more about these components and their properties visit [React-Native documentation](https://reactnative.dev/docs/components-and-apis0)
+- To know more about these components and their properties visit [React-Native documentation](https://reactnative.dev/docs/components-and-apis)
 
 ### What is special about App.js
 

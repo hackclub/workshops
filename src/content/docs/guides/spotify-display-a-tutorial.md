@@ -14,6 +14,7 @@ languages: ["C++"]
 difficulty: beginner
 time: "1 hour"
 imported: true
+last_checked: 2026-12-18
 ---
 
 
@@ -278,7 +279,9 @@ We will use these in an example!
 
 In this project, we will be using the ST7735 Screen.
 
-We need to define the pin variables that we will be connecting our screen to! Refer to the hardware section of the tutorial for the proper pin assignments. Create the variables as such:
+Note: the pin wiring for the display is not in this guide. For the pins, see the [Adafruit ST7735 library docs](https://github.com/adafruit/Adafruit-ST7735-Library) or your display's datasheet.
+
+We need to define the pin variables that we will be connecting our screen to! Set each number below to the ESP32 pin you wired that screen signal to. Create the variables as such:
 
 ```cpp
 #define TFT_CS 1
@@ -288,7 +291,7 @@ We need to define the pin variables that we will be connecting our screen to! Re
 #define TFT_MOSI 5
 ```
 
-Again, the numbers 1-5 will be changed based on your pin assignments on the ESP.
+Again, the numbers 1-5 are placeholders and will be changed to match your wiring on the ESP.
 
 Create your screen object:
 

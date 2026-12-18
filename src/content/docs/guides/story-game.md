@@ -8,8 +8,8 @@ source: "https://jams.hackclub.com/jam/story-game"
 topics: [Games, Terminal]
 languages: ["Python"]
 difficulty: beginner
-time: "30 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-c7go8kd3a-hack-club-bot.vercel.app/0ezgif-4-92cc368f0d.gif"
+time: "2-3 hours"
+thumbnail: "/guides/story-game.webp"
 video: "https://cdn.hackclub.com/rescue?url=https://cloud-9mn1z1s9z-hack-club-bot.vercel.app/0coose_your_own_adventure_game.mp4"
 imported: true
 ---

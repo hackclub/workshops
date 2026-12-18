@@ -15,8 +15,8 @@ imported: true
 
 Converting words to colors is a difficult concept to wrap your head around when you first think about it, but that’s exactly what you’re going to do in this workshop. In just 20 lines of code, you’re going to build a website that allows you to type all over the screen and watch the color of your screen change based on the number of verbs, nouns, adjectives, and adverbs in the text.
 
-[**Link to demo**](https://colorful-grammar.techbug2012.repl.co/)
-[**Link to demo code**](https://repl.it/@TechBug2012/colorful-grammar)
+**Link to demo**
+**Link to demo code**
 
 ## Getting started
 
@@ -278,7 +278,7 @@ When you run your repl, you should be greeted by a blank red screen. Click on th
 Your journey is far from over. There are endless ways you can make this your own. Here are a few suggestions:
 
 1. If you feel like the background color is changing too slowly, try multiplying your `color` variable by a number so that it goes around the HSL color wheel more quickly.
-2. Why make your background only one color? How about using the CSS [linear-gradient](https://developer.mozilla.org/en-US/docs/Web/CSS/linear-gradient) function? [Check out what I did](https://repl.it/@TechBug2012/colorful-grammar) for an example of what this looks like. There are many, many different ways you can make a gradient!
+2. Why make your background only one color? How about using the CSS [linear-gradient](https://developer.mozilla.org/en-US/docs/Web/CSS/linear-gradient) function? Check out what I did for an example of what this looks like. There are many, many different ways you can make a gradient!
 3. I kept the saturation and luminosity of my color at 100% and 50%, but that doesn’t mean you have to! Try changing those numbers around and see how many new colors you can create.
 4. Change the font and size of the text in the textarea
 

@@ -22,11 +22,8 @@ Have you ever wondered how to build a game with Python? Have you ever wanted to 
 
 ![homepage](https://cdn.hackclub.com/rescue?url=https://cloud-8p13u30yt.vercel.app/rps.png)
 
-Here's the [live demo][final_live_demo] and [final code][final_code].
+Here's the live demo and final code.
 
-[final_live_demo]:https://repl.it/@JackTDC/Rock-paper-Scissors#main.py
-[final_code]: https://repl.it/@JackTDC/Rock-paper-Scissors#main.py
-[repl_it]: https://repl.it
 
 ## Part 1: Prerequisites
 
@@ -35,11 +32,9 @@ You should have a beginner understanding of:
 
 ## Part 2: Setup
 
-### Setting up your code environment on Repl.it
+### Setting up your code environment
 
-[Repl.it](https://repl.it) is an online code editor where you can build your game. You don't have to use Repl.it but I suggest you do as it sets everything up for you and you don't require any installations.
-
-To get started, go to [repl.it/languages/python](https://repl.it/languages/python). Your coding environment will spin up in just a few seconds!
+You can use any code editor that runs in your browser, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io). Create a new Python project and a `main.py` file to get started.
 
 You should see something like the following:
 
@@ -288,7 +283,7 @@ while player == False:
 
 ![Congratulations](https://cdn.hackclub.com/rescue?url=https://cloud-b32jvmwl1.vercel.app/congo.gif)
 
-If you haven't created an account on [repl.it](https://repl.it), make sure to make an account to save this wonderful creation!
+If your editor asks you to create an account, make sure to make an account to save this wonderful creation!
 
 If you are facing difficulties signing up watch [this](https://www.youtube.com/watch?v=Mtqp4CUepk0).
 
@@ -301,9 +296,9 @@ Here are some things which you can do:
 
 **Demos from people who have hacked this workshop:**
 
-- [Adding new actions](https://repl.it/@JackTDC/Rock-Paper-Scissors-Lizard-Spock)
-- [Changing the interface](https://repl.it/@JackTDC/Rock-Paper-Scissors#main.py)
-- [Making it two-player](https://repl.it/@JackTDC/Rock-paper-Scissors2-player#main.py)
+- Adding new actions
+- Changing the interface
+- Making it two-player
 
 [typewritter]: https://youtu.be/2h8e0tXHfk0
 

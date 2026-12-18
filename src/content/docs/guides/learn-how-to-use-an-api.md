@@ -401,7 +401,7 @@ Once the homepage works, add your own twist. Some ideas with public, no-key APIs
 - A tiny chat box backed by [ai.hackclub.com](https://ai.hackclub.com), Hack Club's free Llama proxy.
 - Your currently-playing song (Spotify's API, but heads-up, it does need OAuth).
 
-A straight copy of this guide gets rejected. Use it to learn the moves, then ship something that's recognisably yours.
+Macondo has ended, so its review rules no longer apply. Use this guide to learn the moves, then ship something that's recognisably yours.
 
 ## Don't forget the README
 

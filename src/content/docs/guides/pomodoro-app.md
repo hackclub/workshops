@@ -25,7 +25,7 @@ You should have a beginner understanding of:
 - JavaScript
 
 **Here is a live App:**
-- Visit [online website](https://pomodoroappworkshop.netlify.app/).
+- Visit online website.
 
 # Setting up Your Coding Environment with VS Code
 

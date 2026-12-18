@@ -22,13 +22,10 @@ Have you ever wondered how to build a clock? Have you ever wanted to build your 
 
 It will look something like this (But make sure you do add some custom CSS) :
 
-[![homepage](https://cdn.hackclub.com/rescue?url=https://cloud-azpvjrywa.vercel.app/image.png)](https://js-css-clock.faisalsayed1.repl.co/)
+![homepage](https://cdn.hackclub.com/rescue?url=https://cloud-azpvjrywa.vercel.app/image.png)
 
-Here's the [live demo][final_live_demo] and [final code][final_code].
+Here's the live demo and final code.
 
-[final_live_demo]: https://js-css-clock.faisalsayed1.repl.co/
-[final_code]: https://repl.it/@FaisalSayed1/JS-CSS-Clock
-[repl_it]: https://repl.it
 
 ## Part 1: Prerequisites
 
@@ -40,11 +37,9 @@ You should have a beginner understanding of:
 
 ## Part 2: Setup
 
-### Setting up your code environment on Repl.it
+### Setting up your code environment
 
-[Repl.it](https://repl.it) is an online code editor where you can build your clock. You don't have to use Repl.it but I suggest you do as it sets everything up for you and you don't require any installations.
-
-To get started, go to [https://repl.it/languages/html](https://repl.it/languages/html). Your coding environment will spin up in just a few seconds!
+You can use any code editor that runs in your browser, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io). Create a new HTML project to get started.
 
 You should see something like the following:
 
@@ -121,7 +116,7 @@ And that's it! We have completed writing our HTML.
 
 After we have done writing the HTML, you'll notice that when we click `RUN`, you just see a white screen. Let's now add some styles to our elements!
 
-Go to `style.css` in your repl.it directory. Let's start by adding some styles to our body! uhh... I meant `<body>`! Add the following code to your CSS:
+Go to `style.css` in your project folder. Let's start by adding some styles to our body! uhh... I meant `<body>`! Add the following code to your CSS:
 
 ```css
 body {
@@ -534,9 +529,9 @@ setDate()
 
 ## Part 5: The End
 
-If you haven't created an account on [repl.it](https://repl.it), make sure you do so to save this wonderful piece of creation!
+If your editor asks you to create an account, make sure you do so to save this wonderful piece of creation!
 
-Here's how you can create a repl.it account:
+The screenshots below show how Repl.it account sign-up looked when this was written:
 
 ![Image](https://cdn.hackclub.com/rescue?url=https://cloud-940o4yxjv.vercel.app/image.png)
 
@@ -553,10 +548,10 @@ Here are some things which you can do:
 
 **Examples on how people have customized it:**
 
-- [HumanChalk](https://closelawfulbinarysearchtree--five-nine.repl.co/)
-- [Adrian](https://js-clock.loboadrian.repl.co/)
-- [Tanishq](http://darlingnoxiousfolder--five-nine.repl.co/)
-- [Aaryan Porwal](https://myjsclock.aaryanporwal.repl.co/)
+- HumanChalk
+- Adrian
+- Tanishq
+- Aaryan Porwal
 
 Now that you have finished building this wonderful clock, you should share your beautiful creation with other people! Remember, it's as easy as giving them your URL!
 

@@ -23,7 +23,7 @@ However, you might have run into a problem: you can't think of things to do! For
 This is where we can use AI and code to solve our problem by making an AI travel itinerary planner:
 ![Live Demo Gif](https://cdn.hackclub.com/rescue?url=https://cloud-j37pzs32q-hack-club-bot.vercel.app/0plantripwithaigif.gif)
 
-Try it out [here](https://replit.com/@ShubhamPatilsd/AI-Trip-Itinerary)!
+Try it out here!
 
 ## Steps
 1. Clone a starter template for HTML CSS and JS 
@@ -107,7 +107,7 @@ ChatGPT. ChatGPT is the magical black box of the modern age. We don't know how i
 
 ChatGPT is actually so powerful that you can give it any trip destination and it will spit out a planned itinerary back. It's practically magic!
 
-Usually, we're used to interacting with ChatGPT using their [website](https://chat.openai.com) like so:
+Usually, we're used to interacting with ChatGPT using their [website](https://chatgpt.com) like so:
 ![](https://images.squarespace-cdn.com/content/v1/5f04f767ded4a14e876e6190/e99dd562-e62c-469b-8301-3eb8b2dd0f9c/YouTube+Script.gif)
 
 However, we can't go and interact with the website using our code! This is why we use the official ChatGPT API.

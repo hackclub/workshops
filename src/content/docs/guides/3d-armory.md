@@ -244,8 +244,6 @@ And with that we are done! Worried you will forget something? Just hover over an
 
 Did you think moving your cursor all the way to a button to click it took way too long? Don't worry! The person who made your forge (TinkerCAD's developers) left you a handy list of all the spells (shortcuts) that people use!
 
-![TinkerCAD Shortcuts](https://blogdottinkercaddotcom.files.wordpress.com/2019/01/tinkercadkeyboardshortcuts.png?w=1060)
-
 (Team Tinkercad, 06-25-2019, "Keyboard Shortcuts for the 3D Editor," https://www.tinkercad.com/blog/keyboard-shortcuts-for-the-3d-editor)
 
 This should also be in your Handouts page!
@@ -284,7 +282,7 @@ We will practice this on the blade. Let's look at how a sword's blade usually lo
 
 ![Sword Breakdown](https://cdn.hackclub.com/rescue?url=https://cloud-2a8js3e0d-hack-club-bot.vercel.app/0screenshot_2023-08-03_at_1.54.34_pm.png)
 
-(Militarysurplusworld.Com Based On Idosell, n.d., "Ferrum sword -Magnum," militarysurplusworld, https://www.militarysurplusworld.com/product-eng-43263-Ferrum-sword-Magnum.html)
+(Militarysurplusworld.Com Based On Idosell, n.d., "Ferrum sword -Magnum," militarysurplusworld)
 
 Looks like a long, almost rectangular shape, with a triangle attached to the end. 
 
@@ -292,7 +290,7 @@ And let's also look at the cross-section.
 
 ![Blade Cross Sections](https://cdn.hackclub.com/rescue?url=https://cloud-ffm4mev78-hack-club-bot.vercel.app/0image.png)
 
-(Starr Z. Davies, n.d., "Wednesday Warriors," https://starrzdavies.com/wednesday-warriors-3-basic-blade-cross-sections-and-their-purpose/)
+(Starr Z. Davies, n.d., "Wednesday Warriors," starrzdavies.com)
 
 Let's just use a simple diamond shape right now. It looks like, well, a diamond. 
 

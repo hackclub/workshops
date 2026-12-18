@@ -34,7 +34,6 @@ If you don't have the hardware, don't worry we'll use a simulator in this worksh
 
 A micro:bit is a tiny piece of hardware with many features. It a pocket-sized computer which performs according to your instructions written in form of `program`. A micro USB cable is used to transfer the `program` from computer to micro:bit.
 
-![micro:bit](https://cdn.hackclub.com/rescue?url=https://cloud-kifx081bh.vercel.app/1microbit.jpg)
 
 You can use different programming languages to program your micro:bit. You can use [Makecode](https://makecode.microbit.org/) to program in code blocks or JavaScript. You can also use [Python](https://python.microbit.org/v/2) to program a micro:bit.
 
@@ -42,7 +41,6 @@ On the front face, it has 25 LEDs which we will use to display our game. And on 
 
 These are the main parts of a micro:bit 👇
 
-![micro:bit parts](https://cdn.hackclub.com/rescue?url=https://cloud-kifx081bh.vercel.app/2microbitparts.jpg)
 
 Learn more about micro:bit [here](https://microbit.org/get-started/user-guide/overview/).
 
@@ -50,15 +48,12 @@ Learn more about micro:bit [here](https://microbit.org/get-started/user-guide/ov
 
 Open [Makecode](https://makecode.microbit.org/) and click on ➕`New Project`.
 
-![Setup](https://cdn.hackclub.com/rescue?url=https://cloud-kifx081bh.vercel.app/3setup.png)
 
 Give it a name.
 
-![naming project](https://cdn.hackclub.com/rescue?url=https://cloud-kifx081bh.vercel.app/4name_your_roject.png)
 
 You should see something like this. 
 
-![Project created](https://cdn.hackclub.com/rescue?url=https://cloud-kifx081bh.vercel.app/5preview.png)
 
 Once you finish setting up, let's get going 🚀
 
@@ -66,7 +61,6 @@ Once you finish setting up, let's get going 🚀
 
 By default, MakeCode open's a project with code blocks. At top of the window, switch to JavaScript.
 
-![JavaScript](https://cdn.hackclub.com/rescue?url=https://cloud-kifx081bh.vercel.app/6javascript.png)
 
 The MakeCode programming environment uses JavaScript along with the Static [TypeScript](https://www.typescriptlang.org/) language. Don't worry about TypeScript. It is super similar to JavaScript. We will use many of the micro:bit’s built-in JavaScript functions. For example, the `showString()` function displays a string on the LED screen. It will scroll to the left if it’s bigger than the screen.
 
@@ -76,7 +70,6 @@ Try displaying your name. Here's mine: 😊
 basic.showString("Giridhar!")
 ```
 
-![name](https://cdn.hackclub.com/rescue?url=https://cloud-kifx081bh.vercel.app/7name.gif)
 
 ## Step 1: Add the Bird to the Game
 
@@ -104,7 +97,6 @@ We can set the properties of the item using `set()` method. Then we set the `Bli
 
 You can see our bird flying like this: 👇
 
-![blinking LED](https://cdn.hackclub.com/rescue?url=https://cloud-70aevdanf.vercel.app/0bird.gif)
 
 ## Step 2: Make the Bird fly
 
@@ -125,7 +117,6 @@ Here, we use `change()` method to change property of the item. We can change the
 
 Now when any of the 2 buttons is pressed, the position of the bird should change by 1 unit(up or down).
 
-![controls](https://cdn.hackclub.com/rescue?url=https://cloud-70aevdanf.vercel.app/1controls.gif)
 
 ## Step 3: Generating obstacles
 
@@ -164,7 +155,6 @@ for (let index = 0; index <= 4; index++) {
 
 Now with every micro:bit restart you should see different automatically generated vertical obstacles.
 
-![random obstacles](https://cdn.hackclub.com/rescue?url=https://cloud-70aevdanf.vercel.app/2random_obstacles.gif)
 
 Before continuing, make sure that obstacles are generated randomly and that the bird is moving up and down. If it doesn't work as expected, try to cross check your code.
 
@@ -189,7 +179,6 @@ Here, `basic.pause()` pauses the program for 1000 milliseconds(i.e., 1 second) f
 
 Now obstacles should move towards the left every second.
 
-![moving obstacles](https://cdn.hackclub.com/rescue?url=https://cloud-70aevdanf.vercel.app/3moving_onstacles.gif)
 
 ## Step 5: Make obstacles disappear
 
@@ -212,7 +201,6 @@ basic.forever(() => {
 
 Now you see that when the obstacle reaches the bird it will just disappear.
 
-![disappearing obstacle](https://cdn.hackclub.com/rescue?url=https://cloud-70aevdanf.vercel.app/4disappearing_obstacles.gif)
 
 ## Step 6: Generate more obstacles
 
@@ -237,7 +225,6 @@ basic.forever(() => {
 
 Now our screen is full of moving obstacles like this: 👇
 
-![multiple obstacles](https://cdn.hackclub.com/rescue?url=https://cloud-70aevdanf.vercel.app/5multiple_obs.gif)
 
 Let's create some spaces between generated obstacles. Create a new variable `ticks` to count how many iterations the forever loop has done and execute obstacle creation only `if` ticks is divisible by `3`. The space between the obstacles depends on the number you use. Try add different numbers insted of `3` and observe the patterns generated. 😇
 
@@ -264,7 +251,6 @@ basic.forever(() => {
 
 Now you can see obstacles created with a space of `2` blocks between them and moving towards the left.
 
-![Moving left](https://cdn.hackclub.com/rescue?url=https://cloud-70aevdanf.vercel.app/6crashing_obstacles.gif)
 
 ## Step 7: Game Over
 
@@ -296,7 +282,6 @@ basic.forever(() => {
 
 Now the game ends when the bird is hit by an obstacle.
 
-![Game over](https://cdn.hackclub.com/rescue?url=https://cloud-70aevdanf.vercel.app/7game_over.gif)
 
 Our final code should look something like this:
 
@@ -351,7 +336,6 @@ You're all set. Now you can just play the game. 😋
 
 That's it! You created a simple Flappy Bird game on a micro:bit. ✌
 
-![well done](https://cdn.hackclub.com/rescue?url=https://cloud-70aevdanf.vercel.app/8well_done.gif)
 
 ## Hacking 
 

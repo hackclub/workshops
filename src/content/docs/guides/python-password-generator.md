@@ -20,7 +20,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Have you ever wanted to learn how exactly passwords are generated? In this workshop, we're going to dive deep into cybersecurity, and along the way we'll make a secure password generator with Python.
 
-[Final demo and code](https://repl.it/@nt998302/CalculatingSeveralData#ansi_codes.txt)
+Final demo and code
 
 ## Setting up
 
@@ -112,7 +112,6 @@ if (choice == '1'):
   
 To add a little flair at the end, we will add some colored text to confirm that the user successfully signed up. On the left side of repl.it, create a new file named `FColor.py`.
 
-![CreateNewFile](https://cdn.hackclub.com/rescue?url=https://cloud-3um758cqv-hack-club-bot.vercel.app/0KV8rndQ.png)
 
 The colors we will be using are referred to as ANSI escape sequences. Each sequence represents either a color, background, or style. These codes are used in terminals, including the Windows Command Prompt!
 
@@ -273,8 +272,8 @@ Woohoo! You have successfully created a secure password system! You can use this
 
 If you want to take this project even further, here are a few examples of ways you can do so:
 
-- [This example prints out the hashed password in both byte format and string format for you to see and compare!](https://repl.it/@nt998302/Python-Secure-Password-Saver-with-pure-bytes#main.py)
-- [This example stores the hashed password using a different hash algorithm (md5) and a custom salt!](https://repl.it/@nt998302/Python-Secure-Password-Saver-with-md5-and-custom-salt#main.py)
-- [This example takes this workshop to the next level, using repl.it's database system, repldb. It stores the hashed passwords,  using the username as a key. Then, a user can sign into their account, but only with the correct password.](https://repl.it/@nt998302/PS-Ex-1#main.py)
+- This example prints out the hashed password in both byte format and string format for you to see and compare!
+- This example stores the hashed password using a different hash algorithm (md5) and a custom salt!
+- This example takes this workshop to the next level, using repl.it's database system, repldb. It stores the hashed passwords,  using the username as a key. Then, a user can sign into their account, but only with the correct password.
 
 Happy hacking!

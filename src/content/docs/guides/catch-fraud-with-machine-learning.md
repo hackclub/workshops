@@ -1,6 +1,6 @@
 ---
-title: "Catch fraud with machine learning"
-description: "Train a model to spot fraudulent sign-ups."
+title: "Predict project hours with machine learning"
+description: "Train a regression model that predicts hours_spent for each project from train.csv."
 type: guide
 authors:
   - { name: "Haggle" }
@@ -9,6 +9,7 @@ topics: [AI]
 difficulty: intermediate
 time: "2 hours"
 source: "https://haggle.hackclub.com"
+last_checked: 2026-12-18
 ---
 
 # Guides

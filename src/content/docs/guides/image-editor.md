@@ -20,7 +20,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop, you'll learn how to make a very simple image editor using [CSS Filters](https://www.w3.org/TR/filter-effects/), [jQuery](https://jquery.com), and [Bootstrap](https://getbootstrap.com/docs/4.5/getting-started/introduction/). Follow along with me and see how easy it is!
 
-Here's a [live demo](https://2-image-editor.wollygfx.repl.co) and the [source code](https://repl.it/@wollygfx/2-Image-editor#index.html) if you want to check it out before we start.
+Here's a live demo and the source code if you want to check it out before we start.
 ![live demo](https://cdn.hackclub.com/rescue?url=https://cloud-gvno5b2im.vercel.app/0screen_recording_2020-11-09_at_8.14.57_pm.gif)
 
 ## Set Up
@@ -466,7 +466,7 @@ Hack this workshop and share it in the [Hack Club Slack](https://hackclub.slack.
 
 ## Other examples
 - Check out this [example](https://webdevtrick.com/demos/css-filter-editor/) that contains more CSS Filters.
-- Also, check out this [example](https://image-editor-1.wollygfx.repl.co) that contains more CSS Filters and also has Font Awesome icons.
+- Also, check out this example that contains more CSS Filters and also has Font Awesome icons.
 
 ## Resources
 Check these resources to go even further:

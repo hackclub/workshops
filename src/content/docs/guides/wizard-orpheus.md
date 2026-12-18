@@ -14,6 +14,10 @@ slides: "https://www.figma.com/proto/NbF4B2LzkN1GSYEEuSFkpp/AI-Orpheus?page-id=0
 imported: true
 ---
 
+:::caution[Replit starter]
+The starter project for this jam runs on Replit, so the screens shown below may look different today.
+:::
+
 In this Jam, you will make your own AI Game in 40 lines of code using Wizard Orpheus! [Wizard Orpheus](https://github.com/hackclub/wizard-orpheus) is a JavaScript library that makes it easy peasy to build AI apps in JavaScript with minimal prior knowledge!
 
 You will get to come up with your own story, game variables, and fun mechanics. The Jam concept & library was made by [Zach Latta](https://hackclub.slack.com/team/U0266FRGP) (founder of Hack Club) and the slides / document were produced by [Thomas](https://hackclub.slack.com/team/U041FQB8VK2).

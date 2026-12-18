@@ -20,9 +20,9 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 I bet you have used a stopwatch many times be it racing or just for fun! Have you wondered how cool would it be if we built our own stopwatch? Well today, we will together build a simple but sweet stopwatch!
 
-[![Stopwatch](https://cdn.hackclub.com/rescue?url=https://cloud-ijsj5lfdg.vercel.app/0image.png)](https://stopwatch-htmlcssjs.faisalsayed1.repl.co/)
+![Stopwatch](https://cdn.hackclub.com/rescue?url=https://cloud-ijsj5lfdg.vercel.app/0image.png)
 
-Here's the [source code](https://repl.it/@FaisalSayed1/Stopwatch-HTMLCSSJS) and the [live demo](https://stopwatch-htmlcssjs.faisalsayed1.repl.co/).
+Here's the source code and the live demo.
 
 ## Part 1: Prerequisites
 
@@ -34,11 +34,11 @@ You should have a beginner understanding of:
 
 ## Part 2: Setup
 
-### Setting up your code environment on Repl.it
+### Setting up your code environment
 
-[Repl.it](https://repl.it) is an online code editor. You don't have to use Repl.it but I suggest you do as it sets everything up for you and you don't require any installations.
+You can use any code editor that runs in your browser, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io).
 
-Also, I have prepared a starter code for you to begin with. Just go [here](https://repl.it/@FaisalSayed1/Stopwatch-Starter-Code) and your coding environment will spin up in just a few seconds!
+Also, I have prepared a starter code for you to begin with. Just go here and your coding environment will spin up in just a few seconds!
 
 You should see something like the following:
 
@@ -459,7 +459,7 @@ Here's the final output:
 
 ## Part 4: The End
 
-If you haven't created an account on repl.it, make sure you do so to save this wonderful piece of creation!
+If your editor asks you to create an account, make sure you do so to save this wonderful piece of creation!
 
 Here are some things which you can do:
 
@@ -470,15 +470,15 @@ Here are some things which you can do:
 
 Here are some more examples for you:
 
-1. [Stopwatch with hours](https://repl.it/@FaisalSayed1/Stopwatch-with-hours).
-2. [Stopwatch with 3 digit milliseconds](https://repl.it/@FaisalSayed1/Stopwatch-with-3-digit-milliseconds).
-3. [Stopwatch with dynamically changing START button](https://repl.it/@FaisalSayed1/Stopwatch-with-dynamic-start-button).
+1. Stopwatch with hours.
+2. Stopwatch with 3 digit milliseconds.
+3. Stopwatch with dynamically changing START button.
 
 Built by Hack Clubbers:
 
-1. [Adrian](https://stopwatch.loboadrian.repl.co/)
-2. [Tanishq](https://rundowncompassionatepassword.tanishqsoni.repl.co/)
-3. [Eric Zhu](https://frivolousshimmeringblock.ericzhu7.repl.co/)
+1. Adrian
+2. Tanishq
+3. Eric Zhu
 
 Now that you have finished building this wonderful project, you should share your beautiful creation with other people! Remember, it's as easy as giving them your URL!
 

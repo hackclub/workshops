@@ -20,21 +20,21 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop, you're going to make a colorful spinning wheel with your own custom content, in 20 minutes!
 
-Here's the [live demo](https://movie-selector.hariom04.repl.co/) and the [final code](https://repl.it/@hariom04/movie-selector#index.html).
+Here's the live demo and the final code.
 
 ![Final Output of our Workshop](https://cdn.hackclub.com/rescue?url=https://cloud-4945tg5q1.vercel.app/0final.png)
 
 ^^^ If you will follow this workshop strictly then you will make something like the above picture, but feel free to add up your imaginations with patterns and colors and you will end up with something better than this. So let's begin. 😁✨
 
 # Part 1: Prerequisites
-* Account on Repl.it
+* An account on an online code editor (optional)
 * Basic knowledge of HTML, CSS and JavaScript would be helpful but is not necessary to continue further.
 
 # Part 2: Setup
 ## Setting up our code environment
-In this workshop, we'll be using repl.it, a free, online code editor.
+In this workshop, we'll be using a free, online code editor, such as [vscode.dev](https://vscode.dev).
 
-You can get started with it by going to [repl.it/languages/html](https://repl.it/languages/html). You will directly land on the page where we can write our code.
+Create a new HTML project to get started.
 
 ![Default Code](https://cdn.hackclub.com/rescue?url=https://cloud-2un6g11k6.vercel.app/0default-file.png)
 
@@ -484,7 +484,7 @@ Finally, we are done with our coding part in JavaScript.
 We did it! Now our wheel is fully functional.
 
 # Part 5: Hacking
-First, if you haven't created an account on repl.it yet, I highly recommend doing so! Otherwise your project will be deleted after 24 hours.
+First, if your editor lets you create an account, I highly recommend doing so! Otherwise your project may be deleted after a while.
 
 Here are some things which you can do:
 
@@ -494,8 +494,8 @@ Here are some things which you can do:
 * Try by displaying the name of the option separately in which the pointer stops.
 
 # Examples of other people's projects.
-* [Shibam](https://springgreenleadingopenlook--five-nine.repl.co/)
-* [Vivek](https://lonetiredratios.hariom04.repl.co/)
+* Shibam
+* Vivek
 * [Samuel](https://jsfiddle.net/qwfz6b2r/)
 
 Happy hacking!

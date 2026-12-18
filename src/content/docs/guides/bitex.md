@@ -12,10 +12,15 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-cf7gkmekh.vercel.app/0image.png"
 imported: true
+last_checked: "2026-12-18"
 ---
 
+:::note
+Updated for Manifest V3 (current Chrome).
+:::
+
 :::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
 Today we'll be building a simple chrome extension which is based on web technologies. It uses HTML, CSS and JavaScript and once, we build it, it will track live Bitcoin prices! 
@@ -24,7 +29,7 @@ Here's how it will look like:
 
 ![Demo of how our extension will look like](https://cdn.hackclub.com/rescue?url=https://cloud-cf7gkmekh.vercel.app/0image.png)
 
-Here's the [source code](https://repl.it/@FaisalSayed1/BitEx).
+Here's the source code.
 
 ## Part 1: Prerequisites
 
@@ -38,9 +43,9 @@ You should have a beginner understanding of:
 
 ## Part 2: Setup
 
-For writing our code, we'll be using [Repl.it](codesandbox.io) but later, we'll need to download it inorder to test our extension.
+For writing our code, we'll be using Replit but later, we'll need to download it inorder to test our extension.
 
-To get started, go to this HTML [starter code](https://repl.it/languages/html).
+To get started, go to Replit and create a new HTML/CSS/JS project.
 
 ## Part 3: Building the project
 
@@ -59,11 +64,11 @@ Let's now start writing the json. First, we need to create an empty object (`{}`
 ```json
 {
   "name": "BitEx",
-  "manifest_version": 2,
+  "manifest_version": 3,
   "version": "1.0",
   "description": "Chrome Extension which tracks Bitcoin prices",
-  "browser_action": {
-    "default_name": "BitEx",
+  "action": {
+    "default_title": "BitEx",
     "default_icon": "icon.png",
     "default_popup": "index.html"
   },
@@ -71,13 +76,13 @@ Let's now start writing the json. First, we need to create an empty object (`{}`
 }
 ```
 
-Explanation: The `manifest_version` will be 2 according to chrome's documentation as `manifest_version` 1 was deprecated in Chrome 18. The `version` is your extension's version. If you roll out updates to your extension, the version number increases.
+Explanation: The `manifest_version` will be 3. Current Chrome no longer loads Manifest V2 extensions, so this guide uses V3. The `version` is your extension's version. If you roll out updates to your extension, the version number increases.
 
-Now, we are going to have our extension's icon in the main Google Chrome toolbar and also have a popup UI for our extension, therefore we will use the `browser_action`.
+Now, we are going to have our extension's icon in the main Google Chrome toolbar and also have a popup UI for our extension, therefore we will use the `action` key.
 
-If you want to create an icon that isn't always visible, use a `page action` instead of a `browser action`.
+In Manifest V3, `action` replaces both `browser_action` and `page_action`, so there is no separate key for an icon that isn't always visible.
 
-Next, the `browser_action` will need the `default_name`, `default_icon` and the `default_popup` values for our extension to work. (Although these values are optional but for our case, we need them.)
+Next, the `action` will need the `default_title`, `default_icon` and the `default_popup` values for our extension to work. (Although these values are optional but for our case, we need them.)
 
 **NOTE:** You can download the icon which I used [here](https://cdn.hackclub.com/rescue?url=https://cloud-ixdoyae2t.vercel.app/0image.png).
 
@@ -95,7 +100,6 @@ Let's start building the UI for our extension. Building an extension's UI is no 
 <body>
   <div>
     <h1 class="title">Bitcoin Price Tracker</h1>
-    <img src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/bitex/bitcoin.png" alt="bitcoin logo">
     <div class="bitcoin">Loading...</div>
   </div>
   <script src="index.js"></script>
@@ -403,7 +407,7 @@ If you have a developer account, feel free to publish it on the chrome web store
 
 Here are some helpful links:
 
-1. [Chrome Extension Documentation](https://developer.chrome.com/extensions/devguide)
+1. Chrome Extension Documentation
 
 2. [Cryptocurrency API](https://www.coingecko.com/api/documentations/v3)
 
@@ -412,13 +416,13 @@ Here are some helpful links:
 Here are some tasks for you:
 
 1. Create an extension which shows the current prices for top 5 cryptocurrencies.  
-[Example](https://repl.it/@FaisalSayed1/Cryptocurrency-price-tracker)
+Example
 
 2. Want to censor/highlight any words on websites you browse? You can create an extension for that too!  
 [Example where it highlights the word `Hack Club` on websites.](https://github.com/faisalsayed10/rainbow_extension)
 
 3. Create a chrome extension which displays the historical data for Bitcoin using [this](https://www.coindesk.com/coindesk-api#node-35:~:text=We%20offer%20historical%20data%20from%20our,Sample%20Request%3A%20https%3A%2F%2Fapi.coindesk.com%2Fv1%2Fbpi%2Fhistorical%2Fclose.json%3Fstart%3D2013%2D09%2D01%26end%3D2013%2D09%2D05) API.  
-[Example](https://repl.it/@FaisalSayed1/Bitcoin-Historical-Extension)
+Example
 
 4. Create a chrome extension which shows the past prices of any cyptocurrency of any given date(s)!
 
