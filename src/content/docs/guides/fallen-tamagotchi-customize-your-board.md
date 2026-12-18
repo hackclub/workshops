@@ -1,0 +1,25 @@
+---
+title: "Tamagotchi: Customize your board"
+description: "Tamagotchi guide: Customize your board."
+type: guide
+authors:
+  - name: "Hack Club"
+source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi/finish.mdx"
+license: "No license in the source repo"
+ysws: fallen
+topics: ["Hardware"]
+languages: []
+difficulty: beginner
+time: "15 minutes"
+imported: true
+---
+
+## Add silkscreen
+
+1. Click the **F.Silkscreen** layer and use the **text** tool to add your name, a title or a message.
+2. Optional: **File → Image Converter** turns a picture into silkscreen art. Place it on the front silkscreen layer.
+
+## See your board in 3D
+
+1. Click **View → 3D Viewer**.
+2. Take a screenshot to share in [#fallen](https://hackclub.enterprise.slack.com/archives/C0BNNV3ASNP)!
