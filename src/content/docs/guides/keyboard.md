@@ -12,7 +12,7 @@ license: "MIT"
 ysws: highway
 topics: [Hardware]
 difficulty: beginner
-time: "30 minutes"
+time: "n/a"
 imported: true
 ---
 

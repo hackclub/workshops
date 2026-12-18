@@ -8,7 +8,7 @@ source: "https://jams.hackclub.com/jam/voxel-animation"
 topics: [Web]
 languages: ["Javascript", "JavaScript", "HTML"]
 difficulty: intermediate
-time: "60 minutes"
+time: "1.5-2 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-mzd35dnd5-hack-club-bot.vercel.app/0lofi.gif"
 slides: "https://www.figma.com/proto/ImHTihOiCSxpcpS2AC7zYy/Voxel-Animation---Slides"
 imported: true

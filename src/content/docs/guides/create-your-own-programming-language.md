@@ -8,7 +8,7 @@ source: "https://easel.hackclub.com/orpheus-finds-easel"
 license: "none"
 topics: [Web]
 difficulty: advanced
-time: "Long"
+time: "4-6 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/f0ace900ea47c5ad_screenshot_20251213_173454.png"
 imported: true
 ---

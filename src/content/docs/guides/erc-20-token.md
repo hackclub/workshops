@@ -8,7 +8,7 @@ source: "https://jams.hackclub.com/jam/erc-20-token"
 topics: [Web]
 languages: ["Solidity"]
 difficulty: beginner
-time: "30 minutes"
+time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/019d2a9d-f7ae-7f0d-8ef2-987d3d91fd48/000image__1__50.webp"
 slides: "https://www.figma.com/proto/UFFlwD9kEFmMkygaY8yG3h/Untitled?type=design&node-id=2-2&t=IebotsxN9M6q3Edr-1&scaling=contain&page-id=0%3A1&mode=design"
 imported: true

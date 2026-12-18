@@ -7,7 +7,7 @@ authors:
 ysws: crescent
 topics: [Web]
 difficulty: intermediate
-time: "1 hour"
+time: "2-4 hours"
 source: "https://crescent.hackclub.com/guides/shader"
 ---
 

@@ -6,6 +6,7 @@ difficulty: beginner
 time: "15 minutes"
 source: https://github.com/hackclub/slash-z-guide/blob/main/guide/2_scheduled_meetings.md
 license: "No license in the source repo"
+finish: false
 ---
 # 2. Scheduled Meetings
 

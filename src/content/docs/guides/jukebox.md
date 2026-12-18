@@ -11,7 +11,7 @@ license: "MIT"
 ysws: highway
 topics: [Games]
 difficulty: beginner
-time: "1-2 hours"
+time: "4-6 hours"
 imported: true
 ---
 

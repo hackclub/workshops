@@ -3,7 +3,7 @@ title: "How to make a flight controller (from scratch)"
 description: "Design your own flight controller board for drones, from scratch."
 topics: [Hardware]
 difficulty: advanced
-time: "10 hours"
+time: "15+ hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/flightcontroller.md
 license: "No license in the source repo"
 ---

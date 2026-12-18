@@ -9,7 +9,7 @@ license: "none"
 ysws: forge
 topics: [Hardware]
 difficulty: advanced
-time: "4+ hours"
+time: "6-8 hours"
 imported: true
 ---
 

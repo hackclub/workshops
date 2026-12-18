@@ -6,6 +6,7 @@ difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Resources/jlc-ordering.md
 license: "No license in the source repo"
+finish: false
 ---
 
 # How to Order from JLCPCB

@@ -11,6 +11,7 @@ topics: [Games]
 difficulty: beginner
 time: "1 hour"
 imported: true
+finish: false
 ---
 
 ![Storyboard: 101 to Storytelling](https://storyboard.hackclub.com/docs-images/opening.png)

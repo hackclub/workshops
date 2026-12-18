@@ -3,7 +3,7 @@ title: "Music as a form of Compression"
 description: "Learn how compression works by looking at how music is stored in files."
 topics: [Tools]
 difficulty: beginner
-time: "1 hour"
+time: "n/a"
 source: https://github.com/hackclub/outernet/blob/main/workshops-and-lightning-talks/workshops/compression.md
 license: "No license in the source repo"
 ---

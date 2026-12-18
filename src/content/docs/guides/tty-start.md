@@ -3,9 +3,10 @@ title: "tty: Start here"
 description: "Start here for tty: pick a terminal project, track your hours and ship your first app."
 topics: [Terminal]
 difficulty: beginner
-time: "30 minutes"
+time: "1-3 days"
 source: https://github.com/hackclub/tty/blob/main/guides/start.mdx
 license: "No license in the source repo"
+finish: false
 ---
 
 tty is a Hack Club program for teens 18 and under. You build a terminal app, track your time with Hackatime, ship it for review, and every approved hour earns shells you can spend on prizes in the shop.

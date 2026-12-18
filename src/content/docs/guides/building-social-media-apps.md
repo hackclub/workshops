@@ -8,7 +8,7 @@ source: "https://jams.hackclub.com/jam/building-social-media-apps"
 topics: [Web]
 languages: ["HTML & JS", "JavaScript", "HTML"]
 difficulty: intermediate
-time: "60 minutes"
+time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-30x6q0o6o-hack-club-bot.vercel.app/0000slide_16_9_-_3__1__50.webp"
 slides: "https://www.figma.com/proto/erQf158AHyOtwmEqWUyI1p/Building-your-own-social-media-app?type=design&node-id=2-4&t=UixZlCs2fBTa1TgT-1&scaling=contain&page-id=2%3A2&mode=design"
 imported: true

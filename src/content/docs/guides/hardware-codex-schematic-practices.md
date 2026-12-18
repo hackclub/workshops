@@ -12,6 +12,7 @@ topics: [Hardware]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+finish: false
 ---
 
 This guide is based on the [amazing video](https://www.youtube.com/watch?v=R_Ud-FxUw0g) from EEVBLOG. If you want to see more examples, and things that I might have left out, check it out.

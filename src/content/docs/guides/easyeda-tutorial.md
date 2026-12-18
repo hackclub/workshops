@@ -12,7 +12,7 @@ license: "MIT"
 ysws: solder
 topics: [Hardware, Web]
 difficulty: beginner
-time: "30 minutes"
+time: "1 hour"
 imported: true
 ---
 

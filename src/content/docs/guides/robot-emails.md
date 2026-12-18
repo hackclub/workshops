@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Terminal]
 languages: ["Python", "Go"]
 difficulty: beginner
-time: "20-30 minutes"
+time: "45-60 minutes"
 imported: true
 last_checked: 2026-12-18
 ---

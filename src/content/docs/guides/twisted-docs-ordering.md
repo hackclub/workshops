@@ -6,6 +6,7 @@ difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/USB Hub/ordering.md
 license: "No license in the source repo"
+finish: false
 ---
 
 # USB Hub: Ordering

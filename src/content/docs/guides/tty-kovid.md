@@ -12,6 +12,7 @@ topics: [Terminal]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+finish: false
 ---
 
 These notes were written for tty participants by [Kovid Goyal](https://www.kovidgoyal.net), the author of the [kitty](https://sw.kovidgoyal.net/kitty/) terminal and [calibre](https://calibre-ebook.com). They are shared here with his permission and credited to him.

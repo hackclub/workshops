@@ -6,6 +6,7 @@ difficulty: intermediate
 time: "12 hours total"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/index.mdx
 license: "No license in the source repo"
+finish: false
 ---
 A fully functional mechanical keyboard - custom PCB, custom case, custom
 firmware - from scratch. If you can hold a soldering iron, you can do

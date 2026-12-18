@@ -6,6 +6,7 @@ difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/guide/blob/main/docs/events/README.md
 license: "No license in the source repo"
+finish: false
 ---
 
 # Running an Event

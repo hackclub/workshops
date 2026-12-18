@@ -10,7 +10,7 @@ license: "none"
 ysws: forge
 topics: [Hardware]
 difficulty: beginner
-time: "1 hour"
+time: "2 hours"
 imported: true
 ---
 

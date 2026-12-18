@@ -12,6 +12,7 @@ topics: [Hardware]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+finish: false
 ---
 
 You're going to run into a LOT of issues while working on your project! That's okay - here's some general troubleshooting tips!

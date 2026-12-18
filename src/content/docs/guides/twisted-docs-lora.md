@@ -3,7 +3,7 @@ title: "Make a LoRa Puck!"
 description: "Learn how basic RF boards work, and build your own LoRa puck."
 topics: [Hardware]
 difficulty: intermediate
-time: "3 hours"
+time: "4-5 hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/lora.md
 license: "No license in the source repo"
 ---

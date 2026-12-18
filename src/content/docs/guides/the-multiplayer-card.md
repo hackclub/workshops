@@ -7,7 +7,7 @@ authors:
 ysws: crescent
 topics: [Games]
 difficulty: intermediate
-time: "1 hour"
+time: "3-5 hours"
 source: "https://crescent.hackclub.com/guides/multiplayer"
 ---
 

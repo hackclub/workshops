@@ -10,6 +10,7 @@ topics: [Web]
 difficulty: beginner
 time: "10 minutes"
 imported: true
+finish: false
 ---
 
 _Adapted from [here](https://medium.freecodecamp.com/things-i-wish-someone-had-told-me-when-i-was-learning-how-to-code-565fc9dcb329)_

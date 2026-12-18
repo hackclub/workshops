@@ -7,7 +7,7 @@ authors:
 ysws: macondo
 topics: [Web]
 difficulty: beginner
-time: "30 minutes"
+time: "1-1.5 hours"
 source: "https://macondo.hackclub.com/docs/api-homepage"
 ---
 

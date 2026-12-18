@@ -3,7 +3,7 @@ title: "Sprig for Beginners!"
 description: "Make your first game with Sprig, a tiny pixel-art game console."
 topics: [Games]
 difficulty: beginner
-time: "1 hour"
+time: "n/a"
 source: https://github.com/hackclub/outernet/blob/main/workshops-and-lightning-talks/workshops/sprig.md
 license: "No license in the source repo"
 ---

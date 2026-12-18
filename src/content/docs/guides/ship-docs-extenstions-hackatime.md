@@ -3,7 +3,7 @@ title: Hackatime Extension
 description: Building a time-tracking editor extension for Hackatime
 topics: [Tools]
 difficulty: advanced
-time: "1 day"
+time: "3-5 hours"
 source: https://github.com/hackclub/ship/blob/main/content/docs/extenstions/hackatime.mdx
 license: "No license in the source repo"
 ---

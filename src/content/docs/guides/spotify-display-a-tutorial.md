@@ -12,7 +12,7 @@ ysws: stasis
 topics: [Hardware, CAD]
 languages: ["C++"]
 difficulty: beginner
-time: "1 hour"
+time: "2-3 hours"
 imported: true
 last_checked: 2026-12-18
 ---

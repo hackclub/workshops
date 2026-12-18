@@ -6,6 +6,7 @@ difficulty: advanced
 time: "15 hours total"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/index.mdx
 license: "No license in the source repo"
+finish: false
 ---
 A Tamagotchi you designed yourself: your own circuit board with a screen,
 three buttons, and a buzzer, in a case you modeled and printed. This guide
