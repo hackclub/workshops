@@ -8,8 +8,7 @@ url: "https://docs.ai.hackclub.com/"
 topics: [AI]
 difficulty: beginner
 time: "30 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/95fe506b80a8873c_image.png"
 imported: true
 ---
 
-Listed on jams.hackclub.com/guides and guides.hackclub.com. This guide lives on its own site: [open it](https://docs.ai.hackclub.com/).
+Ai keeps this guide on its own site: [open it](https://docs.ai.hackclub.com/).

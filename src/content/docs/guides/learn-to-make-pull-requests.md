@@ -8,8 +8,7 @@ url: "https://draw-dino.hackclub.com/"
 topics: [Web]
 difficulty: beginner
 time: "15 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/98803600c0d04dc2_image.png"
 imported: true
 ---
 
-Listed on jams.hackclub.com/guides and guides.hackclub.com. This guide lives on its own site: [open it](https://draw-dino.hackclub.com/).
+Draw-dino keeps this guide on its own site: [open it](https://draw-dino.hackclub.com/).
