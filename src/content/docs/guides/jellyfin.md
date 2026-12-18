@@ -12,7 +12,7 @@ ysws: cloudfall
 topics: [Games, Terminal]
 languages: ["Bash"]
 difficulty: beginner
-time: "30 minutes"
+time: "1 hour"
 imported: true
 ---
 

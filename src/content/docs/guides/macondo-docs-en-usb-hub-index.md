@@ -6,6 +6,7 @@ difficulty: intermediate
 time: "6 hours total"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/usb-hub/index.md
 license: "No license in the source repo"
+finish: false
 ---
 # USB Hub Guide
 Made by [@Rudy](https://github.com/Outdatedcandy92)

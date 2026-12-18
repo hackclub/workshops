@@ -12,7 +12,7 @@ ysws: embassy
 topics: [Games]
 languages: ["GDScript"]
 difficulty: beginner
-time: "2 days"
+time: "4-6 hours"
 imported: true
 ---
 

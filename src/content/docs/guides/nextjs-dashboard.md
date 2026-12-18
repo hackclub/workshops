@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["JavaScript"]
 difficulty: beginner
-time: "45 minutes"
+time: "1.5-2 hours"
 imported: true
 ---
 

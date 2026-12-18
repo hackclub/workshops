@@ -6,6 +6,7 @@ difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/guide/blob/main/docs/events/venue.md
 license: "No license in the source repo"
+finish: false
 ---
 
 # Venue Hunting

@@ -8,7 +8,7 @@ source: "https://jams.hackclub.com/batch/3d-armory"
 topics: [CAD]
 languages: ["CAD"]
 difficulty: intermediate
-time: "70 minutes"
+time: "1-2 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-c6t1n4k65-hack-club-bot.vercel.app/0000image__4___1__50.webp"
 imported: true
 ---

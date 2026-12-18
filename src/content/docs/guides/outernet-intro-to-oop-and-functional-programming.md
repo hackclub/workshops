@@ -3,7 +3,7 @@ title: "OOP with Java and Intro to Functional Programming"
 description: "Learn object-oriented programming in Java and the basics of functional programming."
 topics: [Tools]
 difficulty: beginner
-time: "1 hour"
+time: "n/a"
 source: https://github.com/hackclub/outernet/blob/main/workshops-and-lightning-talks/workshops/Intro to OOP and Functional Programming.md
 license: "No license in the source repo"
 ---

@@ -3,7 +3,7 @@ title: "Training a digit recognizing Neural Network with PyTorch"
 description: "Train a neural network in PyTorch that recognizes handwritten digits."
 topics: [AI]
 difficulty: intermediate
-time: "1 hour"
+time: "n/a"
 source: https://github.com/hackclub/outernet/blob/main/workshops-and-lightning-talks/workshops/eggo-emily-pr_workshop.md
 license: "No license in the source repo"
 ---

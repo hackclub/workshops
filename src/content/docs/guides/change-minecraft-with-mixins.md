@@ -9,7 +9,7 @@ license: "none"
 ysws: hackcraft
 topics: [Games]
 difficulty: intermediate
-time: "1 hour"
+time: "2 hours"
 imported: true
 ---
 

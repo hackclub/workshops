@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Hardware, Web]
 languages: ["C++"]
 difficulty: beginner
-time: "1 hour"
+time: "4-6 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-6hqrlop55-hack-club-bot.vercel.app/4youtube_thumbnail.png"
 imported: true
 ---

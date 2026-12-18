@@ -11,6 +11,7 @@ languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+finish: false
 ---
 
 ## Before You Start

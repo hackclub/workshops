@@ -9,7 +9,7 @@ license: "none"
 ysws: forge
 topics: [Hardware, CAD]
 difficulty: beginner
-time: "30 minutes"
+time: "2-3 hours"
 imported: true
 ---
 

@@ -11,6 +11,7 @@ difficulty: beginner
 time: "30 minutes"
 license: "MIT"
 source: "https://github.com/purestellenium/phantom"
+finish: false
 ---
 
 # write a good readme :)

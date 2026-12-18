@@ -11,7 +11,7 @@ license: "none"
 ysws: stasis
 topics: [Hardware, CAD]
 difficulty: beginner
-time: "30 minutes"
+time: "1 hour"
 imported: true
 last_checked: 2026-12-18
 ---

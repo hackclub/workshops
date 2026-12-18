@@ -7,7 +7,7 @@ authors:
 source: "https://jams.hackclub.com/batch/usb-hub"
 topics: [Hardware]
 difficulty: intermediate
-time: "2 hours"
+time: "4-6 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-7x19y609v-hack-club-bot.vercel.app/0usb_hub_jam_thumbnail.png"
 imported: true
 ---

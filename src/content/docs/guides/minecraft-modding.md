@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Games]
 languages: ["Java"]
 difficulty: beginner
-time: "1 hour"
+time: "4-5 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-m4x2nuz66.vercel.app/image.png"
 imported: true
 ---

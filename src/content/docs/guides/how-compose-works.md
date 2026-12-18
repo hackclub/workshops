@@ -13,6 +13,7 @@ topics: [Terminal]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+finish: false
 ---
 
 

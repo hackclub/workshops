@@ -11,6 +11,7 @@ topics: [Terminal]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+finish: false
 ---
 
 Pick one, change it, make it yours. Copying an idea one for one with no changes of your own is not enough, so add a twist.

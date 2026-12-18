@@ -10,7 +10,7 @@ ysws: forge
 topics: [Hardware]
 languages: ["Python"]
 difficulty: beginner
-time: "2-3 hours"
+time: "5-8 hours"
 imported: true
 ---
 

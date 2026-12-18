@@ -8,7 +8,7 @@ source: "https://jams.hackclub.com/jam/ai-travel"
 topics: [AI, Web]
 languages: ["HTML", "JS", "JavaScript"]
 difficulty: intermediate
-time: "60 minutes"
+time: "1.5-2 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-obssy416r-hack-club-bot.vercel.app/00000image__2___1_-2_50.webp"
 slides: "https://www.figma.com/proto/eT0znn6hYdESlhCSfmmwBG/Untitled?type=design&node-id=1-2&t=jECJDbIDCUZQwKjc-1&scaling=contain&page-id=0%3A1&mode=design"
 imported: true

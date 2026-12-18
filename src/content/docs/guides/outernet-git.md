@@ -3,7 +3,7 @@ title: "An Introduction to version control!"
 description: "An introduction to version control with Git."
 topics: [Tools]
 difficulty: beginner
-time: "1 hour"
+time: "n/a"
 source: https://github.com/hackclub/outernet/blob/main/workshops-and-lightning-talks/workshops/git.md
 license: "No license in the source repo"
 ---

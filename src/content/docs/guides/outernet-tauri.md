@@ -3,7 +3,7 @@ title: "Making a Cross-Platform Desktop App with Tauri"
 description: "Build a cross-platform desktop app with Tauri, step by step."
 topics: [Tools]
 difficulty: intermediate
-time: "2 hours"
+time: "n/a"
 source: https://github.com/hackclub/outernet/blob/main/workshops-and-lightning-talks/workshops/tauri.md
 license: "No license in the source repo"
 ---

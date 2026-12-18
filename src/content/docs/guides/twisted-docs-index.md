@@ -3,7 +3,7 @@ title: "USB Hub"
 description: "Design your first custom USB hub PCB from scratch in EasyEDA."
 topics: [Hardware]
 difficulty: intermediate
-time: "4 hours"
+time: "5-7 hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/USB Hub/index.md
 license: "No license in the source repo"
 ---

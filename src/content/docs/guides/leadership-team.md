@@ -10,6 +10,7 @@ topics: [Clubs]
 difficulty: beginner
 time: "15 minutes"
 imported: true
+finish: false
 ---
 
 To put it straight, your leadership team is the most important part of your club. Clubs are nothing more than the people they consist of and, as a result, the people doing the organizing determine whether you succeed or die.
