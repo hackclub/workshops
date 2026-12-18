@@ -35,7 +35,7 @@ But messages and passwords are made of _text_—how can you add and subtract str
 
 Simple: first you turn each character into a _number_.
 
-[Click here to get started.](https://repl.it/@polytrope/vigenere-cipher-starter)
+Click here to get started.
 
 ## The Rotation Cipher
 
@@ -68,7 +68,7 @@ This is called **Modular Math**, and it comes up a lot in cryptography. All it m
 
 Since we have 26 characters, all our numbers are _modulo 26_. Once you hit 26, you go back to 0—so if b=1 and z=25, then `b+z=a`.
 
-Ok, now let’s actually write some code. To start, your python script should look like [this](https://repl.it/@polytrope/vigenere-cipher-starter):
+Ok, now let’s actually write some code. To start, your python script should look like this:
 
 ```python
 # The set of characters we support
@@ -156,7 +156,7 @@ These lines simply call `encrypt_character` with a single-character message and 
 
 Now if you run your script, it should encrypt `s` with `k` and give you `c`!
 
-Your script should now look like [this](https://repl.it/@polytrope/vigenere-cipher-rotate-chars):
+Your script should now look like this:
 
 ```python
 # The set of characters we support
@@ -256,7 +256,7 @@ ciphertext = encrypt(plaintext, keytext)
 
 Now if you run your script it should turn “secret message” into “combodwocckqo”!
 
-Your full script should now look like [this](https://repl.it/@polytrope/vigenere-cipher-rotate-strings):
+Your full script should now look like this:
 
 ```python
 # The set of characters we support
@@ -380,7 +380,7 @@ ciphertext = encrypt(plaintext, keytext)
 
 Now if you run your script, it should encrypt “secretmessage” with “key” to get “ciabirwiqceeo”!
 
-Your script should now look like [this](https://repl.it/@polytrope/vigenere-cipher-encrypt):
+Your script should now look like this:
 
 ```python
 # The set of characters we support
@@ -584,7 +584,7 @@ if not encrypted:
 
 Ok, now if you run your script you should see “!ciabirwiqceeo” decrypted to “secretmessage”!
 
-Your script should now look like [this](https://repl.it/@polytrope/vigenere-cipher-decrypt):
+Your script should now look like this:
 
 ```python
 # The set of characters we support
@@ -740,7 +740,7 @@ Similarly, `\` _also_ has a special meaning inside a string—it’s our escape 
 
 Alright, that’s it! You now have a fully functional Vigenere Cipher!
 
-Your script should now look like [this](https://repl.it/@polytrope/vigenere-cipher-input):
+Your script should now look like this:
 
 ```python
 # The set of characters we support

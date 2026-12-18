@@ -5,7 +5,7 @@ type: link
 authors:
   - { name: "Hack Club", github: "hackclub" }
 url: "https://draw-dino.hackclub.com/"
-topics: [Web]
+topics: [Tools]
 difficulty: beginner
 time: "15 minutes"
 imported: true

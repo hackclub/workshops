@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/ssh"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Make an app that people use over **SSH**! Instead of opening a website, they type one command into their terminal, and your app shows up right there:
 
 ```

@@ -41,11 +41,11 @@ First off, you will need three things to make a persistent Linux USB:
 
 - A computer you are the admin on, running Linux, Windows, etc.
 - A USB drive big enough to install a distro of choice that you don't mind wiping.
-- An ISO image of the distro. I recommend [Lubuntu](https://help.ubuntu.com/community/Lubuntu/GetLubuntu), as it only takes ~3 GB to install and is **insanely fast**. [Linux mint](https://www.linuxmint.com/download.php) is really good if you like Windows 7's user interface. (Choose the Xfce version for slow computers)
+- An ISO image of the distro. I recommend Lubuntu, as it only takes ~3 GB to install and is **insanely fast**. [Linux mint](https://www.linuxmint.com/download.php) is really good if you like Windows 7's user interface. (Choose the Xfce version for slow computers)
 - Some software to create live USBs that supports persistence (more on this later)
-- Please note if you are planning on running this on a computer with only an Nvidia GPU, you _may_ experience problems unless you use an [LTS version of Lubuntu](https://help.ubuntu.com/community/Lubuntu/GetLubuntu/LTS).
+- Please note if you are planning on running this on a computer with only an Nvidia GPU, you _may_ experience problems unless you use an LTS version of Lubuntu.
 
--Alternatively you could use a distro designed to be run on a flash drive like [Puppy Linux](http://puppylinux.org/main/Download%20Latest%20Release.htm#slacko) (use the Slacko version). If are going to use Puppy Linux, . follow Steps one and two, but ignore everything about persistence (Puppy makes your flash drive persistent automatically). **I do not recommend puppy, because the distro is very limited, relatively insecure, and has a terrible UI.** That said, Puppy is very small, and less likely to break a cheap flash drive from rewriting the memory cells too much.
+-Alternatively you could use a distro designed to be run on a flash drive like Puppy Linux (use the Slacko version). If are going to use Puppy Linux, . follow Steps one and two, but ignore everything about persistence (Puppy makes your flash drive persistent automatically). **I do not recommend puppy, because the distro is very limited, relatively insecure, and has a terrible UI.** That said, Puppy is very small, and less likely to break a cheap flash drive from rewriting the memory cells too much.
 
 **Please note: You must get the 32-bit version of the distros to run on older 32-bit machines, but your RAM will be generally limited to under 4 GB.**
 
@@ -65,13 +65,11 @@ Next open your program of choice, select the USB drive you intend to use **Be ca
 
 Select the ISO file you downloaded earlier, and make sure to set as much persistent storage as you want under the persistent storage option. **Do not hit the download button in LiLi/UUI** pressing that will redownload the ISO image, and will download an outdated version of it.
 
-![click here](https://cdn.hackclub.com/rescue?url=https://cloud-p4j5ezs93-hack-club-bot.vercel.app/0nlHHvmJ.png)
 
 At this moment you will only be able to set 4 GB of storage, but that is normal, and is due to the FAT32 filesystem. We will fix this later. Install the ISO to your flash drive, and find something to do while it loads.
 
 Your config should look something like this:
 
-![ignore the weird name of my flash drive, I did this like 50 times](https://cdn.hackclub.com/rescue?url=https://cloud-3bvdxvlx1-hack-club-bot.vercel.app/00uL8YKH.jpg)
 
 Please note: If you are using Unetbootin on Windows, the program will appear unresponsive, and Windows will tell you this. The installation should keep going, unless the program actually did crash. Just be patient, wait at least 20 minutes and the installation should finish.
 
@@ -93,11 +91,9 @@ If it is still there: awesome!
 
 The first thing to do is boot into a copy of Linux other than the one on your new portable Linux drive, and then plug in your persistent USB. On the USB drive, there should be a file called casper-rw; delete it. **WARNING:** that is where your stored files go on the persistent drive, so backup anything on the portable drive before hand. Next open up (and download) the program GParted (or some alternative). Once in it, select your hard drive and right click on it. You will see the option to unmount; choose it.
 
-![What you should see (more or less.)](https://cdn.hackclub.com/rescue?url=https://cloud-pp74lltth-hack-club-bot.vercel.app/0ViVyqsn.png)
 
 After you unmount, right click again, and click resize. Then resize the partition on your persistent USB drive to the smallest possible size. Also make sure the partition has 0 MiB preceding it, so your new storage partition can use all of the free space.
 
-![Should look like this](https://cdn.hackclub.com/rescue?url=https://cloud-gfib5x5y3-hack-club-bot.vercel.app/0blYp32b.png)
 
 Now all we have to do is create a new casper-rw partition instead of a file! We will do this by right clicking on the unallocated space and creating a new partition. Set the file system to ext4, and then label it as `casper-rw`.
 
@@ -113,7 +109,6 @@ Once the setup finishes open a terminal (Ctrl + Alt + T) and type the following 
 
 You will see something like this:
 
-![Checking available space](https://cdn.hackclub.com/rescue?url=https://cloud-4pq4bp0xq-hack-club-bot.vercel.app/0syLOs0h.jpg)
 
 Check that under the `Avail` column you see a value similar to the available space of the USB. If you still see 4 GB or similar, repeat the partitioning step.
 

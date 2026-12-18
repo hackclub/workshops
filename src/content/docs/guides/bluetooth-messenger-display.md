@@ -11,8 +11,9 @@ license: "none"
 ysws: stasis
 topics: [Hardware, CAD]
 difficulty: beginner
-time: "30 minutes"
+time: "1 hour"
 imported: true
+last_checked: 2026-12-18
 ---
 
 
@@ -157,6 +158,8 @@ At this stage you have creative freedom — make cool shapes appear, tell a shor
 Install Arduino IDE, then go to **Tools → Board → Boards Manager** and search for `esp32`. The WeMos D1 Mini uses an ESP32 chip. Once installed, navigate to **Board → esp32 → WEMOS D1 MINI ESP32**.
 
 From here, write your firmware! You can use the `BluetoothSerial` library to receive messages over Bluetooth and the `Adafruit_SSD1306` library to display them on the OLED.
+
+Note: the firmware for this step is not written yet.
 
 ---
 

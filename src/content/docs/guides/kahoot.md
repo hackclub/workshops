@@ -62,7 +62,7 @@ On the day, load the slideshow from [here](https://workshop-deck-playground.hack
 
 Run the slideshow through, make sure to give the attendees time to type out their code. 
 
-Make sure that the students **fork** the starter repo at: https://hack.af/kahoot-repl
+Make sure that the students **fork** the starter repo
 
 When you reach the `Let's give it a go!` slide, pass your students the Kahoot code and let them run their programs. 
 Load up Kahoot's reports tab and show the student's scores.
@@ -115,8 +115,8 @@ Lastly, run the hacking section for students and do a demo for them. Be prepared
 
 Here are some samples:
 
-- [Spam Kahoot with loads of new users](https://repl.it/@sampoder/spam-kahoooot), it repeats the join command 100 times or up until we get rate limited by Kahoot.
-- [Send the Rick Roll lyrics to Kahoot](https://repl.it/@sampoder/rickroll-kahoot), it has a string of the song lyric and then splits that into an array and then loops over that array and joins with the username being a song lyric line.
-- [A Custom Kahoot CLI](https://repl.it/@sampoder/kahoot-custom-client), when a new question comes in it presents the choice and then takes in user input for the answer.
+- Spam Kahoot with loads of new users, it repeats the join command 100 times or up until we get rate limited by Kahoot.
+- Send the Rick Roll lyrics to Kahoot, it has a string of the song lyric and then splits that into an array and then loops over that array and joins with the username being a song lyric line.
+- A Custom Kahoot CLI, when a new question comes in it presents the choice and then takes in user input for the answer.
 
 Hope you enjoyed! Message me (@sampoder) on Slack if you need help / have feedback :D

@@ -12,6 +12,7 @@ topics: [Hardware]
 difficulty: intermediate
 time: "4+ hours"
 imported: true
+last_checked: 2026-12-18
 ---
 
 Made by @Kai Pereira
@@ -629,7 +630,7 @@ Now try to challenge yourself in your next endeavor, and don't just make another
 
 Feel free to also modify this board you've created to include an LED matrix, motor drivers, literally whatever your heart desires.
 
-I hope you learned alot, if you want to checkout some of the other stuff I've created, check out my projects on [GitHub](https://github.com/KaiPereira) or my personal website https://kaipereira.com/! 
+I hope you learned alot, if you want to checkout some of the other stuff I've created, check out my projects on [GitHub](https://github.com/KaiPereira) or my personal website https://kaipereira.com/ 
 
 Now if you want to stick around, we're going to go through assembling your PCB, if you didn't want to get JLC to do PCBA!
 
@@ -686,4 +687,4 @@ I started by soldering my 0.1uF caps, because there's quite a few of them, but y
 
 Yes, it's SMALL, and takes lots of time. If you're currently working on this, shoot me a DM on slack **@KaiPereira**, I'd love to see how you're doing!
 
-I haven't finished the rest of soldering my board, but it'll be added soon :D
+The rest of the soldering steps are not written yet.

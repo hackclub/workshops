@@ -482,10 +482,9 @@ Like with previous workshops, let's set up a link that you can share with others
 
 ## Hacking
 
-Now is the chance to make this project yours! For inspiration, you can look [here](http://jevinsidhu.github.io/thugify/) to see an example of what you can do.
-
+Now is the chance to make this project yours! 
 ## Thanks for completing our workshop ❤
 
 ![cipher-squad](https://cdn.hackclub.com/rescue?url=https://cloud-p7ic0tocj-hack-club-bot.vercel.app/1cipher-squad.jpg)
 
-Move on to the [Cringe 101 Workshop](../cringe_101/) afterwards!
+Move on to the Cringe 101 Workshop afterwards!

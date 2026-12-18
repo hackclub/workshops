@@ -221,4 +221,4 @@ bun run deploy
 
 Log in, follow the steps, and that's it. It'll give you a URL where it's deployed, no need to go through any other deployment steps. Also, remember to run `bunx wrangler d1 execute MY_DB --remote --file init.sql --yes` to update your production database with your newest schema.
 
-Remember to check the [requirements](https://raspapi.hackclub.com/guides/about) before submitting!
+The RaspAPI requirements no longer apply, since that program has ended.

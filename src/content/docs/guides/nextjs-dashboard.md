@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["JavaScript"]
 difficulty: beginner
-time: "45 minutes"
+time: "1.5-2 hours"
 imported: true
 ---
 
@@ -17,17 +17,17 @@ imported: true
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different. Glitch no longer hosts projects, so use another host, such as [GitHub Pages](https://pages.github.com), where it mentions Glitch.
 :::
 
-_(Note: this workshop assumes you have the React/Next.js skills explained in the [Next.js Starter](/nextjs_starter) workshop.)_
+_(Note: this workshop assumes you have the React/Next.js skills explained in the Next.js Starter workshop.)_
 
 For your Next(.js) steps, we’re building a personal dashboard with React & Next.js that shows weather, news headlines, & whatever else you want. Let’s get going!
 
 ![Project preview screenshot](https://cdn.hackclub.com/rescue?url=https://cloud-8tm3h0hix-hack-club-bot.vercel.app/0project.png)
 
-[**See the live demo**](https://nextjs-dashboard.glitch.me)
+**See the live demo**
 
 ## Getting started
 
-To get started, create a new Node project on the code editor of your choice, with three dependencies: `next`, `react`, & `react-dom`. Or, [remix this on Glitch](https://glitch.com/~hackclub-next-starter).
+To get started, create a new Node project on the code editor of your choice, with three dependencies: `next`, `react`, & `react-dom`.
 
 Remember, `pages/index.js` is the most important file. Whatever is returned by `export default () => (…)` gets rendered on your homepage.
 

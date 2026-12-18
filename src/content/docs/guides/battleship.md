@@ -24,7 +24,7 @@ In this workshop, we're going to make a fully-functional implementation of the p
 
 <img src="https://media.tenor.com/images/b9fa70678047d351c42397a375b222e9/tenor.gif" width="400" alt="Battleship Gif">
 
-[Final Demo and Code](https://repl.it/@CosmicSnowman/Battleship-Workshop#main.cs)
+Final Demo and Code
 
 ## Getting started
 
@@ -641,8 +641,8 @@ class MainClass {
 
 The fun doesn't stop here! Here are some ways you can expand on this project:
 
-- [Add More Ships](https://repl.it/@CosmicSnowman/Battleship-Workshop-Expanded-1#main.cs)
-- [Add Color](https://repl.it/@CosmicSnowman/Battleship-Workshop-Expanded-2#main.cs)
-- [Add the Option to Play Again](https://repl.it/@CosmicSnowman/Battleship-Workshop-Expanded-3#main.cs)
+- Add More Ships
+- Add Color
+- Add the Option to Play Again
 
 Happy hacking!

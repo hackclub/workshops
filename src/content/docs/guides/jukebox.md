@@ -11,7 +11,7 @@ license: "MIT"
 ysws: highway
 topics: [Games]
 difficulty: beginner
-time: "30 minutes"
+time: "4-6 hours"
 imported: true
 ---
 
@@ -36,7 +36,7 @@ The brains of this project is a [Raspberry Pi Zero 2 W](https://www.adafruit.com
 
 ### Software
 
-The [Python script I have](https://github.com/danieliscrazy/jukebox.py) is clunky, probably not efficient, and partially AI generated, but it gets the job done. For every song/disc/NFC tag, I just repeat the code. These are the songs themselves:
+The Python script I have is clunky, probably not efficient, and partially AI generated, but it gets the job done. For every song/disc/NFC tag, I just repeat the code. These are the songs themselves:
 
 ```
 

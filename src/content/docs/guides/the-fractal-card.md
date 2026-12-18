@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/fractal"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Make a shape with infinite detail! Zoom in on the edge of the Mandelbrot set and there’s more, and then more, and then more… forever.
 
 ## What counts
@@ -59,7 +64,7 @@ while (i < maxIterations && a * a + b * b <= 4) {
 
 ## Going further
 
-- **L-systems.** Start with a short string, keep replacing letters with patterns, then draw the result with turtle graphics. With the right rules you get ferns, trees and seaweed that look shockingly real. *The Algorithmic Beauty of Plants* is free on [algorithmicbotany.org](http://algorithmicbotany.org/papers/#abop).
+- **L-systems.** Start with a short string, keep replacing letters with patterns, then draw the result with turtle graphics. With the right rules you get ferns, trees and seaweed that look shockingly real. *The Algorithmic Beauty of Plants* is free on algorithmicbotany.org.
 - **3D fractals.** The Mandelbulb, the Menger sponge and friends are drawn with raymarching and distance estimators. Inigo Quilez’s articles at [iquilezles.org](https://iquilezles.org) explain how.
 - **Fractal landscapes.** Stack noise on top of smaller noise to get mountains with detail at every scale. Look up **fractal Brownian motion**, or the diamond-square algorithm.
 - **The Buddhabrot.** Instead of colouring the pixels, trace the paths of points as they escape the Mandelbrot set. You’ll see why it’s called that!

@@ -33,7 +33,7 @@ Because ... who doesn't like jokes?
 
 ![A gif that says no idea](https://cdn.hackclub.com/rescue?url=https://cloud-grdpgs1h5.vercel.app/0giphy.gif)
 
-You wanna see how the final app looks? Here's the [link](https://uwu.aaryanporwal.repl.run/) to the live demo, and here's the [link](https://repl.it/@aaryanporwal/uwu) to the source code.
+You wanna see how the final app looks? Here's the link to the live demo, and here's the link to the source code.
 
 ## Part 1: The Prerequisites
 
@@ -255,7 +255,7 @@ Let's take a look at two super cute libraries that you can add to your app:
 
 Now try to implement both of them in your app, first try on your own using the documentation, but if you fail to do so, or you want some inspiration:
 
-[Take a look here](https://repl.it/@aaryanporwal/chalk-boxen#joke-genie.js)
+Take a look here
 
 ### API Documentation
 
@@ -265,15 +265,15 @@ Take a look at the docs [here](https://icanhazdadjoke.com/api) and try to add mo
 
 - Want a taste of wisdom each day, straight from an owl 🦉 ?
 
-    Check out [QOTD](https://QOTD.aaryanporwal.repl.run) - QuoteOfTheDay app that works similar to the above workshop, and uses a REST [API](https://quotes.rest/qod). 
+    Check out QOTD - QuoteOfTheDay app that works similar to the above workshop, and uses a REST [API](https://quotes.rest/qod). 
 
-    Source Code for QOTD is [here](https://repl.it/@aaryanporwal/QOTD)
+    Source Code for QOTD is here
 
 - Wanna know today's weather 🌧 before heading out, right in your terminal?
 
-    Check out [Weather-CLI](https://weather-cli.aaryanporwal.repl.run/) - A simple weather CLI app, which uses [OpenWeather](https://openweathermap.org/). Open weather's API is very powerful and also requires an api key to use. Nowadays a lot of APIs require API keys, this example can help you understand how to use them.
+    Check out Weather-CLI - A simple weather CLI app, which uses [OpenWeather](https://openweathermap.org/). Open weather's API is very powerful and also requires an api key to use. Nowadays a lot of APIs require API keys, this example can help you understand how to use them.
 
-    Source Code for Weather CLI is [here](https://repl.it/@aaryanporwal/weather-cli)
+    Source Code for Weather CLI is here
         
 
 ## What You've Learnt
@@ -294,9 +294,9 @@ Here are some resources to help you in your CLI-ninja 🥷  journey:
 
 ## Apps Built By Our Hack Club Hackers
 
-1. Khushraj Rathod built the whole app not only in [Node.js](https://repl.it/@aaryanporwal/CLIIDK) but also in [Deno](https://github.com/KhushrajRathod/dadjoke) using Typescript!
-2. [Tanishq Soni](https://repl.it/@tanishqsoni/cli-tool#email.js) built a random e-mail generator!
-3. [Faisal Sayed](https://repl.it/@FaisalSayed1/BrightSneakyDiskdrive) wonderfully used `chalk` to _beautify_ the app!
+1. Khushraj Rathod built the whole app not only in Node.js but also in Deno using Typescript!
+2. Tanishq Soni built a random e-mail generator!
+3. Faisal Sayed wonderfully used `chalk` to _beautify_ the app!
 
 ## Sharing With The Community
 

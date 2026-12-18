@@ -7,7 +7,7 @@ authors:
 url: "https://kaipereira.com/journal/build-a-devboard"
 topics: [Hardware]
 difficulty: intermediate
-time: "Long"
+time: "2-3 hours"
 thumbnail: "https://kaipereira.com/images/devboard/Pasted%20image%2020250930162537.png"
 imported: true
 ---

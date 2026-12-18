@@ -92,7 +92,6 @@ for i in range(9):
 plt.tight_layout()
 ```
 
-![examples of correct predictions](https://cdn.hackclub.com/rescue?url=https://cloud-lc775uvcv.vercel.app/3kerasmnist_9_0.png)
 
 The `plt.imshow` function converts the digit matrix (all the images are stored as matrices, as we'll soon see) into a visible image. Curious to see what the raw data looks like? Let's take a look. Add these two `print` statements in a new cell and click the Play button to run the cell.
 
@@ -510,7 +509,6 @@ plt.tight_layout()
 ```
 
 
-![example of correct predictions](https://cdn.hackclub.com/rescue?url=https://cloud-lc775uvcv.vercel.app/5kerasmnist_38_0.png)
 
 
 
@@ -525,7 +523,6 @@ plt.tight_layout()
 ```
 
 
-![examples of incorrect predictions](https://cdn.hackclub.com/rescue?url=https://cloud-lc775uvcv.vercel.app/1kerasmnist_39_0.png)
 
 
 I find it super interesting to see how numbers that even people might mix up causes trouble for our neural network too! 
@@ -535,7 +532,7 @@ I find it super interesting to see how numbers that even people might mix up cau
 Congratulations on crafting your first neural network! I hope this project has kickstarted your interest in machine learning. Here are a few ways you can extend this project or use the same process we used in this workshop to solve other problems.
 
 *   [Connect the model with a website](https://workshops.hackclub.com/teachable_machine/)
-*   [Add a digit drawing interface with TensorFlow.js](https://digit-recognition.ixartz.com/)
+*   Add a digit drawing interface with TensorFlow.js
 *   [Create an MNIST API using TensorFlow Serving](https://www.tensorflow.org/tfx/tutorials/serving/rest_simple)
 
 Happy hacking!

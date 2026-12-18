@@ -24,7 +24,7 @@ Have you ever played an RPG or text adventure game and thought that it would be 
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-8uexi5mju.vercel.app/01200px-dialog_tree_example.svg.png" width="900" alt="Dialogue Tree Visualization Example">
 
-[Final Demo and Code](https://repl.it/@CosmicSnowman/DialogueTree#main.cs)
+Final Demo and Code
 
 ## Getting started
 
@@ -480,8 +480,8 @@ public class Choice
 
 The fun doesn't stop here! Here are some ways you can expand on this proejct:
 
-- [Make Certain Paths Hidden](https://repl.it/@CosmicSnowman/Dialogue-Tree-Expanded-1#main.cs)
-- [Add Color to the Text](https://repl.it/@CosmicSnowman/Dialogue-Tree-Expanded-2#main.cs)
-- [Add a Bravery Value to Restrict Paths](https://repl.it/@CosmicSnowman/Dialogue-Tree-Expanded-3#main.cs)
+- Make Certain Paths Hidden
+- Add Color to the Text
+- Add a Bravery Value to Restrict Paths
 
 Happy hacking!

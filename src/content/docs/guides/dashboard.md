@@ -24,11 +24,7 @@ What you'll be building:
 
 Links to a live demo and the final code below. This workshop should take around an hour.
 
-[**Live Demo**](https://Dashboard-Workshop--thompsg20.repl.co)
-
-[**Final Code**](https://repl.it/@thompsg20/Dashboard-Workshop)
-
-Have you heard of an API? Basically, an API, or an application program interface, is a set of protocols or routines that can help you build a software project. Often, APIs are available to use through companies that allow anyone access to their services. For example, one can make an app to search tweets with a [Twitter API](https://dev.twitter.com/docs), or one could even use the [Spotify API](https://developer.spotify.com/showcase/) to grab the latest music data.
+Have you heard of an API? Basically, an API, or an application program interface, is a set of protocols or routines that can help you build a software project. Often, APIs are available to use through companies that allow anyone access to their services. For example, one can make an app to search tweets with a [Twitter API](https://dev.twitter.com/docs), or one could even use the [Spotify API](https://developer.spotify.com/documentation/web-api) to grab the latest music data.
 
 In this project, we'll be building a personal dashboard with a couple widgets that will display:
 
@@ -96,7 +92,7 @@ We'll be keeping our markup really simple. Along with our basic tags, we'll be i
 </html>
 ```
 
-Take a look at the [Personal Website](https://hackclub.com/workshops/personal_website/) workshop to learn more about basic HTML markup, if you haven't already.
+Take a look at the [Personal Website](../personal-website/) workshop to learn more about basic HTML markup, if you haven't already.
 
 ## Part III: The functions
 
@@ -115,7 +111,7 @@ function loadDate() {
 }
 ```
 
-Hack Club has published several workshops in JavaScript and jQuery. The [That Was Easy](../that_was_easy/) workshop uses simple jQuery to communicate with a button element. To learn some basics of JavaScript functions and variables, take a look at the [Geometric Pattern](../geometric_pattern/) or [Dodge](../dodge/) workshop.
+Hack Club has published several workshops in JavaScript and jQuery. The [That Was Easy](../that-was-easy/) workshop uses simple jQuery to communicate with a button element. To learn some basics of JavaScript functions and variables, take a look at the [Geometric Pattern](../geometric-pattern/) or [Dodge](../dodge/) workshop.
 
 Moving on, we come to the weather function. Let's start by creating a function and assigning variables to our `weather id`, `url`, and `apiKey`.
 
@@ -322,7 +318,7 @@ Feel free to change up the styles to your liking!
 
 ## Part V: Publishing, sharing, and improving
 
-To conclude this project, be sure to press **Run** so that the URL gives the most recent website. Now you're excellent to share your dashboard at `https://REPL_NAME--USERNAME.repl.co`
+To conclude this project, be sure to press **Run** so that the URL gives the most recent website. Now you're ready to share your dashboard at the URL Replit gives you.
 
 Then, make sure to share your project using the `#ship` channel on Slack!
 

@@ -10,6 +10,7 @@ topics: [Clubs]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+finish: false
 ---
 
 :::caution[Some tools have changed]

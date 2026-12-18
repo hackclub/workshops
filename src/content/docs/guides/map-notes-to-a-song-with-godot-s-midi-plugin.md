@@ -9,7 +9,7 @@ license: "none"
 ysws: shredder
 topics: [Games]
 difficulty: intermediate
-time: "1 hour"
+time: "2-3 hours"
 imported: true
 ---
 

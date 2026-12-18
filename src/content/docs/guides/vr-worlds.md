@@ -20,14 +20,14 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop, you'll learn how to create your own VR World using [A-Frame](https://aframe.io/), a web framework for building 3D/AR/VR experiences.
 
-Here is the [live demo](https://vr-world.wollygfx.repl.co/) and the [source code](https://repl.it/@wollygfx/VR-World#index.html) of what we are making:
+Here is the live demo and the source code of what we are making:
 ![VR World](https://cdn.hackclub.com/rescue?url=https://cloud-rk4ys3373.vercel.app/0image.png)
 
 ## Set-up
 
 This workshop requires a very basic knowledge of HTML. Don’t worry if you get stuck at some point in the workshop, everything is explained the best way for you to understand!
 
-For this workshop we will use Repl.it, a free, online code editor. Click [here](https://repl.it/languages/html) to get started with a new HTML project on repl.it.
+For this workshop we will use a free, online code editor, such as [vscode.dev](https://vscode.dev). Create a new HTML project to get started.
 
 ![Setup](https://cdn.hackclub.com/rescue?url=https://cloud-qbmylslty.vercel.app/0image.png)
 

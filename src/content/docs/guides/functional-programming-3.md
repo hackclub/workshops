@@ -19,7 +19,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Welcome to the workshop. This is part-3 of the functional programming with js series.
 
-In this part, we will learn how to work with Arrays in Functional Programming. If you haven’t gone through [part-2](../functional_programming_2) then I strongly recommend checking it out first.
+In this part, we will learn how to work with Arrays in Functional Programming. If you haven’t gone through [part-2](../functional-programming-2/) then I strongly recommend checking it out first.
 
 <img alt="Functional Programming Intro" src="https://cdn.hackclub.com/rescue?url=https://cloud-id64d2gzs.vercel.app/0image.png" width="400px" />
 
@@ -41,7 +41,7 @@ You don't need to be a Guru in these topics, a basic understanding of them is mo
 
 ### Fork It :-
 
-I will be using [repl.it](https://repl.it/) as my workspace for this workshop, You can fork my repl from [here](https://repl.it/@HARSHBAJPAI1/Arrays-with-Ramda#index.js).
+I will be using [repl.it](https://repl.it/) as my workspace for this workshop, You can fork my repl from here.
 
 ### Nah! would do it myself (:
 
@@ -69,7 +69,7 @@ npm install ramda
 
 ## Hello Ramda!
 
-So, we have already discussed Ramda in our [first part](../functional_programming_1). We will use its pre-built functions to implement functional programming. No one wants to re-invent the wheel ( although some people might! ) and wants to make the car instead.
+So, we have already discussed Ramda in our [first part](../functional-programming-1/). We will use its pre-built functions to implement functional programming. No one wants to re-invent the wheel ( although some people might! ) and wants to make the car instead.
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-847umy3yj.vercel.app/0image.png" alt="Ramda js Image" width="500px" />
 
@@ -300,7 +300,6 @@ Here, we discussed how to use Arrays with Ramda. The benefit of using Arrays wit
 
 Ramda has a universe of functions to deal with Arrays, go to its docs and search for functions labeled list ( you can type list in the search bar ). Try learning some more functions from there because learning must never stop!
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-hyxvls54w.vercel.app/0image.png" alt="Explore Image" width="400px" />
 
 ## Thanks!
 

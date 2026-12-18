@@ -8,7 +8,7 @@ source: "https://workshops.hackclub.com/orpheus/"
 license: "CC BY-SA 4.0"
 topics: [Web]
 difficulty: beginner
-time: "45 minutes"
+time: "10 minutes"
 imported: true
 ---
 

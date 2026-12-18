@@ -25,7 +25,7 @@ What kind of crazy black magic lets computers draw these things?? It must be lik
 
 WRONG. Fractal renderers are _ridiculously_ simple—and to prove it, you're going to write one.
 
-[**Click here to get started.**](https://repl.it/@polytrope/julia-fractals-starter)
+**Click here to get started.**
 
 _You should start with this simple HTML document:_
 
@@ -176,7 +176,7 @@ Now if you run the page and mouse over the canvas, you should see `constant` upd
 
 ![Selecting points on the complex plane](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_constant.gif)
 
-Your whole script should look like [this](https://repl.it/@polytrope/julia-fractals-complex-plane):
+Your whole script should look like this:
 
 ```html
 <script>
@@ -305,7 +305,7 @@ Now if you run the page, you should see little colored pixels show up as you mou
 
 ![Drawing in pixels on the complex plane](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_pixels.gif)
 
-Your script should now look like [this](https://repl.it/@polytrope/julia-fractals-drawing-pixels):
+Your script should now look like this:
 
 ```html
 <script>
@@ -517,7 +517,7 @@ Now we have a `blue` value for our color, which shows `math.abs(point)`. If you 
 
 Think about the colors you see—why _these_ colors? Why is the blue in a circle? Why is one corner white?
 
-Your script should now look like [this](https://repl.it/@polytrope/julia-fractals-drawing-plane):
+Your script should now look like this:
 
 ```html
 <script>
@@ -702,7 +702,7 @@ Now if your run your page, you should see a grayscale Julia fractal that morphs 
 
 ![A grayscale render of the Julia Set](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_gray.gif)
 
-Your whole script should now look like [this](https://repl.it/@polytrope/julia-fractals-julia-set):
+Your whole script should now look like this:
 
 ```html
 <script>
@@ -944,7 +944,7 @@ Now if you run the page, you should be able to set the `constant` value and pan 
 
 ![Panning around the rendered fractal](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_pan.gif)
 
-Your full script should look like [this](https://repl.it/@polytrope/julia-fractals-click-pan):
+Your full script should look like this:
 
 ```html
 <script>
@@ -1194,7 +1194,7 @@ Now if you run the page, you should be able to zoom in on the image with every c
 
 ![Zooming in on the Julia Set](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_zoom.gif)
 
-Your final script should look like [this](https://repl.it/@polytrope/julia-fractals-click-zoom):
+Your final script should look like this:
 
 ```html
 <script>
@@ -1367,7 +1367,7 @@ Your final script should look like [this](https://repl.it/@polytrope/julia-fract
 
 There are all kinds of fractals.
 
-You can make [fractal trees](https://hackclub.com/workshops/tree_machine):
+You can make fractal trees:
 
 ![An animated fractal tree](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/fractal_tree.gif)
 

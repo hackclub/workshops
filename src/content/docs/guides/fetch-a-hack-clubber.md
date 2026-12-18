@@ -56,7 +56,7 @@ From this object, we can get my Scrapbook username (which we can use to identify
 
 ### Getting started
 
-To help you out, I've prepared some [starter code](https://repl.it/@sampoder/fetchahackclubberstarter). Open it up with Repl.it (Google Docs for coding) and then fork it so we can get coding!
+To help you out, I've prepared some starter code. Open it up with Repl.it (Google Docs for coding) and then fork it so we can get coding!
 
 Click `Run ➤` and you'll see what our interface is going to look like. Right now, it's just introducing me ([@sampoder](https://github.com/sampoder))
 
@@ -254,8 +254,8 @@ With great data, comes great oppourtinity! There's a lot we can do with this dat
 
 Not sure where to go, here a few examples of next steps:
 
-* Using the custom CSS from Scrapbook, [this version of the project](https://meet-hackclub.vercel.app) makes each profile more personal!
-* Want to get a specific user? I've built a version that allows you to do that by appending their username to the URL, [find me here](https://meet-hackclub.vercel.app/sampoder). 
-* What more data could we get? We could get a post of their's from Scrapbook, like [I did here](https://meet-hackclub.vercel.app/post-ver)!
+* Using the custom CSS from Scrapbook, this version of the project makes each profile more personal!
+* Want to get a specific user? I've built a version that allows you to do that by appending their username to the URL, find me here. 
+* What more data could we get? We could get a post of their's from Scrapbook, like I did here!
 
 Make something cool? Awesomeeee!!!! Share it on [#ship](https://hackclub.slack.com/archives/C0M8PUPU6/) in the Slack and tag me with [@sampoder](https://hackclub.slack.com/archives/DT08DHJKF/)!

@@ -11,7 +11,7 @@ license: "MIT"
 ysws: highway
 topics: [CAD]
 difficulty: intermediate
-time: "4+ hours"
+time: "30-45 minutes"
 imported: true
 ---
 

@@ -12,11 +12,10 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-kv2ikdnkl.vercel.app/0image.png"
 imported: true
+last_checked: 2026-12-18
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
+Updated for current tools (checked 2026-12-18).
 
 In this workshop we'll be learning how to push your website on GitHub (a website that provides hosting for software development and version control using Git), and host it on [Netlify](https://www.netlify.com) with a custom domain from [Namecheap](https://www.namecheap.com).
 
@@ -38,42 +37,28 @@ In this workshop we'll be learning how to push your website on GitHub (a website
 
 1. A GitHub Account (it's just as easy as signing up for any other website!)
 
-2. Next, we need [GitHub's student developer pack](https://education.github.com/pack) for this workshop so that we can take advantage of Namecheap's free 1 year custom domain name. You can use Hack Club's [Hack Pack](https://toolbox.hackclub.com/hack_pack) to instantly get approved for GitHub's student developer pack!
+2. Next, we need [GitHub's student developer pack](https://education.github.com/pack) for this workshop so that we can take advantage of Namecheap's free 1 year custom domain name. You can use Hack Club's Hack Pack to instantly get approved for GitHub's student developer pack!
 
-3. A little knowledge about Git, a [Version Control System](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjH7_P0vrTuAhUq8HMBHVoED4EQFjAHegQICBAC&url=https%3A%2F%2Fgit-scm.com%2Fbook%2Fen%2Fv2%2FGetting-Started-About-Version-Control&usg=AOvVaw2i8t1TR6X9msRpOdHt0zOJ).
+3. A little knowledge about Git, a [Version Control System](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control).
 
 That's all we need for this workshop!
 
 ## Part 2: Create a React Website
 
-In this workshop we'll be using a boilerplate [React](https://reactjs.org) app, but if you already have a website ready, you can skip to Part 3!
+In this workshop we'll be using a boilerplate [React](https://react.dev) app, but if you already have a website ready, you can skip to Part 3!
 
-Begin by visiting [repl.it/languages/html](https://repl.it/languages/html).
-
-![Selecting html,css,js from language dropdown and clicking on create repl](https://cdn.hackclub.com/rescue?url=https://cloud-cmhr0swki.vercel.app/0image.png)
-
-You should see something like this:
-
-![Repl.it workspace](https://cdn.hackclub.com/rescue?url=https://cloud-8bei8bskq.vercel.app/0image.png)
-
-Now in the bottom right black section above, click on "Shell":
-
-![Selecting shell](https://cdn.hackclub.com/rescue?url=https://cloud-jalq6znct.vercel.app/0image.png)
-
-This is our repl.it instance's shell (or terminal), it should look like this:
-
-![Shell screen](https://cdn.hackclub.com/rescue?url=https://cloud-ifryxtexs.vercel.app/0image.png)
-
-In the shell, type:
+Create React App is deprecated, so we'll use [Vite](https://vite.dev) instead. You need [Node.js](https://nodejs.org) installed (it includes `npm`). Then open a terminal, either on your computer or in a [GitHub Codespace](https://github.com/features/codespaces), and type:
 
 ```shell
-npx create-react-app my-awesome-app
+npm create vite@latest my-awesome-app -- --template react
 cd my-awesome-app
+npm install
+npm run dev
 ```
 
-It'll take 2-3 minutes for it to complete. This will essentially pull up boilerplate React code. After the completion, you'll see a folder in your repl.it instance inside, which will be our React app!
+It'll take a minute or two for it to complete. This will pull up boilerplate React code. The `npm run dev` command starts a preview of your app at `http://localhost:5173`. Open that address in your browser to see it, and press <kbd>Ctrl+C</kbd> in the terminal when you want to stop it.
 
-Now let's initialize a git repo in our app and make a commit. Head over to your repl.it's shell and type:
+Now let's initialize a git repo in our app and make a commit. Stop the preview if it's still running, then type:
 
 ```shell
 git init
@@ -85,15 +70,15 @@ This will throw an error, asking for your name and email address. To remove this
 
 ```shell
 git config --global user.email "<your email>"
-git config --global user.name "your name>"
+git config --global user.name "<your name>"
 git commit -m "Initial Commit"
 ```
 
-> Note that the `npx create-react-app` command automatically makes a git repo and makes a commit for you, but this doesn't happen if you run it on repl.it
+> Note that `npm create vite@latest` doesn't make a git repo for you, so the `git init` steps above are still needed.
 
 ## Part 3: Pushing to GitHub
 
-Now, create a new [GitHub repo](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/about-repositories) and upload your project to GitHub.
+Now, create a new [GitHub repo](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-new-repository) and upload your project to GitHub.
 
 * Open [GitHub](https://www.github.com), sign-in, and then click on the "New" button in the top left:
 
@@ -106,20 +91,24 @@ Now, create a new [GitHub repo](https://docs.github.com/en/free-pro-team@latest/
 * After creating the repository, you should see the following screen:
 
  ![Click on the clipboard sign on the push an existing repo code](https://cdn.hackclub.com/rescue?url=https://cloud-98lmwa0ha.vercel.app/0image.png)
- 
+
  Click on the clipboard sign on the right side of the "..or push an existing ..." to copy the code.
 
- >The code we copied tells our repl.it's git where our "remote" is or in other words, where and on which branch should the git repository be "pushed".
+ >The code we copied tells our local git where our "remote" is or in other words, where and on which branch should the git repository be "pushed".
 
-* Next, head over to your repl.it instance's shell and type `cd my-awesome-app` to change directory and paste in the code that we copied earlier from GitHub
+* Next, go back to your terminal, make sure you are inside your project folder (`cd my-awesome-app` if you're not), and paste in the code that we copied earlier from GitHub.
 
-![pasting the code in repl.it's shell](https://cdn.hackclub.com/rescue?url=https://cloud-m6l8fjvw5.vercel.app/0image.png)
+![pasting the code in the terminal](https://cdn.hackclub.com/rescue?url=https://cloud-m6l8fjvw5.vercel.app/0image.png)
 
-After executing the code, git will ask for your GitHub's username and password, so type that and press enter.
+After executing the code, git will ask for your GitHub username and password. Type your username, then paste a **personal access token** where the password goes. GitHub no longer accepts your account password here.
+
+:::note[Creating a token]
+On GitHub, go to **Settings** → **Developer settings** → **Personal access tokens**, create a token with access to your repository, and copy it. You can also set up an [SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh) instead. In Codespaces you're usually signed in already.
+:::
 
 If you see the following screen, you've successfully uploaded your project on GitHub!
 ![successfully uploaded on github](https://cdn.hackclub.com/rescue?url=https://cloud-6q9f57u0d.vercel.app/0image.png)
-	
+
 Refresh your repository's page on GitHub and make sure the changes are reflected there as well!
 
 ## Part 4: Set Up Netlify for Hosting
@@ -159,7 +148,7 @@ Now, we need to manage the DNS records of our domain to point to our Netlify sit
 
 Sign into `namecheap.com` with the account you used to get your custom domain.
 
-1. On the Dashboard, click on the `Manage` button ![click manage domain](https://cdn.hackclub.com/rescue?url=https://cloud-7f5s0mcm5.vercel.app/0image.png)
+1. On the Dashboard, click on the `Manage` button 
 2. Next, click on "Advanced DNS"![click advanced dns](https://cdn.hackclub.com/rescue?url=https://cloud-b73r79wje.vercel.app/0image.png)
 3. Click on "Add New Record" ![click add new record](https://cdn.hackclub.com/rescue?url=https://cloud-fwd4l8geb.vercel.app/0image.png)
 4. Choose `CNAME` from the dropdown. Type `www` in the Host field. In the Value field, paste the `.app` link that Netlify gave you. Leave the TTL field to default "Automatic" and hit the green check mark.![click green check mark](https://cdn.hackclub.com/rescue?url=https://cloud-lt99artli.vercel.app/0image.png)

@@ -23,7 +23,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) is a famous video game featuring a yellow character roaming around a maze collecting different things along the way. In this workshop, you'll learn how to create your own Pac-Man game using the [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) [Freegames](https://pypi.org/project/freegames/) library.
 
-Here's a demo of what we'll be making. You can see both the final code and test it out on this Repl environment: https://repl.it/@YashKalbande/Easy-Level
+Here's a demo of what we'll be making.
 
 * **NOTE:** If you ever get lost, feel free to open the Repl above and see where the code is being placed. All the code explained in this workshop is in order of first line to last line :) Happy hacking and good luck!
 
@@ -134,7 +134,6 @@ tiles = [
 
 For reference, this is what the above sample code will look like, once we implement the correct functions to draw it on:
 
-![maze](https://cdn.hackclub.com/rescue?url=https://cloud-k9b5z9yni.vercel.app/2maze.png)
 
 ## Drawing our maze
 
@@ -341,6 +340,6 @@ Our version of Pac-Man is pretty basic. We are utilizing 2D vector graphics and 
 
 You can also add other types of roadblocks into the app to make it more difficult, which usually which making the game more addictive:
 
-- [Easy Level](https://repl.it/@YashKalbande/Easy-Level#main.py)
-- [Medium Level](https://repl.it/@YashKalbande/Medium-Level#main.py)
-- [Hard Level](https://repl.it/@YashKalbande/Hard-Level#main.py)
+- Easy Level
+- Medium Level
+- Hard Level

@@ -26,9 +26,9 @@ _We recommend going through this workshop in Google Chrome._
 
 Links to a live demo and the final code below. This workshop should take around 1 hour.
 
-[**Live Demo**](https://collaborative-sketch--prophetorpheus.repl.co)
+**Live Demo**
 
-[**Final Code**](https://repl.it/@prophetorpheus/collaborative-sketch)
+**Final Code**
 
 ---
 

@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Terminal]
 languages: ["Go", "Bash"]
 difficulty: intermediate
-time: "15 minutes"
+time: "1 hour 15 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-aq88cmoj7.vercel.app/0image.png"
 imported: true
 ---

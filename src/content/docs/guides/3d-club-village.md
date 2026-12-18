@@ -452,8 +452,8 @@ Keep in mind that some export options are only available to the paid tiers. 😐
 ### Jams to do next
 > Looking for more 3D jams? I gotchu!
 
-**[Mastering the Matrix: Crafting Your Own Web-based AR App](/jam/web-ar)**  
+**[Mastering the Matrix: Crafting Your Own Web-based AR App](https://code-jams.hackclub.dev/jam/web-ar)**  
 Deploy your 3D models into the metaverse! Learn how to make a web-based AR app in which you can display and manipulate your 3D models from Spline.
 
-**[Crafting Weapons, Shields, and Armor in TinkerCAD](/batch/3d-armory)**  
+**[Crafting Weapons, Shields, and Armor in TinkerCAD](../3d-armory/)**  
 TinkerCAD is a great web-based beginner CAD software. Computer-aided design (CAD) is often used for designing 3D models for engineering purposes!

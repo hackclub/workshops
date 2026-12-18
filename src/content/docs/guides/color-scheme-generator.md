@@ -22,7 +22,7 @@ In this workshop, we're going to use [React Hooks](https://reactjs.org/docs/hook
 
 ![Final Result](https://cdn.hackclub.com/rescue?url=https://cloud-16p9skn27.vercel.app/0colorscheme.png)
 
-Here's the [live demo](https://color-scheme-generator.giridharhackclu.repl.co/) and [source code](https://repl.it/@Giridharhackclu/Color-scheme-generator#src/index.js)
+Here's the live demo and source code
 
 ## Prerequisites
 
@@ -53,7 +53,7 @@ There are many benefits of using Functional components. They include:
 
 For writing code, we will be using [Repl.it](https://repl.it). Repl.it is an online code editor which we can use to code in many different languages without any installations.
 
-To get started, open the [starter repl](https://repl.it/@Giridharhackclu/color-scheme-generator-starter#README.md) and click on the `Fork` button. The starter repl contains ['create-react-app'](https://github.com/facebook/create-react-app) installed. I also added some basic styles so that we can concentrate completely on React.
+To get started, open the starter repl and click on the `Fork` button. The starter repl contains ['create-react-app'](https://github.com/facebook/create-react-app) installed. I also added some basic styles so that we can concentrate completely on React.
 
 Click the `Run` button to start the live-server (it’ll take a moment to get running the first time). After running successfully, you'll see `Hello world!` on the webpage.
 
@@ -280,9 +280,8 @@ export default function App() {
 
 Click on the `Run` button to see the output. You can see random color-schemes on the webpage. When you click the `Change` button the colors will change. 
 
-![Final Project](https://cdn.hackclub.com/rescue?url=https://cloud-hptr7s5bf.vercel.app/0color-schemer.gif)
 
-You can check the final code [here](https://color-scheme-generator.giridharhackclu.repl.co/).
+You can check the final code here.
 
 The `useState()` and `useEffect` are the most used hooks in react. There are other additional hooks and are rarely used.
 
@@ -304,13 +303,13 @@ Make use of your creativity, use hooks in your projects, and share it with me on
 
 ## Inspiration
 
-- Example-1: [Demo](https://Monochrome-color-schemes.giridharhackclu.repl.co/). [Source code](https://repl.it/@Giridharhackclu/Monochrome-color-schemes#src/App.js).<br>
+- Example-1: Demo. Source code.<br>
 Monochrome Color Schemes - It generates monochrome color-schemes. Same as the project in this workshop, but with different types of schemes.
 
-- Example-2: [Demo](https://custom-color-schemer.giridharhackclu.repl.co/). [Source code](https://repl.it/@Giridharhackclu/Custom-color-schemer#src/App.js).<br>
+- Example-2: Demo. Source code.<br>
 Analogic Color Schemes -   It generates Analogic-complement color-schemes. Same as the project in this workshop, but with a different type of scheme.
 
-- Example-3: [Demo](https://random-color-scheme.giridharhackclu.repl.co). [Source code](https://repl.it/@Giridharhackclu/desired-color-scheme#src/App.js).<br>
+- Example-3: Demo. Source code.<br>
 In this example, the [randomcolor](https://randomcolor.lllllllllllllllll.com/) package is not used. Instead created a custom function to generate random colors.
 
 Use the power of React Hooks in your next React project. Hope you enjoy this workshop!

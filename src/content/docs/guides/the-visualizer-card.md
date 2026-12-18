@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/visualizer"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Turn sound into something you can see! Bars that bounce to the beat, a wobbly waveform, a blob that swells every time the bass hits, a whole light show… if it moves to the music, it counts.
 
 ## What counts

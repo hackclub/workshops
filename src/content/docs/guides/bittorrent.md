@@ -11,7 +11,7 @@ license: "none"
 ysws: cloudfall
 topics: [Hardware]
 difficulty: beginner
-time: "1 hour"
+time: "20 minutes"
 imported: true
 ---
 

@@ -8,8 +8,9 @@ source: "https://workshops.hackclub.com/preface/"
 license: "CC BY-SA 4.0"
 topics: [Web]
 difficulty: beginner
-time: "45 minutes"
+time: "10 minutes"
 imported: true
+finish: false
 ---
 
 _Adapted from [here](https://medium.freecodecamp.com/things-i-wish-someone-had-told-me-when-i-was-learning-how-to-code-565fc9dcb329)_

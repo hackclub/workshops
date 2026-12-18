@@ -18,7 +18,7 @@ imported: true
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
-You probably must have heard about [React](https://reactjs.org/) more often these days. React is the most popular JavaScript Framework through which you can build  powerful websites easily. Today, we'll be looking at some basics of React and we'll also build a simple mini calendar as we go!
+You probably must have heard about [React](https://react.dev/) more often these days. React is the most popular JavaScript Framework through which you can build  powerful websites easily. Today, we'll be looking at some basics of React and we'll also build a simple mini calendar as we go!
 
 Here's what it will look like:
 
@@ -252,7 +252,7 @@ Next, we call the `useState()` and it takes in a value which will be the default
 
 **Note:** It is also a convention to use the word `set` for the 2 variable which basically helps in changing the state.
 
-Learn more about [React `useState`](https://reactjs.org/docs/hooks-state.html).
+Learn more about [React `useState`](https://react.dev/reference/react/useState).
 
 Now, we can extract the year, month etc from our state and store them in other variables. We'll write these variable below the `useState()` and above the `return()`.
 
@@ -440,7 +440,7 @@ const ChangeDate = ({state, setter}) => {
 
 In this way, we have received our props from the parent component and now we can use it in our component. Now we'll add 3 buttons to navigate back and forth as well as reset back to today.
 
-We are going to use some SVGs taken from [Heroicons](heroicons.com). So I recommend you to copy the below code inside the `buttons` div to save some time.
+We are going to use some SVGs taken from [Heroicons](https://heroicons.com). So I recommend you to copy the below code inside the `buttons` div to save some time.
 
 ```jsx
 import React from "react";
@@ -488,7 +488,7 @@ const ChangeDate = ({state, setter}) => {
 export default ChangeDate;
 ```
 
-We have basically taken 2 SVGs from [Heroicons](heroicons.com) and inserted them to our button.
+We have basically taken 2 SVGs from [Heroicons](https://heroicons.com) and inserted them to our button.
 
 **NOTE:** We can remove the `import` for styles from this file as it is a children of `CalendarUI` so it will eventually get the styles.
 
@@ -643,7 +643,7 @@ Now it is up to you! Do crazy things with this project!
 
 Here are some useful resources for you!
 
-1. [ReactJS Documentation](https://reactjs.org/)
+1. [ReactJS Documentation](https://react.dev/)
 
 2. [React Hooks](https://www.valentinog.com/blog/hooks/)
 

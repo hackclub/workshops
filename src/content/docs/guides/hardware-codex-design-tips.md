@@ -12,6 +12,7 @@ topics: [CAD]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+finish: false
 ---
 
 Here are some tips on designing your own projects! They don't come in any particular order currently

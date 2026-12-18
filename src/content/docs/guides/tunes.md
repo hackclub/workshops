@@ -22,7 +22,7 @@ We've all mashed our fingers on a piano, thinking we're creating something amazi
 
 ## Getting started
 
-We'll be writing code in Repl.it today! It's an online code editor, think of it a bit like the Google Docs for coding! During this workshop, I want to focus on the JavaScript that runs the project, so I've prepared a starter for you to use. Head on over to [this starter code](https://repl.it/@sampoder/piano).
+We'll be writing code in an online code editor today! It's an online code editor, think of it a bit like the Google Docs for coding! During this workshop, I want to focus on the JavaScript that runs the project, so I've prepared a starter for you to use. Head on over to this starter code.
 
 Let me just quickly explain the starter code. In there you will find three files: `index.html`, `style.css` and `script.js`. The JavaScript file is currently empty, on the other hand the rest of the files have been set up to create a basic UI.
 
@@ -219,6 +219,6 @@ We've built a basic project, now let's make it EPIC! I'm handing over control to
 
 - [A piano that gives the user more control.](https://hopeful-mclean-c9c978.netlify.app/) This version of the piano allows you to use the <kbd>SHIFT</kbd> key to type a black key and <kbd>⬅︎</kbd> or <kbd>⮕</kbd> to move down the keyboard.
 - [A piano that goes crazy.](https://optimistic-bhaskara-1870c3.netlify.app) This piano doesn't care, what ever you click it won't care about! Plays random sounds with random colours and some very kind messages!
-- [A global piano, a piano where every can go play and others can hear!](https://global-piano.herokuapp.com) Built with Socket.io, I've adpated this project to power this. Try opening up the website in multiple tabs to play around :)
+- A global piano, a piano where every can go play and others can hear! Built with Socket.io, I've adpated this project to power this. Try opening up the website in multiple tabs to play around :)
 
 Make something cool? Awesomeeee!!!! Share it on [#ship](https://hackclub.slack.com/archives/C0M8PUPU6/) in the Slack and tag me with [@sampoder](https://hackclub.slack.com/archives/DT08DHJKF/)!

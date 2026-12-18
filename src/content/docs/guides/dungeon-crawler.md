@@ -24,7 +24,7 @@ Dungeon crawlers are cool, so let's make our own. You can even make your own cus
 
 <img src="https://media2.giphy.com/media/QYECbEHYafe9O/200.gif" width="380" alt="Knight Dancing Gif">
 
-[Final demo and code](https://repl.it/@CosmicSnowman/Dungeon-Workshop#main.py)
+Final demo and code
 
 ## Getting started
 
@@ -120,7 +120,6 @@ while(True):
 
 ## Drawing the Square Function
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-otkmx51x8-hack-club-bot.vercel.app/0FkDPzDz.gif?noredirect" width="380" alt="Squidward Bold and Brash Gif">
 
 Squares! Squares everywhere! Let's draw them.
 
@@ -540,6 +539,6 @@ Run the program by clicking the green "Run" button at the top of your repl. Play
 
 You're welcome to spend the rest of your club meeting making maps. Or, if you want keep coding and take this workshop even further, here are a few examples of ways you can do that:
 
-- [Add More Colors](https://repl.it/@CosmicSnowman/Dungeon-Workshop-Extended-1#main.py)
-- [Choose a Starting Location](https://repl.it/@CosmicSnowman/Dungeon-Workshop-Extended-2#main.py)
-- [Add More Shapes](https://repl.it/@CosmicSnowman/Dungeon-Workshop-Extended-3#main.py)
+- Add More Colors
+- Choose a Starting Location
+- Add More Shapes

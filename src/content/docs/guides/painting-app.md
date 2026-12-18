@@ -22,9 +22,9 @@ In this workshop you'll learn how to make a painting application using HTML, CSS
 
 ![final demo](https://cdn.hackclub.com/rescue?url=https://cloud-3mzm880lh.vercel.app/0image.png)
 
-[Live Demo](https://css.wollygfx.repl.co)
+Live Demo
 <br>
-[Source Code](https://repl.it/@wollygfx/css#index.HTML)
+Source Code
 
 ## Set Up
 
@@ -378,6 +378,6 @@ You can always hack it and give it your own style.
 ### Live demos
 
 Here are some demos made by other people:
-- [Old school painting app](https://javascriptpaint.app/#local:3e18c054dde3f)
+- Old school painting app
 - [Painting application with more functionalities](https://github.com/bnjasim/paint-application-javascript)
-- [Simplest painting app](https://tryenlight.github.io/demo/web-paint-project/index.HTML)
+- Simplest painting app

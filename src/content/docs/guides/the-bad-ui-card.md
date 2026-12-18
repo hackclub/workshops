@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/bad-ui"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Make a ridiculously, hilariously terrible interface. Something that works, that a person can actually use, and that is an absolute misery to use.
 
 This is a comedy card. The project is the joke, and the joke has to land.

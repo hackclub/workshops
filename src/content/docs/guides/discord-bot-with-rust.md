@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Bots]
 languages: ["Rust"]
 difficulty: intermediate
-time: "40 minutes"
+time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-kfuekwrsa.vercel.app/0poll-bot-example.gif"
 imported: true
 ---
@@ -38,7 +38,7 @@ Here's a demo of the polling bot in action:
 
 ![Polling bot demo](https://cdn.hackclub.com/rescue?url=https://cloud-kfuekwrsa.vercel.app/0poll-bot-example.gif)
 
-The full code can be viewed [here](https://repl.it/@anirudhb/Rust-discord-bot-finished). Alternatively, you can open the below section for a full listing.
+The full code can be viewed here. Alternatively, you can open the below section for a full listing.
 
 <details>
 <summary>Full code</summary>
@@ -392,7 +392,7 @@ Inside the `.env` file, add a new line that looks like `DISCORD_TOKEN=<token>`. 
 
 ![.env file with DISCORD_TOKEN variable set to your token](https://cdn.hackclub.com/rescue?url=https://cloud-nn0n8t195.vercel.app/0inkedscreenshot_2020-11-19_fluffyprevailingmarketing_li.jpg)
 
-Now, let's add the Serenity library! In Rust, projects manage their dependencies using `Cargo.toml`, so that's where we need to add Serenity. Head over to `Cargo.toml` and add this line under your `[dependencies]` section: `serenity = "0.9.1"`. At the time of writing, the latest version of Serenity is 0.9.1, but you can replace it with the latest version which can be found [here](https://crates.io/crates/serenity).
+Now, let's add the Serenity library! In Rust, projects manage their dependencies using `Cargo.toml`, so that's where we need to add Serenity. Head over to `Cargo.toml` and add this line under your `[dependencies]` section: `serenity = "0.9.1"`. At the time of writing, the latest version of Serenity is 0.9.1, but you can replace it with the latest version which can be found here.
 
 We'll also need another helper library, `tokio`. Add `tokio = { version = "^0.2.23", features = ["macros"] }` to your `Cargo.toml` as well. This library just helps us out with some async stuff, but you don't need to worry too much about it for now. Don't use the latest version of Tokio (0.3 or later) as this will cause incompatibilities with Serenity!
 
@@ -894,7 +894,7 @@ Give yourself a pat on the back, we're halfway done!!
 
 If you want to, feel free to run your program now and try out the `poll` command (prefix is `~`). It won't work yet but the message should be printed.
 
-The full code at this point can be viewed [here](https://repl.it/@anirudhb/Rust-discord-bot-checkpoint-1). Alternatively, you can open the below section for a full listing.
+The full code at this point can be viewed here. Alternatively, you can open the below section for a full listing.
 
 <details>
 <summary>Full code at this point</summary>
@@ -1337,9 +1337,9 @@ The full code is in the [Demo](#demo) section.
 ## Going further
 
 There are many ways to improve and hack on this project further. Here are 3 examples of possible hacks you could do:
-* Showing who voted for what ([code](https://repl.it/@anirudhb/Rust-discord-bot-hack-1))
-* Reaction roulette - your vote only has a 20% chance of counting! (This is kind of annoying, and on purpose :-) ([code](https://repl.it/@anirudhb/Rust-discord-bot-hack-2))
-* Modifying polls after they are created ([code](https://repl.it/@anirudhb/Rust-discord-bot-hack-3))
+* Showing who voted for what (code)
+* Reaction roulette - your vote only has a 20% chance of counting! (This is kind of annoying, and on purpose :-) (code)
+* Modifying polls after they are created (code)
 
 Here are some links if you'd like to learn more about writing Discord bots with Serenity:
 * [Serenity docs](https://docs.rs/serenity)

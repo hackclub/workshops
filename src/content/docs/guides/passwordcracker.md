@@ -33,9 +33,9 @@ The workshop is for anyone familiar with Python!
 
 You don't need to be a Guru in Python, a basic understanding of it is more than enough!
 
-## Souce Code
+## Source Code
 
-The final source code for the workshop is available [here](https://repl.it/@HARSHBAJPAI1/passwordcracker). This is on [repl.it](https://repl.it/), you can use repl.it too for making this workshop! 
+The final source code for the workshop is available here. This is on [repl.it](https://repl.it/), you can use repl.it too for making this workshop! 
 
 You can use the final source code to cross-check your source code!
 
@@ -81,7 +81,6 @@ Okay, so we will be using a really simple Wordlist so that _you can crack very w
 _We are on purpose using a Wordlist which is very small_ so that the purpose of the workshop ( which is teaching you how to be secure on the web ) can be accomplished.
 
 
-<img src="https://media.giphy.com/media/3o752ijagyRDZlazo4/giphy.gif" alt="thumbs up gif" width="350px" />
 
 Now, in reality, Brute Force can be made to yield more accurate result by social engineering the victim ( check [Appendix](#Appendix) ). 
 

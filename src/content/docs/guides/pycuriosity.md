@@ -29,7 +29,7 @@ PyCuriosity is an API explorer that gets Curiosity's images and image urls.
 If you haven't worked with APIs before, read this [resource](https://www.ibm.com/in-en/topics/api). In short, 
 **A**pplication **P**rogramming **I**nterfaces(APIs for short) enable different computer applications to communicate, 
 which is useful because we want images from Curiosity, which are stored on NASA's servers. To access them, we need a way 
-to communicate with NASA's servers, which may seem daunting, but all we need to do is make a [GET request](https://rapidapi.com/blog/api-glossary/get)
+to communicate with NASA's servers, which may seem daunting, but all we need to do is make a GET request
 to one of NASA's APIs, or request information from NASA's servers.
 
 You can browse through NASA's APIs at [api.nasa.gov](https://api.nasa.gov/), and sign up for an API key if you want.
@@ -65,7 +65,7 @@ After going through the documentation, the following parameters are necessary to
 Also, we need a place to store the data we're requesting, so we also need a file name from the user.
 
 #### Starting the project
-Fork the [starting repl](https://replit.com/@agentblack6000/pycuriosity-init?v=1). Let's see what we got-
+Fork the starting repl. Let's see what we got-
 - Right away you'll see a bunch of TODOs, incase you want to attempt the project solo
 - Underneath the program/module docstring, you'll see a comment for imports. As mentioned earlier, we'll be using the
 ```requests``` module to make a GET request to the API and ```argparse``` to validate command line arguments. Add the
@@ -418,13 +418,13 @@ Follow `pylint`'s suggestions to format code according to the PEP-8 style guide.
 ## Finishing up
 Link to the final source code-
 
-[PyCuriosity Repl](https://replit.com/@agentblack6000/PyCuriosity?v=1)
+PyCuriosity Repl
 
 
 ## Hacking
 Here are some ways to expand on the project(repls linked below)-
-1. [Add another API](https://replit.com/@agentblack6000/PyCuriosity-more?v=1), in this example I've added the APOD API, but you could expand even further and potentially add all of [NASA's APIs](https://api.nasa.gov), and use the data to plot graphs, store images, etc.
-2. Integrate into a [Flask app(replit)](https://replit.com/@agentblack6000/PyCuriosity-flask?v=1), or a [Django app(how to write a Django app)](https://docs.djangoproject.com/en/4.1/intro/tutorial01/) if you're super experienced, to showcase all those images we collected, instead of just saving the first one.
-3. [Create a GUI](https://replit.com/@agentblack6000/PyCuriosity-GUI?v=1) with Python's builtin [`tkinter`](https://docs.python.org/3/library/tkinter.html) module, because GUIs look nicer and cleaner compared to a command line application, and are more user friendly if you want to share your project with the world.
+1. Add another API, in this example I've added the APOD API, but you could expand even further and potentially add all of [NASA's APIs](https://api.nasa.gov), and use the data to plot graphs, store images, etc.
+2. Integrate into a Flask app(replit), or a [Django app(how to write a Django app)](https://docs.djangoproject.com/en/4.1/intro/tutorial01/) if you're super experienced, to showcase all those images we collected, instead of just saving the first one.
+3. Create a GUI with Python's builtin [`tkinter`](https://docs.python.org/3/library/tkinter.html) module, because GUIs look nicer and cleaner compared to a command line application, and are more user friendly if you want to share your project with the world.
 
 Happy Hacking :)

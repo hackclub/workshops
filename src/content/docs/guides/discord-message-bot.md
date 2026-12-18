@@ -388,7 +388,7 @@ Add your permissions, click the link at the bottom, and choose what server you w
 
 ## More that you can make with Source Code
 
-- [Original Bot](https://repl.it/@CosmicSnowman/Discord-Bot-Workshop#index.js)
-- [Expanded Bot with Community Messages](https://repl.it/@CosmicSnowman/WorkshopExpanded1#index.js)
-- [Expanded Bot with Message Limits](https://repl.it/@CosmicSnowman/WorkshopExpanded2#index.js)
-- [Expanded Bot with Random Messages](https://repl.it/@CosmicSnowman/WorkshopExpanded3#index.js)
+- Original Bot
+- Expanded Bot with Community Messages
+- Expanded Bot with Message Limits
+- Expanded Bot with Random Messages

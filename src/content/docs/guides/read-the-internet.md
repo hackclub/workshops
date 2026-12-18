@@ -21,7 +21,7 @@ We can read all the content on websites, but wouldn't it be cool if we could aut
 
 *Note: not all webpages can be read using this technique. If data is loaded in using ajax or after the inital page request this method may not work.*
 
-[Final Result and Code](https://repl.it/@SavageCoder77/Read-The-Internet#main.py)
+Final Result and Code
 
 ![Terminal output with covid data](https://cdn.hackclub.com/rescue?url=https://cloud-aui60bjja.vercel.app/0screen_shot_2021-01-13_at_4.01.40_pm.png)
 
@@ -29,7 +29,6 @@ We can read all the content on websites, but wouldn't it be cool if we could aut
 You should have a basic understanding of **HTML** and **Python** and how to use variables and objects.
 
 ## Setup
-![Lets do it gif](https://cdn.hackclub.com/rescue?url=https://cloud-p23nck0rj.vercel.app/1lets-start.gif)
 
 We will be using [repl.it](https://repl.it), an online code editor that allows you to write and run code from any computer!
 
@@ -58,7 +57,6 @@ Before we can start coding, we need to install a couple of external libraries. F
 
 ## Lets start coding!
 
-![Start coding gif](https://cdn.hackclub.com/rescue?url=https://cloud-5bmb4t5tp.vercel.app/1start-coding.gif)
 
 Once you've installed the packages, open the `main.py` file in the sidebar on the left. Then, import the packages you just installed.
 
@@ -87,7 +85,6 @@ Now that we have our BeautifulSoup object we can go all of the HTML!
 
 ### Working with the parsed HTML
 
-![HTML gif](https://cdn.hackclub.com/rescue?url=https://cloud-5bmb4t5tp.vercel.app/2html.gif)
 
 In the next step, we'll be working with data from an HTML table. The website that contains the COVID data uses HTML tables. The structure of an HTML table can be a little confusing so lets break it down first.
 
@@ -123,7 +120,6 @@ Some tables can be really large, like the ones used on the COVID data website, b
 
 We're going to use BeautifulSoup to find an HTML table element. We want to find a specific table by ID `sortable_table_world` as seen in the picture. 
 
-![nCOVID table open with inspect element](https://cdn.hackclub.com/rescue?url=https://cloud-p5pdve0kf.vercel.app/1inspect_element.png)
 
 The code below finds the first table that matches that ID by using the `find()` function from the BeautifulSoup library. We are looking for a very specific table as shown in the picture below. We pass in `'table'` to specify we want an HTML table and pass in a dictionary that specifiies we want the table with the ID `sortable_table_world`. 
 
@@ -215,7 +211,7 @@ The only difference is we create a python list to store the names of the countri
 You can now get live COVID19 data, but more importantly you are now primed with knowledge to webscrape anything!
 
 Here is the final code you can view and edit:
-[Final Result and Code](https://repl.it/@SavageCoder77/Read-The-Internet#main.py)
+Final Result and Code
 
 ![Sponge bob done gif](https://cdn.hackclub.com/rescue?url=https://cloud-5bmb4t5tp.vercel.app/0completed.gif)
 
@@ -229,9 +225,9 @@ This workshop by Realpython goes more in depth and includes links to other resou
 - https://realpython.com/beautiful-soup-web-scraper-python/
 
 **Check out some other webscraping projects**
-[Webscrape Github](https://repl.it/@SavageCoder77/Scrape-Github)
-[Webscrape Currency Exchange Rates](https://repl.it/@SavageCoder77/USD-to-other-Currencies#main.py)
-[Webscrape Hack Club Bank](https://repl.it/@SavageCoder77/Hack-Club-Bank-scraper#main.py)
+Webscrape Github
+Webscrape Currency Exchange Rates
+Webscrape Hack Club Bank
 
 ## What now?
 

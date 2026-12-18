@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/weird-storage"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Store files where files don’t go! Pictures, sound, DNS records, a spreadsheet, a Minecraft world… as long as the file comes back out in one piece.
 
 ## What counts

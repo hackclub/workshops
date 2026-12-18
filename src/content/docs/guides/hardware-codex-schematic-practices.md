@@ -8,10 +8,11 @@ credits:
   - { name: "Hardware Codex", for: "Hack Club hardware docs, the source of this guide", url: "https://github.com/qcoral/hardware-docs" }
 source: "https://github.com/qcoral/hardware-docs/blob/main/site/src/content/docs/user-contrib-guides/schematic-practices.md"
 license: "MIT"
-topics: [Web]
+topics: [Hardware]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+finish: false
 ---
 
 This guide is based on the [amazing video](https://www.youtube.com/watch?v=R_Ud-FxUw0g) from EEVBLOG. If you want to see more examples, and things that I might have left out, check it out.

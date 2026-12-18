@@ -7,9 +7,14 @@ authors:
 ysws: crescent
 topics: [Web]
 difficulty: intermediate
-time: "1 hour"
+time: "3-5 hours"
 source: "https://crescent.hackclub.com/guides/language"
 ---
+
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
 
 Make your very own programming language! It can be a serious one, a silly one, or anything in between, and how it runs is up to you.
 

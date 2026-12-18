@@ -7,7 +7,7 @@ authors:
 source: "https://jams.hackclub.com/jam/bakebuild"
 topics: [CAD]
 difficulty: beginner
-time: "40 minutes"
+time: "1-2 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-rlzztwel4-hack-club-bot.vercel.app/0slide1.jpg"
 slides: "https://pwcps-my.sharepoint.com/:p:/g/personal/caufieke27_pwcs-edu_org/Eb48dNb9N6FHoj95PwX8UQUBIeBCbS1FI1i_lgegCg6G2A?e=ebhK2E"
 video: "https://youtu.be/-7EXgKwnPW8"

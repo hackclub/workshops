@@ -22,9 +22,9 @@ In this workshop, you'll learn how to make a speech recognition app in just 20 m
 
 ![Speech recognition app](https://cdn.hackclub.com/rescue?url=https://cloud-ekrhqwq4i.vercel.app/0image.png)
 
-[Live demo](https://speech-recognition-app.wollygfx.repl.co)
+Live demo
 <br>
-[Source code](https://repl.it/@wollygfx/Speech-recognition-app)
+Source code
 
 *Note: This workshop only works for Google Chrome at the moment. You'll also need a computer that has a microphone.*
 
@@ -32,7 +32,7 @@ In this workshop, you'll learn how to make a speech recognition app in just 20 m
 
 This workshop requires a very basic knowledge of HTML and JavaScript. Don’t worry if you get stuck at some point in the workshop, everything is explained the best way for you to understand!
 
-For this workshop we will use [Repl.it](https://repl.it/), a free, online code editor. Click [here](https://repl.it/languages/html) to get started with a new HTML project on repl.it.
+For this workshop we will use a free, online code editor, such as [vscode.dev](https://vscode.dev). Create a new HTML project to get started.
 
 ![Setup](https://cdn.hackclub.com/rescue?url=https://cloud-qbmylslty.vercel.app/0image.png)
 

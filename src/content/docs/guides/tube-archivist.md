@@ -11,7 +11,7 @@ license: "none"
 ysws: cloudfall
 topics: [Web]
 difficulty: beginner
-time: "30 minutes"
+time: "45-60 minutes"
 imported: true
 ---
 

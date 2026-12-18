@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/wallpaper"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Use code to make your own next wallpaper! It could be art made out of pure maths, tonight’s sky, a map of your town, real photos from space… as long as your code is the one making the picture.
 
 ## What counts

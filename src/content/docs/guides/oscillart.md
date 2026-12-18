@@ -26,7 +26,7 @@ This project allows you to combine art, music, and computer science together to 
 
 ![Demo gif](https://cdn.hackclub.com/019d2aa6-2619-7da5-a536-fc7855d5f73f/demo%20(1).gif)
 
-What’s more? You’ll be able to add unique user inputs that allow you to customize your art and music every time you run it! You’re like your own technological DJ. Then, when you’ve created a song you love, you can record it straight from the web app (and upload it to the gallery on [oscillart.athena.hackclub.com](oscillart.athena.hackclub.com)).
+What’s more? You’ll be able to add unique user inputs that allow you to customize your art and music every time you run it! You’re like your own technological DJ. Then, when you’ve created a song you love, you can record it straight from the web app (and upload it to the gallery on [oscillart.athena.hackclub.com](https://oscillart.athena.hackclub.com/)).
 
 ### Context
 
@@ -1077,7 +1077,7 @@ Let’s do a quick rundown on what we’re gonna do in this section. We are goin
 
 You’ve done all this work of creating **incredible, customizable sine-wave art**. Don’t you want to share it with the world? In this part of the jam, you’re going to add in a feature to record your art work and music in one file, so that you can share it with all your friends!
 
-Plus, whether you’re doing this jam during Athena or not, when you submit your project, you can share your favorite clip of your artwork/music that you downloaded, and it’ll be featured in the gallery! Learn more at [oscillart.athena.hackclub.com](oscillart.athena.hackclub.com).
+Plus, whether you’re doing this jam during Athena or not, when you submit your project, you can share your favorite clip of your artwork/music that you downloaded, and it’ll be featured in the gallery! Learn more at [oscillart.athena.hackclub.com](https://oscillart.athena.hackclub.com/).
 
 Now, to record both the JS canvas and the audio we’re producing, we’re going to be using the **Javascript Media Recording API**. Again, there will be a lot of complex syntax in this jam. Don’t worry, don’t stress - I’ll be here the whole time explaining what all the code means. Just crack your knuckles and get ready to code! First, let’s initialize some blank variables outside of a function. You can put this anywhere before the function starts.
 
