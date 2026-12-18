@@ -31,9 +31,8 @@ One common practice is to fullscreen it behind Pico, like so:
 
 ## Part 1: the early years
 
-Tired of complex workflows and high-definition graphics? Well, the Pico-8 fantasy console is here to help. Through the course of this workshop you will make [this](demos/final.html) action game. Along the way you'll learn how to use the Pico console along with the basics of Lua scripting.
+Tired of complex workflows and high-definition graphics? Well, the Pico-8 fantasy console is here to help. Through the course of this workshop you will make this action game. Along the way you'll learn how to use the Pico console along with the basics of Lua scripting.
 
-<iframe src="https://cdn.rawgit.com/hackclub/hackclub/master/workshops/pico_8/demos/final.html" width="100%" height="700px"></iframe>
 
 A couple of basic pieces of information about Pico: there are three modes.
 

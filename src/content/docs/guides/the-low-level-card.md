@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/low-level"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 # The Low-level card
 
 Build something close to the machine. Anything where you are dealing with the hardware or your OS internals directly, rather than through something that hides them, counts!

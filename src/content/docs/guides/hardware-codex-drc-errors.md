@@ -12,6 +12,7 @@ topics: [Hardware]
 difficulty: beginner
 time: "1 hour"
 imported: true
+finish: false
 ---
 
 Written by Person20020/Koji

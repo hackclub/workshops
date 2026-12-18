@@ -24,13 +24,10 @@ Here's what it'll look like:
 
 ![Final demo](https://cdn.hackclub.com/rescue?url=https://cloud-n3fjd3o1a.vercel.app/0screen_recording_2021-01-19_at_9.47.49_pm.gif)
 
-[Live demo][final_live_demo]
+Live demo
 <br>
-[Final code][final_code]
+Final code
 
-[final_live_demo]: https://Website-Mockup-Generator-2.techbug2012.repl.co
-[final_code]: https://repl.it/@TechBug2012/Website-Mockup-Generator-2#script.js
-[repl_it]: https://repl.it
 
 ## Part 1: Prerequisites
 
@@ -43,9 +40,9 @@ It is recommended to have a basic understanding of:
 
 ## Part 2: Getting started
 
-### Setting up Repl.it
+### Setting up your code editor
 
-We're going to be using [Repl.it](https://repl.it), an online code editor, to write this project. To get started, [click here to open the starter project](https://repl.it/@TechBug2012/Website-Mockup-Generator-Starter#index.html). Then, click the "Fork" button at the top to edit the file.
+We're going to be using an online code editor, such as [vscode.dev](https://vscode.dev), to write this project. The original starter project link is no longer available, so create a new HTML project and follow the steps below.
 
 In order to keep it tight, we're not going to be writing any CSS for this workshop. If you click on `style.css`, you'll notice that the starter code comes with a fully-written CSS file. However, I highly recommend playing around with the CSS after this workshop, and making it totally your own!
 
@@ -343,9 +340,9 @@ What mockups can you make? Share a few with the rest of your club.
 
 Now it's your turn to play around and make this project your own! Here are a few ways I took this project further:
 
-- [A retro style mockup generator](https://repl.it/@19EUCS071KUMARA/Website-Mockup-Generator)
-- [A minimalistic mockup generator](https://repl.it/join/dlpvaodr-19eucs071kumara)
-- [A dark themed mockup generator](https://repl.it/@19EUCS071KUMARA/Website-Mockup-Generator-1)
+- A retro style mockup generator
+- A minimalistic mockup generator
+- A dark themed mockup generator
 - Also, right now the colored square in `color_demo` is hardcoded, so it remains a mustard yellow even when you change the color. Try changing the color of that square based on the color inputted in the color input!
 
 I would love to hear from you and take a look at your own mockup generators! You can share it in the `#scrapbook` channel on Hack Club Slack or send it to me directly via DM (@Guru). Thanks and happy hacking!

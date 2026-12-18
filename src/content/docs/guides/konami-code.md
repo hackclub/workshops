@@ -34,9 +34,9 @@ Well, by now, you must have known what a Konami Code is. How about we build our 
 
 Here's the demo of what we'll be building:
 
-[![GIF of confetti on website after entering password](https://cdn.hackclub.com/rescue?url=https://cloud-95l2730mf.vercel.app/konamigif.gif)](https://Konami-code.faisalsayed1.repl.co/)
+![GIF of confetti on website after entering password](https://cdn.hackclub.com/rescue?url=https://cloud-95l2730mf.vercel.app/konamigif.gif)
 
-Here's the [live demo](https://Konami-code.faisalsayed1.repl.co/) and the [source code](https://repl.it/@FaisalSayed1/Konami-Code).
+Here's the live demo and the source code.
 
 ## Part 1: Prerequisites
 
@@ -50,7 +50,7 @@ You should also know the basics of [Arrays](https://www.w3schools.com/js/js_arra
 
 [Repl.it](https://repl.it) is an online code editor. You don't have to use Repl.it but I suggest you do as it sets everything up for you and you don't require any installations.
 
-To get started, go to [this starter code](https://repl.it/@FaisalSayed1/Starter-Code). Now you'll see a 'fork' option on the top. Click it and your coding environment will spin up in just a few seconds!
+To get started, go to this starter code. Now you'll see a 'fork' option on the top. Click it and your coding environment will spin up in just a few seconds!
 
 You should see something like the following:
 
@@ -430,17 +430,17 @@ Now it is up to you! Do anything with this project, try to implement an easter e
 
 Check out these crazy examples!
 
-- [CTF Example](https://repl.it/@FaisalSayed1/Konami-Code-Example-1)
-- [Mission Impossible](https://repl.it/@FaisalSayed1/Konami-Code-Example-2)
-- [Hack Clubber?](https://repl.it/@FaisalSayed1/Konami-Code-Example-3)
-- [!pwned](https://repl.it/@FaisalSayed1/Konami-Code-Example-4)
-- [Spinning Portfolio](https://repl.it/@FaisalSayed1/Konami-Code-Example-5)
+- CTF Example
+- Mission Impossible
+- Hack Clubber?
+- !pwned
+- Spinning Portfolio
 
 Check out what other Hack Clubbers have built!
 
-- [Tanishq](https://konami.tanishqsoni.repl.co/) - [Src Code](https://repl.it/@tanishqsoni/konami#index.html)
-- [Aaryan](https://konami.aaryanporwal.repl.co/) - [Src Code](https://repl.it/@aaryanporwal/konami#index.html)
-- [JackTDC](https://rapidniceregister.jacktdc.repl.co/) - [Src Code](https://repl.it/@JackTDC/RapidNiceRegister#index.html)
+- Tanishq - Src Code
+- Aaryan - Src Code
+- JackTDC - Src Code
 
 Now that you have finished building it, you should share your beautiful creation with other people! Remember, it's as easy as giving them your URL!
 

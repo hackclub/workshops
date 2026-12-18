@@ -60,7 +60,7 @@ It is rumored that Bigfoot's natural habitat is a forest in the Pacific Northwes
 
 Luckily for you, we've done the hard part of wrangling him out of the jungle and putting him in captivity on the Internet, and Bigfoot can be found in your repl.it project :)
 
-So now you have to put an **image** of him into your game, like you did in the [Personal Website](../personal_website/) workshop. To add an image, we use:
+So now you have to put an **image** of him into your game, like you did in the [Personal Website](../personal-website/) workshop. To add an image, we use:
 
 ```html
 <img src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/find_bigfoot/[URL]" />

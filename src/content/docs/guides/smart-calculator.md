@@ -24,11 +24,11 @@ For example: *Hey calc, can you give me the lcm of 9 and 3* and it will provide 
 
 ![How it works](https://cdn.hackclub.com/rescue?url=https://cloud-aqhjdvc7o.vercel.app/0how-calc-works.png)
 
-[Final Product and Code](https://repl.it/@iamsid47/calc#main.py)
+Final Product and Code
 
 ## Getting Started
 
-We're going to be using [Repl.it](https://repl.it), a free, online code editor, to write our project. To get started, go to [repl.it/languages/python3](https://repl.it/languages/python3). Your coding environment will spin up instantly! Once your coding environment is ready, let's get started.
+We're going to be using a free, online code editor, such as [vscode.dev](https://vscode.dev), to write our project. Create a new Python project to get started. Once your coding environment is ready, let's get started.
 
 The exciting part about this calculator is that it acts somewhat like a human. So, it should not just output numbers—it should welcome the user when they run it, and if it doesn't understand a prompt it should respond accordingly. Let's create some of these responses.
 
@@ -249,8 +249,8 @@ Here are a few things you can do to expand this project:
 
 Here are a few ways I expanded this project:
 
-- Here, I made a very simple GUI [version](https://repl.it/@iamsid47/calc-demo1) of a normal calculator.
-- This is a more advanced [version](https://repl.it/@iamsid47/calc-demo2) of the GUI calculator as this can calculate sin, cos, tan and even square root.
-- This one is like a modular [version](https://repl.it/@iamsid47/calc-demo3) because, here it asks the user if they want to add, subtract, multiply or divide and then asks to input numbers and finally gives the result.
+- Here, I made a very simple GUI version of a normal calculator.
+- This is a more advanced version of the GUI calculator as this can calculate sin, cos, tan and even square root.
+- This one is like a modular version because, here it asks the user if they want to add, subtract, multiply or divide and then asks to input numbers and finally gives the result.
 
 Happy Hacking!

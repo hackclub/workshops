@@ -11,6 +11,11 @@ time: "1 hour"
 source: "https://crescent.hackclub.com/guides/userscript"
 ---
 
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
+
 Change something in a website you didn’t make! A few lines of JavaScript in your own browser can rewrite any page as it loads, and the site never finds out.
 
 ## What counts

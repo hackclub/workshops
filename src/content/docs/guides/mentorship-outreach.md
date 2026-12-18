@@ -10,6 +10,7 @@ topics: [Clubs]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+finish: false
 ---
 
 ## Getting Started
@@ -22,7 +23,7 @@ So who do you want to contact? You usually want to choose someone whose work you
 2. They have an open door to contact (a public twitter, they share their contact info at the end of talks they give, they give an email on the about page of their website, etc)
 3. Ideally they're in your area, or you're in theirs!
 
-Still don't have someone specific in mind? No need to worry - the internet has your back. There are plenty of public mentor lists filled with people willing to help from all fields. [Check this out to get started!](http://stephaniehurlburt.com/blog/2016/11/14/list-of-engineers-willing-to-mentor-you)
+Still don't have someone specific in mind? No need to worry - the internet has your back. There are plenty of public mentor lists filled with people willing to help from all fields. Check this out to get started!
 
 Before you email, give some thought to what you want to know from this person!
 Brainstorm a few questions you want to ask! It helps to have a clear idea of what you're getting into. I made a list on a piece of paper.
@@ -49,7 +50,6 @@ I'm going to break down an email I wrote to Jason Gregory, the lead programmer a
 ---
 
 The artifact:
-![This is an image of my email to Jason](https://cdn.discordapp.com/attachments/239737791225790464/459533405936156672/unknown.png)
 
 Now let's start from the start.
 

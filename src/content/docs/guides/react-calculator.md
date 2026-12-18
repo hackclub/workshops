@@ -489,7 +489,7 @@ Here are some tasks for you:
 [Example](https://codesandbox.io/s/reactjs-calculator-0fkbb).
 
 2. Add keyboard support to your calculator!  
-[Example](https://another-simple-calculator.vercel.app/).
+Example.
 
 Also checkout these cool examples!
 

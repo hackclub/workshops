@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Games]
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
-time: "60 minutes"
+time: "2-3 hours"
 thumbnail: "https://cdn.hackclub.com/019e0326-aff8-7fc2-ac7e-f39f0d740786/unknown-8__1_.png"
 imported: true
 ---
@@ -26,9 +26,9 @@ _We recommend going through this workshop in Google Chrome._
 
 In this workshop we'll continue our foray into game development in p5.js by creating a simple platformer. It should take around 60 minutes.
 
-[**Live Demo**](https://platformer--prophetorpheus.repl.co)
+**Live Demo**
 
-[**Final Code**](https://repl.it/@prophetorpheus/platformer)
+**Final Code**
 
 ---
 
@@ -102,7 +102,7 @@ background(150, 200, 250)
 
 We're going to be making a scrolling floor, so we need a series of sprites to illustrate the ground.
 
-p5.play has a nice way to keep these organized, with [`Group`](http://p5play.molleindustria.org/docs/classes/Group.html). We can declare the variable at the top and define a new Group in `setup()`, like so:
+p5.play has a nice way to keep these organized, with `Group`. We can declare the variable at the top and define a new Group in `setup()`, like so:
 
 ```js
 var groundSprites
@@ -334,7 +334,7 @@ if (keyDown(UP_ARROW)) {
 }
 ```
 
-p5.play has this handy function [`keyDown()`](http://p5play.molleindustria.org/docs/classes/p5.play.html#method-keyDown) that will check if the up arrow key was pressed.
+p5.play has this handy function `keyDown()` that will check if the up arrow key was pressed.
 
 To make the player jump, we'll modify its velocity in the y direction. p5.play has us covered, with this super straightforward `velocity` property, accessible by `player.velocity`. All we have to do is set it to `JUMP`. We'll do this within our conditional:
 
@@ -751,4 +751,4 @@ Be sure to post your creation in the [`#ship`](https://hackclub.slack.com/messag
 **Examples:**
 
 - [Gabriel's Game](http://gabriellazrak.github.io/platformer/)
-- [Soul Collector](http://sohuang.github.io/platformer/)
+- Soul Collector

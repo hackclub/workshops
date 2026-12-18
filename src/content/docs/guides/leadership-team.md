@@ -8,8 +8,9 @@ source: "https://workshops.hackclub.com/leadership_team/"
 license: "CC BY-SA 4.0"
 topics: [Clubs]
 difficulty: beginner
-time: "45 minutes"
+time: "15 minutes"
 imported: true
+finish: false
 ---
 
 To put it straight, your leadership team is the most important part of your club. Clubs are nothing more than the people they consist of and, as a result, the people doing the organizing determine whether you succeed or die.

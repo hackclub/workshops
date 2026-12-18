@@ -20,13 +20,13 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Guess what friends, today we’re making _trees_. That’s right, NATURE.
 
-[Here’s my tree, for your perusal:](https://tree-machine-original--polytrope.repl.co)
+Here’s my tree, for your perusal:
 
 ![A gif of my awesome tree](https://cdn.hackclub.com/rescue?url=https://cloud-h7az2ejxn-hack-club-bot.vercel.app/7original.gif)
 
 How can a whole tree fit inside a computer, you may ask? The answer is simple: **recursion**.
 
-[**Click here to get started.**](https://repl.it/@polytrope/tree-machine-starter)
+**Click here to get started.**
 
 ## Drawing a line
 

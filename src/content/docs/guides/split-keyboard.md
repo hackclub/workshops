@@ -9,8 +9,8 @@ source: "https://github.com/hackclub/forge/blob/main/guides/split-keyboard/guide
 license: "none"
 ysws: forge
 topics: [Hardware]
-difficulty: beginner
-time: "1 hour"
+difficulty: intermediate
+time: "4-6 hours"
 imported: true
 ---
 

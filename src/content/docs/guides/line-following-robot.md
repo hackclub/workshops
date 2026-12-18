@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Hardware, Web]
 languages: ["C++"]
 difficulty: beginner
-time: "1 hour"
+time: "4-6 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-6hqrlop55-hack-club-bot.vercel.app/4youtube_thumbnail.png"
 imported: true
 ---
@@ -118,7 +118,7 @@ If we look at our robot, the input is coming from the 8 line sensors underneath 
 
 ## Part 3: Uploading the code
 
-Here's the code. I added comment throughout the codes explaining every little thing that I thought might be a bit confusing. Take a look below or download it [here](blahbalh.com).
+Here's the code. I added comment throughout the codes explaining every little thing that I thought might be a bit confusing. Take a look below.
 
 ```cpp
 /* Line Following Robot Code

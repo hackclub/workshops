@@ -24,13 +24,13 @@ We all love spamming the space bar so let's make a game based on it. In this wor
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-bmo725iv9.vercel.app/0screenshot__1449_.png" width="580" alt="Space Game 2 Example">
 
-[Here's a demo of what we're going to create!](https://repl.it/@CosmicSnowman/Space-Game#main.py)
+Here's a demo of what we're going to create!
 
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eab6cc47-e9ea-4310-88ed-ba829f8f32f1/d9ocrek-b38472b3-ed5c-48fd-b4b8-43e0fe790afd.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOiIsImlzcyI6InVybjphcHA6Iiwib2JqIjpbW3sicGF0aCI6IlwvZlwvZWFiNmNjNDctZTllYS00MzEwLTg4ZWQtYmE4MjlmOGYzMmYxXC9kOW9jcmVrLWIzODQ3MmIzLWVkNWMtNDhmZC1iNGI4LTQzZTBmZTc5MGFmZC5naWYifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6ZmlsZS5kb3dubG9hZCJdfQ.0EL41U6STfj0sg5f6JPVu8fK_P0vw9_uOPPA7oPtErk" width="380" alt="Saitama Gif">
 
-## Repl.it Setup
+## Code Editor Setup
 
-We're going to use [Repl.it](https://repl.it/~), a free, online coding editor, to create the project. Get started by visiting [repl.it/languages/python3](https://repl.it/languages/python3).
+We're going to use a free, online code editor, such as [vscode.dev](https://vscode.dev), to create the project. Create a new Python project to get started.
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-2lezn57vs.vercel.app/0screenshot__1450_.png" width="600" alt="Python Repl">
 
@@ -361,6 +361,6 @@ turtle.mainloop()
 ## Hacking
 Here are some ways to expand on the code!
 
-- [Randomize Background Color](https://repl.it/@CosmicSnowman/Space-Game-Expanded-1#main.py)
-- [User Input for Time and Space Amount](https://repl.it/@CosmicSnowman/Space-Game-Expanded-2#main.py)
-- [Win or Lose Scenarios](https://repl.it/@CosmicSnowman/Space-Game-Expanded-3#main.py)
+- Randomize Background Color
+- User Input for Time and Space Amount
+- Win or Lose Scenarios

@@ -27,7 +27,7 @@ Rickrolling has been around since the early days of the Internet. But have you e
 
 Nexmo is a service that provides easy-to-use phone APIs—SMS, voice, etc. If you’ve ever heard of Twilio, it’s a lot like that. We’re going to use the Nexmo Voice API to place a call and play an audio stream of Never Gonna Give You Up.
 
-Start a new Node.js project on repl.it by visiting [repl.it/languages/nodejs](https://repl.it/languages/nodejs).
+Start a new Node.js project in an online code editor, such as [vscode.dev](https://vscode.dev).
 
 The first thing we need to do is authenticate with the Nexmo API. Your club leader should have created an account for your club and generated an API key, API secret, Application ID, and a private key stored as a file.
 

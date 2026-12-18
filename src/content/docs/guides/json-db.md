@@ -48,7 +48,6 @@ npm init --yes
 npm [i/install] express cors
 ```
 
-![Initialize npm and install dependencies](https://cdn.hackclub.com/rescue?url=https://cloud-2m3vf7nmm.vercel.app/1npm-install-deps.png)
 
 You can safely ignore the warnings, they're not important to our project!
 
@@ -79,7 +78,6 @@ app.listen(PORT, () => {
 
 Now, let's run this! Hit the big green run button on the top of your editor to do so:
 
-![Run program](https://cdn.hackclub.com/rescue?url=https://cloud-2m3vf7nmm.vercel.app/5run.png)
 
 Awesome! We'll head over to [hoppscotch](https://hoppscotch.io/) to finish up this basic server. Hoppscotch is an awesome website to send HTTP requests to a remote server! Let's sent a GET request the root (`/`) of our server.
 
@@ -87,7 +85,6 @@ Copy the URL of your repl (in the format: `https://PROJECTNAME.YOURUSERNAME.repl
 
 In the screenshot below, I've copied in the URL of my REPL (in the format: `https://<PROJECT_NAME>.<USERNAME>.repl.co`) and set the request type to GET.
 
-![Request](https://cdn.hackclub.com/rescue?url=https://cloud-2m3vf7nmm.vercel.app/3request.png)
 
  Finally, hit `Send`! You should get a plain response like so:
 
@@ -226,7 +223,6 @@ app.listen(PORT, () => {
 
 Now, head back to `hoppscotch` and send a request to `/getAll`! You should get back whatever you put in your `STORE` file:
 
-![getAll endpoint](https://cdn.hackclub.com/rescue?url=https://cloud-2m3vf7nmm.vercel.app/0get-all.png)
 
 Perfect! Now, let's try to add an endpoint for setting a key in your database:
 
@@ -278,8 +274,6 @@ Notice that we specified `/set` as a POST request with `app.post`. This is becau
 
 Awesome! We should now be able to set keys! Let's hop back over to `hoppscotch` and test it:
 
-![POST request set endpoint](https://cdn.hackclub.com/rescue?url=https://cloud-2m3vf7nmm.vercel.app/2post-set.png)
-![File after set](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/json_db/2m3vf7nmm.vercel.app/6store-after-set.png)
 
 As you can see, we've set the HTTP request method to POST, added a body of:
 
@@ -335,13 +329,13 @@ Let's do a quick recap of what we just did!
 
 4. Learned about asynchronous JavaScript and Node.js's event loop!
 
-Great job, you've made it to the end! Here's the final product, for reference: [https://repl.it/@SafinSingh/JsonDB](https://repl.it/@SafinSingh/JsonDB)
+Great job, you've made it to the end!
 
 Here's some things you could do to possibly go further with our database:
 
-1. Implement an endpoint to get a certain key from our store ([source](https://repl.it/@SafinSingh/JsonDB-1))
-2. Store your data in YAML format rather than JSON ([souce](https://repl.it/@SafinSingh/JsonDB-2))
-3. Write logging middleware for express to make it easier to see who sent requests ([source](https://repl.it/@SafinSingh/JsonDB-3))
+1. Implement an endpoint to get a certain key from our store (source)
+2. Store your data in YAML format rather than JSON (source)
+3. Write logging middleware for express to make it easier to see who sent requests (source)
 
 Here are some links to help you do those!
 

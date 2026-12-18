@@ -186,4 +186,4 @@ Make sure that:
 - Your code is on Github and the repository is public. There are .gd and .tscn files.
 - You've tested your game and it runs without any errors.
 
-Submit your game to [this](https://forms.hackclub.com/jumpstart-beginner) form!! Your game will be reviewed soon and you'll be emailed with information about the prize. :)
+Submit your game to this form!! Your game will be reviewed soon and you'll be emailed with information about the prize. :)

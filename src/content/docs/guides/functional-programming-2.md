@@ -19,7 +19,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Welcome to the workshop. This is part 2 of the functional programming with JavaScript series.
 
-In this part, we will learn about Currying in Functional Programming. If you haven’t gone through [part-1](../functional_programming_1) then I strongly recommend checking it out first.
+In this part, we will learn about Currying in Functional Programming. If you haven’t gone through [part-1](../functional-programming-1/) then I strongly recommend checking it out first.
 
 <img alt="Functional Programming Intro" src="https://cdn.hackclub.com/rescue?url=https://cloud-id64d2gzs.vercel.app/0image.png" width="400px" />
 
@@ -41,7 +41,7 @@ You don't need to be a Guru in these topics, a basic understanding of them is mo
 
 ### Fork It :-
 
-I will be using [repl.it](https://repl.it/) as my workspace for this workshop, You can fork my repl from [here](https://repl.it/@HARSHBAJPAI1/currying#index.js).
+I will be using [repl.it](https://repl.it/) as my workspace for this workshop, You can fork my repl from here.
 
 ### Nah! would do it myself (:
 
@@ -51,7 +51,6 @@ Or you can setup your own repl, make sure you create a node.js repl, and install
 
 search for ramda in repl, make sure you don't search rambda ( because it too exists! ).
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-fhfy1btje.vercel.app/1ss1_1_.png" alt="replt help-1 image" width="" />
 <br/><br/>
 
 ### Install It

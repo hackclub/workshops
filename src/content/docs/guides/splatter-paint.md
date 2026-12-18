@@ -19,12 +19,12 @@ You’re going to crush this myth in this workshop by making crazy, colorful spl
 
 ![Colorful patterns of dots and lines on a canvas](https://cdn.hackclub.com/rescue?url=https://cloud-3aosybiuc-hack-club-bot.vercel.app/1final-demo.png)
 
-[Final code](https://repl.it/@TechBug2012/splatter-paint#index.html)
-[Final demo](https://splatter-paint.techbug2012.repl.co)
+Final code
+Final demo
 
 ## Getting started
 
-Start by creating a new HTML project on repl.it by going to [repl.it/languages/html](https://repl.it/languages/html).
+Start by creating a new HTML project in an online code editor, such as [vscode.dev](https://vscode.dev).
 
 We’re going to be using a library called [Paper.js](http://paperjs.org), which makes it easy to create cool visuals on an [HTML canvas](https://www.w3schools.com/html/html5_canvas.asp).
 
@@ -191,10 +191,6 @@ Your journey is far from over. There are endless directions you can take this pr
 5. Randomness is fun, but controlled randomness is even more fun. Take a look at the [Paper.js docs on mouse events](https://paperjs.org/reference/mouseevent/). How can you use the properties of the MouseEvent to play with the radius? (here’s what I came up with: try setting the radius to `event.delta.length` and see what happens)
 6. If you want to hurt your eyes and ears, try using the [Tone.js](https://tonejs.github.io) library to play a synth sound of a random frequency whenever a new circle is created.
 
-Here are some example projects that have stemmed from this project:
-
-- [https://welllitvelvetyoperation.techbug2012.repl.co](https://welllitvelvetyoperation.techbug2012.repl.co)
-- [https://splatter-paint-crazy.techbug2012.repl.co](https://splatter-paint-crazy.techbug2012.repl.co) (**WARNING: FLASHY COLORS**)
-- [https://wlhc-paperjs-demo-custom1.glitch.me](https://wlhc-paperjs-demo-custom1.glitch.me)
+Students have built example projects from this one, but their live demos are no longer online.
 
 Now, your task is to spend the rest of the meeting making this project insanely cool and totally unique!

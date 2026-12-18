@@ -12,7 +12,7 @@ license: "MIT"
 ysws: highway
 topics: [Hardware]
 difficulty: beginner
-time: "30 minutes"
+time: "n/a"
 imported: true
 ---
 
@@ -38,4 +38,3 @@ The final part is the case. Export your file from your pcb software in a format 
 And voilà! You have a keyboard (you just need to manufacture it...)
 
 
-Analog keyboard guide coming soon™.

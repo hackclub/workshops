@@ -21,9 +21,9 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 One of the most popular effects of modern web experience is **the parallax effect**. We are going to build a basic project to understand how the parallax effect works.
 To understand this workshop you will need to be familiar with HTML, CSS and JavaScript.
 
-<a href="https://total-parallax.giridharhackclu.repl.co/">![Final Result](https://cdn.hackclub.com/rescue?url=https://cloud-1z03ndewk.vercel.app/ezgif.com-gif-maker__2_.gif)</a>
+![Final Result](https://cdn.hackclub.com/rescue?url=https://cloud-1z03ndewk.vercel.app/ezgif.com-gif-maker__2_.gif)
 
-Here's the [live demo](https://total-parallax.giridharhackclu.repl.co/), and [source code](https://repl.it/@Giridharhackclu/total-parallax#index.html) of the project.
+Here's the source code of the project.
 
 ## Parallax
 
@@ -59,7 +59,7 @@ We will use [Repl.it](https://repl.it) to build this project.
 
 Repl.it is an online code editor. It's similar to Google Docs, but has some important features that make it much better for typing code than a regular text editor.
 
-Fork this repl and explore! [here](https://repl.it/@Giridharhackclu/parallax-starter#index.html).
+Fork this repl and explore! here.
 
 It contains three `div` elements with classes `layer l1`, `layer l2` and `layer l3` added with some basic styles.
 
@@ -73,7 +73,7 @@ For applying parallax effect, the thing we need to do is select the layer and ch
 
 Let's start doing it!
 
-Go to [script.js](https://repl.it/@Giridharhackclu/parallax-starter#script.js) and add the following <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions">`function`</a>.
+Go to script.js and add the following <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions">`function`</a>.
 
 ```javascript
 function parallax(layer, distance, speed) {
@@ -119,9 +119,8 @@ In the above code, we added faster speed to `l1` and slower to `l3`. That means 
 
 So finally check the output and scroll.
 
-Your final page looks something [like this](https://parallax-effect.giridharhackclu.repl.co/).
+Your final page looks something like this.
 
-<a href="https://parallax-effect.giridharhackclu.repl.co/"><img src="https://cdn.hackclub.com/rescue?url=https://cloud-qld8y6jii.vercel.app/final_output.gif" alt="final result"/></a>
 
 Try changing the speed to `1`, observe what happens to each layer and think why it happens.
 
@@ -158,7 +157,6 @@ function hrparallax(layer, distance, speed) {
 The `hrparallax` function makes the layer translate along x-direction as you scroll vertically.
 The positive value translates rightwards and negative value translates leftwards. Discover more about `translateX()` [here](https://developer.mozilla.org/en-US/docs/web/css/transform-function/translateX).
 
-<a href="https://cdn.hackclub.com/rescue?url=https://cloud-7jtog4dbv.vercel.app/screenshot_2020-09-22_185155.png"><img src="https://cdn.hackclub.com/rescue?url=https://cloud-7jtog4dbv.vercel.app/screenshot_2020-09-22_185155.png" alt="translateX() example" width="auto" height="200px"/></a>
 
 Add the following code inside the event listener.
 
@@ -169,7 +167,7 @@ hrparallax('.l5', window.scrollY, 0.5)
 
 For rightward movement the `speed` will be negative and for leftward movement it should be positive. Here `l4` moves rightwards and `l5` moves leftwards.
 
-Then your final page looks something [like this](https://total-parallax.giridharhackclu.repl.co/).
+Then your final page looks something like this.
 
 ![Final Result](https://cdn.hackclub.com/rescue?url=https://cloud-1z03ndewk.vercel.app/ezgif.com-gif-maker__2_.gif)
 
@@ -190,11 +188,11 @@ Make use of your creativity and make different parallax effects. Also customise 
 
 These are some projects made using parallax-effect.
 
-- Example-1 [demo](https://exampleone.giridharhackclu.repl.co/). [source code](https://repl.it/@Giridharhackclu/exampleone#index.html).<br>
+- Example-1 demo. source code.<br>
   Real application of parallax effect.
-- Example-2 [demo](https://exampletwo.giridharhackclu.repl.co/). [source code](https://repl.it/@Giridharhackclu/exampletwo#index.html).<br>
+- Example-2 demo. source code.<br>
   _Zoom on scroll_ - In this example, width of elements changes as you scroll.
-- Example-3 [demo](https://horizontal-parallax-effect.giridharhackclu.repl.co/). [source code](https://repl.it/@Giridharhackclu/horizontal-parallax-effect#index.html).<br>
+- Example-3 demo. source code.<br>
   _Mouse-move parallax_ - As you move mouse-pointer, the `innerHeight` and the `innerWidth` of the elements changes.
 
 Check [this article](https://www.awwwards.com/30-great-websites-with-parallax-scrolling.html) for awesome another-level parallax examples

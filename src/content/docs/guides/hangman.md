@@ -23,7 +23,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 All of us have played hangman before, the classic game where one person tries to guess someone else’s word. You can play it anywhere and it’s extremely simple, making it one of the best childhood games. It is actually fairly simple to make it in Java and should be a fun little project. 
 
-Here is the final code on [repl.it](https://repl.it/@rpal/Hangman).
+Here is the final code on repl.it.
 
 A basic understanding of Java and general concepts like conditionals and loops will make this workshop easier, but anyone who is willing to learn along the way can join along!
 
@@ -340,8 +340,8 @@ Now we’re done! Try running it by clicking the big green Run button at the top
 ## Part 6: Hacking
 The fun doesn’t stop here! You may already have some ideas for how to create extensions to improve your game and you should definitely try them out. So, here of some of our ideas and perhaps you can gain some inspiration for more amazing extensions:
 
-* Add gallows for the man to hang on - [repl.it](https://repl.it/@rpal/Hangman-with-Gallows) 
-* Make the computer try to guess your word - [repl.it](https://repl.it/@rpal/Hangman-with-Computer-Guess)
-* Alternating game between you and a friend until someone loses - [repl.it](https://repl.it/@rpal/Hangman-with-Alternating-Turns)
+* Add gallows for the man to hang on
+* Make the computer try to guess your word
+* Alternating game between you and a friend until someone loses
 
 Well, you’ve arrived at the end of our project! Try the hacks above, and once you've finished, share it in the `#scrapbook` channel in the [Hack Club Slack](https://hackclub.com/slack). Happy hacking!

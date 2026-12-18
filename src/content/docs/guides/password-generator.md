@@ -22,7 +22,7 @@ In this workshop, you are going to make a random alphanumeric password generator
 
 **Note:** The purpose of this workshop is to teach you how to generate and store passwords. For the purposes of this workshop, the passwords are stored in a table in plaintext. In real life, passwords are encrypted and stored behind many layers of security. Don't store your real-life passwords on the website this workshop makes!
 
-Here’s the [live demo](https://password-security.hariom04.repl.co/) and its [source code](https://repl.it/@hariom04/password-security#index.html). For entering inside the website, use `hariom` as password.
+Here’s the live demo and its source code. For entering inside the website, use `hariom` as password.
 
 ![final output of the codes provided in this workshop](https://cdn.hackclub.com/rescue?url=https://cloud-nu1ftbbxy.vercel.app/0sample-demo.png)
 
@@ -366,10 +366,10 @@ You accomplished it! Now your tool is fully functional and looks creative. 😍�
 # Hacking
 Here are some hacks you can try in your project.
 
-1- Try creating a button saying "**add**", using which you can add more entries to your password's table. Here's [live demo](https://workshop-2.hariom04.repl.co/) and [final output](https://repl.it/@hariom04/workshop-2#index.html).
+1- Try creating a button saying "**add**", using which you can add more entries to your password's table. Here's live demo and final output.
 
-2- Try linking the website of the services used in password's table. Here's [live demo](https://workshop-2-example-2.hariom04.repl.co/) and [final code](https://repl.it/@hariom04/Workshop-2-example-2#index.html).
+2- Try linking the website of the services used in password's table. Here's live demo and final code.
 
-3- Try creating a tool in which user can select characters that needs to be included and excluded. Insert copy to clipboard button too. Here's [live demo](https://workshop2-example-3.hariom04.repl.co/) and [final code](https://repl.it/@hariom04/workshop2-example-3#index.html).
+3- Try creating a tool in which user can select characters that needs to be included and excluded. Insert copy to clipboard button too. Here's live demo and final code.
 
 **Happy Hacking!**

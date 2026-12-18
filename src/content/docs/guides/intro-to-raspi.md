@@ -20,7 +20,7 @@ Raspberry Pi is an extremely sleek and tiny computer. It is about the size of a 
 
 The Raspberry Pi is a full computer. It has a processor, graphics processor, and memory - everything you have in your PC, but a lot smaller. The Raspberry Pi can be used in situations where a full computer could be used. Some may use it to replace desktop computers, while others use them as personal mini servers, as media portals for TVs, or as cores to power fun projects. It can act as the brain of a robot, a controller a greenhouse, or even just the switch of a light bulb. The Raspberry Pi can be programmed to control and read electronic components using its GPIO pins. There are endless possibilities.
 
-Just like how you need to hook up your CPU to a monitor, keyboard, mouse, and LAN, the Raspberry Pi also needs to be connected to external accessories. It offers USB ports for interfacing keyboard and mouse, an HDMI (High Definition Multimedia Interface) port to connect a monitor/TV, 3.5mm audio jack with composite video output for using with old RCA television, Camera connector, display connector and an Ethernet port to gain internet access. It also has inbuilt WiFi and Bluetooth. (Some specifications may differ depending on the model of your Pi - see [Choose your Pi](https://hackclub.com/workshops/choose_your_pi) for more information)
+Just like how you need to hook up your CPU to a monitor, keyboard, mouse, and LAN, the Raspberry Pi also needs to be connected to external accessories. It offers USB ports for interfacing keyboard and mouse, an HDMI (High Definition Multimedia Interface) port to connect a monitor/TV, 3.5mm audio jack with composite video output for using with old RCA television, Camera connector, display connector and an Ethernet port to gain internet access. It also has inbuilt WiFi and Bluetooth. (Some specifications may differ depending on the model of your Pi - see [Choosing a Pi model](#choosing-a-pi-model) below)
 
 The Raspberry Pi is usually powered by a 5v power supply. Unlike normal computers which usually run on hard drives, the raspberry pi uses SD cards that acts as the storage device. The OS is also preloaded onto the SD card. You can use SD cards of various capacities: 8GB, 16GB, 32GB, etc.
 
@@ -75,6 +75,30 @@ There are different versions of the Raspberry Pi available. Some of the are:
 **Weight:** 9 g
 
 ![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/intro_to_raspi/img/pi_closeup.png)
+
+# Choosing a Pi model
+
+So you have finally settled on using a Raspberry Pi for your next project. But which model should a beginner buy? The two models covered above are the most common choices.
+
+Originally from the Hack Club workshop "Choosing your Pi" (CC BY-SA 4.0), by 1061999.
+
+## Raspberry Pi 3
+
+The Raspberry Pi 3 is the more capable of the two, with more power than its predecessors. Its ports and connectors fit the cables most people already have lying around, so there's no need to buy extra cables!
+
+## Pi Zero W
+
+The Pi Zero W costs only \$10 compared to the \$35 Raspberry Pi 3, but it is still capable of doing almost everything a normal Raspberry Pi can do. However, it lacks the USB ports, the Ethernet port, the built-in audio output and a little bit of processing power.
+
+The small size of the Pi Zero W makes it an ideal choice for embedded projects. It comes with a decent amount of processing power from its single-core processor clocked at 1GHz.
+
+## Verdict
+
+Even though the Pi Zero W costs less and is powerful enough for smaller projects, it requires a large number of accessories like mini HDMI converters, OTG cables, mini camera cables or USB hubs to fully function. All of these combined would cost you at least \$25. In my opinion, beginners should consider buying the Raspberry Pi 3, as it is easy to use out of the box and has plenty of ports to connect your peripherals.
+
+However, if you are planning to build something that has a low profile, you should probably consider the Pi Zero W.
+
+In the end, it is your decision that matters. Consider the goal of your project, its dependency on computing power and mobility, and go for the Pi that you love!
 
 # Raspberry Pi Operating Systems
 

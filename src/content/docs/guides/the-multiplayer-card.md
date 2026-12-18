@@ -7,9 +7,14 @@ authors:
 ysws: crescent
 topics: [Games]
 difficulty: intermediate
-time: "1 hour"
+time: "3-5 hours"
 source: "https://crescent.hackclub.com/guides/multiplayer"
 ---
+
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
 
 Make something two (or more!) people can use **together, at the same time**. A game, a shared whiteboard, a chat, a co-op puzzle… anything where what I do shows up on your screen.
 

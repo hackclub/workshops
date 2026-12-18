@@ -9,60 +9,49 @@ license: "CC BY-SA 4.0"
 topics: [Terminal]
 languages: ["Python", "Go"]
 difficulty: beginner
-time: "20-30 minutes"
+time: "45-60 minutes"
 imported: true
+last_checked: 2026-12-18
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
-![Robot holding stack of emails illustration](https://cdn.hackclub.com/rescue?url=https://cloud-l7sy31aj3.vercel.app/2020-10-13_jrpmhd91qwuhd36zp7czcpnpt6txy09v.png)
+Updated for current tools (checked 2026-12-18).
 
 ## Overview
 
 In this workshop, you'll be using good ol' Python to send emails using a customizable template! The project should take about 20-30 minutes to complete.
 
-Here are some links to the final code and a live demo ([repl.it](https://repl.it)):
+Here is a link to the final code:
 
 _Final Code: [GitHub](https://github.com/hackclub/hackclub/tree/main/workshops/robot_emails)_
 
-_Demo: [Live](https://repl.it/@apexblade/RoboticEmails#main.py)_
-
 **Prerequisites**
 
-- A Google account, preferably with [2FA](https://www.google.com/landing/2step/) disabled
+- A Google account with [2-Step Verification](https://www.google.com/landing/2step/) turned on (needed for the app password below)
+- Python 3 installed on your computer, and an editor such as [VS Code](https://code.visualstudio.com) (or a GitHub Codespace)
 - Beginner to intermediate knowledge of Python functions and lists
 
 ---
 
 ## Initial Setup
 
-[SMTP](https://www.wikiwand.com/en/Simple_Mail_Transfer_Protocol) (Simple Mail Transfer Protocol) has been getting more and more secure as of late; and for good reason. To be able to send emails from your Google account, we need to give our Python application access.
+[SMTP](https://www.wikiwand.com/en/Simple_Mail_Transfer_Protocol) (Simple Mail Transfer Protocol) has been getting more and more secure as of late; and for good reason. Google no longer offers the "Allow less secure apps" setting, so to send emails from your Google account, your Python app needs an **app password** instead of your normal password.
 
-Head over to [this link](https://myaccount.google.com/u/0/lesssecureapps?hl=en) and flick the "Allow less secure apps" lever to the on position. Google strictly allows only its own or verified software to interface with the creation/sending of emails; since you're creating a Python app, it's necessary to tell Google that it's acceptable.
-
-![less secure app access](https://cdn.hackclub.com/rescue?url=https://cloud-f9wuongol.vercel.app/app_access.png)
-
-You will also need to complete [this captcha](https://accounts.google.com/b/0/DisplayUnlockCaptcha) to enable access for the next application that uses your credentials (this one).
+1. Make sure [2-Step Verification](https://www.google.com/landing/2step/) is turned on for your Google account.
+2. Create an app password at [myaccount.google.com/apppasswords](https://myaccount.google.com/apppasswords). Name it something like `robot-emails`, then copy the 16-character password Google shows you. More help is in [Google's article on app passwords](https://support.google.com/accounts/answer/185833?hl=en).
 
 _Quick Notes_:
 
-_If you happen to have 2 Factor Authentication enabled for your account, please follow [this article](https://support.google.com/accounts/answer/185833?hl=en) to generate an app password. When we write the program and input our account password, replace that with the app password you generated._
-
-_After working on this project, it is recommended to turn the less secure apps lever back to its off position._
+_Use this app password in your `.env` file in place of your Google account password. You can delete it from the same page once you're finished with this project._
 
 ---
 
 ## File Setup
 
-Head over to [repl.it/languages/python3](https://repl.it/languages/python3) and create a new `Python3` project. In the sidebar, a `main.py` file should already be created. Go ahead and create two more files:
+Create a folder called `robot-emails` on your computer (or in a Codespace) and open it in your editor. Create a `main.py` file, then create these three more files:
 
 - `contacts.txt`
 - `message.txt`
 - `.env`
-
-![uploadfiles](https://cdn.hackclub.com/rescue?url=https://cloud-e11rop4sa.vercel.app/0uploadfiles.gif)
 
 The `contacts.txt` file will contain emails and names that will be substituted into the message body later (can be customized). Feel free to add an email and a name to it, but make sure it's formatted exactly as below:
 
@@ -88,12 +77,14 @@ Sincerely,
 
 Please substitute `<Your Name>` with your name, as this won't be substituted automatically in this workshop (feel free to add it in later though)!
 
-The `.env` file is used to hide your Gmail credentials from the public eye--it's only visible to you! Add the following to that file:
+The `.env` file is used to hide your Gmail credentials from the public eye--it's only visible to you! Add the following to that file, using your own email and the app password you created:
 
 ```
 EMAIL=myemail@gmail.com
-PASSWORD=baconisyummy55
+PASSWORD=your-app-password
 ```
+
+If you put this project on GitHub, add `.env` to a `.gitignore` file so your credentials are never uploaded.
 
 _Quick Note: wondering where I got that spicy placeholder text? Check out [Bacon Ipsum](https://baconipsum.com/?paras=5&type=all-meat&start-with-lorem=1)._
 
@@ -120,11 +111,14 @@ import sys, os
 Next, lets load our credentials from the `.env` file!
 
 ```python
+from dotenv import load_dotenv
+
+load_dotenv() # read the .env file
 address = os.getenv("EMAIL")
 password = os.getenv("PASSWORD")
 ```
 
-For more info about how virtual environments work (and how only you can see this env file), [check out repl.it’s docs](https://docs.repl.it/repls/secret-keys).
+Python doesn't read `.env` files on its own, so install the helper package first with `pip install python-dotenv`. `load_dotenv()` reads the file, and only you can see it.
 
 Let’s also initialize a connection to the Gmail SMTP mail server with those credentials.
 
@@ -245,9 +239,9 @@ print(contacts)
 print(subject, template_content)
 ```
 
-Go ahead and run the program! You can tell it succeeds when the contacts, subject, and body of the email print.
+Go ahead and run the program with `python main.py` in your terminal! You can tell it succeeds when the contacts, subject, and body of the email print.
 
-If you get an SMTP error, you need to go back to [this link](https://accounts.google.com/b/0/DisplayUnlockCaptcha) and complete the captcha again.
+If you get an authentication error from the mail server, check that `EMAIL` is your full Gmail address and that `PASSWORD` is the 16-character app password from Initial Setup (not your normal Google password).
 
 ### Formatting and Sending the Email
 
@@ -288,7 +282,7 @@ _Lines 5-7_: We set the message From, To, and Subject fields.
 
 _Lines 9-11_: This code attaches the body text to the email in MIME format, and sends the email!
 
-At this point, go ahead and **run the program**. If you're having problems, go check the final code up at the **top of this page** and make sure you didn't make any errors. Assuming your email and password are correct, and you let your application access your Google account, the program should run successfully! Go check the emails of the contacts you wrote down.
+At this point, go ahead and **run the program**. If you're having problems, go check the final code linked at the **top of this page** and make sure you didn't make any errors. Assuming your email and app password are correct, the program should run successfully! Go check the emails of the contacts you wrote down.
 
 The result should be similar to this:
 
@@ -304,9 +298,9 @@ There are many things that can be changed in this program. Go back and see what 
 
 Here are some branches of the project that build upon the code (can also be found on [GitHub](https://github.com/hackclub/hackclub))
 
-- **Switching Mail Servers**: [demo and code](https://repl.it/@apexblade/RoboticEmails-MailServerSwitch)
+- **Switching Mail Servers**: demo and code
   - Easily send templated emails from multiple accounts and smtp servers!
-- **Company Sponsor Email**: [demo and code](https://repl.it/@apexblade/RoboticEmails-SponsorEmail#main.py)
+- **Company Sponsor Email**: demo and code
   - An example of how far you can go with this project! In retrospect, it has hundreds of usages.
-- **Multiple Messages**: [demo and code](https://repl.it/@apexblade/RoboticEmails-SwitchableMessages)
+- **Multiple Messages**: demo and code
   - Multiple presets for emails, select one and send!

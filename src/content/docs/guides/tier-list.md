@@ -15,7 +15,7 @@ imported: true
 ![](https://i.ibb.co/p0LHv5g/Slide-16-9-1.png)
 
 # Setup
-Fork the [starter code](https://stackblitz.com/edit/vitejs-vite-eiq9ch?file=src%2FApp.tsx).
+Fork the starter code.
 
 _Optional_: Create a StackBlitz account to save your work.
 
@@ -279,4 +279,5 @@ function onDragEnd(result: DropResult) {
 ```
 
 # Final Code Example
-https://stackblitz.com/edit/vitejs-vite-dpvrzw?file=README.md
+
+The final code example is no longer available online.

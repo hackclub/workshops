@@ -15,7 +15,7 @@ imported: true
 
 ![VNC Thumbnail](https://cdn.hackclub.com/rescue?url=https://cloud-cfy7t0wj8-hack-club-bot.vercel.app/3thumbnail.png)
 
-While building a project with Raspberry Pi, a monitor may not always be accessible for you. For this reason, we often connect to our Pi remotely from our computers. It allows you to view or control your Raspbian desktop (or other distributions that you have installed on your Pi) on a PC or smartphone that is connected to the internet.
+While building a project with Raspberry Pi, a monitor may not always be accessible for you. For this reason, we often connect to our Pi remotely from our computers. It allows you to view or control your Raspberry Pi OS desktop (or other distributions that you have installed on your Pi) on a PC or smartphone that is connected to the internet.
 
 ## Setting Up a VNC server on Raspberry Pi
 
@@ -23,7 +23,7 @@ While building a project with Raspberry Pi, a monitor may not always be accessib
 - A PC or smartphone connected to the internet
 - [RealVNC](https://www.realvnc.com/en/) for PC/smartphone (or alternatives with the same functionality)
 
-Open "Terminal" (usually located on the task bar of Raspbian) and enter the following command:
+Open "Terminal" (usually located on the task bar of Raspberry Pi OS) and enter the following command:
 
 ```bash
 sudo apt-get update
@@ -31,7 +31,7 @@ sudo apt-get update
 
 ![Terminal with apt-get update](https://cdn.hackclub.com/rescue?url=https://cloud-cfy7t0wj8-hack-club-bot.vercel.app/2terminal.png)
 
-This command makes sure Raspbian and pieces of software installed are up to date. Wait until the command finishes executing.
+This command makes sure Raspberry Pi OS and pieces of software installed are up to date. Wait until the command finishes executing.
 
 After it is done, enter the command below.
 
@@ -119,6 +119,6 @@ Then click "Continue".
 
 ![VNC View](https://cdn.hackclub.com/rescue?url=https://cloud-cfy7t0wj8-hack-club-bot.vercel.app/4vnc_view.png)
 
-You will be welcomed with the fascinating UI of Raspbian.
+You will be welcomed with the fascinating UI of Raspberry Pi OS.
 
 That's it! Time to explore your Pi from your own device!

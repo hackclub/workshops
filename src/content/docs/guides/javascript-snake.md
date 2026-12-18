@@ -21,7 +21,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 Snake is addicting. We've all played the game on those tiny flip phones and as programmers, wondered the internal logic of them. But it turns out that creating one is a super easy thing to do! This workshop exists to teach you how to create your own **customizable** snake game that works smooth and looks good! **Are you excited???**
 
 ### What you'll build
-Here's a demo on what you'll be building. Also, the [final code](https://repl.it/@GurshanBrar/JavaScript-Snake-Final) and the [final demo](https://JavaScript-snake-final.gurshanbrar.repl.co/):
+Here's a demo on what you'll be building. Also, the final code and the final demo:
 
 ![Final game screenshot](https://cdn.hackclub.com/rescue?url=https://cloud-jnwpv6vih.vercel.app/0javascript_snake_cover.png)
 
@@ -41,7 +41,7 @@ An IDE (Integrated Development Environment) is just fancy speak for where your c
 
 ### Step 0: ~~Stealing~~ Forking the starter template
 Yeah, I lied. Before we begin coding, we need to fork (copy) the starter template. Here's how ...
-1. Navigate to the [Starter Template](https://repl.it/@GurshanBrar/JavaScript-Snake-Starter#index.html)
+1. Navigate to the Starter Template
 2. Edit anything and the template will be copied as one of your repls
 3. Click on the run button to run the website, and click on the "open in a new tab" button on the right of the url inside the repl's output.
 
@@ -53,7 +53,6 @@ We need to eliminate any confusion that stems from the starter template. To do t
 #### The HTML file
 HTML stands for **Hyper Text Markup Language** and is used for defining the **basic structure and content** of a web page. HTML consists of opening tags followed by closing tags. Inside the two tags, we add in our content. We use HTML to define a ```<div>``` (container) for our snake game and ```<span>```/```<svg>``` elements for the play button and stats. Now lets go over it!
 
-![Image describing a HTML tag](https://cdn.hackclub.com/rescue?url=https://cloud-k4ovk19o8.vercel.app/4html_tag_demo.png)
 
 - ```html <!DOCTYPE html>``` tells the browser to render the file as an HTML document
 - Inside ```<html lang="en">``` is where all of our content goes
@@ -67,7 +66,7 @@ First up is the ```<title>``` tag. This tag simply takes text helps web browsers
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 ``` 
-are additions to any web page that should always be included. The first line tells the browser that the character [encoding](http://net-informations.com/q/faq/encoding.html) of characters used inside the webpage is [utf-8](https://www.fileformat.info/info/unicode/utf8.htm). This means that we can use the extensive set of characters this encoding provides and is important for the browser to know. 
+are additions to any web page that should always be included. The first line tells the browser that the character encoding of characters used inside the webpage is [utf-8](https://www.fileformat.info/info/unicode/utf8.htm). This means that we can use the extensive set of characters this encoding provides and is important for the browser to know. 
 
 The second line is used for proper viewport configuration on mobile devices. The ```name``` tag tells us that we are referring to the viewport. ```content="width=device-width``` tells the browser to set the page width to the on-screen width of the device, and ```initial-scale=1``` means to set the initial zoom level to 1.
 
@@ -117,7 +116,7 @@ snakeCanvas.height = snakeCanvas.width / 2.5;
 ```
 We use dot notation to change the HTML attributes, width and height. We set the width to the container's width-60 (because of padding) and the height to the canvas's width/2.5 (that's our ratio of width to height, 5:2). offsetWidth is a method of any HTML object. Since ```snakeContainer``` is an HTML object, we can reference its width.
 
-## Step 2: 
+## Step 2: Game loop
 
 Now lets start making the functionality of our snake game! Refer to the flowchart: 
 
@@ -211,7 +210,6 @@ A ```do while``` loop in JavaScript initially runs the ```do``` block, and runs 
 
 The ```while``` means that the ```do``` part repeats until the snake's food is not equivalent to the snake's head because we don't want food spawning there. The two ampersands in the middle (&&) simply mean that left and right conditions have to be true for the whole statement to be true. So if they are both true that means that the food is in fact on the head and the loop repeats. Heres some reference to logical operators:
 
-![Reference to logical operators](https://cdn.hackclub.com/rescue?url=https://cloud-k4ovk19o8.vercel.app/5logical_operator_description.png)
 
 Finally, we add 
 ```javascript
@@ -259,7 +257,7 @@ Finally, we change the ```innerHTML``` properties of our score and length elemen
 
 Finally, add ```render();``` immediately after ```let moveDirection = null;```. This calls the function for an initial render, and we'll remove it later.
 
-That's it for this milestone! You should have a render working with score and length variables. Be sure to check [milestone-1](https://repl.it/@GurshanBrar/JavaScript-Milestone-1#script.js) for accuracy. 
+That's it for this milestone! You should have a render working with score and length variables. Be sure to check milestone-1 for accuracy. 
    
 ### Milestone 2
 In this milestone we'll make our ```main()``` function and begin adding the components of our main loop!
@@ -288,7 +286,6 @@ let repeat = window.setInterval(main, interval);
 ```
 This line starts an interval on the ```window``` object. It repeats the function specified in its first argument and takes a duration in the second argument. Arguments in JavaScript are variables passed to a function. They can be used in a function when otherwise the variable would not be available. The ```repeat``` variable is used to clear the interval too, as seen above. Every ```interval``` miliseconds, ```main()``` will repeat automatically! Here's a small reference:
 
-![Image describing arguments and parameters](https://cdn.hackclub.com/rescue?url=https://cloud-k4ovk19o8.vercel.app/0arguments_demo.jpeg)
 
 Let's create our ```moveSnake()``` function now. This function moves our snake in ```moveDirection```. Its right here and you should add it after the last bracket of ```main()```:
 ```javascript
@@ -316,7 +313,6 @@ To move the snake, we first need to add the current head object into the body. T
 
 Finally we use an array's [pop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop) method to remove the last object. Check out these different array methods:
 
-![Image that lists and describes array methods](https://cdn.hackclub.com/rescue?url=https://cloud-k4ovk19o8.vercel.app/1array_methods_description.jpg)
 
 That function is now done, so code this this new function after the closing bracket of the ```moveSnake()``` function:
 ```javascript
@@ -347,7 +343,7 @@ function checkPassThrough(obj) {
     }
 }
 ```
-After making sure the game isn't over, we use an array method called [```findIndex()```](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/findIndex) it takes a function as an argument and calls it for each element in the array. If the returned value is true it returns the index else it returns -1. That's it for [milestone-2](https://repl.it/@GurshanBrar/JavaScript-Milestone-2#script.js)! Check your work and then continue!
+After making sure the game isn't over, we use an array method called [```findIndex()```](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/findIndex) it takes a function as an argument and calls it for each element in the array. If the returned value is true it returns the index else it returns -1. That's it for milestone-2! Check your work and then continue!
 
 ### Milestone 3 We're almost done!!!
 In this milestone we'll add our event listener, modify our ```main()``` and ```moveSnake()```, and make our ```checkFood()``` function.
@@ -360,7 +356,6 @@ document.addEventListener('keydown', event => {
     moveDirection = direction === oppositeDirection ? moveDirection : direction;
 });
 ```
-![Image showing a cartoon person *listening* to an event](https://cdn.hackclub.com/rescue?url=https://cloud-k4ovk19o8.vercel.app/2event_listener.png)
 
 The document gets a listener on a ```keydown``` event. Whenever the event happens, we prevent the default action which is to scroll and can be annoying. We change the direction to the ```event.key``` taken from our object, and if it is ```null``` make it equal to ```moveDirection```. We finally add a check to make sure our direction isn't opposite direction. We do this to make sure our snake can move in the direction because it can't move in on itself.
 
@@ -402,11 +397,10 @@ All this does is makes a ```oppositeDirection``` variable to decide where the sn
 
 ### And we're done!
 
-![Image showing spongebob dusting hands](https://cdn.hackclub.com/rescue?url=https://cloud-k4ovk19o8.vercel.app/3finished.gif)
 
-Congrats! You can check the [final code](https://repl.it/@GurshanBrar/JavaScript-Snake-Final#script.js) for accuracy and mess around with the result. Fiddle colors, add custom CSS, the choice is yours! If you need inspiration, here are some extensions you can try making:
-- [The snake game with a play button](https://repl.it/@GurshanBrar/JavaScript-Snake-v1#index.html). You don't have to refresh to play again. Here's the [demo](https://JavaScript-snake-v1.gurshanbrar.repl.co/)
-- [The snake game with added sounds!](https://repl.it/@GurshanBrar/JavaScript-Snake-v2#index.html). Whenever the snake bumps into something or eats food it plays a sound! Here's the [demo](https://JavaScript-snake-v2.gurshanbrar.repl.co/)
-- [Rainbow colors](https://repl.it/@GurshanBrar/JavaScript-Snake-v3#index.html). Right now our snake is looking a bit bland.... Why don't we add rainbow colors to it??? Plus, we'll make it flash!!! Here's the [demo](https://JavaScript-snake-v3.gurshanbrar.repl.co/)
+Congrats! You can check the final code for accuracy and mess around with the result. Fiddle colors, add custom CSS, the choice is yours! If you need inspiration, here are some extensions you can try making:
+- The snake game with a play button. You don't have to refresh to play again. Here's the demo
+- The snake game with added sounds!. Whenever the snake bumps into something or eats food it plays a sound! Here's the demo
+- Rainbow colors. Right now our snake is looking a bit bland.... Why don't we add rainbow colors to it??? Plus, we'll make it flash!!! Here's the demo
 
 Feel free to ping me with any questions/concerns on Slack (@Gurshan), or [my github](https://github.com/GurshanBrar). Show off your creations in #ship too!

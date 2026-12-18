@@ -7,9 +7,14 @@ authors:
 ysws: crescent
 topics: [Games]
 difficulty: intermediate
-time: "1 hour"
+time: "1 weekend"
 source: "https://crescent.hackclub.com/guides/emulator"
 ---
+
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
 
 Make your computer pretend to be a different one! Emulate an old console like the NES or Game Boy, a CPU, an operating system… or simulate a little world that runs by its own rules.
 

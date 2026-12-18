@@ -24,8 +24,8 @@ This is what we'll build by the end of the workshop:
 
 ![GIF Demo of Atari Breakout Game](https://cdn.hackclub.com/rescue?url=https://cloud-ac6sditv8.vercel.app/0atari_breakout_workshop_gif.gif)    
 
-[Live Demo](https://atari-breakout.shayanhalder1.repl.co/)    
-[Full Code](https://repl.it/@shayanhalder1/Atari-Breakout#script.js) 
+Live Demo    
+Full Code 
 
 *This workshop will take about 45 minutes to complete.*
 
@@ -440,20 +440,20 @@ Now it's your turn to apply what you know to make this game even more fun! I've 
 ### Bullets and Powerups    
 In this version, a powerup apple ocassionally moves across the screen. You can use the spacebar to shoot bullets at the powerup. If they hit, your paddle and ball size will be doubled for 9 seconds.    
 
-- [Code](https://repl.it/@shayanhalder1/Atari-Breakout-Extended-Version-1#script.js)
-- [Live Demo](https://atari-breakout-extended-version-1.shayanhalder1.repl.co/)
+- Code
+- Live Demo
  
 ### Targets and Trajectory    
 In this version, the trajectory of the ball will randomly change every time it hits a wall, making the game much more challenging. An occasional target region on the paddle will appear, which will act as a powerup. If the player positions the paddle such that the ball lands in the target region, then the paddle's width will be tripled for 8 seconds.   
 
-- [Code](https://repl.it/@shayanhalder1/Atari-Breakout-Extended-Version-2#script.js)
-- [Live Demo](https://atari-breakout-extended-version-2.shayanhalder1.repl.co/)
+- Code
+- Live Demo
 
 ### Magnet Paddle
 In this version, the paddle will act as a magnet to the ball. The trajectory of the ball will be constantly adjusted such that it will be impossible for the paddle to miss the ball.    
 
-- [Code](https://repl.it/@shayanhalder1/Atari-Breakout-Extended-Version-3#script.js)
-- [Live Demo](https://atari-breakout-extended-version-3.shayanhalder1.repl.co/)   
+- Code
+- Live Demo   
 
 I hope that this workshop has provided some insight into basic game development in JavaScript. We've only used a mere fraction of everything p5.js has to offer, and I highly recommend that you try to play around with its other features. Happy hacking!    
 

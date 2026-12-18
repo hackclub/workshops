@@ -12,6 +12,7 @@ topics: [Web]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+finish: false
 ---
 
 Welcome to part sourcing! Here's a ton of tips for you to optimize your part selection & costs!

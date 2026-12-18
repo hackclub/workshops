@@ -42,6 +42,8 @@ Here, we are using the DHT22 Temperature and Humidity sensor with Arduino Uno R3
 
 ## The Arduino Sketch
 
+Before you upload the sketch, install the **DHT sensor library** by Adafruit in the Arduino IDE: open **Sketch > Include Library > Manage Libraries**, search for `DHT sensor library`, and click **Install**. This provides the `DHT.h` header the sketch includes.
+
 [Click here](https://halckemy.s3.amazonaws.com/uploads/document/file/143452/DHT-22.ino) to download the sketch in `.ino` format
 
 ```cpp

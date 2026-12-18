@@ -7,9 +7,14 @@ authors:
 ysws: crescent
 topics: [Web]
 difficulty: intermediate
-time: "1 hour"
+time: "2-4 hours"
 source: "https://crescent.hackclub.com/guides/shader"
 ---
+
+:::caution[Crescent has ended]
+Crescent has finished, so the shipping rules in this guide no longer apply to new submissions. The build steps are still a good way to learn the topic.
+:::
+
 
 Make an image or audio shader: a program that runs per pixel or per sample and computes what you see or hear, rather than drawing it from assets.
 

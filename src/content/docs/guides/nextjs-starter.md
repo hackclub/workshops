@@ -17,7 +17,7 @@ imported: true
 Glitch no longer hosts projects, so use another host, such as [GitHub Pages](https://pages.github.com), where it mentions Glitch.
 :::
 
-Hi there! This workshop is an introduction to [React.js](https://reactjs.org) using [Next.js](https://nextjs.org). It assumes you have some familiarity with HTML and JavaScript, as well as programming functions like functions, objects, arrays, and classes, but you should be able to follow along regardless. If you're having trouble, feel free to ask in the [Hack Club Slack](https://hackclub.com/community)!
+Hi there! This workshop is an introduction to [React.js](https://react.dev) using [Next.js](https://nextjs.org). It assumes you have some familiarity with HTML and JavaScript, as well as programming functions like functions, objects, arrays, and classes, but you should be able to follow along regardless. If you're having trouble, feel free to ask in the [Hack Club Slack](https://hackclub.com/community)!
 
 A quick note: we’re using some features from ES6, a recent version of JavaScript. In this tutorial, we’re using [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) and [const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const), among other features. If you’re more familiar with older versions of JavaScript, you might find the [Babel REPL](https://babeljs.io/repl/#?presets=react&code_lz=MYewdgzgLgBApgGzgWzmWBeGAeAFgRgD4AJRBEAGhgHcQAnBAEwEJsB6AwgbgChRJY_KAEMAlmDh0YWRiGABXVOgB0AczhQAokiVQAQgE8AkowAUAcjogQUcwEpeAJTjDgUACIB5ALLK6aRklTRBQ0KCohMQk6Bx4gA) useful to see what ES6 code compiles to.
 
@@ -59,7 +59,7 @@ JSX tip: when you’re passing a string (text) value to a prop, you can use quot
 <Article title="Hello Hack Club!" author={['@lachlanjc', '@zachlatta']} />
 ```
 
-[(Want to read more about JSX?)](https://reactjs.org/docs/introducing-jsx.html)
+[(Want to read more about JSX?)](https://react.dev/learn/writing-markup-with-jsx)
 
 ## Next.js
 
@@ -313,4 +313,4 @@ Go crazy—try changing the fonts, colors, & whatever else!
 
 ## Conclusion
 
-Over the course of this workshop, you went from not knowing what JSX was to writing a two-page, interactive web app with it. Great work! This is just a starting point—you can keep adding to this app, but you can also check out the [Next.js Dashboard](/nextjs_dashboard) workshop to continue learning.
+Over the course of this workshop, you went from not knowing what JSX was to writing a two-page, interactive web app with it. Great work! This is just a starting point—you can keep adding to this app, but you can also check out the Next.js Dashboard workshop to continue learning.

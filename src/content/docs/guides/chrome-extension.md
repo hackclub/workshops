@@ -11,6 +11,7 @@ languages: ["HTML", "CSS", "JavaScript"]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+last_checked: "2026-12-18"
 ---
 
 **This workshop will only work in Chrome**
@@ -21,6 +22,10 @@ The full code for the extension is available [here](https://github.com/shmishtop
 
 ## Creating a New Extension
 
+:::note
+Updated for Manifest V3 (current Chrome).
+:::
+
 All Chrome extensions start with a `manifest`, which is simply a `.json` file that describes the applications scope, permissions, and metadata. Start by creating an empty directory, naming it whatever seems appropriate. Add you `manifest.json` file to the empty directory, adding the following information:
 
 ```json
@@ -28,7 +33,7 @@ All Chrome extensions start with a `manifest`, which is simply a `.json` file th
   "name": "Hack Pad",
   "version": "1.0",
   "description": "A Hack Club Workshop",
-  "manifest_version": 2
+  "manifest_version": 3
 }
 ```
 
@@ -38,15 +43,15 @@ To load our extension into Chrome, navigate to [chrome://extensions](chrome://ex
 
 ## Adding an Interface
 
-If we want to give our extension a GUI, we need to specify it in our `manifest.json`. Our application will launch a simple popup, which we can specify in the `browser_action` field.
+If we want to give our extension a GUI, we need to specify it in our `manifest.json`. Our application will launch a simple popup, which we can specify in the `action` field.
 
 ```json
 {
   "name": "Hack Pad",
   "version": "1.0",
   "description": "A Hack Club Workshop",
-  "manifest_version": 2,
-  "browser_action": {
+  "manifest_version": 3,
+  "action": {
     "default_title": "Hack Pad",
     "default_popup": "pages/popup.html"
   }
@@ -158,9 +163,9 @@ Most of the powerful Chrome APIs need to be specified in our `manifest.json` bef
   "name": "Hack Pad",
   "version": "1.0",
   "description": "A Hack Club Workshop",
-  "manifest_version": 2,
+  "manifest_version": 3,
   "permissions": ["storage"],
-  "browser_action": {
+  "action": {
     "default_title": "Hack Pad",
     "default_popup": "pages/popup.html"
   }

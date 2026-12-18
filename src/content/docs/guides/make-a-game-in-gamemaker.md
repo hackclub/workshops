@@ -8,7 +8,7 @@ ysws: phantom
 topics: [Games]
 languages: [GameMaker]
 difficulty: beginner
-time: "1 hour"
+time: "2-3 hours"
 license: "MIT"
 source: "https://github.com/purestellenium/phantom"
 ---

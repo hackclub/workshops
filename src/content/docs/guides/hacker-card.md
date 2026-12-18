@@ -15,7 +15,7 @@ video: "https://cdn.hackclub.com/019d2a9d-4afc-7eb9-9d6d-a6337d1795e0/Build%20a%
 imported: true
 ---
 
-Reva went through this workshop & the components in a hat workshop and ended up making a custom pcb project for her club! For a bit of inspiration: check it out [the slides](https://www.canva.com/design/DAF_cqpJG9U/DPYFvBbpFErhEzrQPm4iwQ/view?utm_content=DA[…]G9U&utm_campaign=designshare&utm_medium=link&utm_source=editor).
+Reva went through this workshop & the components in a hat workshop and ended up making a custom pcb project for her club! For a bit of inspiration: check it out the slides.
 
 > This workshop will take about 60 minutes to design. After that, in a seperate 60 minute session you can order your board for manufacturing using [the OnBoard grant tutorial](https://jams.hackclub.com/jam/onboard-grant).
 
@@ -81,7 +81,7 @@ Now that all of our components are placed, let's connect them together! Make sur
 
 The `Wire` tool indicates an electrical connection between the different parts -- this is similar to how you would connect wires on a breadboard. On the actual PCB, copper traces will go where we added wires, to form those electrical connections.
 
-We'll reference the NFC Chip's Datasheet (yes, that obscure, horrifyingly detailed document), specifically [this explanation](https://www.nxp.com/docs/en/data-sheet/NT3H2111_2211.pdf#page=38) for creating an energy harvesting circuit.
+We'll reference the NFC Chip's Datasheet (yes, that obscure, horrifyingly detailed document), specifically this explanation for creating an energy harvesting circuit.
 
 The datasheet says
 

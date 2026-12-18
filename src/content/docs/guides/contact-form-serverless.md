@@ -36,9 +36,6 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that allows someo
 
 **Demo:** Test out what we'll be making on this demo! Enter your email under the email space and you should get an email!
 
-Link to code: https://repl.it/@ShreyGupta1/LowestDirtyQuarks#index.html
-
-Link to site: https://LowestDirtyQuarks--shreygupta1.repl.co
 
 ![Demo of what the website will look like](https://cdn.hackclub.com/rescue?url=https://cloud-rgz1bhapa.vercel.app/0image.png)
 
@@ -342,11 +339,9 @@ Now try extending the website on your own. Here are some things that you can try
 
 - Make the message input field a full textarea. This is so people can write a long message.
 
-  - Demo: https://earlyvoluminousspreadsheets.shreygupta1.repl.co/
 
 - Add some styling to your contact form. Learn about other properties/attributes that can help you do that.
 
-  - Demo: https://disfiguredsnivelingdeskscan.shreygupta1.repl.co/
 
 - Do some validation. What if they didn't type an email in for the email? That means the "from" address would be wrong and the function would fail. Validate the address.
 

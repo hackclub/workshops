@@ -23,9 +23,9 @@ What you'll build
 
 Links to a live demo and the final code below. This workshop should take around 1 hour.
 
-[Final Code](https://repl.it/@prophetorpheus/geometric)
+Final Code
 
-[Live Demo](https://geometric--prophetorpheus.repl.co)
+Live Demo
 
 _Warning: the following demo involves flashing colors and is not recommended for those with a history of epilepsy._ There's also an [animated demo][animated_live_demo].
 
@@ -710,6 +710,6 @@ Ideas:
 **Examples:**
 
 - [Orpheus Remix](http://prophetorpheus.github.io/geometric_pattern/version2.html)
-- [Sophie's Internet Party](https://sohuang.github.io/geometric_pattern.1/)
-- [Anthony's Amplitude Simulation (use arrow keys)](https://99anthonylam.github.io/geo_pat/)
+- Sophie's Internet Party
+- Anthony's Amplitude Simulation (use arrow keys)
 - [Irene's Bouncing Ball](https://strik0za.github.io/geometric_pattern/)

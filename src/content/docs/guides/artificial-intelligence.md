@@ -11,6 +11,7 @@ difficulty: beginner
 time: "4 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-dzrl19x7a-hack-club-bot.vercel.app/00overall_thumbnail.webp"
 imported: true
+last_checked: 2026-12-18
 ---
 
 
@@ -37,12 +38,12 @@ Here are some ideas for your AI Companion:
 - create an AI pet
 - create an AI teacher who will give you lectures
 
-This AI project will be completely web-based using HTML, JS, and CSS as well as tools such as Teachable Machine by Google and Replit. We'll also go over step-by-step instructions on how to incorporate OpenAI API into our project!
+This AI project will be completely web-based using HTML, JS, and CSS as well as tools such as Teachable Machine by Google and a code editor such as VS Code. We'll also go over step-by-step instructions on how to incorporate OpenAI API into our project!
 
 **In this part, we'll start with an introduction into machine learning as well as our Teachable Machine model! By the end of today, you'll have made and trained your own ML model to recognize an audio or visual keyword.**
 
-[Live Demo ](https://ai-jams-official.sahitid.repl.co) **(Make sure to input your own API Key if you want it to work!)**
-[Sample Code](https://replit.com/@sahitid/AI-Jams-Official)**(Make sure to input your own API Key if you want it to work!)**
+Live Demo  **(Make sure to input your own API Key if you want it to work!)**
+Sample Code**(Make sure to input your own API Key if you want it to work!)**
 [Sample Teachable Model](https://teachablemachine.withgoogle.com/models/hiSl8IOc-/)
 
 #### **Outline:**
@@ -157,25 +158,20 @@ Now let's implement the model into a program so you can interact with it.
 
 ### Enter the Code Editor
 
-Firstly, let's get setup in the code editor! Head over to the [Replit Website](https://replit.com/languages/html) and create an account.
-
+Firstly, let's get set up locally! You'll need [VS Code](https://code.visualstudio.com/) (or any code editor) and a web browser. Create a new folder for the project, for example `orpheus`, and add three empty files inside it: `index.html`, `script.js`, and `style.css`.
 
 <details>
-<summary>What is Replit?</summary>
+<summary>Why a local server?</summary>
 
-Replit is a web-based independent development environment (IDE). It's essentially a code editor in your browser that will instantly deploy your site to the entire world
+Browsers only let a page use the microphone and speech features when it is served from a local address like `http://127.0.0.1:5500`, not when you double-click the file. That's why we run the project through a local server below.
 
 </details>
 
-If you're having difficulty using the site try https://firewalledreplit.com/ or even an alternative like [Glitch](https://glitch.com/)
+#### Run It Locally
 
-#### Create a New Replit Project
+Open the project folder in VS Code and install the **Live Server** extension. Right-click `index.html` and choose **Open with Live Server** (or click **Go Live**). Your browser opens the page at an address like `http://127.0.0.1:5500`.
 
-Welcome to your Replit Dashboard. Once inside, tap "+ Creat a Repl" and then select the HTML, CSS, and JavaScript template.  
-
-![Replit Signup](https://cdn.hackclub.com/rescue?url=https://cloud-c6z75ah46-hack-club-bot.vercel.app/0export_jun_15_2023_0159_pm.gif)
-
-You should now have three files. Rename them to be: index.html, script.js, and style.css respectively.
+Your folder should now have three files: index.html, script.js, and style.css.
 
 ### Onto the JS!
 
@@ -227,7 +223,7 @@ async function createModel() {
 }
 ```
 
-*Tip: If you're ever stuck or confused ~~or have a spelling mistake in your code that your IDE isn't catching but continues to break the whole program~~, try asking [AI such as ChatGPT](https://chat.openai.com/) to figure it out for you!*
+*Tip: If you're ever stuck or confused ~~or have a spelling mistake in your code that your IDE isn't catching but continues to break the whole program~~, try asking [AI such as ChatGPT](https://chatgpt.com) to figure it out for you!*
 
 And next, we can create the `init()` function for initializing the speech recognition process. It awaits the `createModel()` function to load the model and assigns it to the `recognizer` variable. Then, it calls the `listen()` function on the `recognizer` object.
 
@@ -321,7 +317,7 @@ Take a minute and look back at the Tensorflow.js code that you had the option of
 
 ### Add Some Boilerplate HTML
 
-Open the index.html file! Replit will give you some template code already, but replace that with *my* template code ~~because it's better~~.
+Open the index.html file and replace whatever is in it with *my* template code ~~because it's better~~.
 
 ```html
 <!DOCTYPE html>
@@ -355,7 +351,7 @@ But there's one last step we need to complete in order to incorporate the Teacha
 
 ### Great! Now Run Your Program
 
-Now on Replit open up your HTML "site" in a new tab. don't worry if it's blank! It's supposed to be since we don't have many elements on it. 
+Now open your project through Live Server in a new tab. Don't worry if it's blank! It's supposed to be since we don't have many elements on it. 
 
 Now click ctrl+shift+i to open the inspect element and move to the console tab. If you look under choices you'll be able to see the text that has come back!
 
@@ -404,7 +400,7 @@ In this part, we'll start coding our web app with JavaScript and HTML to set up 
 
 ### Enter the Code Editor
 
-Firstly, let's get setup in the code editor! Head over to the [Replit Website](https://replit.com/languages/html) and open the project you were working in the last part of this Jams.
+Open the project folder you made in the last part of this Jams in VS Code, and run it with Live Server.
 
 You should see your 3 files: index.html, script.js, and style.css respectively.
 
@@ -663,7 +659,7 @@ Welcome back to our little journey to create a walking talking Orpheus AI Compan
 
 ### First Let's RECAP
 
-In the first part of the Jams, we used Teachable machine to train a model in order to recognize the keyword "Orpheus". We then used the Replit online IDE to create an empty site that would print a message in the console every time the keyword was detected to be said.
+In the first part of the Jams, we used Teachable machine to train a model in order to recognize the keyword "Orpheus". We then used a local project folder to create an empty site that would print a message in the console every time the keyword was detected to be said.
 
 ![console printing response to keyword being said](https://cdn.hackclub.com/rescue?url=https://cloud-2sz1omo3w-hack-club-bot.vercel.app/0image.png)
 
@@ -672,7 +668,7 @@ In the second part of the Jams, we gave Orpheus a voice! Now instead of printing
 <video src="https://cdn.hackclub.com/rescue?url=https://cloud-18r0fzw3m-hack-club-bot.vercel.app/0jams_gifs__1_.mp4" controls="controls" style={{maxWidth: "720px"}}></video>
 Now in the third part of the Jams, we will allow Orpheus to convert the speech that we say when we talk to it into text.
 
-*Reminder: If you're ever stuck or confused ~~or have a spelling mistake in your code that your IDE isn't catching but continues to break the whole program~~, try asking [AI such as ChatGPT](https://chat.openai.com/) to figure it out for you!*
+*Reminder: If you're ever stuck or confused ~~or have a spelling mistake in your code that your IDE isn't catching but continues to break the whole program~~, try asking [AI such as ChatGPT](https://chatgpt.com) to figure it out for you!*
 
 #### **Outline:**
 1. **Enter The Code Editor** *(start coding in your browser)*
@@ -753,7 +749,6 @@ recognizer.listen(
 
 Here's the edit you just made, if it's not obvious enough.
 
-![before and after image](https://cdn.hackclub.com/rescue?url=https://cloud-oqe6fu130-hack-club-bot.vercel.app/0jams_gifs.png)
 
 ### See It In Action!
 
@@ -820,7 +815,7 @@ It's that time you've all been waiting for! Let's Hack our Jam! Try doing one of
 
 We now have a model that can understand what we are saying and convert that speech into text. But a good friend can't just listen! They also need to talk back!
 
-In the next part, we'll dive deeper into APIs and integrate the OpenAI GPT-3.5 language model for chat completions. This is the most pivotal step and will give our AI Companion the skill of having a conversation with us.
+In the next part, we'll dive deeper into APIs and integrate an OpenAI GPT chat model for chat completions. This is the most pivotal step and will give our AI Companion the skill of having a conversation with us.
 
 ## Part 4: Giving Your Smart AI Companion a Body and Brain!
 
@@ -828,7 +823,7 @@ In the next part, we'll dive deeper into APIs and integrate the OpenAI GPT-3.5 l
 
 ### Let's RECAP
 
-In the first part of the Jams, we used Teachable machine to train a model in order to recognize the keyword "Orpheus". We then used the Replit online IDE to create an empty site that would print a message in the console every time the keyword was detected to be said.
+In the first part of the Jams, we used Teachable machine to train a model in order to recognize the keyword "Orpheus". We then used a local project folder to create an empty site that would print a message in the console every time the keyword was detected to be said.
 
 ![console printing response to keyword being said](https://cdn.hackclub.com/rescue?url=https://cloud-2sz1omo3w-hack-club-bot.vercel.app/0image.png)
 
@@ -837,12 +832,12 @@ In the second part of the Jams, we gave Orpheus a voice! Now instead of printing
 <video src="https://cdn.hackclub.com/rescue?url=https://cloud-18r0fzw3m-hack-club-bot.vercel.app/0jams_gifs__1_.mp4" controls="controls" style={{maxWidth: "720px"}}></video>
 In the third part of the Jams, we gave Orpheus the power to convert our speech into text.
 
-Now, in the fourth and final part, we will finally incorporate the OpenAI API to utilize the GPT 3.5 model. Ever heard of ChatGPT? OpenAI built it and invested years and billions of dollars to create the dataset that you will be using for your AI Companion.
+Now, in the fourth and final part, we will finally incorporate the OpenAI API to utilize a GPT chat model. Ever heard of ChatGPT? OpenAI built it and invested years and billions of dollars to create the dataset that you will be using for your AI Companion.
 
 #### **Outline:**
 1. **Set-Up and Get Your API Key** *(quick intro into APIs)*
 2. **Idea Generation** *(set up idea generation with the OpenAI API)*
-3. **Now Text Completion!** *(set up text completion with the OpenAI API)*
+3. **Now Chat Completion!** *(send messages to the OpenAI chat completions API)*
 4. **Final Function**
 
 ### Set-Up and Get Your API Key:
@@ -852,7 +847,7 @@ Now, in the fourth and final part, we will finally incorporate the OpenAI API to
 
 ![API keys on OpenAI](https://cdn.hackclub.com/rescue?url=https://cloud-n3hgshowm-hack-club-bot.vercel.app/0image.png)
 
-We will be using GPT-3.5 or GPT-4, the most accessible and recently updated set of models that can understand & generate both natural language and code. There are also [models](https://platform.openai.com/docs/models/overview) such as Whisper (that can convert audio into text) or Dall-e (that can generate and edit images based on a prompt).
+We will be using an OpenAI GPT chat model, the most accessible and recently updated set of models that can understand & generate both natural language and code. There are also models such as Whisper (that can convert audio into text) or Dall-e (that can generate and edit images based on a prompt).
 
 ###### There's Two Parts to Implementing a Text Model
 Firstly, the AI needs to be able to generate its own ideas. Next, the AI must complete text suggestions, such as how Google tries to guess what you're searching.
@@ -903,60 +898,61 @@ APIs are really simple! there's 4 main requests for HTTP request methods:
 2. Here we are fetching the API and using the post method to send information:
 
 ``` js
-fetch("https://api.openai.com/v1/completions", {  
-	method: "POST",  
-	headers: {  
+fetch("https://api.openai.com/v1/chat/completions", {
+	method: "POST",
+	headers: {
 	Authorization: `Bearer ${API_KEY}`,
-	"Content-Type": "application/json"  
-	},  
-	body: JSON.stringify()  
+	"Content-Type": "application/json"
+	},
+	body: JSON.stringify()
 })
 ```
 
-3.  Let's add what model we're using *(this is the only not optional step)*! remember you can find a list of all models here, but only some can be used for text completion and generation.
+3. Let's add what model we're using *(this is the only not optional step)*! Find a chat model in the [list of all models](https://platform.openai.com/docs/models), since only some models work for chat completions, then put its id in place of `your-chat-model-id`:
 
 ```js
-fetch("https://api.openai.com/v1/completions", {  
-	method: "POST",  
-	headers: {  
+fetch("https://api.openai.com/v1/chat/completions", {
+	method: "POST",
+	headers: {
 	Authorization: `Bearer ${API_KEY}`,
-	"Content-Type": "application/json"  
-	},  
+	"Content-Type": "application/json"
+	},
 	body: JSON.stringify({
-		model: "gpt-3.5-turbo"
-	})  
+		model: "your-chat-model-id"
+	})
 })
 ```
 
-4. Next let's put in a prompt. this will be a string that will be sent to the API to generate text for
+4. Next let's put in a message. Chat completions take a list of `messages`, and each one has a `role` (`user`, `assistant` or `system`) and some `content`:
 
 ```js
-fetch("https://api.openai.com/v1/completions", {  
-	method: "POST",  
-	headers: {  
+fetch("https://api.openai.com/v1/chat/completions", {
+	method: "POST",
+	headers: {
 	Authorization: `Bearer ${API_KEY}`,
-	"Content-Type": "application/json"  
-	},  
+	"Content-Type": "application/json"
+	},
 	body: JSON.stringify({
-		model: "gpt-3.5-turbo",
-		prompt: "hi! how are you?"
-	})  
+		model: "your-chat-model-id",
+		messages: [{ role: "user", content: "hi! how are you?" }]
+	})
 })
 ```
 
-5. Next we'll add `max_tokens`  to take an integer value for the largest value of tokens to generate in the completion.
+5. Next we'll add `max_completion_tokens` to take an integer value for the largest number of tokens to generate in the reply. It's the newer name for `max_tokens`.
+
 ```js
-fetch("https://api.openai.com/v1/completions", {  
-	method: "POST",  
-	headers: {  
+fetch("https://api.openai.com/v1/chat/completions", {
+	method: "POST",
+	headers: {
 	Authorization: `Bearer ${API_KEY}`,
-	"Content-Type": "application/json"  
-	},  
+	"Content-Type": "application/json"
+	},
 	body: JSON.stringify({
-		model: "gpt-3.5-turbo",
-		prompt: "what should i do today?",
-		max_tokens: 6
-	})  
+		model: "your-chat-model-id",
+		messages: [{ role: "user", content: "what should i do today?" }],
+		max_completion_tokens: 6
+	})
 })
 ```
 
@@ -982,142 +978,13 @@ The OpenAI tokenizer (https://platform.openai.com/tokenizer) can be used to visu
 
 *Tip: If you feel like you ever need help or someone to double-check your work during any part of the following process, feel free to "pair-program" with ChatGPT! Just copy and paste your code and question into the box and read the AI's reply.*
 
-Go to our script.js file and make a new function called `answer` to insert our fetch request in!
+Go to our script.js file and make a new function called `answer` to insert our request in. It sends the message to the chat completions endpoint and returns the reply as `{ role, content }`, which is the shape the rest of our code expects.
 
 ```js
+const API_KEY = "insert your private API key here"
+const MODEL = "your-chat-model-id"
+
 async function answer(message) {
-	return new Promise((resolve, reject) => {
-
-	}
-}
-```
-
-Let's create a function called fetchData and make is async.
-
-```js
-async function fetchData(){
-
-}
-```
-
-Now inside the brackets type `const response = await fetch()` to save the fetched data in the constant variable response. Go to the [documentation](https://platform.openai.com/docs/api-reference/completions) and get that URL that is stated and put it in the `fetch()`.
-
-Your code should now look like this. This goes to the completions endpoint.
-
-```js
-async function fetchData(){
-	const response = await fetch("https://api.openai.com/v1/completions")
-}
-```
-
-3. Next we're going to pass through all our options that we were looking at before. so in the curly brackets let's pass through the method (a post method) as well as some headers.
-
-```js
-async function fetchData(){
-	const response = await fetch("https://api.openai.com/v1/completions",{
-		method: "POST",
-		headers:{
-			
-		}	
-	})
-}
-```
-
-But what goes in headers? For starters our API key needs to be passed through, and for that we'll use authorization.
-
-Back at the beginning of the code, let's create another constant to store that string of letters and numbers that you retrieved from openai earlier:
-
-```js
-const API_KEY = "insert your private API KEY here"
-```
-And in the headers brackets add this line:
-
-```js
-Authorization: 'Bearer' ${API_KEY},
-```
-
-4. Now let's also define our content type in the brackets and we're going to be working with json.
-
-```js
-"Content-Type: "application/json"
-```
-
-You should now have this:
-
-```js
-const API_KEY = "insert your private API KEY here"
-async function fetchData(){
-	const response = await fetch("https://api.openai.com/v1/completions", {
-	method: "POST",
-	headers: {
-      Authorization: `Bearer ${API_KEY}`,
-      "Content-Type": "application/json"
-    },  
-	
-	})
-}
-```
-
-5. We're going to have to pass through the options that we saw after the headers. We're using json to pass the text and "text-davinci-003" as the model for now (we will change this to gpt-3.5 or gpt-4 later).
-
-```js
-body: JSON.stringify({
-      model: "text-davinci-003",
-      prompt: "what should i do today?",
-      max_token: 6
-    })
-```
-
-6. And now finally, we are going to get the response as json, but since it's also an async method we have to use await and save it in a variable. and of course, let's use `alert` to display the data as an alert on screen.
-
-```js
-const data = await response.json()
-alert(data)
-```
-
-Check your code!
-
-```js
-const API_KEY = "YOUR_OPENAI_API_KEY"
-async function fetchData() {
-  const response = await fetch("https://api.openai.com/v1/completions", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${API_KEY}`,
-      "Content-Type": "application/json"
-    },
-    body: JSON.stringify({
-      model: "text-davinci-003",
-      prompt: "what should i do today?",
-      max_token: 6
-    })
-  })
-  const data = await response.json()
-  alert(data)
-}
-```
-
-But there's one last important step: call your function, silly!
-```js
-fetchData()
-```
-
-### Now Text Completion
-
-Let's use this knowledge to build an AI that also supports text completion. This will allow us to have full conversations with the AI.
-
-I'll be using gpt-3.5 as my model this time.
-
-And our new endpoint will be `POST https://api.openai.com/v1/chat/completions` (note: /chat for chat completions)
-
-1. Make sure all the required things are added into the script.js file (from the last section):
-	- the API key which you must retrieve and save in an variable
-	- the content type
-	- and the model (all models here: https://platform.openai.com/docs/models)
-
-```js
-const API_KEY = "insert your private API key here"
-async function fetchData() {
   const response = await fetch("https://api.openai.com/v1/chat/completions", {
     method: "POST",
     headers: {
@@ -1125,52 +992,25 @@ async function fetchData() {
       "Content-Type": "application/json"
     },
     body: JSON.stringify({
-      model: "gpt-3.5-turbo",
-    })
-  })
-}
-```
-
-2. An additional requirement this time is to include `messages`. messages are a list of messages comprising the conversation so far. [Example Python code](https://github.com/openai/openai-cookbook/blob/main/examples/How_to_format_inputs_to_ChatGPT_models.ipynb)
-
-```js
-messages:[{
-        role: "user",
-        content:"Hello!"
-      }]
-```
-
-3. Now let's put that data somewhere and call the function you just made.
-
-```js
-const data = await response.json()
-console.log(data)
-```
-
-Full code:
-```js
-const API_KEY = "insert your private API key here"
-async function fetchData() {
-  const response = await fetch("https://api.openai.com/v1/chat/completions", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${API_KEY}`,
-      "Content-Type": "application/json"
-    },
-    body: JSON.stringify({
-      model: "gpt-3.5-turbo",
-      messages:[{
-        role: "user",
-        content:"Hello!"
-      }]
+      model: MODEL,
+      messages: [message],
+      max_completion_tokens: 100
     })
   })
   const data = await response.json()
-  console.log(data)
+  return data.choices[0].message
 }
-
-fetchData()
 ```
+
+*We use 100 tokens here instead of the 6 from the demo, so Orpheus' replies don't get cut off.*
+
+Let's check it works. Add this line at the bottom of script.js, refresh the page, and open the console (Ctrl + Shift + I) to see the reply:
+
+```js
+answer({ role: "user", content: "Hello!" }).then(reply => console.log(reply))
+```
+
+Once you see a reply, delete that test line. The `process` function in the next section calls `answer` for you.
 
 ### Final Function
 

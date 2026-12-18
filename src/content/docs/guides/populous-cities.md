@@ -40,9 +40,7 @@ First, delete the `styles.css` file from your project as we won't need much CSS 
 
 Now let's install the 2 dependencies, namely `leaflet` and `react-leaflet` into your project. To do this, simply search for those dependencies in the left column and install it by selecting it.
 
-![Searching for the dependency](https://cdn.hackclub.com/rescue?url=https://cloud-6du06y3zt.vercel.app/0image.png)
 
-![Installing it](https://cdn.hackclub.com/rescue?url=https://cloud-j0qh8nov4.vercel.app/1image.png)
 
 Let’s edit `App.js` by removing unnecessary lines of code and importing modules from `react-leaflet` that we just installed.
 
@@ -93,7 +91,6 @@ Learn more about the [`MapContainer component`](https://react-leaflet.js.org/doc
 
 You'll be able to see a basic map container rendered on the browser!
 
-![Basic MapContainer rendered](https://cdn.hackclub.com/rescue?url=https://cloud-6du06y3zt.vercel.app/1image.png)
 
 Next we’ll add a TileLayer inside our `MapContainer`. It is used to load and display tile layers of the map using a specific tile url.
 
@@ -163,7 +160,7 @@ Now, we can see our data stored inside the `cities` state!
 
 **NOTE:** This can be seen in the console.
 
-Learn more about [`useEffect`](https://reactjs.org/docs/hooks-effect.html).  
+Learn more about [`useEffect`](https://react.dev/reference/react/useEffect).  
 Learn more about [`async-await`](https://javascript.info/async-await).
 
 <details><summary>Your code so far:</summary>
