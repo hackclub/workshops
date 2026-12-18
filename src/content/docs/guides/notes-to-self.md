@@ -13,6 +13,10 @@ time: "1 hour"
 imported: true
 ---
 
+:::caution[Some tools have changed]
+Cloud9 has closed, so use [GitHub Codespaces](https://github.com/features/codespaces) or [vscode.dev](https://vscode.dev) where it mentions Cloud9.
+:::
+
 _This workshop has been retired and is no longer maintained or recommended._
 
 ---

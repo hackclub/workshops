@@ -9,7 +9,6 @@ topics: [Web]
 languages: ["TypeScript"]
 difficulty: intermediate
 time: "60 minutes"
-thumbnail: "https://i.ibb.co/p0LHv5g/Slide-16-9-1.png"
 imported: true
 ---
 
