@@ -77,10 +77,10 @@ Routes are what you'll need to display HTML in the browser.
 
 Flask lets you pass Python variables into HTML using Jinja Templating.
 
-1. In `app.py`, edit the `index()` function — create a `user_name` variable and pass it when rendering:
+1. In `app.py`, edit the `home()` function — create a `user_name` variable and pass it when rendering:
    ```python
    @app.route("/")
-   def index():
+   def home():
        user_name = "Mustafa"
        return render_template("index.html", user_name=user_name)
    ```
