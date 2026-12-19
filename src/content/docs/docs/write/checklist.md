@@ -6,7 +6,7 @@ description: What to check on your guide before you open a pull request, and wha
 Go through this list before you open your pull request. The pull request template asks you to tick the same boxes.
 
 - [ ] The guide shows up and looks right with `npm run dev`, at `http://localhost:4321/guides/your-guide-name/`.
-- [ ] The front matter is complete. See [the fields](/write/front-matter/).
+- [ ] The front matter is complete. See [the fields](/docs/write/front-matter/).
 - [ ] Every picture and clip has alt text, and every file link works.
 - [ ] Topics come from the list, with the main one first, and languages are spelled like other guides.
 - [ ] Every step has a numbered heading and says what the reader should see.

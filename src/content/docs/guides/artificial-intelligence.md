@@ -971,7 +971,7 @@ The OpenAI tokenizer (https://platform.openai.com/tokenizer) can be used to visu
 | temperature | this is a value from zero to two, where higher values will make the output more random, and lower values will make the output more focused and deterministic. | cannot be used with top_p 
 | top_p | nucleus sample: where the model only considers the tokens with the top_p probability mass | cannot be used with temperature |
 | n | allows us to assert how many completions are generated for each prompt | doing this will take more tokens, so be mindful
-| user | will represent end-user to help openai detect/monitor abuse |
+| user | will represent end-user to help openai detect/monitor abuse |  |
 *Check out [OpenAI API Documentation](https://platform.openai.com/docs/api-reference/chat) for more options that you can use!*
 
 ### Now Let's Add Some Code!

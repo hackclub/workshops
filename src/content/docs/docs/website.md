@@ -3,7 +3,7 @@ title: Website guide
 description: How the Hack Club Guides website is organized, how to contribute code, and how its public API works.
 ---
 
-This page is for people changing the Hack Club Guides website or its data. For writing an individual project tutorial, follow [Write a guide](/write/). The detailed response fields and examples live in the [JSON API reference](/api/).
+This page is for people changing the Hack Club Guides website or its data. For writing an individual project tutorial, follow [Write a guide](/docs/write/). The detailed response fields and examples live in the [JSON API reference](/docs/api/).
 
 ## Run the site
 
@@ -37,7 +37,7 @@ The check reports Astro, TypeScript and content errors. The build confirms the s
 3. Make the change and run `npm run check` and `npm run build`.
 4. Commit and push your branch to your fork, then open a pull request against `fazin-ahamed/hackclub-guides` on `main`. Describe what changed and include screenshots for visible changes.
 
-For new or updated tutorials, use the separate [Write a guide](/write/) workflow. For website code and API changes, describe the affected page or endpoint so the review can check the right experience.
+For new or updated tutorials, use the separate [Write a guide](/docs/write/) workflow. For website code and API changes, describe the affected page or endpoint so the review can check the right experience.
 
 ## Where to make changes
 
@@ -86,7 +86,7 @@ The API is public, read-only JSON generated from the same content collection as 
 - Use the [`/api/v1/catalog.json`](/api/v1/catalog.json) snapshot for all guide, program and topic records at once.
 - Use `/api/v1/guides.json`, `/api/v1/programs.json` and `/api/v1/topics.json` for separate lists, or a detail route such as `/api/v1/guides/weather-grapher.json` for one record.
 - Use [`/api/v1/search-index.json`](/api/v1/search-index.json) for compact client-side search data, and [`/api/v1/stats.json`](/api/v1/stats.json) for counts.
-- The [OpenAPI document](/api/v1/openapi.json) describes the versioned routes and schemas. The [JSON API reference](/api/) explains every field and includes a client example.
+- The [OpenAPI document](/api/v1/openapi.json) describes the versioned routes and schemas. The [JSON API reference](/docs/api/) explains every field and includes a client example.
 
 For example, fetch the guide list and filter it in the browser:
 
@@ -108,7 +108,7 @@ When a guide needs new structured metadata:
 
 1. Define and validate the field in `src/content.config.ts`.
 2. Read it where needed in `src/lib/guides.ts` or `src/lib/api.ts`.
-3. If it belongs in the JSON API, update the API record type and serializer in `src/lib/api.ts`, the matching schema in `src/lib/openapi.ts`, and the [API reference](/api/).
+3. If it belongs in the JSON API, update the API record type and serializer in `src/lib/api.ts`, the matching schema in `src/lib/openapi.ts`, and the [API reference](/docs/api/).
 4. Add the field to content that uses it and check the page and JSON output locally.
 
 Keep the v1 meanings and types stable. Prefer adding an optional field over changing the meaning of an existing one. The API is static, so filtering, pagination or writes would need a hosting/runtime change and a separately designed contract.

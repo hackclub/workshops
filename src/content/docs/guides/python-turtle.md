@@ -93,7 +93,7 @@ There are many instructions like left() and forward(). These instructions are ca
 
 | Method          | Parameter                              | Description                                                                 | Example             |
 | --------------- | -------------------------------------- | --------------------------------------------------------------------------- | ------------------- |
-| turtle()        | None                                   | Creates and returns a new turtle object                                     |
+| turtle()        | None                                   | Creates and returns a new turtle object                                     |  |
 | shape()         | shape name                             | Should be ‘arrow’, ‘classic’, ‘turtle’ or ‘circle’                          | shape("turtle")    |
 | turtle.speed()  | speed – an integer in the range 0..10  | set the speed of turtule                                                    | turtle.speed(9)     |
 | penup()         | None                                   | Picks up the turtle's Pen                                                   |

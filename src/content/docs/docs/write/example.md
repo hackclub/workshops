@@ -82,12 +82,12 @@ The wiring diagram is adapted from the MicroPython docs, used with thanks.
 
 ## What each part is for
 
-- **The front matter** (between the two `---` lines) tells the site what the guide is. `title`, `description`, `topics`, `difficulty`, `time` and `last_checked` are the ones the build insists on. The [fields page](/write/front-matter/) explains each one.
+- **The front matter** (between the two `---` lines) tells the site what the guide is. `title`, `description`, `topics`, `difficulty`, `time` and `last_checked` are the ones the build insists on. The [fields page](/docs/write/front-matter/) explains each one.
 - **The opening** says what the reader makes and why it's worth it, in two sentences. The picture under it shows the finished project, with a caption.
 - **What you need** lists everything before step one, and links a beginner guide for anything they might not know.
 - **Each step** has a numbered heading. Its text says what to do. The code block says which file it goes in. The last line of the step tells the reader what they should see.
 - **The callout** is for the one mistake most people make. Use one or two per guide, not one per step.
-- **The video link** on its own line plays inside the page. Put a sentence around the link instead, and the sentence stays while the video appears under it. See [pictures, videos and files](/write/media/).
+- **The video link** on its own line plays inside the page. Put a sentence around the link instead, and the sentence stays while the video appears under it. See [pictures, videos and files](/docs/write/media/).
 - **Test it** lets readers check they did it right, and **What's next** sends them somewhere useful.
 - **Credits** names anyone whose work you used.
 

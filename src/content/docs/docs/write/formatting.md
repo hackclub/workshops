@@ -95,7 +95,7 @@ Use a table for things to compare, like parts and their prices, or a list of pin
 
 ## Pictures and video
 
-Pictures, clips, videos and downloads have their own page: [pictures, videos and files](/write/media/).
+Pictures, clips, videos and downloads have their own page: [pictures, videos and files](/docs/write/media/).
 
 ## Comments
 
