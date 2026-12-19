@@ -14,6 +14,10 @@ slides: "https://www.figma.com/proto/eT0znn6hYdESlhCSfmmwBG/Untitled?type=design
 imported: true
 ---
 
+:::caution[Some tools have changed]
+It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different. It also uses the older OpenAI model `gpt-3.5-turbo`, so pick a current model from OpenAI's model list where it names that one.
+:::
+
 As a club, it's time to have a 5-day club retreat! Y'all can go on vacation anywhere, but the question is, where?
 
 Take some time as a club to brainstorm the greatest place to take a vacation. Maybe it could be San Francisco, Los Angeles, or New York City. Whatever it is, take a minute to think of what this vacation would look like and what you all would do.
