@@ -81,7 +81,7 @@ TicTacToe()
 
 You should get something like this when you run the code:
 
-![Showing printed board on a terminal](https://cdn.hackclub.com/rescue?url=https://cloud-hztfs3uyy.vercel.app/untitled.png)
+![Showing printed board on a terminal](./tic-tac-toe/terminal-board.png)
 
 Awesome! We now have our board printed in the terminal. It's time to get actual inputs from the players!
 
@@ -132,7 +132,7 @@ def GetNumber():
 
 You can now go ahead and run the function to see if it filters out invalid inputs properly.
 
-![Code only taking values 1-9 as input on the terminal](https://cdn.hackclub.com/rescue?url=https://cloud-hztfs3uyy.vercel.app/untitled_1.png)
+![Code only taking values 1-9 as input on the terminal](./tic-tac-toe/terminal-input.png)
 
 ### The main loop
 
@@ -158,7 +158,7 @@ We need a loop to run the game, as there will be up to 9 turns (one for each box
 
 Both players should now be able to place a sign in turns now. 
 
-![Code taking input from both palyers](https://cdn.hackclub.com/rescue?url=https://cloud-hztfs3uyy.vercel.app/untitled_2.png)
+![Both players taking turns in the terminal](./tic-tac-toe/terminal-turns.png)
 
 But, we never checked if a player has won or players have run out of moves. Let's now work on that next.
 
