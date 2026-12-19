@@ -32,7 +32,7 @@ Here's a live demo of what we will make, you can also find the final code there.
 
 This workshop requires a very basic knowledge of the following languages: HTML & JS. Don’t worry if you get stuck at some point in the workshop, everything is explained the best way for you to understand!
 
-For this workshop we will use [Repl.it](https://repl.it), click [here](https://repl.it/languages/html) to create a coding environment right for this workshop.
+For this workshop we will use Replit.
 
 ![Setup](https://cdn.hackclub.com/01a28fe6-ea27-7fb3-aa44-d531409757ba/0image.png)
 

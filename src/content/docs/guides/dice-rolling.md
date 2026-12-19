@@ -26,9 +26,9 @@ Final demo and code
 
 ## Getting started
 
-We're going to use [Repl.it](https://repl.it/~), a free, online coding environment, to create the project.
+We're going to use Replit, a free, online coding environment, to create the project.
 
-Create a new Python repl by going to [repl.it/languages/python3](https://repl.it/languages/python3)
+Create a new Python repl by going to Replit
 
 <img src="https://cdn.hackclub.com/01a28fe9-9a6a-7a7e-995b-2bfa563f5ede/0screenshot__1423_.png" width="600" alt="Python Repl">
 

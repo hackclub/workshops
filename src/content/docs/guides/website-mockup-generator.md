@@ -24,7 +24,6 @@ Here's what it'll look like:
 
 ![Final demo](https://cdn.hackclub.com/01a28ff3-4d1c-7faa-bc39-3bd3059793d6/0screen_recording_2021-01-19_at_9.47.49_pm.gif)
 
-The original live demo and code were hosted on Replit, which no longer serves them, so they aren't linked here.
 
 
 ## Part 1: Prerequisites

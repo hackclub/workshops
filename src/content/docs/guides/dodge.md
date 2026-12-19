@@ -49,7 +49,7 @@ p5.play is another library, which itself uses p5.js, and adds easy-to-use functi
 
 Just as we've done previously, we're going to be building this project in Repl.it.
 
-Go ahead and spin up a new [HTML repl](https://repl.it/languages/html) before continuing.
+Go ahead and spin up a new HTML repl before continuing.
 
 ![user interface of a code editor with text](https://cdn.hackclub.com/01a28fea-391e-7746-b5e8-ec1c6dc7362b/3html_repl.png)
 
@@ -551,21 +551,21 @@ We're providing the following images and have already uploaded them to an image 
 > | **Player**                        |
 > | --------------------------------- |
 > | ![white dinosaur sprite](https://cdn.hackclub.com/01a28fea-3e16-75a0-b3a1-4ae0fed78e86/8prophet_orpheus.png)      |
-> | `https://cdn.hackclub.com/rescue?url=https://cloud-9x4hvopq6-hack-club-bot.vercel.app/0N5uCbDu.png` |
+> | `https://cdn.hackclub.com/01a28fea-3e16-75a0-b3a1-4ae0fed78e86/8prophet_orpheus.png` |
 
 <br/>
 
 > | **Enemy**                         |
 > | --------------------------------- |
 > | ![brown asteroid](https://cdn.hackclub.com/01a28fea-4088-713a-ae33-fc85424bb69c/5asteroid.png)             |
-> | `https://cdn.hackclub.com/rescue?url=https://cloud-cfakr2ma3-hack-club-bot.vercel.app/0OdL0XPt.png` |
+> | `https://cdn.hackclub.com/01a28fea-4088-713a-ae33-fc85424bb69c/5asteroid.png` |
 
 <br/>
 
 > | **Background**                    |
 > | --------------------------------- |
 > | ![night sky with stars](https://cdn.hackclub.com/01a28fea-42bb-7a03-a3b6-d1bb61de0610/6background.png)           |
-> | `https://cdn.hackclub.com/rescue?url=https://cloud-kh6ahxow6-hack-club-bot.vercel.app/0aKQOg3G.png` |
+> | `https://cdn.hackclub.com/01a28fea-42bb-7a03-a3b6-d1bb61de0610/6background.png` |
 
 <br/>
 
@@ -599,7 +599,7 @@ Now let's load an image into `playerImage` in `preload()`.
 
 ```js
 function preload() {
-  playerImage = loadImage('https://cdn.hackclub.com/rescue?url=https://cloud-of5gtw65x-hack-club-bot.vercel.app/0N5uCbDu.png')
+  playerImage = loadImage('https://cdn.hackclub.com/01a28fea-3e16-75a0-b3a1-4ae0fed78e86/8prophet_orpheus.png')
 }
 ```
 
@@ -607,8 +607,8 @@ function preload() {
 
 ```js
 function preload() {
-  playerImage = loadImage('https://cdn.hackclub.com/rescue?url=https://cloud-fcmrsan58-hack-club-bot.vercel.app/0N5uCbDu.png')
-  enemyImage = loadImage('https://cdn.hackclub.com/rescue?url=https://cloud-4lajub4te-hack-club-bot.vercel.app/0OdL0XPt.png')
+  playerImage = loadImage('https://cdn.hackclub.com/01a28fea-3e16-75a0-b3a1-4ae0fed78e86/8prophet_orpheus.png')
+  enemyImage = loadImage('https://cdn.hackclub.com/01a28fea-4088-713a-ae33-fc85424bb69c/5asteroid.png')
 }
 ```
 
@@ -678,8 +678,8 @@ var enemyImage
 var backgroundImage
 
 function preload() {
-  enemyImage = loadImage('https://cdn.hackclub.com/rescue?url=https://cloud-ptjm4djok-hack-club-bot.vercel.app/0OdL0XPt.png')
-  backgroundImage = loadImage('https://cdn.hackclub.com/rescue?url=https://cloud-dptjloh1q-hack-club-bot.vercel.app/0aKQOg3G.png')
+  enemyImage = loadImage('https://cdn.hackclub.com/01a28fea-4088-713a-ae33-fc85424bb69c/5asteroid.png')
+  backgroundImage = loadImage('https://cdn.hackclub.com/01a28fea-42bb-7a03-a3b6-d1bb61de0610/6background.png')
   // ...the rest of the preload function
 }
 ```

@@ -41,7 +41,7 @@ Final Code
 
 First, if you don't know what craps is, I recommend taking a few minutes to [read up about it](https://www.venetian.com/casino/table-games/craps-basic-rules.html). Otherwise, this workshop may be confusing! You don't need to fully understand how to play, you just need to be kind of aware of the rules.
 
-We're going to use [Repl.it](https://repl.it/~), a free, online coding platform, to code the project. Get started by visiting [repl.it/languages/csharp](https://repl.it/languages/csharp).
+We're going to use Replit, a free, online coding platform, to code the project. Get started by visiting Replit.
 
 <img src="https://cdn.hackclub.com/01a28fe8-0c0d-73ae-968c-c157c66b3a02/0screenshot__1402_.png" width="600" alt="C# Repl">
 

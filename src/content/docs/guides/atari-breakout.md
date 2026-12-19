@@ -37,7 +37,7 @@ You should have a basic understanding of JavaScript to understand this workshop,
 Let's begin!   
 
 # Repl.it
-We'll be using [repl.it](repl.it) to make this project. Head on over to [https://repl.it/languages/HTML](https://repl.it/languages/HTML) to start coding. It's suggested that you make an account so you don't lose your code. 
+We'll be using Replit to make this project. Head on over to Replit to start coding. It's suggested that you make an account so you don't lose your code. 
 
 ## Loading p5.js  
 To load p5.js into our repl via a CDN, start by copying the following between the `<head></head>` tags in your `index.html` file:    

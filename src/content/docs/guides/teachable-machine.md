@@ -64,7 +64,7 @@ Teachable Machine will host your model on their servers, so you can use it in an
 Now it’s time to add your Teachable Machine model to your own project!
 
 1. Scroll down and copy the code Teachable Machine generated for you
-2. Spin up a new HTML repl at [repl.it/languages/html](https://repl.it/languages/html)
+2. Spin up a new HTML repl at Replit
 3. Paste the code in between the `<body>` tags.
 
 **Before you run**: make sure to read through the code you just pasted! It’s fully commented and super easy to understand. It’s important to understand what exactly you’re doing—otherwise, you’ve learned nothing!

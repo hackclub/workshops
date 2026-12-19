@@ -25,7 +25,7 @@ Have you ever wanted to play a Pokemon game in your terminal? In this workshop, 
 
 ## Setting up
 
-You can [install Python locally](https://www.python.org/downloads/) on your computer or use [repl.it](https://repl.it), a free, online IDE, to write the code for this project. Start a new Python file [here](https://repl.it/languages/python3).
+You can [install Python locally](https://www.python.org/downloads/) on your computer or use Replit, a free, online IDE, to write the code for this project. Start a new Python file here.
 
 Once you have your Python file open, let's import three libraries!
 

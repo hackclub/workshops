@@ -37,9 +37,9 @@ Basic knowledge of:
 
 ## Part 2: Setting Up The Environment
 
-We'll be using an online code editor called [repl.it](https://repl.it) for this workshop.
+We'll be using an online code editor called Replit for this workshop.
 
-To get started, go to [https://repl.it/languages/html](https://repl.it/languages/html). Your coding environment will spin up in just a few seconds!
+To get started, go to Replit. Your coding environment will spin up in just a few seconds!
 
 ![Excited doge](https://cdn.hackclub.com/01a28fec-7ca6-7934-a836-ca7045d6ad81/0giphy.gif)
 
@@ -458,7 +458,7 @@ Here are some things you can try to add:
 
 ## Part 5: The End
 
-If you haven't created an account on [repl.it](https://repl.it), make sure you do so to save this wonderful creation!
+If you haven't created an account on Replit, make sure you do so to save this wonderful creation!
 
 If you're having trouble signing up, ask your club leader or someone on the [Hack Club Slack](https://hackclub.com/slack)!
 

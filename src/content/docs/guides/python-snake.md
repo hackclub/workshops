@@ -15,15 +15,17 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
+:::caution[Some tools have changed]
+It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::
+
 :::caution[Terminal requirements]
 This game uses `curses` to draw in a terminal, so it cannot run in a browser-only editor. `curses` is included with Python on macOS and most Linux systems. On Windows, install its compatibility package with `python -m pip install windows-curses`.
 :::
 
 Snake is a game that most of us have played on those old Nokia phones. It's also a classic coding challenge for learning a new programming language. As complicated as it may seem at first, it's rather easy to code and takes less than 50 lines. Let's try to recreate this game in the terminal.
 
-[![Snake game and demo in repl.it](https://cdn.hackclub.com/01a28fef-81d6-78ec-8f0a-ae97dbad516c/0snakereplit.gif)](https://repl.it/@kyryloorlov/Snake-Game)
-
-You can check out the source code and preview [here](https://repl.it/@kyryloorlov/Snake-Game).
+![Snake game demo](https://cdn.hackclub.com/01a28fef-81d6-78ec-8f0a-ae97dbad516c/0snakereplit.gif)
 
 # Getting started
 
@@ -299,8 +301,8 @@ You should now be able to play Snake in the terminal. Run `python main.py` (or `
 # Hacking
 Now you have control over this code. Go ahead and tinker with it to see if you can find ways to make it more fun. Here are some ideas:
 
-- Add a play again option: [Demo + Code](https://repl.it/@kyryloorlov/Snake-Game-Try-Again)
-- Add colors to the snake: [Demo + Code](https://repl.it/@kyryloorlov/Snake-Game-With-Colors)
-- Create a score: [Demo + Code](https://repl.it/@kyryloorlov/Snake-Game-With-Score)
+- Add a play again option
+- Add colors to the snake
+- Create a score
 
 Enjoy playing and getting those apples! Happy hacking!

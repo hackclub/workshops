@@ -20,7 +20,6 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop, we make a Christmas greeting using a Python library called [turtle](https://docs.python.org/3/library/turtle.html)!
 
-The original live demo and code were hosted on Replit, which no longer serves them, so they aren't linked here.
 
 # Getting Started
 
@@ -31,7 +30,7 @@ To break it down a bit more, the leaves and stem will be made out of multiple bo
 
 # Shall we start coding?
 
-Create a new Python project on repl.it by visiting https://repl.it/languages/python3 .
+Create a new Python project on repl.it by visiting Replit .
 
 We are gonna make 2 python files.
 1.  ******Figures.py****** - A python file in which we code the functions that we will use to create the boxes/rectangles, the tiny circles, and the star.

@@ -27,7 +27,7 @@ Final demo and code
 
 ## Setting up
 
-We're going to use [Repl.it](https://repl.it/~), a free, online coding editor, to create the project. Get started by visiting [repl.it/languages/python3](https://repl.it/languages/python3).
+We're going to use Replit, a free, online coding editor, to create the project. Get started by visiting Replit.
 
 <img src="https://cdn.hackclub.com/01a28fea-49d2-74d9-b3ba-7f75924cb745/0screenshot__1396_.png" width="600" alt="Python Repl">
 

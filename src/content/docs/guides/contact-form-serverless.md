@@ -31,7 +31,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
 **Average time for completion:** You can complete this in <u>15-20 minutes</u>. You will need the following tools:
 
-- [Repl.it](https://repl.it/) online coding platform (no account necessary, but highly recommended)
+- Replit online coding platform (no account necessary, but highly recommended)
 - [Github](https://github.com/) account
 - [Netlify](https://netlify.com/) account
 
@@ -42,7 +42,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
 ### First, let's make the form that you want to receive emails with.
 
-1. Go to to [Repl.it](https://repl.it/) and either:
+1. Go to to Replit and either:
 
    1. Create an account
    2. Click the "Start coding" button on the top right
@@ -132,7 +132,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
    Try to understand what this line of code is doing. We are SENDING data (b/c it's post) to a PATH called "/hello" -- When there isn't any domain involved in the URL/path, the code assumes it to be the current domain and location of the HTML file.
 
-   Try opening your [repl.it](https://repl.it) website using the external link button on the top right. Enter all the data in the form and see what happens.
+   Try opening your Replit website using the external link button on the top right. Enter all the data in the form and see what happens.
 
    - Once you try it and click submit, you may realize that it takes you to a dead link! Little did you know that it tried sending data to a server that isn't real.
    - Let's dig a little bit deeper and see what that data looks like.
