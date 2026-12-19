@@ -9,6 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Clubs]
 difficulty: beginner
 time: "15 minutes"
+last_checked: "2026-12-19"
 imported: true
 finish: false
 ---
@@ -38,4 +39,4 @@ You may—it's your club. That said, what if you're
 - graduating and haven't decided who will lead next year
 - stressed out by the amount of work it takes to lead your club
 
-It's tough to lead a good club by yourself and you are much more likely to succeed with a co-leader or two. Nearly all our best clubs have more than one leader, so applications with co-leaders will have an advantage over solo-leaders.
+Co-leaders can share the workload and help cover absences, but a solo leader can still build a good club. Choose a setup that fits your club, and plan for coverage and leadership transitions.

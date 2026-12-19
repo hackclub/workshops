@@ -5,7 +5,10 @@ topics: [Web]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/pixl/blob/main/docs/120-first-project.md
-license: "No license in the source repo"
+license: MIT
+ysws: pixl
+credits:
+  - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
 ---
 
 # Build your first project
@@ -35,3 +38,5 @@ Write your code, test it, push as you go. After each session write a short journ
 ## 6. Ship it
 
 Once it runs and your hours are tracked, hit **SHIP**. Add the demo link, upload a screenshot, answer the reflection questions and submit. A reviewer checks the build, approves your hours and your pixels land.
+
+Adapted from the original guide by Pixl ([source](https://github.com/hackclub/pixl/blob/main/docs/120-first-project.md)), copyright (c) 2026 Pixl. The source [MIT License](/licenses/pixl-MIT.txt) is included here.

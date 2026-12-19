@@ -10,6 +10,7 @@ topics: [Hardware, Web]
 languages: ["C++"]
 difficulty: beginner
 time: "4-6 hours"
+last_checked: "2026-12-19"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-6hqrlop55-hack-club-bot.vercel.app/4youtube_thumbnail.png"
 imported: true
 ---
@@ -29,9 +30,9 @@ I added links to some products that are commonly not available. Others should be
   - Plywood, 4-5mm thickness works great.
   - 4x Bolts and 12x Nuts
   - Extra screws to mount all the hardware to the wood.
-- 1x Arduino Nano or Uno. (or any other microcontroller board if you know what you are doing)
+- 1x board with at least eight analog inputs. A classic Arduino Nano has A0–A7; a classic Uno has only A0–A5 and cannot use this setup as written.
 - 1x L298n Motor driver module
-- 1x [QTR-8a](https://www.pololu.com/product/960) or, [QTR-8RC](https://www.pololu.com/product/961) IR Reflectance sensor array.
+- 1x [QTR-8A](https://www.pololu.com/product/960) analog reflectance sensor array. The code below is configured for analog sensors; the [QTR-8RC](https://www.pololu.com/product/961) needs a different sensor type and pin setup.
 - 1x Half sized breadboard
 - Some [jumper wires](https://www.banggood.com/65pcs-Male-To-Male-Breadboard-Wires-Jumper-Cable-Dupont-Wire-Bread-Board-Wires-p-91799.html)
 - Battery (more about it later)
@@ -51,9 +52,7 @@ I made a video summarizing the build and working mechanism, so that you can get 
 
 ### Choosing the battery:
 
-Choosing the right battery is fairly important for your robot to work properly. Lithium batteries would be the best option to get a decent amount of run time out of a single charge. In terms of voltage, if you decide to power your robot directly from the battery, you should choose one with a voltage of _at least 7V_, in order to make sure the Arduino and everything else is powered properly.
-The LiPo batteries used for radio controlled models are widely available for cheap, like [this one on HobbyKing](https://hobbyking.com/en_us/turnigy-2200mah-2s-30c-lipo-pack.html?queryID=f7fcc34b646a0f038fc4b743d9276066&objectID=18290&indexName=hbk_live_magento_en_us_products). However, you can simply use some rechargeable AA cells, 4 should give you a nice and stable 6V.
-For me, I had to use what I had lying around. I had some 18650 Lithium cells collected from old laptop batteries. I made a pack of 2 cell battery. If you don't know what I mean, take a look [here](https://www.youtube.com/watch?v=UjG2QGOC4aA)
+Choosing the right battery matters. Check the voltage and current limits of the Arduino, motor driver, and motors separately; a battery that is suitable for the Arduino input may be too strong for the motors. A two-cell LiPo pack is 7.4V nominal and 8.4V when fully charged, so confirm every connected part supports that range and use a regulator where needed. Four rechargeable NiMH AA cells provide about 4.8V nominal, not 6V. For lithium batteries, use a commercially assembled pack with protection and its matching charger; do not dismantle laptop packs or combine loose 18650 cells for a beginner build.
 
 ### XL6009 voltage booster module (optional but recommended):
 
@@ -118,6 +117,8 @@ If we look at our robot, the input is coming from the 8 line sensors underneath 
 
 ## Part 3: Uploading the code
 
+This sketch uses the current v4 API from Pololu's [QTRSensors library](https://github.com/pololu/qtr-sensors-arduino); older examples using `QTRSensorsAnalog` need to be updated. Install the library through the Arduino Library Manager before compiling.
+
 Here's the code. I added comment throughout the codes explaining every little thing that I thought might be a bit confusing. Take a look below.
 
 ```cpp
@@ -143,12 +144,12 @@ int maximum = 60;  // Maximum speed in 8 byte PWM value (0-255)
 
 //---------------Variable used in PID controller--------i-------
 int error = 0;
-unsigned int last_proportional = 0;
+int last_proportional = 0;
 long integral = 0;
 
 // Note: These are just values that worked for me. You will have to tune these for your robot
 float Kp = 1.9;        		 // proportional divider constant
-unsigned long Ki = 10000.0;  // integral divider constant
+float Ki = 10000.0;  // integral divider constant
 float Kd = 5.0;         	 // derivative multiplier constant
 
 
@@ -157,12 +158,11 @@ const int NUM_SENSORS = 8;             // number of sensors used
 const int NUM_SAMPLES_PER_SENSOR = 4;  // average 4 analog samples per sensor reading
 const int EMITTER_PIN = 2;             // emitter is controlled by digital pin 2
 
-// sensors 0 through 5 are connected to analog inputs 0 through 5, respectively
-QTRSensorsAnalog qtra((unsigned char[]) {
-  A0, A1, A2, A3, A4, A5, A6, A7
-}, NUM_SENSORS, NUM_SAMPLES_PER_SENSOR, EMITTER_PIN);
+// Uses the current QTRSensors v4 API. This eight-sensor analog setup needs a
+// board with eight analog inputs (for example, an Arduino Nano).
+QTRSensors qtra;
 
-unsigned int sensorValues[NUM_SENSORS];
+uint16_t sensorValues[NUM_SENSORS];
 
 //-------------Setting up software serial and timer------------
 unsigned long timer = 0;
@@ -174,6 +174,11 @@ void setup() {
 
   mySerial.begin(9600);
   mySerial.println("hello");
+
+  qtra.setTypeAnalog();
+  qtra.setSensorPins((const uint8_t[]){A0, A1, A2, A3, A4, A5, A6, A7}, NUM_SENSORS);
+  qtra.setEmitterPin(EMITTER_PIN);
+  qtra.setSamplesPerSensor(NUM_SAMPLES_PER_SENSOR);
 
 
   // initialize all the motor driver input pins as outuput in HIGH state.
@@ -194,29 +199,13 @@ void setup() {
   }
   digitalWrite(LED_BUILTIN, LOW);     // turn off Arduino's LED to indicate we are through with calibration
 
-  // print the calibration minimum values measured when calibrating
-  for (int i = 0; i < NUM_SENSORS; i++)
-  {
-    Serial.print(qtra.calibratedMinimumOn[i]);
-    Serial.print(' ');
-  }
-  Serial.println();
-
-  // print the calibration maximum values measured when calibrating
-  for (int i = 0; i < NUM_SENSORS; i++)
-  {
-    Serial.print(qtra.calibratedMaximumOn[i]);
-    Serial.print(' ');
-  }
-  Serial.println();
-  Serial.println();
   delay(1000);
 }
 
 
 void loop()
 {
-  unsigned int position = qtra.readLine(sensorValues);
+  uint16_t position = qtra.readLineBlack(sensorValues);
 
   //  Serial.println(position);
 
@@ -245,7 +234,7 @@ void loop()
   else
     set_motors(maximum, maximum - power_difference);
 
-#ifndef USE_BLUETOOTH_SERIAL
+#ifdef USE_BLUETOOTH_SERIAL
   // Print some values through the Bluetooth Serial module. In my case, the Bluetooth on the M5StickC
   if ((millis() - timer) > 2000) {
     mySerial.print(proportional);
@@ -321,7 +310,7 @@ Your robots performance will depend on how well you tune the P, I and D constant
 
 ```cpp
 float Kp = 1.9;         	// proportional divider constant
-unsigned long Ki = 10000;   // integral divider constant
+float Ki = 10000;   // integral divider constant
 float Kd = 5.0;         	// derivative multiplier constant
 ```
 

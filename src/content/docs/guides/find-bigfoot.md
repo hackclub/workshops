@@ -13,6 +13,7 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-7l9wzh1fc-hack-club-bot.vercel.app/0demo.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -285,9 +286,8 @@ function moveBigFoot() {
   var x = Math.random() * 300
   var y = Math.random() * 300
 
-  picture.style.top = x + 'px'
-  picture.style.left = y + 'px'
-  }
+  picture.style.top = y + 'px'
+  picture.style.left = x + 'px'
 }
 ```
 
@@ -316,7 +316,7 @@ Let’s take out the `alert` in the `img` tag and put it in our moveBigFoot() fu
 So now, our new `<img>`in the html file should just look like this
 
 ```html
-<img id="bigFoot" onclick="moveBigFoot()" ; />
+<img id="bigFoot" onclick="moveBigFoot()" />
 ```
 
 And our `moveBigFoot()` function in scripts.js should look like this
@@ -329,8 +329,8 @@ function moveBigFoot() {
   var x = Math.random() * 300
   var y = Math.random() * 300
 
-  picture.style.top = x + 'px'
-  picture.style.left = y + 'px'
+  picture.style.top = y + 'px'
+  picture.style.left = x + 'px'
 }
 ```
 

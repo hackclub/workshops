@@ -4,6 +4,8 @@ description: "Make your first website from scratch"
 type: workshop
 authors:
   - { name: "MaxWofford", github: "MaxWofford" }
+credits:
+  - { name: "jonleung", for: "the optional circular portrait styling tip", url: "https://github.com/jonleung" }
 source: "https://workshops.hackclub.com/personal_website/"
 license: "CC BY-SA 4.0"
 topics: [Web]
@@ -11,6 +13,7 @@ languages: ["HTML", "CSS"]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 _Build your site & [get a free bubble tea!](https://boba.hackclub.com)_
@@ -244,6 +247,29 @@ img {
 A CSS stylesheet contains "rules," each of which consists of a selector, and attributes and values within brackets, known as a "declaration block".
 
 In our case, the selector is `img`. This merely selects all image tags (and thus, all images). The rule then says to set the `width` (width) of all things selected (in our case, all the images) to `200px`. `px` refers to pixels, which are a unit of measurement on the screen. When this rule is applied, all the images on our page will have a width of 200 pixels.
+
+If you want a square portrait to appear as a circle, add a class to that image so other images stay unchanged:
+
+```html
+<img
+  class="profile-photo"
+  src="https://github.com/hackclub/dinosaurs/raw/main/smart_dinosaur_docs.png"
+  alt="Prophet Orpheus reading a book"
+/>
+```
+
+Then add this rule to `style.css`:
+
+```css
+.profile-photo {
+  width: 200px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+```
+
+`border-radius: 50%` rounds the image into a circle. `object-fit: cover` crops the image to fill the square without stretching it. This tip is adapted from [jonleung's retired Portfolio workshop](https://workshops.hackclub.com/portfolio/) under the same CC BY-SA 4.0 license.
 
 Next, we're going to center-align the entire body section.
 

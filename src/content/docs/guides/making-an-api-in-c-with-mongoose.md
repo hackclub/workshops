@@ -14,6 +14,7 @@ topics: [Web]
 languages: ["C", "Bash"]
 difficulty: beginner
 time: "1 hour"
+last_checked: "2026-12-19"
 imported: true
 ---
 
@@ -182,9 +183,17 @@ static void ev_handler(struct mg_connection *c, int ev, void *ev_data) {
     } else if (mg_match(hm->uri, mg_str("/api/echo"), NULL) &&
                mg_match(hm->method, mg_str("POST"), NULL)) {
 
-      mg_http_reply(c, 200, "Content-Type: application/json\r\n",
-                    "{\"you_sent\":\"%.*s\"}",
-                    (int) hm->body.len, hm->body.buf);
+      // Expect a JSON body such as {"message":"hello"}. Parse the value,
+      // then use Mongoose's %m printer to escape it safely for JSON output.
+      char *message = mg_json_get_str(hm->body, "$.message");
+      if (message == NULL) {
+        mg_http_reply(c, 400, "Content-Type: application/json\r\n",
+                      "{\"error\":\"expected a string at $.message\"}\n");
+      } else {
+        mg_http_reply(c, 200, "Content-Type: application/json\r\n",
+                      "{\"you_sent\":%m}\n", MG_ESC(message));
+        mg_free(message);
+      }
 
     } else {
       struct mg_http_serve_opts opts = {.root_dir = ".", .fs = &mg_fs_posix};
@@ -203,7 +212,7 @@ If you want to learn more about types of API requests, look into [this blog post
 If you want to take a look into the Mongoose documentation, take a look [here](https://mongoose.ws/documentation/) (they have amazing documentation).
 
 ## CORS Implementation
-CORS (cross-origin-resource-sharing) is a security feature in web browsers that blocks requests to your API from domains of your choice, if you want to let any domain on the internet access your API, add CORS headers to your HTTP responses in the `ev_handler` method:
+CORS (Cross-Origin Resource Sharing) is a browser-enforced policy that controls whether a web page from another origin can read a response. It is not authentication: non-browser clients can still send requests, and CORS does not protect an endpoint from unauthorized access. The `*` origin below makes responses readable by any website, so use it only for public data. For private data, authenticate requests and allow only trusted origins. Add the CORS headers to responses in the `ev_handler` method:
 
 ```c
 if (ev == MG_EV_HTTP_MSG) {
@@ -229,7 +238,7 @@ if (ev == MG_EV_HTTP_MSG) {
 }
 ```
 
-The `CORS_HEADERS` string is passed as the third parameter to `mg_http_reply()`, ensuring proper HTTP header formatting. The second part handles `OPTIONS` requests, which browsers use to check the CORS policy before making actual requests.
+The `CORS_HEADERS` string is passed as the third parameter to `mg_http_reply()`, ensuring proper HTTP header formatting. The `OPTIONS` response handles the browser's preflight check; it does not grant authorization to access the API.
 
 That's it! I hope that with the knowledge you gained from this guide, you figured out how to at least get started.
 Next, you should come up with a creative idea (doesn't have to be very complex), and figure out how to integrate the [requirements](https://raspapi.halceon.dev/guides/about) into your project!

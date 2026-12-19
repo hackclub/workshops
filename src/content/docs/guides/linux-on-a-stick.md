@@ -9,6 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Terminal]
 difficulty: beginner
 time: "45 minutes"
+last_checked: "2026-12-19"
 imported: true
 ---
 
@@ -89,7 +90,7 @@ If it is still there: awesome!
 
 ### You will need either a computer running Linux, or a Linux live USB (non-persistent is fine) for this step. You can skip this if you used the NTFS file system earlier on.
 
-The first thing to do is boot into a copy of Linux other than the one on your new portable Linux drive, and then plug in your persistent USB. On the USB drive, there should be a file called casper-rw; delete it. **WARNING:** that is where your stored files go on the persistent drive, so backup anything on the portable drive before hand. Next open up (and download) the program GParted (or some alternative). Once in it, select your hard drive and right click on it. You will see the option to unmount; choose it.
+The first thing to do is boot into Linux from a different drive, then plug in your persistent USB drive. Before changing partitions, back up anything important on the USB: resizing or deleting the wrong partition can destroy data. To replace file-based persistence with a `casper-rw` partition, first copy out any saved data and then delete the existing `casper-rw` file; deleting it erases the live system's saved data. In GParted, identify the USB by its model and capacity in the device selector; do not choose your computer's internal drive. Select the USB's persistence partition, right-click it, and unmount it before resizing. If you are unsure which device is the USB, stop and check before applying any changes.
 
 
 After you unmount, right click again, and click resize. Then resize the partition on your persistent USB drive to the smallest possible size. Also make sure the partition has 0 MiB preceding it, so your new storage partition can use all of the free space.

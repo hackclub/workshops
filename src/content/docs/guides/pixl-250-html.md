@@ -5,7 +5,10 @@ topics: [Web]
 difficulty: beginner
 time: "2 hours"
 source: https://github.com/hackclub/pixl/blob/main/docs/250-html.md
-license: "No license in the source repo"
+license: MIT
+ysws: pixl
+credits:
+  - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
 ---
 
 # HTML guide
@@ -76,3 +79,5 @@ For a trial like an item shop or a portfolio, split the page into three parts:
 3. A footer with your links.
 
 Get the layout roughly right before you start fussing over details.
+
+Adapted from the original guide by Pixl ([source](https://github.com/hackclub/pixl/blob/main/docs/250-html.md)), copyright (c) 2026 Pixl. The source [MIT License](/licenses/pixl-MIT.txt) is included here.

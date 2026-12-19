@@ -1,153 +1,192 @@
 ---
 title: "Write a README"
-description: "How to write a README that tells people what your project is and how to run it."
+description: "Show what your project does, how to try it, and how to run it from a fresh clone."
 type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
+credits:
+  - { name: "Violet", for: "original README guide for Phantom" }
+  - { name: "cloudglides", for: "original README guide for Embassy and MIT copyright holder (2026)", url: "https://github.com/cloudglides" }
 ysws: phantom
-topics: [Web]
+topics: [Tools]
 languages: [Markdown]
 difficulty: beginner
 time: "30 minutes"
 license: "MIT"
 source: "https://github.com/purestellenium/phantom"
 finish: false
+last_checked: 2026-12-19
 ---
 
-# write a good readme :)
-hey! im violet and ive been working on horizons for the last few months. one of the main reasons ive seen projects get denied is because of improper or poorly written readmes.
+A `README.md` is the front page of your project. A reader should be able to understand what it does, see it in action, and run it without guessing. For a project review, clear setup steps and an honest description of your work help someone get to the interesting part quickly.
 
-## firstly, what is a readme?
-a readme is a README.md file in your git repo, it's supposed to tell the person looking at your repo information about the program. 
-a readme is the first thing someone will see when your look at your project, you want to make a good impression! people have seen 1000 different projects, make yours stand out :)
+## What to include
 
-readmes are written in markdown format, which is very common everywhere, this guide is written in markdown! here are some of the most common bits of formatting you'll use:
+- **What the project is:** explain what it does and who it is for in a sentence or two.
+- **A demo:** add a live link, video, screenshot, or GIF so people can see it before installing anything.
+- **How to run it:** give working steps from a fresh clone, including dependencies and commands.
+- **What it was built with:** list the main languages, frameworks, libraries, and hardware.
+- **How it works:** describe important choices, challenges, or things you are proud of.
+- **AI use:** say whether you used AI and what you used it for. AI assistance is allowed; disclose it accurately and make sure you can explain the project and its code.
 
-| what it does | how you write it |
+If you are stuck, answer these three questions first:
+
+- **What** does the project do?
+- **Why** did you make it?
+- **How** did you build it?
+
+## Markdown basics
+
+READMEs use Markdown. These are the pieces you will use most often:
+
+| What it does | How you write it |
 | --- | --- |
-| title / heading | `# big title`, `## smaller`, `### smol` |
-| **bold** | `**bold text**` |
-| *italic* | `*italic text*` |
-| ***bold + italic*** | `***bold italic text***` |
-| ~~strikethrough~~ | `~~crossed out~~` |
-| link | `[text to show](https://your-link.com)` |
-| image / gif embed | `![alt text](https://your-link.com/cool.gif)` |
-| inline code | `` `code` `` |
-| code block | ```` ```language ... ``` ```` |
-| bullet list | `- item` |
-| numbered list | `1. item` |
-| quote | `> quoted text` |
+| Heading | `# Big`, `## Smaller`, `### Small` |
+| Bold | `**bold**` |
+| Italic | `*italic*` |
+| Strikethrough | `~~crossed out~~` |
+| Link | `[text](https://example.com)` |
+| Image or GIF | `![description](https://example.com/image.png)` |
+| Inline code | `` `like this` `` |
+| Code block | Three backticks, then the language name |
+| Bullet list | `- item` |
+| Numbered list | `1. item` |
+| Quote | `> quoted text` |
 
-read more [here](https://www.markdownguide.org/cheat-sheet/)
+See the [Markdown Guide cheat sheet](https://www.markdownguide.org/cheat-sheet/) for more.
 
-## what should be in a readme?
-readmes should include: 
-- information about your project, what is it, what does it do, etc.
-- your tech stack (what programs / frameworks / languages were used in this project)
-- information about how it was made, problems you had to fix, etc.
-- how to run the project! development instructions, links to dependencies, etc.
-- demo links to your projects so people can try it out without having to download things
-- screenshots screenshots screenshots! show off the coolest and most interesting parts of your project
-- disclosure on how much ai was used and for what
+## A skeleton you can copy
 
+Replace the bracketed notes with details and commands from your own project. Remove any section that does not apply.
 
-a readme should NOT:
-- **BE AI GENERATED**. YOU KNOW YOUR PROJECT, NOT AN AI. PLEASE PLEASE PLEASE DON'T AI GENERATE IT. I WILL BE SAD.
-- LACK AN INSTALLATION GUIDE.
+````md
+# Project name
 
-## im still a little confused?
-if you're struggling, ask yourself these questions (for the more creative parts, the technical parts should be pretty easy)
-- **What** your project is/does?
-- **Why** you made your project?
-- **How** your project was made?
+One or two sentences: what it does and who it is for.
 
-## development example!
-example of build and running commands, stolen from phthallo's site :)
+## Demo
+
+- Live demo: [link]
+- Video: [link]
+- Screenshot: ![Describe what the screenshot shows](path/to/image.png)
+
+## Run it locally
+
+1. Clone the repository:
+   ```sh
+   git clone https://github.com/you/project.git
+   cd project
+   ```
+2. Install dependencies:
+   ```sh
+   [your install command]
+   ```
+3. Start the project:
+   ```sh
+   [your run command]
+   ```
+
+## How it works
+
+Explain the main parts of the project, a challenge you solved, or what you would build next.
+
+## Built with
+
+- [Language, framework, library, or hardware]
+
+## AI use
+
+[Say whether you used AI, what you used it for, and what you reviewed or changed.]
+````
+
+## Show the real commands
+
+Use the commands that actually work for your project. Here is an example from [phthallo's site](https://github.com/phthallo/site-v1):
 
 ````md
 ### Development
 
-1. Clone the source code to your device
-```sh
-git clone https://github.com/phthallo/site-v1 && cd site-v1
-```
-
-2. Install the project's dependencies
-```sh
-bun install
-```
-
-3. Start the development server on `localhost:4321`
-```sh
-bun run dev
-```
-
-4. Build the site to `/dist`
-```sh
-bun run build
-```
+1. Clone the source code:
+   ```sh
+   git clone https://github.com/phthallo/site-v1 && cd site-v1
+   ```
+2. Install the project's dependencies:
+   ```sh
+   bun install
+   ```
+3. Start the development server at `localhost:4321`:
+   ```sh
+   bun run dev
+   ```
+4. Build the site to `/dist`:
+   ```sh
+   bun run build
+   ```
 ````
 
-## basic readme example!
+Your commands may be different. For example, a Node project might use `npm install` and `npm run dev`. Link to any extra tools or accounts a reader needs.
+
+## A short example
+
+This example shows a small site README with a demo, stack, run steps, and a specific AI disclosure:
 
 ````md
-# SUPER AWESOME PROJECT!!! 
-hey! this is text explaining what my awesome project is :) 
-here's an AWESOME gif of my project!
-![awesome gif](https://user-cdn.hackclub-assets.com/019f0195-7b3c-7a6b-a8c9-ba589c575ae6/blahajmeow.gif)
-## HOW THIS WAS MADE
-*example for this site*
-this project was made with [astro](https://astro.build) using the [starlight](https://starlight.astro.build/) template :D
+# Horizons Guide Site
 
-## heres how to run the project :)
-1. Clone the source code to your device
-```sh
-git clone https://github.com/vivithequeen/horizons-guides.git
-```
+A collection of guides for building with Hack Club.
 
-2. Install the project's dependencies
-```sh
-npm install
-```
+![Screenshot of the guide site](https://user-cdn.hackclub-assets.com/019f0195-7b3c-7a6b-a8c9-ba589c575ae6/blahajmeow.gif)
 
-3. Start the development server on `localhost:4321`
-```sh
-npm run dev
-```
+## Built with
 
-4. Build the site to `/dist`
-```sh
-npm run build
-```
-and be joyous!
+This site uses [Astro](https://astro.build) with the [Starlight](https://starlight.astro.build/) template.
 
-## AI DISCLOSURE
-what did you use ai for on this project? for example for this site:
-ai was used to copy css styling from template screenshots
+## Run locally
+
+1. Clone the repository:
+   ```sh
+   git clone https://github.com/vivithequeen/horizons-guides.git
+   cd horizons-guides
+   ```
+2. Install dependencies:
+   ```sh
+   npm install
+   ```
+3. Start the development server:
+   ```sh
+   npm run dev
+   ```
+4. Build the site:
+   ```sh
+   npm run build
+   ```
+
+## AI use
+
+I used AI to copy CSS styling from template screenshots, then reviewed and adapted the result.
 ````
 
-here are some amazing examples of readmes:
+## Before you submit
+
+- Open the repository in a private window. Does it make sense to someone who has never seen it?
+- Follow the install and run steps from a fresh clone. Fix anything that fails.
+- Check that every demo and resource link works.
+- Put screenshots and other assets in the repository or use a stable host.
+- Read the README once for typos and make sure its claims match what the project does.
+- For AI use, write a clear, accurate disclosure. Review generated text and code, and do not claim work you cannot explain.
+
+## Examples to learn from
 
 - [phthallo's site](https://github.com/phthallo/site-v1)
 - [SnakeByte by Baishnabi Kumari](https://github.com/baishnabikumari/SnakeByte---Mini-Compiler)
 - [Radio Keychain by Alex Park](https://github.com/alx-alexpark/radio-keychain)
 - [Person Site by Evan Gan](https://github.com/evan-gan/evangan.com)
-## TLDR
-don't use ai, write settup instructions, have fun, make a good impression!
 
+## Sources and license
 
-
-*written with &lt;3 by violet | questions? email phantom@hackclub.com*
-
----
-
-*Adapted from the guides in [Phantom's repo](https://github.com/purestellenium/phantom) (MIT licence), which build on Hack Club's Horizons guides. The original authors are credited where they wrote the guide.*
-
----
+This guide combines Violet's README advice from the [Phantom repository](https://github.com/purestellenium/phantom), which builds on Hack Club's Horizons guides, and cloudglides' [Embassy README guide](https://github.com/hackclub/embassy/blob/main/content/guides/readme.md), copyright (c) 2026 cloudglides. The Phantom/Horizons MIT notice and Hack Club copyright are retained below; Embassy's full MIT notice is preserved in [embassy-MIT.txt](/licenses/embassy-MIT.txt).
 
 ## Licence
-
-This guide is adapted from the guides in [Phantom's repo](https://github.com/purestellenium/phantom). Those are MIT licensed, and the copyright and permission notice is kept here as the licence requires:
 
 ```text
 MIT License

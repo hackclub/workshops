@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-d661yx1ei.vercel.app/0screen_recording_2020-12-11_at_10.42.35_pm.gif"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 :::caution[Some tools have changed]
@@ -19,6 +20,8 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 :::
 
 In this workshop you'll learn how to make a chart generator using [Chart.js](https://www.chartjs.org), a free open-source JavaScript library for data visualization. Follow along and see how easy it is!
+
+The examples below use Chart.js 4 and its current scale configuration.
 
 Here you can find a live demo and here, you will find the source code.
 
@@ -36,7 +39,7 @@ For this workshop we will use [Repl.it](https://repl.it), a free, online code ed
 
 Alright, the first thing we have to do is to load Chart.js into our HTML document. To do this, we are going to paste the following code inside of our `<head>` tag. 
 ```html
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
 ```
 This allows us to use Chart.js without having to download it. Learn about CDNs [here](https://www.cloudflare.com/es-la/learning/cdn/what-is-a-cdn/).
 
@@ -169,11 +172,9 @@ var myChart = new Chart(ctx, {
     
   options: {
     scales: {
-      yAxes: [{
-        ticks: {
-          beginAtZero: true
-        }
-      }]
+      y: {
+        beginAtZero: true
+      }
     }
   }
 });

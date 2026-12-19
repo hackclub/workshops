@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-2qbyb4hwx.vercel.app/0pixelpad.png"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 :::caution[Some tools have changed]
@@ -529,7 +530,7 @@ void draw()
             }
           }
           
-          grid[b][a].colors = selected;
+          grid[b][a].color = selected;
         }
       }
     }

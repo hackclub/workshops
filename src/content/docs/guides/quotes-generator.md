@@ -12,6 +12,7 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-kuvixvb93.vercel.app/0quotes-generator.png"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 In this workshop, we'll be building a random quotes generator using an API in React. By the end of it, you'll have learned about handling APIs in React, as well as some cool concepts like React Hooks!
@@ -162,14 +163,14 @@ Using the formula for getting a random number, let's create a function outside o
 ```jsx
 // ...
 
-const randomNo = () => Math.floor(Math.random() * data.length) + 1;
+const randomNo = () => Math.floor(Math.random() * data.length);
 
 export default function App() {
   // code from earlier workshop
 }
 ```
 
-Now this function will always return a random number between 1 and `data.length` (the length of the `data` array).
+Now this function will return a random array index from `0` through `data.length - 1`. JavaScript arrays start at index `0`, so adding `1` would sometimes produce an index that is outside the array.
 
 The browser must be yelling at you that `data` is undefined. It is because we have defined it later inside our component. So, a quick fix for this will be to create a `data` variable using `let` above our `randomNo()` function and remove the `const` keyword from the `data` inside the async function.
 
@@ -194,7 +195,7 @@ import "./styles.css";
 
 const url = "https://type.fit/api/quotes";
 let data;
-const randomNo = () => Math.floor(Math.random() * data.length) + 1;
+const randomNo = () => Math.floor(Math.random() * data.length);
 
 export default function App() {
   const [quotes, setQuotes] = useState({});
@@ -280,7 +281,7 @@ import "./styles.css";
 
 const url = "https://type.fit/api/quotes";
 let data;
-const randomNo = () => Math.floor(Math.random() * data.length) + 1;
+const randomNo = () => Math.floor(Math.random() * data.length);
 
 export default function App() {
   const [quotes, setQuotes] = useState({});

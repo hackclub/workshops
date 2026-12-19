@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://images.unsplash.com/photo-1605979257913-1704eb7b6246?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8cG9rZW1vbnxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 :::caution[Some tools have changed]
@@ -120,9 +121,9 @@ while True:
 			else:
 				catch = rand.randint(1, 100)
 				if catch <= 33:
-					owned_pokemon.append(current_pokemon)
-					if owned_pokemon not in owned_pokemon:
+					if current_pokemon not in owned_pokemon:
 						print('\n\nYou got a new Pokemon!\n\nAdding it to the pokedex...')
+					owned_pokemon.append(current_pokemon)
 					break
 				
 				else:

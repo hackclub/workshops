@@ -15,6 +15,7 @@ languages: ["TypeScript", "SQL", "Bash"]
 difficulty: beginner
 time: "1 hour"
 imported: true
+last_checked: 2026-12-19
 ---
 
 
@@ -89,7 +90,7 @@ type JellyBeans = {
 };
 
 app.post("/eatbeans", async (c) => {
-  const { flavor, color, quantity } = await c.req.json<JellyBeans>(); // this indicates the response type we should expect
+  const { flavor, color, quantity } = await c.req.json<JellyBeans>(); // tells TypeScript the expected request-body shape; it does not validate at runtime
   return c.json({
     message: `You ate ${quantity} ${color} ${flavor} jellybeans!`,
   });

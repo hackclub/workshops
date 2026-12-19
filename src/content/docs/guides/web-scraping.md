@@ -11,6 +11,7 @@ languages: ["TypeScript", "Bash"]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+last_checked: 2026-12-19
 ---
 
 You can find the source code for this project [here](https://github.com/CometCode-io/web-scraper).
@@ -28,7 +29,7 @@ We'll be writing this in Typescript because the typed nature of TypeScript makes
 
 # Prerequisites
 
-To complete this tutorial, you need to have Node.js (version 8.x or later) and npm installed on your computer.
+To complete this tutorial, install Node.js 22 or later and npm. Use a currently supported Node.js LTS release; see the [Node.js download page](https://nodejs.org/en/download).
 
 # Getting Started
 
@@ -90,7 +91,7 @@ The start script compiles and runs our code, while the dev script will run the c
 Let's install the dependencies we'll be using to build the web scraper:
 
 ```bash
-npm i -s axio cheerio
+npm install axios cheerio
 npm i -D @types/axios @types/cheerio
 ```
 

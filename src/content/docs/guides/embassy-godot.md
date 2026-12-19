@@ -1,6 +1,6 @@
 ---
 title: "A platformer in Godot"
-description: "Godot 4 is free, runs on anything, and exports a playable game in an afternoon."
+description: "Build a small platformer with Godot 4.3 or newer, then export it to the web."
 type: guide
 authors:
   - { name: "cloudglides", github: "cloudglides" }
@@ -14,20 +14,21 @@ languages: ["GDScript"]
 difficulty: beginner
 time: "4-6 hours"
 imported: true
+last_checked: 2026-12-19
 ---
 
 Godot 4 is free, runs on anything, and exports a playable game in an afternoon.
 
 ## Setup
 
-1. Download [Godot 4](https://godotengine.org/download) (standard, not .NET, unless you write C#).
+1. Download [Godot 4.3 or newer](https://godotengine.org/download) (standard, not .NET, unless you write C#).
 2. Create a new project, choose "Compatibility" rendering if you are not sure.
 3. Set the stretch mode to `canvas_items` in Project Settings → Display → Window, so the game scales on other screens.
 
 ## The pieces
 
 - **Scene**: a reusable tree of nodes. Your player, your level, your menu are scenes.
-- **Node**: one thing, `Sprite2D`, `CharacterBody2D`, `Camera2D`, `TileMap`.
+- **Node**: one thing, `Sprite2D`, `CharacterBody2D`, `Camera2D`, `TileMapLayer`.
 - **Script**: code attached to a node.
 
 ## A player

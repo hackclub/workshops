@@ -10,6 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "1-2 hours"
+last_checked: 2026-12-19
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-hj0zqh901.vercel.app/0summary_image.png"
 imported: true
 ---
@@ -18,7 +19,7 @@ imported: true
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
-In this workshop, you'll build a weather grapher program which will be able to graph the average temeprature in any city for a given time range that the user inputs. We'll be using the Chart.js library to graph the data and the Meteostat Web API to let us get weather data. This workshop should take around 20-30 minutes to complete.   
+In this workshop, you'll build a weather grapher that graphs the average temperature in a city over a date range. We'll use Open-Meteo's geocoding API to turn a city name into coordinates, the Meteostat JSON API to get weather data, and Chart.js to graph it. This workshop should take around 20-30 minutes to complete.
 
 This is what you'll build by the end of this workshop:  
 ![Example Gif With End Result](https://cdn.hackclub.com/rescue?url=https://cloud-7seldit0m.vercel.app/0end_result.gif)    
@@ -196,17 +197,23 @@ We can then add the properties `labelString: Temperature in Celsius` and `displa
 
 We're done setting up the chart!
 
-## Setting up the API   
-We'll be using the Meteostat Web API to get weather data. Before we go to the documentation, head over [here](https://auth.meteostat.net/) to register for an API key, which we'll need when we make requests to the API. Check your email for your API key and save it to your clipboard, we'll use it later.   
+## Setting up the APIs
+We'll use Open-Meteo's [geocoding API](https://open-meteo.com/en/docs/geocoding-api) to find a city's coordinates, then Meteostat to find nearby weather stations and retrieve their daily weather data. Meteostat's hosted JSON API is available through [RapidAPI](https://rapidapi.com/meteostat/api/meteostat/). Create a RapidAPI account, subscribe to the Meteostat API, and copy your RapidAPI key. See the [official Meteostat JSON API docs](https://meteostat.net/docs/api) for details.
 
-[Here](https://dev.meteostat.net/api/#api-key) is the documentation for the API if you want to learn about it more in depth. The basic idea is that the API works by retrieving data made publicly available from various weather stations. So in order to retrieve weather data, we first have to search for weather stations in the city we're looking for, and then pick a weather station in that city to retreive data from. First, add the following variables at the very top of your JS file. 
+Meteostat's current [nearby-stations endpoint](https://meteostat.net/docs/api/stations/nearby) takes latitude and longitude, and its [daily-data endpoint](https://meteostat.net/docs/api/stations/daily) takes a station ID and date range. Add these variables at the very top of your JS file.
 
 ```javascript
-const stationURL = "https://api.meteostat.net/v2/stations/search";
-const dataURL = "https://api.meteostat.net/v2/stations/daily";
+const geocodingURL = "https://geocoding-api.open-meteo.com/v1/search";
+const stationURL = "https://meteostat.p.rapidapi.com/stations/nearby";
+const dataURL = "https://meteostat.p.rapidapi.com/stations/daily";
+const meteostatKey = "(paste your RapidAPI key here)";
 ```
 
-`stationURL` is the API endpoint for retrieving various weather stations in an area. `dataURL` is the API endpoint for retreiving weather data from a given weather station. An API endpoint is simply a point of entry, or URL, for the client to receive a specific request from a web API. These URLs can be found in the [documentation](https://dev.meteostat.net/api/#json-api). 
+`geocodingURL` looks up coordinates for a city name. `stationURL` finds Meteostat stations near those coordinates, and `dataURL` gets daily weather data for a station. The RapidAPI request needs both the `x-rapidapi-host` and `x-rapidapi-key` headers, as shown in Meteostat's [authentication docs](https://meteostat.net/docs/api#authentication).
+
+:::caution[Keep your API key private]
+This workshop calls RapidAPI from browser JavaScript, so a real key is visible to anyone who loads the page. Do not publish or commit it; use a server-side proxy for a public app.
+:::
 
 ## Retrieving a Weather Station   
 It's time to implement the `getData()` function that we applied to our "Graph" button. Note: All new code segments should be placed directly after the previous code segment unless otherwise specified. Let's start by retreiving the inputs of the city, start date, and end date. At the end of your `script.js` file, add:
@@ -224,7 +231,7 @@ For our purposes, we use it because it is always required if the `await` express
 
 Read more in-depth about aync/await in JavaScript [here](https://javascript.info/async-await).    
 
-**Note:** According to the documentation, the start and end dates for the API requests must be entered in `YYYY-MM-DD` format. A detailed description of the API parameters and response parameters can be found [here](https://dev.meteostat.net/api/stations/daily.html#parameters). For the purposes of this workshop, we won't be going into input validation. However, we recommended that you try it as an exercise after completing this workshop!    
+**Note:** According to the documentation, the start and end dates for the API requests must be entered in `YYYY-MM-DD` format. A detailed description of the API parameters and response parameters can be found in the [Meteostat daily-data docs](https://meteostat.net/docs/api/stations/daily). For this workshop, we won't cover input validation, but you can try adding it as an exercise afterward.
 
 We should make sure that the user inputted all the required values, like so:   
 ```javascript
@@ -235,33 +242,52 @@ if(!(city && startDate && endDate))  {
 ```
 Our boolean expression in the if statement checks if one or more of the values from the input field are not filled out. If this is true, then we alert the user and terminate the program.   
 
-The API documentation specifies that request must contain a `query` parameter which contains the name of the city we're looking for. So to make our request URL, we can use the Javascript `URL` and `URLSearchParams` class to add a query property to the URL with the name of the city we're looking for: 
+Meteostat's current nearby-stations endpoint needs coordinates rather than a city name. First, use Open-Meteo's geocoding endpoint to look up the city and get its latitude and longitude. Add this after the input validation above:
 
 ```javascript
-let url = new URL(stationURL); // Create a URL object. 
-url.search = new URLSearchParams({ // Use URLSearchParams class to modify its query parameter. 
-  query: city
+const geocodingRequest = new URL(geocodingURL);
+geocodingRequest.search = new URLSearchParams({
+  name: city,
+  count: "1",
+  language: "en",
+  format: "json"
 });
-```
-The `URL` constructor creates an object that allows us to easily work with the parts and components of URLs. We then modify `search` property of the url by using the `URLSearchParams` constructor to quickly add a query parameter with the value of the city we're looking for. After this, the URL would look something like: `https://api.meteostat.net/v2/stations/search?query=Austin` if we were to search for Austin, Texas. We are now ready to fetch data!   
+const geocodingResponse = await fetch(geocodingRequest);
+const geocodingData = await geocodingResponse.json();
+const location = geocodingData.results?.[0];
 
-We can use the Javascript `fetch()` function to make an API request to meteostat to get back a list of weather stations in the city we're looking for:  
+if (!location) {
+  alert("No location found for that city.");
+  return;
+}
+```
+The `URL` and `URLSearchParams` classes build a request URL with the city name. Open-Meteo returns a `results` array; we use its first location to get the coordinates. If there are no matches, we stop with a message.
+
+Now use those coordinates to ask Meteostat for nearby stations:
 
 ```javascript 
-let promise = await fetch(url, { // Make a request to find weather stations based on the city we want. 
-  headers: {
-    "x-api-key": "(paste your API key here)" // Include API Key to authenticate the request. 
-  },
+const stationRequest = new URL(stationURL);
+stationRequest.search = new URLSearchParams({
+  lat: location.latitude,
+  lon: location.longitude,
+  limit: "10"
 });
-let data = await promise.json(); // Convert the response to JSON format. 
+
+const stationResponse = await fetch(stationRequest, {
+  headers: {
+    "x-rapidapi-host": "meteostat.p.rapidapi.com",
+    "x-rapidapi-key": meteostatKey
+  }
+});
+const data = await stationResponse.json();
 ```
-The first argument in the `fetch()` function is always the API endpoint, or URL, if we're making an API request. The second arugment is an object with some data about the request. We have to include our API Key attatched to the `x-api-key` property and we have to nest this property inside the `headers` object, which is specified in the [documentation](https://dev.meteostat.net/api/#authentication).    
+The first argument in `fetch()` is the request URL. The second is an options object with request headers. Meteostat's current API uses the RapidAPI host and key headers shown above.
 
 The `await` keyword pauses the function until the promise from the API call is resolved. We then convert the response data to JSON format using the `.json()` method. This workshop will cover just one of many ways to use `fetch()`.    
 
 Read more about everything that `fetch()` has to offer [here](https://javascript.info/fetch).      
 
-If we `console.log(data)` with what have now, you'll see the response object with `meta` and `data` properties. The `meta` property contains additonal information about the API request. The `data` property contains a list of objects, each with a unique station ID in the area.   
+If we `console.log(data)`, you'll see the response object with `meta` and `data` properties. The `meta` property contains additional information about the API request. The `data` property contains nearby stations, each with a station ID.
 
 ![Image of Station Data Response Object](https://cdn.hackclub.com/rescue?url=https://cloud-ks3i4va0o.vercel.app/0station_data.png)   
 (Note: This image was taken in the console of the Chrome browser.)    
@@ -271,11 +297,11 @@ If we happen to pick a weather station without any data, we should handle it wit
 To get weather data, we have to make another API call using that specific station ID  which we'll do in a `retrieveData()` function. However, if there's no data available, the function will return false and we'll end the program. After that, we'll use the weather data we got to update the chart in the `updateChart()` method. 
 
 ```javascript
-if (!data.data) { // If no data then return the function.
-  alert('No data available for the city.');
+if (!Array.isArray(data.data) || data.data.length === 0) {
+  alert('No weather stations found near this city.');
   return; 
 } 
-const stationID = data.data[0].id; // Pick the ID of the first weather station. 
+const stationID = data.data[0].id; // Pick the nearest station returned by the API.
 const graphData = await retrieveData(stationID, startDate, endDate); // Use the Station ID to get weather data. 
 if (!graphData) return; // If no data from first weather station then return. 
 updateChart(graphData, city); // Update the chart.
@@ -305,7 +331,8 @@ Now we can add a `fetch()` request using the request URL and convert the respons
 ```javascript
 let promise = await fetch(url, {
   headers: {
-    "x-api-key": "(paste your API key here)" // Include API Key to authenticate the request. 
+    "x-rapidapi-host": "meteostat.p.rapidapi.com",
+    "x-rapidapi-key": meteostatKey
   },
 });
 let data = await promise.json(); // Convert the response to JSON format. 
@@ -314,24 +341,30 @@ If you `console.log(data)`, then you'll see an object with the `data` and `meta`
 
 ![Image of Weather Data Response Object](https://cdn.hackclub.com/rescue?url=https://cloud-25az1z0r1.vercel.app/0weather_data.png)
 
-First we must check if there is data in the response, which we may not get in some weather stations. If there is, we can use a `for` loop to iterate through all the objects in the `data` property of the response object and add the date to the `xDates` array and the average temperatures to the `yTemps` array. The function will then return these variables in an object so we can graph it.    
+First, check that the response contains an array of daily records. Some records may not include an average temperature, so we'll skip those. The function returns an object with the dates and temperatures that remain.
 
 However, if the weather station that we use doesn't return any data, we'll simply alert it to the user and terminate the program for the sake of this workshop. Once you're done with this workshop, you could try to make the program loop through all the other weather stations until it gets weather data if you don't get any data from the first station. 
 
 ```javascript
-if (data.data && data.data[0].tavg) { // Make sure that there is weather data in the API response. 
-  for (day of data.data) { // Iterate through the array of objects and add the average temperature and date to the xDates and yTemps array. 
-    xDates.push(day.date);
-    yTemps.push(day.tavg);
+if (Array.isArray(data.data)) {
+  const daysWithAverage = data.data.filter(
+    (day) => day.tavg !== null && day.tavg !== undefined
+  );
+
+  if (daysWithAverage.length > 0) {
+    for (const day of daysWithAverage) {
+      xDates.push(day.date);
+      yTemps.push(day.tavg);
+    }
+    return { xDates, yTemps };
   }
-  return { xDates, yTemps };
-} else { // If there's no weather data for us to use, simply alert to user and terminate the program. 
-  alert("No data available for this city.");
-  return false;
 }
+
+alert("No average temperature data available for this city and date range.");
+return false;
 ```    
 
-Note that when we check if there is any data, we check both the `data` property as well as the `tavg` property of the first object in the `data` array because some weather stations may return data for other weather measurements but not `tavg`, so we handle that possibility as well. To iterate through the weather data, we use a "for of" loop. In the loop, `day` represents each object inside of the array that belongs to the `data` property.    
+The guard checks that the response contains an array, filters out days without an average temperature, and allows `0` as a valid temperature. It also handles empty arrays without trying to read `data.data[0]`.
 
 Now we just have to graph this data and we're done!   
  
@@ -411,6 +444,7 @@ In each of these examples, including this workshop, there is not much input vali
 - [Definition of API](https://www.investopedia.com/terms/a/application-programming-interface.asp)     
 - [Promises, Async/Await](https://javascript.info/async)     
 - [Network Requests with Fetch API](https://javascript.info/network)      
-- [Meteostat API Documentation](https://dev.meteostat.net/api/#api-key)     
+- [Meteostat JSON API Documentation](https://meteostat.net/docs/api)
+- [Open-Meteo Geocoding API Documentation](https://open-meteo.com/en/docs/geocoding-api)
 - [Chart.js Documentation](https://www.chartjs.org/docs/latest/)     
 - [Boostrap Documentation](https://getbootstrap.com/docs/4.5/getting-started/introduction/)

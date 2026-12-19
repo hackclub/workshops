@@ -1,6 +1,6 @@
 ---
 title: "Hack Club CDN Uploader"
-description: "Make a Library and CLI to upload to the Hack Club CDN"
+description: "Legacy tutorial for a Hack Club CDN uploader using Deno 1.5.3 and older pinned dependencies."
 type: workshop
 authors:
   - { name: "khrj", github: "khrj" }
@@ -11,7 +11,18 @@ languages: ["JavaScript", "Bash", "TypeScript"]
 difficulty: beginner
 time: "1 hour"
 imported: true
+last_checked: 2026-12-19
+finish: false
 ---
+
+:::caution[Legacy Deno workshop]
+This workshop uses Deno 1.5.3 and pins older dependencies, including Oak 6.3.1
+and the Deno standard library 0.75.0. Treat the commands and code below as a
+historical example, not a current Deno setup recommendation; APIs and install
+options may differ in current releases. For new projects, start with the
+[current Deno documentation](https://docs.deno.com/runtime/getting_started/)
+and the [Oak project documentation](https://github.com/oakserver/oak).
+:::
 
 
 Everyone likes unlimited storage, especially when it's available as a cdn (i.e. you can directly embed items uploaded into webpages). If you're on the [Hack Club Slack](https://hackclub.com/slack/), you've probably uploaded something or the other to [#cdn](https://hackclub.slack.com/archives/C016DEDUL87)
@@ -47,29 +58,9 @@ Since we're going to be editing files locally, you'll need a code editor. I reco
 
 If you've never heard about Deno before, it's a [Secure JavaScript and TypeScript Runtime](https://stackoverflow.com/questions/30838412/what-is-javascript-runtime#:~:text=Javascript%20runtime%20refers%20to%20where,node%2C%20again%20its%20v8.%20%E2%80%93) like Node.js. It let's you execute [JavaScript](https://en.wikipedia.org/wiki/JavaScript) code on your machine. It also has built in [TypeScript](https://www.typescriptlang.org/) support. TypeScript is a superset of JavaScript with useful features like types. Since Deno has built in TypeScript, we can simply create files with a .ts extension and run them without any additional [transpilation](https://en.wikipedia.org/wiki/Source-to-source_compiler) steps.
 
-- [Deno installation docs](https://deno.land/manual/getting_started/installation)
+- Follow the current [Deno installation instructions](https://docs.deno.com/runtime/getting_started/installation/) for your operating system.
 
-In a nutshell:
-
-- If you're on Windows, open PowerShell (Windows logo in taskbar > Search > PowerShell), and then run
-
-```
-iwr https://deno.land/x/install/install.ps1 -useb | iex
-```
-
-- If you're on macOS / Linux, open a Terminal (For macOS, CMD + Space and type "Terminal", for Linux, the command shortcut is usually Ctrl + Alt + T) and run
-
-```
-curl -fsSL https://deno.land/x/install/install.sh | sh
-```
-
-After you've done this (you may need to close and reopen your terminal / PowerShell), running `deno --version` should display something like:
-
-```
-deno 1.5.3
-v8 8.7.220.3
-typescript 4.0.5
-```
+After installing, run `deno --version` to confirm that the command is available. The version output varies by release. This workshop's examples were written for Deno 1.5.3 and use older, pinned dependencies, so a current Deno install may require adapting the code below.
 
 Awesome! You have Deno setup successfully!
 

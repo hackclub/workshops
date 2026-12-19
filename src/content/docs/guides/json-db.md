@@ -10,6 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "Bash"]
 difficulty: beginner
 time: "1 hour"
+last_checked: "2026-12-19"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-n3vum1qac.vercel.app/0image.png"
 imported: true
 ---
@@ -44,8 +45,8 @@ To do this, head over to the `Shell` tab and run:
 # Initialize an npm project in the current directory. The --yes "flag" accepts default values when prompted.
 npm init --yes
 
-# Install (shorthand: i) both the express and cors packages for our project
-npm [i/install] express cors
+# Install both the express and cors packages for our project
+npm install express cors
 ```
 
 
@@ -134,7 +135,7 @@ We'll need to create a new file, `db.js`, to do so. In this file, let's add some
 ```javascript
 const fs = require('fs').promises
 
-// Create an empty file with whatever name you want; we'll be using this to store our data.
+// Create store.json containing {} (a valid empty JSON object) before running this code.
 const STORE = './store.json'
 
 async function getAll(_req) {
@@ -232,7 +233,7 @@ async function set(req) {
   const { key, value } = req.body
 
   // Read our STORE
-  const file = await fs.readFile(STORE)
+  const file = await fs.readFile(STORE, 'utf8')
   // Serialize, or parse, our JSON into an object
   const object = JSON.parse(file)
 

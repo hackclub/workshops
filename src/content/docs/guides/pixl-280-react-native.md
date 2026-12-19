@@ -5,7 +5,11 @@ topics: [Web]
 difficulty: intermediate
 time: "3 hours"
 source: https://github.com/hackclub/pixl/blob/main/docs/280-react-native.md
-license: "No license in the source repo"
+license: MIT
+ysws: pixl
+credits:
+  - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
+last_checked: "2026-12-19"
 ---
 
 # React Native app guide
@@ -17,16 +21,17 @@ license: "No license in the source repo"
 Run this in your terminal:
 
 ```bash
-npx create-expo-app my-mobile-app
+npx create-expo-app my-mobile-app --template blank
 cd my-mobile-app
+npx expo install @react-native-async-storage/async-storage
 npx expo start
 ```
 
-Scan the QR code in your terminal with the **Expo Go** app and the app opens on your phone, updating as you edit.
+The blank template gives you a simple `App.js` entry point for this example. Scan the QR code in your terminal with the **Expo Go** app and the app opens on your phone, updating as you edit.
 
 ## 2. Building a screen
 
-A screen, using native layout components:
+Replace the contents of `App.js` with this screen, using native layout components:
 
 ```javascript
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
@@ -66,19 +71,23 @@ const styles = StyleSheet.create({
 
 ## 3. Local data persistence
 
-`@react-native-async-storage/async-storage` keeps data around between app restarts:
+`@react-native-async-storage/async-storage` keeps data around between app restarts. The package was installed in the setup step. Call these functions from your component or another async function:
 
 ```javascript
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-// Saving data
-await AsyncStorage.setItem('@saved_data', JSON.stringify({ level: 5 }));
+async function saveData() {
+  await AsyncStorage.setItem('@saved_data', JSON.stringify({ level: 5 }));
+}
 
-// Loading data
-const jsonValue = await AsyncStorage.getItem('@saved_data');
-const data = jsonValue != null ? JSON.parse(jsonValue) : null;
+async function loadData() {
+  const jsonValue = await AsyncStorage.getItem('@saved_data');
+  return jsonValue != null ? JSON.parse(jsonValue) : null;
+}
 ```
 
-## 4. Submitting your build
+## 4. Keep building
 
-For your Pixl ship, record a short video of the app running on your phone, or link an Expo snack or test build, alongside the repo.
+Try adding another screen or saving the counter value with AsyncStorage. See the [Expo documentation](https://docs.expo.dev/) when you are ready to explore more of the platform.
+
+Adapted from the original guide by Pixl ([source](https://github.com/hackclub/pixl/blob/main/docs/280-react-native.md)), copyright (c) 2026 Pixl. The source [MIT License](/licenses/pixl-MIT.txt) is included here.

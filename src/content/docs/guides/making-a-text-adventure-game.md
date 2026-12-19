@@ -11,6 +11,7 @@ topics: [Games, Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "2 hours"
+last_checked: "2026-12-19"
 imported: true
 ---
 
@@ -273,7 +274,7 @@ while loop_running:
 	print(counter)
 	counter = counter + 1
 
-	if counter >= 10:
+	if counter > 10:
 		# This will cause the loop to exit next time it runs through
 		loop_running = False
 ```

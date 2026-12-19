@@ -11,6 +11,7 @@ languages: ["Bash", "JavaScript"]
 difficulty: beginner
 time: "1 hour"
 imported: true
+last_checked: 2026-12-19
 ---
 
 In this workshop, we will be creating your first npm package and then we will be publishing it. This workshop will be a quick read and will be fun to do 🤠 So let’s get started!
@@ -43,7 +44,7 @@ You need to have Node.js and npm installed in your system.
 
 ### Node.js
 
-[Node.js](https://nodejs.org/en/) is an open-source cross-platform server environment. At the time of writing this workshop, we are using Node **version:- v12.18.3.**
+[Node.js](https://nodejs.org/en/) is an open-source cross-platform JavaScript runtime. Install a currently supported LTS release from the [Node.js download page](https://nodejs.org/en/download/); this workshop was originally written using Node 12.18.3, which is an outdated version recommendation.
 
 You can download Node.js from [here](https://nodejs.org/en/download/).
 
@@ -321,7 +322,7 @@ Now, in the next command, I am going to use my scope which is **@bajpai244 and y
 After that type the following command in the terminal:
 
 ```bash
-npm -i @bajpai244/calculator
+npm install @bajpai244/calculator
 ```
 
 **You should use @username/calculator** where @username is your username with @ as prefix.

@@ -1,6 +1,6 @@
 ---
 title: "Make a game in GameMaker"
-description: "Make a small platformer with sprites, objects and rooms in GameMaker."
+description: "Build a top-down game with sprites, objects and rooms in GameMaker."
 type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
@@ -9,6 +9,7 @@ topics: [Games]
 languages: [GameMaker]
 difficulty: beginner
 time: "2-3 hours"
+last_checked: "2026-12-19"
 license: "MIT"
 source: "https://github.com/purestellenium/phantom"
 ---

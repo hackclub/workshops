@@ -12,6 +12,7 @@ languages: ["Rust", "Bash"]
 difficulty: beginner
 time: "1-2 hours"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -73,13 +74,13 @@ The `cargo.toml` file is your project's manifest, which describes your project &
 name = "rust-text-app"
 version = "0.1.0"
 authors = ["John Doe <john.doe@example.com>"]
-edition = "2018"
+edition = "2024"
 ```
 
 - `name` defines how your program is called.
 - `version` defines the version of your program. It's particularly useful if you want to issue updates to the people who are using your program!
 - `authors` is where you put in the names of the people who wrote the program.
-- `edition` describes the version of Rust you want this project to use. You want to keep this as `2018` to make sure you use the latest features.
+- `edition` selects a set of language and compiler compatibility rules. For a new project, use the current edition (`2024`); older editions remain useful when maintaining existing projects.
 
 If you wish to add more than one author, you should separate each author with a comma and use quotation marks:
 
@@ -281,7 +282,7 @@ fn main() {
 
 You can read more about Rust modules here: https://doc.rust-lang.org/rust-by-example/mod.html
 
-Rust is instructed to execute the function named `intro`, which is exported from the `prompts` crate. This is an **associated** function. But, it currently doesn't exist. Let's implement it now, shall we?
+We'll call `prompts::intro()` from `main.rs`, but that public function does not exist yet. Let's implement it in the `prompts` module now.
 
 Open the `src/prompts.rs` file, and paste the following:
 
@@ -313,9 +314,9 @@ pub fn intro() {
 
 You'll notice that the code is similar, but it does have some minor changes:
 
-- First of all, we removed `mod prompts;`. We don't want to use the file we're working with.
+- The `mod prompts;` declaration belongs in `main.rs`; it does not go in `prompts.rs`.
 - We renamed the `main` function to `intro`. As `main` functions have a special naming for Rust, we had to change its name.
-- We also added the `pub` modifier to our function, which allows us to call that function from other files (that import `prompt.rs`)
+- We also added the `pub` modifier to `intro`, which allows `main.rs` to call it through `prompts::intro()`.
 
 Let's now use the function we wrote in `main.rs`. Replace all the code in `main.rs`'s `main` function with just a call to the intro function, like below:
 

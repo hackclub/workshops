@@ -1,426 +1,262 @@
 ---
-title: "Midi Keyboard"
-description: "Mini Midi Magic's Kickstart guide to designing your own Midi Keyboard!"
+title: "Design a MIDI controller: example hardware"
+description: "Trace one example design using a key matrix, rotary encoders, a display, an audio DAC, and USB MIDI."
 type: guide
 authors:
-  - { name: "nimit" }
+  - { name: "Nimit Vijayvargee", github: "nimitvijayvargee" }
   - { name: "Aarav J", github: "aaravjhamb" }
-source: "https://github.com/hackclub/forge/blob/main/guides/midi/guide.md"
-license: "none"
-ysws: forge
+source: "https://github.com/hackclub/mini-midi-magic/blob/main/GUIDE.md"
+license: "MIT"
+credits:
+  - { name: "Hack Club", for: "Original guide text and schematic illustrations", url: "https://github.com/hackclub/mini-midi-magic" }
+ysws: mini-midi-magic
 topics: [Hardware]
-languages: ["Python"]
+languages: [Python, KiCad]
 difficulty: intermediate
 time: "10-15 hours"
-imported: true
+finish: false
 ---
 
-Made by @nimit 
+:::caution[Example design]
+This is one example design from the Mini MIDI Magic guide, using a Raspberry Pi Pico-compatible board, a diode-isolated key matrix, EC11 encoders, an ST7735R display, and a PCM5100 I²S DAC. Use the diagrams as a starting point. Check the exact board and module pinouts, voltage and current limits, footprints, and datasheets for the parts you choose. Run KiCad's electrical and design-rule checks and test your interfaces before ordering or powering a board.
+:::
 
-![](https://blueprint.hackclub.com/old-cdn/710054274784eca36dca4ca7a384e5b2f1fd4c9c_image.webp)
-Welcome to mini midi magic! This is a kickstart guide to help you get started with designing and building your own midi device and point you towards practical resources to help you make something cool for the world to see (and hear)!
+A small MIDI instrument combines physical controls, a microcontroller, and firmware that turns each interaction into a MIDI message. This page walks through one concrete example so you can see how those parts fit together. The original Mini MIDI Magic guide and its schematic screenshots are credited below; the circuit is an example to learn from and adapt to the hardware you select.
 
-## Table of contents
+## The example at a glance
 
-- Basic rules
-- Getting started
-- Designing Schematic
-- Designing PCB
-- Making a case
-- Writing the firmware (Circuitpython)
-- Submitting!
+| Part | What it does in this design |
+| --- | --- |
+| Pico-compatible microcontroller | Reads controls and sends USB MIDI |
+| Key matrix with 1N4148 diodes | Scans a set of keys while using fewer GPIO pins |
+| EC11 rotary encoders | Adds two rotation signals and a push switch per encoder |
+| ST7735R TFT display | Shows a simple interface over SPI |
+| PCM5100 I²S DAC | Converts digital audio data to analog audio |
 
-There will be another guide for assembly later.
+The exact parts and pin assignments in the pictures come from the original guide. Similar modules can use different connectors, pin names, power requirements, and library support.
 
-## Basic Rules
+## Power and ground
 
-1. **You must be a high-schooler or younger.**
-2. Your project must be an original submission.
-3. You must create and submit a journal of all the steps that you took to design your project, with time spent on each section.
-4. Hackatime is not required to submit your project.
-5. You are only allowed to make one submission.
-6. You must include a readme, with images and renders of your project.
+Start the schematic with the microcontroller's power and ground symbols. The example ties its ground and analog ground to the ground net and labels its 3.3 V rail. Check the documentation for your board and any audio module before joining grounds or powering peripherals; modules differ.
 
+![Example schematic showing power, ground, analog ground, and 3.3 V connections for the Pico-compatible board](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/picognd.png)
 
-## Getting started
-This guide covers the essential steps needed to make a simple mini device, and teaches you to implement the folowing things in both circuit design and code.
-- Switches and keys (in matrix)
-- Rotary encoders
-- TFT LCD
-- PCM5100 IIS DAC
+## Scan keys with a matrix
 
-The schematic will teach you how to interface all of these features into your single microcontroller while being smart with your pin usage!
+A matrix arranges switches into rows and columns. The microcontroller activates one side and reads the other to find the pressed key. In the example, a 6 by 6 matrix can read up to 36 switches with 12 GPIO pins instead of one pin per switch.
 
-## Designing a schematic
+When several keys are pressed at once, current can take unintended paths through the matrix and make phantom presses appear. A diode in series with each switch helps prevent that ghosting. The example uses 1N4148 diodes and a row-to-column orientation. Pick one direction, keep it consistent, and make the matching firmware setting agree with the schematic.
 
-The schematic for this project must include the orpheus pico. Since the orpheus pico is pin compatible with the normal pico, we can just use the same symbol as the regular raspberry pi pico which comes preinstalled with modern kicad.
-Make sure to connect your GND and AGND to the ground symbol and connect your 3v3 to a +3v3 symbol. This will make it easier when you power certain devices later.
+![Example row-to-column switch matrix with a diode at each key](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/switchmatrix.png)
 
-![](https://blueprint.hackclub.com/old-cdn/f6f9fd975c12e38e5a10e7163318166331dd950c_image.webp)
+![Example matrix rows and columns connected to the microcontroller](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/switchmatrixmcu.png)
 
-### Switch matrix
-The switch matrix is used to reduce the number of GPIO pins necessary for each key. It is generally preferred over using each key individually, as you can use a larger number of keys in the same number of pins. A 6x6=36 matrix can be used instead of 36 individual keys to reduce the number of pins needed from 36 down to 6+6=12.
-In a matrix, the keys are arranged in rows and columns and each key press is detected by scanning the rows and columns to find the active key. However, this alone causes issues when multiple keys are pressed simultaneously. Thus, we use diodes between the keys to prevent ghosting and make sure that each key is detected properly. For this, we first lay out all our switch symbols in a table. Each key should be positioned in a single row and column.
+## Connect rotary encoders
 
-**No two keys should share the same row and column**
+The example uses EC11 encoders. Their A and B pins go to two GPIO inputs; the microcontroller uses the changing signal order to determine direction. The center pin and mounting pins are connected as shown in the example schematic. Each encoder's push switch can be treated like another key in the switch matrix, with a diode oriented the same way as the other keys.
 
-. The diode we use is the 1N4148, which is a cheap and convenient diode and popular for this application.
-When connecting, make sure all the diode directions are the same. Either use column -> row (COL2ROW) or use row -> column (ROW2COL) throughout all the switches.
+Check the encoder's datasheet and the exact symbol pin names before wiring a different model. Mechanical mounting pins may be separate from electrical pins.
 
-![](https://blueprint.hackclub.com/old-cdn/5b10701c337263e14721e054dae53020c52492f0_image.webp)
+![EC11 rotary encoder symbol used in the example](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/encodersymbol.png)
 
-![](https://blueprint.hackclub.com/old-cdn/6f83985c2575f4a577500ff0f32e0aa73a4041cd_image.webp)
+![Example A and B encoder signals connected to GPIO pins](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/encoderpins.png)
 
-### Rotary Encoders
-We will be using EC11 rotary encoders. Add the symbol `RotaryEncoder_Switch_MP`. The switch means that it is clickable, and the MP stands for mounting points, which are the pads connected to the base of the mounting pins of the encoder. These pins are used to physically hold the encoder in place. Connect the central C pin and the MP to your ground. SW1 and SW2 connect to your regular switch matrix, following the same COL2ROW or ROW2COL convention as the other switches, with the same diode. The A and B pins connect to your microcontroller’s GPIO pins, and are used to measure the signals. We will not go too deep into this because most firmware tools have libraries ready for encoders.
+![Example encoder push switches added to the key matrix](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/encoderbuttons.png)
 
-![](https://blueprint.hackclub.com/old-cdn/e1f5f1cdbce5eb4c6842fa99ac3228a79bde4cbd_image.webp)
+## Add an SPI display
 
-![](https://blueprint.hackclub.com/old-cdn/263fabdb59cfd66bf10bf5a26d03feff6ebd8c08_image.webp)
+The example display is an ST7735R TFT module. The connector in the source design labels the backlight, serial clock, serial data, data/command, reset, chip select, ground, and supply pins. On a common SPI module, SCK is the clock and SDA is the data sent from the microcontroller; names and pin order vary, so use the documentation for your specific screen.
 
-![](https://blueprint.hackclub.com/old-cdn/e0f1cca93e7e7400723f331a64f8a5288d51f200_image.webp)
+Give the display its own GPIO for data/command, reset, and chip select. If another device such as an SD card shares the SPI bus, clock and data lines can be shared while each device gets a separate chip-select line.
 
-### TFT LCD
-For this project, we will be using the ST7735R LCD, which is a great LCD with a nice resolution, and it’s broken out via SPI. The SPI interface makes it really easy for us to add this display while keeping complexity low. The one we will be using has the following pinout (from top to bottom) -
+![ST7735R display connector in the example schematic](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/st7735rheader.png)
 
-```
-LCD
-```
+![Example SPI clock and data connections for the display](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/spimcu1.png)
 
-,
+![Example display control and chip-select connections to the microcontroller](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/spimcu2.png)
 
-```
-SCK
-```
+## Add an I²S audio DAC
 
-,
+The example uses a PCM5100 DAC. Its I²S signals are bit clock (BCK), word select (LRCK or WS), and serial data (DATA). These connect to the microcontroller's supported I²S pins. Follow the datasheet or breakout-board documentation for supply, ground, analog output, and any configuration pins; the diagram shows one wiring example.
 
-```
-SDA
-```
+![Example PCM5100 I²S signals connected to the microcontroller](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/dacmcu.png)
 
-,
+## Make the schematic readable
 
-```
-A0
-```
+A schematic is a communication tool as well as a wiring plan. Group related parts in boxes, use net labels instead of long crossing wires, and add notes where a connection or jumper needs explanation. Add unconnected mounting-hole symbols if the board will be screwed into an enclosure.
 
-,
+![Example schematic areas grouped with bounding boxes](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/boundingboxes.png)
 
-```
-RESET
-```
+![Net labels used instead of long wires](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/labels.png)
 
-,
+![Explanatory text added to a schematic](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/helpfultext.png)
 
-```
-CS
-```
+![Example connector labels changed to describe the attached modules](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/renamedjumpers.png)
 
-,
+![Mounting-hole symbols placed in the example schematic](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/mountingholes.png)
 
-```
-GND
-```
+## Assign footprints
 
-and
+A schematic symbol describes an electrical part; a footprint describes the pads that will be manufactured on the PCB. Assign a footprint to every component before layout. Search the KiCad libraries, inspect the 3D preview, and compare the dimensions and pin spacing with the manufacturer's datasheet. The names below are search examples from the original guide, not universal part numbers:
 
-```
-VCC
-```
+- 2.54 mm pin headers for module connectors
+- A Pico-compatible through-hole footprint for the microcontroller
+- MX switch footprints for keyboard switches
+- An EC11 encoder footprint that matches the exact shaft and mounting style
+- Mounting holes sized for the screws used in the enclosure
 
-. For this, we will simply add a 1x8 connector to the schematic, and label it with the text tool.
-- The LCD pin provides the LCD Backlight power, we can use this to control brightness and the backlight itself. If you are not changing the backlight, connect this to 3v3 or use an unused GPIO (you can use PWM later to control the brightness).
-- The SCK (Serial Clock) pin provides a SPI Clock signal to the LCD. Just connect this to an SPI Clock pin on the microcontroller.
-- The SDA (Serial Data) pin provides the data signal to the LCD. Connect this to an SPI MOSI (TX) pin on the microcontroller.
-- The A0 (Data/Command) pin is used to switch between data and command modes. Your display library usually handles this field, so just tie it to any open GPIO.
-- The RESET pin is used to soft reset the LCD, simply connect this to any GPIO.
-- The CS (Chip Select) pin is used to select the LCD for communication on an SPI bus with multiple devices. While you can directly connect this to 3v3/GND (depending on active low or active high modes), it’s generally better to connect it to a GPIO pin and control it in software.
-- The GND pin and the VCC pin connect to your board’s ground and +3v3 power symbols respectively.
-In the given example, the SPI bus is also shared with the SD Card on the LCD, so the CS pins must be different so that the bus can be the same.
+Footprint names and availability vary between KiCad library versions. Confirm pad numbering, pitch, and mechanical clearances before assigning one.
 
-![](https://blueprint.hackclub.com/old-cdn/a58dbf6bbd19bbffb5baf606b6f1f699671f7158_image.webp)
+![KiCad footprint assignment tool](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/assignfootprints.png)
 
-![](https://blueprint.hackclub.com/old-cdn/9e450af84222f3b8b125997dd038bd170c54df00_image.webp)
+![Example Pico-compatible board footprint](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/orphpicofootprint.png)
 
-![](https://blueprint.hackclub.com/old-cdn/5bd24aea8c477850972c23b0b4636d8f035a37a1_image.webp)
+![Example encoder footprint](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/encoderfootprint.png)
 
-### PCM5100 IIS DAC
-For audio output, we will be using the PCM5100 IIS DAC. This DAC provides high-quality audio output and is controlled via I2S (Inter-integrated Circuit Sound), an easy digital protocol to control audio devices via microcontrollers. In this example, I’ll be using the raw pins rather than a breakout board, as this varies between applications. The 3 main pins we need to deal with are
+![Example connector footprint](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/jumperfootprint.png)
 
-```
-BCK
-```
+![Example keyboard switch footprint](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/keyswitchfootprint.png)
 
-,
+![Example mounting-hole footprints](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/mountingholefootprints.png)
 
-```
-LRCK
-```
+## Lay out the PCB
 
-, and
+Once the schematic and footprints are ready, update the PCB from the schematic and arrange the components. Put connectors where they can be reached and switches where they are comfortable to use. For MX keyboard switches, the example uses the common 19.05 mm spacing; confirm the spacing against the switches and layout you choose.
 
-```
-DATA
-```
+Draw the board outline on the Edge.Cuts layer. Route the signals, using vias where needed, and keep the layout readable enough to inspect. Set trace widths and clearances for the board house and the current each trace must carry. Run the electrical-rule and design-rule checks, inspect the 3D view, and compare the final footprints and board edge against the case before ordering.
 
-.
-- The
+![KiCad command to update the PCB from its schematic](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/updatepcbfromsch.png)
 
-```
-BCK
-```
+![Component placement from the example MIDI controller board](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/componentplacement.png)
 
-pin is the Bit Clock pin, which provides a clock for the DAC to use (Similar to SCK).
-- The
+![Example PCB traces routed between components](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/routing.png)
 
-```
-LRCK
-```
+The silkscreen is useful for pin labels, connector names, and orientation marks. It can also carry decoration, as long as that does not make important labels hard to read.
 
-pin is the Word Select pin, which indicates the start of a new word (instruction).
-- The
+![KiCad image conversion tool used to add artwork to a silkscreen](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/imageconverter.png)
 
-```
-DATA
-```
+## Try the controls in CircuitPython
 
-pin is the Serial Data pin, which handles the main sound data between the microcontroller and the DAC.
-- The
+The firmware examples below use CircuitPython. Install a release supported by your board and the libraries for your display and MIDI devices. Pin names below are examples; use pins supported by your exact board and verify the current library documentation.
 
-```
-GND
-```
+### Read a switch matrix
 
-pin and
+Set the row and column arrays to match your schematic. The diode direction must agree with the columns-to-anodes setting.
 
-```
-VCC
-```
-
-pin can be connected as in the LCD example, just connect the
-
-```
-GND
-```
-
-to your schematic’s ground symbol and the
-
-```
-VCC
-```
-
-to +3v3.
-
-![](https://blueprint.hackclub.com/old-cdn/70a275b14cb0e7ad59cbc73339949f00fa2801a0_image.webp)
-
-### A little bit more on the schematic
-
-Your schematic is mostly ready to go around this point, but you should take a few steps to make it look cleaner and easier to read!
-1. Use bounding boxes around certain sections of the schematic to group certain areas. Visually seperate if a set of buttons is used differently from another in the schematic too!
-
-![](https://blueprint.hackclub.com/old-cdn/445922a3881f428687ce54be215270e3356eb6cd_image.webp)
-
-2. Use labels instead of connecting far components! Sometimes, labels might become easier to read when your schematic has a lot of components, and they are all placed distant from the main microcontroller.
-
-![](https://blueprint.hackclub.com/old-cdn/b93debd16850b21121e7fbf5cd32742584e24c3a_image.webp)
-
-3. Add text to explain certain confusing sections. Maybe you have a few different matrixes with different purposes? Label them with the text tool to let people know what those sections mean.
-
-![](https://blueprint.hackclub.com/old-cdn/8430ff6c382e64128957dfdd551dc9c9c77290de_image.webp)
-
-4. Make sure to label your jumpers. The LCD and the DAC breakout jumpers might still have the `CONN` label on them, double click it to rewrite it as your screen or breakout. You can also leave it as it is and add some text to clarify headers next to it.
-
-![](https://blueprint.hackclub.com/old-cdn/17e9a5b758801845f702d6615ea9bb02fb7cce96_image.webp)
-
-5. Also add some unconnected mounting hole footprints! These will be used later to make holes in your PCB that will screw into the case!
-
-### Footprint Assignment
-The next step is to assign footprints. With the footprint assignment tool open, you need to click on each unassigned component and select a footprint from the panel on the right. You need to use the searchbar to get meaningful results. If you are confused, you can right click the footprint after selecting it to view the footprint in the footprint in the editor. Use the measure tool to compare the dimensions with the standards mentioned in the datasheet. Some of the footprints you may need for this project include:
-
-- `PinHeader 2.54mm` for the jumpers (select the correct size).
-- `Raspberry Pi Pico THT` for the main microcontroller.
-- `MX_PCB_1.00u` for any MX (keyboard) switches.
-- `RotaryEncoder_EC11-Switch_Vertical_H20mm-MountingHoles` for the rotary encoders.
-- `MountingHole_x.xmm_Mx` for mounting holes. Since I am using M3 screws, this will be `MountingHole_3.2mm_M3`.
-Some of these names might be different based on your kicad installation and the libraries you have installed with it. Don’t be afraid to ask if you can’t find your desired footprints!
-
-![](https://blueprint.hackclub.com/old-cdn/ab17d6bf63ef7c4466424420b53ea8ce87e26302_image.webp)
-
-![](https://blueprint.hackclub.com/old-cdn/0d45fac851fc33acdaea7e2a54b555fd4c1a4e7b_image.webp)
-
-![](https://blueprint.hackclub.com/old-cdn/c1bb42cc9828adca5b1c49029974a651d1303e24_image.webp)
-
-![](https://blueprint.hackclub.com/old-cdn/3be00747c94290948af49543ac51561ce967c3d2_image.webp)
-
-![](https://blueprint.hackclub.com/old-cdn/0698d3567d1c6ac12a755a3e524f036b40fcd361_image.webp)
-
-## Designing a PCB
-Now that we are done with the schematic, we can apply all changes to the footprint assignment and move on with the PCB. Start by pressing the Convert schematic to PCB button (shown below). This should take your footprints and add them to your PCB. If there are any errors, cross check the footprints associated with them and make sure they even exist!
-
-![](https://blueprint.hackclub.com/old-cdn/1f649f40b41f888c38933dcbd3c67f9067d99a56_image.webp)
-
-### Component Placement
-To get started, place your components around the PCB layout as your need. You might want to use the grid tool to change the grid sizes to make it easier to place certain footprints. Eg. You should change the grid size to a submultiple of `19.05mm x 19.05mm` when placing MX switches, because that is their clearance in an actual keyboard/keypad! You can also use the Grid origin tool to set a different origin than your actual board. Once all your components are placed, you should create an edge cut. Select the `Edge.Cuts` layer and using the rectangle/polygon tool, sketch out the PCB cutout. If you want curves, you can use the arc or the curve tool.
-Here is my design! 
-
-![](https://blueprint.hackclub.com/old-cdn/d5a7a0ae5775bcc57891d1ec3bccbebfc998dde0_image.webp)
-
-### Routing your traces
-While a lot of people might start with an autorouter, it isn’t always perfect. Instead, it is best to manually check every trace and every route. Keep traces as short as possible and straight to the point. Don’t be afraid to use vias to switch your trace between layers, because you won’t be paying extra for them! If your traces are too jumbled, you might want to consider erasing that certain area to reroute them better. A personal tip is to have long horizontal traces be on the opposite layer as long vertical traces, as you will not need to use vias as often and your board will be overall cleaner and easier to debug.  
-
-![](https://blueprint.hackclub.com/old-cdn/718f1f7de9a7e00ed6bbcace511dbf162466dec8_image.webp)
-
-### Silkscreen
-The silkscreen layer is used to add cosmetic effects to your PCB’s top layers. You can use the text tool while either F.Silkscreen or B.Silkscreen are selected to write text. The polygon tool is also adapted to create filled shapes, and you can even insert logos using kicad’s built-in image conversion tool! This includes anything from decals to cool graphics. Logos, labels and text is very common, so make sure to use the silkscreen to it’s fullest potential and create something cool!
-
-![](https://blueprint.hackclub.com/old-cdn/44b5a8b30c0c374226ac47b0ce073aac380b6c02_image.webp)
-
-## Making a case
-`[gonna let someone else take this one]`
-
-Writing the firmware
-
-The firmware for the board is the code that dictates the microcontroller into handling all the inputs and outputs. For this guide, we will be using circuitpython, due to it’s dedicated support with so many of the parts we will be using! To get started with circuitpython, head to their downloads to get the `.uf2` file for the pico! If you will be prototyping at home, use whichever pico you have right now. Once you receive your kit, you can use the Orpheus Pico download. Here is a list of things we will be designing in this example!
-- Switch/key matrix
-- Rotary Encoders
-- TFT LCD (ST7735R)
-- I2S DAC (PCM5100)
-- MIDI over USB
-
-### Switch/key matrix
-
-For the matrix we will be using circuitpython’s built-in `keypad` library! This library provides direct support for handling key matrices and makes it easy to read the state of each key as an event, which you can iterate to fetch data.
-Start by creating a KeyMatrix object using the library
-
-```python
+~~~python
 import board
 import keypad
-import digitalio
-rows = [board.GP0, board.GP1, .....]
-cols = [board.GP0, board.GP1, .....] # Make sure to use your actual GPIO pin numbers!matrix = keypad.KeyMatrix(rows, cols, columns_to_anodes=True/False) # True in the case of COL2ROW, else use False if using ROW2COL
-```
 
-This creates a matrix object for our key matrix. Now we need to setup the method to read the events of the matrix.
+rows = [board.GP0, board.GP1]
+columns = [board.GP2, board.GP3]
 
-```python
+# This example uses rows as the diode anodes. Change the flag if your matrix differs.
+matrix = keypad.KeyMatrix(
+    row_pins=rows,
+    column_pins=columns,
+    columns_to_anodes=False,
+)
+
 while True:
     event = matrix.events.get()
     if event:
         print(event.key_number, event.pressed)
-```
+~~~
 
-This code will print the key number and its pressed state when a key is pressed/released. You can use the `event.pressed` boolean to identify if it was pressed (True) or released (False). The `key_number` corresponds to your matrix position. You can combine this with any functions to modify the LCD, send midi inputs, change settings and really anything at all!
+The event gives the key's index and whether it was pressed. Map each index to a note, a menu action, or another behavior in your instrument.
 
-### Rotary Encoders
+### Read an encoder
 
-For rotary encoders, we will be using the `rotaryio` library, which provides a simple interface to read rotary encoders. The library handles the A and B pins of the encoder and provides a value that can be used to determine the rotation direction and amount.
-First, we must configure the encoders using the library.
+Connect A and B to two supported digital pins. The encoder library reports a changing position:
 
-```python
+~~~python
+import board
 import rotaryio
-encoder = rotaryio.IncrementalEncoder(board.GP0, board.GP1) # Your actual A and B encoder pinsenc_pos = None # Set position variable outside loopwhile True:
-    pos = encoder.position
-    if pos != enc_pos:
-        print("Encoder position:", pos)
-        enc_pos = pos
-```
 
-This code will update and print the changing encoder positions. You can also define any `divisor` if you wish, to change the increments needed to modify position. 4 by default works great!
+encoder = rotaryio.IncrementalEncoder(board.GP6, board.GP7)
+previous = encoder.position
 
-### TFT LCD (ST7735R)
+while True:
+    position = encoder.position
+    if position != previous:
+        print("Encoder position:", position)
+        previous = position
+~~~
 
-For the TFT LCD, we will be using the `displayio` library, which provides a simple interface to work with displays. The library supports various display drivers, including the ST7735R.
-First, we must configure the display using the library.
+You can use the position to change an instrument setting, such as volume or octave. The encoder's push switch still needs to be read as a separate matrix key or digital input.
 
-```python
-from adafruit_st7735r import ST7735R
-import displayio
+### Draw on the TFT
+
+Install the display driver that matches your module. The example uses the ST7735R driver and a four-wire SPI connection:
+
+~~~python
+import board
 import busio
+import displayio
 from fourwire import FourWire
-displayio.release_displays()  # clear any display from previous runsdisplay_bus = FourWire(
-    bus=busio.SPI(clock=board.GPxx, MOSI=board.GPxx),
-    command=board.GPxx,
-    chip_select=board.GPxx,
-    reset=board.GPxx
+from adafruit_st7735r import ST7735R
+
+displayio.release_displays()
+spi = busio.SPI(clock=board.GP10, MOSI=board.GP11)
+display_bus = FourWire(
+    spi,
+    command=board.GP8,
+    chip_select=board.GP9,
+    reset=board.GP12,
 )
-display = ST7735R(display_bus, width=128, height=160, rotation=xx)
-```
+display = ST7735R(display_bus, width=128, height=160, rotation=90)
 
-The rotation depends on your orientation and must be 0, 90, 180 or 270.
-Let us try setting the entire display to a solid colour.
+root = displayio.Group()
+display.root_group = root
+bitmap = displayio.Bitmap(display.width, display.height, 1)
+palette = displayio.Palette(1)
+palette[0] = 0x00FF00
+root.append(displayio.TileGrid(bitmap, pixel_shader=palette))
+~~~
 
-```python
-splash = displayio.Group()
-display.root_group = splash
-color_bitmap = displayio.Bitmap(160, 128, 1)
-color_palette = displayio.Palette(1)
-color_palette[0] = 0x00FF00
-```
+This draws a green background. A label can be added with the CircuitPython display-text library. The screen's orientation, dimensions, and pin mapping depend on the exact module.
 
-This creates a bitmap the size of the screen, creates a pallete with one colour and tehn adds the colour to the palette. In this case, `0x00FF00` is the colour for green. If you have some basic knowledge of hex codes, you can change this to any colour you want.
+### Play audio through I²S
 
-```python
-bg_sprite = displayio.TileGrid(color_bitmap, pixel_shader=color_palette, x=0, y=0)
-splash.append(bg_sprite)
-```
+The CircuitPython board port must support audiobusio.I2SOut; check its documentation before choosing a board. This short example plays a WAV file through the DAC:
 
-You can also add text to the display!
-
-```python
-import terminalio
-from adafruit_display_text import label
-```
-
-To add a label, we create a text group for the label and then append our text, font and colour to it. Lastly, we append the label to our original splash group to update the display.
-
-```python
-text_group = displayio.Group()
-text = "wsg hackclub"text_area = label.Label(font=terminalio.FONT, text=text, color=0xFFFFFF) # White texttext_group.append(text_area)
-splash.append(text_group)
-```
-
-This now appends our text to the screen! You can change the size and position by modifying the `x` and `y` parameters of the `text_group`. You can change the colour by changing the `color` parameter of the label.
-
-You can use the various features provided in `displayio`, `vectorio`, and the various other libraries to create custom UIs, animations, stats, starting screens, and so much more! This is just scratching the surface on how to get your LCD started and some of the cool stuff you can do on it!
-
-### I2S DAC (PCM5100)
-
-The I2S DAC is connected to our microcontroller by 3 main wires we need to worry about (BCK, LRCK, DATA). We will be using the `audiobusio` library to implement this feature. First, we must initialize the DAC on the I2S bus.
-
-```python
+~~~python
 import audiobusio
-dac = audiobusio.I2SOut(bit_clock=board.GP0, word_select=board.GP1, data=board.GP2)
-```
-
-You can generate some sounds on the go like sine waves, but anything more advanced should ideally be a .wav on your filesystem (good thing the orpheus pico has 8 whole megabytes!), and you can play it easily by loading it onto the device.
-
-```python
 import audiocore
-wavf = open("soundthing.wav", "rb")
-wav = audiocore.WaveFile(wavf)
+import board
+
+dac = audiobusio.I2SOut(
+    bit_clock=board.GP0,
+    word_select=board.GP1,
+    data=board.GP2,
+)
+
+wav_file = open("sound.wav", "rb")
+wav = audiocore.WaveFile(wav_file)
 dac.play(wav)
 while dac.playing:
-    pass #because if the code ends then the sound ends
-```
+    pass
+wav_file.close()
+~~~
 
-You can use this to hold many different noises and generate sound effects on the go! Just note that there may be some latency so good luck using this for actuial covers or performances.
+### Send MIDI over USB
 
-### MIDI over USB
+CircuitPython exposes USB MIDI ports on supported boards. Install the Adafruit MIDI library, then send note messages to a connected computer or synth:
 
-So now that your inputs are working, it’s time we start getting your device to send MIDI outputs!
-We will be using the `usb_midi` library to send MIDI messages to a host computer, and the `adafruit_midi` library to encode our messages. Do note, the `adafruit_midi` library is not included by default, so you will need to install it using the CircuitPython bundle.
-
-To get started, import both the libraries and start a midi connection.
-
-```python
+~~~python
+import time
 import usb_midi
 import adafruit_midi
-from adafruit_midi.note_off import NoteOff
 from adafruit_midi.note_on import NoteOn
-from adafruit_midi.pitch_bend import PitchBend
+from adafruit_midi.note_off import NoteOff
+
 midi = adafruit_midi.MIDI(
-    midi_in=usb_midi.ports[0], in_channel=0, midi_out=usb_midi.ports[1], out_channel=0)
+    midi_in=usb_midi.ports[0],
+    in_channel=0,
+    midi_out=usb_midi.ports[1],
+    out_channel=0,
+)
+
 midi.send(NoteOn(60, 127))
 midi.send(NoteOn(64, 127))
 midi.send(NoteOn(67, 127))
@@ -428,26 +264,44 @@ time.sleep(1)
 midi.send(NoteOff(67, 0))
 midi.send(NoteOff(64, 0))
 midi.send(NoteOff(60, 0))
-# C major chordmidi.send(NoteOn(60,127))
-midi.send(PitchBend(0, 16383)) #woo pitch bend
-```
+~~~
 
-The `adafruit_midi` library has a lot more information you can use to implement features like MIDI CC messages and more advanced features. Check out their docs here:
-- [USB MIDI](https://docs.circuitpython.org/en/latest/shared-bindings/usb_midi/index.html)
-- [Adafruit MIDI](https://docs.circuitpython.org/projects/midi/en/latest/)
+The note numbers above make a C-major chord. The Adafruit MIDI library also supports control-change and pitch-bend messages. Consult the current [CircuitPython USB MIDI](https://docs.circuitpython.org/en/latest/shared-bindings/usb_midi/index.html), [keypad](https://docs.circuitpython.org/en/latest/shared-bindings/keypad/index.html), [rotaryio](https://docs.circuitpython.org/en/latest/shared-bindings/rotaryio/index.html), [displayio](https://docs.circuitpython.org/en/latest/shared-bindings/displayio/index.html), and [Adafruit MIDI](https://docs.circuitpython.org/projects/midi/en/latest/) documentation.
 
-You can also find additional information on the other docs in the firmware guide here:
-- [Keypad](https://docs.circuitpython.org/en/latest/shared-bindings/keypad/index.html)
-- [Rotary IO](https://docs.circuitpython.org/en/latest/shared-bindings/rotaryio/index.html)
-- [Display IO](https://docs.circuitpython.org/en/latest/shared-bindings/displayio/index.html)
-- [Audio Bus IO](https://docs.circuitpython.org/en/latest/shared-bindings/audiobusio/index.html)
+## Before you build
 
-## Submitting
+- Match every signal name and connector pin to the datasheet for the exact module.
+- Check voltage levels and available current on the microcontroller board.
+- Inspect footprint dimensions, connector orientation, board clearances, and the enclosure model.
+- Run KiCad's electrical and design-rule checks, then test the firmware with the hardware on a bench.
+- Keep a bill of materials and the schematic with the project so another person can understand and reproduce it.
 
-Before submitting, make sure you have completed the following steps:
-1. Have a complete schematic, PCB design and a production folder with the gerber files.
-2. A code folder with any firmware files copied from/to your circuitpython device.
-3. A case design, with a step model including the PCB and any other components.
-4. A bill of materials (BOM) listing all components used in the project.
-5. A complete journal describing your process that includes the hour count of each session on each section of the project.
-6. A readme file with images and renders of your project, including a description of the project and its features.
+The original guide did not include a finished enclosure or an assembly walkthrough, so those parts are left for you to design and document.
+
+---
+
+Adapted from [Mini MIDI Magic's hardware guide](https://github.com/hackclub/mini-midi-magic/blob/main/GUIDE.md), by Nimit Vijayvargee and Aarav J. The source screenshots and schematic illustrations remain linked from the original [guide assets](https://github.com/hackclub/mini-midi-magic/tree/main/assets/guide). Copyright (c) 2025 Hack Club. Used under the MIT License.
+
+~~~text
+MIT License
+
+Copyright (c) 2025 Hack Club
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+~~~

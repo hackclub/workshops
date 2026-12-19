@@ -10,6 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "CSS", "HTML"]
 difficulty: beginner
 time: "45 minutes"
+last_checked: 2026-12-19
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-rlw420xr2-hack-club-bot.vercel.app/1demo.png"
 imported: true
 ---
@@ -118,7 +119,7 @@ Moving on, we come to the weather function. Let's start by creating a function a
 ```js
 function loadWeather() {
   var weather = $('#weather')
-  var url = 'api.openweathermap.org/data/2.5/weather' // OpenWeather API url
+  var url = 'https://api.openweathermap.org/data/2.5/weather' // OpenWeather API URL
   var apiKey = 'YOUR API KEY' // API key from OpenWeather
 }
 ```
@@ -141,7 +142,7 @@ function success(position) {
       apiKey,
     function (data) {
       weather.text(
-        'Based on your current location, it is ' + main.temp + '°F right now'
+        'Based on your current location, it is ' + data.main.temp + '°F right now'
       )
     }
   )
@@ -166,7 +167,7 @@ Here's what the `loadWeather()` function should look like:
 ```js
 function loadWeather() {
   var weather = $('#weather')
-  var url = 'api.openweathermap.org/data/2.5/weather' // OpenWeather API url
+  var url = 'https://api.openweathermap.org/data/2.5/weather' // OpenWeather API URL
   var apiKey = 'YOUR API KEY' // API key from OpenWeather
 
   function success(position) {
@@ -184,7 +185,7 @@ function loadWeather() {
         apiKey,
       function (data) {
         weather.text(
-          'Based on your current location, it is ' + main.temp + '° F right now'
+          'Based on your current location, it is ' + data.main.temp + '° F right now'
         )
       }
     )

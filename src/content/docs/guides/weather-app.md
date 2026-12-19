@@ -12,6 +12,7 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-w7f0jvahc.vercel.app/0weather-app.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -390,6 +391,10 @@ const api = {
 
 Replace the `key` with your API key present in the profile section.
 
+:::caution[Keep your API key private]
+Any API key placed in browser JavaScript is visible to people who load the page. Do not publish or commit a real key. For a public app, send requests through a server-side proxy or use provider settings that restrict the key.
+:::
+
 Now we will add a function to take the input city when the user presses enter. Also in the same loop, we will add the function to display the date and time of
 the user at that particular time using `moment.js`.
 
@@ -454,7 +459,7 @@ The input value of the user which is passed through the above function is stored
 Previously, callback functions were used instead of this function which made the code difficult to maintain.
 More information about promises are mentioned in [Developer Mozilla Docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises).
 
-We will also add `units=metric` in the end, since the API returns in Fahrenheit and we want the temperature to be in Celsius.
+We will also add `units=metric` at the end to request temperatures in Celsius. OpenWeather returns Kelvin when the `units` parameter is omitted; use `units=imperial` to request Fahrenheit. See the [API documentation](https://openweathermap.org/current#data).
 
 As we fetch the weather details, the parameters are stored in the `JSON` format of `details`. These details are then passed to function `showWeather` so
 that we can display it to the user.
@@ -570,8 +575,7 @@ Input.addEventListener('keypress', (event) => {
 /*-------------------------------FUNCTION TO GET WEATHER--------------------------------*/
 
 function getWeather(city) {
-  fetch(`${api.base}q=${city}&appid=${api.key}&units=metric`) // format for calling api is given on the web docs
-    // units=metric used for Celsius, if you remove it the temperature would be in Fahrenheit
+  fetch(`${api.base}q=${city}&appid=${api.key}&units=metric`) // request Celsius; the default without units is Kelvin
     .then((details) => {
       return details.json(); // Sending all details to showWeather function in form of json
     })

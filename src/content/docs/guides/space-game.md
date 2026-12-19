@@ -12,6 +12,7 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-ny55iopyv.vercel.app/0screenshot__1446_.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -75,6 +76,8 @@ game1end = False
 game2Playing = False
 game2end = False
 timerActive = False
+timeVal = 0
+timerGeneration = 0
 ```
 These booleans are initialized. They will be used later on when the user starts playing a game.
 
@@ -86,8 +89,16 @@ Game 1 is the game where we will be pressing the space bar as fast as possible f
 ```python
 def left():
   global game1Playing
+  global game2Playing
+  global timerActive
+  global timerGeneration
   global start
+  global spacePress
+  timerGeneration += 1
   game1Playing = True
+  game2Playing = False
+  timerActive = False
+  spacePress = 0
   start = time.time()
 ```
 - This code will occur when the user presses the left arrow key to start Game 1, which we will handle later on. 
@@ -111,8 +122,18 @@ To the right now.
 Game 2 is the game where we will be pressing the space bar as much as possible in 5 seconds. This function goes right under the `left` function.
 ```python
 def right():
+  global game1Playing
   global game2Playing
+  global game2end
+  global timerActive
+  global timerGeneration
+  global spacePress
+  timerGeneration += 1
+  game1Playing = False
   game2Playing = True
+  game2end = False
+  timerActive = False
+  spacePress = 0
 ```
 - This code will occur when the user presses the right arrow key to start Game 2, which we will handle later on. 
 - Make the `game2Playing` boolean global so we can access and modify it. In fact, set it to true after we make it global. Without it being global, we would not be able to do this.
@@ -128,30 +149,44 @@ def right():
 The turtle clears the screen, goes to the specified location, and tells the user the directions for Game 2.
 
 ## Activate Timer
-This code will be used for Game 2, and the function will be called later in the program. It will make more sense then so don't worry!  This function does right below our `right` function.
+The timer needs to leave Turtle's event loop free so it can keep responding to space-bar presses. `turtle.ontimer()` schedules the next update without pausing the program. Add these functions below `right()`:
+
 ```python
 def TimerActivate():
   global game2end
+  global timeVal
+  global timerGeneration
+  timerGeneration += 1
   timeVal = 5
-```
-- This function will tell the user how much time they have left to press the space bar before the game ends. 
-- Make the `game2end` boolean global so we can access it.
-- Create the `timeVal` integer and set it equal to 5. This represents the amount of the time the user has to press the space bar as fast as possible in Game 2.
+  game2end = False
+  updateTimer(timerGeneration)
 
-This code goes within the `TimerActive` function and right below what we just wrote.
-```python
-def TimerActivate():
-  #What we just wrote would be here.
-  for i in range(timeVal):
+def updateTimer(generation):
+  global game2end
+  global game2Playing
+  global timerActive
+  global timeVal
+
+  if generation != timerGeneration:
+    return
+
+  if timeVal <= 0:
+    game2end = True
+    game2Playing = False
+    timerActive = False
     turtle.clear()
-    turtle.goto(-100,0)
-    turtle.write("Seconds Remaining: " + str(timeVal - i), font=("Arial", 10, "normal"))
-    time.sleep(1)
-  game2end = True
+    turtle.goto(-15, 0)
+    turtle.write(str(spacePress) + " Presses!", font=("Arial", 10, "normal"))
+    return
+
+  turtle.clear()
+  turtle.goto(-100, 0)
+  turtle.write("Seconds Remaining: " + str(timeVal), font=("Arial", 10, "normal"))
+  timeVal -= 1
+  turtle.ontimer(lambda: updateTimer(generation), 1000)
 ```
-- This for loop will run `timeVal` times. But how will it be `timeVal` seconds long? That's where the `time.sleep(1)` line comes in, which will wait one second before running the loop again. This creates our five second timer.
-- Within the loop, clear then screen, go to the specified coordinate, and led the user know how much time they have remaining.
-- After the loop, set the game2end boolean to true to represent the game's end.
+
+The first update displays 5, then schedules the next one a second later. When the countdown reaches zero, the callback displays the score and stops Game 2. Because it never calls `time.sleep()`, space-bar events continue to be handled during the countdown. The generation number makes callbacks from a previous game stop when the player switches modes or starts a new round.
 
 ## Space Bar
 <img src="https://media0.giphy.com/media/3o6nV0O3Df8yh9oGpq/giphy.gif" width="380" alt="Space Bar Gif">
@@ -230,19 +265,7 @@ def space():
 
 #### Ending the Game
 
-This code goes without of elif statement we just created, and it goes below what we just wrote.
-```python
-def space():
-  #What we already wrote would be here.
-  elif (game2Playing):
-    #What we just wrote would be here.
-    if (game2end):
-      turtle.clear()
-      turtle.goto(-15,0)
-      turtle.write(str(spacePress) + " Presses!", font=("Arial", 10, "normal"))
-      game2Playing = False
-```
-If `game2end` is true, clear the screen, go to a specified coordinate, let the user know how many presses they got, and set `game2playing` to false. 
+The `updateTimer()` callback displays the final score and sets `game2Playing` to `False` when the countdown ends. The result appears even if the player does not press space again.
 
 ## Ending Statements
 You are so close to finishing. Like really close.
@@ -287,19 +310,39 @@ game1end = False
 game2Playing = False
 game2end = False
 timerActive = False
+timeVal = 0
+timerGeneration = 0
 
 def left():
   global game1Playing
+  global game2Playing
+  global timerActive
+  global timerGeneration
   global start
+  global spacePress
+  timerGeneration += 1
   game1Playing = True
+  game2Playing = False
+  timerActive = False
+  spacePress = 0
   start = time.time()
   turtle.clear()
   turtle.goto(-100,0)
   turtle.write("Click Space as Much as Possible", font=("Arial", 10, "normal"))
 
 def right():
+  global game1Playing
   global game2Playing
+  global game2end
+  global timerActive
+  global timerGeneration
+  global spacePress
+  timerGeneration += 1
+  game1Playing = False
   game2Playing = True
+  game2end = False
+  timerActive = False
+  spacePress = 0
   turtle.clear()
   turtle.goto(-100,0)
   turtle.write("Click Space as Much as Possible", font=("Arial", 10, "normal"))
@@ -307,13 +350,37 @@ def right():
 
 def TimerActivate():
   global game2end
+  global timeVal
+  global timerGeneration
+  timerGeneration += 1
   timeVal = 5
-  for i in range(timeVal):
+  game2end = False
+  updateTimer(timerGeneration)
+
+
+def updateTimer(generation):
+  global game2end
+  global game2Playing
+  global timerActive
+  global timeVal
+
+  if generation != timerGeneration:
+    return
+
+  if timeVal <= 0:
+    game2end = True
+    game2Playing = False
+    timerActive = False
     turtle.clear()
-    turtle.goto(-100,0)
-    turtle.write("Seconds Remaining: " + str(timeVal - i), font=("Arial", 10, "normal"))
-    time.sleep(1)
-  game2end = True
+    turtle.goto(-15, 0)
+    turtle.write(str(spacePress) + " Presses!", font=("Arial", 10, "normal"))
+    return
+
+  turtle.clear()
+  turtle.goto(-100, 0)
+  turtle.write("Seconds Remaining: " + str(timeVal), font=("Arial", 10, "normal"))
+  timeVal -= 1
+  turtle.ontimer(lambda: updateTimer(generation), 1000)
 
 
 
@@ -341,11 +408,6 @@ def space():
     if (timerActive == False):
       timerActive = True
       TimerActivate()
-    if (game2end):
-      turtle.clear()
-      turtle.goto(-15,0)
-      turtle.write(str(spacePress) + " Presses!", font=("Arial", 10, "normal"))
-      game2Playing = False
 
 
 turtle.onkey(space, "space")

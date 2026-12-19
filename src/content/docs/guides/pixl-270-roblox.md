@@ -5,7 +5,10 @@ topics: [Games]
 difficulty: beginner
 time: "2 hours"
 source: https://github.com/hackclub/pixl/blob/main/docs/270-roblox.md
-license: "No license in the source repo"
+license: MIT
+ysws: pixl
+credits:
+  - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
 ---
 
 # Roblox guide
@@ -66,3 +69,5 @@ end)
 2. Set a title, description, and thumbnail.
 3. In Game Settings, set the **Age Recommendation to 16+** (publishing games under 16+ may incur Roblox platform review fees, while 16+ is free).
 4. Put the playable Roblox link in your Pixl submission.
+
+Adapted from the original guide by Pixl ([source](https://github.com/hackclub/pixl/blob/main/docs/270-roblox.md)), copyright (c) 2026 Pixl. The source [MIT License](/licenses/pixl-MIT.txt) is included here.

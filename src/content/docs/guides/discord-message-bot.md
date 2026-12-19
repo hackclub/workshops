@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-bj4vorj8t.vercel.app/examplebot.png"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 :::caution[Some tools have changed]
@@ -40,9 +41,11 @@ Click "Add Bot" to generate a bot token. This identifies the bot. Give it to nob
 
 <img src="https://media4.giphy.com/media/pvl3qUsgblNOo/200.gif" width="380" alt="Zelda Gif">
 
+This guide uses discord.js 14. In your project terminal, install it with `npm install discord.js@14`. In the Discord Developer Portal, open **Bot → Privileged Gateway Intents** and enable **Message Content Intent** so the bot can read command text. Add your bot token to your host's secret environment variables as `DISCORD_TOKEN`; do not commit it to your project.
+
 ## Repl.it Setup
 
-We're going to use [Repl.it](https://repl.it/~) to host the bot. It is an online IDE that makes it easy to setup and run the bot!
+We're going to use [Replit](https://replit.com/) to host the bot. It is an online IDE that makes it easy to set up and run the bot. Add `DISCORD_TOKEN` under the project secrets/environment variables.
 
 Create a new repl and use Node.js as the language.
 
@@ -74,24 +77,30 @@ In your `index.js` file, start off by adding the following code. It will be expl
 
 ```js
 const Discord = require('discord.js')
-const client = new Discord.Client()
+const client = new Discord.Client({
+  intents: [
+    Discord.GatewayIntentBits.Guilds,
+    Discord.GatewayIntentBits.GuildMessages,
+    Discord.GatewayIntentBits.MessageContent,
+  ],
+})
 const fs = require('fs')
 client.msgs = require('./msgs.json')
-prefix = '!'
+const prefix = '!'
 
 client.once('ready', () => {
   console.log('Ready!')
 })
 
-client.on('message', (message) => {})
+client.on('messageCreate', (message) => {})
 
-client.login('token') // make sure you replace token with your bot token
+client.login(process.env.DISCORD_TOKEN)
 ```
 
 Let's start by explaining what the prefix is. It allows you to use an exclamation mark to call the bot! Some people have other prefixes such as a dash or pound symbol. It is up to you!
 
 ```js
-prefix = '!'
+const prefix = '!'
 ```
 
 Now let's explain these lines.
@@ -130,7 +139,7 @@ We'll want the bot to respond to `!write {messageKey} {message}`.
 Within your `client.on` brackets add this if statement:
 
 ```js
-client.on('message', (message) => {
+client.on('messageCreate', (message) => {
   if (message.content.startsWith(`${prefix}write `)) {
   
   }
@@ -142,7 +151,7 @@ This makes sure your bot command starts with `!write`. The `message.content` par
 Within the if statement, add:
 
 ```js
-client.on('message', (message) => {
+client.on('messageCreate', (message) => {
   if (message.content.startsWith(`${prefix}write `)) {
     var tempSplits = message.content.split(' ', 2)
     var keyVal = tempSplits[1]
@@ -160,7 +169,7 @@ These three lines of code seperate the key value and the message into two separa
 Now, let's add the user to the json file.
 
 ```js
-client.on('message', (message) => {
+client.on('messageCreate', (message) => {
   if (message.content.startsWith(`${prefix}write `)) {
   // Code we already wrote previously would be here
     if (client.msgs[message.author.id] == undefined) {
@@ -176,7 +185,7 @@ If the user does not exist in the json, we are adding them. We are doing this ba
 Then, we are adding the message under the user ID in the json.
 
 ```js
-client.on('message', (message) => {
+client.on('messageCreate', (message) => {
   if (message.content.startsWith(`${prefix}write `)) {
   //Code we already wrote previously would be here
     if (client.msgs[message.author.id] == undefined) {
@@ -195,7 +204,7 @@ This writes the message to a JSON and sends a message to the Discord channel to 
 Your entire command should look like this!
 
 ```js
-client.on('message', (message) => {
+client.on('messageCreate', (message) => {
   if (message.content.startsWith(`${prefix}write `)) {
     var tempSplits = message.content.split(' ', 2)
     var keyVal = tempSplits[1]
@@ -225,7 +234,7 @@ Now let's do the `!get` command. This allows you to get the message you saved!
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-eing65rqs.vercel.app/get_message.png" width="380" alt="Get Command Example">
 
 ```js
-client.on('message', (message) => {
+client.on('messageCreate', (message) => {
   // The !write command we previously wrote would be here
   if (message.content.startsWith(`${prefix}get `)) {
     let getMessage = message.content.slice(5)
@@ -249,7 +258,7 @@ Now, let's write a command to delete a message.
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-uvlarb2g1.vercel.app/delete_message.png" width="380" alt="Delete Command Example">
 
 ```js
-client.on('message', (message) => {
+client.on('messageCreate', (message) => {
   // The Write & Get Commands we wrote would be here
   if (message.content.startsWith(`${prefix}delete `)) {
     let getMessage = message.content.slice(8)
@@ -275,7 +284,7 @@ Now let's allow the user to get the list of all their saved messages.
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-2ghj25por.vercel.app/list_message.png" width="380" alt="List Command Example">
 
 ```js
-client.on('message', (message) => {
+client.on('messageCreate', (message) => {
   // The other commands we wrote would be here!
   if (message.content == `${prefix}list`) {
     var messageList = ''
@@ -304,7 +313,7 @@ Finally, let's create a help command that allows the user to see all the availab
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-8qig9t4bs.vercel.app/help_message.png" width="380" alt="Help Command Example">
 
 ```js
-client.on('message', (message) => {
+client.on('messageCreate', (message) => {
   // The other commands we wrote would be here
   if (message.content == `${prefix}help`) {
     message.channel.send("To send a message do: !write {messageKey} {message}\nTo get a message do: !get {messageKey}\nTo delete a message !delete {messageKey}\nTo view your messages !list");
@@ -318,23 +327,33 @@ This message just sends a message to Discord with all the available commands. Yo
 
 ```js
 const Discord = require('discord.js')
-const client = new Discord.Client()
+const client = new Discord.Client({
+  intents: [
+    Discord.GatewayIntentBits.Guilds,
+    Discord.GatewayIntentBits.GuildMessages,
+    Discord.GatewayIntentBits.MessageContent,
+  ],
+})
 const fs = require('fs')
 client.msgs = require('./msgs.json')
-prefix = '!'
+const prefix = '!'
 
 client.once('ready', () => {
   console.log('Ready!')
 })
 
-client.on('message', (message) => {
+client.on('messageCreate', (message) => {
+  if (message.author.bot) return
+
   if (message.content.startsWith(`${prefix}write `)) {
-    var tempSplits = message.content.split(' ', 2)
-    var keyVal = tempSplits[1]
-    var messageVal = message.content.slice(tempSplits[0].length + tempSplits[1].length + 2)
+    const [, keyVal, ...messageParts] = message.content.trim().split(/\s+/)
+    const messageVal = messageParts.join(' ').trim()
+    if (!keyVal || !messageVal) {
+      message.channel.send(`Usage: ${prefix}write {messageKey} {message}`)
+      return
+    }
 
-
-    if (client.msgs[message.author.id] == undefined) {
+    if (client.msgs[message.author.id] === undefined) {
       client.msgs[message.author.id] = {}
     }
     client.msgs[message.author.id][keyVal] = messageVal
@@ -346,26 +365,30 @@ client.on('message', (message) => {
   }
 
   if (message.content.startsWith(`${prefix}get `)) {
-    let getMessage = message.content.slice(5)
-    let _msg = client.msgs[message.author.id][getMessage]
-    message.channel.send(_msg)
+    const key = message.content.slice(`${prefix}get `.length).trim()
+    const userMessages = client.msgs[message.author.id] || {}
+    if (!Object.prototype.hasOwnProperty.call(userMessages, key)) {
+      message.channel.send('No saved message with that key.')
+      return
+    }
+    message.channel.send(userMessages[key])
   }
 
   if (message.content.startsWith(`${prefix}delete `)) {
-    let getMessage = message.content.slice(8)
-    delete client.msgs[message.author.id][getMessage]
+    const key = message.content.slice(`${prefix}delete `.length).trim()
+    const userMessages = client.msgs[message.author.id] || {}
+    if (!Object.prototype.hasOwnProperty.call(userMessages, key)) {
+      message.channel.send('No saved message with that key.')
+      return
+    }
+    delete userMessages[key]
     fs.writeFileSync('./msgs.json', JSON.stringify(client.msgs))
-    message.channel.send(getMessage + ' has been deleted.')
+    message.channel.send(key + ' has been deleted.')
   }
 
   if (message.content == `${prefix}list`) {
-    var messageList = ''
-
-    for (var key in client.msgs[message.author.id]) {
-      messageList += key + ', '
-    }
-
-    message.channel.send(messageList)
+    const keys = Object.keys(client.msgs[message.author.id] || {})
+    message.channel.send(keys.length ? keys.join(', ') : 'You have no saved messages yet.')
   }
 
   if (message.content == `${prefix}help`) {
@@ -373,14 +396,14 @@ client.on('message', (message) => {
   }
 })
 
-client.login('token')
+client.login(process.env.DISCORD_TOKEN)
 ```
 
 ## Add the bot to your server
 
 Now that we've written all of the code, it's time to add this bot to your Discord server!
 
-Go [here](https://discordapi.com/permissions.html#).
+In the [Discord Developer Portal](https://discord.com/developers/applications), open your application, go to **OAuth2 → URL Generator**, select the `bot` scope and the permissions your bot needs, then use the generated invite URL.
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-1ca9lqh0p.vercel.app/0screenshot__1384_.png" width="450" alt="Adding Bot to Your Server">
 

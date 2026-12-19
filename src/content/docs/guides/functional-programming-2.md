@@ -11,6 +11,7 @@ languages: ["JavaScript"]
 difficulty: beginner
 time: "25 minutes"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -96,7 +97,7 @@ function sum(a,b){
   return a+b;
 }
 
-console.log(“The sum of 5 and 2 is”, sum(5, 2))
+console.log('The sum of 5 and 2 is', sum(5, 2))
 
 //  Output:- The sum of 5 and 2 is 7
 
@@ -119,9 +120,9 @@ function inc_3(a){
   return a+3;
 }
 
-console.log(‘1 increased 1 times is’,inc_1(1)) // Output: 1 increased 1 times is 2
-console.log(‘1 increased 2 times is’,inc_2(1)) // Output: 1 increased 1 times is 3
-console.log(‘1 increased 3 times is’,inc_3(1)) // Output: 1 increased 1 times is 4
+console.log('1 increased 1 times is',inc_1(1)) // Output: 1 increased 1 times is 2
+console.log('1 increased 2 times is',inc_2(1)) // Output: 1 increased 2 times is 3
+console.log('1 increased 3 times is',inc_3(1)) // Output: 1 increased 3 times is 4
 
 ```
 
@@ -217,16 +218,16 @@ Currying transforms a function to accept one argument at a time, It doesn’t me
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-pf5att3lh.vercel.app/0image.png" alt="spidey image" width="400px" />
 
-Therefore, when we call curried_sum(5,5) then we get the result 10, because when all the arguments are provided to a curried function at once then it evaluates the function in the same way as if it never was curried, this is why it yeilds a result equal to inc\_(5).
+Therefore, when we call `curried_sum(5, 5)`, we get the result 10. A curried function can still receive all its arguments at once, as well as one at a time; this gives the same result as `inc_5(5)`.
 
 
 ### How, is curried_sum(5)(5) even working?
 
-This is because the curried_sum(5) returns a function and by doing curried_sum(5)(5) we are immediately invoking it. Hence it becomes similar to calling inc_5(5) but in this case, we are immediately invoking the function, therefore we don’t need a variable to store it!
+`curried_sum(5)` returns a function. Calling `curried_sum(5)(5)` immediately calls that returned function, giving the same result as `inc_5(5)` without storing it in a variable.
 
 <img src="https://media.giphy.com/media/26BRBKqUiq586bRVm/giphy.gif" alt="brilliant GIF" width="" />
 
-These types of functions are pretty common and are known as [Immediately Invoked Function Expression (IIFE)!](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)
+This is a direct call of a function returned by another function. It is not an immediately invoked function expression (IIFE), which calls a function expression as soon as it is defined.
 
 ## f(a,b,c) -> f(a)(b)(c)
 
@@ -240,7 +241,7 @@ Here are some other patterns for you to play with!
 
 ```js
 
-const _  = require (‘ramda’)
+const _  = require('ramda')
 
 function sum(a,b,c,d){
  return (a+b+c+d)

@@ -1,6 +1,6 @@
 ---
 title: "Notes from Kovid Goyal"
-description: "Advice and project ideas for tty makers from the author of kitty"
+description: "Reference notes on terminal design, with advice and project ideas from the author of kitty."
 type: guide
 authors:
   - { name: "Kovid Goyal" }
@@ -9,10 +9,12 @@ source: "https://github.com/hackclub/tty/blob/main/guides/kovid.mdx"
 license: "MIT"
 ysws: tty
 topics: [Terminal]
+tags: ["Advice", "Project ideas", "Reference"]
 difficulty: beginner
 time: "30 minutes"
 imported: true
 finish: false
+last_checked: 2026-12-19
 ---
 
 These notes were written for tty participants by [Kovid Goyal](https://www.kovidgoyal.net), the author of the [kitty](https://sw.kovidgoyal.net/kitty/) terminal and [calibre](https://calibre-ebook.com). They are shared here with his permission and credited to him.

@@ -12,10 +12,11 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-i254770eq.vercel.app/0snake.png"
 imported: true
+last_checked: "2026-12-19"
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::caution[Terminal requirements]
+This game uses `curses` to draw in a terminal, so it cannot run in a browser-only editor. `curses` is included with Python on macOS and most Linux systems. On Windows, install its compatibility package with `python -m pip install windows-curses`.
 :::
 
 Snake is a game that most of us have played on those old Nokia phones. It's also a classic coding challenge for learning a new programming language. As complicated as it may seem at first, it's rather easy to code and takes less than 50 lines. Let's try to recreate this game in the terminal.
@@ -26,7 +27,7 @@ You can check out the source code and preview [here](https://repl.it/@kyryloorlo
 
 # Getting started
 
-We're going to use [repl.it](https://repl.it), a free, online code editor, for this project. Spin up a new Python project by going to https://repl.it/languages/python3.
+Create a Python file named `main.py` in your editor. Run it from a terminal with `python main.py` (or `python3 main.py` on systems where that is the Python 3 command).
 
 ## Declare dependencies
 
@@ -209,11 +210,12 @@ try:
     w.addch(int(snake[0][0]), int(snake[0][1]), curses.ACS_CKBOARD)
 except:
     print("Oops, you lost!")
+w.refresh()
 ```
 
 In the above code, we check if the snake has ran into the food. If it has, we need to set a new food position and make the snake longer. We use the screen width and height dimensions to randomize coordinates for the new food position. These random coordinates have a chance of landing right where the snake is. So to avoid that confusion we only set the new food if it's not on the snake. Otherwise, we just repeat the loop.
 
-Notice at the bottom we wrap the logic for adding a body part in a try-except block. This is a hacky way of making sure that when we lose the game, the program says something and doesn't just crash.
+Notice at the bottom we wrap the logic for adding a body part in a try-except block. This is a hacky way of making sure that when we lose the game, the program says something and doesn't just crash. `curses` writes to a window buffer, so call `w.refresh()` after drawing each frame to display the updates.
 
 Finally, in any case, we're adding the head of the snake to the screen.
 
@@ -228,6 +230,8 @@ import random
 import curses
 
 s = curses.initscr()
+curses.noecho()
+curses.cbreak()
 curses.curs_set(0)
 sh, sw = s.getmaxyx()
 w = curses.newwin(sh, sw, 0, 0)
@@ -285,9 +289,10 @@ while True:
     w.addch(int(snake[0][0]), int(snake[0][1]), curses.ACS_CKBOARD)
   except:
     print("Oops, you lost!")
+  w.refresh()
 ```
 
-You should now be able to play Snake in the terminal! You can run the code at https://repl.it/@kyryloorlov/Snake-Game.
+You should now be able to play Snake in the terminal. Run `python main.py` (or `python3 main.py`) from the project folder.
 
 ![Hacking](https://cdn.hackclub.com/rescue?url=https://cloud-adi3v03or.vercel.app/0hacking.gif)
 

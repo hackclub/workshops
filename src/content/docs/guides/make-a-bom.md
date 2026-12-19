@@ -10,9 +10,10 @@ credits:
 source: "https://github.com/hackclub/blueprint/blob/main/docs/resources/bom.md"
 license: "none"
 ysws: blueprint
-topics: [Web]
+topics: [Hardware]
 difficulty: beginner
 time: "30 minutes"
+last_checked: "2026-12-19"
 imported: true
 ---
 
@@ -96,10 +97,10 @@ This calculation represents the cumulative total of purchases including sales ta
 - **Tax Multiplier:** `1.06625 (1 + 0.06625)`
 - **Rounding:** Applied to nearest cent using `ROUND` function
 - **First Item:** `=ROUND(Total Price × 1.06625, 2)`
-  - **Example:** `=ROUND(D2*1.06625,2)`
+  - **Example:** `=ROUND(E2*1.06625,2)`
   - ![roundingexample.0](https://blueprint.hackclub.com/old-cdn/85f4db06f3ed14e960764b7143931e6875eed6f3_pasted_image_20251018003730.webp)
 - **Subsequent Items:** `=ROUND(Total Price × 1.06625, 2) + Previous Running Total`
-  - **Example:** `=ROUND(D3*1.06625,2)+G2`
+  - **Example:** `=ROUND(E3*1.06625,2)+G2`
   - ![roundingexample.1](https://blueprint.hackclub.com/old-cdn/2905b4cb99a86be967c7144cf6372dd936f00b04_pasted_image_20251018003712.webp)
 
 --- 

@@ -12,7 +12,7 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-cf7gkmekh.vercel.app/0image.png"
 imported: true
-last_checked: "2026-12-18"
+last_checked: "2026-12-19"
 ---
 
 :::note
@@ -72,7 +72,7 @@ Let's now start writing the json. First, we need to create an empty object (`{}`
     "default_icon": "icon.png",
     "default_popup": "index.html"
   },
-  "permissions": []
+  "host_permissions": ["https://api.coingecko.com/*"]
 }
 ```
 
@@ -86,7 +86,7 @@ Next, the `action` will need the `default_title`, `default_icon` and the `defaul
 
 **NOTE:** You can download the icon which I used [here](https://cdn.hackclub.com/rescue?url=https://cloud-ixdoyae2t.vercel.app/0image.png).
 
-We don't need any permissions for our extension so we'll keep it as empty.
+The popup fetches prices from CoinGecko, so declare that API host in `host_permissions`. Chrome asks users to grant access to this host when they install the extension.
 
 And with this, we finish building our manifest!
 

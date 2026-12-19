@@ -5,7 +5,11 @@ topics: [Bots]
 difficulty: intermediate
 time: "3 hours"
 source: https://github.com/hackclub/pixl/blob/main/docs/260-slack.md
-license: "No license in the source repo"
+license: MIT
+ysws: pixl
+credits:
+  - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
+last_checked: "2026-12-19"
 ---
 
 # Slack app guide
@@ -18,31 +22,51 @@ license: "No license in the source repo"
 2. Select **From scratch**.
 3. Pick a workspace to develop against. Use a private test one, not the main Hack Club workspace.
 
-## 2. Configure OAuth scopes
+## 2. Configure the app
 
-Under **OAuth & Permissions**, add the scopes your bot needs:
+Under **OAuth & Permissions**, add these bot token scopes:
 
 - `chat:write`: post messages.
-- `channels:history`: read messages in public channels.
-- `commands`: add slash commands like `/pixl-stats`.
-- `app_mentions:read`: get an event when someone @mentions the bot.
+- `channels:history`: receive messages from public channels.
 
-Click **Install to Workspace** and copy your **Bot User OAuth Token** (`xoxb-...`).
+Under **Event Subscriptions**, enable events and subscribe to the bot event `message.channels`. Under **Basic Information**, enable **Socket Mode** and generate an app-level token with the `connections:write` scope.
 
-::: warn Keep tokens private
-Never commit your Slack API keys or tokens to GitHub. Store them in a `.env` file and add `.env` to your `.gitignore`.
-:::
+Click **Install to Workspace** and copy the **Bot User OAuth Token** (`xoxb-...`). Keep the app-level token (`xapp-...`) too. If you change scopes or event subscriptions later, reinstall the app to the workspace.
 
-## 3. Starter code with `@slack/bolt`
+Never commit Slack tokens to GitHub. Store them in a `.env` file and add `.env` to your `.gitignore`.
+
+## 3. Set up the project
+
+Install Node.js, then create a project and add Bolt and dotenv:
+
+```bash
+mkdir pixl-slack-bot
+cd pixl-slack-bot
+npm init -y
+npm install @slack/bolt dotenv
+```
+
+Create `.env` in this folder:
+
+```dotenv
+SLACK_BOT_TOKEN=xoxb-your-bot-token
+SLACK_APP_TOKEN=xapp-your-app-token
+```
+
+Add `.env` to `.gitignore` before committing your project.
+
+## 4. Start the bot with `@slack/bolt`
 
 Bolt in Socket Mode means you can develop locally without exposing a public port:
 
+Save this code in `index.js`:
+
 ```javascript
+require('dotenv').config();
 const { App } = require('@slack/bolt');
 
 const app = new App({
   token: process.env.SLACK_BOT_TOKEN,
-  signingSecret: process.env.SLACK_SIGNING_SECRET,
   socketMode: true,
   appToken: process.env.SLACK_APP_TOKEN
 });
@@ -58,6 +82,10 @@ app.message('ping', async ({ message, say }) => {
 })();
 ```
 
-## 4. Deploying 24/7
+Run it from the project folder with `node index.js`. Invite the bot to a public test channel, then send `ping` and check for `pong!`.
 
-Once it works locally, put it on **Nest**, Hack Club's free Linux hosting, so it keeps running when your laptop is shut.
+## 5. Deploying 24/7
+
+This example runs locally. To keep it online, deploy the Node.js app to a host that supports persistent processes and set both token values as environment variables in that host's settings. Follow the host's deployment instructions and keep the tokens out of your source code.
+
+Adapted from the original guide by Pixl ([source](https://github.com/hackclub/pixl/blob/main/docs/260-slack.md)), copyright (c) 2026 Pixl. The source [MIT License](/licenses/pixl-MIT.txt) is included here.

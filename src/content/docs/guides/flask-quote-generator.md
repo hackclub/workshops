@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-57v29xozt.vercel.app/0screen_shot_2020-12-07_at_5.26.13_pm.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -199,7 +200,7 @@ if __name__ == "__main__":
   app.run(host="0.0.0.0")
 ```
 
-This will make sure our app continuously runs once we run it. The `host="0.0.0.0"` parameter makes it accessible to everyone on the web.
+This starts Flask's development server and binds it to all network interfaces on the machine. Binding to `0.0.0.0` does not by itself publish the app on the public internet: the network, firewall, or hosting platform must also expose and route traffic to the port. Use the hosting platform's deployment instructions for a public site; Flask's development server is for local development.
 
 <details>
    

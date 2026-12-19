@@ -12,6 +12,7 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-3nwmqnf9y.vercel.app/0image.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -78,6 +79,7 @@ Create a function called `Snowman` that takes in x and y coordinates, and the th
 
 ```py
 def Snowman(x, y, radius1, radius2, radius3):
+  turtle.up()
   turtle.goto(x, y)
   turtle.color("lightblue")
 ```
@@ -95,6 +97,7 @@ def Snowman(x, y, radius1, radius2, radius3):
   #Under the previous code we wrote.
   
   #head
+  turtle.down()
   turtle.begin_fill() 
   turtle.circle(radius1) 
   turtle.end_fill() 
@@ -122,6 +125,7 @@ def Snowman(x, y, radius1, radius2, radius3):
   turtle.right(90)
   turtle.forward(radius2*2)
   turtle.left(90)
+  turtle.down()
   turtle.begin_fill() 
   turtle.circle(radius2) 
   turtle.end_fill() 
@@ -148,6 +152,7 @@ def Snowman(x, y, radius1, radius2, radius3):
   turtle.right(90)
   turtle.forward(radius3*2)
   turtle.left(90)
+  turtle.down()
   turtle.begin_fill() 
   turtle.circle(radius3) 
   turtle.end_fill() 
@@ -473,10 +478,12 @@ turtle.hideturtle()
 turtle.bgcolor("black")
 
 def Snowman(x, y, radius1, radius2, radius3):
+  turtle.up()
   turtle.goto(x, y)
   turtle.color("lightblue")
 
   #head
+  turtle.down()
   turtle.begin_fill() 
   turtle.circle(radius1) 
   turtle.end_fill() 
@@ -486,6 +493,7 @@ def Snowman(x, y, radius1, radius2, radius3):
   turtle.right(90)
   turtle.forward(radius2*2)
   turtle.left(90)
+  turtle.down()
   turtle.begin_fill() 
   turtle.circle(radius2) 
   turtle.end_fill() 
@@ -495,6 +503,7 @@ def Snowman(x, y, radius1, radius2, radius3):
   turtle.right(90)
   turtle.forward(radius3*2)
   turtle.left(90)
+  turtle.down()
   turtle.begin_fill() 
   turtle.circle(radius3) 
   turtle.end_fill() 

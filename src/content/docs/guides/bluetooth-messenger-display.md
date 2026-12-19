@@ -13,7 +13,7 @@ topics: [Hardware, CAD]
 difficulty: beginner
 time: "1 hour"
 imported: true
-last_checked: 2026-12-18
+last_checked: "2026-12-19"
 ---
 
 
@@ -85,8 +85,8 @@ SCL and SDA are I²C pins that must connect to specific pins on the board. Based
 | OLED    | WeMos |
 |---------|-------|
 | VCC_IN  | 5V    |
-| SCL     | D2    |
-| SDA     | D1    |
+| SCL     | D1    |
+| SDA     | D2    |
 | GND     | GND   |
 
 You can wire these by pressing **W** and dragging lines between pins:
@@ -153,13 +153,57 @@ This is perfectly functional, but you can go further! Add your name, graphics, o
 
 ## Step 3: Firmware
 
-At this stage you have creative freedom — make cool shapes appear, tell a short story, or communicate over Wi-Fi or Bluetooth (which is what this tutorial does).
+This walkthrough requires an ESP32-based D1 Mini variant. The original WeMos D1 Mini uses an ESP8266 and does not support `BluetoothSerial`; check the board markings before buying parts. This example uses the **WEMOS D1 MINI ESP32** board and its D1/D2 pin labels.
 
-Install Arduino IDE, then go to **Tools → Board → Boards Manager** and search for `esp32`. The WeMos D1 Mini uses an ESP32 chip. Once installed, navigate to **Board → esp32 → WEMOS D1 MINI ESP32**.
+Install Arduino IDE, then go to **Tools → Board → Boards Manager** and install the `esp32` platform from Espressif. In **Tools → Board**, select **WEMOS D1 MINI ESP32**. In **Tools → Manage Libraries**, install **Adafruit SSD1306** and **Adafruit GFX Library**. The ESP32 platform includes `BluetoothSerial`.
 
-From here, write your firmware! You can use the `BluetoothSerial` library to receive messages over Bluetooth and the `Adafruit_SSD1306` library to display them on the OLED.
+The OLED wiring above uses SDA on D2 and SCL on D1. In `Wire.begin`, the arguments are in SDA, SCL order. If your display uses a different I²C address, check its documentation and replace `0x3C` below.
 
-Note: the firmware for this step is not written yet.
+Upload this firmware:
+
+```cpp
+#include <Wire.h>
+#include <BluetoothSerial.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+
+BluetoothSerial SerialBT;
+Adafruit_SSD1306 display(128, 64, &Wire, -1);
+
+void setup() {
+  Serial.begin(115200);
+  Wire.begin(D2, D1); // SDA, SCL
+
+  if (!display.begin(SSD1306_SWITCHCAPVCC, 0x3C)) {
+    Serial.println("OLED not found; check wiring and I2C address.");
+    while (true) delay(100);
+  }
+
+  display.clearDisplay();
+  display.setTextSize(1);
+  display.setTextColor(SSD1306_WHITE);
+  display.setCursor(0, 0);
+  display.println("Bluetooth ready");
+  display.display();
+
+  if (!SerialBT.begin("BlueText")) {
+    Serial.println("Could not start Bluetooth.");
+    while (true) delay(100);
+  }
+}
+
+void loop() {
+  if (SerialBT.available()) {
+    String message = SerialBT.readStringUntil('\n');
+    display.clearDisplay();
+    display.setCursor(0, 0);
+    display.println(message);
+    display.display();
+  }
+}
+```
+
+Pair your phone with the device named `BlueText` and send a message ending with a newline using a Bluetooth Classic serial terminal app. The OLED displays the received text.
 
 ---
 

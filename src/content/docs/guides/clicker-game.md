@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-a2dkhe77f.vercel.app/0screen_shot_2020-12-26_at_12.20.26_am.png"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 :::caution[Some tools have changed]
@@ -164,13 +165,17 @@ Now let's see if everything works!
 
 ![A screen recording showing a large number on a page being incremented on click](https://cdn.hackclub.com/rescue?url=https://cloud-4q8ijirlb.vercel.app/0screen_recording_2020-11-24_at_5.40.24_pm.gif)
 
-That's cool, but what about when we want to reset? Sure, we could just refresh the page, but that's not very elegant. Let's use the keyboard to reset `count` to 0, by adding this line of code before our `return` statement.
+That's cool, but what about when we want to reset? Sure, we could just refresh the page, but that's not very elegant. Let's use the keyboard to reset `count` to 0. React components can render many times, so register this listener once with `useEffect` and remove it when the component unmounts. Make sure `useEffect` is included in the React import at the top of `App.js` (for example, `import React, { useEffect, useState } from 'react';`). Add this before the `return` statement.
 
 ```jsx
-document.addEventListener("keydown", () => {setCount(0)}, false);
+useEffect(() => {
+    const resetCount = () => setCount(0);
+    window.addEventListener("keydown", resetCount);
+    return () => window.removeEventListener("keydown", resetCount);
+}, []);
 ```
 
-Basically, this will use our `setCount` function to set `count` to 0 every time the browser detects that a key has been pressed. Let's be sure everything works! 
+This registers one keyboard listener when the component mounts and removes it when the component unmounts. The listener resets `count` to 0 whenever a key is pressed. Let's be sure everything works!
 
 If you run your repl now, you should see it working as intended!
 

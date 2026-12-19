@@ -11,10 +11,15 @@ languages: ["Python"]
 difficulty: beginner
 time: "2 hours"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::
+
+:::caution[For learning only]
+The Vigenere cipher is a historical cipher, not modern encryption. It can be broken and should not be used to protect passwords, private messages, or other real secrets.
 :::
 
 **ENCRYPTION**. That's a hot topic, right? Let's write a workshop about it.
@@ -39,7 +44,7 @@ Click here to get started.
 
 ## The Rotation Cipher
 
-The Vigenere Cipher is an advanced version of the very simple **Rotation Cipher**. It was created in 1508 by Johannes Trithemius, who also created a tabula recta to help decode and encode the cipher.
+The Vigenere cipher is a more advanced version of the **Rotation Cipher**. Giovan Battista Bellaso described it in 1553; it was later misattributed to Blaise de Vigenere. Johannes Trithemius's earlier tabula recta is often used to explain how its shifting alphabets work.
 
 A Rotation Cipher _rotates_ each character by _adding_ it to another character.
 
