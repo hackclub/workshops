@@ -341,7 +341,7 @@ Double-click the shape and set it up like the image above.
 
 #### Components
 
-> Note: Many of the choices in this section will depend upon your outline. Feel free to ask for help in [#onboard-help](https://hackclub.slack.com/archives/C0593MG26TT) on Slack.
+> Note: Many of the choices in this section will depend upon your outline. Feel free to ask for help on the Hack Club Slack.
 
 
 After you position the Board Edge and Arduino Template, lock them in place (Select Both > Right Click > Locking > Lock) to avoid accidentally moving them.
@@ -689,7 +689,7 @@ This is a chain of NeoPixels:
 
 The WS2812B symbol works for any WS2812 or SK6812 LED that has 4 pins (+, -, DIN, DOUT). Since they are all logically the same, different NeoPixel form factors use the same symbol with different PCB footprints. Although they are not required, we have a capacitor to aid with sudden bursts of energy and a resistor to stop too much current from going to the LED's data pin in case of a short[^11]. There's also a debug connector to test the LEDs from an external microcontroller, again, not required, just helpful in development.
 
-As I said in Part Selection, your NeoPixel choice will vary hugely based on your physical design and assembly technique. Feel free to ask for help in [#onboard-help](https://hackclub.slack.com/archives/C0593MG26TT) on Slack.
+As I said in Part Selection, your NeoPixel choice will vary hugely based on your physical design and assembly technique. Feel free to ask for help on the Hack Club Slack.
 
 > Note: Each Neopixel uses up to 60mA at max brightness. While this circuit is prepared to deal with 3A, make sure your power supply and battery are too. Even though you may not be planning to set them to full birghtness (because they are insanely bright), don't go way over the limit (50 LEDs) so software bugs or electrical glitches don't burn your house down.
 > Your battery MUST be at least 1000mAh (ideally more) if you have 50 LEDs = 3A. This will prevent it from triggering its overcurrent protection in case of accidental max brightness. If you're *planning* to run 50 LEDs at max brightness, I'd recommend going with at least 3000mAh battery to discharge at 1C[^12].
@@ -771,7 +771,7 @@ This is the full schematic:
 This is what my board looks like (the CH340N is missing because I messed up the traces in v1):
 ![](https://cdn.hackclub.com/rescue?url=https://cloud-izep2lpej-hack-club-bot.vercel.app/031picture.jpg)
 
-I can't wait to see how you remix this. You can share your designs and get feedback in [#onboard on Slack](https://hackclub.slack.com/archives/C056AMWSFKJ). We'll discuss programming this board in Part 5 of this jam! (Coming Soon)
+I can't wait to see how you remix this. You can share your designs and get feedback on the Hack Club Slack. We'll discuss programming this board in Part 5 of this jam! (Coming Soon)
 
 {/* the markdown renderer for GFM ought to automatically add a "Footnotes" header right around here */}
 [^1]: https://learn.adafruit.com/li-ion-and-lipoly-batteries/voltages
