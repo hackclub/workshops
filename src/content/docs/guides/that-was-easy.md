@@ -43,7 +43,7 @@ If this feels like an exorbitant amount of new tools -- you're absolutely right.
 
 First let's open an online code editor, such as [vscode.dev](https://vscode.dev), and start a new HTML project
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-1gaxog6n9-hack-club-bot.vercel.app/3html_repl.png)
+![](https://cdn.hackclub.com/01a29051-13f4-764a-aeef-6a4881bb5b13/3html_repl.png)
 
 From there, clear the contents of `index.html` and paste in the following
 
@@ -223,7 +223,7 @@ The original download link is no longer available, so ask a mentor for a copy of
 
 Once you've downloaded the audio file, click on the three dots above the file tree and select the "Upload file" option
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-1gaxog6n9-hack-club-bot.vercel.app/4upload.png)
+![](https://cdn.hackclub.com/01a29051-1dff-72f4-9a7c-15af9b315515/4upload.png)
 
 Next, we'll make a new Audio object with the `that_was_easy.mp3`, and assign it to our variable, by modifying the line we just added:
 
@@ -493,7 +493,7 @@ Now that you know how to add sounds to buttons, you can do many things, includin
 
 | That Was Yeezy                                                         |
 | ---------------------------------------------------------------------- |
-| [![](https://cdn.hackclub.com/rescue?url=https://cloud-1gaxog6n9-hack-club-bot.vercel.app/1example_yeezy.gif)](https://sohuang.github.io/that_was_easy/) |
+| [![](https://cdn.hackclub.com/01a29051-2561-74ef-888e-b7929e91ce28/1example_yeezy.gif)](https://sohuang.github.io/that_was_easy/) |
 
 **Made by Professionals:**
 

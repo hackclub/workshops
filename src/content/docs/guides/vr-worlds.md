@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["HTML"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-p6nx5mns7.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a29051-2f7f-754c-bfc1-998d49f0be79/0image.png"
 imported: true
 ---
 
@@ -21,7 +21,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 In this workshop, you'll learn how to create your own VR World using [A-Frame](https://aframe.io/), a web framework for building 3D/AR/VR experiences.
 
 Here is the live demo and the source code of what we are making:
-![VR World](https://cdn.hackclub.com/rescue?url=https://cloud-rk4ys3373.vercel.app/0image.png)
+![VR World](https://cdn.hackclub.com/01a29051-1b20-770a-8455-25894baff6c3/0image.png)
 
 ## Set-up
 
@@ -39,7 +39,7 @@ To get started, we'll need to link A-frame with our HTML document, there are mul
 ```
 Now, we can start creating our virtual world.
 
-![Excited GIF](https://cdn.hackclub.com/rescue?url=https://cloud-22dzjiq1j.vercel.app/0tenor.gif)
+![Excited GIF](https://cdn.hackclub.com/01a29051-1cbb-7efc-a685-0ce1a32df1ee/0tenor.gif)
 
 ### A-Scene
 
@@ -61,7 +61,7 @@ Now, we can start putting in whatever we want, but let's start with the basics. 
 </a-scene>
 ```
 
-![Sky rendered](https://cdn.hackclub.com/rescue?url=https://cloud-e47vodig4.vercel.app/0image.png)
+![Sky rendered](https://cdn.hackclub.com/01a29051-2059-7c39-87f9-8cd08a6fd588/0image.png)
 
 This will render a huge sphere with a color or a texture mapped to the inside. There are a bunch of [attributes](https://aframe.io/docs/1.0.0/primitives/a-sky.html#attributes) that we can use to modify our sky, feel free to play with them:
 - color
@@ -86,11 +86,11 @@ Let's break this down:
 
 This will render a beautifully textured sky.
 
-![Sky texture](https://cdn.hackclub.com/rescue?url=https://cloud-dytwphipl.vercel.app/0screen_recording_2020-11-16_at_6.19.29_pm.gif)
+![Sky texture](https://cdn.hackclub.com/01a29051-224a-736c-839f-58f5ee010a59/0screen_recording_2020-11-16_at_6.19.29_pm.gif)
 
 Uploading images to Repl.it is very simple, just go to the navigation bar and click on **Upload file**:
 
-![Uploading files to Repl.it](https://cdn.hackclub.com/rescue?url=https://cloud-3vcjp49bp.vercel.app/0image.png)
+![Uploading files to Repl.it](https://cdn.hackclub.com/01a29051-2676-7d72-beb0-118bba1bb27e/0image.png)
 
 Now that we have a sky, we'll need a floor too. We can simply do this using the `<a-plane>` component.
 ```html
@@ -155,7 +155,7 @@ So, all we have to do to import a 3D model is to create an [asset item](https://
 
 Here's what we get:
 
-![Importing 3D Model](https://cdn.hackclub.com/rescue?url=https://cloud-nay6jhbpz.vercel.app/0screen_recording_2020-11-17_at_3.22.37_pm.gif)
+![Importing 3D Model](https://cdn.hackclub.com/01a29051-2860-74a5-9a10-4199facccd65/0screen_recording_2020-11-17_at_3.22.37_pm.gif)
 
 There are thousands of websites where you can get the 3D models from, here are some of them:
 - [Sketchfab](https://sketchfab.com/)
@@ -189,7 +189,7 @@ Ambient lights affects all the primitives in the scene, if you chose a dark colo
 
 This is how ambient lights affect the scene and its components:
 
-![Ambient light](https://cdn.hackclub.com/rescue?url=https://cloud-821gtbu0s.vercel.app/0screen_recording_2020-11-17_at_5.18.31_pm.gif)
+![Ambient light](https://cdn.hackclub.com/01a29051-28fa-7568-8f7c-9f4fca8aea63/0screen_recording_2020-11-17_at_5.18.31_pm.gif)
 
 </details>
 <details><summary>Directional lights</summary>
@@ -203,7 +203,7 @@ Directional lights are like a light source that is infinitely far away, but shin
 
 You can see here that this type of light acts just like the sun, you can also see how it only affects one side of the objects and the other is completely black.
 
-![Directional light](https://cdn.hackclub.com/rescue?url=https://cloud-g8qe1cxw5.vercel.app/0screen_recording_2020-11-17_at_5.26.33_pm__1_.gif)
+![Directional light](https://cdn.hackclub.com/01a29051-2acf-722d-9cef-8330d4e758d8/0screen_recording_2020-11-17_at_5.26.33_pm__1_.gif)
 
 </details>
 <details><summary>Point lights</summary>
@@ -214,7 +214,7 @@ Point lights are like light bulbs; we can position them around the scene, the cl
 ```
 
 Here's how point lights interact with the scene and the objects.
-![point lights](https://cdn.hackclub.com/rescue?url=https://cloud-2hboh6agi.vercel.app/0screen_recording_2020-11-17_at_5.33.22_pm.gif)
+![point lights](https://cdn.hackclub.com/01a29051-2bff-7506-ad9f-77a6491dbb21/0screen_recording_2020-11-17_at_5.33.22_pm.gif)
 
 </details>
 Feel free to play around with lightning!
@@ -233,7 +233,7 @@ Let's break this down:
 
 This is what the code above renders:
 
-![Text rendered](https://cdn.hackclub.com/rescue?url=https://cloud-oql3ioxyn.vercel.app/0screen_recording_2020-11-17_at_5.41.43_pm.gif)
+![Text rendered](https://cdn.hackclub.com/01a29051-2dc3-7712-b2a1-6565a7eef354/0screen_recording_2020-11-17_at_5.41.43_pm.gif)
 
 And that's all for today's workshop :)
 

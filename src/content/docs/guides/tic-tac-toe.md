@@ -20,7 +20,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Tic Tac Toe is a game that most of us have played when we were bored in class. It's also a classic coding challenge when learning a new programming language. As complicated as it may seem at first, it's actually rather easy to code and takes less than 80 lines.
 
-![GIF showing Tic Tac Toe game running in a terminal](https://cdn.hackclub.com/rescue?url=https://cloud-hztfs3uyy.vercel.app/ezgif.com-gif-maker.gif)
+![GIF showing Tic Tac Toe game running in a terminal](https://cdn.hackclub.com/01a29051-167a-77fd-8e0b-5964141dfaa4/ezgif.com-gif-maker.gif)
 
 In this workshop, we will make the Tic Tac Toe game in Python that you can play with a friend using the terminal.
 
@@ -81,7 +81,7 @@ TicTacToe()
 
 You should get something like this when you run the code:
 
-![Showing printed board on a terminal](./tic-tac-toe/terminal-board.png)
+![Showing printed board on a terminal](https://cdn.hackclub.com/01a29050-ce6b-7c2e-9ceb-33311f78d9c7/terminal-board.png)
 
 Awesome! We now have our board printed in the terminal. It's time to get actual inputs from the players!
 
@@ -132,7 +132,7 @@ def GetNumber():
 
 You can now go ahead and run the function to see if it filters out invalid inputs properly.
 
-![Code only taking values 1-9 as input on the terminal](./tic-tac-toe/terminal-input.png)
+![Code only taking values 1-9 as input on the terminal](https://cdn.hackclub.com/01a29050-cf2d-71b1-bb77-12630fe25e01/terminal-input.png)
 
 ### The main loop
 
@@ -158,7 +158,7 @@ We need a loop to run the game, as there will be up to 9 turns (one for each box
 
 Both players should now be able to place a sign in turns now. 
 
-![Both players taking turns in the terminal](./tic-tac-toe/terminal-turns.png)
+![Both players taking turns in the terminal](https://cdn.hackclub.com/01a29050-d008-7d4b-892c-58ae775f084d/terminal-turns.png)
 
 But, we never checked if a player has won or players have run out of moves. Let's now work on that next.
 

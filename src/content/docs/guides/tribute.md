@@ -9,7 +9,7 @@ license: "none"
 topics: [Web]
 difficulty: beginner
 time: "30 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/102e519c129a8a80a7a914c11dd0eb7078d8af59_Screenshot_2025-12-09_at_3.39.02_PM.png"
+thumbnail: "https://cdn.hackclub.com/01a29052-69a3-7dd5-a800-ae043ba9feb5/rescue"
 imported: true
 ---
 

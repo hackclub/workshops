@@ -28,10 +28,10 @@ So without further ado, let's get started!
 
 ## Getting started with Spline
 1. Head over to [spline.design](https://spline.design) and create an account. Select "New File" to get started.
-![Getting started - Step 1](https://cdn.hackclub.com/rescue?url=https://cloud-cmkhxafch-hack-club-bot.vercel.app/1gettingstarted-1.png)
+![Getting started - Step 1](https://cdn.hackclub.com/01a29050-d308-7874-9aac-6ab0c89488b0/1gettingstarted-1.png)
 
 2. Play around with the UI and controls!
-![Getting started - Step 2](https://cdn.hackclub.com/rescue?url=https://cloud-cmkhxafch-hack-club-bot.vercel.app/0gettingstarted-2.png)
+![Getting started - Step 2](https://cdn.hackclub.com/01a29050-de05-72aa-9e04-2c0c1ab376ba/0gettingstarted-2.png)
 **Toolbar:** Add shapes, select/view modes, and edit tools.
 - Press “+” for more tools and objects to add to the scene.
 - Press “▷” to access Play mode.  

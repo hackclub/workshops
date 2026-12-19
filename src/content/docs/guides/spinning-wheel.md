@@ -54,7 +54,7 @@ HTML gives the structure to our webpage. Here in the first line, we have `<!DOCT
   
 Make sure to remove line 5 (`<meta name="viewport" content="width=device-width">`) which may cause some weird responsiveness issues for our workshop.
   
-![Removing the fifth line](https://cdn.hackclub.com/rescue?url=https://cloud-2un6g11k6.vercel.app/2html-1.gif)
+![Removing the fifth line](https://cdn.hackclub.com/01a29052-84bb-7cad-ad02-2ef774cf3b38/2html-1.gif)
   
 ## 2)	The CSS file
 This is the `style.css` file in your directory. This defines the looks of our website. Whatever styles we give to our website is written in this file. If you take a look in the `<head>` tag in your HTML file, you will find a line of code (`<link href="style.css" rel="stylesheet" type="text/css" />`). This means that your HTML file is properly linked to your CSS file!
@@ -200,7 +200,7 @@ In line number `2`, we have given the size of the container (triangles of our wh
 
 ^^^ If we don’t type `outline: none;` then after you click, your button will have a outline box like this.
 
-![spin button without border](https://cdn.hackclub.com/rescue?url=https://cloud-migxi228s.vercel.app/1spin2.png)
+![spin button without border](https://cdn.hackclub.com/01a29053-1600-7e1a-8923-e49608a14d94/1spin2.png)
 
 ^^^ Whereas if we give `outline: none;` then our button will look like this (without any border) after clicking.
 

@@ -23,7 +23,7 @@ Are you a beginner in JavaScript and don't know where to get started? If yes, yo
 
 Here's what the final version looks like:
 
-![final_app](https://cdn.hackclub.com/rescue?url=https://cloud-fw0yxvsf2.vercel.app/0screenshot_from_2020-10-23_19-26-13.png)
+![final_app](https://cdn.hackclub.com/01a29051-306f-7596-9160-4128fc4e5fcb/0screenshot_from_2020-10-23_19-26-13.png)
 
 The [source code](https://github.com/gautamjajoo/BasicWeather) & demo are hyperlinked here.
 
@@ -43,7 +43,7 @@ Start by creating a new HTML/CSS project.
 
 You should see three files: `index.html`, `style.css`, and `script.js`.
 
-![repl.it screen](https://cdn.hackclub.com/rescue?url=https://cloud-9hqnkjk42.vercel.app/0screenshot_from_2020-10-26_14-54-39.png)
+![repl.it screen](https://cdn.hackclub.com/01a29051-31fe-74d3-9625-ae5bdc78f5fb/0screenshot_from_2020-10-26_14-54-39.png)
 
 ## 3. Making a skeleton of the app
 

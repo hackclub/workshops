@@ -39,7 +39,7 @@ We are gonna make 2 python files.
 # Let's code Figures.py first.
 
 Using the sidebar on the left, create a file and name it 'Figures.py'. (You should see a file called 'main.py', don't worry about that yet)
-![alt Creating file](https://cdn.hackclub.com/rescue?url=https://cloud-o0kfkx5c1.vercel.app/0creatingfile.gif)
+![alt Creating file](https://cdn.hackclub.com/01a29051-0479-7fb5-895d-698b138df1a5/0creatingfile.gif)
 
 Now in the coding window:
 

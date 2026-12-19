@@ -9,7 +9,7 @@ license: "none"
 topics: [Hardware]
 difficulty: intermediate
 time: "4+ hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/6fb37d980f8c75f6ea7283e98df3ba092de72a5b_image.png"
+thumbnail: "https://cdn.hackclub.com/01a29051-33b8-7dac-a613-9d6b3e7912df/rescue"
 imported: true
 ---
 
