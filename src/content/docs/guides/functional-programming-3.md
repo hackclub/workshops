@@ -51,7 +51,7 @@ Or you can setup your own repl, make sure you create a node.js repl, and install
 
 search for ramda in repl, make sure you don't search rambda ( because it too exists! ).
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-fhfy1btje.vercel.app/1ss1_1_.png" alt="replt help-1 image" width="" />
+<img src="https://cdn.hackclub.com/01a29051-75ba-709c-a18c-9830469ce974/1ss1_1_.png" alt="replt help-1 image" width="" />
 <br/><br/>
 
 ### Install It

@@ -18,7 +18,7 @@ imported: true
 
 What you will end up with:
 
-![Demo](https://cdn.hackclub.com/rescue?url=https://cloud-rcnqjs0ni-hack-club-bot.vercel.app/0image.png)
+![Demo](https://cdn.hackclub.com/01a29050-d3ce-73e9-a32b-108a31016bc3/0image.png)
 
 ## How you will use this as a club?
 
@@ -28,13 +28,13 @@ This guide teaches users how to create their own personalized cryptocurrency tok
 
 &lt;dropdown title="Here are some memes to convey the message:">
 
-![meme](https://cdn.hackclub.com/rescue?url=https://cloud-db2kqcawa-hack-club-bot.vercel.app/77tjen8.jpg)
+![meme](https://cdn.hackclub.com/01a29050-d5d0-7f0a-ad40-bf97457744b4/77tjen8.jpg)
 
-![meme](https://cdn.hackclub.com/rescue?url=https://cloud-db2kqcawa-hack-club-bot.vercel.app/67tjep6.jpg)
+![meme](https://cdn.hackclub.com/01a29050-dece-7b5d-9ad4-0ed4bda86abd/67tjep6.jpg)
 
-![meme](https://cdn.hackclub.com/rescue?url=https://cloud-db2kqcawa-hack-club-bot.vercel.app/4download__2_.jpg)
+![meme](https://cdn.hackclub.com/01a29050-ea75-7c33-a20c-c34ef1dde1f3/4download__2_.jpg)
 
-![meme](https://cdn.hackclub.com/rescue?url=https://cloud-db2kqcawa-hack-club-bot.vercel.app/3download__3_.jpg)
+![meme](https://cdn.hackclub.com/01a29050-f598-7c87-bb3b-1d8e5b276500/3download__3_.jpg)
 &lt;/dropdown>
 
 ## Why should you even care?
@@ -112,7 +112,7 @@ This guide teaches users how to create their own personalized cryptocurrency tok
 
 14. Scroll to the bottom and click "Add a Network Manually"
 
-![Ss](https://cdn.hackclub.com/rescue?url=https://cloud-es32hz2zz-hack-club-bot.vercel.app/0screenshot__74_.png)
+![Ss](https://cdn.hackclub.com/01a29050-d692-79b1-a9a6-f7cc400a56e4/0screenshot__74_.png)
 
 16. Fill out the form as follows:
     - Network Name: Ethereum Sepolia
@@ -129,7 +129,7 @@ This guide teaches users how to create their own personalized cryptocurrency tok
 
 19. Go to sepoliafaucet.com in your web browser (You're just a few clicks away from being a crypto millionaire! Well, at least in Sepolia. Time to collect those shiny tokens!)
 
-     ![ss](https://cdn.hackclub.com/rescue?url=https://cloud-noik0omfz-hack-club-bot.vercel.app/0screenshot__77_.png)
+     ![ss](https://cdn.hackclub.com/01a29050-d6ec-7c1c-b3ce-1a170858edbe/0screenshot__77_.png)
 
 21. Paste the copied MetaMask address into the provided field on the Sepolia Faucet website
 
@@ -157,7 +157,7 @@ contract MyToken is ERC20 {
 
 ```
 
-![ss](https://cdn.hackclub.com/rescue?url=https://cloud-37tpft686-hack-club-bot.vercel.app/0screenshot__80_.png)
+![ss](https://cdn.hackclub.com/01a29050-d864-7c87-a7e8-77dd92955d48/0screenshot__80_.png)
 
 ```
 Code explaination:
@@ -200,7 +200,7 @@ _mint is used to set and create an amount of tokens in the blockchain, you can i
 
 28. Wait for the MetaMask popup to appear and accept any prompts that show up (Buckle up, folks! You're about to embark on a digital transaction journey. Fasten your seatbelts and prepare for takeoff!)
 
-    ![ss](https://cdn.hackclub.com/rescue?url=https://cloud-qsv7014dp-hack-club-bot.vercel.app/0screenshot__81_.png)
+    ![ss](https://cdn.hackclub.com/01a29050-d93e-7a7d-bc2c-ebe2405c8194/0screenshot__81_.png)
 
 30. Wait for a message or confirmation from MetaMask indicating the successful deployment
 
@@ -214,8 +214,8 @@ _mint is used to set and create an amount of tokens in the blockchain, you can i
 
 34. Paste the copied contract address into the search bar on Etherscan and verify its existence (Let's play detective! Paste the contract address and see if our virtual creation has left its digital footprint on the blockchain.)
 
-    ![ss](https://cdn.hackclub.com/rescue?url=https://cloud-jje5y5mxt-hack-club-bot.vercel.app/0screenshot__82_.png)
-    ![ss](https://cdn.hackclub.com/rescue?url=https://cloud-jje5y5mxt-hack-club-bot.vercel.app/1screenshot__83_.png)
+    ![ss](https://cdn.hackclub.com/01a29050-da01-76cf-b9ea-62a408f60b71/0screenshot__82_.png)
+    ![ss](https://cdn.hackclub.com/01a29050-e41d-79d9-8126-38907bbcba78/1screenshot__83_.png)
 
 36. Go back to MetaMask (Time to check on your tokens like a dragon guarding its treasure!)
 
@@ -223,13 +223,13 @@ _mint is used to set and create an amount of tokens in the blockchain, you can i
 
 38. Paste the deployed contract's address (same one used in sepolia.etherscan.io) and wait for the form to auto-complete
 
-    ![ss](https://cdn.hackclub.com/rescue?url=https://cloud-67bytcbnd-hack-club-bot.vercel.app/0screenshot__85_.png)
+    ![ss](https://cdn.hackclub.com/01a29050-dace-7c5e-a855-a7f500629a5d/0screenshot__85_.png)
 
 40. Continue and wait for the token to be imported
 
 41. You will receive your coins in MetaMask (Cha-ching! It's raining digital coins in your MetaMask wallet. Time to celebrate!)
 
-    ![ss](https://cdn.hackclub.com/rescue?url=https://cloud-67bytcbnd-hack-club-bot.vercel.app/1screenshot__86_.png)
+    ![ss](https://cdn.hackclub.com/01a29050-e4ff-70a0-9fdc-d922de4f4ee6/1screenshot__86_.png)
 
 ### Personalizing options
 
@@ -243,9 +243,9 @@ _mint is used to set and create an amount of tokens in the blockchain, you can i
 * IMPORTANT STEP - You can rename the Network name to your coins name and ** ADD YOUR (THE PERSON SENDING THE TOKEN) Quicknode http link (step 9) and paste it in the reciever's NEW RPC URL field.
 * then go back your dashboard, click on your coin, click on send, paste the recievers address (step 18) to send it to him! Its that easy!!!!
 
-  ![sending](https://cdn.hackclub.com/rescue?url=https://cloud-ago25sz07-hack-club-bot.vercel.app/0how_to_send_tokens.gif)
+  ![sending](https://cdn.hackclub.com/01a29050-db85-7bbd-a42d-17d1182cf776/0how_to_send_tokens.gif)
   
-  ![getting](https://cdn.hackclub.com/rescue?url=https://cloud-ago25sz07-hack-club-bot.vercel.app/1recieved_tokens.gif)
+  ![getting](https://cdn.hackclub.com/01a29050-e550-7173-83e6-508be9f95a61/1recieved_tokens.gif)
 
 ### A couple of things as tips or bonus
 * Make sure to give all your addresses right as messing up addresses can ruin literally everything

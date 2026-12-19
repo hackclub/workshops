@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["Python", "Bash"]
 difficulty: beginner
 time: "40 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-8qn1gonwl-hack-club-bot.vercel.app/0mars.jpg"
+thumbnail: "https://cdn.hackclub.com/01a29051-0646-7cc6-90cd-029d8894ddba/0mars.jpg"
 imported: true
 last_checked: "2026-12-19"
 ---
@@ -20,7 +20,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 :::
 
 Build an API explorer that gets images from Curiosity, a NASA Mars rover, such as this one!
-![One of Curiosity's images](https://cdn.hackclub.com/rescue?url=https://cloud-8qn1gonwl-hack-club-bot.vercel.app/0mars.jpg)
+![One of Curiosity's images](https://cdn.hackclub.com/01a29051-0646-7cc6-90cd-029d8894ddba/0mars.jpg)
 
 This workshop should take about ~40 min.
 
@@ -49,11 +49,11 @@ Be sure to read the previous section if you're still confused as to what PyCurio
 All great projects, big or small, always start with a plan. Planning out the project ahead of time saves confusion and 
 provides a clear picture of the project, the resources to use, the skills to acquire. 
 
-![Battle Plan GIF from Home Alone](https://cdn.hackclub.com/rescue?url=https://cloud-odfqnnmkf-hack-club-bot.vercel.app/0giphy.gif)
+![Battle Plan GIF from Home Alone](https://cdn.hackclub.com/01a29051-076f-7445-b60e-f3f7c675c058/0giphy.gif)
 
 This program flow was made using [diagrams.net](https://app.diagrams.net)
 
-![PyCuriosity program flow](https://cdn.hackclub.com/rescue?url=https://cloud-2o6nek83e-hack-club-bot.vercel.app/0curiosity_battle_plan.png)
+![PyCuriosity program flow](https://cdn.hackclub.com/01a29051-0cdb-72f6-b89b-5957472bfd03/0curiosity_battle_plan.png)
 
 ## Init
 First, we need to look at the Mars Rover Photos API [documentation](https://github.com/corincerami/mars-photo-api), and 
@@ -116,7 +116,7 @@ It's a good idea to get used to this, because this is standard practice when wor
 Next, we need to export the API key as an environment variable so the above code works. 
 To do so, click on Shell, next to Console, on replit
 
-![Clicking on shell](https://cdn.hackclub.com/rescue?url=https://cloud-fx418po7s-hack-club-bot.vercel.app/0shell.png)
+![Clicking on shell](https://cdn.hackclub.com/01a29051-0d3a-7d2c-a6a3-50e3e827b65e/0shell.png)
 
 If you signed up for an API key at [api.nasa.gov](https://api.nasa.gov/), copy it to your clipboard, and type in the 
 following command
@@ -232,7 +232,7 @@ def explore_mars_rover_photos(file_name, date):
 ```
 Recall this section from reading the documentation for the API-
 
-![Mars Rover Photos API request parameters](https://cdn.hackclub.com/rescue?url=https://cloud-keimlvsaj-hack-club-bot.vercel.app/0api_params.png)
+![Mars Rover Photos API request parameters](https://cdn.hackclub.com/01a29051-0f6e-7e48-b614-adf781dc13fd/0api_params.png)
 
 In particular, the date needs to be in the format YYYY-MM-DD. To validate this is the case, we use a regex from the 
 ```re``` module to verify the date is in this format. If unfamiliar with what a regex is, a regex essentially enables
@@ -323,7 +323,7 @@ This should give you a good feel for how the JSON data returned looks like, and 
 A sample for what the data looks like(this may vary if you're doing the workshop at a later date, in which case you'll 
 need to figure out the appropriate keys)
 
-![JSON data](https://cdn.hackclub.com/rescue?url=https://cloud-rkp0zzb2x-hack-club-bot.vercel.app/0json_data.png)
+![JSON data](https://cdn.hackclub.com/01a29051-11a5-7828-bac1-fc8edd0e0354/0json_data.png)
 
 Now that we've got the API response and a good picture of what keys we need, we first need to check if any data was 
 returned-

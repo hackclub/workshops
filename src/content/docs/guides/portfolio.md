@@ -212,7 +212,7 @@ When you look at a different website, say the Wall Street Journal, we can see
 
 > ![](https://cdn.hackclub.com/01a28fee-ffd8-7716-bd08-5d5989ce9003/5heading_wsj.png)
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-87w3ufs57-hack-club-bot.vercel.app/4paragraph_wsj.png)
+> ![](https://cdn.hackclub.com/01a29050-dd64-7d5c-802f-15452d8dff7b/4paragraph_wsj.png)
 
 We use the `h1` tag for headings.
 
@@ -226,7 +226,7 @@ So I would write:
 
 Like so:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-87w3ufs57-hack-club-bot.vercel.app/3p.gif)
+> ![](https://cdn.hackclub.com/01a29050-e9f1-7a45-a87a-9359698ca973/3p.gif)
 
 It doesn't look like much changed but it has!
 
@@ -250,29 +250,29 @@ This is a link to my picture:
 
 Feel free to copy and paste that into JS Bin and do the following:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ebxsp7rxf-hack-club-bot.vercel.app/1img.gif)
+> ![](https://cdn.hackclub.com/01a29050-e11e-7719-b2aa-cd352732f10a/1img.gif)
 
 The image is taking a lot of room right now but if we scroll down on the right
 side, we see that our original text is still there:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ob0ex4uaq-hack-club-bot.vercel.app/1scroll_down.gif)
+> ![](https://cdn.hackclub.com/01a29050-e1b2-70b6-8844-48ff30e4cda1/1scroll_down.gif)
 
 Ok. Let's make the picture smaller
 
 But before we do that, let's understand how the image tag works:
 
 ```html
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-4sl3hswy9-hack-club-bot.vercel.app/0C6P1T0G.jpg" /> ^ "img" is the tag name
+<img src="https://cdn.hackclub.com/01a29051-b981-7215-8cae-1d6fcaa474d6/0C6P1T0G.jpg" /> ^ "img" is the tag name
 ```
 
 ```html
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-7l935regv-hack-club-bot.vercel.app/0C6P1T0G.jpg" />
+<img src="https://cdn.hackclub.com/01a29052-3992-73d0-9aef-e36c448b56c4/0C6P1T0G.jpg" />
 
 Note that <img /> does not have a closing tag
 ```
 
 ```html
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-goc5uidgi-hack-club-bot.vercel.app/0C6P1T0G.jpg" />
+<img src="https://cdn.hackclub.com/01a29051-f579-750f-a9f8-33c881ac1adf/0C6P1T0G.jpg" />
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ this part is an attribute of the image tag
 (think of attributes like settings)
 ```
@@ -311,7 +311,7 @@ So if we want to change the size of an image, we need to use CSS.
 
 To write CSS code, click "CSS" in the menu:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/4css.gif)
+> ![](https://cdn.hackclub.com/01a29050-e79d-7f74-ae0c-9702f9879378/4css.gif)
 
 Type the the code in the CSS box (don't copy and paste code you want to
 learn because you won't remember it!)
@@ -322,7 +322,7 @@ img {
 }
 ```
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-qoier551d-hack-club-bot.vercel.app/050_percent.gif)
+> ![](https://cdn.hackclub.com/01a29050-e892-7435-ac47-74378669832c/050_percent.gif)
 
 Cool! The image shrunk!
 
@@ -330,33 +330,33 @@ Cool! The image shrunk!
 
 Let's understand the code.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/7css_img_example.png)
+> ![](https://cdn.hackclub.com/01a29050-f093-73ce-ba27-c6fe60060c1a/7css_img_example.png)
 
 Read the following as one long sentence:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ebxsp7rxf-hack-club-bot.vercel.app/7img_css_highlight.png) "For every `img` tag on the web page"
+> ![](https://cdn.hackclub.com/01a29050-ebee-7fcb-aa1a-8d112491d8f6/7img_css_highlight.png) "For every `img` tag on the web page"
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/6css_curly_braces.png) I want all the style properties inside the curly
+> ![](https://cdn.hackclub.com/01a29050-fa43-790d-8de1-8050e2f1813e/6css_curly_braces.png) I want all the style properties inside the curly
 > brackets to apply:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/9css_property.png) specifically, I want the width
+> ![](https://cdn.hackclub.com/01a29051-019b-7db4-83b7-3fa4d9ee158d/9css_property.png) specifically, I want the width
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/8css_value.png) to be 50% of the width of the page.
+> ![](https://cdn.hackclub.com/01a29051-09b4-70c5-a853-92288c1c0778/8css_value.png) to be 50% of the width of the page.
 
 **Vocabulary**
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ebxsp7rxf-hack-club-bot.vercel.app/7img_css_highlight.png)) `img` is called the selector, it "selects" all
+> ![](https://cdn.hackclub.com/01a29050-ebee-7fcb-aa1a-8d112491d8f6/7img_css_highlight.png)) `img` is called the selector, it "selects" all
 > of the `img` tags and applies all of the settings inside of the curly braces
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/6css_curly_braces.png) `{` `}` are called curly braces
+> ![](https://cdn.hackclub.com/01a29050-fa43-790d-8de1-8050e2f1813e/6css_curly_braces.png) `{` `}` are called curly braces
 
 >  the thing on the left side of the semicolon is called the `"property", in this case it is`width`
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/8css_value.png) `50%` is what's known as the `"value"`
+> ![](https://cdn.hackclub.com/01a29051-09b4-70c5-a853-92288c1c0778/8css_value.png) `50%` is what's known as the `"value"`
 
 ### But what happens if I resize the page?
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-87w3ufs57-hack-club-bot.vercel.app/6resize_page.gif)
+> ![](https://cdn.hackclub.com/01a29050-f637-743c-8d0c-98363cc9e099/6resize_page.gif)
 
 Hmm... I don't want my image to change sizes if my page changes sizes.
 
@@ -371,7 +371,7 @@ no matter the size of the page.
 
 And if we try to resize the page:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-87w3ufs57-hack-club-bot.vercel.app/5pixels.gif)
+> ![](https://cdn.hackclub.com/01a29050-ff2c-7f46-b775-212d21c5737b/5pixels.gif)
 
 nothing happens.
 
@@ -379,11 +379,11 @@ nothing happens.
 
 This is where we want to go:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-f0vcinjqb-hack-club-bot.vercel.app/7final.png)
+> ![](https://cdn.hackclub.com/01a29050-ed98-76f6-8673-5d39de30b403/7final.png)
 
 We're here right now:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-f0vcinjqb-hack-club-bot.vercel.app/0current.png)
+> ![](https://cdn.hackclub.com/01a29050-f7ff-751c-8861-ecf21befe97e/0current.png)
 
 ## Making the image a circle
 
@@ -397,12 +397,12 @@ like, `make image circular in css`
 
 This is the first result I get
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ob0ex4uaq-hack-club-bot.vercel.app/0rounded_image.png)
+> ![](https://cdn.hackclub.com/01a29050-ee52-7518-85e4-aeb0fbf0f685/0rounded_image.png)
 
 
 I focus on this line:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-nldkz0v6l-hack-club-bot.vercel.app/7how_to_circular_highlight.png)
+> ![](https://cdn.hackclub.com/01a29050-efdc-7e35-b34b-c3ea26115f47/7how_to_circular_highlight.png)
 
 It seems like I just need to add
 
@@ -412,7 +412,7 @@ border-radius: 50%;
 
 Since I want this to apply my `img` tag, I add here:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-qoier551d-hack-club-bot.vercel.app/6border_radius.gif)
+> ![](https://cdn.hackclub.com/01a29050-f30d-7099-ad06-f1a16abf03fc/6border_radius.gif)
 
 Hey! It works!
 
@@ -429,11 +429,11 @@ future.
 
 This is where we want to go:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-f0vcinjqb-hack-club-bot.vercel.app/7final.png)
+> ![](https://cdn.hackclub.com/01a29050-ed98-76f6-8673-5d39de30b403/7final.png)
 
 We're here right now:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/5current_2.png)
+> ![](https://cdn.hackclub.com/01a29051-11e6-7265-9c3c-efe6a1551781/5current_2.png)
 
 Now we have to:
 
@@ -451,15 +451,15 @@ We want to center everything in the entire page.
 
 ### 1. We can add a tag called the `body` tag.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-qoier551d-hack-club-bot.vercel.app/5body.gif)
+> ![](https://cdn.hackclub.com/01a29050-fe41-7377-a420-130f8c618313/5body.gif)
 
 ### 2. Put everything inside of the body tag.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-qoier551d-hack-club-bot.vercel.app/3body_copy.gif)
+> ![](https://cdn.hackclub.com/01a29051-0c4f-7465-8bce-33b5535c3148/3body_copy.gif)
 
 ### 3. Tell the CSS to center everything in the body tag.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/1center.gif)
+> ![](https://cdn.hackclub.com/01a29051-1c25-7b07-b676-7e8bc741d5ba/1center.gif)
 
 To go over the vocabulary of what we just did:
 
@@ -479,7 +479,7 @@ body {
 }
 ```
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ob0ex4uaq-hack-club-bot.vercel.app/3text-align.png)
+> ![](https://cdn.hackclub.com/01a29050-f9e7-7114-b341-5a4c625484fb/3text-align.png)
 
 ## Changing the font
 
@@ -489,7 +489,7 @@ We are going to use the font `Arial` (feel free to use another font as well)
 
 Here's what it looks like after the change:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-qoier551d-hack-club-bot.vercel.app/1arial.png)
+> ![](https://cdn.hackclub.com/01a29051-1896-74a0-a214-1d4531391e6d/1arial.png)
 
 To go over the vocabulary of what we just did:
 
@@ -512,7 +512,7 @@ initially gave us.
 
 Let's open up a new tab and open JS Bin.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-my3ctlul7-hack-club-bot.vercel.app/0jsbin.gif)
+> ![](https://cdn.hackclub.com/01a29050-f055-72ce-862b-c8296d90a001/0jsbin.gif)
 
 For now, I won't explain what all this code means, you can
 
@@ -527,15 +527,15 @@ Let's
 
 ### 1. Copy this starter code into our current project.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-546pzslkm-hack-club-bot.vercel.app/0copy_template.gif)
+> ![](https://cdn.hackclub.com/01a29050-f26f-7ae9-b2eb-f8d61a175136/0copy_template.gif)
 
 ### 2. Move the code in our `body` tag into their `body` tag.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-6nadvye5c-hack-club-bot.vercel.app/0body_cut.gif)
+> ![](https://cdn.hackclub.com/01a29050-f376-7aea-b9c3-03003b7dff51/0body_cut.gif)
 
 ### 3. Delete our old `body tag`.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-6nadvye5c-hack-club-bot.vercel.app/1delete_old_body.gif)
+> ![](https://cdn.hackclub.com/01a29050-fd52-7784-b05f-8e50f62eb63e/1delete_old_body.gif)
 
 Huzzah! We did it! We're done!
 
@@ -546,10 +546,10 @@ Now that you're logged in, JS Bin will not "turn off" your website.
 So if you get the output URL, you can share this with everyone on the
 entire internet now and they will be able to see your website!
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ahgtk751j-hack-club-bot.vercel.app/0get_url.gif)
+> ![](https://cdn.hackclub.com/01a29050-fbcb-7257-9b5c-15fa0eda394c/0get_url.gif)
 
 ## Done!
 
 Huzzah, we did it! You can take this URL and share it with your friends now!
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/0celebrate2.gif)
+> ![](https://cdn.hackclub.com/01a29051-240f-7972-8a1e-f10f4944afd1/0celebrate2.gif)

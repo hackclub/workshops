@@ -417,7 +417,7 @@ Copy the following into your style.css file:
 
 Now, what this does is add a black border around our canvas, keep it at a stable height and width, and add a little margin underneath it, so that it doesn’t run into our button (em is a unit of thickness by the way). Here's what mine looks like:
 
-![image of canvas](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/a8166444eb15926661847e2988f538c64d8939b3_screenshot_2025-06-08_at_1.29.51___pm.png)
+![image of canvas](https://cdn.hackclub.com/01a29051-d530-72fe-b7d3-3ff6a3dede8c/rescue)
 
 So you know for the future, we use `#<id-name>` to add styles to an element with a unique ID, `.<class-name>` to refer to elements with shared classes, and simply the element name to add styles to all elements of that type.
 
@@ -462,7 +462,7 @@ Then, we’re going to be using the following methods:
 
 And, this isn’t a coding method, but here’s a helpful math equation when creating your function:
 
-![equation of sine waves](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/9c0e592bffc7573402d4b629f52be60ba5155773_screenshot_2025-06-10_at_12.11.06___pm.png)
+![equation of sine waves](https://cdn.hackclub.com/01a29051-df1f-7465-a9b7-9414eee41835/rescue)
 
 <details>
 <summary>Here’s a MEGA challenge: can you code this function all on your own? I believe in you! Don’t worry about including any loops or trying to call it as an interval; we’ll do that later. Just try and create a function that, if called intervally, would draw a sine wave. Make sure to use that equation I gave you!! And, call it line(). Pssst… Make sure to increase x by 1 at the end!</summary>
@@ -614,7 +614,7 @@ for (i = 0; i < usernotes.length; i++) {
 
 Now, what this does is create a loop that uses the variable i to **iterate** through the numbers 0 until the note before the end of your list length. The way indexes work in javascript is that the last number’s (let's declare the nunmber as n) index will be **n-1**. Here’s a diagram to help explain it:
 
-![javascript index diagram](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/8f5293dbe91459c9a31a444f6b84ba6db81cc053_index.png)
+![javascript index diagram](https://cdn.hackclub.com/01a29051-e7ed-7291-9653-04e60b4a4cbe/rescue)
 
 Now, to keep track of all of the notes that users have in their input, let’s create an **array** to hold the notes, called **noteslist**. Make sure to do this *before* your for-loop. Here are the following methods regarding arrays you should know:
 
@@ -912,23 +912,23 @@ That’s right! Your line is changing color! You’re one step closer to an awes
 
 **Ok, we’ve gotten it all artsy up in here with our majestic palettes of customizable colors.**
 
-![art-orpheus](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/2d121580ca3c44438bfd1068158f93f1cab58bed_artorpheus.jpeg)
+![art-orpheus](https://cdn.hackclub.com/01a29051-eef4-74aa-92f9-b97c7f401d3b/rescue)
 
 Credit to @Jordi (Jordan)
 
 **But let’s get it funky up in here.**
 
-![dj-1](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/a0ad58660dc0575aa0043fe166733ce65981a742_dj1.jpg)
+![dj-1](https://cdn.hackclub.com/01a29051-f8de-793c-ae6e-0f716904c06d/rescue)
 
 Credit to @Space_Duck (Navya M)
 
-![dj-2](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/0d62c4789fd87525a4ace7ae7b4e3b0b56d11629_dj2.jpeg)
+![dj-2](https://cdn.hackclub.com/01a29052-0147-7d65-835f-fdd01306fb48/rescue)
 
 Credit to @Jordi (Jordan)
 
 In this section, we’re going to be giving users the ability to change the volume of the sound that comes out of their laptop. In addition, this change will **also affect the drawn sine waves**, because in real-life, waves with higher volumes have higher **amplitudes**! So, when the user increases volume on a slider, not only will the sound come out louder, but their waves will be taller.
 
-![diagram of volume and amplitude](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/2441a2227b8c9793f044245f44e5a2033d6fa78c_screenshot_2025-06-06_at_12.50.36___pm.png)
+![diagram of volume and amplitude](https://cdn.hackclub.com/01a29052-0d65-7d32-b7e1-076a4d0eff2e/rescue)
 
 Let’s start by adding a slider input, which is gonna control the volume/amplitude. Add this to your index.html around where you added the color picker:
 
@@ -1319,7 +1319,7 @@ The styles you might want to use use here:
 
 I used all of the methods above in my stylesheet to customize my site. Here’s my end result!
 
-![oscillart demo picture](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/72ebb828de43d89615be69cd44ed04451e968888_screenshot_2025-06-06_at_1.03.12___pm.png)
+![oscillart demo picture](https://cdn.hackclub.com/01a29052-15bc-71c0-b259-c7787701337b/rescue)
 
 Now that I’ve gone through my suggestions, here are some ideas on what you could customize on your own. W3Schools is my favorite site for finding CSS inspiration. Go off and explore!
 - Background images
@@ -1330,7 +1330,7 @@ Now that I’ve gone through my suggestions, here are some ideas on what you cou
 
 ### Section 2: time to ship!
 
-![dancing-orpheus-gif](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/f606f18cca43d719f3e9aecaa9a6c23fd37baade_orpheus.gif)
+![dancing-orpheus-gif](https://cdn.hackclub.com/01a29052-22c9-7547-ae68-ae5644fce607/rescue)
 
 🎉🥳 ***WHOOP WHOOP WHOOP PARTY TIME PARTY PARTY TIME*** 🥳🎉
 
@@ -1342,23 +1342,23 @@ In addition, if you’re completing this project for the Athena awards, by shipp
 
 We’re going to publish our sites to a URL using **GitHub Pages**. To do so, follow these steps:
 
-![instructions #1](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/6134cbcedc6488f68621ebd8d2443c889f56a190_screenshot_2025-06-06_at_1.11.44___pm.png)
+![instructions #1](https://cdn.hackclub.com/01a29052-2b87-7dec-8ad1-25fe636e7da6/rescue)
 
 1. Go to your GitHub repository
 
-![instructions #2](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/3ffe0b814f2e3e21de6919d8b8d187e67ba064bb_screenshot_2025-06-06_at_1.12.56___pm.png)
+![instructions #2](https://cdn.hackclub.com/01a29052-3424-7edd-84c0-c198e2bc86af/rescue)
 
 2. Go to Settings
 
-![instructions #3](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/62a2848d3066a5a90bc3736c7e7394dcb31d2ad5_screenshot_2025-06-05_at_11.18.45___am.png)
+![instructions #3](https://cdn.hackclub.com/01a29052-3d6d-750d-91b5-7b7d8e3d13bd/rescue)
 
 3. On the left menu bar, click on Pages
 
-![instructions #4](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/404ac5c32ff39d88e3ccdec134df62ca4c93690c_screenshot_2025-06-05_at_11.19.36___am.png)
+![instructions #4](https://cdn.hackclub.com/01a29052-485f-7d62-b303-b59fc91c8edc/rescue)
 
 4. Under Build and Deployment, then under Branch, click on None and in the dropdown, select Main
 
-![instructions #5](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/cdb25d39224dc06b0b09948c70c3915c831de226_screenshot_2025-06-05_at_11.20.30___am.png)
+![instructions #5](https://cdn.hackclub.com/01a29052-51ab-7151-8899-52cf0dc0a692/rescue)
 
 5. Refresh the page, then click the URL after “Your site is live at…” at the top
 
@@ -1372,7 +1372,7 @@ Remember that pesky README file we created when we initialized our repository? N
 
 Go back to your GitHub repository, and click on the file README.md.
 
-![readme file](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/2bd1375419f0a4daf5dff26aa1da88d95c33f485_screenshot_2025-06-09_at_11.21.22___am.png)
+![readme file](https://cdn.hackclub.com/01a29052-5b97-7804-8fee-00df4592afdc/rescue)
 
 Inside it, include some info about your project! README's are written in Markdown, so you can include plain text here, but if you want some extra features (like headers, bolding text, links, etc.) check out this [link](https://www.markdownguide.org/). Here are some ideas to get started:
 
@@ -1386,7 +1386,7 @@ Inside it, include some info about your project! README's are written in Markdow
 
 Then, when you're done, don't forget to click the green "Commit Changes" button in the top righthand corner!
 
-![readme file open](https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/bd3a4af0d7c73843a02fcf86778574ed9ec44c4e_screenshot_2025-06-09_at_11.22.35___am.png)
+![readme file open](https://cdn.hackclub.com/01a29052-6279-737d-9de4-5577775276dc/rescue)
 
 <br />
 

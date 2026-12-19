@@ -777,7 +777,7 @@ I can't wait to see how you remix this. You can share your designs and get feedb
 [^1]: https://learn.adafruit.com/li-ion-and-lipoly-batteries/voltages
 [^2]: In practice, you may see Neopixels running happily from 3.3V microcontrollers, but can't rely on that. The MCU's voltage might be on the lower end and output slightly under 3.3V, your USB line might be outputting 5.2V and now the limit is at 3.65V, etc. It's best to keep a margin of error.
 [^3]: https://youtu.be/osfgkFyq7lA?t=127
-[^4]: A DIP switch is a package with multiple individual switches like this: <img src="https://cdn.hackclub.com/rescue?url=https://cloud-rbtn9ts6c-hack-club-bot.vercel.app/301.jpg" width="50%" />
+[^4]: A DIP switch is a package with multiple individual switches like this: <img src="https://cdn.hackclub.com/01a29052-cb72-770c-bbe8-8f52aad00dc6/301.jpg" width="50%" />
 [^5]: These interrupts would be useful if you needed an event notification from the IC (is acceleration > *n*?), or you wanted every single value immediately after it was measured (integrate acceleration to velocity) (AKA Pushing data). In our case, we'll just ask the chip for the acceleration every few hundred milliseconds (AKA Polling data).
 [^6]: See table on page 8 for more info.
 [^7]: I used 1.5k because 1.6ks were unavailable in my size on JLCPCB, anything around that ought to work. Similarly, I used a 4.7k instead of a 5k on the battery pin pull-up.

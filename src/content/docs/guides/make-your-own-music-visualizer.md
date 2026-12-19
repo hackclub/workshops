@@ -10,7 +10,7 @@ topics: [Web]
 difficulty: beginner
 time: "1 hour"
 last_checked: "2026-12-19"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/462777ca0390496fc3a0f61c38f5686c6f6f1acc_image.png"
+thumbnail: "https://cdn.hackclub.com/01a29051-cb1c-7024-95bb-02a4541f37ee/rescue"
 imported: true
 ---
 
