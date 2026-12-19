@@ -20,7 +20,7 @@ The script takes flags too, for scripts and for people who prefer one line: run 
 
 ## The five steps
 
-1. **Choose a topic.** Every guide has one main topic: Web, Games, Hardware, CAD, Bots, Terminal, AI or Clubs. Search the library first. If there's already a guide like yours, improve that one instead.
+1. **Choose a topic.** Every guide has one main topic: Web, Games, Hardware, CAD, Bots, Terminal, AI or Clubs. Search the library first. If there's already a guide like yours, [update that one](/docs/write/update/) instead.
 2. **Make the file.** Use one of the four ways above. [Templates](/docs/write/templates/) give you the sections to fill in.
 3. **Write it.** Follow the [writing style](/docs/write/style/) and [format the text](/docs/write/formatting/). Add pictures and videos with the [media](/docs/write/media/) rules.
 4. **Check it locally.** Run `npm run dev` and open `http://localhost:4321/guides/your-guide-name/`.
