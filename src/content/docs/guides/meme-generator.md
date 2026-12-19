@@ -10,6 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "1 hour"
+last_checked: "2026-12-19"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-qmqu378mz.vercel.app/0image.png"
 imported: true
 ---
@@ -76,7 +77,7 @@ Let's start by making a structure for our Meme Generator website.
 
     ```html
     <textarea id="bottom-text"></textarea>
-    Text size: <input type="range" id="top-text-size-input" min="0.05" max="0.25" value="0.15" step="0.01">
+    Text size: <input type="range" id="bottom-text-size-input" min="0.05" max="0.25" value="0.15" step="0.01">
     ```
 
     Here, the `min` is the minimum text size, `max` is the maximum text size, `value` is the default value and the `step` argument is the stepping interval or the precision of the slider.

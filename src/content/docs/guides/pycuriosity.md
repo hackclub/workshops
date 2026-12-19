@@ -12,6 +12,7 @@ difficulty: beginner
 time: "40 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-8qn1gonwl-hack-club-bot.vercel.app/0mars.jpg"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 :::caution[Some tools have changed]
@@ -384,7 +385,7 @@ def explore_mars_rover_photos(file_name, date):
     file_name = f"mars{file_extension}"
     image = requests.get(image_url, timeout=TIMEOUT)
 
-    with open(file_name, 'wb', encoding=None) as file:
+    with open(file_name, 'wb') as file:
         file.write(image.content)
     
     # Return the API response status code

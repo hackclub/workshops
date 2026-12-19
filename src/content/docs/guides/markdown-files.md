@@ -13,6 +13,7 @@ ysws: highway
 topics: [Web]
 difficulty: beginner
 time: "30 minutes"
+last_checked: "2026-12-19"
 imported: true
 finish: false
 ---
@@ -54,21 +55,13 @@ Its pretty easy once you get the hang of it.
 ### New Lines
 
 ---
-You cant just press the enter key to start a new line in a markdown.\
-You need to use these things called backward slashes. Its like a forward slash, but backwards.
+In Markdown, a single newline is usually treated like a space, so the text continues on the same paragraph when rendered. Start a new paragraph by leaving a blank line. To force a line break without starting a new paragraph, end the line with two spaces or a backslash.
 
 ```
-hi\
-how are you?
+First line\
+Second line
 ```
-This is what it looks like to use a backward slash.\
-You should still press enter between lines so its easier to read when editing.\
-The Backward Slash can be found above the enter button.
-
-If you dont put back slashes, your sentences would look like this:\
-hi
-how are you?
-I am great thanks!
+The backslash is written at the end of the first line. You can also use two spaces there, though trailing spaces can be hard to see in an editor.
 
 #### Paragraph breaks
 
@@ -197,14 +190,10 @@ Like so:\
 
 
 
-#### Line breaks
+#### Horizontal rules
 
 ---
-Line breaks can be added with `---`
----
-Looks like that^
-
-Any line directly above a break will become a title, put a line space inbetween to make it not happen
+Three or more hyphens on a line by themselves create a horizontal rule, which visually separates sections. They do not create a line break within a paragraph.
 
 ---
 

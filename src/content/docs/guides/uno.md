@@ -1,18 +1,23 @@
 ---
-title: "Uno"
-description: "Specs of the Arduino Uno"
-type: workshop
+title: "Arduino Uno Rev3 Reference"
+description: "Reference specs for the Arduino Uno Rev3, with links to the separate Uno R4 boards."
+type: guide
 authors:
   - { name: "Athulbless", github: "Athulbless" }
 source: "https://workshops.hackclub.com/uno/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
+tags: ["Arduino Uno Rev3", "Reference"]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+finish: false
+last_checked: 2026-12-19
 ---
 
-- Reference: [www.arduino.cc](https://www.arduino.cc)
+- Reference: [Arduino Uno Rev3](https://docs.arduino.cc/hardware/uno-rev3/)
+
+This page covers the **Arduino Uno Rev3**, based on the ATmega328P. It does not describe the **Uno R4 Minima** or **Uno R4 WiFi**; those are separate boards with different microcontrollers. See the official pages for the [Uno R4 Minima](https://docs.arduino.cc/hardware/uno-r4-minima/) and [Uno R4 WiFi](https://docs.arduino.cc/hardware/uno-r4-wifi/).
 
 ![arduino uno](https://cdn.hackclub.com/rescue?url=https://cloud-91tpnpgls-hack-club-bot.vercel.app/0arduino-uno.jpg)
 

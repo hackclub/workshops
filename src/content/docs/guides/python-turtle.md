@@ -10,6 +10,7 @@ topics: [Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"
+last_checked: "2026-12-19"
 imported: true
 ---
 
@@ -41,7 +42,7 @@ Now, lets make the turtle move around canvas! Try using backward(distance) as we
 ```python
 from turtle import *
 
-speed(11)
+speed(10)
 shape("turtle")
 
 forward(100)
@@ -56,8 +57,8 @@ forward(50)
 Here's how that code works:
 
 - `from turtle import *` tells Python we want to use the `turtle` library, a collection of code we can use to draw on the screen. Using a library means we can save time.
-- `speed()` sets the speed of the turtle, it take a value between 1 and 11 (11 is the fastest, 1 is the slowest).
-- `shape()` we are using the "turtle" shape, but it can also take the values "arrow", "cicle", "square", "triangle" or "classic".
+- `speed()` sets the drawing speed. It accepts values from 0 to 10; 1 is slow and 10 is fast, while 0 disables animation.
+- `shape()` sets the turtle's shape. Common values include "arrow", "turtle", "circle", "square", "triangle" and "classic".
 
 ```python
 from turtle import *
@@ -93,7 +94,7 @@ There are many instructions like left() and forward(). These instructions are ca
 | Method          | Parameter                              | Description                                                                 | Example             |
 | --------------- | -------------------------------------- | --------------------------------------------------------------------------- | ------------------- |
 | turtle()        | None                                   | Creates and returns a new turtle object                                     |
-| shape()         | shape name                             | Should be ‘arrow’, ‘classic’, ‘turtle’ or ‘circle’                          | shape(turtle)       |
+| shape()         | shape name                             | Should be ‘arrow’, ‘classic’, ‘turtle’ or ‘circle’                          | shape("turtle")    |
 | turtle.speed()  | speed – an integer in the range 0..10  | set the speed of turtule                                                    | turtle.speed(9)     |
 | penup()         | None                                   | Picks up the turtle's Pen                                                   |
 | right()         | value of angle is degree               | Turns the turtle clockwise                                                  | turtle.right(45)    |
@@ -124,8 +125,6 @@ The backward() function moves the turtle _distance_ several steps in **opposite 
 The right() function will change the current direction clockwise by _angle_ degrees. If you imagine being above the turtle looking down, the turtle turning right looks like it is turning clockwise. The turtle will not move; it will only change the direction it is facing.
 
 This example moves the turtle forward, then turns right by 90 degrees, then moves forward again:
-
-This example moves the turtle forward, then turns left by 90 degrees, then moves forward again:
 
 ```python
 from turtle import *
@@ -164,11 +163,11 @@ goto(-50, -50)
 
 ### setx(_x_)
 
-The goto() function will immediately move the turtle to the given _x_ coordinate. The turtle's y coordinate will stay the same. If the pen is down (see pendown() and penup()) a line will be drawn from the previous coordinates to the new coordinates.
+The setx() function moves the turtle to the given _x_ coordinate while keeping its y coordinate unchanged. If the pen is down (see pendown() and penup()), a line is drawn from the previous position to the new one.
 
 ### sety(_y_)
 
-The goto() function will immediately move the turtle to the given *y *coordinate. The turtle's x coordinate will stay the same. If the pen is down (see pendown() and penup()) a line will be drawn from the previous coordinates to the new coordinates.
+The sety() function moves the turtle to the given _y_ coordinate while keeping its x coordinate unchanged. If the pen is down (see pendown() and penup()), a line is drawn from the previous position to the new one.
 
 ### setheading(_heading_)
 

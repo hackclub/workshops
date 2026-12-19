@@ -5,7 +5,10 @@ topics: [Terminal]
 difficulty: beginner
 time: "1-3 days"
 source: https://github.com/hackclub/tty/blob/main/guides/start.mdx
-license: "No license in the source repo"
+license: MIT
+ysws: tty
+credits:
+  - { name: "Hack Club", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/tty" }
 finish: false
 ---
 
@@ -87,3 +90,5 @@ Share your link from `/me/refer` (or `hc refer`). A referral becomes active once
 ## Stuck?
 
 Ask in #tty on the Hack Club Slack, or open `hc chat` in the terminal.
+
+Adapted from the original guide by Hack Club ([source](https://github.com/hackclub/tty/blob/main/guides/start.mdx)), copyright (c) 2026 Hack Club. The source [MIT License](/licenses/tty-MIT.txt) is included here.

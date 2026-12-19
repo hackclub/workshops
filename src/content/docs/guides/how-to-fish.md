@@ -11,6 +11,7 @@ topics: [Terminal]
 difficulty: beginner
 time: "2 hours"
 imported: true
+last_checked: 2026-12-19
 ---
 
 Learn the basics of the fish scripting language!
@@ -433,7 +434,7 @@ There's nothing to implement this chapter, just make sure your code now also rea
 
 ## Parsing CSV
 
-CSV is a format to store tables of data. It's a very simple format, and is readable as plaintext. It consists of rows and columns, where each column is separated by a comma, and each row is separated by a newline. For instance,
+CSV stores tables of data as text. Simple files often use commas between columns and newlines between rows, like this:
 ```
 column1,column2,column3
     1,2,3
@@ -441,7 +442,13 @@ column1,column2,column3
     
 ```
 
-This makes it relatively easy to parse! For our next exercise, we will implement the parsing of CSV files.
+This workshop builds a deliberately simplified parser by splitting lines and
+fields. It handles simple CSV only: fields must not contain commas or newlines,
+and the parser does not interpret quoted fields or escaped quotes. Real CSV
+files can use quotes to include commas, newlines, and quote characters inside a
+field, so use a CSV library for files that may contain those cases.
+
+For the next exercise, we will implement this simplified parser.
 
 ### Exercise 5
 

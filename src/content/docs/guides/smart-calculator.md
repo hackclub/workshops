@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-p6k9fe5b9.vercel.app/0smart-calc.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -88,7 +89,7 @@ LCM and HCF are a bit of a different story. Because there's no single operator t
 # LCM
 def lcm(a,b):
   L=a if a>b else b
-  while L<=A*b:
+  while L<=a*b:
     if L%a==0 and L%b==0:
       return L
     L+=1
@@ -148,7 +149,7 @@ operations = {
   'MINUS': sub,
   'DIFFERENCE': sub,
   'LCM': lcm,
-  'HFC': hfc,
+  'HCF': hcf,
   'PRODUCT': mul,
   'MULTIPLY': mul,
   'MULTIPLICATION': mul,
@@ -211,8 +212,8 @@ while True:
     if word.upper() in operations.keys():
       try:
         l = extract_from_text(text)
-	r = operations[word.upper()] (l[0], l[1])
-	print(r)
+        r = operations[word.upper()](l[0], l[1])
+        print(r)
       except:
         print('something went wrong and i couldnt parse your input, plz enter again!!')
       finally:

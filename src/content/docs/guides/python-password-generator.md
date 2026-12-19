@@ -1,6 +1,6 @@
 ---
-title: "Password Generation with Python"
-description: "Learn about cybersecurity by making a password generator in Python!"
+title: "Password Hashing Demo with Python"
+description: "Explore password hashing by building a toy local sign-up and sign-in program."
 type: workshop
 authors:
   - { name: "0-0hyun", github: "0-0hyun" }
@@ -12,21 +12,17 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-mkfjdskv8.vercel.app/068747470733a2f2f636c6f75642d6f763636733978726c2e76657263656c2e6170702f30616e73695f73616d706c655f70726f6772616d5f6f75747075742e706e67.png"
 imported: true
+last_checked: "2026-12-19"
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::note[Setup]
+This example uses only Python's standard library. Create a file named `main.py` in a project folder and run it with `python main.py` (or `python3 main.py`, depending on your system).
 :::
 
-Have you ever wanted to learn how exactly passwords are generated? In this workshop, we're going to dive deep into cybersecurity, and along the way we'll make a secure password generator with Python.
-
-Final demo and code
+This workshop builds a small local sign-up and sign-in demo to introduce password hashing. It does **not** generate passwords and must not be used to protect real accounts or store real passwords. The example uses a hard-coded shared salt, stores one hash in a local file, and omits the safeguards a real authentication system needs.
 
 ## Setting up
-
-We're going to use [repl.it](https://repl.it), a free, online code editor, to write the code for this project. Get started by visiting [repl.it/languages/python3](https://repl.it/languages/python3).
-
-Once your repl spins up, you should be dumped into an empty file called `main.py`. This is where you'll be writing all of the code for this project. Now we're ready to start coding!
+Create the `main.py` file as described above. Now we're ready to start coding!
 
 ## Writing code
 
@@ -36,7 +32,7 @@ Start by importing the `hashlib` module from the built-in Python library.
 import hashlib
 ```
 
-This will allow us to hash and salt our passwords using a popular hashing algorithm called SHA256.
+This module includes functions for cryptographic hashes and password-based key derivation. In this example, PBKDF2-HMAC uses SHA-256 as its underlying hash.
 
 Under the import statement, add:
 
@@ -52,7 +48,7 @@ After getting the user's choice, ask them for their password:
 pwd = input("Password: ")
 ```
 
-For now, we're going to store the password in plaintext in a temporary variable. But as you'll find out in a second, we'll need to do a lot more than that if we want our password generator to be secure.
+For this example, we temporarily keep the entered password in a variable so we can derive a value from it before saving anything.
 
 Under the last line you wrote, add this:
 
@@ -60,24 +56,22 @@ Under the last line you wrote, add this:
 pwd = hashlib.pbkdf2_hmac('sha256', pwd.encode('utf-8'), b'salt', 100000)
 ```
 
-This creates a SHA256 hash of the password and adds a "salt" at the end.
+This derives a key from the password with PBKDF2-HMAC using SHA-256, the salt `b'salt'`, and 100,000 iterations. A salt is an additional value used as an input to the derivation; it is not appended to the password. This fixed salt is only for the demonstration. Real systems generate a unique random salt for each password and store it with the derived hash.
 
-Note that we are resetting the `pwd` variable so that the raw string password is deallocated from memory, and is therefore unhackable.
+Reassigning `pwd` does not guarantee that the original password has been erased from memory. It only replaces the variable's current value.
 
 - The `pbkdf2_hmac()` function's first parameter is the way we will hash the password. In our case, we use the SHA256 method.
 - The second parameter is the string we want to hash. In our case, it's the `pwd` variable. We have to encode this to 'utf-8' before passing it into the hash function.
 - The next parameter is the salt we want. We use the 'b' character before the string to convert it to bytes.
-- The final parameter in the hash function is the length of the derived key. This is unimportant for this workshop and a little beyond the scope, so in the interest of keeping this workshop consise, I will not be going into what this derived key parameter does.
+- The fourth parameter is the iteration count. More iterations make each guess more expensive. The optional key length is a separate fifth parameter, which this example leaves at its default.
 
 Now WHAT the hanky panky is all this????
 
 ![fungal colony meme](https://cdn.hackclub.com/rescue?url=https://cloud-a60gl1dm4.vercel.app/0a9ltpez5bptc3epxmspk.jpeg)
 
-To understand hashing, you first need to know what encryption is. Every character on your keyboard (yes, look down at your keyboard) is assigned to an integer value, which is called an ASCII value. When someone encrypts a file, they will generally turn the characters held within a file into their ASCII values, and increment them in some way. So basically, if the character 'A' is in an encrypted file, it might look like 'C'. Of course, these files cannot be understood by humans after encryption, so people use decrypters to get encrypted files back into their normal ASCII form.
+Unlike encryption, which is designed to be reversed with a key, a cryptographic hash is designed to be one-way. Password systems use a slow password-derivation function with a unique salt, then compare the stored derived value with the value calculated at sign-in. A weak or common password can still be guessed, so hashing alone does not make an account safe.
 
-Simply put, hashing is a form of encryption that involves converting a piece of data to another format that makes it computationally infeasible to decrypt. More broadly, a hashing algorithm is a type of [trapdoor function](https://en.wikipedia.org/wiki/Trapdoor_function). For passwords specifically, that means that you can super-easily run a password through a hashing algorithm, and if an attacker were to find the password, it would be impossible for them to convert the hashed string back into a password. The cool thing about hashing is that the same string will always result in the same hash—for example, `password`, when run through the SHA256 hashing algorithm, will always output `5E884898DA28047151D0E56F8DC6292773603D0D6AABBDD62A11EF721D1542D8`. This is how websites know if your password is correct or not even if it's stored as a hash in their database. This is also why websites make such a big deal about you choosing a "secure" password and enabling multi-factor authentication—if your password is common or easy to [brute-force attack](https://www.varonis.com/blog/brute-force-attack/), hashing doesn't make a big difference.
-
-Salting is an extra level of security that adds randomness to each password. It basically adds a unique string to the password that is hashed along with it.
+Salting means using a unique random value as an additional input for each password. This example's fixed `b'salt'` value is not a unique salt and should not be copied into an actual authentication system.
 
 ![HashingDiagram](https://cdn.hackclub.com/rescue?url=https://cloud-68emkaq6o.vercel.app/0hash-plus-salt-1-1024x516.png)
 
@@ -89,7 +83,7 @@ The `pbkdf2_hmac()` function returns bytes, so we need to convert these bytes to
 pwd = pwd.hex()
 ```
 
-The `hex()` function digests a bunch of bytes and returns a string!
+The `hex()` method returns a string containing the hexadecimal representation of those bytes.
 
 After that, we will check for what to do based on the player's initial input, which we stored in the `choice` variable. To do so, we will be using the flow control 'if' statement:
 
@@ -268,12 +262,12 @@ Here's the result of running your code:
 
 ## Hacking 🚀
 
-Woohoo! You have successfully created a secure password system! You can use this to create secure login pages and sign up pages without ever getting hacked!
+You have completed a toy local sign-up and sign-in demo. It is not a secure password system and must not be used for real accounts or real credentials.
 
 If you want to take this project even further, here are a few examples of ways you can do so:
 
 - This example prints out the hashed password in both byte format and string format for you to see and compare!
-- This example stores the hashed password using a different hash algorithm (md5) and a custom salt!
-- This example takes this workshop to the next level, using repl.it's database system, repldb. It stores the hashed passwords,  using the username as a key. Then, a user can sign into their account, but only with the correct password.
+- Experiment with how a unique random salt is generated and stored alongside a derived password hash. Do not use MD5 for password storage.
+- Extend the demo with usernames and multiple stored records. For any real authentication system, use a well-maintained authentication library or framework rather than building password storage yourself.
 
 Happy hacking!

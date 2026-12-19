@@ -5,7 +5,10 @@ topics: [Games]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/pixl/blob/main/docs/290-pixel-art.md
-license: "No license in the source repo"
+license: MIT
+ysws: pixl
+credits:
+  - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
 ---
 
 # Pixel art guide
@@ -36,3 +39,5 @@ A small canvas forces you to work on the silhouette, which is the thing people a
 ## Exporting for projects
 
 Export PNGs at 1x, their real size. Scale them up in CSS with `image-rendering: pixelated;` or in your engine's import settings, so they stay sharp instead of going blurry.
+
+Adapted from the original guide by Pixl ([source](https://github.com/hackclub/pixl/blob/main/docs/290-pixel-art.md)), copyright (c) 2026 Pixl. The source [MIT License](/licenses/pixl-MIT.txt) is included here.

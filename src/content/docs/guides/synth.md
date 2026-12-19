@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-eauokmvh8-hack-club-bot.vercel.app/0demo-6.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -111,12 +112,11 @@ Let's add some code to make Tone do something simple. Try putting this into your
 
 ```html
 <script>
-  Tone.start();
   const synth = new Tone.Synth().toDestination();
 </script>
 ```
 
-In the first line, we initialized Tone.js with `Tone.start()`. After that, we call our function and created a new synthesizer to emit our sounds.
+This creates a synthesizer. Browsers only allow audio to start after a user action, so we will call `Tone.start()` when the pad is pressed.
 
 This is what you should have until now:
 
@@ -148,7 +148,6 @@ This is what you should have until now:
   <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.9/Tone.js"></script>
 
   <script>
-    Tone.start();
     const synth = new Tone.Synth().toDestination();
   </script>
 </html>
@@ -161,10 +160,10 @@ Ok, now we need a way to turn our tone on and off. We're going to do that by cre
 First, add the `down` and `up` functions:
 
 ```js
-Tone.start();
 const synth = new Tone.Synth().toDestination();
 
-function down(event) {
+async function down(event) {
+  await Tone.start();
   synth.triggerAttack(400);
 }
 function up(event) {
@@ -175,11 +174,11 @@ function up(event) {
 Now let's listen for `pointerdown` and `pointerup` events on our pad element. First we need to find the pad using `document.getElementById`:
 
 ```js
-Tone.start();
 const synth = new Tone.Synth().toDestination();
 var pad = document.getElementById('pad'); // <--
 
-function down(event) {
+async function down(event) {
+  await Tone.start();
   synth.triggerAttack(400);
 }
 function up(event) {
@@ -190,11 +189,11 @@ function up(event) {
 Then we add two listeners to the pad element:
 
 ```js
-Tone.start();
 const synth = new Tone.Synth().toDestination();
 var pad = document.getElementById('pad');
 
-function down(event) {
+async function down(event) {
+  await Tone.start();
   synth.triggerAttack(400);
 }
 function up(event) {
@@ -216,7 +215,8 @@ To do that, we need to know where the pointer is.
 Our `down` function takes in a variable called `event`, which contains data about our click—including where it happened. To get the number of pixels from the left side of the page, we use `event.pageX`. Get that value and plug it into `synth.triggerAttack` like so:
 
 ```js
-function down(event) {
+async function down(event) {
+  await Tone.start();
   var x = event.pageX;
   synth.triggerAttack(x);
 }
@@ -313,7 +313,8 @@ Your whole `script` section should now look like this:
   var pad = document.getElementById('pad');
   var label = document.getElementById('label');
 
-  function down(event) {
+  async function down(event) {
+    await Tone.start();
     var x = event.pageX;
     synth.triggerAttack(x);
     label.innerHTML = Math.round(x) + 'Hz';
@@ -337,12 +338,12 @@ Now to add that drag feature. For this we need one more function like `up` and `
 ```js
 function move(event) {
   var x = event.pageX;
-  synth.setNote(x);
+  synth.frequency.value = x;
   label.innerHTML = Math.round(x) + 'Hz';
 }
 ```
 
-Notice that this one looks a lot like `down`. It gets the X position of the pointer, and sets the label text to match the pitch. The only difference is that it calls `synth.setNote(x)` instead of `synth.triggerAttack(x)`, since we're just _changing_ the pitch—not starting a new note.
+Notice that this one looks a lot like `down`. It gets the X position of the pointer, and sets the label text to match the pitch. The only difference is that it updates `synth.frequency.value`, since we're just _changing_ the pitch—not starting a new note.
 
 Like `up` and `down`, we also need a listener for `move`:
 
@@ -389,7 +390,8 @@ Now your script section should look something like this:
   var label = document.getElementById('label');
   var dragging = false;
 
-  function down(event) {
+  async function down(event) {
+    await Tone.start();
     dragging = true;
     var x = event.pageX;
     synth.triggerAttack(x);
@@ -403,7 +405,7 @@ Now your script section should look something like this:
   function move(event) {
     if (dragging) {
       var x = event.pageX;
-      synth.setNote(x);
+      synth.frequency.value = x;
       label.innerHTML = Math.round(x) + 'Hz';
     }
   }
@@ -465,7 +467,8 @@ For reference, here's my whole `index.html` file at the end of writing this:
     var label = document.getElementById('label');
     var dragging = false;
 
-    function down(event) {
+    async function down(event) {
+      await Tone.start();
       dragging = true;
       var x = event.pageX;
       synth.triggerAttack(x);
@@ -479,7 +482,7 @@ For reference, here's my whole `index.html` file at the end of writing this:
     function move(event) {
       if (dragging) {
         var x = event.pageX;
-        synth.setNote(x);
+        synth.frequency.value = x;
         label.innerHTML = Math.round(x) + 'Hz';
       }
     }

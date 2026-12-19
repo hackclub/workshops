@@ -9,10 +9,11 @@ license: "CC BY-SA 4.0"
 topics: [Hardware]
 difficulty: beginner
 time: "45 minutes"
+last_checked: 2026-12-19
 imported: true
 ---
 
-- Reference: [www.arduino.cc]()
+- Reference: [Arduino language reference](https://docs.arduino.cc/language-reference/)
 
 ## Required Materials
 
@@ -21,8 +22,9 @@ imported: true
 - Breadboard
 - Jumper Wires
 - An LED
+- A 330 Ω resistor
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/0kit.jpg)
+![Arduino Uno, USB cable, breadboard, jumper wires, LED and resistor](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/0kit.jpg)
 
 # Let’s Get Started
 
@@ -30,9 +32,9 @@ imported: true
 
 > Installing The IDE
 
-Download the appropriate Arduino IDE for your platform from the [Arduino website](https://www.arduino.cc/en/Main/Software)
+Download the current Arduino IDE for your platform from the [Arduino software page](https://www.arduino.cc/en/software/).
 
-Install the IDE just like you install any other software. The drivers for the boards will be included.
+Install and open the IDE. If your computer needs a USB-to-serial driver for your board, install the driver recommended by the board manufacturer.
 
 ## Step 2
 
@@ -42,19 +44,19 @@ The code we need comes with the Arduino IDE.
 
 Open File>Examples>Basics>Blink
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/3uno_load_blink.jpg)
+![Opening the Blink example in the Arduino IDE](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/3uno_load_blink.jpg)
 
 ## Step 3
 
 > Select your board type and port
 
-You'll need to select the entry in the Tools > Board menu that corresponds to your Arduino or Genuino board
+Select **Arduino Uno** from the board selector or from **Tools → Board**.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/2uno_boardtype.jpg)
+![Selecting Arduino Uno as the board](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/2uno_boardtype.jpg)
 
-Select the serial device of the board from the Tools | Serial Port menu. This is likely to be COM3 or higher (COM1 and COM2 are usually reserved for hardware serial ports). To find out, you can disconnect your board and re-open the menu; the entry that disappears should be the Arduino or Genuino board. Reconnect the board and select that serial port.
+Select the serial port that appears when you connect the board from **Tools → Port**. If several ports are listed, disconnect the board and check which port disappears, then reconnect it and select that port.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/4uno_port.jpg)
+![Selecting the port for the connected Arduino](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/4uno_port.jpg)
 
 ## Step 4
 
@@ -62,14 +64,12 @@ Select the serial device of the board from the Tools | Serial Port menu. This is
 
 Now, simply click the "Upload" button in the environment. Wait a few seconds - you should see the RX and TX LEDs on the board flashing. If the upload is successful, the message "Done uploading." will appear in the status bar.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/5uno_upload.png)
+![The IDE's Upload button](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/5uno_upload.png)
 
-A few seconds after the upload finishes, you should see the pin 13 (L) LED on the board start to blink (in orange). If it does, **congratulations!** **You've gotten Arduino or Genuino up-and-running**. If you have problems, please see the [troubleshooting suggestions](https://www.arduino.cc/en/Guide/Troubleshooting)
+A few seconds after the upload finishes, the built-in **L** LED should blink. If it does, the board and IDE are working. If not, see Arduino's [troubleshooting guide](https://support.arduino.cc/hc/en-us).
 
 ## Blink!
 
-Now connect the positive terminal (Longer lead) of the LED to Pin 13 (L) on the Arduino. Connect the negative terminal (Shorter lead) to GND. Your LED should begin to blink in unison with the built-in light.
+Connect the longer lead of the external LED to pin 13 **through the 330 Ω resistor**. Connect the shorter lead to GND. The resistor must be in series with the LED; do not connect the LED directly to the pin. It should blink in time with the built-in L LED.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/1title.gif)
-
-**Note: Adding a 330 ohm resistor to the circuit is highly recommended to prevent the LED from burning off.**
+![External LED wired in series with a resistor between pin 13 and ground](https://cdn.hackclub.com/rescue?url=https://cloud-pbeyhqa20-hack-club-bot.vercel.app/1title.gif)

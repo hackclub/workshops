@@ -7,14 +7,15 @@ authors:
 source: "https://workshops.hackclub.com/nextjs_starter/"
 license: "CC BY-SA 4.0"
 topics: [Web]
-languages: ["JavaScript", "HTML", "Go"]
+languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "1 hour"
 imported: true
+last_checked: "2026-12-19"
 ---
 
-:::caution[Some tools have changed]
-Glitch no longer hosts projects, so use another host, such as [GitHub Pages](https://pages.github.com), where it mentions Glitch.
+:::note[Setup update]
+This workshop uses the Next.js Pages Router (`pages/`). The original Glitch starter is no longer available. Create a current Next.js project with `npx create-next-app@latest my-shopping-list`; when prompted, choose JavaScript, choose **No** for the App Router, and keep the `pages/` directory at the project root. Then run `cd my-shopping-list` and `npm run dev`, and open `http://localhost:3000`.
 :::
 
 Hi there! This workshop is an introduction to [React.js](https://react.dev) using [Next.js](https://nextjs.org). It assumes you have some familiarity with HTML and JavaScript, as well as programming functions like functions, objects, arrays, and classes, but you should be able to follow along regardless. If you're having trouble, feel free to ask in the [Hack Club Slack](https://hackclub.com/community)!
@@ -65,12 +66,12 @@ JSX tip: when you’re passing a string (text) value to a prop, you can use quot
 
 So far we’ve just been looking at React. [Next.js](https://nextjs.org) is a framework built to make building React-based web apps way easier. It handles setting up multiple pages, starting a server, and a bunch of super complex setup in the background. [A whole bunch](https://nextjs.org/showcase/) of major companies use it—it even powers parts of GitHub.
 
-You’ve been reading long enough; let’s open up your development environment. Get started with a super simple template on [Glitch](https://glitch.com): go to [https://glitch.com/~hackclub-next-starter](https://glitch.com/~hackclub-next-starter), click “Remix” & you can get started. Click “Show” to see the live website (it’ll take a moment to get running the first time).
+You’ve been reading long enough; let’s open your development environment. Follow the setup note above to create a Next.js project with the Pages Router, then open its `pages/index.js` file. The development server will refresh the page as you save changes.
 
 Looking around the project, there are two important files:
 
 - `pages/index.js`. To make a page on your site with Next.js, instead of an `index.html` file, we’ll have a `pages` folder and put `index.js` inside of it. Want an /about page? Add `about.js`.
-- `package.json`. In a JavaScript-based project, we set up this file to define dependencies known as “packages”—bundles of code from other developers we need for our project to run. You’ll see we’re requiring `next`, `react`, & `react-dom` (that last one’s the “adapter” to run React on the web). Glitch handles automatically installing the dependencies and running the app for us.
+- `package.json`. In a JavaScript-based project, this file defines dependencies (“packages”) and scripts. `create-next-app` installs Next.js, React, and React DOM and adds the `dev` script we used to run the app.
 
 At its most basic, a page with Next.js (so a file like `pages/index.js`) looks like this. What gets rendered on the page goes inside the “default export” of the file.
 
@@ -123,14 +124,12 @@ export default () => (
     <Article title="Hello Hack Club!" author="@zachlatta" />
     <Article title="Goodbye Hack Club :(" author="@lachlanjc" />
     {/*Try adding another article!*/}
-    <Link href="/shopping">
-      <a>Let’s go shopping</a>
-    </Link>
+    <Link href="/shopping">Let’s go shopping</Link>
   </main>
 )
 ```
 
-The `Link` component makes whatever we click on go that page, then the `<a>` tag is the actual HTML element that’ll appear on our page.
+The `Link` component renders a link to that page. In current Next.js versions, put the link text directly inside `Link`; an extra `<a>` child is not required.
 
 ### Building a shopping list page
 

@@ -1,6 +1,6 @@
 ---
-title: "IOT with Arduino"
-description: "Control your arduino from a website with the help of Node js."
+title: "IoT with Arduino"
+description: "Control an Arduino servo from a web page using Node.js."
 type: workshop
 authors:
   - { name: "bajpai244", github: "bajpai244" }
@@ -11,9 +11,10 @@ languages: ["JavaScript"]
 difficulty: beginner
 time: "1.5 hours"
 imported: true
+last_checked: 2026-12-19
 ---
 
-This workshop will introduce you to the world of IoT ( Internet of things ). It will be a very short and simple workshop and can be completed within 30 minutes!
+This workshop introduces the Internet of Things (IoT) by controlling a servo from a web page. Plan for about 1.5 hours to complete the steps.
 
 ## Resources
 
@@ -41,7 +42,7 @@ You don't need to be a guru in any of them, so a beginner with basic knowledge o
 
 You will require the following things to complete this workshop:
 
-1. Arduino IDE ( it is free to download , download it from [here](https://www.arduino.cc/en/main/software#download) )
+1. Arduino IDE (free; download it from [arduino.cc](https://www.arduino.cc/en/software/))
 
 2. Arduino Uno
 

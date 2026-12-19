@@ -11,6 +11,7 @@ languages: ["JavaScript"]
 difficulty: beginner
 time: "20 minutes"
 imported: true
+last_checked: 2026-12-19
 ---
 
 Welcome to the workshop. This is part 1 of the functional programming with js series, this workshop will discuss what is functional programming, why we need it?, and the basics of functional programming.
@@ -82,7 +83,7 @@ The reason I am telling you about it is a lot of time functional programming is 
 
 ## What makes a language a Functional Programming language?
 
-Although there can be a lot of specifications on what makes a language functional, for simplicity’s sake considered any programming language which has [higher-order functions](https://medium.com/javascript-scene/higher-order-functions-composing-software-5365cf2cbe99)  **is a functional programming language.**
+There is no single feature that makes a language functional. Many languages, including JavaScript, support functional programming styles. [Higher-order functions](https://medium.com/javascript-scene/higher-order-functions-composing-software-5365cf2cbe99)—functions that accept or return other functions—are one useful tool for this style.
 
 ## What are higher order functions?
 
@@ -90,22 +91,22 @@ Higher-order functions are functions that can either or both take a _function as
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-3cfa7ltpu.vercel.app/0image.png" alt="Higher order function Image" width="450px" />
 
-Higher-order functions exist in JavaScript which makes it eligible to qualify as a functional programming language.
+JavaScript supports higher-order functions, so you can use functional programming techniques in it.
 
-## Functional programming does not allow loops!
+## Functional style and loops
 
-I know it is hard to believe,  but when you are writing your code functional programming paradigm then you don't use loops!
+Functional programming does not prohibit loops. A functional style often favors transforming data with functions such as `map`, `filter`, and `reduce`, or using recursion, instead of changing loop variables and state directly.
 
 <img src="https://media.giphy.com/media/ylMF2SwbAotLa/giphy.gif" alt="What do I do then GIF" width="" />
 <br/><br/>
 
 ### So, what do I use instead of loops then?
 
- We use **Higher-order functions and recursion** to mimic loops. Loops are ugly and make code hard to understand. So, we use Higher-order functions and recursion for the job, which makes our code a lot more cleaner!
+ Higher-order functions and recursion are common alternatives to explicit loops. They are useful when they make a transformation clearer; a loop can still be appropriate when it is easier to understand.
 
  <img src="https://cdn.hackclub.com/rescue?url=https://cloud-2tzqnkbqc.vercel.app/0image.png" alt="programming without loops image" width="400px" />
 
- We will be using a Javascript library ( will discuss it in a later section of this workshop ) to assist us in writing functional programming code and mimic this behavior!
+ JavaScript's array methods let us write this style without an extra library. The next part of this workshop introduces Ramda as an additional set of functional helpers.
 
  Let me give you an example of what it will look like, these topics are discussed in details in the latter part of this series, this example will be more than enough to show you how clean functional programming can make your code look.
 
@@ -119,7 +120,7 @@ const squares = []  // will store the squares of the numbers of array numbers
 let i;
 
 for (i = 0; i < numbers.length; i++) {
-    squares[i] = numbers[i]*2
+    squares[i] = numbers[i] * numbers[i]
 }
 
 for (i = 0; i < squares.length; i++) {
@@ -134,7 +135,7 @@ The below is a program to print squares of elements of an Array, it is implement
 
 const numbers = [1, 2, 3, 4, 5]
 
-const squares = numbers.map(ele => ele * 2) // stores the squares of the numbers of array numbers
+const squares = numbers.map(ele => ele * ele) // stores the squares of the numbers of array numbers
 
 squares.forEach((square, i) =>
     console.log("The square of", numbers[i], "is =", square))
@@ -142,32 +143,32 @@ squares.forEach((square, i) =>
 ```
 ### What is map and foreach doing here?
 
-You don’t need to worry about them, **they are Higher-order functions to mimic loops.** We will be discussing the programming part from the next part of the series. There they will be made more clear.
+`map` transforms each array element into a new value, while `forEach` runs a callback for each element. Both accept functions as arguments, so they are higher-order functions. They are useful alternatives to some loop-based code, though they do not make every loop unnecessary.
 
-## Functions are Pure!!!
+## Pure functions
 
-In simple words, they only depend on the arguments passed to them and always produce the same output for a give a given input! Meaning you should not use any variable value apart from your function’s input to calculate its output.
+In simple terms, a pure function returns the same result for the same inputs and has no observable side effects. It does not read or change mutable state outside its inputs.
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-3rfz3uikb.vercel.app/0image.png" alt="Pure functions image" width="500px" />
 
-In simple words, they only depend on the arguments passed to them and always produce the same output for a given input! Meaning you should not use any variable value apart from your function’s input to calculate its output.
+Functional programming often favors pure functions because they are easier to reason about and test. Programs can still use state and side effects, usually at clearly defined boundaries such as user input, network requests, and output.
 
-## The data is immutable!
+## Immutable data
 
-In functional programming we create values, which we then provide as inputs to our functions for processing, Now if these functions want to do some transformation to the object’s state, then they create a new object and initialize it with the transformed value.
+Functional programming often favors immutable data: rather than changing an existing value, a transformation returns a new value.
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-gjx9bz2g3.vercel.app/0image.png" alt="Immutablity Image" width="450px" />
 
-This value will be returned by the function without changing the original input object’s state. This gives birth to immutability! ( In the next parts of this series we will elaborate on it via some code examples! )
+This leaves the original input unchanged. The next parts of this series show examples of this pattern.
 
-## No side-effects allowed (:
+## Managing side effects
 
 Changing state outside of a function is referred to as a side effect.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-eklk947ki.vercel.app/0group_5.png" alt="no side-effects image" width="500xp" />
+<img src="https://cdn.hackclub.com/rescue?url=https://cloud-eklk947ki.vercel.app/0group_5.png" alt="no side-effects image" width="500px" />
 
 
-This means, that a function cannot change any state outside of the function. This makes sure that our code is free from the issues that regularly occur in programs due to functions having side effects.
+Functional style tries to keep side effects explicit and limited, rather than claiming that a whole program can never have them. Programs still need effects such as reading input, writing output, and making network requests.
 
 
 ## What is Ramda?

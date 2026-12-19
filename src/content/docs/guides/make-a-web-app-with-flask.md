@@ -1,19 +1,20 @@
 ---
-title: "Make a web app with Flask"
-description: "Make web pages with Python and Flask, and see how a backend answers a request."
+title: "Build a web app with Flask"
+description: "Build a Python web app with Flask routes, templates, forms, and a production-ready deployment path."
 type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
-ysws: phantom
+credits:
+  - { name: "cloudglides", for: "form and deployment guidance adapted from the Embassy guide (MIT)", url: "https://github.com/cloudglides" }
+  - { name: "Hack Club Embassy", for: "additional Flask examples and review checklist (MIT)", url: "https://github.com/hackclub/embassy/blob/main/content/guides/flask.md" }
 topics: [Web]
 languages: [Python, Flask]
 difficulty: beginner
-time: "1 hour"
+time: "2 hours"
 license: "MIT"
 source: "https://github.com/purestellenium/phantom"
+last_checked: 2026-12-19
 ---
-
-# Make a Web App With Flask
 
 ---
 
@@ -164,15 +165,70 @@ As your site grows, use a **base template** to avoid repeating HTML across pages
 
 ---
 
-## Deploying Your Project
+## Add a form
 
-You can use free hosting platforms such as [Vercel](https://vercel.com) to host your project.
+Add `redirect` and `request` to the Flask imports near the top of `app.py`:
+
+```python
+from flask import Flask, redirect, render_template, request
+```
+
+For this example, keep notes in memory. They disappear when the server restarts, so use a database for anything you want to keep:
+
+```python
+notes = []
+
+@app.route("/add", methods=["POST"])
+def add_note():
+    note = request.form.get("note", "").strip()
+    if not note:
+        return "Write a note first.", 400
+    notes.append(note)
+    return redirect("/")
+```
+
+In `index.html`, add the form and list:
+
+```html
+<form action="{{ url_for('add_note') }}" method="post">
+  <label for="note">A note</label>
+  <input id="note" name="note" required>
+  <button type="submit">Add note</button>
+</form>
+
+<ul>
+  {% for note in notes %}
+    <li>{{ note }}</li>
+  {% endfor %}
+</ul>
+```
+
+Update the `/` route to pass the notes to the template:
+
+```python
+@app.route("/")
+def home():
+    return render_template("index.html", user_name="Mustafa", notes=notes)
+```
+
+## Deploying your project
+
+Flask's built-in server is for local development. Do not deploy it with `debug=True`; the debugger can expose your machine and application secrets. On a Linux host, install a production server such as Gunicorn and run `gunicorn app:app`. Follow your hosting provider's current Flask instructions for environment variables, process startup, and HTTPS.
+
+## Before submitting
+
+- Keep secrets out of the repository; use environment variables and add local `.env` files to `.gitignore`.
+- Put the exact install and run commands in your README.
+- Open the deployed link in a private browser window to make sure it works without your login.
+- Write down what broke and what you learned, not only what the finished app does.
 
 *Written by Mustafa*
 
 ---
 
 *Adapted from the guides in [Phantom's repo](https://github.com/purestellenium/phantom) (MIT licence), which build on Hack Club's Horizons guides. The original authors are credited where they wrote the guide.*
+
+The form and deployment material also adapts the MIT-licensed [Embassy Flask guide](https://github.com/hackclub/embassy/blob/main/content/guides/flask.md). Its copyright and permission notice is included in [/licenses/embassy-MIT.txt](/licenses/embassy-MIT.txt).
 
 ---
 

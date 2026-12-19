@@ -9,6 +9,7 @@ license: "none"
 topics: [Web]
 difficulty: beginner
 time: "1 hour"
+last_checked: "2026-12-19"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/462777ca0390496fc3a0f61c38f5686c6f6f1acc_image.png"
 imported: true
 ---
@@ -34,9 +35,16 @@ the web audio API works in a graph formation. you have an input node (which can 
 ![](https://waveform.hackclub.com/public/4webaudiograph.png)
 
 it's easy to set up an audio context like so...
+
+Add a button to the page. It stays disabled until the audio file has loaded, and the click will start playback.
+
+```html
+<button id="start-audio" disabled>Loading audio…</button>
 ```
-window.AudioContext = window.AudioContext || window.webkitAudioContext;
-    const audioContext = new AudioContext();
+
+```
+const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+const audioContext = new AudioContextClass();
 ```
 
 and using the audio context, we'll be able to create our input buffer our analyser. the audio analyser will allow us to get data from the input channel or filter (depending on how you connect it)
@@ -50,14 +58,21 @@ const source = audioContext.createBufferSource();
 
 hmm...our source buffer is currently empty! we'll fetch an mp3 from somewhere, decode it into an audio buffer, and throw it into our source.
 ```
-const decodeAudio = async (url: string) => {
-        const response = await fetch(url);
-        const arrayBuffer = await response.arrayBuffer();
-        return await audioContext.decodeAudioData(arrayBuffer);
-    };
-    
-    source.buffer = await decodeAudio('your_mp3_here.mp3');
-    
+const decodeAudio = async (url) => {
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(`Could not load audio: ${response.status}`);
+    const arrayBuffer = await response.arrayBuffer();
+    return audioContext.decodeAudioData(arrayBuffer);
+};
+
+const startButton = document.querySelector('#start-audio');
+decodeAudio('your_mp3_here.mp3')
+    .then((buffer) => {
+        source.buffer = buffer;
+        startButton.disabled = false;
+        startButton.textContent = 'Start audio';
+    })
+    .catch(console.error);
 ```
 
 let's connect it all together!
@@ -99,9 +114,13 @@ function draw() {
     	requestAnimationFrame(draw);
     }
     
-    // we'll be able to start the source audio using this function!
-    // note that browsers will expect a click before starting an audio source. this is best paired with an onclick event.
-    source.start()
+    // Start playback only after a user action; browsers may suspend audio until then.
+    startButton.addEventListener('click', async () => {
+        await audioContext.resume();
+        source.start();
+        startButton.disabled = true;
+        draw();
+    }, { once: true });
     
 ```
 

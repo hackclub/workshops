@@ -5,7 +5,10 @@ topics: [Games]
 difficulty: beginner
 time: "3 hours"
 source: https://github.com/hackclub/embassy/blob/main/content/guides/gamemaker.md
-license: "No license in the source repo"
+license: MIT
+ysws: embassy
+credits:
+  - { name: "cloudglides", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/cloudglides" }
 ---
 
 # A game in GameMaker
@@ -111,3 +114,5 @@ Run the game (green play button) after every change that affects how it feels. T
 - the exported web build (Project → Export → Web) runs on itch.io
 - the README says which keys to press
 - the journal has screenshots of early, rough versions — reviewers like seeing the project was built, not conjured
+
+Adapted from the original guide by Embassy ([source](https://github.com/hackclub/embassy/blob/main/content/guides/gamemaker.md)), copyright (c) 2026 cloudglides. The source [MIT License](/licenses/embassy-MIT.txt) is included here.

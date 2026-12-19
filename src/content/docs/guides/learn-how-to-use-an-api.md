@@ -9,6 +9,7 @@ topics: [Web]
 difficulty: beginner
 time: "1-1.5 hours"
 source: "https://macondo.hackclub.com/docs/api-homepage"
+last_checked: "2026-12-19"
 ---
 
 By [Nico](mailto:nico@resolution.hackclub.com)
@@ -84,7 +85,7 @@ Make a new folder for the project, and inside it create three empty files: `inde
 
 The first feature is a daily background image from the **APOD** (Astronomy Picture of the Day) API. Sign up for a free API key at [api.nasa.gov](https://api.nasa.gov/) so you don't get rate-limited while testing.
 
-There is **no safe way** to hide an API key in a static HTML/CSS/JS site. The browser can always inspect the source. NASA's APOD key is fine to expose because the API is free and read-only, but for any project that touches paid services or private data, move the API call to a server route or a proxy (Hack Club's [ai.hackclub.com](https://ai.hackclub.com) is a good example). Expose private API keys at your own risk.
+There is **no safe way** to hide an API key in a static HTML/CSS/JS site. The browser can always inspect the source. A public NASA APOD key does not expose private data, but someone else can copy it and use up its request quota. For a key that grants access to private data or paid services, keep it on a server and make the API call through a server route or proxy. Do not put secret keys in browser code.
 
 Start with a normal HTML template that links your CSS and JS:
 
@@ -371,8 +372,10 @@ The HTML and CSS are mostly done already; just style the `#weather` paragraph.
 For the API, use [Open-Meteo](https://open-meteo.com/). It's free, no API key required. Their docs page has a builder you can use to pick the fields you want. To verify you can reach it, paste this URL into your browser, you should see a JSON response:
 
 ```text
-https://api.open-meteo.com/v1/forecast?latitude=40.7&longitude=-74.0&current=temperature_2m,wind_speed_10m,precipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph
+https://api.open-meteo.com/v1/forecast?latitude=40.7&longitude=-74.0&current=temperature_2m,wind_speed_10m&hourly=precipitation_probability&temperature_unit=fahrenheit&wind_speed_unit=mph
 ```
+
+Temperature and wind speed in this request are current conditions. Precipitation probability is an hourly forecast, so request it with `hourly=`. In the JSON response, `hourly.time` and `hourly.precipitation_probability` are parallel arrays; choose the probability at the time you want to display.
 
 Once you've picked your fields, write a function that calls it the same way `getBackground` did, but return the **whole JSON** object this time, not just one property.
 

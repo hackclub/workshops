@@ -14,6 +14,7 @@ languages: ["Go", "Bash", "HTML"]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+last_checked: 2026-12-19
 ---
 
 
@@ -177,10 +178,11 @@ mux.HandleFunc("GET /things/{id}", func(w http.ResponseWriter, r *http.Request) 
     w.Header().Set("Content-Type", "application/json")
     w.WriteHeader(http.StatusNotFound)
     json.NewEncoder(w).Encode(map[string]string{"error": "thing not found"})
+    return
   }
 
 	w.Header().Set("Content-Type", "application/json")
-  w.WriteHeader(http.StatusOk)
+  w.WriteHeader(http.StatusOK)
 	json.NewEncoder(w).Encode(thing)
 })
 ```
@@ -194,6 +196,7 @@ mux.HandleFunc("GET /things/{id}", func(w http.ResponseWriter, r *http.Request) 
   thing, ok := things[id]
   if !ok {
     writeError(w, http.StatusNotFound, "thing not found")
+    return
   }
 
 	writeJSON(w, http.StatusOK, thing)
@@ -202,22 +205,24 @@ mux.HandleFunc("GET /things/{id}", func(w http.ResponseWriter, r *http.Request) 
 
 ## CORS
 
-CORS prevents browsers from making requests to your API unless they're on the same domain as your website. If you want people to be able to use your API directly from browsers, you'll have to add CORS headers. In this case, we'll be implementing our own middleware instead of using an external library.
+CORS controls whether browser JavaScript can read responses from a different origin. Some requests can be sent before the browser checks the response; for other requests, the browser first sends an `OPTIONS` preflight. If your frontend and API use different origins, configure the API to allow the frontend's origin and the methods and headers it needs. In this example, we'll implement simple middleware instead of using an external library.
+
+The example uses `*`, which allows any origin to read responses from this public API. If the API should only be used by a particular frontend, replace `*` with that frontend's origin. A wildcard origin cannot be used with credentialed requests.
 
 ```go
 func corsMiddleware(next http.Handler) http.Handler {
-  return http.HandlerFunc(func w http.ResponseWriter, r *http.Request) {
+  return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
     w.Header().Set("Access-Control-Allow-Origin", "*")
     w.Header().Set("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
     w.Header().Set("Access-Control-Allow-Headers", "Content-Type")
-  }
 
-  if r.Method == http.MethodOptions {
-    w.WriteHeader(http.StatusOK)
-    return
-  }
+    if r.Method == http.MethodOptions {
+      w.WriteHeader(http.StatusOK)
+      return
+    }
 
-  next.ServeHTTP(w, r)
+    next.ServeHTTP(w, r)
+  })
 }
 ```
 

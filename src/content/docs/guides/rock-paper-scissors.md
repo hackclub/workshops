@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-3skpb14wz.vercel.app/0rockpaperscissors.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -106,7 +107,7 @@ For this, I'll use a `while` loop but you can also use `for` loops!
 
 At the bottom of the `main.py` file, add this:
 ```py
-while Player == False: 
+while player == False:
 ```
 Next, we'll use `input` to allow the player to choose either `Rock`, `Paper`, or `Scissors`.
 ```py
@@ -163,27 +164,27 @@ Next, we want to write some code for each action that someone can take.
 ```py
     elif player == "r":
         if computer == "p":
-            message = "You lose!","Paper covers Rock"
+            message = "You lose! Paper covers Rock."
             lose()
         else:
-            message ="You win!", "Scissors cuts Paper"
+            message = "You win! Rock crushes Scissors."
             win()
 ```
 What would the code be for paper and scissors?
 ```py
     elif player == "p":
         if computer == "s":
-            message = "You lose!","Paper covers Rock"
+            message = "You lose! Scissors cuts Paper."
             lose()
         else:
-            message ="You win!", "Scissors cuts Paper"
+            message = "You win! Paper covers Rock."
             win()
     elif player == "s":
         if computer == "r":
-            message = "You lose!","Paper covers Rock"
+            message = "You lose! Rock crushes Scissors."
             lose()
         else:
-            message ="You win!", "Scissors cuts Paper"
+            message = "You win! Scissors cuts Paper."
             win()
 ```
 Now for the last part we are going to assume that the player wants to reset the game or he/she entered a invalid entry
@@ -246,24 +247,24 @@ while player == False:
         print(name,'=',You)
     elif player == "r":
         if computer == "p":
-            message = "You lose!,Paper covers Rock"
+            message = "You lose! Paper covers Rock."
             lose()
         else:
-            message ="You win!, Scissors cuts Paper"
+            message = "You win! Rock crushes Scissors."
             win()
     elif player == "p":
         if computer == "s":
-            message = "You lose!,Paper covers Rock"
+            message = "You lose! Scissors cuts Paper."
             lose()
         else:
-            message ="You win!, Scissors cuts Paper"
+            message = "You win! Paper covers Rock."
             win()
     elif player == "s":
         if computer == "r":
-            message = "You lose!,Paper covers Rock"
+            message = "You lose! Rock crushes Scissors."
             lose()
         else:
-            message ="You win!, Scissors cuts Paper"
+            message = "You win! Scissors cuts Paper."
             win()
     elif player == "reset":
       You=1*0

@@ -11,6 +11,7 @@ languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+last_checked: "2026-12-19"
 finish: false
 ---
 
@@ -252,14 +253,14 @@ Now your effect will only run when the component is mounted. Since `run` never c
 
 ## Other Hooks
 
-The state and effect hooks will be all you need almost all of the time. If there is a problem these hooks can't solve, there are more options. Many of these should only be used for optimization, some should almost never be used. The [React Hooks API documentation](https://react.dev/reference/react/hooks) goes more in depth into each of these if you feel you need them. Some of the other hooks available to you are:
+The state and effect hooks cover many common cases. React has other built-in hooks for specific situations; check the [current React Hooks reference](https://react.dev/reference/react/hooks) for details. Some examples are:
 
 - `useContext`
 - `useReducer`
 - `useCallback`
 - `useMemo`
 - `useRef`
-- `useImperativeMethods`
+- `useImperativeHandle`
 - `useLayoutEffect`
 
 With this introduction to React Hooks, you know enough to use them in your next React project!

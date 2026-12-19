@@ -11,10 +11,11 @@ languages: ["Python"]
 difficulty: beginner
 time: "1 hour"
 imported: true
+last_checked: "2026-12-19"
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::caution[Environment requirements]
+This project uses Python's `turtle` graphics and the external `freegames` package. Run it with a local Python installation that includes Tk support; many browser-only editors cannot display a turtle window. Install the dependency from a terminal with `python -m pip install freegames`.
 :::
 
 ![Pac-Man gif](https://cdn.hackclub.com/rescue?url=https://cloud-k9b5z9yni.vercel.app/0pacman.gif)
@@ -31,8 +32,8 @@ We're going to be coding this using a principle called [modular programming](htt
 
 ```python
 def functionName(parameter1, parameter2):
-	total = parameter1 + parameter 2
-  return total
+    total = parameter1 + parameter2
+    return total
 ```
 
 Now, whenever I call `functionName`, I will get the sum of its two parameters. You can call a function by just filling in the parameters:
@@ -57,11 +58,7 @@ Because this is a relatively complex project, we should plan out the functions a
 
 ## Setting up our code!
 
-For this workshop, we're going to be using an online code editor called [Repl.it](https://repl.it/site/about).
-
-1. Head over to [Repl.it/languages/Python3](https://repl.it/languages/python3)
-   * This will create a new [Python 3](https://www.w3schools.com/python/) Repl for you to use to code.
-2. Edit your new `main.py` file with the following code:
+For this workshop, create a folder for the project on your computer, open it in your editor, and create a file named `main.py`. Install the `freegames` package in the Python environment you plan to use with `python -m pip install freegames`. Then add the following imports to `main.py`:
 
 ```python
 from random import choice

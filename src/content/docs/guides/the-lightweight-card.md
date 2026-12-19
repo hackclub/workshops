@@ -9,6 +9,7 @@ topics: [Web]
 difficulty: intermediate
 time: "1 hour"
 source: "https://crescent.hackclub.com/guides/lightweight"
+last_checked: 2026-12-19
 ---
 
 :::caution[Crescent has ended]
@@ -22,7 +23,7 @@ Make a website or an app that is **under 5 KB**.
 
 Your target is **5 KB.** Try to reach it, or go under it!
 
-If you get 6 or 8 KB, that’s still pretty small, so we’ll probably accept your project. We’d say that **16 KB is the hard ceiling**! …but if you ship a sick game that’s 64 KB like [kkrieger](https://en.wikipedia.org/wiki/.kkrieger), we’d probably still accept it.
+For Crescent's original challenge, **16 KB was the hard ceiling**. A build between 5 KB and 16 KB was over the target but still within the ceiling; a build over 16 KB did not meet the limit. The ceiling applies to every format, including tiny games such as [.kkrieger](https://en.wikipedia.org/wiki/.kkrieger).
 
 It’s also important to say… **no cheating!** Ya can’t download a 30 MB file from a 5 KB file and say it counts…!
 
@@ -61,7 +62,7 @@ Same thing as Windows, we just need to use different tools!
 
 There’s many different interpretations you can have of this card!
 
-- A **PICO-8** cart does count, and is size-limited by design.
+- A **PICO-8** cart is size-limited by design, but its usual 32 KB cart limit is higher than this card's 16 KB ceiling. Count it only if the actual cart is 16 KB or less.
 - An **uxn** or **WASM-4** ROM are other fantasy consoles you can try!
 - A **bootsector** program. If you make one, I’ll personally give you a strong, warm handshake and a “waow!”
 - A **QR code** that contains the whole program. You can put 4 KB of HTML into one!

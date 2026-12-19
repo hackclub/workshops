@@ -12,6 +12,7 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-m6pkxlvsy-hack-club-bot.vercel.app/0demo.png"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 :::caution[Some tools have changed]
@@ -81,29 +82,30 @@ var config = {
 firebase.initializeApp(config)
 ```
 
-After copying the code snippet above, head back to Firebase and select the `Auth` tab on the left-hand side. Select `SET UP SIGN-IN METHOD` from the top menu bar, and click `ADD DOMAIN`. Enter `repl.co` and click `ADD`.
+After copying the code snippet above, open **Authentication → Sign-in method** and enable **Anonymous** sign-in. Under **Authorized domains**, add the domain where you will run the app.
 
-Next, go to the `Database` tab on the left-hand side. Change the Database type by selecting Drop-Down after the word Database to say "Real-time Database". Within the `Database` tab, we're going to select `Rules`. Here we'll set database permissions for reading and writing to `true`.
+Next, create a **Realtime Database**, open its **Rules** tab, and restrict access to the `points` data to signed-in users. The app signs users in anonymously, so readers can collaborate without exposing the entire database to unauthenticated writes.
 
 ```json
 {
   "rules": {
-    ".read": true,
-    ".write": true
+    "points": {
+      ".read": "auth != null",
+      ".write": "auth != null"
+    }
   }
 }
 ```
 
-Click `Publish` to save your changes. You should see this warning at the top of your page -- don't worry about it:
+Click `Publish` to save the rules. Do not publish rules that allow `.read` and `.write` for the whole database; those rules let anyone read, overwrite, or delete its data.
 
-![Red warning message with caution icon](https://cdn.hackclub.com/rescue?url=https://cloud-m6pkxlvsy-hack-club-bot.vercel.app/2firebase_warning.png)
+This is still a public drawing app: anyone who can load it can sign in anonymously and add points. Do not store private data here; add moderation and rate limits if you want to limit vandalism.
 
-We'll now head back to our `script.js` file. Below the Firebase configuration, we'll add a variable `pointsData` that we can use to access Firebase.
+We'll now head back to our `script.js` file. Keep the single `firebase.initializeApp(config)` call from the configuration. Declare a database reference and an array for the shared points; the reference will be set after anonymous sign-in succeeds.
 
 ```js
-firebase.initializeApp(config)
-
-var pointsData = firebase.database().ref()
+var pointsData;
+var points = [];
 ```
 
 ## Part II: The JS File
@@ -119,7 +121,8 @@ var config = {
 }
 firebase.initializeApp(config)
 
-var pointsData = firebase.database().ref()
+var pointsData;
+var points = [];
 ```
 
 Let's quickly walk through what a part of this code does. For example:
@@ -179,7 +182,7 @@ var config = {
 }
 firebase.initializeApp(config)
 
-var pointsData = firebase.database().ref()
+var pointsData;
 
 function setup() {}
 
@@ -210,7 +213,7 @@ function setup() {
 Next, we'll create an array to store the points that have been drawn on the canvas so far. Let's put this line above the `setup()` function:
 
 ```js
-var pointsData = firebase.database().ref()
+var pointsData;
 var points = []
 
 function setup() {
@@ -225,9 +228,15 @@ function setup() {
   createCanvas(400, 400)
   background(255)
   fill(0)
-
-  pointsData.on('child_added', function (point) {
-    points.push(point.val())
+  noLoop()
+  firebase.auth().signInAnonymously().then(function () {
+    pointsData = firebase.database().ref('points')
+    pointsData.on('child_added', function (point) {
+      points.push(point.val())
+    })
+    loop()
+  }).catch(function (error) {
+    console.error('Could not sign in to Firebase:', error)
   })
 }
 ```
@@ -247,16 +256,22 @@ var config = {
 }
 firebase.initializeApp(config)
 
-var pointsData = firebase.database().ref()
-
+var pointsData;
 var points = []
 
 function setup() {
   createCanvas(400, 400)
   background(255)
   fill(0)
-  pointsData.on('child_added', function (point) {
-    points.push(point.val())
+  noLoop()
+  firebase.auth().signInAnonymously().then(function () {
+    pointsData = firebase.database().ref('points')
+    pointsData.on('child_added', function (point) {
+      points.push(point.val())
+    })
+    loop()
+  }).catch(function (error) {
+    console.error('Could not sign in to Firebase:', error)
   })
 }
 
@@ -301,7 +316,9 @@ function draw() {
 }
 
 function drawPoint() {
-  pointsData.push({ x: mouseX, y: mouseY })
+  if (pointsData) {
+    pointsData.push({ x: mouseX, y: mouseY })
+  }
 }
 ```
 
@@ -325,8 +342,15 @@ Type the following at the end of the `setup()` function:
 ```js
 function setup() {
   // ...the rest of the setup function
-  pointsData.on('child_added', function (point) {
-    points.push(point.val())
+  noLoop()
+  firebase.auth().signInAnonymously().then(function () {
+    pointsData = firebase.database().ref('points')
+    pointsData.on('child_added', function (point) {
+      points.push(point.val())
+    })
+    loop()
+  }).catch(function (error) {
+    console.error('Could not sign in to Firebase:', error)
   })
 
   canvas.mousePressed(drawPoint)
@@ -424,7 +448,7 @@ And what of our `clearDrawing()` function? Well, first, we should remove everyth
 
 ```js
 function clearDrawing() {
-  pointsData.remove()
+  if (pointsData) pointsData.remove()
   points = []
 }
 ```
@@ -434,11 +458,18 @@ Right now other screens won't clear when we remove the drawing from Firebase. To
 ```js
 function setup() {
   // ...the rest of the setup function
-  pointsData.on('child_added', function (point) {
-    points.push(point.val())
-  })
-  pointsData.on('child_removed', function () {
-    points = []
+  noLoop()
+  firebase.auth().signInAnonymously().then(function () {
+    pointsData = firebase.database().ref('points')
+    pointsData.on('child_added', function (point) {
+      points.push(point.val())
+    })
+    pointsData.on('child_removed', function () {
+      points = []
+    })
+    loop()
+  }).catch(function (error) {
+    console.error('Could not sign in to Firebase:', error)
   })
 
   canvas.mousePressed(drawPoint)

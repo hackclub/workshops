@@ -12,6 +12,7 @@ time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-30x6q0o6o-hack-club-bot.vercel.app/0000slide_16_9_-_3__1__50.webp"
 slides: "https://www.figma.com/proto/erQf158AHyOtwmEqWUyI1p/Building-your-own-social-media-app?type=design&node-id=2-4&t=UixZlCs2fBTa1TgT-1&scaling=contain&page-id=2%3A2&mode=design"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 At the end of this jam, we'll create a social media app that handles users and posts.
@@ -52,10 +53,10 @@ Please fork/clone this Repl.it boilerplate to get started! We'll go over the fil
 
 ```
 index.html
-login.html
+create.html
 ```
 
-These are the two pages we'll be using for our app. `index.html` is the home page where we'll load all the posts and login, and `create.html` is the page where users can create posts.
+These are the two pages we'll be using for our app. `index.html` is the home page where we'll load posts and sign in, and `create.html` is where users can create posts.
 
 On each page, we have a basic HTML boilerplate with script and style tags. Conventionally, you'd have these in other files and link them to the HTML file, but for simplicity, we'll just keep them in the same file.
 
@@ -83,8 +84,25 @@ Sharks...do not have bones
 
 </details>
 
-1. Click `Start in test mode`
+1. Choose production mode. Avoid leaving the database in test mode, which can allow broad public access.
 2. Click `Next` and choose `nam5` as the location
+
+After the database is created, open **Firestore Database → Rules** and use rules that allow public reads and restrict creating, updating, and deleting posts to the signed-in author:
+
+```js
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /posts/{postId} {
+      allow read: if true;
+      allow create: if request.auth != null
+        && request.resource.data.authorUid == request.auth.uid;
+      allow update, delete: if request.auth != null
+        && resource.data.authorUid == request.auth.uid;
+    }
+  }
+}
+```
 
 ### Creating an app in Firebase
 
@@ -233,7 +251,7 @@ First, create a form for users to enter their information.
 
 This is just a basic form with 2 inputs and a submit button. Adding IDs to each input allows us to access the values on submit. Adding an ID to the form allows us to add an event listener to it.
 
-To add these fields to the database, we have to import some new packages! First, add the **Firebase code snippet** from before to the `<script>`. Then, import both the **authentication functions from before** and the `getFirestore`, `setDoc`, and `doc` functions from **Firestore** as follows.
+To add these fields to the database, we have to import some new packages! First, add the **Firebase code snippet** from before to the `<script>`. Then, import both the **authentication functions from before** and the `getFirestore`, `addDoc`, and `collection` functions from **Firestore** as follows.
 
 ```js
 import {
@@ -244,11 +262,11 @@ import {
 import {
     getFirestore,
     addDoc,
-    doc,
+    collection,
 } from "https://www.gstatic.com/firebasejs/10.0.0/firebase-firestore.js";
 ```
 
-Importing `getFirestore`, `addDoc`, and `doc` allows us to load Firestore, add documents to the database, and reference a document in the database, respectively.
+Importing `getFirestore`, `addDoc`, and `collection` allows us to load Firestore, add documents, and reference the collection to add them to.
 
 Load each package.
 
@@ -310,6 +328,7 @@ addDoc(collection(db, "posts"), {
     name: name.value,
     description: description.value,
     author: currentUser.displayName,
+    authorUid: currentUser.uid,
 });
 ```
 
@@ -368,6 +387,7 @@ alert("Successfully submitted post!");
             name: name,
             description: description,
             author: currentUser.displayName,
+            authorUid: currentUser.uid,
         });
         alert("Successfully submitted post!");
     });
@@ -382,6 +402,12 @@ alert("Successfully submitted post!");
 This is where it gets good. We'll be loading posts from the database and displaying them on the home page. Head over to `index.html`.
 
 > I'll leave this implementation up to you, but I'll give you some steps to get started.
+
+Add a container for the posts to the body of `index.html`:
+
+```html
+<div id="posts"></div>
+```
 
 After the code from the login, import the Firestore from before into the file.
 
@@ -412,7 +438,7 @@ Now, we can use [`.forEach`](https://developer.mozilla.org/en-US/docs/Web/JavaSc
 
 ```js
 const db = getFirestore();
-const div = document.getElementById("div");
+const div = document.getElementById("posts");
 const posts = await getDocs(collection(db, "posts"));
 posts.forEach((doc) => {
     const element = document.createElement("div");
@@ -423,8 +449,8 @@ posts.forEach((doc) => {
         doc.data().author;
     element.appendChild(name);
     const description = document.createElement("p");
-    idea.innerText = doc.data().description;
-    element.appendChild(idea);
+    description.innerText = doc.data().description;
+    element.appendChild(description);
     div.appendChild(element);
 });
 ```

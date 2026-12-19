@@ -11,6 +11,7 @@ difficulty: advanced
 time: "4-6 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/f0ace900ea47c5ad_screenshot_20251213_173454.png"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 It was made for Easel, a Hack Club event that has ended, so its prizes are closed. The tutorial itself still works.
@@ -31,7 +32,7 @@ She looks down. There's a box at her feet. Ooh. Could it be fan mail? She bends 
 
 ## Orpheus gets mail
 
-Yes, Orpheus gets fan mail. If you want to send her some after reading this you can send them to 15 Falls Road, Shelburne VT 05482.
+Yes, Orpheus gets fan mail. Keep reading to discover what she does with it!
 
 She rips apart the box with her claws, and three things fall out: a keyboard sort of thing with a very small screen (a computer??), a grid-like boxy sort of contraption ([something like this.](https://www.adafruit.com/product/5362) Orpheus and I couldn't come up with a better description when we were arguing over the sequence of events), and a nice, fancy piece of paper that Orpheus can't help but put her nose up to. It smells good. Like paper, you know?
 

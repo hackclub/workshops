@@ -10,6 +10,7 @@ topics: [Web]
 languages: ["JavaScript"]
 difficulty: beginner
 time: "2-3 hours"
+last_checked: "2026-12-19"
 imported: true
 ---
 
@@ -84,6 +85,10 @@ const app = express()
 const http = require('http').createServer(app)
 const io = require('socket.io')(http)
 
+const crypto = require('crypto')
+const hostPassword = process.env.KUIZZY_HOST_PASSWORD
+let hostSocketId = null
+
 const events = require('events')
 const timeUpEvent = new events.EventEmitter()
 ```
@@ -95,11 +100,47 @@ Explanation:
 * Following that we start socket.io which allows us to connect to our frontend using WebSockets
 * After that we import the built in events and create a new EventEmitter which we'll use later
 
+Set `KUIZZY_HOST_PASSWORD` as a server environment variable using Replit Secrets or your hosting provider's environment settings. Use a long, unique password and never put its value in client JavaScript, a committed `.env` file, or source control. The host enters it at runtime, and Socket.IO sends that input to the server for verification. Public hosting must use HTTPS/WSS so the password is encrypted in transit. If the variable is missing, host login stays disabled.
+
 Next, enter
 
 ``` js
 io.on('connection', (socket) => {
     console.log("A user connected!")
+
+    socket.data.hostLoginAttempts = 0
+    socket.on("hostLogin", (candidate) => {
+        if (socket.data.isHost === true) {
+            socket.emit("hostAuthenticated")
+            return
+        }
+        if (socket.data.hostLoginAttempts >= 5) {
+            socket.disconnect(true)
+            return
+        }
+        socket.data.hostLoginAttempts++
+
+        let authenticated = false
+        if (typeof candidate === "string" && candidate.length <= 256 && hostPassword) {
+            const provided = Buffer.from(candidate, "utf8")
+            const expected = Buffer.from(hostPassword, "utf8")
+            authenticated = provided.length === expected.length &&
+                crypto.timingSafeEqual(provided, expected)
+        }
+
+        if (!authenticated || (hostSocketId && hostSocketId !== socket.id)) {
+            socket.emit("hostAuthFailed")
+            return
+        }
+
+        hostSocketId = socket.id
+        socket.data.isHost = true
+        socket.emit("hostAuthenticated")
+    })
+
+    socket.on("disconnect", () => {
+        if (hostSocketId === socket.id) hostSocketId = null
+    })
 })
 
 app.use(express.static('public'))
@@ -318,8 +359,11 @@ When a player sends their name, we want to add an entry for them in the `userPoi
 
 ``` js
 socket.once("name", (name) => {
-    userPointsMap[socket.id] = [name, 0]
-    io.emit("name", name)
+    if (typeof name !== "string") return
+    const playerName = name.trim().slice(0, 30)
+    if (!playerName) return
+    userPointsMap[socket.id] = [playerName, 0]
+    io.emit("name", playerName)
 })
 ```
 
@@ -333,6 +377,29 @@ let loader = document.createElement("div")
 loader.classList.add("loader")
 
 socket.on('connected', async () => {
+    const password = await swal({
+        title: "Host password",
+        content: {
+            element: "input",
+            attributes: { type: "password", autocomplete: "current-password" }
+        },
+        button: "Sign in",
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    })
+    if (typeof password !== "string" || !password) {
+        socket.disconnect()
+        return
+    }
+    socket.emit("hostLogin", password)
+})
+
+socket.on("hostAuthFailed", async () => {
+    await swal("Host login failed", "Check the password or try again later.", "error")
+    socket.disconnect()
+})
+
+socket.on("hostAuthenticated", () => {
     swal({
         title: "Players:",
         button: "Start",
@@ -357,23 +424,30 @@ Explanation:
 * First, we connect to the server with socket.io
 * Next, we create two HTML elements which we'll use as content for the SweetAlerts
 * We add the loader class to the loader element like above
-* When the host connects to the server, we want to display a SweetAlert that displays the current players and has a button to start the game
-* Once the host clicks "start", we send the start event to the server and show another SweetAlert that says "Waiting for players to answer" (the first question). The second alert shows a loader (see above) as its content.
+* The host enters the server-configured password; the server verifies it and marks that socket as the authenticated host.
+* Only after the server sends `hostAuthenticated` does the page show the player list and start button.
+* Once the authenticated host clicks "start", the page sends the event and shows a waiting message.
 
 Just below the previous code, add
 
 ``` js
-socket.on('name', async (name) => {
-    players.innerHTML += `<li>${name}</li>`
+socket.on('name', (name) => {
+    const player = document.createElement('li')
+    player.textContent = name
+    players.appendChild(player)
 })
 ```
 
 * Every time the server sends us the name of a player, we add it to the content of the `players` div created above. This lets the host see all the players currently waiting for the game to start
 
+The server-side login handler sets `socket.data.isHost` only after checking the environment-variable password. This event also checks that flag, so another connected client cannot start the game. Never set the flag from a client-supplied role or merely because someone opened `/host`.
+
 Next, before the end of the `io.on("connection", ...)` in the Server JavaScript, add:
 
 ``` js
 socket.once("start", async () => {
+    if (socket.data.isHost !== true) return
+
     for (const question of questions) {
     }
 
@@ -591,8 +665,10 @@ socket.on("timeUp", async (scores) => {
         })
     })
 
-    for ([player, score] of scores) {
-        scoreDisplay.innerHTML += `<li>${player}: ${score}</li>`
+    for (const [player, score] of scores) {
+        const item = document.createElement("li")
+        item.textContent = `${player}: ${score}`
+        scoreDisplay.appendChild(item)
     }
 })
 ```
@@ -611,8 +687,10 @@ In the Client JavaScript for `/` , add:
 ``` js
 socket.on("gameover", async (leaderboard) => {
     let leaderboardDisplay = document.createElement("ul")
-    for (player of leaderboard) {
-        leaderboardDisplay.innerHTML += `<li>${player[0]}: ${player[1]}</li>`
+    for (const [player, score] of leaderboard) {
+        const item = document.createElement("li")
+        item.textContent = `${player}: ${score}`
+        leaderboardDisplay.appendChild(item)
     }
     swal({
         title: "Game over!",
@@ -632,8 +710,10 @@ Finally, in the Client JavaScript for `/host`, add:
 ``` js
 socket.on("gameover", async (leaderboard) => {
     let leaderboardDisplay = document.createElement("ul")
-    for (player of leaderboard) {
-        leaderboardDisplay.innerHTML += `<li>${player[0]}: ${player[1]}</li>`
+    for (const [player, score] of leaderboard) {
+        const item = document.createElement("li")
+        item.textContent = `${player}: ${score}`
+        leaderboardDisplay.appendChild(item)
     }
     swal({
         title: "Game over!",

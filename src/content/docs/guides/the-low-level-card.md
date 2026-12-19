@@ -1,6 +1,6 @@
 ---
-title: "The Low-level card"
-description: "Build something close to the machine. Anything where you are dealing with the hardware or your OS internals directly, rather than through something that..."
+title: "Low-level Project Ideas"
+description: "A reference page of project ideas for low-level programming, from command-line tools to kernels and emulators."
 type: guide
 authors:
   - { name: "Crescent" }
@@ -9,6 +9,9 @@ topics: [Terminal]
 difficulty: intermediate
 time: "1 hour"
 source: "https://crescent.hackclub.com/guides/low-level"
+tags: ["Project ideas", "Low-level programming"]
+finish: false
+last_checked: 2026-12-19
 ---
 
 :::caution[Crescent has ended]
@@ -16,7 +19,7 @@ Crescent has finished, so the shipping rules in this guide no longer apply to ne
 :::
 
 
-# The Low-level card
+# Low-level Project Ideas
 
 Build something close to the machine. Anything where you are dealing with the hardware or your OS internals directly, rather than through something that hides them, counts!
 

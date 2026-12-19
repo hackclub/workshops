@@ -1,6 +1,6 @@
 ---
-title: "Ideas"
-description: "30 terminal app ideas, from a few hours to a big project"
+title: "Terminal App Ideas"
+description: "A reference list of 30 terminal app project prompts, from a few hours to a bigger build."
 type: guide
 authors:
   - { name: "cloudglides", github: "cloudglides" }
@@ -8,10 +8,12 @@ source: "https://github.com/hackclub/tty/blob/main/guides/ideas.mdx"
 license: "MIT"
 ysws: tty
 topics: [Terminal]
+tags: ["Project ideas", "Reference"]
 difficulty: beginner
 time: "30 minutes"
 imported: true
 finish: false
+last_checked: 2026-12-19
 ---
 
 Pick one, change it, make it yours. Copying an idea one for one with no changes of your own is not enough, so add a twist.

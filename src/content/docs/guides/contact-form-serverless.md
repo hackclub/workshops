@@ -12,6 +12,7 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-ibwkgi2m2.vercel.app/0image.png"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 :::caution[Some tools have changed]
@@ -24,7 +25,7 @@ In this workshop, you will learn how to use:
 - Serverless functions ([Netlify functions](https://www.netlify.com/products/functions/)/[AWS Lambda](https://aws.amazon.com/lambda/))
 - [SMTP](https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol) communication packages
 
-You will be making an [API](https://en.wikipedia.org/wiki/API) that allows someone to submit a form and it will send you (or anyone you choose) and email, all within a few seconds.
+You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form submissions and sends them through an SMTP service. The included Ethereal setup is for testing: it creates a preview message and does not deliver email to an inbox. Use a real SMTP provider for delivery.
 
 **Difficulty/interest level:** If you've made a website before, this might be of interest to you. A contact form would be great if you don't want to put your personal email public facing, but still want to get contacted. This isn't terribly difficult, but prior knowledge of <u>HTML, CSS, and JavaScript</u> might help you do this quicker.
 
@@ -34,7 +35,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that allows someo
 - [Github](https://github.com/) account
 - [Netlify](https://netlify.com/) account
 
-**Demo:** Test out what we'll be making on this demo! Enter your email under the email space and you should get an email!
+**Demo:** Test the sample form here. The included Ethereal setup creates a preview message; it does not deliver email to an inbox.
 
 
 ![Demo of what the website will look like](https://cdn.hackclub.com/rescue?url=https://cloud-rgz1bhapa.vercel.app/0image.png)
@@ -227,16 +228,15 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that allows someo
       1. Create a new site from Git, choose your Github repo
       2. Select enter with the prefilled data, wait for it to deploy
       3. **After about a minute**, click on "Functions" and you should see the function `hello`.
-      4. Open the function and copy + paste the link in the browser.
-      5. After about a minute of staring at the blank page, go back to the function page and see if there is a new log
-      6. Copy and paste the link in the log and it should take you to a site with all the email data!
-         1. Theoretically you should be getting the email in your inbox, but if you use a Gmail account, you may need to [configure your settings](https://nodemailer.com/usage/using-gmail/) for it to receive those types of emails.
+      4. Submit a form to the deployed function URL to trigger a POST request.
+      5. Open the function logs and find the Ethereal preview URL. Opening that URL displays the test message.
+      6. Ethereal messages are previews only; they are not delivered to an inbox. For real delivery, configure an SMTP provider and its credentials.
 
       This is what the Netlify sign-in/site creation process looks like:
 
       ![GIF of signing in to Netlify, creating a new site from a repo, and looking at the functions tab](https://cdn.hackclub.com/rescue?url=https://cloud-ftpbk3pur.vercel.app/0screenshot_taken_by_shrey_on_11-06-2020_at_10.11__30_.gif)
 
-   7. This is exciting! Now I can get emails from my server. I just need to connect my server and my repl.it site together!
+   7. This is exciting! Now I can test the serverless function. I just need to connect my server and my repl.it site together!
 
       1. Remember the `x-www-form-urlencoded` item we had originally posted to the blank server when we first made the frontend website? We are going to need that data again here.
 
@@ -253,26 +253,11 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that allows someo
          }
          ```
 
-         - Something like `name` can be found by the function by doing: `event.body.name `
-           - One thing to note is that everything gets turned into a string when we send data, so we need to parse it back into JSON. Add this code below the start of the function:
+         - `event.body` is a string. This form sends `application/x-www-form-urlencoded` data by default, so parse it with `URLSearchParams` before reading fields. Add this code below the start of the function:
 
          ```javascript
-         // this is turning our x-www-form-urlencoded to JSON
-         function queryStringToJSON(queryString) {
-           if (queryString.indexOf('?') > -1) {
-             queryString = queryString.split('?')[1]
-           }
-           var pairs = queryString.split('&')
-           var result = {}
-           pairs.forEach(function (pair) {
-             pair = pair.split('=')
-             result[pair[0]] = decodeURIComponent(pair[1] || '')
-           })
-           return result
-         }
-         
-         // we are using the function here
-         const body = queryStringToJSON(event.body)
+         // Convert the submitted form fields into an object.
+         const body = Object.fromEntries(new URLSearchParams(event.body || ''))
          
          // we are "querying" the JSON object here
          const name = body.name
@@ -287,12 +272,13 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that allows someo
       import nodemailer from 'nodemailer'
       
       exports.handler = async (event, context) => {
-        const body = JSON.parse(event.body)
+        const body = Object.fromEntries(new URLSearchParams(event.body || ''))
         const name = body.name
         const email = body.email
         const subject = body.subject
         const message = body.message
       
+        // Ethereal is a test mailbox. It creates a preview, but does not deliver to an inbox.
         let testAccount = await nodemailer.createTestAccount()
       
         let transporter = nodemailer.createTransport({
@@ -306,11 +292,12 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that allows someo
         })
       
         let info = await transporter.sendMail({
-          // let's update these values to reflect the data we are pulling!
-          from: email,
+          // Ethereal creates a preview; real delivery needs a verified sender and recipient.
+          from: 'sender@example.com',
           to: 'my_email@example.com',
           subject: subject + ' - ' + name,
           text: message,
+          replyTo: email,
         })
       
         console.log('Message sent: %s', info.messageId)
@@ -320,7 +307,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that allows someo
       }
       ```
 
-      - If you don't want to use the fake SMTP mailer, you can find more complex instructions for how to connect your Gmail or other type of email account to this app: https://www.w3schools.com/nodejs/nodejs_email.asp
+      - For real inbox delivery, replace the Ethereal test transport with a real SMTP provider. Keep its credentials in Netlify environment variables, use your verified sender address in `from`, and set the recipient address in `to`. Start with Nodemailer's [transport documentation](https://nodemailer.com/smtp/).
 
    8. Now, once you finish editing the code on Github (web), it will automatically deploy within the minute and update the function. Add the function URL to the `action` property on the `form` tag.
 
@@ -331,7 +318,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that allows someo
    ></form>
    ```
 
-   9. Now, if we submit the form on the repl.it page, we should get an email! Congratulations, you did it!
+   9. Submitting the form should create an Ethereal preview message. To deliver it to an inbox, configure the function with a real SMTP provider as described above.
 
 ### Extending the website
 

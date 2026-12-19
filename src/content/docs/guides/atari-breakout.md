@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-lmpjifksy.vercel.app/0atari_breakout_workshop_cover_image.png"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 :::caution[Some tools have changed]
@@ -360,20 +361,28 @@ We check to make sure the ball is between the middle of the paddle, `paddle.widt
 
 ## Brick Collision    
 
-The last thing we have to add to our `drawBall()` function is brick collision. We'll use the `.forEach()` method to iterate over our `bricks` array to check if the ball collided with it. If it did, we'll reverse the ball's y-speed and remove that specific brick from the array using `.splice()`.   
+The last thing we have to add to our `drawBall()` function is brick collision. Check overlap on both axes, then remove a hit brick by iterating backward so removing an item does not skip the next brick.
 
 ```javascript
 // Brick collision.
-  bricks.forEach((brick, index) => {
-    if(ball.y - ball.diameter / 2 <= brick.y + brick.height && ball.x >= brick.x && ball.x <= brick.x + brick.width) {
+  for (let index = bricks.length - 1; index >= 0; index--) {
+    const brick = bricks[index];
+    const ballLeft = ball.x - ball.diameter / 2;
+    const ballRight = ball.x + ball.diameter / 2;
+    const ballTop = ball.y - ball.diameter / 2;
+    const ballBottom = ball.y + ball.diameter / 2;
+
+    if (ballRight >= brick.x && ballLeft <= brick.x + brick.width &&
+        ballBottom >= brick.y && ballTop <= brick.y + brick.height) {
       ball.speedY = -ball.speedY;
       bricks.splice(index, 1); // Remove brick from array. 
       score++; // Increase score.
       if(bricks.length === 0) alive = false; // End the game if we broke all the bricks.
+      break;
     }
-  }); 
+  }
 ```
-In the `.forEach()` method, `brick` represents every brick element in the `bricks` array while `index` represents the index of the current brick element that is being iterated. We check if top of the ball, `ball.y - ball.diameter / 2`, is less than or equal to the bottom of the brick, `brick.y + brick.height`, and we know that it has collided with the brick if the ball's x-position is in between the brick.   
+The loop checks whether the ball's bounding box overlaps the brick on both the x and y axes. It walks backward so `splice()` cannot skip a neighboring brick, then breaks after handling one collision for this frame.
 
 We then use `.splice()` to remove the brick from the `bricks` array. The first argument makes the splicing start at `index`, which is the location of the brick in the `bricks` array, and the second argument specifies how many elements we want to delete from there, which is only 1.   
 

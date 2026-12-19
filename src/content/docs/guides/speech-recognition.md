@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-ekrhqwq4i.vercel.app/0image.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -46,7 +47,7 @@ Here's what your HTML body will look like once you've done this:
 
 ``` html
 <body>
-  <div class="container">
+  <div class="main-container">
     <div>
       <button id="btnStartRecord">START</button>
       <button id="btnStopRecord">STOP</button>
@@ -156,18 +157,29 @@ Let's break this down:
 - Using the method `document.getElementById()`, we are getting the elements in the document that have the corresponding IDs.
 - We are holding those elements that we got in [constant](https://www.w3schools.com/js/js_const.asp) variables.
     
-The next thing to do is define a speech recognition instance to control the recognition for our applicationn. To do this, we'll use the `webkitSpeechRecognition()` constructor.
+Speech recognition is not supported in every browser. Use the standard `SpeechRecognition` name when available, with `webkitSpeechRecognition` as a compatibility fallback. If neither exists, disable the recording buttons and let the user know that typing and text-to-speech are still available.
 
 ```js
-let recognition = new webkitSpeechRecognition();
+const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+let recognition = null;
+
+if (SpeechRecognition) {
+  recognition = new SpeechRecognition();
+} else {
+  btnStartRecord.disabled = true;
+  btnStopRecord.disabled = true;
+  text.placeholder = 'Speech recognition is not supported in this browser. You can still type text and use Play.';
+}
 ```
 
 Now we can control the way the speech recognition constructor works:
 
 ```js
-recognition.lang =‘en-US’
-recognition.continuous = true;
-recognition.interimResults = false;    
+if (recognition) {
+  recognition.lang = 'en-US';
+  recognition.continuous = true;
+  recognition.interimResults = false;
+}
 ```
 
 - `recognition.lang` is used to set a language for the speech recognition. [Here](http://www.lingoes.net/en/translator/langcode.htm), you can find a table that contains language codes.
@@ -177,11 +189,13 @@ recognition.interimResults = false;
 The next thing we want to do is return the results that the speech recognition app got:
 
 ```js
-recognition.onresult = (event) => {
-  const results = event.results;
-  const sentence = results[results.length - 1][0].transcript;
-  text.value += sentence;
-} 
+if (recognition) {
+  recognition.onresult = (event) => {
+    const results = event.results;
+    const sentence = results[results.length - 1][0].transcript;
+    text.value += sentence;
+  };
+}
 ```
 
 - The `onresult` property of the SpeechRecognition interface represents an event handler that will run when the speech recognition service returns a result — a word or phrase has been positively recognized and this has been communicated back to the app.
@@ -192,8 +206,10 @@ recognition.onresult = (event) => {
 Now, we'll create an event that shows a message when the speech recognition ends.
 
 ```js
-recognition.onend = (event) => {
-  console.log('the microphone stops listening');
+if (recognition) {
+  recognition.onend = () => {
+    console.log('the microphone stops listening');
+  };
 }
 ```
 
@@ -203,8 +219,10 @@ recognition.onend = (event) => {
 And we'll create another event that shows us when an error occurs.
 
 ```js
-recognition.onerror = (event) => {
-  console.log(event.error)
+if (recognition) {
+  recognition.onerror = (event) => {
+    console.log(event.error);
+  };
 }
 ```
 
@@ -215,10 +233,10 @@ Now, we'll make the buttons work when they are clicked.
 
 ```js
 btnStartRecord.addEventListener('click', () => {
-  recognition.start();
+  if (recognition) recognition.start();
 });
 btnStopRecord.addEventListener('click', () => {
-  recognition.abort();
+  if (recognition) recognition.abort();
 });
 btnPlayText.addEventListener('click', () => {
   readText(text.value);
@@ -268,34 +286,46 @@ const btnStopRecord = document.getElementById('btnStopRecord');
 const btnPlayText = document.getElementById('playText');
 const text = document.getElementById('text');
 
-let recognition = new webkitSpeechRecognition();
-recognition.lang ='en-EN'
-recognition.continuous = true;
-recognition.interimResults = false;
+const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+let recognition = null;
 
-recognition.onresult = (event) => {
-  const results = event.results;
-  const sentence = results[results.length - 1] [0].transcript;
-  text.value += sentence;
+if (SpeechRecognition) {
+  recognition = new SpeechRecognition();
+} else {
+  btnStartRecord.disabled = true;
+  btnStopRecord.disabled = true;
+  text.placeholder = 'Speech recognition is not supported in this browser. You can still type text and use Play.';
 }
 
-recognition.onend = (event) => {
-  console.log('the microphone stops listening');
+if (recognition) {
+  recognition.lang = 'en-US';
+  recognition.continuous = true;
+  recognition.interimResults = false;
+
+  recognition.onresult = (event) => {
+    const results = event.results;
+    const sentence = results[results.length - 1][0].transcript;
+    text.value += sentence;
+  };
+
+  recognition.onend = () => {
+    console.log('the microphone stops listening');
+  };
+
+  recognition.onerror = (event) => {
+    console.log(event.error);
+  };
 }
 
-recognition.onerror = (event) => {
-  console.log(event.error)
-}
-
-btnStartRecord.addEventListener('click',() => {
-  recognition.start();
+btnStartRecord.addEventListener('click', () => {
+  if (recognition) recognition.start();
 });
 
-btnStopRecord.addEventListener('click',() => {
-  recognition.abort();
-})
+btnStopRecord.addEventListener('click', () => {
+  if (recognition) recognition.abort();
+});
 
-btnPlayText.addEventListener('click',() => {
+btnPlayText.addEventListener('click', () => {
   readText(text.value);
 });
 

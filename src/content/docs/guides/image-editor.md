@@ -12,13 +12,14 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-81e0x4zt3.vercel.app/0image.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
-In this workshop, you'll learn how to make a very simple image editor using [CSS Filters](https://www.w3.org/TR/filter-effects/), [jQuery](https://jquery.com), and [Bootstrap](https://getbootstrap.com/docs/4.5/getting-started/introduction/). Follow along with me and see how easy it is!
+In this workshop, you'll learn how to make a very simple image editor using [CSS Filters](https://www.w3.org/TR/filter-effects/) and [Bootstrap](https://getbootstrap.com/docs/4.5/getting-started/introduction/). Follow along with me and see how easy it is!
 
 Here's a live demo and the source code if you want to check it out before we start.
 ![live demo](https://cdn.hackclub.com/rescue?url=https://cloud-gvno5b2im.vercel.app/0screen_recording_2020-11-09_at_8.14.57_pm.gif)
@@ -108,8 +109,8 @@ In this section we are going to put an input where people will be able to choose
 ```
 Let's break this down:
 - The class ```text-center``` keeps the input and the button elements in the center of the column.
-- The class ```mb-3``` gives the column 3px of margin to its bottom.
-- The class ```mt-3``` gives the column 3px of margin to its top.
+- The Bootstrap spacing class `mb-3` gives the column `1rem` of bottom margin.
+- The Bootstrap spacing class `mt-3` gives the column `1rem` of top margin.
 
 <details><summary>Here's how our HTML document looks so far:</summary>
 
@@ -443,7 +444,6 @@ Finally we'll need to give the reset button its functionality:
 ```js
 let sliderForm = document.getElementById('slider-form');
 sliderForm.addEventListener('reset', function() {
-  sliderForm.reset();
   setTimeout(function() {
     editImage();
   }, 0)
@@ -451,7 +451,7 @@ sliderForm.addEventListener('reset', function() {
 ```
 Let's break it down:
 - We are creating a variable that holds the form in section 3.
-- Then we are adding it an event listener, that when the button is clicked a function is called. What this function does is to reset the values for all the inputs inside of the form using the `reset()` method, and then using the `setTimeout()` method we call the function `editImage` in the given time (0 seconds).
+- The form's native reset action resets its inputs after the `reset` event. The `setTimeout()` lets us call `editImage` after those values have been reset, so the preview returns to the original filters.
 
 Let's try it:
 

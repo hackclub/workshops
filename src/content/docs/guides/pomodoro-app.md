@@ -11,6 +11,7 @@ languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+last_checked: "2026-12-19"
 ---
 
 ## Introduction
@@ -327,20 +328,21 @@ function updateTimer() {
 Finally, we will define a function to update the display.
 
 ```js
-Copy code
 function updateDisplay() {
   const minutes = Math.floor(timeRemaining / 60);
   const seconds = timeRemaining % 60;
   timeDisplay.textContent = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
 }
 ```
-Don't forget to add event listeners to the buttons.
+Add event listeners to the buttons and duration fields. The duration handlers below update the matching phase in seconds; if the timer is stopped in that phase, they also refresh the display.
 
 ```js
 startButton.addEventListener('click', startTimer);
 stopButton.addEventListener('click', stopTimer);
 resetButton.addEventListener('click', resetTimer);
 addTaskButton.addEventListener('click', addTask);
+workInput.addEventListener('change', updateWorkDuration);
+breakInput.addEventListener('change', updateBreakDuration);
 ```
 To add tasks, we define the addTask function.
 
@@ -380,6 +382,8 @@ startButton.addEventListener('click', startTimer);
 stopButton.addEventListener('click', stopTimer);
 resetButton.addEventListener('click', resetTimer);
 addTaskButton.addEventListener('click', addTask);
+workInput.addEventListener('change', updateWorkDuration);
+breakInput.addEventListener('change', updateBreakDuration);
 
 function startTimer() {
   if (!isRunning) {
@@ -415,6 +419,28 @@ function updateDisplay() {
   const minutes = Math.floor(timeRemaining / 60);
   const seconds = timeRemaining % 60;
   timeDisplay.textContent = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+}
+
+function updateWorkDuration() {
+  const minutes = Number(workInput.value);
+  if (Number.isFinite(minutes) && minutes >= 1) {
+    workDuration = minutes * 60;
+    if (isWorkTime && !isRunning) {
+      timeRemaining = workDuration;
+      updateDisplay();
+    }
+  }
+}
+
+function updateBreakDuration() {
+  const minutes = Number(breakInput.value);
+  if (Number.isFinite(minutes) && minutes >= 1) {
+    breakDuration = minutes * 60;
+    if (!isWorkTime && !isRunning) {
+      timeRemaining = breakDuration;
+      updateDisplay();
+    }
+  }
 }
 
 function addTask() {

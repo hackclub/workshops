@@ -9,6 +9,7 @@ topics: [Terminal]
 difficulty: advanced
 time: "2 hours"
 imported: true
+ysws: riceathon
 ---
 
 Riceathon keeps this guide on its own site: [open it](https://riceathon.hackclub.com/better-guide/guide.html).

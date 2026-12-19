@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-97au21fhb.vercel.app/0fibonacci-test2.png"
 imported: true
+last_checked: 2026-12-19
 ---
 
 :::caution[Some tools have changed]
@@ -118,7 +119,7 @@ Now let's write the `drawSq()` function that we reference above:
 
 ```python
 def drawSq(sides):
-    for n in range(6):
+    for n in range(4):
         myTur.forward(sides)
         myTur.left(90)
 ```
@@ -217,7 +218,7 @@ def arcLine(n, length, angle):
 
 And here is the golden curve it generates!
 
-![Golden Curve with rectangles](https://cdn.hackclub.com/rescue?url=https://cloud-97au21fhb.vercel.app/0fibonacci-test2.png]
+![Golden Curve with rectangles](https://cdn.hackclub.com/rescue?url=https://cloud-97au21fhb.vercel.app/0fibonacci-test2.png)
 
 
 ## Invoking the functions

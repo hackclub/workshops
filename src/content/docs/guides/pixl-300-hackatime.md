@@ -5,7 +5,10 @@ topics: [Tools]
 difficulty: beginner
 time: "20 minutes"
 source: https://github.com/hackclub/pixl/blob/main/docs/300-hackatime.md
-license: "No license in the source repo"
+license: MIT
+ysws: pixl
+credits:
+  - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
 ---
 
 # Hackatime setup
@@ -28,3 +31,5 @@ If nothing appears, first check that the folder is an actual git repository (`gi
 ## Folder naming
 
 Hackatime identifies projects by your local folder name, so keep each build in its own directory. Two projects in one folder means their hours land on the same submission.
+
+Adapted from the original guide by Pixl ([source](https://github.com/hackclub/pixl/blob/main/docs/300-hackatime.md)), copyright (c) 2026 Pixl. The source [MIT License](/licenses/pixl-MIT.txt) is included here.

@@ -11,6 +11,7 @@ languages: ["JavaScript", "Bash"]
 difficulty: beginner
 time: "45 minutes"
 imported: true
+last_checked: 2026-12-19
 ---
 
 ## Assumptions
@@ -23,33 +24,20 @@ imported: true
 
 ## Installing React
 
-### Download the latest version of [Node.js](https://nodejs.org/en/download/)
+### Install a current LTS version of [Node.js](https://nodejs.org/en/download/)
 
 ### Navigate to the terminal. Every operating system is different.
 
-### Install react using npm
+### Create a React project with Vite
 
 ```bash
-$ npm install --save-dev react
-$ npm install --save-dev react-dom
+npm create vite@latest my-website -- --template react
+cd my-website
+npm install
+npm run dev
 ```
 
-### Navigate to a new Directory
-
-```bash
-$ mkdir MyWebsite
-$ cd MyWebsite
-```
-
-### Create a new project
-
-```bash
-$ npx create-react-app [Project Name goes here]
-$ cd [Project name]
-$ npm start
-```
-
-A new localhost window should pop up with the default project
+Vite prints a local address in the terminal. Open it in your browser to see the starter app. The Vite template installs React and React DOM for you. [Create React App is deprecated for new projects](https://react.dev/blog/2025/02/14/sunsetting-create-react-app); this workshop uses Vite to set up a React app.
 
 ## First Steps With React
 
@@ -57,49 +45,32 @@ A new localhost window should pop up with the default project
 
 - I recommend [VS Code](https://code.visualstudio.com/download), but any other editor works as well.
 
-### Go to the `public` directory
+### Edit the project files
 
-### Edit the `index.html` file
-
-- Inside `<head>` create a `<title>` for the website
-- Add new [fonts](https://fonts.google.com/) if needed
-
-### Change the favicon
-
-- Replace `favicon.ico` with your own
-- [X-Icon](http://www.xiconeditor.com/) can make any image a favicon!
-- This may take a little while to update on localhost
-
-### Go to the `src` directory
-
-- Delete everything in the `src` directory, or you can just modify the files if you would like.
+- The project root contains `index.html`; edit its `<title>` and add [fonts](https://fonts.google.com/) if needed.
+- Replace `public/vite.svg` with your own favicon, or update the matching link in `index.html`.
+- The `src` directory contains the React app and its entry point. You can remove the demo content, but keep the entry point described below.
 
 ## Making Your Website Appear on Screen
 
-### Create an `index.js` file in the `src` directory
+### Open `src/main.jsx`, the React entry point created by Vite
 
-- Import these two modules
-
-```js
-import React from 'react'
-import ReactDOM from 'react-dom'
-```
-
-- Import any relevant components from your `src` folder
-- Proper practice is to import an App.js file that has a render() for all of your components
+- Import `createRoot` from `react-dom/client` and your `App` component. If using the class component example below, export `App` as a named export from `App.jsx`.
 
 ```js
-import { App } from './App.js'
+import { createRoot } from 'react-dom/client'
+import { App } from './App.jsx'
+import './index.css'
 ```
 
 ### Render your project
 
 ```js
-ReactDOM.render(<App />, document.getElementById('root'))
+createRoot(document.getElementById('root')).render(<App />)
 ```
 
 - `<App />` is a component that displays your website
-- `<App />` can be changed to any component that is created in index.js, or is imported
+- `<App />` can be changed to any component that is created in `main.jsx`, or is imported
 
 ### Now you can start creating your project!
 
@@ -108,7 +79,7 @@ ReactDOM.render(<App />, document.getElementById('root'))
 ### Create a new JS file and its corresponding CSS file
 
 ```
-ComponentName.js
+ComponentName.jsx
 ComponentName.css
 ```
 
@@ -125,7 +96,7 @@ import './ComponentName.css'
 
 ### Create a new class
 
-I’ll use `App.js` as an example.
+I'll use `App.jsx` as an example.
 
 ```js
 export class App extends React.Component {
@@ -177,7 +148,7 @@ Every `render()` must return a single JSX tag, so use `<div>` to nest your HTML.
 ### Import the appropriate CSS file
 
 ```js
-import 'ComponentName.css'
+import './ComponentName.css'
 ```
 
 ### Go to the CSS file
