@@ -14,12 +14,14 @@ imported: true
 
 ![](https://i.ibb.co/p0LHv5g/Slide-16-9-1.png)
 
-# Setup
-Fork the starter code.
+## Setup
+Open the [starter code in StackBlitz](https://stackblitz.com/github/fazin-ahamed/hackclub-guides/tree/main/examples/tier-list/starter) and press **Fork** to make your own copy. It runs in your browser, so there's nothing to install.
 
-_Optional_: Create a StackBlitz account to save your work.
+_Optional_: Create a StackBlitz account to save your work. If you'd rather work on your own computer, download the [starter folder](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/tier-list/starter) and run `npm install` and then `npm run dev` in it.
 
-# The Basics
+The starter already has the tier data in `useTierState.ts` and two helpers in `helpers.ts` for moving items around. `DataCard`, `Tier` and `App` are left for you to build.
+
+## The Basics
 **Draggable** - something that can be dragged within droppables
 
 **Droppable** - something that can hold draggables
@@ -27,7 +29,7 @@ _Optional_: Create a StackBlitz account to save your work.
 We are going to be using [hello-pangea/dnd](https://github.com/hello-pangea/dnd) to help us with dragging and dropping since it provides a nice, easy-to-use abstraction.
 
 
-# Part 1: Creating a Draggable
+## Part 1: Creating a Draggable
 We want to create our key components. The `DataCard` represents each object within the tier-list.
 
 ![](https://i.ibb.co/PtVn0NT/image.png)
@@ -85,7 +87,7 @@ export default function DataCard({ id, index, imageUrl }: DataCardProps) {
 }
 ```
 
-# Part 2: Create a Droppable
+## Part 2: Create a Droppable
 Each tier has a droppable area where items can be moved around!
 ![](https://i.ibb.co/dbMNn4D/image.png)
 
@@ -156,7 +158,7 @@ export default function Tier({ name, data, className = '' }: TierProps) {
 
 Droppable, similar to draggable, also requires a child function that returns the content. In this case, it would be the various DataCards from each element of `data`. In the 4th section, we'll go over how to customize this data.
 
-# Part 3: Create the Tier List
+## Part 3: Create the Tier List
 Let's put all the previous parts together. In this part, simply map the different tiers from the `tiers` variable into `Tier` components.
 
 **App.tsx**
@@ -190,7 +192,7 @@ export default function App() {
 }
 ```
 
-# Part 4: Customize Tier List!
+## Part 4: Customize Tier List!
 If you run the site, you'll notice that there are already items in the tier list. However, we can customize this to whatever you want!
 
 In the `useTierState.ts` file, you'll notice how each tier is defined. Each tier has a name, data, and a className.
@@ -214,7 +216,7 @@ Here's an example:
 ]
 ```
 
-# Part 5: Implementing onDragEnd
+## Part 5: Implementing onDragEnd
 First, this function takes one argument, which is of type `DropResult`. This contains all the "context" of the event. For example, the draggable being dragged or the droppable which it's getting dragged to.
 
 There are a couple cases we want to handle.
@@ -240,9 +242,10 @@ function onDragEnd(result: DropResult) {
 }
 ```
 
-Now, if the item is moved within the tier, we simply have to move the item within that tier's array of data. If the item is moved to another tier, we remove it from the old tier and add it to the new tier.
+Now, if the item is moved within the tier, we move it inside that tier's list. If it's moved to another tier, we take it out of the old tier and put it into the new one.
 
-Here's how that looks like:
+One thing matters here: React only redraws when it gets a **new** array, so we never change the old tiers in place. The two helpers in `helpers.ts` return new arrays instead of editing the ones you pass in, and we build a new list of tiers with `map`.
+
 ```ts
 function onDragEnd(result: DropResult) {
     if (!result.destination) return;
@@ -251,33 +254,38 @@ function onDragEnd(result: DropResult) {
     const newIndex = result.destination.index;
     const oldTierName = result.source.droppableId;
     const newTierName = result.destination.droppableId;
-    
-    if (oldTierName === newTierName)
+
+    if (oldTierName === newTierName) {
+        // moved within the same tier
+        setTiers((prevTiers) =>
+            prevTiers.map((tier) =>
+                tier.name === oldTierName
+                    ? { ...tier, data: arrayMove(tier.data, oldIndex, newIndex) }
+                    : tier
+            )
+        );
+    } else {
+        // moved to another tier
         setTiers((prevTiers) => {
-            const tier = prevTiers.find(
-                (tier) => tier.name === oldTierName
-            )!;
-            
-            arrayMove(tier.data, oldIndex, newIndex); // I've implemented this helper function for you!
-            
-            return prevTiers;
+            const oldTier = prevTiers.find((tier) => tier.name === oldTierName)!;
+            const newTier = prevTiers.find((tier) => tier.name === newTierName)!;
+
+            const [oldData, newData] = arrayTransfer(oldTier.data, newTier.data, oldIndex, newIndex);
+
+            return prevTiers.map((tier) => {
+                if (tier.name === oldTierName) return { ...tier, data: oldData };
+                if (tier.name === newTierName) return { ...tier, data: newData };
+                return tier;
+            });
         });
-    else
-        setTiers((prevTiers) => {
-            const oldTier = prevTiers.find(
-                (tier) => tier.name === oldTierName
-            )!;
-            const newTier = prevTiers.find(
-                (tier) => tier.name === newTierName
-            )!;
-            
-            arrayTransfer(oldTier.data, newTier.data, oldIndex, newIndex); // I've implemented this helper function for you!
-            
-            return prevTiers
-        });
+    }
 }
 ```
 
-# Final Code Example
+Drag a few items between tiers. They should stay where you drop them.
 
-The final code example is no longer available online.
+## Final Code Example
+
+[Live demo](/demos/tier-list/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/tier-list/final) · [Open the final code in StackBlitz](https://stackblitz.com/github/fazin-ahamed/hackclub-guides/tree/main/examples/tier-list/final)
+
+The original StackBlitz projects from the original jam are no longer online, so the starter and the final code were rebuilt from the steps in this guide.
