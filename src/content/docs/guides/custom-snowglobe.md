@@ -14,6 +14,10 @@ slides: "https://www.figma.com/file/irzmIKLAgp2DC0Op6LL46d/Snowglobe?type=design
 imported: true
 ---
 
+:::caution[Some tools have changed]
+It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::
+
 > For the Code Snippets PDF, [click here.](https://cdn.hackclub.com/rescue?url=https://cloud-gdufd98x3-hack-club-bot.vercel.app/0code_snippets.pdf)
 
 # Introduction

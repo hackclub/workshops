@@ -89,7 +89,7 @@ Here's a very simple BOM and explanation to get you on your feet:
 | ADXL345                     | $3          | An accelerometer for input shaping                                                                                                  |
 | Printhead Lights (optional) | $5          | There are PCB kits out there, or you can just use some white LEDs and resistors                                                     |
 | Wire routing                | $5          | Printhead wires can get quite unruly. Routing can be just zip ties or a dedicated chain like Vorons have.                          |
-| **Total**                   | **$93-123** |                                                                                                                                            
+| **Total**                   | **$93-123** |  |
 
 I personally love the Klicky probe. The way it works is it's a tiny micro switch with a dock at the back of the printer. The printhead moves back to the dock and picks it up with magnets, which also convey the voltage + and - (for an LED) and signal for button presses. The micro switch sticks out from the printhead and acts as a Z-probe and as the Z-limit switch. The printhead then docks the Klicky, so that the nozzle isn't blocked anymore, and goes on to printing. It's only 7 bucks as compared to the BLTouch's $30-$40 price mark, making it pretty great for its price. I was able to mount it quite discreetly on the printhead and made a cute lil dock for it at the back of the printer.
 

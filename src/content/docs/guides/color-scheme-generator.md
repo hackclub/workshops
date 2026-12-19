@@ -52,11 +52,19 @@ There are many benefits of using Functional components. They include:
 
 ## Setup
 
-For writing code, we will be using [Repl.it](https://repl.it). Repl.it is an online code editor which we can use to code in many different languages without any installations.
+For writing code, you'll make a React project on your computer with [Vite](https://vite.dev). You need [Node.js](https://nodejs.org) installed. In a terminal, run:
 
-To get started, open the starter repl and click on the `Fork` button. The starter repl contains ['create-react-app'](https://github.com/facebook/create-react-app) installed. I also added some basic styles so that we can concentrate completely on React.
+```sh
+npm create vite@latest color-scheme-generator -- --template react
+cd color-scheme-generator
+npm install
+npm install randomcolor
+npm run dev
+```
 
-Click the `Run` button to start the live-server (it’ll take a moment to get running the first time). After running successfully, you'll see `Hello world!` on the webpage.
+Vite prints a local address in the terminal. Open it in your browser to see the starter app. Then open `src/App.jsx` and replace what the `App` component returns with `<h1>Hello world!</h1>`, so you start from a blank page.
+
+Vite names files that contain JSX with `.jsx`. Where this guide says `App.js`, use `App.jsx`, and name the new component file `Color.jsx`.
 
 Let's start creating.
 
@@ -119,7 +127,7 @@ Now we finished writing our `Color.js` component. But nothing will appear on the
 
 ## Getting a random color
 
-Open the `App.js` component. To get a random color we will use a package called [randomcolor](https://randomcolor.lllllllllllllllll.com/). It is a small library that returns some random colors. The package is already installed in the starter repl. 
+Open the `App.js` component. To get a random color we will use a package called [randomcolor](https://randomcolor.lllllllllllllllll.com/). It is a small library that returns some random colors. You installed it during setup. 
 
 Let's import `Color.js` and `randomColor` into our `App.js` component. Add these lines of code to the `App` component.
 
