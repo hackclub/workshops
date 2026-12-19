@@ -13,7 +13,7 @@ Go through this list before you open your pull request. The pull request templat
 - [ ] The `<!-- ... -->` notes from the template are gone, and so are any sections you didn't use.
 - [ ] Your callouts are rare, and each one says something the reader must not miss.
 - [ ] If you added a YSWS program, its page, icon and logo are in.
-- [ ] If you edited an existing guide, `last_checked` is today's date.
+- [ ] If you edited an existing guide, `last_checked` is today's date. Updates have [their own short format](/docs/write/update/).
 
 ## What the build checks for you
 
