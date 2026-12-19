@@ -20,7 +20,6 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop, we make a Christmas greeting using a Python library called [turtle](https://docs.python.org/3/library/turtle.html)!
 
-The original live demo and code were hosted on Replit, which no longer serves them, so they aren't linked here.
 
 # Getting Started
 

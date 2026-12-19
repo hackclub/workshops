@@ -23,7 +23,6 @@ In this workshop, you'll learn how to make a speech recognition app in just 20 m
 
 ![Speech recognition app](https://cdn.hackclub.com/01a28ff1-2d01-7cbd-b07b-f8d86979bf61/0image.png)
 
-The original live demo and code were hosted on Replit, which no longer serves them, so they aren't linked here.
 
 *Note: This workshop only works for Google Chrome at the moment. You'll also need a computer that has a microphone.*
 
