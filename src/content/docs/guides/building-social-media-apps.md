@@ -1,6 +1,6 @@
 ---
 title: "Building Your Own Social Media w/ 🔥 Firebase 🏰"
-description: "At the end of this jam, you'll create your very own social media app that handles users and posts."
+description: "At the end of this workshop, you'll create your very own social media app that handles users and posts."
 type: jam
 authors:
   - { name: "InternetRamen" }
@@ -19,7 +19,7 @@ last_checked: "2026-12-19"
 It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
-At the end of this jam, we'll create a social media app that handles users and posts.
+At the end of this workshop, we'll create a social media app that handles users and posts.
 We'll be using [Firebase](https://firebase.google.com) SDKs to help us with user authentication and data storage.
 
 Here's a demo of something you could build:
@@ -31,7 +31,7 @@ Here's a demo of something you could build:
 <summary>Leader notes</summary>
 
 
-This jam is more suited toward a collaborative environment, so try to divide jammers into teams. One group could focus on designing the app, another could focus on the front end, and another could focus on the back end.
+This workshop is more suited toward a collaborative environment, so try to divide participants into teams. One group could focus on designing the app, another could focus on the front end, and another could focus on the back end.
 
 
 </details>
@@ -39,7 +39,7 @@ This jam is more suited toward a collaborative environment, so try to divide jam
 
 #### Pre-requisites
 
-Ideally, you have a basic understanding of HTML, CSS, and JavaScript, but if this is your first jam, feel free to ask for help!
+Ideally, you have a basic understanding of HTML, CSS, and JavaScript, but if this is your first workshop, feel free to ask for help!
 
 ## Brainstorming
 
@@ -124,11 +124,11 @@ Here is what the code snippet looks like and what each line does:
     import { initializeApp } from "https://www.gstatic.com/firebasejs/10.0.0/firebase-app.js"; // imports the initializeApp function from the Firebase SDK
     const firebaseConfig = {
         apiKey: "YOUR_FIREBASE_API_KEY",
-        authDomain: "jammer-7b6da.firebaseapp.com",
-        projectId: "jammer-7b6da",
-        storageBucket: "jammer-7b6da.appspot.com",
-        messagingSenderId: "789182152948",
-        appId: "1:789182152948:web:380ac8c7beb26882569ea1",
+        authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+        projectId: "YOUR_PROJECT_ID",
+        storageBucket: "YOUR_PROJECT_ID.appspot.com",
+        messagingSenderId: "YOUR_SENDER_ID",
+        appId: "YOUR_APP_ID",
     }; // specific details unique to your web app. This lets Firebase know that you want to access your services and not someone else's
     const app = initializeApp(firebaseConfig); // load the Firebase app
 </script>
@@ -201,11 +201,11 @@ document.getElementById("login").addEventListener("click", () => {
     } from "https://www.gstatic.com/firebasejs/10.0.0/firebase-auth.js";
     const firebaseConfig = {
         apiKey: "YOUR_FIREBASE_API_KEY",
-        authDomain: "jammer-7b6da.firebaseapp.com",
-        projectId: "jammer-7b6da",
-        storageBucket: "jammer-7b6da.appspot.com",
-        messagingSenderId: "789182152948",
-        appId: "1:789182152948:web:380ac8c7beb26882569ea1",
+        authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+        projectId: "YOUR_PROJECT_ID",
+        storageBucket: "YOUR_PROJECT_ID.appspot.com",
+        messagingSenderId: "YOUR_SENDER_ID",
+        appId: "YOUR_APP_ID",
     };
     const app = initializeApp(firebaseConfig);
     const auth = getAuth();
@@ -368,11 +368,11 @@ alert("Successfully submitted post!");
     } from "https://www.gstatic.com/firebasejs/10.0.0/firebase-firestore.js";
     const firebaseConfig = {
         apiKey: "YOUR_FIREBASE_API_KEY",
-        authDomain: "jammer-7b6da.firebaseapp.com",
-        projectId: "jammer-7b6da",
-        storageBucket: "jammer-7b6da.appspot.com",
-        messagingSenderId: "789182152948",
-        appId: "1:789182152948:web:380ac8c7beb26882569ea1",
+        authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
+        projectId: "YOUR_PROJECT_ID",
+        storageBucket: "YOUR_PROJECT_ID.appspot.com",
+        messagingSenderId: "YOUR_SENDER_ID",
+        appId: "YOUR_APP_ID",
     };
     const app = initializeApp(firebaseConfig);
     const auth = getAuth();
@@ -426,7 +426,7 @@ import {
 const db = getFirestore();
 ```
 
-To create an element for each post, we'll need to get each post and run a function for each. We'll need `getDocs`. `getDocs` returns a [Promise](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises#async_and_await), and we can use `await` to turn that into a value, but we won't get into that in this jam (think of it as a black box).
+To create an element for each post, we'll need to get each post and run a function for each. We'll need `getDocs`. `getDocs` returns a [Promise](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Promises#async_and_await), and we can use `await` to turn that into a value, but we won't get into that in this workshop (think of it as a black box).
 
 Here's an example of how to use `getDocs` to get all the posts.
 

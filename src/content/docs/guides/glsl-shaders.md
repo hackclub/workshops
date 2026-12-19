@@ -5,7 +5,7 @@ type: jam
 authors:
   - { name: "NalinPlad" }
 source: "https://jams.hackclub.com/jam/glsl-shaders"
-topics: [Web]
+topics: [Graphics]
 languages: ["GLSL", "C"]
 difficulty: advanced
 time: "60 minutes"

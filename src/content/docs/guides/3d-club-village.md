@@ -5,7 +5,7 @@ type: jam
 authors:
   - { name: "linkai101", github: "linkai101" }
 source: "https://jams.hackclub.com/jam/3d-club-village"
-topics: [Web]
+topics: [Tools]
 languages: ["Spline"]
 difficulty: beginner
 time: "60 minutes"
