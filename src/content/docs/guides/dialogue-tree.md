@@ -30,9 +30,9 @@ Final Demo and Code
 
 Let's begin!
 
-We're going to use [Repl.it](https://repl.it) to create the project. It is an IDE which allows us to write our code online. No downloads necessary. Pretty convenient ey?
+We're going to use Replit to create the project. It is an IDE which allows us to write our code online. No downloads necessary. Pretty convenient ey?
 
-Create a new repl and use C# as the language by [clicking here](https://repl.it/languages/c#).
+Create a new repl and use C# as the language.
 
 <img src="https://cdn.hackclub.com/01a28fe9-9595-723c-bf1a-e35541dc65cd/0screenshot__1427_.png" width="600" alt="C# Repl">
 

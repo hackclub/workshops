@@ -25,8 +25,6 @@ In this workshop, we're going to use the Requests library to make a stock visual
 ![DEMO](https://cdn.hackclub.com/01a28fef-950c-7f64-97ff-4fad4917ed1e/screen-recording-online-video-cu.gif)
 
 
-[See this in action](https://repl.it/@sohamb117/demo2)
-
 
 ## What are HTTP Requests?
 
@@ -34,9 +32,9 @@ HTTP requests are a type of request a program can send to a server to get data b
 
 ## Setting Up
 
-I'll be working in [repl.it](https://repl.it) for this example, but you can use any IDE you want. If you're not using repl.it or you already know how to set this up, skip to "Importing the Libraries."
+I'll be working in Replit for this example, but you can use any IDE you want. If you're not using repl.it or you already know how to set this up, skip to "Importing the Libraries."
 
-So let's head over to [https://repl.it](https://repl.it) and make an account or log in. You can do this by pressing one of these buttons: 
+So let's head over to Replit and make an account or log in. You can do this by pressing one of these buttons: 
 
 ![LogIn](https://cdn.hackclub.com/01a28fef-985d-72c0-ad51-15a877f55197/image.png)
 
@@ -256,13 +254,13 @@ Webrequests are a *vital* part of almost every large application or product. So 
 
 Now that we've figured out how to work with requests, how do we expand on this? There's a lot of potential ways to modify this to add functionality. In addition, the requests library is applicable to MANY other projects, so know that you know how it works, you can use it to get information from any API you want. Here are some ideas for mods you can make this project to add functionality:
 
-Maybe write a program that will request these values for every stock symbol in a [file](https://repl.it/@sohamb117/demo1)?
+Maybe write a program that will request these values for every stock symbol in a file?
 
-Or let the user [input](https://repl.it/@sohamb117/demo1-1#main.py) the stock symbols into the file?
+Or let the user input the stock symbols into the file?
 
-Or write a program to [sort](https://repl.it/@sohamb117/demo3) the stocks by value?
+Or write a program to sort the stocks by value?
 
-Or a modification to the code that uses a [different API](https://repl.it/@sohamb117/demo6#main.py) to get information about an anime from an ID? 
+Or a modification to the code that uses a different API to get information about an anime from an ID? 
 
 Here are some things to read to learn more about what we did here:
 

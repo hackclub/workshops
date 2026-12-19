@@ -28,7 +28,7 @@ Final Demo and Code
 
 ## Getting started
 
-We're going to use [Repl.it](https://repl.it/~), a free, online code editor, to create the project. To get started, visit [repl.it/languages/c#](https://repl.it/languages/c#).
+We're going to use Replit, a free, online code editor, to create the project. To get started, visit Replit.
 
 <img src="https://cdn.hackclub.com/01a28fe8-0c0d-73ae-968c-c157c66b3a02/0screenshot__1402_.png" width="600" alt="C# Repl">
 

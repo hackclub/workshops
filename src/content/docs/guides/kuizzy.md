@@ -41,7 +41,7 @@ Repl.it is an online code editor that we'll be using today. It's like Google Doc
 
 Follow these steps:
 
-* Open https://repl.it/
+* Open Replit
 * Click "Sign up"
 
 

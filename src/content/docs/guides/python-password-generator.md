@@ -15,6 +15,10 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
+:::caution[Some tools have changed]
+It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::
+
 :::note[Setup]
 This example uses only Python's standard library. Create a file named `main.py` in a project folder and run it with `python main.py` (or `python3 main.py`, depending on your system).
 :::

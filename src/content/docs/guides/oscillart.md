@@ -139,7 +139,7 @@ First, go to the left side of the codespaces environment, where all your project
 
 Pssst, here’s a quick screenshare if you missed any of that:
 
-<video src="https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/129d6de090147b0813e4fb4f8b8fe516fe43e984_screen_recording_2025-06-06_at_3.40.17___pm.mov.mp4" width="100%" controls></video>
+<video src="https://web.archive.org/web/20260102021738id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/129d6de090147b0813e4fb4f8b8fe516fe43e984_screen_recording_2025-06-06_at_3.40.17___pm.mov.mp4" width="100%" controls></video>
 
 Yay!! You have an HTML file! Let’s start adding some elements to it. First, add the following code inside of the `<body>...</body>` tags:
 
@@ -299,7 +299,7 @@ Now, all we have to do is call the handle function whenever the button is presse
 
 Now, press the **Live Server** button at the bottom toolbar. And now, in your site, type in the number of hertz in a note (aka the frequency) into your textbox. For example, to play the note A in the middle of your piano, you use the frequency of 440 Hz. So type that into your textbox, and hit the button. You should hear that note played coming out of your browser for one second! Now, change the number so it’s higher, maybe 600 or so. Hit the button again. Is the tone that got played higher-pitched than the last one? It should be! Here's what mine looks like:
 
-<video src="https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/020eee5f6f011c8875ac2adc5f3fabae75093591_part1.mp4" width="100%" controls></video>
+<video src="https://web.archive.org/web/20260102021740id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/020eee5f6f011c8875ac2adc5f3fabae75093591_part1.mp4" width="100%" controls></video>
 
 <br />
 <br />
@@ -371,7 +371,7 @@ Yay!! You’ve done it! If you add a note name into your textbox (or whatever yo
 
 Here's my result:
 
-<video src="https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/31ed37a81aea5cafc7c37b593612265685a3e102_scale1.mp4" width="100%" controls></video>
+<video src="https://web.archive.org/web/20260102021730id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/31ed37a81aea5cafc7c37b593612265685a3e102_scale1.mp4" width="100%" controls></video>
 
 <br />
 
@@ -573,7 +573,7 @@ Now, let’s add drawWave to our handle function, so that when we press our subm
 
 You should have a working web app that plays both music and art when you press a button!! Here's my result:
 
-<video src="https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/16a23c6547279ae957baa2712b7e4e0e796ec602_drawscale.mp4" width="100%" controls></video>
+<video src="https://web.archive.org/web/20260102021745id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/16a23c6547279ae957baa2712b7e4e0e796ec602_drawscale.mp4" width="100%" controls></video>
 
 <br />
 
@@ -693,7 +693,7 @@ Now, this code means that every 2 seconds, frequency will play a new note and dr
 
 But if we run our code, we run into a few issues…
 
-<video src="https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/306036ad306181fa751fc2a42a53ad363686ea17_notesissue.mp4" width="100%" controls></video>
+<video src="https://web.archive.org/web/20260102021736id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/306036ad306181fa751fc2a42a53ad363686ea17_notesissue.mp4" width="100%" controls></video>
 
 <br />
 
@@ -740,7 +740,7 @@ gainNode.gain.setValueAtTime(0, audioCtx.currentTime + 0.9);
 
 Now, if you type in multiple note names into the text box, and run your code, you should see all of those notes be played and be drawn on your canvas, and you should hear them all too! Here's my example:
 
-<video src="https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/2e25f09c3bdbe0660d0a11b4de41499b83536169_4waves.mp4" width="100%" controls></video>
+<video src="https://web.archive.org/web/20260102021737id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/2e25f09c3bdbe0660d0a11b4de41499b83536169_4waves.mp4" width="100%" controls></video>
 
 <br />
 
@@ -821,7 +821,7 @@ Finally, to make sure that we’re ending the interval after the correct amount 
 
 Now, if we press our button after inputting a lot more notes, like 4 or 5…
 
-<video src="https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/246c5f953ebfca718787658e6fbcef7bcb869725_spacedout.mp4" width="100%" controls></video>
+<video src="https://web.archive.org/web/20260102021742id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/246c5f953ebfca718787658e6fbcef7bcb869725_spacedout.mp4" width="100%" controls></video>
 
 <br />
 
@@ -900,7 +900,7 @@ Answer:
 
 Yay!! If you run your code now, while adjusting the color picker, you should notice something… 
 
-<video src="https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/c7ba76ec303f75c9dccab2cb0fcca713aedd807f_color.mp4" width="100%" controls></video>
+<video src="https://web.archive.org/web/20260102021724id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/c7ba76ec303f75c9dccab2cb0fcca713aedd807f_color.mp4" width="100%" controls></video>
 
 <br />
 
@@ -1034,7 +1034,7 @@ Now, to clean up your code, go ahead and get rid of the amplitude value wherever
 
 If you run your code…
 
-<video src="https://cdn.hackclub.com/rescue?url=https://hc-cdn.hel1.your-objectstorage.com/s/v3/5d78eec3ceb31ab8560ad174ff87640fc512c881_realvolume.mp4" width="100%" controls></video>
+<video src="https://web.archive.org/web/20260102021746id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/5d78eec3ceb31ab8560ad174ff87640fc512c881_realvolume.mp4" width="100%" controls></video>
 
 <br />
 

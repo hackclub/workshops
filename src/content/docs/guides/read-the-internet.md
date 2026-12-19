@@ -30,9 +30,9 @@ You should have a basic understanding of **HTML** and **Python** and how to use 
 
 ## Setup
 
-We will be using [repl.it](https://repl.it), an online code editor that allows you to write and run code from any computer!
+We will be using Replit, an online code editor that allows you to write and run code from any computer!
 
-Spin up a Python3 repl by [clicking here](https://repl.it/languages/python3).
+Spin up a Python3 repl.
 
 Before we can start coding, we need to install a couple of external libraries. Follow the image below to find where to add the packages. Once in this menu you will need to install `beautifulsoup4`, `requests`, and `lxml`.
 

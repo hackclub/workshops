@@ -29,7 +29,6 @@ Live Demo
 <br />
 Final Code
 
-[repl_it]: https://repl.it
 
 This workshop will take about 45 minutes to complete.
 
@@ -74,7 +73,7 @@ We will be using a library called Processing.js, which makes it super easy to wr
 
 ### Setting up Repl.it
 
-We're going to be writing our code in an online code editor called [Repl.it](https://repl.it). To get started, go to [https://repl.it/languages/html](https://repl.it/languages/html). Your coding environment will be created in a few moments.
+We're going to be writing our code in an online code editor called Replit. To get started, go to Replit. Your coding environment will be created in a few moments.
 
 ![Setting up repl.it](https://cdn.hackclub.com/01a28fee-6cf7-7c2e-9b99-9579430d0a3c/0setuprepl.gif)
 

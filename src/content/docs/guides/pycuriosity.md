@@ -417,7 +417,6 @@ pylint <file_name.py>
 Follow `pylint`'s suggestions to format code according to the PEP-8 style guide.
 
 ## Finishing up
-The original finished code was a Replit project that is no longer online, so it isn't linked here.
 
 
 ## Hacking

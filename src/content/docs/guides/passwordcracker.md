@@ -35,7 +35,7 @@ You don't need to be a Guru in Python, a basic understanding of it is more than 
 
 ## Source Code
 
-The final source code for the workshop is available here. This is on [repl.it](https://repl.it/), you can use repl.it too for making this workshop! 
+The final source code for the workshop is available here. This is on Replit, you can use repl.it too for making this workshop! 
 
 You can use the final source code to cross-check your source code!
 

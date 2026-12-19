@@ -246,7 +246,7 @@ picture of yourself).
 
 This is a link to my picture:
 
-    https://cdn.hackclub.com/rescue?url=https://cloud-hjaqtb9xx-hack-club-bot.vercel.app/0C6P1T0G.jpg
+    https://web.archive.org/web/20251024220247id_/https://cloud-hjaqtb9xx-hack-club-bot.vercel.app/0C6P1T0G.jpg
 
 Feel free to copy and paste that into JS Bin and do the following:
 
@@ -293,7 +293,7 @@ attribute (think the name of the setting, like temperature)
 
 ```html
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-bkqc0919n-hack-club-bot.vercel.app/0C6P1T0G.jpg" /> ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-"https://cdn.hackclub.com/rescue?url=https://cloud-md7p9ss2d-hack-club-bot.vercel.app/0C6P1T0G.jpg" is the value of the "src" attribute (think
+"https://web.archive.org/web/20251024220247id_/https://cloud-hjaqtb9xx-hack-club-bot.vercel.app/0C6P1T0G.jpg" is the value of the "src" attribute (think
 value of the setting like 350)
 ```
 

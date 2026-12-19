@@ -43,7 +43,7 @@ So, you decide to get started! You log onto your laptop and then realize that yo
 
 You take two deep breaths and realize that you can just use Replit to do this.
 
-So you go to https://replit.com and sign up for an account.
+So you go to Replit and sign up for an account.
 ![login page](https://cdn.hackclub.com/01a28fe7-40e4-7969-9619-430c0872f3bb/0pasted_image_20230714142545.png)
 
 Then, you create a new project with the HTML, CSS, and JS template

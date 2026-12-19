@@ -13,13 +13,16 @@ thumbnail: "https://cdn.hackclub.com/01a28ff1-5243-764b-9668-cd79d0fd5dd3/1final
 imported: true
 ---
 
+:::caution[Some tools have changed]
+It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::
+
 One of the most common myths about coding among people who are first learning to code is that coding mostly consists of sitting in a dark room all day writing algorithms in a black terminal window with green text, solving complex mathematical equations, and generally being a genius.
 
 You’re going to crush this myth in this workshop by making crazy, colorful splatter paint right in your web browser, in only 20 minutes.
 
 ![Colorful patterns of dots and lines on a canvas](https://cdn.hackclub.com/01a28ff1-5243-764b-9668-cd79d0fd5dd3/1final-demo.png)
 
-The original live demo and code were hosted on Replit, which no longer serves them, so they aren't linked here.
 
 ## Getting started
 

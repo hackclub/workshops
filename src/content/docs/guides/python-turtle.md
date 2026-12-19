@@ -27,7 +27,7 @@ Welcome! Using Python, with the help of the turtle library, we can create stunni
 
 I’m sure everybody has used a drawing board as a kid. Now, imagine, instead of manually drawing on the board, you could command the system to draw for you. Isn’t that cool? Python’s turtle module lets you do that. It basically lets you create a drawing board and command a turtle to draw for you. A turtle is a tiny robot that draws on your screen, we can tell it to move around using Python commands.
 
-Start new coding environment of Python 3 on [repl.it](https://repl.it/languages/python3) for turtle graphics.
+Start new coding environment of Python 3 on Replit for turtle graphics.
 
 Then enter the following code in the newly-created `main.py` file:
 

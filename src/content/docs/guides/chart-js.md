@@ -31,7 +31,7 @@ Here you can find a live demo and here, you will find the source code.
 
 This workshop requires a very basic knowledge of the following languages: HTML & JS. Don’t worry if you get stuck at some point in the workshop, everything is explained for you to understand!
 
-For this workshop we will use [Repl.it](https://repl.it), a free, online code editor. Click [here](https://repl.it/languages/html) to create a coding environment.
+For this workshop we will use Replit, a free, online code editor. Start a new HTML project there.
 
 ![Setup](https://cdn.hackclub.com/01a28fe6-ea27-7fb3-aa44-d531409757ba/0image.png)
 
