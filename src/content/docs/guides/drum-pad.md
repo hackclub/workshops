@@ -30,9 +30,7 @@ _Preview of the Drum Pad we are going to be creating_
 
 Apart from building the drum pad, you will also be learning about different types of events, functions, styling, and more with Vanilla JavaScript, HTML, and CSS.
 
-[Final Code](https://github.com/emmanuel39hanks/beat_maker)
-<br/>
-Demo
+[Final code](https://github.com/emmanuel39hanks/beat_maker)
 
 ## Getting started
 
