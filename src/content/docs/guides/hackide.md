@@ -39,9 +39,9 @@ You just need to have a basic understanding of them to follow along in this work
 
 ## Setup
 
-We will be using [Repl.it](https://repl.it) in this workshop. It is an online coding tool and is really easy to use.
+We will be using Replit in this workshop. It is an online coding tool and is really easy to use.
 
-We will be using HTML,Javascript and CSS in this workshop. To get started go to [https://repl.it/languages/html](https://repl.it/languages/html). This will spin up a coding environment for you!
+We will be using HTML,Javascript and CSS in this workshop. To get started go to Replit. This will spin up a coding environment for you!
 <br/>
 
 ![Setup Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/setup.png)

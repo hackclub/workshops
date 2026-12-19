@@ -32,7 +32,7 @@ Let's begin!
 
 <img src="https://media.tenor.com/images/5cdca354a391fe57bd449ae1acb45c2e/tenor.gif" width="380" alt="Bart Simpson Dancing Gif">
 
-We're going to use [Repl.it](https://repl.it/~), a free, online code editor, to create the project. Get started by going to [repl.it/languages/python3](https://repl.it/languages/python3).
+We're going to use Replit, a free, online code editor, to create the project. Get started by going to Replit.
 
 <img src="https://cdn.hackclub.com/01a28fea-61de-7906-89a2-0f7e56bb3597/0screenshot__1431_.png" width="600" alt="Python Repl">
 

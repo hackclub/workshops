@@ -41,7 +41,7 @@ You should have basic knowledge of HTML5, CSS3, and JavaScript. We will use some
 
 ## Setup
 
-[Repl.it](https://repl.it) is an online code editor. There is no need to install anything, which makes coding simpler.
+Replit is an online code editor. There is no need to install anything, which makes coding simpler.
 
 Fork the starter repl here. Your development environment will be ready in a few seconds!
 

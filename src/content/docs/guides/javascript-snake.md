@@ -32,7 +32,7 @@ Although *technically*, there aren't any prerequisites, this workshop will be a 
 Workshops get really boring when they're absurdly long, so we'll be focusing on just JavaScript for most of it. However, we'll go over the starter template for clarification.
 
 ### And finally... your IDE
-An IDE (Integrated Development Environment) is just fancy speak for where your code will run. We'll be using [repl.it](https://repl.it) as our IDE because...  
+An IDE (Integrated Development Environment) is just fancy speak for where your code will run. We'll be using Replit as our IDE because...  
 1. It saves your code in the cloud
 2. All you need is an internet connection and a web browser
 3. It's really easy to fork from

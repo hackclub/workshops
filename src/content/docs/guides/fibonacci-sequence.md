@@ -41,7 +41,7 @@ Final demo and code
 
 ![Create a repl](https://cdn.hackclub.com/01a28fea-8289-73de-befd-3ccd811a08e8/0fibo-repl.png)
 
-We're going to be using [Repl.it](https://repl.it), a free, online code editor, to code our project. To get started, visit [repl.it/languages/python3](https://repl.it/languages/python3). Your coding environment will spin up instantly!
+We're going to be using Replit, a free, online code editor, to code our project. To get started, visit Replit. Your coding environment will spin up instantly!
 
 ## Importing Modules
 

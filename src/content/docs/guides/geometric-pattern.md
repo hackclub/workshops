@@ -37,7 +37,7 @@ We'll be creating a cool graphic like the one above, using JavaScript and p5.js.
 
 ## Part I: Set-up
 
-First, go to [Repl.it](https://repl.it) and spin up a new [HTML repl](https://repl.it/languages/html)
+First, go to Replit and spin up a new HTML repl
 
 ![](https://cdn.hackclub.com/01a28feb-2aa5-7811-b7be-dc7115175be9/5html_repl.png)
 

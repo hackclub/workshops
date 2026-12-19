@@ -33,10 +33,7 @@ This workshop should take 30-45 minutes to complete.
 
 ## Getting Set Up
 
-First you need to setup your project. I created a basic p5.js [boilerplate](https://en.wikipedia.org/wiki/Boilerplate_code) that you can use to easily start coding.
-
-1. Go to https://repl.it/@SquarePear/p5-boilerplate
-2. Click "fork" to make a copy for you to edit
+First you need to set up your project. Open the [p5.js web editor](https://editor.p5js.org) and start a new sketch: it comes with the p5.js [boilerplate](https://en.wikipedia.org/wiki/Boilerplate_code) already set up, so you can start coding straight away.
 
 ## Making a Particle
 

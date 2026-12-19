@@ -32,9 +32,9 @@ HTTP requests are a type of request a program can send to a server to get data b
 
 ## Setting Up
 
-I'll be working in [repl.it](https://repl.it) for this example, but you can use any IDE you want. If you're not using repl.it or you already know how to set this up, skip to "Importing the Libraries."
+I'll be working in Replit for this example, but you can use any IDE you want. If you're not using repl.it or you already know how to set this up, skip to "Importing the Libraries."
 
-So let's head over to [https://repl.it](https://repl.it) and make an account or log in. You can do this by pressing one of these buttons: 
+So let's head over to Replit and make an account or log in. You can do this by pressing one of these buttons: 
 
 ![LogIn](https://cdn.hackclub.com/01a28fef-985d-72c0-ad51-15a877f55197/image.png)
 
