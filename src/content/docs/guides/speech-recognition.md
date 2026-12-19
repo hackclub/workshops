@@ -23,9 +23,7 @@ In this workshop, you'll learn how to make a speech recognition app in just 20 m
 
 ![Speech recognition app](https://cdn.hackclub.com/rescue?url=https://cloud-ekrhqwq4i.vercel.app/0image.png)
 
-Live demo
-<br>
-Source code
+The original live demo and code were hosted on Replit, which no longer serves them, so they aren't linked here.
 
 *Note: This workshop only works for Google Chrome at the moment. You'll also need a computer that has a microphone.*
 

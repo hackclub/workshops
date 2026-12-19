@@ -19,8 +19,7 @@ It was written for Replit (formerly repl.it), which has changed a lot since. The
 
 Converting words to colors is a difficult concept to wrap your head around when you first think about it, but that’s exactly what you’re going to do in this workshop. In just 20 lines of code, you’re going to build a website that allows you to type all over the screen and watch the color of your screen change based on the number of verbs, nouns, adjectives, and adverbs in the text.
 
-**Link to demo**
-**Link to demo code**
+[**Live demo**](/demos/colorful-grammar/) · [**Demo code**](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/colorful-grammar/final)
 
 ## Getting started
 

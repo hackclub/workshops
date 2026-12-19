@@ -15,23 +15,19 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::note[Updated starter]
+This workshop was first written for repl.it, and its original repls are no longer online. The starter and finished code now live in this site's repository and open in [StackBlitz](https://stackblitz.com), which runs them in your browser with nothing to install. They use [Vite](https://vite.dev) in place of Create React App, so a few file names differ from the old screenshots.
 :::
 
 In this workshop, we'll be building a clicker game! By the end of this workshop, you'll have your own game like this one and learn more about React along the way.
 
-Live demo
-<br>
-Final code 
+[Live demo](/demos/clicker-game/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/final)
 
 ![A screenshot of a page with a red background and a number in the center](https://cdn.hackclub.com/rescue?url=https://cloud-hr9ez7m8r.vercel.app/0clicker.gif)
 
 ## Getting started
 
-We'll be using [Repl.it](http://repl.it) to write our code. Get started by opening the starter repl here, and pressing the 'Fork' button at the top of the screen. Then go ahead and hit 'Run', and you should see something like this. Don't worry if you see any warnings in the console - we'll fix that later.
-
-![A screenshot of the clicker game project opened in the repl.it editor](https://cdn.hackclub.com/rescue?url=https://cloud-jo30cv8wy.vercel.app/0untitled.png)
+Open the [starter project in StackBlitz](https://stackblitz.com/github/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/starter). It installs everything and starts the game in a preview on the right. Press **Fork** at the top to save your own copy (you'll need a free StackBlitz account to keep it). If you'd rather work on your own computer, download the [starter folder](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/starter) and run `npm install` and then `npm run dev` in it.
 
 If you see a red screen with some white text in the center, you're good to go! Right now, the game doesn't really do a whole lot - if we click the screen or press any keys, nothing happens.  
 
@@ -39,14 +35,13 @@ If you see a red screen with some white text in the center, you're good to go! R
 
 Now let's take a look at the files we already have. 
 
-- In the root of our repl, we have `package.json` and `yarn.lock` - these 2 files list all the packages that our project needs to function, including React.
-- Next, the `public` folder contains the HTML file we will be rendering our game in, favicons (the little icons at the top of each browser tab), and other files, but for now we won't need to poke in there.
-- Let's look at the files in `src`. `serviceWorker.js` gives us access to a service worker, which lets us use features like push notifications and offline support, but we can leave this file alone since we won't be using any of those features in this workshop. If you want to learn more about service workers, check out this link from [Google's Web Fundamentals site](https://developers.google.com/web/fundamentals/primers/service-workers).
-- `App.css` and `index.css` are CSS files - there, we can change the styling of the pages. Most of our styling is in `App.css`.
-- Then, we have `App.js`. This is where the magic really happens - here is where we'll be building our game.
-- Finally, we have `index.js`. This is where all the pieces come together to render our game in the HTML file.  
+- In the root of the project, `package.json` lists the packages the project needs, including React, and `vite.config.js` sets up Vite, the tool that runs and builds it.
+- `index.html` is the page our game is drawn into. It has one empty `<div id="root">` that React fills in.
+- In `src`, `App.css` and `index.css` hold the styles. Most of our styling is in `App.css`.
+- `App.jsx` is where the magic really happens: this is where we'll build our game.
+- Finally, `main.jsx` is where all the pieces come together to draw our game into `index.html`.
 
-Let's hop into `App.js`. In the end, we need to be able to count many times the screen gets clicked, see how many points we have accumulated, and be able to reset our points by pressing on our keyboard. To keep track of the clicks, let's make a `count` variable and add an `onClick` handler to the main `<div>` element, like so:
+Let's hop into `App.jsx`. In the end, we need to be able to count many times the screen gets clicked, see how many points we have accumulated, and be able to reset our points by pressing on our keyboard. To keep track of the clicks, let's make a `count` variable and add an `onClick` handler to the main `<div>` element, like so:
 
 ```jsx
 function App() {
@@ -92,7 +87,7 @@ setVariable("different value")
 console.log(variable) // prints "different value"
 ```
 
-It's totally fine if that didn't make any sense. Let's look at another example before we use this hook in our code. If you want, you can run this example in your repl - just make sure to undo the changes when you're done.
+It's totally fine if that didn't make any sense. Let's look at another example before we use this hook in our code. If you want, you can run this example in your project - just make sure to undo the changes when you're done.
 
 <details>
 
@@ -165,7 +160,7 @@ Now let's see if everything works!
 
 ![A screen recording showing a large number on a page being incremented on click](https://cdn.hackclub.com/rescue?url=https://cloud-4q8ijirlb.vercel.app/0screen_recording_2020-11-24_at_5.40.24_pm.gif)
 
-That's cool, but what about when we want to reset? Sure, we could just refresh the page, but that's not very elegant. Let's use the keyboard to reset `count` to 0. React components can render many times, so register this listener once with `useEffect` and remove it when the component unmounts. Make sure `useEffect` is included in the React import at the top of `App.js` (for example, `import React, { useEffect, useState } from 'react';`). Add this before the `return` statement.
+That's cool, but what about when we want to reset? Sure, we could just refresh the page, but that's not very elegant. Let's use the keyboard to reset `count` to 0. React components can render many times, so register this listener once with `useEffect` and remove it when the component unmounts. Make sure `useEffect` is included in the React import at the top of `App.jsx` (for example, `import React, { useEffect, useState } from 'react';`). Add this before the `return` statement.
 
 ```jsx
 useEffect(() => {
@@ -177,7 +172,7 @@ useEffect(() => {
 
 This registers one keyboard listener when the component mounts and removes it when the component unmounts. The listener resets `count` to 0 whenever a key is pressed. Let's be sure everything works!
 
-If you run your repl now, you should see it working as intended!
+Click the preview a few times, then press any key. The count should go back to 0.
 
 ## Anddd... we're done!
 

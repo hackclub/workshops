@@ -19,8 +19,7 @@ You’re going to crush this myth in this workshop by making crazy, colorful spl
 
 ![Colorful patterns of dots and lines on a canvas](https://cdn.hackclub.com/rescue?url=https://cloud-3aosybiuc-hack-club-bot.vercel.app/1final-demo.png)
 
-Final code
-Final demo
+The original live demo and code were hosted on Replit, which no longer serves them, so they aren't linked here.
 
 ## Getting started
 

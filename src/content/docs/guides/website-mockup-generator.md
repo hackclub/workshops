@@ -24,9 +24,7 @@ Here's what it'll look like:
 
 ![Final demo](https://cdn.hackclub.com/rescue?url=https://cloud-n3fjd3o1a.vercel.app/0screen_recording_2021-01-19_at_9.47.49_pm.gif)
 
-Live demo
-<br>
-Final code
+The original live demo and code were hosted on Replit, which no longer serves them, so they aren't linked here.
 
 
 ## Part 1: Prerequisites
