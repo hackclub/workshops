@@ -30,7 +30,7 @@ To break it down a bit more, the leaves and stem will be made out of multiple bo
 
 # Shall we start coding?
 
-Create a new Python project on repl.it by visiting https://repl.it/languages/python3 .
+Create a new Python project on repl.it by visiting Replit .
 
 We are gonna make 2 python files.
 1.  ******Figures.py****** - A python file in which we code the functions that we will use to create the boxes/rectangles, the tiny circles, and the star.

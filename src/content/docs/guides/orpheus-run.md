@@ -40,9 +40,9 @@ Download it by going [here](https://cdn.hackclub.com/rescue?url=https://cloud-iz
 
 ## Part 2: Setup
 
-For writing our code, we'll be using [Replit](https://repl.it) which is an online code editor!
+For writing our code, we'll be using Replit which is an online code editor!
 
-To start, go to this [starter code](https://repl.it/languages/html) and Replit will create a starter HTML project for you!
+To start, go to this starter code and Replit will create a starter HTML project for you!
 
 Also import the downloaded Orpheus image into your repl.
 

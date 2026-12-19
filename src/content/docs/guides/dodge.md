@@ -49,7 +49,7 @@ p5.play is another library, which itself uses p5.js, and adds easy-to-use functi
 
 Just as we've done previously, we're going to be building this project in Repl.it.
 
-Go ahead and spin up a new [HTML repl](https://repl.it/languages/html) before continuing.
+Go ahead and spin up a new HTML repl before continuing.
 
 ![user interface of a code editor with text](https://cdn.hackclub.com/01a28fea-391e-7746-b5e8-ec1c6dc7362b/3html_repl.png)
 

@@ -42,7 +42,7 @@ You don't need to be a Guru in these topics, a basic understanding of them is mo
 
 ### Fork It :-
 
-I will be using [repl.it](https://repl.it/) as my workspace for this workshop, You can fork my repl from here.
+I will be using Replit as my workspace for this workshop, You can fork my repl from here.
 
 ### Nah! would do it myself (:
 

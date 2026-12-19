@@ -33,7 +33,7 @@ If you've ever wanted to make your own immersive and expansive 3D worlds, you've
 8. Deploying your site
 9. Wrapping up
 ## Setting up Replit 
-Go to [https://replit.com](https://replit.com) and create/log into an account:
+Go to Replit and create/log into an account:
 ![Replit authentication page](https://cdn.hackclub.com/01a28fe7-1181-78d9-b06a-faae5295908a/0image.png)
 
 Then, go ahead and create a project by going to "Create Repl" on the sidebar > selecting HTML, CSS, JS > giving it a title > hitting "Create Repl"

@@ -32,7 +32,7 @@ Basic knowledge of HTML, CSS, and JavaScript would be helpful for better underst
 
 # Part 2: Setup
 ## Setting up our code environment
-We’ll be using repl.it, a free, online code editor, to make this website. Get started by going to [repl.it/languages/html](https://repl.it/languages/html). Your coding environment will instantly spin up!
+We’ll be using repl.it, a free, online code editor, to make this website. Get started by going to Replit. Your coding environment will instantly spin up!
 
 ![starting window of repl.it on navigating using above link](https://cdn.hackclub.com/01a28fed-c9c3-7a80-bdbc-8aef877f06c0/0repl-starting-window.png) 
 
@@ -289,7 +289,7 @@ Lets apply the condition. Add this code below.
 if (password == pass1)
   alert('Password Correct! Click OK to enter!');
 else {
-  location = "https://password-security.hariom04.repl.co/";
+  location.reload();
 }
 ```
 Here in line 1, we checked whether the password user-entered inside the prompt box matches with the one that we added in our code (`var pass1="hariom";`). If it does then the user will get a message to "Click OK" and then he will enter the webpage. 
