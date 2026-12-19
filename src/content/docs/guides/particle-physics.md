@@ -13,6 +13,10 @@ thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-k50jkthdw.vercel.a
 imported: true
 ---
 
+:::caution[Some tools have changed]
+It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::
+
 In this workshop, you're going to use p5.js, along with 🌟 PHYSICS 🌟, to animate colorful particles. Along the way, you'll learn a little bit about:
 
 - how to use p5.js

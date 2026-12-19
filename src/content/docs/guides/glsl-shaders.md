@@ -14,6 +14,10 @@ slides: "https://www.figma.com/proto/KTFep6bY1tTuoI72RPVKrJ/GLSL-Fractals?page-i
 imported: true
 ---
 
+:::caution[Some tools have changed]
+It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::
+
 <img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/Mandlebrot.png" width="500"/>
 
 You may have seen or heard of fractals. Even if you haven't, you've probably seen an hour long video of someone zooming into a picture, revealing more and more detail the farther they go.
