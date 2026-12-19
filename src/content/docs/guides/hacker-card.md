@@ -1,6 +1,6 @@
 ---
 title: "Make your own PCB Hacker Card"
-description: "Let's build a business card -- but with a twist -- it can transmit a URL on tap and light up! You'll learn the basics of designing a PCB, and you can get the cards made for free, with Hack Club's OnBoard."
+description: "Let's build a business card -- but with a twist -- it can transmit a URL on tap and light up! You'll learn the basics of designing a PCB, and you can order the cards from a PCB maker."
 type: jam
 authors:
   - { name: "maggie-j-liu", github: "maggie-j-liu" }
@@ -17,11 +17,11 @@ imported: true
 
 Reva went through this workshop & the components in a hat workshop and ended up making a custom pcb project for her club! For a bit of inspiration: check it out the slides.
 
-> This workshop will take about 60 minutes to design. After that, in a seperate 60 minute session you can order your board for manufacturing using [the OnBoard grant tutorial](https://jams.hackclub.com/jam/onboard-grant).
+> This workshop will take about 60 minutes to design. After that, in a separate 60 minute session you can order your board from a PCB maker such as JLCPCB.
 
 Printed Circuit Boards - PCBs -  are in nearly all electronics, from phones to cars! It's super easy to make your own, and make them not just functional, but also you can get creative with how they look.
 
-In this jam, you'll design your own business card -- but with a twist -- it can transmit a URL on tap and light up! You'll learn the basics of designing a PCB, and you can get the cards made for free, with [Hack Club's $100 OnBoard grant](https://hackclub.com/onboard). With these skills, you'll be able to tackle even more complex boards, such as a custom macropad or fidget toy.
+In this jam, you'll design your own business card -- but with a twist -- it can transmit a URL on tap and light up! You'll learn the basics of designing a PCB, and you can order the cards from a PCB maker. Hack Club's OnBoard grant used to pay for them, but OnBoard has ended. With these skills, you'll be able to tackle even more complex boards, such as a custom macropad or fidget toy.
 
 ## Schematic
 
@@ -55,7 +55,7 @@ For our card, we'll want a capacitor, a resistor, a 2V LED and a NFC chip:
 - A [47Ω resistor](https://jlcpcb.com/partdetail/23909-0603WAF470JT5E/C23182)
 - A [220nF capacitor](https://jlcpcb.com/partdetail/21832-CL10B224KA8NNNC/C21120)
 
-Click the `Library` button to open the parts picker. Search for a part (the part number works best), and make sure `JLCPCB Assembled` is selected. This will make sure we're choosing parts from JLCPCB's parts library, as this is currently Hack Club's Onboard PCB manufacturer.
+Click the `Library` button to open the parts picker. Search for a part (the part number works best), and make sure `JLCPCB Assembled` is selected. This will make sure we're choosing parts from JLCPCB's parts library, as JLCPCB can also assemble the board for you.
 
 ![](https://cdn.hackclub.com/rescue?url=https://cloud-lagxcclbp-hack-club-bot.vercel.app/4searching-for-parts.png)
 
@@ -210,7 +210,7 @@ _WARNING: Make sure your design has no short circuits_
           ![](https://cdn.hackclub.com/rescue?url=https://cloud-5hfwliwe8-hack-club-bot.vercel.app/0image.png) ![](https://cdn.hackclub.com/rescue?url=https://cloud-2hhbo4z62-hack-club-bot.vercel.app/0image.png)
           If you don't see any of these, you should be fine. However, if you want to be extra careful, do a Design Rule Check, by going to Design -> Check DRC
           
-          Most of the errors are not actual issues, but if you click through them and find something that unsure of, consider asking around on the #Onboard channel on slack.
+          Most of the errors are not actual issues, but if you click through them and find something that unsure of, consider asking around on the Hack Club Slack.
 
 </details>
 <details>
