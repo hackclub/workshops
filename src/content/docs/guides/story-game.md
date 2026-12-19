@@ -14,6 +14,10 @@ video: "https://cdn.hackclub.com/rescue?url=https://cloud-9mn1z1s9z-hack-club-bo
 imported: true
 ---
 
+:::caution[Some tools have changed]
+It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::
+
 ## Choose Wisely, Code Boldly; Crafting a Build Your Own Adventure Game!
 
 Whether you have programmed your whole life or this is your very first project, there is plenty of fun to be had with creating a Choose 

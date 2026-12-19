@@ -14,6 +14,10 @@ slides: "https://www.figma.com/proto/ImHTihOiCSxpcpS2AC7zYy/Voxel-Animation---Sl
 imported: true
 ---
 
+:::caution[Some tools have changed]
+It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
+:::
+
 ~60+ Minutes, Basic javascript and html knowledge needed
 ![demo_dot_webm](https://cdn.hackclub.com/rescue?url=https://cloud-1duz1dnxo-hack-club-bot.vercel.app/0demo.gif)
 
