@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["CSS", "HTML", "JavaScript"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-9x2jsehxu.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff0-436f-7987-b58c-1e6eda9f3752/0image.png"
 imported: true
 ---
 
@@ -24,21 +24,21 @@ But first, Let's have a look on various navbars on the internet:
 
 The responsive nav:
 
-[![The responsive nav](https://cdn.hackclub.com/rescue?url=https://cloud-hskw22p2h.vercel.app/hackclub-nav.gif)](https://hackclub.com)
+[![The responsive nav](https://cdn.hackclub.com/01a28ff0-1f7e-75c4-9c53-1d8a84027e0a/hackclub-nav.gif)](https://hackclub.com)
 
 The simple nav:
 
-[![The simple nav](https://cdn.hackclub.com/rescue?url=https://cloud-o35ba6qxw.vercel.app/fayd-nav.gif)](https://fayd.me)
+[![The simple nav](https://cdn.hackclub.com/01a28ff0-235e-7585-8445-e6b96dcdf1e1/fayd-nav.gif)](https://fayd.me)
 
 Or even this?
 
-![The weirdo nav](https://cdn.hackclub.com/rescue?url=https://cloud-qiqy4s3qm.vercel.app/worst-nav.gif)
+![The weirdo nav](https://cdn.hackclub.com/01a28ff0-26f9-7c26-b619-3590bc23b25e/worst-nav.gif)
 
 And this is what we'll be building today!
 
 Here's a sneak peek:
 
-![sneak peek](https://cdn.hackclub.com/rescue?url=https://cloud-kezdm1i9q.vercel.app/workshop-nav.gif)
+![sneak peek](https://cdn.hackclub.com/01a28ff0-2a29-7d37-b5d4-c0ee30d781ac/workshop-nav.gif)
 
 Here's the live demo.  
 Here's the source code.
@@ -59,7 +59,7 @@ You can use any code editor. [vscode.dev](https://vscode.dev) and [CodeSandbox](
 
 You should see something like the following:
 
-![Starting View](https://cdn.hackclub.com/rescue?url=https://cloud-p7qnbqzo6.vercel.app/image.png)
+![Starting View](https://cdn.hackclub.com/01a28ff0-2cf4-7693-9cde-8672cf3ad7b2/image.png)
 
 ## Part 3: Building the project
 
@@ -105,7 +105,7 @@ Explanation: The burger button lines will be nested inside 2 `<div>` tags. Simil
 
 If you run the code now, you will see an unordered list in the preview similar to this:
 
-![testing](https://cdn.hackclub.com/rescue?url=https://cloud-agu2nwz83.vercel.app/image.png)
+![testing](https://cdn.hackclub.com/01a28ff0-3076-7332-b216-271bd07cfa34/image.png)
 
 Umm... Why didn't our button render? That's because its default width and height are 0 pixels. We will need to specify its size in the CSS.
 
@@ -182,7 +182,7 @@ Explanation: We make the display of that element to `flex` so that we can align 
 
 An elaborate explanation of `justify-content` and its various properties:
 
-![justify-content](https://cdn.hackclub.com/rescue?url=https://cloud-2tk3mfz9w.vercel.app/image.png)
+![justify-content](https://cdn.hackclub.com/01a28ff0-3388-7591-a599-d02481bfb549/image.png)
 
 Image courtesy: [css-tricks.com](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
@@ -213,7 +213,7 @@ Explanation: The `rows` element has a property of `cursor` set to `pointer` so w
 
 Let's click on 'RUN' and test it out!
 
-![Testing of our code](https://cdn.hackclub.com/rescue?url=https://cloud-6tjatnh5x.vercel.app/image.png)
+![Testing of our code](https://cdn.hackclub.com/01a28ff0-36ae-7688-a15b-406d4b29ec47/image.png)
 
 Here, you can see the list in the form of navbar and you can also see the burger button. Notice when you hover on it, your cursor will change to `pointer`.
 
@@ -303,7 +303,7 @@ A `transform` property is applied which specifies the element's x position on th
 
 Now if you click 'RUN' and if the preview window's width is more than 450px, you'll see everything normal. Try shrinking down the preview window and at a point, you'll see the navbar go offscreen vertically.
 
-![Navbar test](https://cdn.hackclub.com/rescue?url=https://cloud-7bj5jyaas.vercel.app/media-query-test.gif)
+![Navbar test](https://cdn.hackclub.com/01a28ff0-399e-7688-b10f-f1060e87f766/media-query-test.gif)
 
 Next, we will also make the burger button visible as it is set to `display: none;`
 
@@ -324,7 +324,7 @@ Explanation: When the screen resolution gets smaller than 450px, we set the burg
 
 That is pretty much it for the media query and let's test it out. We'll see that the burger button pops up in the corner and the navbar gets shifted off screen.
 
-![Burger button test](https://cdn.hackclub.com/rescue?url=https://cloud-j9jziti6y.vercel.app/media-query-test2.gif)
+![Burger button test](https://cdn.hackclub.com/01a28ff0-3dbb-77aa-ad62-22df43172e66/media-query-test2.gif)
 
 <details><summary>Your code so far:</summary>
 
@@ -480,7 +480,7 @@ Explanation: Now, whenever the button will be clicked, the `toggler()` function 
 
 **_And with this, we finish our project! Check out what you've just built!_**
 
-![Final Output](https://cdn.hackclub.com/rescue?url=https://cloud-igb2mu04a.vercel.app/final-output.gif)
+![Final Output](https://cdn.hackclub.com/01a28ff0-4121-7e93-a79b-38daee2520d7/final-output.gif)
 
 ## Part 4: The End
 

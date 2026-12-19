@@ -10,7 +10,7 @@ topics: [Games]
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-ny55iopyv.vercel.app/0screenshot__1446_.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff1-109f-74ba-8623-0c3eeceaab5c/0screenshot__1446_.png"
 imported: true
 last_checked: 2026-12-19
 ---
@@ -21,9 +21,9 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 We all love spamming the space bar so let's make a game based on it. In this workshop, we will be creating a two space bar games. In the first you have to press 100 times as fast as possible, and in the second you have to press has much as possible in 5 seconds.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-ny55iopyv.vercel.app/0screenshot__1446_.png" width="580" alt="Space Game 1 Example">
+<img src="https://cdn.hackclub.com/01a28ff1-109f-74ba-8623-0c3eeceaab5c/0screenshot__1446_.png" width="580" alt="Space Game 1 Example">
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-bmo725iv9.vercel.app/0screenshot__1449_.png" width="580" alt="Space Game 2 Example">
+<img src="https://cdn.hackclub.com/01a28ff1-12c1-7a5b-b7e0-6e9027554a5a/0screenshot__1449_.png" width="580" alt="Space Game 2 Example">
 
 Here's a demo of what we're going to create!
 
@@ -33,7 +33,7 @@ Here's a demo of what we're going to create!
 
 We're going to use a free, online code editor, such as [vscode.dev](https://vscode.dev), to create the project. Create a new Python project to get started.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-2lezn57vs.vercel.app/0screenshot__1450_.png" width="600" alt="Python Repl">
+<img src="https://cdn.hackclub.com/01a28ff1-1516-72dd-bf89-131a00a503c3/0screenshot__1450_.png" width="600" alt="Python Repl">
 
 ## Importing Libraries
 Let's begin by importing the turtle and math libraries. We need these to access certain functions!

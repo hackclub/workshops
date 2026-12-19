@@ -190,7 +190,7 @@ Here's what the code should look like so far:
 
 Great! You're basically 1/3 of the way there!
 
-![Woo-hoo GIF](https://cdn.hackclub.com/rescue?url=https://cloud-62jdtr82i.vercel.app/tenor.gif)
+![Woo-hoo GIF](https://cdn.hackclub.com/01a28fe8-c567-7ef5-bd5e-488962f3eec7/tenor.gif)
 
 Add another function called `read_message` to the `main.py` file at the bottom with a `with open` statement as explained in the previous section:
 
@@ -286,13 +286,13 @@ At this point, go ahead and **run the program**. If you're having problems, go c
 
 The result should be similar to this:
 
-![Screenshot of terminal output](https://cdn.hackclub.com/rescue?url=https://cloud-a1v5o0pxe.vercel.app/code_result.png)
+![Screenshot of terminal output](https://cdn.hackclub.com/01a28ff0-62e9-7456-9036-43517f5d815c/code_result.png)
 
 ---
 
 ## Further Hacking
 
-![Congratulations GIF](https://cdn.hackclub.com/rescue?url=https://cloud-mlx5oz5hm.vercel.app/tenor.gif)
+![Congratulations GIF](https://cdn.hackclub.com/01a28fe8-c78b-7d36-9719-21fc77d6ab93/tenor.gif)
 
 There are many things that can be changed in this program. Go back and see what you can modify to make it your own! Because of the modularity of the project, to add another substitution, it's as simple as adding a `{1}` or a `{2}` in `message.txt` and adding more commas and arguments in `contacts.txt`. Try to think of ways to make the project even better, and please share your creations with me or others in the Hack Club community!
 

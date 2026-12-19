@@ -10,7 +10,7 @@ topics: [Terminal]
 languages: ["Go", "Bash"]
 difficulty: intermediate
 time: "1 hour 15 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-aq88cmoj7.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff0-b708-7b4d-a0e4-1143bbc7c02f/0image.png"
 imported: true
 ---
 
@@ -437,7 +437,7 @@ port := strconv.Itoa(l.Addr().(*net.TCPAddr).Port)
 ```
 from the official docs:
 
-![docs showing that port is variable in the TCPAddr struct](https://cdn.hackclub.com/rescue?url=https://cloud-43kwsiiyz.vercel.app/0image.png)
+![docs showing that port is variable in the TCPAddr struct](https://cdn.hackclub.com/01a28ff0-b4ab-7c42-9d1e-c04c3ad4f8fe/0image.png)
 
 Let's go through that line step by step.
 `l.Addr()` is the address that the listener is listening on.

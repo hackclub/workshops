@@ -10,7 +10,7 @@ topics: [Games]
 languages: ["C#"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-74lq7ehps.vercel.app/0screenshot__1426_.png"
+thumbnail: "https://cdn.hackclub.com/01a28fe9-90b9-7a96-9f57-aef307c7777c/0screenshot__1426_.png"
 imported: true
 ---
 
@@ -20,9 +20,9 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Have you ever played an RPG or text adventure game and thought that it would be cool to tell your own story? Now you can with this workshop! We will be creating a dialogue tree system with C#. It's pretty rad! B)
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-74lq7ehps.vercel.app/0screenshot__1426_.png" width="900" alt="Dialogue Tree Example">
+<img src="https://cdn.hackclub.com/01a28fe9-90b9-7a96-9f57-aef307c7777c/0screenshot__1426_.png" width="900" alt="Dialogue Tree Example">
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-8uexi5mju.vercel.app/01200px-dialog_tree_example.svg.png" width="900" alt="Dialogue Tree Visualization Example">
+<img src="https://cdn.hackclub.com/01a28fe9-92ff-73a0-ae2b-37ee357175fb/01200px-dialog_tree_example.svg.png" width="900" alt="Dialogue Tree Visualization Example">
 
 Final Demo and Code
 
@@ -34,7 +34,7 @@ We're going to use [Repl.it](https://repl.it) to create the project. It is an ID
 
 Create a new repl and use C# as the language by [clicking here](https://repl.it/languages/c#).
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-n5g94sz4o.vercel.app/0screenshot__1427_.png" width="600" alt="C# Repl">
+<img src="https://cdn.hackclub.com/01a28fe9-9595-723c-bf1a-e35541dc65cd/0screenshot__1427_.png" width="600" alt="C# Repl">
 
 Once your repl spins up, you should see a file called `main.cs` with this code already added.
 

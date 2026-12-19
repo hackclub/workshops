@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["SQL"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-a13cu1qa5-hack-club-bot.vercel.app/0demo.png"
+thumbnail: "https://cdn.hackclub.com/01a28feb-f7f2-7e59-a563-63d6645c4d9d/0demo.png"
 imported: true
 ---
 
@@ -80,13 +80,13 @@ Hmm, so remember Squirrel told us the website’s database is written in SQL. Le
 
 The way you have HTML to make webpages in a similar way you have SQL to write databases. Databases store information. 
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-or83s8bmg.vercel.app/0image.png" alt="SQL Logo" width="" />
+<img src="https://cdn.hackclub.com/01a28feb-f040-7897-b4aa-539c48dc2b71/0image.png" alt="SQL Logo" width="" />
 
 SQL stands for Structured Query Language. Databases written in SQL are **in the form of tables.** 
 
 The below is a sample database storing data in the form of tables.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-9k8vw5nyb.vercel.app/0image.png" alt="SQL table image" width="" />
+<img src="https://cdn.hackclub.com/01a28feb-f29c-7682-970e-b5ee4f7fced4/0image.png" alt="SQL table image" width="" />
 
 We can retrieve information from this table by using SQL’s `SELECT` statement. Each row of the table is called a **record**.
 
@@ -115,7 +115,7 @@ This was a small introduction to SQL for you.
 
 Agent Squirrel told us that the website uses SQL for its database. Websites which use SQL are prone to a vulnerability known as SQL injection. Hmmm? Lemme explain it to you.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-5taef3i63.vercel.app/0image.png" alt="SQL Injection" width="500px" />
+<img src="https://cdn.hackclub.com/01a28feb-f54a-75f8-a944-3f69e52b6197/0image.png" alt="SQL Injection" width="500px" />
 
 So, to retrieve data from their database, websites run SQL commands in their backend and we can inject some SQL into these commands to mutate these statements for desirable results!
 

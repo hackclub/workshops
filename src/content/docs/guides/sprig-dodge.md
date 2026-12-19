@@ -10,7 +10,7 @@ topics: [Games]
 languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-pwlhdlj0h-hack-club-bot.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff1-63f5-75b6-ab62-9010e3a8e3d9/0image.png"
 imported: true
 ---
 
@@ -21,7 +21,7 @@ If you're not familiar with Sprig, you can try making [your first Sprig game](ht
 
 Here's what your game will end up looking like:
 
-![A GIF of the game](https://cdn.hackclub.com/rescue?url=https://cloud-2mv7g5tu2-hack-club-bot.vercel.app/0sprig.gif)
+![A GIF of the game](https://cdn.hackclub.com/01a28ff1-6186-7cad-a2f3-28ba62fd4424/0sprig.gif)
 
 [Curious? Check out the final game's code & play it!](https://sprig.hackclub.com/gallery/sprig_dodge)
 

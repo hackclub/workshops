@@ -244,11 +244,11 @@ while True:
 
 Done! Let's try running our program. Here's what happens when I run without a save file. I encountered a Toxicroak, and caught it on my second try.
 
-![Text output from running the program](https://cdn.hackclub.com/rescue?url=https://cloud-b0iio04zw-hack-club-bot.vercel.app/0log.jpg)
+![Text output from running the program](https://cdn.hackclub.com/01a28fef-7d21-7e2c-a741-6fe9ef93d34d/0log.jpg)
 
 When I backed it up to a file, the Pokemon was transferred successfully!
 
-![File output showing owned Pokmeon](https://cdn.hackclub.com/rescue?url=https://cloud-b0iio04zw-hack-club-bot.vercel.app/1file.jpg)
+![File output showing owned Pokmeon](https://cdn.hackclub.com/01a28fef-7fdc-7341-b0ca-bd25b5921246/1file.jpg)
 
 You can view the [source code](https://github.com/ryanchou-dev/Pokemon_Game/) on GitHub!
 

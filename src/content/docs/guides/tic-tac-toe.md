@@ -10,7 +10,7 @@ topics: [Games, Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-48w32714h.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff2-1e6c-7995-bde5-3a8651f66296/0image.png"
 imported: true
 ---
 

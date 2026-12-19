@@ -21,7 +21,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 One of the most popular effects of modern web experience is **the parallax effect**. We are going to build a basic project to understand how the parallax effect works.
 To understand this workshop you will need to be familiar with HTML, CSS and JavaScript.
 
-![Final Result](https://cdn.hackclub.com/rescue?url=https://cloud-1z03ndewk.vercel.app/ezgif.com-gif-maker__2_.gif)
+![Final Result](https://cdn.hackclub.com/01a28fed-bb5f-776a-ae1f-4cc78a4ba67e/ezgif.com-gif-maker__2_.gif)
 
 Here's the source code of the project.
 
@@ -40,7 +40,7 @@ We know that objects at farther distances move with slower speeds than the neare
 
 We can see how the parallax scrolling works in this example [here](https://codepen.io/samdbeckham/full/OPXPNp).
 
-<a href="https://codepen.io/samdbeckham/full/OPXPNp" target="_blank"><img src="https://cdn.hackclub.com/rescue?url=https://cloud-kt149rdr8.vercel.app/ezgif.com-add-text.gif" alt="parallax scrolling"/></a>
+<a href="https://codepen.io/samdbeckham/full/OPXPNp" target="_blank"><img src="https://cdn.hackclub.com/01a28fed-bdfd-7472-b20a-06eec1bb1a7c/ezgif.com-add-text.gif" alt="parallax scrolling"/></a>
 
 ^As you scroll, each of the layers moves at different speeds.
 
@@ -91,7 +91,7 @@ This `function` has three arguments.
   We will add parallax for multiple layers. That is the reason we made a function to recall it for different layers. Then we will get the element(layer) required using `querySelector`. You can use any JavaScript DOM selector as your wish. Then translate the `Y-offset` of the element using CSS `transform: translateY();` to change the speed of that layer.
   The positive value into `translateY()` translates downwards and negative value translates upwards. Discover more about `translateY()` [here](https://developer.mozilla.org/en-US/docs/web/css/transform-function/translateY).
 
-<a href="https://cdn.hackclub.com/rescue?url=https://cloud-7jtog4dbv.vercel.app/screenshot_2020-09-22_184214.png"><img src="https://cdn.hackclub.com/rescue?url=https://cloud-7jtog4dbv.vercel.app/screenshot_2020-09-22_184214.png" alt="translateY() example" height="250px" width="auto"/></a>
+<a href="https://cdn.hackclub.com/rescue?url=https://cloud-7jtog4dbv.vercel.app/screenshot_2020-09-22_184214.png"><img src="https://cdn.hackclub.com/01a28fed-c108-7df3-a883-da18b9d251e8/screenshot_2020-09-22_184214.png" alt="translateY() example" height="250px" width="auto"/></a>
 
 ## addEventListener
 
@@ -169,7 +169,7 @@ For rightward movement the `speed` will be negative and for leftward movement it
 
 Then your final page looks something like this.
 
-![Final Result](https://cdn.hackclub.com/rescue?url=https://cloud-1z03ndewk.vercel.app/ezgif.com-gif-maker__2_.gif)
+![Final Result](https://cdn.hackclub.com/01a28fed-bb5f-776a-ae1f-4cc78a4ba67e/ezgif.com-gif-maker__2_.gif)
 
 That's it! You added both `vertical-parallax` and `horizontal-parallax` effects. Well done.
 

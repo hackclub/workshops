@@ -10,7 +10,7 @@ topics: [Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-mkfjdskv8.vercel.app/068747470733a2f2f636c6f75642d6f763636733978726c2e76657263656c2e6170702f30616e73695f73616d706c655f70726f6772616d5f6f75747075742e706e67.png"
+thumbnail: "https://cdn.hackclub.com/01a28fef-7ad2-70ab-b8b1-c03e559d3418/068747470733a2f2f636c6f75642d6f763636733978726c2e76657263656c2e6170702f30616e73695f73616d706c655f70726f6772616d5f6f75747075742e706e67.png"
 imported: true
 last_checked: "2026-12-19"
 ---
@@ -67,13 +67,13 @@ Reassigning `pwd` does not guarantee that the original password has been erased 
 
 Now WHAT the hanky panky is all this????
 
-![fungal colony meme](https://cdn.hackclub.com/rescue?url=https://cloud-a60gl1dm4.vercel.app/0a9ltpez5bptc3epxmspk.jpeg)
+![fungal colony meme](https://cdn.hackclub.com/01a28fef-6a51-7149-b380-4af1dbc8a704/0a9ltpez5bptc3epxmspk.jpeg)
 
 Unlike encryption, which is designed to be reversed with a key, a cryptographic hash is designed to be one-way. Password systems use a slow password-derivation function with a unique salt, then compare the stored derived value with the value calculated at sign-in. A weak or common password can still be guessed, so hashing alone does not make an account safe.
 
 Salting means using a unique random value as an additional input for each password. This example's fixed `b'salt'` value is not a unique salt and should not be copied into an actual authentication system.
 
-![HashingDiagram](https://cdn.hackclub.com/rescue?url=https://cloud-68emkaq6o.vercel.app/0hash-plus-salt-1-1024x516.png)
+![HashingDiagram](https://cdn.hackclub.com/01a28fef-6d9f-71e2-9da3-7d2b81b895a9/0hash-plus-salt-1-1024x516.png)
 
 Whew, that was a lot of information to digest. But now that we're past it, let's keep coding!
 
@@ -109,7 +109,7 @@ To add a little flair at the end, we will add some colored text to confirm that 
 
 The colors we will be using are referred to as ANSI escape sequences. Each sequence represents either a color, background, or style. These codes are used in terminals, including the Windows Command Prompt!
 
-![ANSIEscapeSequences](https://cdn.hackclub.com/rescue?url=https://cloud-ov66s9xrl.vercel.app/0ansi_sample_program_output.png)
+![ANSIEscapeSequences](https://cdn.hackclub.com/01a28fef-70bb-7b0e-8e79-1bbda13456c4/0ansi_sample_program_output.png)
 
 Let's define some constant strings. Each string will represent an ANSI escape sequence for a certain terminal color. It is a convention to capitalize all letters in a constant variable.
 
@@ -166,7 +166,7 @@ if(choice == '1'):
 
 If you click the green "Run" button at the top of your repl, here's what you should see:
 
-![Signing up output](https://cdn.hackclub.com/rescue?url=https://cloud-i0mava3ii.vercel.app/0c71e3ba10a973ffedf0d70027dec5942.png)
+![Signing up output](https://cdn.hackclub.com/01a28fef-72df-7f8f-ae0f-f9d2eae1953f/0c71e3ba10a973ffedf0d70027dec5942.png)
 
 Now that we have created a system in which the user can save their hashed password to a file, we will create a system where the user can log in using the password they signed up with. To do so, we will create an **elif** statement under our if statement. The **elif** block will only run if the user wants to sign in.
 
@@ -256,9 +256,9 @@ elif(choice == '2'):
 
 Here's the result of running your code:
 
-![LogginInSuccess](https://cdn.hackclub.com/rescue?url=https://cloud-q7kog3f2u.vercel.app/07b8bfb08547ba316542db0c08b450732.png)
+![LogginInSuccess](https://cdn.hackclub.com/01a28fef-759f-7c65-9c46-480be2b3362f/07b8bfb08547ba316542db0c08b450732.png)
 
-![LogginInFailure](https://cdn.hackclub.com/rescue?url=https://cloud-2kaxxoppv.vercel.app/007490ccaf6bc9853ce2c0222a2536d6f.png)
+![LogginInFailure](https://cdn.hackclub.com/01a28fef-78b2-7cfa-9582-7bc659e497d2/007490ccaf6bc9853ce2c0222a2536d6f.png)
 
 ## Hacking 🚀
 

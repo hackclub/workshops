@@ -29,7 +29,7 @@ This workshop requires a very basic knowledge of HTML. Don’t worry if you get 
 
 For this workshop we will use a free, online code editor, such as [vscode.dev](https://vscode.dev). Create a new HTML project to get started.
 
-![Setup](https://cdn.hackclub.com/rescue?url=https://cloud-qbmylslty.vercel.app/0image.png)
+![Setup](https://cdn.hackclub.com/01a28fe6-ea27-7fb3-aa44-d531409757ba/0image.png)
 
 ##  Setting up A-frame
 
@@ -240,7 +240,7 @@ And that's all for today's workshop :)
 ### Hack it
 Yay! you made it to the end of this workshop.
 
-![Congrats GIF](https://cdn.hackclub.com/rescue?url=https://cloud-d0aqa4icc.vercel.app/0bec38a05d56ac6ae2d9dec2f482ebff9.gif)
+![Congrats GIF](https://cdn.hackclub.com/01a28fe7-0d6f-7ef5-b939-d6017eb100e4/0bec38a05d56ac6ae2d9dec2f482ebff9.gif)
 
 Make your own VR World and share it in the [Hack Club Slack](https://hackclub.slack.com/), I would love to see what you can create using what you've learned in this workshop!
 

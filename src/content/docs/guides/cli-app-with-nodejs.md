@@ -10,7 +10,7 @@ topics: [Terminal]
 languages: ["JavaScript", "Bash"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-pnkyco5ru.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28fe8-9e56-757e-8e25-86ffdbd40902/0image.png"
 imported: true
 ---
 
@@ -31,7 +31,7 @@ This workshop will serve as a great starter to make CLI _(short for Command Line
 Let's make an app that fetches jokes? 
 Because ... who doesn't like jokes?
 
-![A gif that says no idea](https://cdn.hackclub.com/rescue?url=https://cloud-grdpgs1h5.vercel.app/0giphy.gif)
+![A gif that says no idea](https://cdn.hackclub.com/01a28fe8-81b1-7f16-8710-1b15b9372274/0giphy.gif)
 
 You wanna see how the final app looks? Here's the link to the live demo, and here's the link to the source code.
 
@@ -52,13 +52,13 @@ So let's begin 🚀
 
 Head over to repl.it and follow the steps to spin up your environment:
 
-![Click on start coding](https://cdn.hackclub.com/rescue?url=https://cloud-anvhhtdg5.vercel.app/0image.png)
+![Click on start coding](https://cdn.hackclub.com/01a28fe8-8480-7e87-9ab6-188b958668a3/0image.png)
 
-![Select bash from language dropdown and click on create repl](https://cdn.hackclub.com/rescue?url=https://cloud-iztsipr4g.vercel.app/0image.png)
+![Select bash from language dropdown and click on create repl](https://cdn.hackclub.com/01a28fe8-8757-7c59-a536-1e9616b9cc9a/0image.png)
 
 Hooray!! Your repl instance is now up! You might see a similar screen:
 
-![repl environment photo](https://cdn.hackclub.com/rescue?url=https://cloud-p5pvtbzdd.vercel.app/0image.png)
+![repl environment photo](https://cdn.hackclub.com/01a28fe8-8a42-79a5-844a-1443f983d801/0image.png)
 
 ## Part 3: Building the App
 
@@ -77,7 +77,7 @@ Hooray!! Your repl instance is now up! You might see a similar screen:
 5. Execute the app by typing `node <your-app-name>.js` in your terminal.
 
     You should see the something like this:
-    ![console.log() returns the statement](https://cdn.hackclub.com/rescue?url=https://cloud-387cmkqc6.vercel.app/0image.png)
+    ![console.log() returns the statement](https://cdn.hackclub.com/01a28fe8-8dc6-7dd3-b3ed-13ab1dc326d5/0image.png)
     Where the string inside the _console.log_ function is printed in the terminal
 
 >Note: In future whenever you want to execute the app we'll use the same syntax used in point number 5.
@@ -120,7 +120,7 @@ So try running our code so far by executing `node <your app name.js> -n <your na
 
 ### Our App So Far
 
-![Code preview](https://cdn.hackclub.com/rescue?url=https://cloud-fwazdes5p.vercel.app/0image.png)
+![Code preview](https://cdn.hackclub.com/01a28fe8-90bf-73a4-91d1-cd750d12bf4b/0image.png)
 
 Your screen should look similar to the above screen!
 
@@ -130,7 +130,7 @@ But our app doesn't do a lot of stuff right now, so let's get to the next part!!
 
 In this part of the tutorial, we are going to fetch a random joke from a [jokes database](https://icanhazdadjoke.com/) and display it in the terminal, sounds fun, right?
 
-![gif saying awesome!](https://cdn.hackclub.com/rescue?url=https://cloud-8n5b8v608.vercel.app/0giphy.gif)
+![gif saying awesome!](https://cdn.hackclub.com/01a28fe8-938c-7d3e-b380-f1f098db7865/0giphy.gif)
 
 One of the most popular libraries for retrieving and sending data to an API in Node.js is [axios](https://www.npmjs.com/package/axios). Start by adding axios as a dependency:
 
@@ -164,7 +164,7 @@ axios.get(url, { headers: { Accept: "application/json" } })
  });
 ```
 
-![what's happening](https://cdn.hackclub.com/rescue?url=https://cloud-h0r4eewr9.vercel.app/0whats-happening.gif)
+![what's happening](https://cdn.hackclub.com/01a28fe8-965e-7586-9f06-0493e43891eb/0whats-happening.gif)
 
 **Code Explanation:**
 
@@ -172,11 +172,11 @@ In addition to responding with a greeting, the CLI application will now retrieve
 
 **_How does the app look now 🤔 ?_**
 
-![random joke functionality](https://cdn.hackclub.com/rescue?url=https://cloud-3wip6rf0e.vercel.app/0image.png)
+![random joke functionality](https://cdn.hackclub.com/01a28fe8-98ed-7652-953e-7462a7b0a0e2/0image.png)
 
 _Pretty cool, right?_
 
-![Oh yes gif](https://cdn.hackclub.com/rescue?url=https://cloud-3sjs1qqpt.vercel.app/0oh-yes.gif)
+![Oh yes gif](https://cdn.hackclub.com/01a28fe8-9bc8-7730-a1b1-d0829c62a872/0oh-yes.gif)
 
 ## Adding Search Feature
 

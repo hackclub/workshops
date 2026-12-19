@@ -9,7 +9,7 @@ topics: [Web]
 languages: ["Figma"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-hlz9l0kzh-hack-club-bot.vercel.app/0000image__3___1__50.webp"
+thumbnail: "https://cdn.hackclub.com/01a28fed-53a4-710e-bc09-bf139fc9bdfa/0000image__3___1__50.webp"
 slides: "https://www.figma.com/proto/ZZtBSywMbFgI8T3NWVWXP7/Online-Store-Odyssey?page-id=0%3A1&type=design&node-id=8-2&viewport=171%2C208%2C0.07&t=1T2UYUSbx8HOPyTG-1&scaling=contain&mode=design"
 imported: true
 ---
@@ -67,7 +67,7 @@ Head over to [figma.com](https://www.figma.com/) and create an account! Afterwar
 
 You should be instantly booted into a new design file!
 
-![Figma New File](https://cdn.hackclub.com/rescue?url=https://cloud-opkznq4e6-hack-club-bot.vercel.app/0figma_new_file.png)
+![Figma New File](https://cdn.hackclub.com/01a28fec-e7d1-77ce-a99e-1e7c97768d81/0figma_new_file.png)
 
 <details>
 <summary>Not there?</summary>
@@ -101,19 +101,19 @@ Okay! So, let's go over the structure of the Figma editor.
 
 ---
 
-![Left Sidebar](https://cdn.hackclub.com/rescue?url=https://cloud-p4lmdd3r0-hack-club-bot.vercel.app/0pasted_image_20230716011036.png)
+![Left Sidebar](https://cdn.hackclub.com/01a28fec-ea89-7f9f-ae68-5b3f38036a8a/0pasted_image_20230716011036.png)
 
 ### Left Sidebar
 
 Here, you'll keep track of the current objects in your design (text, shapes, images), and be able to access assets & pages (we'll go over this later).
 
-![Toolbar](https://cdn.hackclub.com/rescue?url=https://cloud-i2t8xhz0p-hack-club-bot.vercel.app/0pasted_image_20230716011117.png)
+![Toolbar](https://cdn.hackclub.com/01a28fec-ecd0-754c-95a3-6643887a7f0a/0pasted_image_20230716011117.png)
 
 ### Toolbar
 
 Situated at the top of your screen, this contains every tool you need to start designing, we'll break them down below :)).
 
-![Right Sidebar](https://cdn.hackclub.com/rescue?url=https://cloud-i2t8xhz0p-hack-club-bot.vercel.app/1pasted_image_20230716011129.png)
+![Right Sidebar](https://cdn.hackclub.com/01a28fec-efc7-7556-9539-fad37b7a2cfb/1pasted_image_20230716011129.png)
 
 ### Right Sidebar
 
@@ -127,7 +127,7 @@ Figma relies on a layered system of groups. Think about it like you're stacking 
 
 The foundational element for your designs is called a "frame"! It acts like a top-level container for your content. We normally set these to the dimensions of a target device to see what our design might look like on it.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-ki7xeojmd-hack-club-bot.vercel.app/0frame.gif)
+![](https://cdn.hackclub.com/01a28fec-f2ee-7d57-9b22-6d491b18c761/0frame.gif)
 
 ### Group
 
@@ -135,7 +135,7 @@ A group combines related objects together. This is a temporary union that helps 
 
 You can group a selection of layers together with `Ctrl + G`!
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-8utwa7bc9-hack-club-bot.vercel.app/0group.gif)
+![](https://cdn.hackclub.com/01a28fec-f853-7b4f-ba9d-dd1c2f2aa695/0group.gif)
 
 ### Layers
 
@@ -165,7 +165,7 @@ Take this time to think about the name of your corporation and the products you 
 
 Let's give your project an awesome name! Click into the area which says "Untitled" and give it a name of your choosing (you can change this at any time).
 
-![Name your Project](https://cdn.hackclub.com/rescue?url=https://cloud-4m7ljqmox-hack-club-bot.vercel.app/0image.png)
+![Name your Project](https://cdn.hackclub.com/01a28fec-fb8a-7bbe-87a1-a8f1ecfc9afd/0image.png)
 
 Next, we'll make a frame for the landing page of our website. We'll do this by clicking the hashtag-esque button on the navbar, and clicking **Desktop > Macbook Pro 16"** as our size.
 
@@ -182,7 +182,7 @@ Can you believe it? You've created your first layer in Figma. 🎉
 Inside your frame, we'll create a _text object_! Once the tool is selected, click anywhere in your frame to create a text box. You may type whatever you'd like here.
 
 wait a minute...
-![Text is too small naurr](https://cdn.hackclub.com/rescue?url=https://cloud-6gf9bcrd6-hack-club-bot.vercel.app/0pasted_image_20230716031051.png)
+![Text is too small naurr](https://cdn.hackclub.com/01a28fec-ff0b-7037-9f5d-388845e6be8a/0pasted_image_20230716031051.png)
 
 What do you think we should do?
 
@@ -213,20 +213,20 @@ Let's try adding stars to our page. We can do this by selecting the **Star Tool*
 <details>
 <summary>Try to find these properties yourself! (expand for solution)</summary>
 
-![Needed Properties](https://cdn.hackclub.com/rescue?url=https://cloud-6fotdvxns-hack-club-bot.vercel.app/0pasted_image_20230716203619_480.png)
+![Needed Properties](https://cdn.hackclub.com/01a28fed-022e-7b97-8434-a90c98b71bdf/0pasted_image_20230716203619_480.png)
 
 </details>
 
 Now, I'll make the background black, text white, and change the color and size of the stars!
-![Initial background](https://cdn.hackclub.com/rescue?url=https://cloud-rh9f8bcjk-hack-club-bot.vercel.app/0pasted_image_20230718011242.png)
+![Initial background](https://cdn.hackclub.com/01a28fed-04ce-74bf-9d58-7a5458b5a98c/0pasted_image_20230718011242.png)
 
 I want the background to resemble a dark sky with a bright moon, so I'll set it to a gradient with dark shades of purple. You can find the settings of the **Fill Color**.
 
-![Gradient](https://cdn.hackclub.com/rescue?url=https://cloud-rh9f8bcjk-hack-club-bot.vercel.app/1pasted_image_20230718011436.png)
+![Gradient](https://cdn.hackclub.com/01a28fed-07ca-7eae-97fa-0326d1ab6bbe/1pasted_image_20230718011436.png)
 
 It's time to create the ✨ charm ✨! I'll make a Circle with the **Ellipse Tool** and import the images I want to use for the design.
 
-![First charm](https://cdn.hackclub.com/rescue?url=https://cloud-rh9f8bcjk-hack-club-bot.vercel.app/2pasted_image_20230718011702.png)
+![First charm](https://cdn.hackclub.com/01a28fed-0a9c-7f01-8805-2bbfa24bd270/2pasted_image_20230718011702.png)
 
 It's starting to come together! It would be really awesome to have it drop down from the top of the screen, but I'm not sure how to create a string.
 
@@ -238,7 +238,7 @@ It's starting to come together! It would be really awesome to have it drop down 
 > I think I'll stick with the **Line** tool, thanks for your help!
 
 This is cool, but something seems a bit off.
-![String](https://cdn.hackclub.com/rescue?url=https://cloud-rh9f8bcjk-hack-club-bot.vercel.app/3pasted_image_20230718012123.png)
+![String](https://cdn.hackclub.com/01a28fed-0e0e-7782-a127-d39a100e5e26/3pasted_image_20230718012123.png)
 
 There isn't a hole for the string to go through!! It would be easy to just use another circle to indicate the hole, but the gradient background makes it hard to replicate.
 
@@ -248,11 +248,11 @@ If only, we could cut a hole in the circle...
 
 Let's first create a circle to designate the hole, and then select both the charm and the circle destined to be a hole on top of it.
 
-![Circle](https://cdn.hackclub.com/rescue?url=https://cloud-rh9f8bcjk-hack-club-bot.vercel.app/4pasted_image_20230718012451.png)
+![Circle](https://cdn.hackclub.com/01a28fed-1067-7659-a2f1-3d5eb43c278c/4pasted_image_20230718012451.png)
 
 At the top of your screen, you'll see an icon that looks like two overlapping rectangles; click that!
 
-![Boolean operators](https://cdn.hackclub.com/rescue?url=https://cloud-rh9f8bcjk-hack-club-bot.vercel.app/5pasted_image_20230718012524.png)
+![Boolean operators](https://cdn.hackclub.com/01a28fed-1266-7e91-b066-05636a0b653c/5pasted_image_20230718012524.png)
 
 These are Figma's boolean operators!! 😍😍
 
@@ -275,45 +275,45 @@ You have four options:
 > The **Subtract** boolean operator! We want to remove the smaller circle from the larger one.
 >
 > Awesome! Now we'll select both and perform that operation:
-> ![Subtract](https://cdn.hackclub.com/rescue?url=https://cloud-rh9f8bcjk-hack-club-bot.vercel.app/6pasted_image_20230718112359.png)
+> ![Subtract](https://cdn.hackclub.com/01a28fed-1452-7f7d-a32c-308ceba1a493/6pasted_image_20230718112359.png)
 
 It's starting to look more and more like a charm!
-![Charm](https://cdn.hackclub.com/rescue?url=https://cloud-rh9f8bcjk-hack-club-bot.vercel.app/7pasted_image_20230718112519.png)
+![Charm](https://cdn.hackclub.com/01a28fed-1698-7ff4-98bc-0184ded15e53/7pasted_image_20230718112519.png)
 
 Now, I'll add some decorations and drop shadow, and we'll have a completed element!
 
-![Charm with effects](https://cdn.hackclub.com/rescue?url=https://cloud-rh9f8bcjk-hack-club-bot.vercel.app/8pasted_image_20230718112914.png)
+![Charm with effects](https://cdn.hackclub.com/01a28fed-18ea-7620-8889-b0b8385d8b07/8pasted_image_20230718112914.png)
 
 If I have multiple layers that I want to fit into a circle, I can use Figma's **Mask** tool!
-![Mask select](https://cdn.hackclub.com/rescue?url=https://cloud-rh9f8bcjk-hack-club-bot.vercel.app/9pasted_image_20230718113841.png)
+![Mask select](https://cdn.hackclub.com/01a28fed-1b06-7af7-9f29-84a7c4ae9642/9pasted_image_20230718113841.png)
 _Here, I've created a new circle to use as the frame and selected all the layers I want to be inside of it!_
 
 This tool allows you to use a layer as a "cutout" for another, and we can even adjust it after masking!
 
 Here's the result:
-![Masked layers](https://cdn.hackclub.com/rescue?url=https://cloud-f6y742j59-hack-club-bot.vercel.app/0pasted_image_20230718114047.png)
+![Masked layers](https://cdn.hackclub.com/01a28fed-1e53-7594-9ad4-8487a2001cec/0pasted_image_20230718114047.png)
 
 Now, we'll place in a product image (ill use the mockup we designed earlier).
-![Background + Product](https://cdn.hackclub.com/rescue?url=https://cloud-rgpmdor1b-hack-club-bot.vercel.app/1pasted_image_20230722221003.png)
+![Background + Product](https://cdn.hackclub.com/01a28fed-2148-76e9-a666-a785c81b1db9/1pasted_image_20230722221003.png)
 _To make the background stars, I created 4 stars and dropped the opacity to ~60%_
 
 From here, I can add some text using the **Text Tool (T)**, setting its fill color to whatever I want.
 
-![With Text](https://cdn.hackclub.com/rescue?url=https://cloud-rgpmdor1b-hack-club-bot.vercel.app/2pasted_image_20230722221229.png)
+![With Text](https://cdn.hackclub.com/01a28fed-23e8-7e2b-b1c9-e421b5bf0f5f/2pasted_image_20230722221229.png)
 
 Awesome! I'll create a couple more to create a grid-like format.
 
-![Few more!](https://cdn.hackclub.com/rescue?url=https://cloud-rgpmdor1b-hack-club-bot.vercel.app/3pasted_image_20230722221310.png)
+![Few more!](https://cdn.hackclub.com/01a28fed-26a4-7804-841e-01a265de2abd/3pasted_image_20230722221310.png)
 
 As you might have guessed, the footer will also be the same; we'll use a rectangle as a background:
-![Step 1](https://cdn.hackclub.com/rescue?url=https://cloud-rgpmdor1b-hack-club-bot.vercel.app/4pasted_image_20230722221404.png)
+![Step 1](https://cdn.hackclub.com/01a28fed-28ed-7777-a07d-17c9d6d9638d/4pasted_image_20230722221404.png)
 
 Add in star shapes with the **Star Tool** and add our logo!
-![Step 2](https://cdn.hackclub.com/rescue?url=https://cloud-rgpmdor1b-hack-club-bot.vercel.app/5pasted_image_20230722221434.png)
+![Step 2](https://cdn.hackclub.com/01a28fed-2b67-7cc4-b1dc-6627932e414d/5pasted_image_20230722221434.png)
 
 After that, it's up to us to add whatever information we think is necessary. I'll add a privacy & terms page and a contact us page :D
 
-![Step 3](https://cdn.hackclub.com/rescue?url=https://cloud-rgpmdor1b-hack-club-bot.vercel.app/6pasted_image_20230722221519.png)
+![Step 3](https://cdn.hackclub.com/01a28fed-2ed1-707a-b9bb-9b930a16129d/6pasted_image_20230722221519.png)
 
 Try creating the Navbar by yourself :)
 
@@ -344,29 +344,29 @@ These are layers that reference another layer instead of having its own value. I
 
 ### Layer
 
-![Layer Animation](https://cdn.hackclub.com/rescue?url=https://cloud-faklou4uh-hack-club-bot.vercel.app/0color-scheme-_remix_.gif)
+![Layer Animation](https://cdn.hackclub.com/01a28fed-32dc-7d2d-a7e7-5bc05af18381/0color-scheme-_remix_.gif)
 
 ### Asset
 
-![Asset Animation](https://cdn.hackclub.com/rescue?url=https://cloud-ghmaoucif-hack-club-bot.vercel.app/0color-scheme-_remix___1_.gif)
+![Asset Animation](https://cdn.hackclub.com/01a28fed-358c-7e74-a2ae-b2f6c53fdc3c/0color-scheme-_remix___1_.gif)
 
 First, we'll create a new page so that we have our final prototype in one place. We can do this by expanding the "Page" icon on the left sidebar and clicking the '+' icon when it appears. Name this page **Assets**.
 
 Now, we'll copy over the elements that we want to turn into components.
 
-![Copied Elements](https://cdn.hackclub.com/rescue?url=https://cloud-e1j5bcew3-hack-club-bot.vercel.app/0pasted_image_20230717003414.png)
+![Copied Elements](https://cdn.hackclub.com/01a28fed-3879-742e-834e-3ae5e6c73a51/0pasted_image_20230717003414.png)
 
 Now, select the entire asset, right-click, and select "**Create Component**"
 
-![Create Component](https://cdn.hackclub.com/rescue?url=https://cloud-e1j5bcew3-hack-club-bot.vercel.app/1pasted_image_20230717003457.png)
+![Create Component](https://cdn.hackclub.com/01a28fed-3aa1-73f9-aa8a-f7a2af6c540f/1pasted_image_20230717003457.png)
 
 Do the same for every other asset you want to create. You'll know you've done it correctly if they appear purple in the left sidebar.
 
-![Component layers](https://cdn.hackclub.com/rescue?url=https://cloud-e1j5bcew3-hack-club-bot.vercel.app/2pasted_image_20230717003601.png)
+![Component layers](https://cdn.hackclub.com/01a28fed-3cb5-7f94-9ba4-a5049183d087/2pasted_image_20230717003601.png)
 
 When you open the **Assets** tab in the left sidebar, you'll get the chance to drag it into your project!
 
-![Asset sidebar](https://cdn.hackclub.com/rescue?url=https://cloud-e1j5bcew3-hack-club-bot.vercel.app/3pasted_image_20230717003648.png)
+![Asset sidebar](https://cdn.hackclub.com/01a28fed-3f03-7441-9572-8b803c72e2ce/3pasted_image_20230717003648.png)
 
 You did it hacker!
 
@@ -380,19 +380,19 @@ You might have noticed a **Prototype** tab in the right sidebar; this tab helps 
 
 For example, if we click an element on our **About** page, we'll get options to create an interaction.
 
-![Prototype tab](https://cdn.hackclub.com/rescue?url=https://cloud-e1j5bcew3-hack-club-bot.vercel.app/4pasted_image_20230717004550.png)
+![Prototype tab](https://cdn.hackclub.com/01a28fed-40f1-7aa9-81dc-32e1235d7b89/4pasted_image_20230717004550.png)
 
 Let's try that!
-![Interaction](https://cdn.hackclub.com/rescue?url=https://cloud-e1j5bcew3-hack-club-bot.vercel.app/5pasted_image_20230717004607.png)
+![Interaction](https://cdn.hackclub.com/01a28fed-4392-7100-9844-68334b0f89c6/5pasted_image_20230717004607.png)
 
 For now, we'll just use the **On Click** trigger with the **Navigate to** response. This gives us a list of frames in our project we can jump to:
-![Navigate to?](https://cdn.hackclub.com/rescue?url=https://cloud-e1j5bcew3-hack-club-bot.vercel.app/6pasted_image_20230717004656.png)
+![Navigate to?](https://cdn.hackclub.com/01a28fed-4592-7893-a6be-71f890e2433f/6pasted_image_20230717004656.png)
 
 Select the one you want and customize the transition!
 p.s. for similar pages (such as your product page), it might be more intuitive for a "**Smart Animate**" transition.
 
 For example, I set the transition between the home and about page to "**Smart Animate**", and this is the result:
-![Animation Preview](https://cdn.hackclub.com/rescue?url=https://cloud-h7lkfzs4c-hack-club-bot.vercel.app/02023-07-18_11-49-28.gif)
+![Animation Preview](https://cdn.hackclub.com/01a28fed-49f8-7263-9583-4838ae215fb5/02023-07-18_11-49-28.gif)
 
 **Follow the same technique for every single clickable element!**
 
@@ -401,7 +401,7 @@ For example, I set the transition between the home and about page to "**Smart An
 Once you're finished, click the present icon on the top right corner (looks like a play button) and enjoy the show! Make sure you're on the final prototype page and not the assets page!
 
 Splendid! Here are my interactions in my example design:
-![Final prototype](https://cdn.hackclub.com/rescue?url=https://cloud-e1j5bcew3-hack-club-bot.vercel.app/7pasted_image_20230717005112.png)
+![Final prototype](https://cdn.hackclub.com/01a28fed-4ec4-7419-8f89-853a7793c59f/7pasted_image_20230717005112.png)
 
 Hopefully, your design looks totally unique and different!
 
@@ -410,7 +410,7 @@ Get ready to pitch it to the hosts... 🍿
 ## Up for a challenge?
 
 There's a really awesome tool in your toolbar that I haven't mentioned.
-![Plugins?!](https://cdn.hackclub.com/rescue?url=https://cloud-e1j5bcew3-hack-club-bot.vercel.app/8pasted_image_20230717005231.png)
+![Plugins?!](https://cdn.hackclub.com/01a28fed-5145-7d4c-9088-8dec69c731ea/8pasted_image_20230717005231.png)
 
 The **Plugins** tab :00
 

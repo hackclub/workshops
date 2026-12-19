@@ -8,7 +8,7 @@ source: "https://jams.hackclub.com/jam/bakebuild"
 topics: [CAD]
 difficulty: beginner
 time: "1-2 hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-rlzztwel4-hack-club-bot.vercel.app/0slide1.jpg"
+thumbnail: "https://cdn.hackclub.com/01a28fe8-06d1-77cd-82bd-804fe686c3dd/0slide1.jpg"
 slides: "https://pwcps-my.sharepoint.com/:p:/g/personal/caufieke27_pwcs-edu_org/Eb48dNb9N6FHoj95PwX8UQUBIeBCbS1FI1i_lgegCg6G2A?e=ebhK2E"
 video: "https://youtu.be/-7EXgKwnPW8"
 imported: true
@@ -31,7 +31,7 @@ imported: true
     * Talk to your friends and brainstorm ideas​
     * Sketch an outline of it using either digital tools or paper
 * Find something that has a simple outline, like this loch ness monster!
-![](https://cdn.hackclub.com/rescue?url=https://cloud-j3vzjmngz-hack-club-bot.vercel.app/0picture.png)
+![](https://cdn.hackclub.com/01a28fe7-eaf9-79a6-b166-589107461335/0picture.png)
 * Once you’ve got your outline, save an image of it to your computer and return to Onshape!
 
 ## Importing the image into onshape
@@ -41,24 +41,24 @@ imported: true
     * Click on the last option “import”​
 * Select your chosen file and click “open”​
 * A loading bar will appear and tell you once your image has been successfully imported
-![](https://cdn.hackclub.com/rescue?url=https://cloud-4ld7cxlyw-hack-club-bot.vercel.app/4image6.png)
+![](https://cdn.hackclub.com/01a28fe7-ef63-73d7-97fe-f88438dc182f/4image6.png)
 
 ## Insert the picture
 * Now it’s time to add the image!​
 * Create a sketch on the top plane and insert the photo ​
 * Using the dropdown from “Insert DXF or DWG,” click on “Insert Image”​
 * An option to insert an image will appear
-![](https://cdn.hackclub.com/rescue?url=https://cloud-i4xfog8ph-hack-club-bot.vercel.app/0image7.png)
+![](https://cdn.hackclub.com/01a28fe7-f1ee-7322-86d9-a42242972fc1/0image7.png)
 * Choose your image from the pop-up​
 * Click on the pane you want to drag to draw your image​
 * DO NOT CONFIRM YOUR SKETCH YET
-![](https://cdn.hackclub.com/rescue?url=https://cloud-jverinan3-hack-club-bot.vercel.app/0image8.png)
+![](https://cdn.hackclub.com/01a28fe7-f4bb-7bd0-976d-265c7767ff84/0image8.png)
 
 
 ## Dimension
 * Use the dimensioning tool to change the size of your picture​
 * In general, your outline probably shouldn’t be over 4in x 4in or 100mm x 100mm
-![](https://cdn.hackclub.com/rescue?url=https://cloud-jverinan3-hack-club-bot.vercel.app/1image9.png)
+![](https://cdn.hackclub.com/01a28fe7-f7b1-74ef-b66f-0d416970af1d/1image9.png)
 
 
 ## Tracing
@@ -66,12 +66,12 @@ imported: true
 * Use the spline tool and click along your outline to trace it out!​
     * Note that you can edit the points of your spline after confirming it but you cannot undo any (DO NOT TRY UNDOING WHILE MAKING THE OUTLINE)​
 * Once you’re happy with your outline, confirm your sketch by clicking on the green checkmark​
-![](https://cdn.hackclub.com/rescue?url=https://cloud-jverinan3-hack-club-bot.vercel.app/2image10.png)
+![](https://cdn.hackclub.com/01a28fe7-fa74-759f-863f-4d67ba8b2d57/2image10.png)
 
 ## 3D time
 * Once your sketch is confirmed, click the extrude tool and choose “thin” ​
 * Then select the outline of your sketch​
-![](https://cdn.hackclub.com/rescue?url=https://cloud-11umbk5i1-hack-club-bot.vercel.app/0image11.png)
+![](https://cdn.hackclub.com/01a28fe7-fd14-7335-8a54-bd21af8517c3/0image11.png)
 * Now you can change the thickness​
 * I find that  2mm/.08in work best​
 * Then choose the depth​
@@ -83,7 +83,7 @@ imported: true
 * Select the bottom side of the extrude and use thin to make a pretty border​
     * Thickness ~ 5mm​
     * Depth ~ 2mm
-![](https://cdn.hackclub.com/rescue?url=https://cloud-11umbk5i1-hack-club-bot.vercel.app/2image13.png)
+![](https://cdn.hackclub.com/01a28fe7-ffae-7b44-ba3c-3b1888e72552/2image13.png)
 
 ## ADMIRE IT!​
 * Look at your finished design!​
@@ -94,13 +94,13 @@ imported: true
 ## Screenshot
 * Take a screenshot of your design (like so) and save it to your computer​
 * You will need this for submission
-![](https://cdn.hackclub.com/rescue?url=https://cloud-11umbk5i1-hack-club-bot.vercel.app/3image14.png)
+![](https://cdn.hackclub.com/01a28fe8-020a-7401-bada-5fdf289f6f77/3image14.png)
 
 ## Export
 * Now it’s time to export it!​
 * Right click the “part studio” tab where you made your whole design ​
 * Select “export”
-![](https://cdn.hackclub.com/rescue?url=https://cloud-11umbk5i1-hack-club-bot.vercel.app/4image15.png)
+![](https://cdn.hackclub.com/01a28fe8-0472-7c5f-a337-a7dac0dbf7a4/4image15.png)
 * A pop up will appear​
 * Name your file something relevant and boring like ​“Cookie Cutter” again​
 * Select “STEP” for the format​

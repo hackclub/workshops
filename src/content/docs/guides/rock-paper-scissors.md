@@ -10,7 +10,7 @@ topics: [Games, Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-3skpb14wz.vercel.app/0rockpaperscissors.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff0-70c9-7795-ac4a-c13abcb4645a/0rockpaperscissors.png"
 imported: true
 last_checked: 2026-12-19
 ---
@@ -21,7 +21,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Have you ever wondered how to build a game with Python? Have you ever wanted to build your own game but didn't because it was hard? Well, today I'm going to show you how to build one and show you just how simple it can be!
 
-![homepage](https://cdn.hackclub.com/rescue?url=https://cloud-8p13u30yt.vercel.app/rps.png)
+![homepage](https://cdn.hackclub.com/01a28ff0-64f7-73d9-bc2c-c5198acfdc9d/rps.png)
 
 Here's the live demo and final code.
 
@@ -39,10 +39,10 @@ You can use any code editor that runs in your browser, such as [vscode.dev](http
 
 You should see something like the following:
 
-![main.py file in Repl.it](https://cdn.hackclub.com/rescue?url=https://cloud-lukrtynqs.vercel.app/repl.png)
+![main.py file in Repl.it](https://cdn.hackclub.com/01a28ff0-6777-769d-adc4-e2fa267aa56e/repl.png)
 
 ## Part 3: Making The Game
-![GIF](https://cdn.hackclub.com/rescue?url=https://cloud-931ehqeec.vercel.app/coding.gif)
+![GIF](https://cdn.hackclub.com/01a28ff0-69bb-790c-b854-51dd5e38300a/coding.gif)
 
 ### 1) Importing Modules
 First, we'll need to import the `randint` module. To learn more about the randint package click [here][randint].
@@ -101,7 +101,7 @@ PC = 0
 ```
 
 ### 3) Keeping the game in a loop
-![loop](https://cdn.hackclub.com/rescue?url=https://cloud-nmra250be.vercel.app/loop.gif)
+![loop](https://cdn.hackclub.com/01a28ff0-6c6b-7fe0-952b-49e5a526f22c/loop.gif)
 
 For this, I'll use a `while` loop but you can also use `for` loops!
 
@@ -282,7 +282,7 @@ while player == False:
 ### 6) The End
 **And congratulations! You just made your own game using Python!**
 
-![Congratulations](https://cdn.hackclub.com/rescue?url=https://cloud-b32jvmwl1.vercel.app/congo.gif)
+![Congratulations](https://cdn.hackclub.com/01a28ff0-6eaa-7c06-ad4d-de89a188d47a/congo.gif)
 
 If your editor asks you to create an account, make sure to make an account to save this wonderful creation!
 

@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "/guides/3d-models-with-zdog.webp"
+thumbnail: "https://cdn.hackclub.com/01a28fe5-47ee-77d4-8069-ab364d2dd046/3d-models-with-zdog.webp"
 imported: true
 ---
 
@@ -22,11 +22,11 @@ We all have wanted to make 3D models at some point, and although it seems to be 
 
 At the end of this workshop, you will be able to make 3D models like this one:
 
-![examples](https://cdn.hackclub.com/rescue?url=https://cloud-5a0ya05fk.vercel.app/0large.gif)
+![examples](https://cdn.hackclub.com/01a28fe6-e54d-7f2a-901e-52d951325fe7/0large.gif)
 
 Here's a live demo of what we will make, you can also find the final code there.
 
-![Hack Club 3D logo](https://cdn.hackclub.com/rescue?url=https://cloud-590c1rr82.vercel.app/0screen_recording_2020-10-21_at_7.00.53_am.gif)
+![Hack Club 3D logo](https://cdn.hackclub.com/01a28fe6-e7a3-7885-a595-3ba5079cd6e5/0screen_recording_2020-10-21_at_7.00.53_am.gif)
 
 ## Set Up
 
@@ -34,7 +34,7 @@ This workshop requires a very basic knowledge of the following languages: HTML &
 
 For this workshop we will use [Repl.it](https://repl.it), click [here](https://repl.it/languages/html) to create a coding environment right for this workshop.
 
-![Setup](https://cdn.hackclub.com/rescue?url=https://cloud-qbmylslty.vercel.app/0image.png)
+![Setup](https://cdn.hackclub.com/01a28fe6-ea27-7fb3-aa44-d531409757ba/0image.png)
 
 ## HTML part
 
@@ -66,7 +66,7 @@ _Note: It’s very important to keep this order to make sure everything works pe
 
 Now that we have our html file ready to go, we gotta work on our JavaScript file.
 
-![Cool gif](https://cdn.hackclub.com/rescue?url=https://cloud-p49mi1lgl.vercel.app/0tumblr_e49d74c805eec46704d22c1da59ecded_cc93a056_500.gif)
+![Cool gif](https://cdn.hackclub.com/01a28fe6-ec8e-7479-ae0c-f596cb649dea/0tumblr_e49d74c805eec46704d22c1da59ecded_cc93a056_500.gif)
 
 ### Setting up the canvas
 
@@ -133,11 +133,11 @@ This code updates and render your Zdog illustration that was declared in the fir
 
 Now let's click on the **Run** button to see what happens…
 
-![Render image](https://cdn.hackclub.com/rescue?url=https://cloud-k11ck8g2n.vercel.app/0image.png)
+![Render image](https://cdn.hackclub.com/01a28fe6-f014-76b9-99d3-679a6bee8846/0image.png)
 
 Congrats, you just made your first 3D model… Yeah, maybe not what you were expecting. Let’s fix this by animating it.
 
-![woah gif](https://cdn.hackclub.com/rescue?url=https://cloud-kr2lyxjbx.vercel.app/0woah.gif)
+![woah gif](https://cdn.hackclub.com/01a28fe6-f28d-7b18-8ef7-d4e87e0fb31f/0woah.gif)
 
 ### Animating it
 
@@ -167,17 +167,17 @@ Explanation:
 
 Now you can click on run again!
 
-![Animated model](https://cdn.hackclub.com/rescue?url=https://cloud-djkuut7y4.vercel.app/0screen_recording_2020-10-03_at_7.31.47_pm.gif)
+![Animated model](https://cdn.hackclub.com/01a28fe6-f5b0-726e-ae8a-4d7d6402a326/0screen_recording_2020-10-03_at_7.31.47_pm.gif)
 
 Amazing, huh?
 
-![Amazing gif](https://cdn.hackclub.com/rescue?url=https://cloud-hrs0t8jeh.vercel.app/0tenor.gif)
+![Amazing gif](https://cdn.hackclub.com/01a28fe6-fc68-7b0a-b337-b0093efb86c9/0tenor.gif)
 
 ### Multiple Shapes
 
 If you want to try and make more complex models you will need to use multiple shapes, [here](https://zzz.dog/#made-with-zdog) are some examples of what you can create:
 
-![examples](https://cdn.hackclub.com/rescue?url=https://cloud-2jaw6a14x.vercel.app/0image.png)
+![examples](https://cdn.hackclub.com/01a28fe7-00ef-7d1a-a12a-48cc47321986/0image.png)
 
 Making multiple shapes is very easy, it’s as simple as putting multiple shapes together until you get what you want. The hardest part of this is to put everything where it must be, we can do this using the property: “translate”. Let’s see how it works!
 
@@ -246,7 +246,7 @@ new Zdog.Box({
 - This time, the shape is moved forward… This creates an space between the red square and this new shape.
 - The shape is moved to the left within the x-axis
 
-![result 1](https://cdn.hackclub.com/rescue?url=https://cloud-kg0xtr3hs.vercel.app/0image.png)
+![result 1](https://cdn.hackclub.com/01a28fe7-03ae-7d80-94bd-ccdee24ef9ff/0image.png)
 
 ```javascript
 new Zdog.Box({
@@ -262,7 +262,7 @@ new Zdog.Box({
 - This time, we created a new box but way smaller.
 - We moved it to the right within x-axis and a little bit down within the y-axis.
 
-![result 2](https://cdn.hackclub.com/rescue?url=https://cloud-1nisp19i8.vercel.app/0image.png)
+![result 2](https://cdn.hackclub.com/01a28fe7-0616-7e08-8811-fd6f4862a3e7/0image.png)
 
 ```javascript
 new Zdog.Box({
@@ -277,7 +277,7 @@ new Zdog.Box({
 
 In this last one, all we had to do was to move the box to the right within the x-axis, so that it blends with the box in the right.
 
-![result 3](https://cdn.hackclub.com/rescue?url=https://cloud-m2gpkvlqa.vercel.app/0image.png)
+![result 3](https://cdn.hackclub.com/01a28fe7-0865-7375-950f-adf7418dfac9/0image.png)
 
 Now let's update the animation function with some simple properties:
 
@@ -293,13 +293,13 @@ animateModel()
 
 Here's the final result:
 
-![final result](https://cdn.hackclub.com/rescue?url=https://cloud-d9lxnrldx.vercel.app/0screen_recording_2020-10-09_at_12.05.02_pm.gif)
+![final result](https://cdn.hackclub.com/01a28fe7-0ad8-712e-916e-438d5a9b91c1/0screen_recording_2020-10-09_at_12.05.02_pm.gif)
 
 ### Hack It
 
 Congratulations! You just learned the basics of Zdog, feel free to check the resources below to improve your knowledge...
 
-![Congrats gif](https://cdn.hackclub.com/rescue?url=https://cloud-d0aqa4icc.vercel.app/0bec38a05d56ac6ae2d9dec2f482ebff9.gif)
+![Congrats gif](https://cdn.hackclub.com/01a28fe7-0d6f-7ef5-b939-d6017eb100e4/0bec38a05d56ac6ae2d9dec2f482ebff9.gif)
 
 Make your own 3D Model and share it in the [Hack Club Slack](https://hackclub.slack.com), I would love to see what you can create using what you've learned in this workshop!
 

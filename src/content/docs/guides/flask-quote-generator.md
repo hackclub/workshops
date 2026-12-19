@@ -10,7 +10,7 @@ topics: [Terminal, Web]
 languages: ["Python", "HTML", "CSS"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-57v29xozt.vercel.app/0screen_shot_2020-12-07_at_5.26.13_pm.png"
+thumbnail: "https://cdn.hackclub.com/01a28fea-fd2f-7951-8c84-2d4a24a42b72/0screen_shot_2020-12-07_at_5.26.13_pm.png"
 imported: true
 last_checked: 2026-12-19
 ---
@@ -39,7 +39,7 @@ We're going to be using [repl.it](https://repl.it), a free, online code editor, 
 
 ### But where's the data?
 
-![where](https://cdn.hackclub.com/rescue?url=https://cloud-c2egtgknk.vercel.app/0where.gif)
+![where](https://cdn.hackclub.com/01a28fea-f358-7b93-8fde-e5fb53300d41/0where.gif)
 
 We're going to pull our Kanye quotes from [kanye.rest](https://kanye.rest), a free API that generates random Kanye quotes.
 
@@ -74,7 +74,7 @@ As you can see, Flask routes are defined with the `@flaskinstance.route("/routen
 
 ## Getting that data!
 
-![give me your phone meme but it's give me your data](https://cdn.hackclub.com/rescue?url=https://cloud-fosrs2x3k.vercel.app/03e0-2.jpg)
+![give me your phone meme but it's give me your data](https://cdn.hackclub.com/01a28fea-f5ec-7cb8-a8c4-5c230b669c48/03e0-2.jpg)
 
 Earlier, we imported the `requests` module, which we will use to make [http requests](https://developer.mozilla.org/en-US/docs/Web/HTTP/Messages).
 
@@ -117,7 +117,7 @@ def index():
 
 ## Rendering the data
 
-![present](https://cdn.hackclub.com/rescue?url=https://cloud-8ec0u6szu.vercel.app/0garfield.gif)
+![present](https://cdn.hackclub.com/01a28fea-f843-720f-96c0-12daa176b229/0garfield.gif)
 
 By default, Flask looks for any HTML files you pass to the `render_template` function in a folder called `templates`. On the sidebar on the left of your repl, click on the folder called `templates` to open it. Then, open the `index.html` file inside it. You should see the following code:
 
@@ -288,7 +288,7 @@ Yay!!! You did it!!!!
 
 # Hacking
 
-![hacking](https://cdn.hackclub.com/rescue?url=https://cloud-hjufepegf.vercel.app/0hacker_cat.gif)
+![hacking](https://cdn.hackclub.com/01a28fea-faab-7f69-98eb-627f0eb325b6/0hacker_cat.gif)
 
 Check out what other Hack Clubbers have made!
 

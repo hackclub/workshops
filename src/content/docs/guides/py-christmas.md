@@ -10,7 +10,7 @@ topics: [Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-bb9ekgrcc.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28fef-249d-7d89-ad19-fc5699cb3e45/0image.png"
 imported: true
 ---
 

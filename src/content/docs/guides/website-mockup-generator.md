@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["HTML", "JavaScript"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-2j32ffnay.vercel.app/0screen_shot_2021-01-19_at_9.58.49_pm.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff3-5d30-799f-8da3-b97e1c516f2e/0screen_shot_2021-01-19_at_9.58.49_pm.png"
 imported: true
 ---
 
@@ -22,7 +22,7 @@ Creating mockups for websites manually can be pretty time-consuming. In this wor
 
 Here's what it'll look like:
 
-![Final demo](https://cdn.hackclub.com/rescue?url=https://cloud-n3fjd3o1a.vercel.app/0screen_recording_2021-01-19_at_9.47.49_pm.gif)
+![Final demo](https://cdn.hackclub.com/01a28ff3-4d1c-7faa-bc39-3bd3059793d6/0screen_recording_2021-01-19_at_9.47.49_pm.gif)
 
 The original live demo and code were hosted on Replit, which no longer serves them, so they aren't linked here.
 
@@ -262,7 +262,7 @@ Now, we're going to do something crazy: we're going to use JavaScript to modify 
 resultImg.src = mockup;
 ```
 
-![mind blown gif](https://cdn.hackclub.com/rescue?url=https://cloud-bmu0cw52h.vercel.app/01470156847205-y39m16wcfyfqr4x75xon.gif)
+![mind blown gif](https://cdn.hackclub.com/01a28ff3-50b7-768e-bf44-816fe351c2ad/01470156847205-y39m16wcfyfqr4x75xon.gif)
 
 #### Downloading the image
 
@@ -318,7 +318,7 @@ const generateMockup = () => {
 
 Yay!!! You did it! Check out your final project by pressing the *'Run'* button on the top of your repl. You will see the preview of the website mockup generator in the right side pane.
 
-![Pressing the run button](https://cdn.hackclub.com/rescue?url=https://cloud-kk7f3ujxb.vercel.app/0mockuprun.gif)
+![Pressing the run button](https://cdn.hackclub.com/01a28ff3-54dc-7698-8d82-5f4befc6e200/0mockuprun.gif)
 
 If you want to open the website in a new tab, you can do so by clicking the icon that looks like an arrow coming out of a square at the top right.
 
@@ -326,9 +326,9 @@ If you want to open the website in a new tab, you can do so by clicking the icon
 
 Here are some of the mockups I made with this tool.
 
-![Mockup of my portfolio](https://cdn.hackclub.com/rescue?url=https://cloud-39p70jl8k.vercel.app/0mockup2.png)
+![Mockup of my portfolio](https://cdn.hackclub.com/01a28ff3-57c9-71f4-990b-8bdd600c9f0d/0mockup2.png)
 
-![Mockup of Hack Club website](https://cdn.hackclub.com/rescue?url=https://cloud-etbe898rq.vercel.app/0mockup1.png)
+![Mockup of Hack Club website](https://cdn.hackclub.com/01a28ff3-5a5f-702b-afda-281422ae1c75/0mockup1.png)
 
 What mockups can you make? Share a few with the rest of your club.
 

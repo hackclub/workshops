@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-dshtwo7if.vercel.app/0colorschemegenerator.png"
+thumbnail: "https://cdn.hackclub.com/01a28fe8-d4d1-7c02-a373-1c29162b2962/0colorschemegenerator.png"
 imported: true
 last_checked: "2026-12-19"
 ---
@@ -21,7 +21,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop, we're going to use [React Hooks](https://reactjs.org/docs/hooks-intro.html) to create a random color scheme generator.
 
-![Final Result](https://cdn.hackclub.com/rescue?url=https://cloud-16p9skn27.vercel.app/0colorscheme.png)
+![Final Result](https://cdn.hackclub.com/01a28fe8-cf99-7a32-83f2-68133b1fe434/0colorscheme.png)
 
 Here's the live demo and source code
 
@@ -248,7 +248,7 @@ useEffect(getColor, [count])
 
 Every time you click the button, `count` changes. As the `count` changes, the `useEffect()` runs, `getColor()` is executed, and the `colors` array changes. 
 
-![Visualisation](https://cdn.hackclub.com/rescue?url=https://cloud-endlseu6b.vercel.app/0resized.png)
+![Visualisation](https://cdn.hackclub.com/01a28fe8-d26f-7bd5-a6ed-ee1c68497097/0resized.png)
 
 You cannot see any colors on the screen. Let's now render the `Color.js` component inside for the `App.js` component and pass the `colors` array as a prop.
 

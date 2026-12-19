@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["HTML", "CSS", "JavaScript"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-gvkfrv1qw.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff1-5013-772f-8ce9-b8cf363b3fec/0image.png"
 imported: true
 ---
 
@@ -22,7 +22,7 @@ In this workshop, you're going to make a colorful spinning wheel with your own c
 
 Here's the live demo and the final code.
 
-![Final Output of our Workshop](https://cdn.hackclub.com/rescue?url=https://cloud-4945tg5q1.vercel.app/0final.png)
+![Final Output of our Workshop](https://cdn.hackclub.com/01a28ff1-3893-79e5-a8cc-7608896b66a5/0final.png)
 
 ^^^ If you will follow this workshop strictly then you will make something like the above picture, but feel free to add up your imaginations with patterns and colors and you will end up with something better than this. So let's begin. 😁✨
 
@@ -36,7 +36,7 @@ In this workshop, we'll be using a free, online code editor, such as [vscode.dev
 
 Create a new HTML project to get started.
 
-![Default Code](https://cdn.hackclub.com/rescue?url=https://cloud-2un6g11k6.vercel.app/0default-file.png)
+![Default Code](https://cdn.hackclub.com/01a28ff1-3aff-731a-8b3c-efda3015fd9a/0default-file.png)
 
 ^ Right now your page will look like this.
 
@@ -196,7 +196,7 @@ body{
 ### Explanation: 
 In line number `2`, we have given the size of the container (triangles of our wheel). Then in line number `3 & 4`, padding & margin between them is marked as `0` separately as we don’t require space between the triangles. In line number `4`, outline is marked as `none` as we don’t require border when we click on the `spin` button.
 
-![spin button with border](https://cdn.hackclub.com/rescue?url=https://cloud-migxi228s.vercel.app/0spin1.png)
+![spin button with border](https://cdn.hackclub.com/01a28ff1-3e35-7e64-a596-c65b796dd7e6/0spin1.png)
 
 ^^^ If we don’t type `outline: none;` then after you click, your button will have a outline box like this.
 
@@ -219,7 +219,7 @@ Learn more about [viewport-heights](https://www.sitepoint.com/css-viewport-units
 In line `15` and `16` (background section), you can use any color’s hex code or gradient. You can make your gradient on this [website](https://cssgradient.io/).
 
 For making your gradient, simply navigate to that website and design your gradient by dragging the markers. When you are satisfied with your creation, then copy the code given below and paste it in the background section. By this, your custom background will be applied.
-![designing gradient for background](https://cdn.hackclub.com/rescue?url=https://cloud-gonguupqs.vercel.app/0ezgif.com-gif-maker.gif)
+![designing gradient for background](https://cdn.hackclub.com/01a28ff1-4167-7efa-b752-d7774b6a9149/0ezgif.com-gif-maker.gif)
 
 Now add the following code below the body block.
 
@@ -298,7 +298,7 @@ Here we have made the triangles that are present in the circle. And for making t
 
 Just like that, we have replicated the `span1` three more times then changed the name as `span2`, `span3`, and `span4` respectively. We have also changed the value of color as we want different background colors and the polygon path is also changed as we are looking for different orientations each of the time.
 
-![Our webpage till now will look litk this](https://cdn.hackclub.com/rescue?url=https://cloud-pop1a9d8c.vercel.app/0webpage-till-now.png)
+![Our webpage till now will look litk this](https://cdn.hackclub.com/01a28ff1-43c6-7c65-8ccf-56eb618b6a48/0webpage-till-now.png)
 
 ^^^ Right now our web page will be looking like this. Here triangle with **yellow** color is formed by `span1` and just like that **green**, **pink** and **orange** are formed by `span2`, `span3`, and `span4` respectively. 
 
@@ -342,7 +342,7 @@ Here in the first 4 blocks, we have rotated the positions of our text with the r
 
 Overall now after this, we have created our half structure of the wheel.
 
-![Output of our code until now](https://cdn.hackclub.com/rescue?url=https://cloud-fdorf46uu.vercel.app/0till-now.png)
+![Output of our code until now](https://cdn.hackclub.com/01a28ff1-45f2-7044-b200-6346715ac29c/0till-now.png)
 
 ^^^ Right now your webpage will look something like this—but the `spin` button looks off.
 
@@ -388,7 +388,7 @@ In the second block of our code that is `.spin:active` , we have decreased the s
 In the third block, we have `.mainbox` selector (we used this earlier for the left-pointing arrow), so the properties which will be edited in this will affect that arrow. Here we have applied the animation to the arrow by which it will move forward and backward every 0.7 seconds till the webpage is opened and the wheel is stopped. Well, right now it will not move.
 
 Right now our webpage will look something like this 👇
-![Output of our code until now where spin button is not working](https://cdn.hackclub.com/rescue?url=https://cloud-eybffxezw.vercel.app/0ezgif-2-520a3b0bd382.gif)
+![Output of our code until now where spin button is not working](https://cdn.hackclub.com/01a28ff1-483c-7730-9684-e1191ffd5ad4/0ezgif-2-520a3b0bd382.gif)
 
 We are all done with our CSS part. But still, it is not functional as we have not added any JavaScript part yet.
 
@@ -402,7 +402,7 @@ Now with JavaScript, we will build the functionality of the wheel.
 
 Jump to the `script.js` file and let's begin to make our wheel functional.
 
-![Simple steps to make JavaSrcipt part simple and easy](https://cdn.hackclub.com/rescue?url=https://cloud-1g9yuvs9a.vercel.app/0simple_understanding.gif) 
+![Simple steps to make JavaSrcipt part simple and easy](https://cdn.hackclub.com/01a28ff1-4ab1-717d-bb28-3af9e15e3495/0simple_understanding.gif) 
  
 First of all, we will write:
     
@@ -479,7 +479,7 @@ Finally, we are done with our coding part in JavaScript.
 
 ## Congratulations
 
-![Congratulation for completing](https://cdn.hackclub.com/rescue?url=https://cloud-3pw0bkofz.vercel.app/0finally_we_are_done.gif)
+![Congratulation for completing](https://cdn.hackclub.com/01a28ff1-4d5c-756d-b317-4f5b1c086512/0finally_we_are_done.gif)
 
 We did it! Now our wheel is fully functional.
 

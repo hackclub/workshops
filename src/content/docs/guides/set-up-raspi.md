@@ -40,7 +40,7 @@ Use **Raspberry Pi Imager**, the official tool from the Raspberry Pi Foundation,
 
 Using an SD card adapter connect the SD card to your computer.
 
-![SD to Computer](https://cdn.hackclub.com/rescue?url=https://cloud-gm3wq3r7r-hack-club-bot.vercel.app/7sd_to_computer.jpg)
+![SD to Computer](https://cdn.hackclub.com/01a28ff0-9fb5-73e9-8258-a3f1d885c3b4/7sd_to_computer.jpg)
 
 Open Raspberry Pi Imager and:
 
@@ -54,17 +54,17 @@ Put the SD card in the Raspberry Pi once Imager is done.
 
 ## Booting Up
 
-![Plug in](https://cdn.hackclub.com/rescue?url=https://cloud-gm3wq3r7r-hack-club-bot.vercel.app/5plug_in.gif)
+![Plug in](https://cdn.hackclub.com/01a28ff0-a1e8-74a6-b144-c642046906ec/5plug_in.gif)
 
 Insert the micro SD card inside the Raspberry Pi. Connect the Raspberry Pi to a monitor using an HDMI cable. Connect a 5v adapter to the power port.
 
-![Pi Underbelly](https://cdn.hackclub.com/rescue?url=https://cloud-gm3wq3r7r-hack-club-bot.vercel.app/4pi_underbelly.jpg)
+![Pi Underbelly](https://cdn.hackclub.com/01a28ff0-a448-74c9-9513-53de35599fc4/4pi_underbelly.jpg)
 
-![Pi Topside](https://cdn.hackclub.com/rescue?url=https://cloud-gm3wq3r7r-hack-club-bot.vercel.app/3pi_topside.jpg)
+![Pi Topside](https://cdn.hackclub.com/01a28ff0-a72c-7f6a-8012-b7102c9eea69/3pi_topside.jpg)
 
 Power up the Pi. You should see the two indicator LEDs blinking and then the Raspberry Pi OS desktop will appear.
 
-![Raspbian](https://cdn.hackclub.com/rescue?url=https://cloud-gm3wq3r7r-hack-club-bot.vercel.app/6raspbian.png)
+![Raspbian](https://cdn.hackclub.com/01a28ff0-a9c3-73c0-ab6d-3f0c2436b9f1/6raspbian.png)
 
 Log in with the username and password you set in Imager. Your Wi-Fi should already be connected from the setup step.
 

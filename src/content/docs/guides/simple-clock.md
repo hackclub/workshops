@@ -22,7 +22,7 @@ Have you ever wondered how to build a clock? Have you ever wanted to build your 
 
 It will look something like this (But make sure you do add some custom CSS) :
 
-![homepage](https://cdn.hackclub.com/rescue?url=https://cloud-azpvjrywa.vercel.app/image.png)
+![homepage](https://cdn.hackclub.com/01a28ff0-bafe-7881-98d8-67b74aa65001/image.png)
 
 Here's the live demo and final code.
 
@@ -43,7 +43,7 @@ You can use any code editor that runs in your browser, such as [vscode.dev](http
 
 You should see something like the following:
 
-![Image](https://cdn.hackclub.com/rescue?url=https://cloud-p7qnbqzo6.vercel.app/image.png)
+![Image](https://cdn.hackclub.com/01a28ff0-2cf4-7693-9cde-8672cf3ad7b2/image.png)
 
 ## Part 3: Inspecting The Default Files
 
@@ -57,7 +57,7 @@ At line 1 we have `<!DOCTYPE html>` This declares that this file is an HTML file
 
 Make sure to remove line 5 (`<meta name="viewport" content="width=device-width">`) which may cause some weird responsiveness issues for our workshop.
 
-![Image](https://cdn.hackclub.com/rescue?url=https://cloud-8h5wlpd5b.vercel.app/metagif.gif)
+![Image](https://cdn.hackclub.com/01a28ff0-be00-7482-8273-705d54a27f0b/metagif.gif)
 
 ### 2) The CSS file
 
@@ -151,11 +151,11 @@ Next, we'll need to add some styles to our clock! Following the 3 main steps giv
 
 1. Select the class designated to the clock div.
 
-![Image](https://cdn.hackclub.com/rescue?url=https://cloud-namz2to6v.vercel.app/image.png)
+![Image](https://cdn.hackclub.com/01a28ff0-c13d-7979-836f-2d9fbaaf0683/image.png)
 
 2. Open curly brackets to write the stylings.
 
-![Image](https://cdn.hackclub.com/rescue?url=https://cloud-b7yg1ciea.vercel.app/image.png)
+![Image](https://cdn.hackclub.com/01a28ff0-c3d2-78b1-a38b-922cc5ec5a65/image.png)
 
 3. Add the following styles to this class.
 
@@ -188,7 +188,7 @@ Also, we have added some shadows to the element. We gave multiple shadows so as 
 
 Now let's test our code! Click on the **RUN** button and Voila! Here's the basic background for our clock! (if it doesn't look like this, make sure you crosscheck every single line of code).
 
-![Image](https://cdn.hackclub.com/rescue?url=https://cloud-dgjpl9scw.vercel.app/image.png)
+![Image](https://cdn.hackclub.com/01a28ff0-c6ab-78f6-9774-d9dcf363880a/image.png)
 
 Next, give `position: relative;` , `width: 100%;` & `height: 100%` to the class `.clock-face`.
 (Try to do it on your own by following the 3 main steps of writing CSS).
@@ -259,7 +259,7 @@ Similarly, add more styles to your CSS code:
 
 Next, we give it a property of `top` to `50%`, basically it aligns the clock hands in the very center of our clock. To ensure that our clock rotates properly, we give the clock hands a `transform-origin: 100%;`. The transformation origin is the point around which a transformation is applied.
 
-![Image](https://cdn.hackclub.com/rescue?url=https://cloud-e99m314xu.vercel.app/image.png)
+![Image](https://cdn.hackclub.com/01a28ff0-c962-72ab-944e-41f0d8df933b/image.png)
 
 Next we added more transition properties such as:
 
@@ -279,7 +279,7 @@ To align each hand properly, we give them a property of `right: 50%;`.
 
 Here's what we have so far:
 
-![Image](https://cdn.hackclub.com/rescue?url=https://cloud-fprpa1onx.vercel.app/image.png)
+![Image](https://cdn.hackclub.com/01a28ff0-cce3-75c1-8335-829bf5a28107/image.png)
 
 **What we did so far:**
 
@@ -359,7 +359,7 @@ eg: if secondDeg = 150;
 then: secondHand.style.transform = 'rotate(150deg)';
 ```
 
-![Image](https://cdn.hackclub.com/rescue?url=https://cloud-bmrnpv27n.vercel.app/image.png)
+![Image](https://cdn.hackclub.com/01a28ff0-d0a3-7e5f-924d-80cb01d05ddb/image.png)
 
 **Challenge:** Do the same above process for fetching the minutes & hours and convert them into degrees.
 
@@ -533,9 +533,9 @@ If your editor asks you to create an account, make sure you do so to save this w
 
 The screenshots below show how Repl.it account sign-up looked when this was written:
 
-![Image](https://cdn.hackclub.com/rescue?url=https://cloud-940o4yxjv.vercel.app/image.png)
+![Image](https://cdn.hackclub.com/01a28ff0-d3f0-76bf-a006-7df65edcdb89/image.png)
 
-![Image](https://cdn.hackclub.com/rescue?url=https://cloud-18phelcmy.vercel.app/image.png)
+![Image](https://cdn.hackclub.com/01a28ff0-d788-7dd2-b682-056d26e90ead/image.png)
 
 If you still face difficulties in signing up watch [this](https://www.youtube.com/watch?v=Mtqp4CUepk0).
 

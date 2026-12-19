@@ -17,7 +17,7 @@ last_checked: "2026-12-19"
 ## Introduction
 I'm sure you've used a timer before, whether for work or just for fun! Have you ever thought about how awesome it would be to create our own Pomodoro App? Well, today, we're going to make a simple yet helpful Pomodoro App!
 
-![pomodoro pic](https://cdn.hackclub.com/rescue?url=https://cloud-5emsg0oga-hack-club-bot.vercel.app/0pomodoro_pic.png)
+![pomodoro pic](https://cdn.hackclub.com/01a28fee-8bd6-7dc7-9948-a352e0541c75/0pomodoro_pic.png)
 
 You should have a beginner understanding of:
 
@@ -58,7 +58,7 @@ Once you have installed VS Code and forked the starter code repository:
 2. Click on the "FORK" button on the top right corner of the repository page.
 3. You're all set up and ready to start coding!
 
-![vscode](https://cdn.hackclub.com/rescue?url=https://cloud-kcqvhviaz-hack-club-bot.vercel.app/0vscode.png)
+![vscode](https://cdn.hackclub.com/01a28fee-8e16-77ae-8889-43edd7aeb976/0vscode.png)
 ### Building the Project
 
 #### 1. Starter Code

@@ -11,7 +11,7 @@ languages: ["JavaScript", "Bash"]
 difficulty: beginner
 time: "1 hour"
 last_checked: "2026-12-19"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-n3vum1qac.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28fec-506c-77df-b69d-1357fc2b3da2/0image.png"
 imported: true
 ---
 

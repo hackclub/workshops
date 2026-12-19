@@ -8,7 +8,7 @@ source: "https://jams.hackclub.com/batch/sprig"
 topics: [Games, Web]
 difficulty: beginner
 time: "5 hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-q46uaypfr-hack-club-bot.vercel.app/00003__1_-2.webp"
+thumbnail: "https://cdn.hackclub.com/01a28ff1-a1d4-721a-b93c-35ed18b5918b/00003__1_-2.webp"
 imported: true
 ---
 
@@ -71,22 +71,22 @@ You'll want to register with Sprig to save your work! Otherwise, logging out of 
 
 In the login page, enter your email. A login code will be sent.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-2pdfjcqvn-hack-club-bot.vercel.app/0log_in___sprig.png)
+![](https://cdn.hackclub.com/01a28ff1-8df7-7d54-bc19-cccfa16c05ac/0log_in___sprig.png)
 
 Use the code sent to you to log in (can't find it... check spam folders?).
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-hpv87yyem-hack-club-bot.vercel.app/0your_games___sprig.png)
+![](https://cdn.hackclub.com/01a28ff1-90cf-7499-b0a4-3d28f4400a5c/0your_games___sprig.png)
 
 Congrats! You’re now logged in. To access your saved games, use the same email to log in.
 
 ### 3. Build Your First Game!
 Click on the gallery up top.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-1f122cf0k-hack-club-bot.vercel.app/0gallery___sprig.png)
+![](https://cdn.hackclub.com/01a28ff1-93ac-7012-9d10-43f3d33afd69/0gallery___sprig.png)
 
 We’ll be following the getting_started tutorial. Click it.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-pcjfwllpn-hack-club-bot.vercel.app/0getting_started___sprig.png)
+![](https://cdn.hackclub.com/01a28ff1-963d-7462-91a5-f1647c4010f0/0getting_started___sprig.png)
 
 In the HELP screen there are both a TOOLKIT of functions particular to Sprig, and a TUTORIAL for “Getting_Started.” Follow the instructions there to build your first Sokobon Puzzle!
 
@@ -95,7 +95,7 @@ Click the "remix" button in the top right corner, so that your changes will be s
 ### 4. Wrap-up!
 Congratulations! By finishing this session, you just made your first game in Sprig!  
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-4ja9fp00s-hack-club-bot.vercel.app/0image.png)
+![](https://cdn.hackclub.com/01a28ff1-994b-717e-97e0-1eff6d6b09d0/0image.png)
 Next session and for the next 2 sessions, we’ll be building on our knowledge and creating a maze game from scratch. Click here to advance to the next session.
 
 ## Part 2: Maze Game (Part 1/3): Characters, Enemies and Maps.
@@ -109,7 +109,7 @@ Here's some ideas to encourage this:
 ### Get Started
 Last session, you built a push block game in Sprig (if you haven't, check out part 1 of this jam!). Let's build off that experience and make something even more awesome!
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-ctbvwlpse-hack-club-bot.vercel.app/0sprig.gif)
+![](https://cdn.hackclub.com/01a28ff1-9c35-7a3a-a947-2f467f53ad3c/0sprig.gif)
 *This is a sample of what your base game might look like! I made mine about a watering can who needs to get to a flower, but your game's story, levels, sprites, etc. will be your very own :)*
 
 Today, we'll be learning to make a maze game in Sprig! By the end of this jam, you'll have created your very own maze game from scratch! Next session we'll be adding custom game mechanics and getting ready to share your game with the world! (how exciting is that??)
@@ -129,7 +129,7 @@ Let's head to [this page](https://sprig.hackclub.com/gallery/maze_game_starter) 
 ### Wrap-up!
 Congratulations!! By finishing this tutorial, you just made your own game from scratch!
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-bsg8pyzmi-hack-club-bot.vercel.app/0screenshot_2023-07-26_at_15.27.47.png)
+![](https://cdn.hackclub.com/01a28ff1-9f2c-7f2e-a849-44736678e13a/0screenshot_2023-07-26_at_15.27.47.png)
 Next session, we'll be adding custom game mechanics to our game! Take a look at the game mechanics list in part 3 for some examples of what you can make.
 
 ## Part 3: Maze Game (Part 2/3): Adding Gameplay Mechanics

@@ -30,7 +30,7 @@ Here, we are using the DHT22 Temperature and Humidity sensor with Arduino Uno R3
 
 ## DHT22 Pin Configuration
 
-![Pin 1 is VCC, Pin 2 is DATA, Pin 3 is NC, Pin 4 is GND](https://cdn.hackclub.com/rescue?url=https://cloud-cxpknxrmi-hack-club-bot.vercel.app/3dht22-pinout.jpg)
+![Pin 1 is VCC, Pin 2 is DATA, Pin 3 is NC, Pin 4 is GND](https://cdn.hackclub.com/01a28ff2-0c38-78d8-a428-ad143bf513d2/3dht22-pinout.jpg)
 
 ## Steps
 
@@ -38,7 +38,7 @@ Here, we are using the DHT22 Temperature and Humidity sensor with Arduino Uno R3
 1. Pin `2` is for data, connect it to digital Pin `7`.
 1. And finally connect Pin `4` to `GND`
 
-![A photo with an Arduino and the above PIN layout](https://cdn.hackclub.com/rescue?url=https://cloud-cxpknxrmi-hack-club-bot.vercel.app/0arduino.jpg)
+![A photo with an Arduino and the above PIN layout](https://cdn.hackclub.com/01a28ff2-0e22-71c6-a718-7448991da3fb/0arduino.jpg)
 
 ## The Arduino Sketch
 
@@ -91,8 +91,8 @@ void loop()
 
 Open the Serial Monitor to see the output
 
-![Serial Monitor is in the tools menu](https://cdn.hackclub.com/rescue?url=https://cloud-cxpknxrmi-hack-club-bot.vercel.app/2serial_monitor.png)
+![Serial Monitor is in the tools menu](https://cdn.hackclub.com/01a28ff2-1093-759e-b033-bf34a4b1af31/2serial_monitor.png)
 
 ## Here's how my output screen looks like :)
 
-![Serial monitor with output of temperature and ](https://cdn.hackclub.com/rescue?url=https://cloud-cxpknxrmi-hack-club-bot.vercel.app/1dht-22_output.jpg)
+![Serial monitor with output of temperature and ](https://cdn.hackclub.com/01a28ff2-12dc-7de8-bf7c-0d6de25c194a/1dht-22_output.jpg)

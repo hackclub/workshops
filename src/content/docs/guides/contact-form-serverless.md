@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["HTML", "JavaScript"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-ibwkgi2m2.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28fe9-2355-778c-af05-fe49b6c0a056/0image.png"
 imported: true
 last_checked: "2026-12-19"
 ---
@@ -38,7 +38,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 **Demo:** Test the sample form here. The included Ethereal setup creates a preview message; it does not deliver email to an inbox.
 
 
-![Demo of what the website will look like](https://cdn.hackclub.com/rescue?url=https://cloud-rgz1bhapa.vercel.app/0image.png)
+![Demo of what the website will look like](https://cdn.hackclub.com/01a28fe9-0c52-76a2-b3c6-2dfd702a10b5/0image.png)
 
 ### First, let's make the form that you want to receive emails with.
 
@@ -49,7 +49,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
    **The website will look a little like this:** 
 
-   ![Repl.it website)@2x](https://cdn.hackclub.com/rescue?url=https://cloud-cnenr6ov1.vercel.app/0image.png)
+   ![Repl.it website)@2x](https://cdn.hackclub.com/01a28fe9-0eea-7f82-8393-151dcb90a537/0image.png)
 
 1. Choose "HTML/CSS/JS"
 
@@ -114,7 +114,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
    **After you have this code in, you website should look like this:**
 
-   ![Screenshot of what your Repl dashboard and website should look like](https://cdn.hackclub.com/rescue?url=https://cloud-frgydm7lb.vercel.app/0image.png)
+   ![Screenshot of what your Repl dashboard and website should look like](https://cdn.hackclub.com/01a28fe9-126f-773d-834b-64f9bd2710e9/0image.png)
 
    Above I talked a little bit about about [_HTML tag properties_](https://www.w3schools.com/html/html_attributes.asp). People have different words for these, like HTML attributes or properties. I like to call them properties (or props) because it helps when understanding more complex web languages like [React](https://reactjs.org/).
 
@@ -149,7 +149,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
              1. When data is sent to a server, this is how it's being sent. It uses a [x-www-form-urlencoded](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods/POST) format to store it.
              2. Something you might wonder is: "how did they know that my input box's name was `message` or other?" This is because of the `name` property on our input tags! Changing those will change how our form communicates with the server we will build in the next step.
 
-![GIF of opening Inspect Element and seeing Network requests](https://cdn.hackclub.com/rescue?url=https://cloud-a1akh8ybn.vercel.app/0screenshot_taken_by_shrey_on_11-06-2020_at_10.11__56_.gif)
+![GIF of opening Inspect Element and seeing Network requests](https://cdn.hackclub.com/01a28fe9-1594-74f8-8a2d-f93fcef31fe8/0screenshot_taken_by_shrey_on_11-06-2020_at_10.11__56_.gif)
 
 
 4. Now we want to build a server to handle the information that we just created. We are going to use Netlify Functions for this. Netlify allows for people to create "serverless" functions for people to use. They use a server to manage our functions, but for us, we only need to call the function. This is so we don't have to spend time worrying about maintaining, securing, and building a full server- we just get a little piece of a gigantic, already built, secure server.
@@ -160,7 +160,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
       1. You are going to be editing the code directly from Github. We will set-up your repository to recompile and deploy to Netlify after every push. Your repository can be either private or public.
 
-      ![GIF of templating the Github repo](https://cdn.hackclub.com/rescue?url=https://cloud-ohr0e5hbc.vercel.app/0screenshot_taken_by_shrey_on_11-06-2020_at_10.11__27_.gif)
+      ![GIF of templating the Github repo](https://cdn.hackclub.com/01a28fe9-1890-762e-9c72-5873e14e384c/0screenshot_taken_by_shrey_on_11-06-2020_at_10.11__27_.gif)
 
    3. We will use this basic file structure for our serverless function. Notice the following file structure
 
@@ -234,7 +234,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
       This is what the Netlify sign-in/site creation process looks like:
 
-      ![GIF of signing in to Netlify, creating a new site from a repo, and looking at the functions tab](https://cdn.hackclub.com/rescue?url=https://cloud-ftpbk3pur.vercel.app/0screenshot_taken_by_shrey_on_11-06-2020_at_10.11__30_.gif)
+      ![GIF of signing in to Netlify, creating a new site from a repo, and looking at the functions tab](https://cdn.hackclub.com/01a28fe9-1d98-7023-8649-6fe8638135c5/0screenshot_taken_by_shrey_on_11-06-2020_at_10.11__30_.gif)
 
    7. This is exciting! Now I can test the serverless function. I just need to connect my server and my repl.it site together!
 
@@ -334,7 +334,7 @@ Now try extending the website on your own. Here are some things that you can try
 
   - *Frontend Challenge:* Learn which HTML property/attribute will force users to enter an email address!
 
-    ![Form field validating a fake email](https://cdn.hackclub.com/rescue?url=https://cloud-h0vxo95mq.vercel.app/0image.png)
+    ![Form field validating a fake email](https://cdn.hackclub.com/01a28fe9-2098-712d-acd4-2c3833f224df/0image.png)
 
 - Redirect to a "thank you" page
 

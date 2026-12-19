@@ -16,7 +16,7 @@ time: "1 hour"
 imported: true
 ---
 
-![Thug Life - Tu Pac](https://cdn.hackclub.com/rescue?url=https://cloud-p7ic0tocj-hack-club-bot.vercel.app/7tupac.gif)
+![Thug Life - Tu Pac](https://cdn.hackclub.com/01a28fe9-7047-71fb-89ff-025ec515fb17/7tupac.gif)
 
 ## Introduction
 
@@ -100,7 +100,7 @@ Include the linking of jQuery above your `script.js` file
 
 Our focus for this workshop is the the basics of JavaScript + jQuery. Let's finish up our HTML first!
 
-![Man Typing](https://cdn.hackclub.com/rescue?url=https://cloud-p7ic0tocj-hack-club-bot.vercel.app/8typing.gif)
+![Man Typing](https://cdn.hackclub.com/01a28fe9-7276-73d6-ad38-c91300345ccc/8typing.gif)
 
 Note: All of this must be enclosed by the `<body>` tag. The closing tag, `</body>`, should be after your script tags.
 
@@ -148,7 +148,7 @@ Indent your code!
 `<input/>` is self-enclosed tag for creating an input box. The `/` is how it
 closes itself. We'll be able to type in this box!
 
-![Screenshot](https://cdn.hackclub.com/rescue?url=https://cloud-1nynlle1d-hack-club-bot.vercel.app/0screenshot.png)
+![Screenshot](https://cdn.hackclub.com/01a28fe9-753d-7b31-a505-64837f274dbf/0screenshot.png)
 
 Give this input box an id of "text-input"
 
@@ -205,7 +205,7 @@ To do this, we're also going to give this a `type` attribute.
 
 **Look at that beautiful indenting. Is your code indented?**
 
-![Childish Gambino](https://cdn.hackclub.com/rescue?url=https://cloud-p7ic0tocj-hack-club-bot.vercel.app/0childish.gif)
+![Childish Gambino](https://cdn.hackclub.com/01a28fe9-77a6-7c43-825c-928dde1cb3dc/0childish.gif)
 
 5. Still inside the div, let's create a space for our dawgified content, let's create a `<p>` tag with an
    id of `output`.
@@ -292,7 +292,7 @@ If you've followed along this far, awesome! You're doing great, we're almost don
 
 **We a team and we the best.**
 
-![DJ Khaled](https://cdn.hackclub.com/rescue?url=https://cloud-p7ic0tocj-hack-club-bot.vercel.app/3dj2.gif)
+![DJ Khaled](https://cdn.hackclub.com/01a28fe9-7bed-7bea-b57c-7ea25054461d/3dj2.gif)
 
 Now that we've gotten JavaScript to listen for a click on the button, we need to tell it to do something when it gets a click.
 
@@ -318,7 +318,7 @@ WHOA HOLD UP DID YOU SEE THAT?????
 
 LOOK AGAIN.
 
-![Screenshot](https://cdn.hackclub.com/rescue?url=https://cloud-1nynlle1d-hack-club-bot.vercel.app/1screenshot2.png)
+![Screenshot](https://cdn.hackclub.com/01a28fe9-7e99-7172-a856-37bd96bffd85/1screenshot2.png)
 
 You're probably wondering what the heck that `$` is doing here. Remember the libraries section in the slidedeck?
 
@@ -326,7 +326,7 @@ That is the power of jQuery at work. It took something we would normally use lik
 
 Of course, `document.getElementById('text-input')` would still work if you'd prefer that.
 
-![Michael Scott](https://cdn.hackclub.com/rescue?url=https://cloud-p7ic0tocj-hack-club-bot.vercel.app/4michael.gif)
+![Michael Scott](https://cdn.hackclub.com/01a28fe9-80c8-7a53-b3b9-c66493e60d0d/4michael.gif)
 
 Note: It finds HTML elements exactly like a CSS Selector would:
 
@@ -363,7 +363,7 @@ We're gonna use this string value to dawg it up later on.
 
 So, we've debunked that mystery!
 
-![Scooby Doo](https://cdn.hackclub.com/rescue?url=https://cloud-p7ic0tocj-hack-club-bot.vercel.app/6scooby.gif)
+![Scooby Doo](https://cdn.hackclub.com/01a28fe9-83a7-7d7d-9fa9-193f2a98ad3f/6scooby.gif)
 
 ```js
 document.getElementById('go').onclick = function () {
@@ -389,7 +389,7 @@ Remember: Whatever is on the right side will be assigned to the left side.
 
 Adding the two strings together is called **concatenation**. Ya fancy, huh?
 
-![What](https://cdn.hackclub.com/rescue?url=https://cloud-p7ic0tocj-hack-club-bot.vercel.app/9what.gif)
+![What](https://cdn.hackclub.com/01a28fe9-8702-7cd2-ba13-88e3743407dd/9what.gif)
 
 Alright, now that we're dawging it up, it's time to display our up text on the page — fo'shizzle.
 
@@ -451,7 +451,7 @@ document.getElementById('go').onclick = function () {
 
 Congratulations! You made your own dawging machine!
 
-![Mind Blown](https://cdn.hackclub.com/rescue?url=https://cloud-p7ic0tocj-hack-club-bot.vercel.app/5mind-blown.gif)
+![Mind Blown](https://cdn.hackclub.com/01a28fe9-8bad-7a34-9ef8-08285d0927e9/5mind-blown.gif)
 
 Unless you copy-pasted, then, eh. Maybe only a half-legend.
 
@@ -485,6 +485,6 @@ Like with previous workshops, let's set up a link that you can share with others
 Now is the chance to make this project yours! 
 ## Thanks for completing our workshop ❤
 
-![cipher-squad](https://cdn.hackclub.com/rescue?url=https://cloud-p7ic0tocj-hack-club-bot.vercel.app/1cipher-squad.jpg)
+![cipher-squad](https://cdn.hackclub.com/01a28fe9-8e61-779b-8da9-43ac5ceab987/1cipher-squad.jpg)
 
 Move on to the Cringe 101 Workshop afterwards!

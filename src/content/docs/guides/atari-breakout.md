@@ -10,7 +10,7 @@ topics: [Games, Web]
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-lmpjifksy.vercel.app/0atari_breakout_workshop_cover_image.png"
+thumbnail: "https://cdn.hackclub.com/01a28fe7-e862-72bd-acee-417cb1a40dc4/0atari_breakout_workshop_cover_image.png"
 imported: true
 last_checked: "2026-12-19"
 ---
@@ -23,7 +23,7 @@ In this workshop, we'll be making the classic Atari Breakout game! This workshop
 
 This is what we'll build by the end of the workshop:       
 
-![GIF Demo of Atari Breakout Game](https://cdn.hackclub.com/rescue?url=https://cloud-ac6sditv8.vercel.app/0atari_breakout_workshop_gif.gif)    
+![GIF Demo of Atari Breakout Game](https://cdn.hackclub.com/01a28fe7-e0b4-7e03-9787-cbdd0f9bb3d6/0atari_breakout_workshop_gif.gif)    
 
 Live Demo    
 Full Code 
@@ -180,7 +180,7 @@ function draw() {
 ```
 `background()` can take in many different formats to display color, which can be found in the [documentation](https://p5js.org/reference/#/p5/background). We also added 3 more functions which we'll implement later. If you run the program now, you should see 6 rows and 10 columns of red bricks as seen below:   
 
-![Image of Bricks](https://cdn.hackclub.com/rescue?url=https://cloud-7n2ffoi70.vercel.app/0atari_breakout_workshop_ex_1.png)    
+![Image of Bricks](https://cdn.hackclub.com/01a28fe7-e379-7543-a2b5-a10f0d6e1dad/0atari_breakout_workshop_ex_1.png)    
 
 ## Input Handling   
 p5.js has two functions specifically tailored for handling input: `keyPressed()` and `keyReleased()`. As the name might suggest, `keyPressed()` is automatically run whenever any key is pressed while `keyReleased()` is run whenever any key is released.   
@@ -263,7 +263,7 @@ We adjust the `if` statements to make sure that the paddle is within the canvas 
 
 At this point, your game should look like this:     
 
-![Moving Paddle](https://cdn.hackclub.com/rescue?url=https://cloud-qbd1awcy5.vercel.app/0atari_breakout_workshop_ex_2.gif)    
+![Moving Paddle](https://cdn.hackclub.com/01a28fe7-e5e8-78da-8178-5b2e02ccd8dd/0atari_breakout_workshop_ex_2.gif)    
 
 ## Animating The Ball   
 
@@ -439,7 +439,7 @@ If there aren't any bricks left, we display "You Win!" on the screen using the `
 
 Your final product should look like this:   
 
-![GIF Demo of Atari Breakout Game](https://cdn.hackclub.com/rescue?url=https://cloud-ac6sditv8.vercel.app/0atari_breakout_workshop_gif.gif)      
+![GIF Demo of Atari Breakout Game](https://cdn.hackclub.com/01a28fe7-e0b4-7e03-9787-cbdd0f9bb3d6/0atari_breakout_workshop_gif.gif)      
 
 Congratulations, you just built Atari Breakout in JavaScript!  
 

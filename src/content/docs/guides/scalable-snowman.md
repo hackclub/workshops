@@ -10,7 +10,7 @@ topics: [Terminal]
 languages: ["Python", "Go"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-3nwmqnf9y.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff0-8f2f-7af2-8785-f6aa9d9d64f2/0image.png"
 imported: true
 last_checked: 2026-12-19
 ---
@@ -19,7 +19,7 @@ last_checked: 2026-12-19
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-81lsm6jyf.vercel.app/0screenshot__1406_.png" width="900" alt="Snowman Example">
+<img src="https://cdn.hackclub.com/01a28ff0-836b-7f48-8577-55f3c47341aa/0screenshot__1406_.png" width="900" alt="Snowman Example">
 
 Have you ever had a dream where you used Python's turtle library to draw snowmen to your computer screen that you can control with your keyboard? Probably not (it would be really weird if you did) but who cares because that's what we're going to make today! It's cool I swear. Let's create your own scalable snowmen to move around the screen!
 
@@ -90,7 +90,7 @@ Inside the function, use [`turtle.goto()`](https://docs.python.org/3/library/tur
 
 Okay! Now we're ready to start drawing the parts of the snowman.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-52dbjvw3n.vercel.app/0screenshot__1409_.png" width="380" alt="Snowman Head and Body">
+<img src="https://cdn.hackclub.com/01a28ff0-85a5-735f-9ba5-b4fcb713dc87/0screenshot__1409_.png" width="380" alt="Snowman Head and Body">
 
 ```py
 def Snowman(x, y, radius1, radius2, radius3):
@@ -162,7 +162,7 @@ Finally, surround our drawing statement with `begin_fill()` and `end_fill()` sta
 
 ### Drawing the Eyes
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-br53tx54x.vercel.app/0screenshot__1410_.png" width="380" alt="Snowman Eyes">
+<img src="https://cdn.hackclub.com/01a28ff0-8823-71b6-8a0c-95aaed08ea35/0screenshot__1410_.png" width="380" alt="Snowman Eyes">
 
 Yay! We've completed the head and body pieces! Now, we are going to draw the eyes of the snowman. Remember, Frosty the snowman has two eyes made out of coal.
 
@@ -260,7 +260,7 @@ Surround the drawing statement with the `begin_fill()` and `end_fill()` statemen
 
 ### Drawing the Nose
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-f9je61z3w.vercel.app/0screenshot__1411_.png" width="380" alt="Snowman Nose">
+<img src="https://cdn.hackclub.com/01a28ff0-8a92-7c56-9076-d5ce2efe7308/0screenshot__1411_.png" width="380" alt="Snowman Nose">
 
 We are going to draw the nose! Unfortunately, we can't import a carrot through the computer screen, so an orange triangle will have to do.
 
@@ -313,7 +313,7 @@ Go forward 1/2 of the head's radius and turn left 120 degrees until you create a
 
 ### Drawing the Buttons
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-a2mh1goji.vercel.app/0screenshot__1413_.png" width="380" alt="Snowman Buttons">
+<img src="https://cdn.hackclub.com/01a28ff0-8cd6-7574-a0ad-f6a0487a2f78/0screenshot__1413_.png" width="380" alt="Snowman Buttons">
 
 Let's draw the three buttons of the snowman. It's almost like the snowman is wearing an invisible coat.
 

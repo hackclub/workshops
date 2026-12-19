@@ -9,7 +9,7 @@ topics: [Web]
 languages: ["Javascript", "JavaScript", "HTML"]
 difficulty: intermediate
 time: "1.5-2 hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-mzd35dnd5-hack-club-bot.vercel.app/0lofi.gif"
+thumbnail: "https://cdn.hackclub.com/01a28ff3-0379-752d-b1b5-bfab643b8421/0lofi.gif"
 slides: "https://www.figma.com/proto/ImHTihOiCSxpcpS2AC7zYy/Voxel-Animation---Slides"
 imported: true
 ---

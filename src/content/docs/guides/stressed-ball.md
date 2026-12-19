@@ -10,13 +10,13 @@ topics: [Web]
 languages: ["HTML"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-4h5kwjg61-hack-club-bot.vercel.app/0demo.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff1-e50c-759a-8aa9-59ce0ee2c994/0demo.png"
 imported: true
 ---
 
 Today let’s try to make this stressed out little ball.
 
-![Stressed Ball](https://cdn.hackclub.com/rescue?url=https://cloud-hgjwh224h-hack-club-bot.vercel.app/0gif_1.gif)
+![Stressed Ball](https://cdn.hackclub.com/01a28ff1-d1f8-71c3-94ec-b636f53e18e5/0gif_1.gif)
 
 It's a little colored circle that moves around the screen.
 
@@ -100,7 +100,7 @@ To help get you along I'll give you some targets that break down the project, an
 
 ### Draw a circle
 
-![circle outline](https://cdn.hackclub.com/rescue?url=https://cloud-frxdc2f2o-hack-club-bot.vercel.app/1screen_shot_2021-11-02_at_12.21.50_pm.png)
+![circle outline](https://cdn.hackclub.com/01a28ff1-d442-71f8-a010-8b93e8e94779/1screen_shot_2021-11-02_at_12.21.50_pm.png)
 
 When you get your circle on the screen, try and decipher what the code is doing to make it. In JavaScript function calls look like this `functionName(argument0, argument1)`. There can be any number of arguments. When you draw the circle try to figure out what the different arguments mean.
 
@@ -111,7 +111,7 @@ When you get your circle on the screen, try and decipher what the code is doing 
 
 ### Color your circle
 
-![Colored circle](https://cdn.hackclub.com/rescue?url=https://cloud-frxdc2f2o-hack-club-bot.vercel.app/2screen_shot_2021-11-02_at_12.23.35_pm.png)
+![Colored circle](https://cdn.hackclub.com/01a28ff1-d669-7de9-83e6-dda212d954c3/2screen_shot_2021-11-02_at_12.23.35_pm.png)
 
 There are lots of ways to describe colors in code, like: 
 
@@ -132,7 +132,7 @@ Your color will probably be in a [string](https://developer.mozilla.org/en-US/do
 
 ### Move your circle
 
-![Circle moving](https://cdn.hackclub.com/rescue?url=https://cloud-hgjwh224h-hack-club-bot.vercel.app/1gif_2.gif)
+![Circle moving](https://cdn.hackclub.com/01a28ff1-d8ff-7690-9141-2c111a2b9669/1gif_2.gif)
 
 You'll want to use variables, like this:
 
@@ -148,15 +148,15 @@ You'll want to use variables, like this:
 
 Let's stop the ball from running away off the screen. So how do we get from this
 
-![Circle moving diagonally](https://cdn.hackclub.com/rescue?url=https://cloud-hgjwh224h-hack-club-bot.vercel.app/2gif_3.gif)
+![Circle moving diagonally](https://cdn.hackclub.com/01a28ff1-db87-714a-94bf-fa36aa2b0cd5/2gif_3.gif)
 
 to this
 
-![Circle moving diagonally](https://cdn.hackclub.com/rescue?url=https://cloud-hgjwh224h-hack-club-bot.vercel.app/3gif_4.gif)
+![Circle moving diagonally](https://cdn.hackclub.com/01a28ff1-ddd0-71ba-8191-adba4a1113cd/3gif_4.gif)
 
 or this
 
-![Circle moving diagonally then bouncing](https://cdn.hackclub.com/rescue?url=https://cloud-hgjwh224h-hack-club-bot.vercel.app/4gif_5.gif)
+![Circle moving diagonally then bouncing](https://cdn.hackclub.com/01a28ff1-e017-7375-8ac0-6f1ac6422676/4gif_5.gif)
 
 **Questions**
 
@@ -168,7 +168,7 @@ or this
 
 ### Spruce it up
 
-![Circle moving diagonally while changing it's color](https://cdn.hackclub.com/rescue?url=https://cloud-hgjwh224h-hack-club-bot.vercel.app/5gif_6.gif)
+![Circle moving diagonally while changing it's color](https://cdn.hackclub.com/01a28ff1-e2aa-7701-8c4c-e3fc34d46630/5gif_6.gif)
 
 Add some randomness to x and y
 

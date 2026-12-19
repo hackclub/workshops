@@ -17,7 +17,7 @@ imported: true
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-1gaxog6n9-hack-club-bot.vercel.app/2final.png)
+![](https://cdn.hackclub.com/01a28ff2-156c-7bf2-b61a-422340dd8149/2final.png)
 
 Links to a live demo and the final code below. This workshop should take around 1 hour.
 

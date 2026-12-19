@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-m6pkxlvsy-hack-club-bot.vercel.app/0demo.png"
+thumbnail: "https://cdn.hackclub.com/01a28fe8-cc89-790d-8fdf-46aadd6238c2/0demo.png"
 imported: true
 last_checked: "2026-12-19"
 ---
@@ -21,7 +21,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 | What you'll build       |
 | ----------------------- |
-| ![Smiley face being drawn on 2 screen simultaneously](https://cdn.hackclub.com/rescue?url=https://cloud-m6pkxlvsy-hack-club-bot.vercel.app/1final_demo.gif) |
+| ![Smiley face being drawn on 2 screen simultaneously](https://cdn.hackclub.com/01a28fe8-ca47-7869-81cb-3c6ddfad765a/1final_demo.gif) |
 
 _We recommend going through this workshop in Google Chrome._
 

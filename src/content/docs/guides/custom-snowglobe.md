@@ -9,7 +9,7 @@ topics: [Web]
 languages: ["HTML", "JS", "JavaScript", "CSS"]
 difficulty: intermediate
 time: "60 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-lhlq7iz03-hack-club-bot.vercel.app/0snowglobe.gif"
+thumbnail: "https://cdn.hackclub.com/01a28fe9-61fb-7bb4-b545-a4118981e052/0snowglobe.gif"
 slides: "https://www.figma.com/file/irzmIKLAgp2DC0Op6LL46d/Snowglobe?type=design&mode=design&t=D4GxfdgxV0G6w8MC-1"
 imported: true
 ---
@@ -23,18 +23,18 @@ It was written for Replit (formerly repl.it), which has changed a lot since. The
 # Introduction
 Winter is objectively the best season of the year. Hot cocoa, pine trees, family tradition, sledding, and, most importantly, snow, are all favourites from this cozy season. However, winter doesn't last forever, and snow melts, much to the dismay of every five-year-old with a snowman. But, we humans have made a solution... snowglobes!
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/6snow_doge.png)]
+![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/01a28fe9-4de1-7f2d-b72f-4ea6e4a9bbb0/6snow_doge.png)]
 
 So much snow in a small sphere?!? What much more could a person want?
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/7power_graph.png)
+![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/01a28fe9-50b5-760c-a459-eedad68a3657/7power_graph.png)
 > It's scientifically proven!
 
 So, how would you like to create your own, virtual, shareable snowglobe? (I guess you don't have a choice at this point because, spoiler alert, you are doing that right about now...)
 
 ## What We're Making
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-782rtf1du-hack-club-bot.vercel.app/0ezgif.com-resize.gif](https://cdn.hackclub.com/rescue?url=https://cloud-782rtf1du-hack-club-bot.vercel.app/0ezgif.com-resize.gif)
+![https://cdn.hackclub.com/01a28fe9-534a-7050-977f-7ea4283b465d/0ezgif.com-resize.gif](https://cdn.hackclub.com/rescue?url=https://cloud-782rtf1du-hack-club-bot.vercel.app/0ezgif.com-resize.gif)
 
 In this jam, we'll be making a custom, digital snowglobe (as implied by the title!) You'll be able to choose the background, particles, or even the music. [Here's a live demo of what we're building.](https://snowglobe.judahbrown.dev/)
 
@@ -272,7 +272,7 @@ And, that's all!
 At this point, you have a nice, amazing snowglobe. Congratulations 🎉
 However, it's looking like all of these snowglobes are the same...
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/8identical_snowglobes.png)
+![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/01a28fe9-561f-7c30-9c48-70b3235069be/8identical_snowglobes.png)
 
 Let's fix that by spicing them up a bit!
 
@@ -281,7 +281,7 @@ Let's fix that by spicing them up a bit!
 ### Adding an Image
 Adding an image is super simple! If you don't have an image you'd like to use already, you can find one on a free service like [Unsplash!](https://unsplash.com/) 
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/3mountains.png)
+![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/01a28fe9-588c-707b-b4a6-87b78eb67472/3mountains.png)
 > For example, this one.
 
 Download the image and add it to the website folder (Err- upload it to your repl!) For simplicity, let's rename the file to `background.jpg` (or `.png`, etc.) Now, go into the CSS for the `#snowglobe` element. Let's change up that background...
@@ -294,13 +294,13 @@ Download the image and add it to the website folder (Err- upload it to your repl
 
 Now, if you want to change up the position of the image within the globe, just change `center` in `center/cover`  to another location such as `right`, `top`, or `bottom`.
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/4picture_globe.png)
+![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/01a28fe9-5aed-7edc-ba1d-22e0cd6de44b/4picture_globe.png)
 > Hurrah, cool mountains!
 
 ### Adding a Gradient
 To keep it simple, you can use a tool like [cssgradient.io](https://cssgradient.io/) to generate a cool gradient background. Once you're done, all you need to do is copy the part that starts with `linear-gradient`.
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/2gradient_highlighted.png)
+![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/01a28fe9-5d42-7a35-aa91-067491b425a0/2gradient_highlighted.png)
 > Just the highlighted part!
 
 Next, go into the CSS for the `#snowglobe` element. Let's change up that background...
@@ -312,7 +312,7 @@ Next, go into the CSS for the `#snowglobe` element. Let's change up that backgro
 }
 ```
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/5gradient_globe.png)
+![https://cdn.hackclub.com/rescue?url=https://cloud-fcssxnb6l-hack-club-bot.vercel.app/](https://cdn.hackclub.com/01a28fe9-5f9f-7d36-b34a-c1969088467e/5gradient_globe.png)
 > A cool sunset made with the gradient `linear-gradient(4deg, rgba(134, 100, 0, 1) 0%, rgba(121, 9, 9, 1) 32%, rgba(4, 0, 70, 1) 100%)`
 
 If you want an extra cool challenge, try animating it! See [the section on animation above](#### Bonus: A shake animation!) and try to figure it out for yourself!

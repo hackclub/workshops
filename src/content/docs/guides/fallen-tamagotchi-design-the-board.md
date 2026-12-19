@@ -20,17 +20,17 @@ A **PCB** (printed circuit board) is the physical version of your schematic. Cop
 
 In the schematic editor, click **Tools → Switch to PCB Editor**. A new window opens. It should look like this:
 
-![The empty PCB Editor.](/guides/tamagotchi/pcb-editor-empty.png)
+![The empty PCB Editor.](https://cdn.hackclub.com/01a28fe5-4924-76c5-ac36-96c3b0ab125c/pcb-editor-empty.png)
 
 It's empty for now, since we haven't brought any parts over yet. The rectangle with the title block is just the page border, not your board.
 
 ## Import your footprints
 
-Click the **Update PCB from Schematic** button ![The Update PCB from Schematic button.](/guides/tamagotchi/update-pcb-icon.png) on the top bar (or press **F8**). A window opens. Click **Update PCB**, then close it.
+Click the **Update PCB from Schematic** button ![The Update PCB from Schematic button.](https://cdn.hackclub.com/01a28fe5-4a52-7325-87fa-a8a2fe653f2a/update-pcb-icon.png) on the top bar (or press **F8**). A window opens. Click **Update PCB**, then close it.
 
 This sends every footprint we assigned in the schematic over to the PCB. Click anywhere on the board to drop them down. Your footprints show up tangled in thin blue lines!
 
-![The PCB Editor with every footprint imported in a pile, joined by thin blue lines.](/guides/tamagotchi/pcb-editor-imported.png)
+![The PCB Editor with every footprint imported in a pile, joined by thin blue lines.](https://cdn.hackclub.com/01a28fe5-4aee-798e-a0c1-57f5f3d451a4/pcb-editor-imported.png)
 
 They all land in a pile for now. We'll spread them out in a bit!
 
@@ -75,13 +75,13 @@ Click the **Add a filled zone** tool on the right toolbar (or press **Ctrl+Shift
 - **Layers:** check the ones you want the pour on! I'll be using **F.Cu** and **B.Cu**, both the front and back layers.
 - **Net name:** **GND**
 
-![The Copper Zone Properties window.](/guides/tamagotchi/zone-properties.png)
+![The Copper Zone Properties window.](https://cdn.hackclub.com/01a28fe5-4c0e-7989-b71c-428413b49361/zone-properties.png)
 
 Press **OK**, then click around your board to draw a shape that covers the whole outline. It's fine if it goes outside the edge, since the copper gets cut off at the board outline. Double-click to finish the shape.
 
 Now press **B** to fill the zone. KiCad builds the copper for you!
 
-![The board covered by the filled GND zone.](/guides/tamagotchi/zone-filled.png)
+![The board covered by the filled GND zone.](https://cdn.hackclub.com/01a28fe5-4c9a-78b6-9821-b1ba6c2de72e/zone-filled.png)
 
 Look at the **Unrouted** number at the bottom left. It dropped from 19 to 10, because every GND pad is now connected through the zone. We only have the other wires left to route!
 

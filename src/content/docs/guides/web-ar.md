@@ -9,12 +9,12 @@ topics: [Web]
 languages: ["AR.js", "HTML"]
 difficulty: beginner
 time: "60 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-otgp3nnas-hack-club-bot.vercel.app/0000thumbnail-jam__1__50.webp"
+thumbnail: "https://cdn.hackclub.com/01a28ff3-487d-74f6-aed0-6e3426c15852/0000thumbnail-jam__1__50.webp"
 imported: true
 last_checked: 2026-12-18
 ---
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/7image.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/7image.gif)
+![https://cdn.hackclub.com/01a28ff3-3333-7ee0-bb2c-c4cdcf90718d/7image.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/7image.gif)
 
 Imagine a universe where you hold the magic to create your own dimensions and craft the castles of your dreams. **Today, we'll embark on a journey into AR development by placing 3D models onto the real world, one marker at a time, until a whole scene comes alive on your screen.**
 
@@ -26,7 +26,7 @@ In this workshop, we'll not only dive into the futuristic world of Augmented Rea
 
 You should have a basic understanding of HTML, CSS, and JavaScript. If you can say "Hello, World!" in these languages, you're ready to conquer the AR world.
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/6image__1_.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/6image__1_.gif)
+![https://cdn.hackclub.com/01a28ff3-369e-7642-9cb3-211e51e3baf7/6image__1_.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/6image__1_.gif)
 
 ## Tools
 
@@ -39,12 +39,12 @@ You should have a basic understanding of HTML, CSS, and JavaScript. If you can s
 
 1. Head over to Argument Reality Template and click "fork". Then, sign up or sign in, which will load the new dashboard where you can do everything.
 
-![Gif of how to fork the project](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/5ar__1_.gif)
+![Gif of how to fork the project](https://cdn.hackclub.com/01a28ff3-3967-7007-8c88-b7d19dddeae3/5ar__1_.gif)
 
 
 1. Take a moment to look around and familiarize yourself with this lovely dashboard.
 
-![image (19).png](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/4image__19___1_.png)
+![image (19).png](https://cdn.hackclub.com/01a28ff3-3c00-7d4a-a8db-9fbd9628eed7/4image__19___1_.png)
 
 **Source Code:** The canvas where all your creativity takes the form of code.
 
@@ -79,7 +79,7 @@ You should have a basic understanding of HTML, CSS, and JavaScript. If you can s
 - **Go to line:** **`Ctrl`** + **`G`**
 - **Autocomplete:** **`Ctrl`** + **`Space`**
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/3image__2_.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/3image__2_.gif)
+![https://cdn.hackclub.com/01a28ff3-3e53-7f95-998c-a74b0d13aef0/3image__2_.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/3image__2_.gif)
 
 Steps
 
@@ -107,7 +107,7 @@ Picture this - you're a wizard, and you're about to cast your first spell. You r
 
 ```
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/2image__3_.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/2image__3_.gif)
+![https://cdn.hackclub.com/01a28ff3-406b-7b96-8c01-eca9515afbf2/2image__3_.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/2image__3_.gif)
 
 We're essentially incorporating these 'spells' into our web page to breathe interactivity into it. Without them, our web page would be a static set. But with JS (our magic ink), we make the elements come alive, move, disappear, change colors, and much more!
 
@@ -160,7 +160,7 @@ Lastly, the magician leaves a message, guiding the audience on how to partake in
       color="red" visible="true"></a-text>
 ```
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/1image__4_.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/1image__4_.gif)
+![https://cdn.hackclub.com/01a28ff3-42fd-7da9-99a3-608c6a656c58/1image__4_.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/1image__4_.gif)
 
 When these ingredients come together in our digital cauldron, a delightful AR experience is brewed! The 3D duck majestically appears, twirling and spinning in all its glory. Every magician has more than one trick up their sleeve, and so will we! Stay tuned!🎩🔮
 
@@ -217,4 +217,4 @@ Alright, conjuring one 3D duck is cool, but you know what's cooler? Conjuring mu
 
 We've now built a basic AR application with multiple 3D models, and we didn't even need goofy glasses! Not only do we know how to set up an AR scene, but we can also add multiple 3D models to the scene and make them come alive. We've mastered the basics and we're ready to create our own digital universe. Remember, in the world of AR, the only limit is your imagination. Keep coding and keep exploring!
 
-![https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/0image__5_.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/0image__5_.gif)
+![https://cdn.hackclub.com/01a28ff3-45f6-7034-bc5c-95610427a11b/0image__5_.gif](https://cdn.hackclub.com/rescue?url=https://cloud-4vl3zrzew-hack-club-bot.vercel.app/0image__5_.gif)

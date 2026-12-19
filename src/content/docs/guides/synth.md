@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-eauokmvh8-hack-club-bot.vercel.app/0demo-6.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff1-f3ab-7ce7-a366-51de53aada8c/0demo-6.png"
 imported: true
 last_checked: 2026-12-19
 ---
@@ -27,7 +27,7 @@ Note to club leaders: This workshop is noisy, so **remind people to bring headph
 
 Live Version | Source Code
 
-![Dragging across the Synth](https://cdn.hackclub.com/rescue?url=https://cloud-msd3socsg-hack-club-bot.vercel.app/0color_synth.gif)
+![Dragging across the Synth](https://cdn.hackclub.com/01a28ff1-e7c8-7422-b5db-77c9a150a2f7/0color_synth.gif)
 
 ## Getting Started
 
@@ -35,7 +35,7 @@ Open up a new HTML project in an online code editor, such as [vscode.dev](https:
 
 Delete _everything_. You should be left with a blank `index.html` file and that's it:
 
-![Our starter project](https://cdn.hackclub.com/rescue?url=https://cloud-msd3socsg-hack-club-bot.vercel.app/3new_project.png)
+![Our starter project](https://cdn.hackclub.com/01a28ff1-ea7c-7d4b-83ae-fbb7ff5debe9/3new_project.png)
 
 We're going to do everything in one file, for the sake of simplicity.
 
@@ -106,7 +106,7 @@ Now if you run the page, you should get a big black rectangle. Which is pretty e
 
 Let's make some noise using Tone.js. Search for "Tone" in the Packages tab and click the Plus icon. Repl.it will insert a snippet of code into your file that tells a browser to load Tone.js with this page.
 
-![Click packages and install tone in Replit](https://cdn.hackclub.com/rescue?url=https://cloud-msd3socsg-hack-club-bot.vercel.app/2import_tone.gif)
+![Click packages and install tone in Replit](https://cdn.hackclub.com/01a28ff1-ed22-7709-88b4-daacdf55dd8e/2import_tone.gif)
 
 Let's add some code to make Tone do something simple. Try putting this into your `script` section:
 
@@ -353,7 +353,7 @@ pad.addEventListener('pointermove', move);
 
 Now when you run your page, you should be able to click and drag to change pitch!
 
-![Dragging across our final synth](https://cdn.hackclub.com/rescue?url=https://cloud-msd3socsg-hack-club-bot.vercel.app/1drag_pitch.gif)
+![Dragging across our final synth](https://cdn.hackclub.com/01a28ff1-f13f-7474-8b69-80667044dd3d/1drag_pitch.gif)
 
 Ok, one last detail: When you mouse over your page it will trigger `move` and show a frequency, even if you haven't clicked yet. So we just need one more variable to know whether we are dragging. So add a variable for that at the top of your `script` section:
 

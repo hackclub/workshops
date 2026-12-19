@@ -18,7 +18,7 @@ Welcome to the workshop. This is part 1 of the functional programming with js se
 
 This workshop will serve as an introduction to the upcoming parts of this series.
 
-<img alt="Functional Programming Intro" src="https://cdn.hackclub.com/rescue?url=https://cloud-id64d2gzs.vercel.app/0image.png" width="400px" />
+<img alt="Functional Programming Intro" src="https://cdn.hackclub.com/01a28feb-0032-73c5-9529-981b685bb694/0image.png" width="400px" />
 
 This workshop should take around **_20 minutes_** to complete.
 
@@ -29,7 +29,7 @@ The workshop is for anyone familiar with:
 - Javascript
 - General programming concecpts
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-83pmg6qma.vercel.app/0image.png" alt="jsimage" />
+<img src="https://cdn.hackclub.com/01a28feb-027f-734c-9dce-1d9e555e42c0/0image.png" alt="jsimage" />
 
 You don't need to be a Guru in these topics, a basic understanding of them is more than enough!
 
@@ -62,7 +62,7 @@ The reason why these things happen is that we lack a paradigm for our programmin
 
 There are many programming paradigms like Imperative programming, Object-Oriented Programming, Functional Programming, etc.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-h4li5m1hj.vercel.app/0image.png" alt="different types of programming languages image" width="400px" />
+<img src="https://cdn.hackclub.com/01a28feb-04e7-75ab-839f-2cc5c3f8e003/0image.png" alt="different types of programming languages image" width="400px" />
 
 People advocate their love for different programming paradigm and so do I. Functional Programming is my favorite as it offers a cleaner and a smaller codebase and offers great predictability of code!
 
@@ -77,7 +77,7 @@ Now, you finally know why you need to learn this programming paradigm so let’s
 
 [Lambda calculus](https://en.wikipedia.org/wiki/Lambda_calculus) is the mathematical foundation on which the functional programming paradigm is built. We don’t need to understand its mathematical implication although.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-qlxm58ybs.vercel.app/0image.png" alt="Lambda Symbol Image" width="400" />
+<img src="https://cdn.hackclub.com/01a28feb-07bc-7d3f-aa13-7b5d48979375/0image.png" alt="Lambda Symbol Image" width="400" />
 
 The reason I am telling you about it is a lot of time functional programming is accompanied by the Lambda Symbol (λ) and this Lamda basically represents the fact that it is based on lambda calculus (see, now you know it!).
 
@@ -89,7 +89,7 @@ There is no single feature that makes a language functional. Many languages, inc
 
 Higher-order functions are functions that can either or both take a _function as a parameter ( i.e argument ) or can return a function._
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-3cfa7ltpu.vercel.app/0image.png" alt="Higher order function Image" width="450px" />
+<img src="https://cdn.hackclub.com/01a28feb-0a48-7d28-898c-29af78f6a110/0image.png" alt="Higher order function Image" width="450px" />
 
 JavaScript supports higher-order functions, so you can use functional programming techniques in it.
 
@@ -104,7 +104,7 @@ Functional programming does not prohibit loops. A functional style often favors 
 
  Higher-order functions and recursion are common alternatives to explicit loops. They are useful when they make a transformation clearer; a loop can still be appropriate when it is easier to understand.
 
- <img src="https://cdn.hackclub.com/rescue?url=https://cloud-2tzqnkbqc.vercel.app/0image.png" alt="programming without loops image" width="400px" />
+ <img src="https://cdn.hackclub.com/01a28feb-0cc3-7af4-a93f-97104a188be4/0image.png" alt="programming without loops image" width="400px" />
 
  JavaScript's array methods let us write this style without an extra library. The next part of this workshop introduces Ramda as an additional set of functional helpers.
 
@@ -149,7 +149,7 @@ squares.forEach((square, i) =>
 
 In simple terms, a pure function returns the same result for the same inputs and has no observable side effects. It does not read or change mutable state outside its inputs.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-3rfz3uikb.vercel.app/0image.png" alt="Pure functions image" width="500px" />
+<img src="https://cdn.hackclub.com/01a28feb-0f3d-70d2-8dbb-5df0a958bb22/0image.png" alt="Pure functions image" width="500px" />
 
 Functional programming often favors pure functions because they are easier to reason about and test. Programs can still use state and side effects, usually at clearly defined boundaries such as user input, network requests, and output.
 
@@ -157,7 +157,7 @@ Functional programming often favors pure functions because they are easier to re
 
 Functional programming often favors immutable data: rather than changing an existing value, a transformation returns a new value.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-gjx9bz2g3.vercel.app/0image.png" alt="Immutablity Image" width="450px" />
+<img src="https://cdn.hackclub.com/01a28feb-11f4-7ae0-ab23-3f01604bc6af/0image.png" alt="Immutablity Image" width="450px" />
 
 This leaves the original input unchanged. The next parts of this series show examples of this pattern.
 
@@ -165,7 +165,7 @@ This leaves the original input unchanged. The next parts of this series show exa
 
 Changing state outside of a function is referred to as a side effect.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-eklk947ki.vercel.app/0group_5.png" alt="no side-effects image" width="500px" />
+<img src="https://cdn.hackclub.com/01a28feb-1466-723e-ad1f-df8c7f6a72b5/0group_5.png" alt="no side-effects image" width="500px" />
 
 
 Functional style tries to keep side effects explicit and limited, rather than claiming that a whole program can never have them. Programs still need effects such as reading input, writing output, and making network requests.
@@ -175,7 +175,7 @@ Functional style tries to keep side effects explicit and limited, rather than cl
 
 [Ramda](https://ramdajs.com/) is a functional programming library for Javascript that we will use throughout this series to implement functional programming in Javascript.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-847umy3yj.vercel.app/0image.png" alt="Ramda replacement" width="500px" />
+<img src="https://cdn.hackclub.com/01a28feb-16e8-782b-9a5b-dda2b05da052/0image.png" alt="Ramda replacement" width="500px" />
 
 ## Introduction ends here!
 

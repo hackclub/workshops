@@ -10,7 +10,7 @@ topics: [Games, Web]
 languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "2 hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-jnwpv6vih.vercel.app/0javascript_snake_cover.png"
+thumbnail: "https://cdn.hackclub.com/01a28fec-4841-72c5-83f1-9bb71dcbc668/0javascript_snake_cover.png"
 imported: true
 ---
 
@@ -23,7 +23,7 @@ Snake is addicting. We've all played the game on those tiny flip phones and as p
 ### What you'll build
 Here's a demo on what you'll be building. Also, the final code and the final demo:
 
-![Final game screenshot](https://cdn.hackclub.com/rescue?url=https://cloud-jnwpv6vih.vercel.app/0javascript_snake_cover.png)
+![Final game screenshot](https://cdn.hackclub.com/01a28fec-4841-72c5-83f1-9bb71dcbc668/0javascript_snake_cover.png)
 
 ### Know this beforehand
 Although *technically*, there aren't any prerequisites, this workshop will be a whole lot more fun if you have a basic understanding of HTML, CSS, and JavaScript. But don't worry if you don't, because we all learn by doing! We'll also be using Bootstrap which as a CSS styling framework.
@@ -86,7 +86,7 @@ To contain the score and length we use another ```<div>``` element. Since this `
 
 Finally, we add an HTML ```<canvas>``` element. I want to give special attention to this because it'll be important to the understanding of our snake game. [Html canvas](https://www.w3schools.com/html/html5_canvas.asp) is a type of [bitmap](https://www.figma.com/dictionary/#bitmap) graphics implementation in which shapes and lines can be drawn easily with JavaScript. It has a coordinate system that corrolates with each pixel making it easy to place graphics accurately. It also had ```width``` and ```height``` attributes that define the maximum coordinates of the x and y axis. These attributes automatically influence the height and width of the element on the page. You can see an example here:
 
-![Image of HTML Canvas coordinate system](https://cdn.hackclub.com/rescue?url=https://cloud-eb3rdoa3y.vercel.app/0canvas_example.png)
+![Image of HTML Canvas coordinate system](https://cdn.hackclub.com/01a28fec-4ad4-7750-a8e4-e6754f93d4c7/0canvas_example.png)
 
 The last elements are the ```<script>``` tags with a ```src``` attribute defining the url. The first three are Bootstrap's required scripts and the last one refers to ours.
 
@@ -120,7 +120,7 @@ We use dot notation to change the HTML attributes, width and height. We set the 
 
 Now lets start making the functionality of our snake game! Refer to the flowchart: 
 
-![Flowchart depicting the game loop's logic](https://cdn.hackclub.com/rescue?url=https://cloud-1p4py9nup.vercel.app/0flowchart.png) 
+![Flowchart depicting the game loop's logic](https://cdn.hackclub.com/01a28fec-4ddb-70dc-a5eb-cc74b937afeb/0flowchart.png) 
 
 Let me explain the processes more thoroughly:
 - First we make the game variables. These can include a snake object, a gameOver variable, etc.

@@ -196,7 +196,7 @@ Hi :3 I'm Orpheus, and this is my website. I'm a dinosaur! Lorem ipsum dolor sit
 
 Here's a small demo!
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-d8b6vbwjs-hack-club-bot.vercel.app/1dinosaur_holding_rubber_duck.png)
+![](https://cdn.hackclub.com/01a28ff2-35f1-7a2b-9747-399bf00fcd36/1dinosaur_holding_rubber_duck.png)
 
 The issue is sometimes, your inline CSS styles get a bit complicated when you're making your website. That's why you can put your CSS styles in a different file. Name it something useful - like `styles.css`. 
 

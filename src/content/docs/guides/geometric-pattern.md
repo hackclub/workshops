@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "HTML", "Go"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-q9b58bgf7-hack-club-bot.vercel.app/1sample1.png"
+thumbnail: "https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sample1.png"
 imported: true
 ---
 
@@ -19,7 +19,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 :::
 
 What you'll build
-![](https://cdn.hackclub.com/rescue?url=https://cloud-q9b58bgf7-hack-club-bot.vercel.app/1sample1.png)
+![](https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sample1.png)
 
 Links to a live demo and the final code below. This workshop should take around 1 hour.
 
@@ -39,7 +39,7 @@ We'll be creating a cool graphic like the one above, using JavaScript and p5.js.
 
 First, go to [Repl.it](https://repl.it) and spin up a new [HTML repl](https://repl.it/languages/html)
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-gs02m02vf-hack-club-bot.vercel.app/5html_repl.png)
+![](https://cdn.hackclub.com/01a28feb-2aa5-7811-b7be-dc7115175be9/5html_repl.png)
 
 From here, clear the contents of `index.html` and put the following in its place
 
@@ -142,7 +142,7 @@ function draw() {
 
 **Run** to see the updated website. It might also be helpful to open up the external preview:
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-q9b58bgf7-hack-club-bot.vercel.app/0preview.gif)
+![](https://cdn.hackclub.com/01a28feb-2cfa-76e1-82d9-930ea20dd761/0preview.gif)
 
 In this example, the first two arguments we pass to the circle function are the x and y coordinates of the center of the circle. We've passed in `width/2` and `height/2`, respectively, which means the center of the circle will also be the center of the canvas. The last argument is the diameter of the circle. Since we want to draw a circle, we're passing the same value for both.
 
@@ -162,13 +162,13 @@ function draw() {
 }
 ```
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-gs02m02vf-hack-club-bot.vercel.app/04_half_circles.png)
+![](https://cdn.hackclub.com/01a28feb-2f15-785f-bfd0-744eef5da935/04_half_circles.png)
 
 So here we've drawn 4.5 circles. Why is there a half-circle? Check out the documentation for [`circle()`](https://p5js.org/reference/#/p5/circle) and see if you can figure it out.
 
 Anyway, we can draw 7.5 more, since we've made room for 12 (when we set `NUM_CIRCLES`). Keep going until it looks like this:
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-gs02m02vf-hack-club-bot.vercel.app/112_circles.png)
+![](https://cdn.hackclub.com/01a28feb-3179-7cf0-94d5-f66021076d72/112_circles.png)
 
 Great, now that we've drawn one row of circles in the middle, we have to draw the other rows. Guess we'll be writing a lot of `circle()` statements.
 
@@ -245,7 +245,7 @@ Using this incrementing `y` variable as our y-coordinate is how we're able to dr
 
 Go ahead and **Run** your repl to see your updated website!
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-gs02m02vf-hack-club-bot.vercel.app/2circle_array.png)
+![](https://cdn.hackclub.com/01a28feb-33a8-79b0-805b-592c1c189f78/2circle_array.png)
 
 ### Offsetting the Circles in the Y-Direction
 
@@ -688,7 +688,7 @@ function draw() {
 }
 ```
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-q9b58bgf7-hack-club-bot.vercel.app/2sample2.gif)
+![](https://cdn.hackclub.com/01a28feb-35f5-7f93-ac54-0f06701a47f9/2sample2.gif)
 
 ## Part VI: Hacking
 
@@ -696,16 +696,16 @@ Ideas:
 
 - try different colors until you find a combination you like (you can do this by changing the start values of `rVal`, `gVal`, and `bVal`. You can also change the incrementing value)
 - try no fill to make cool line art with overlapping circles
-  > ![](https://cdn.hackclub.com/rescue?url=https://cloud-gs02m02vf-hack-club-bot.vercel.app/6overlapping_circle_pattern.png)
+  > ![](https://cdn.hackclub.com/01a28feb-3899-76c7-96e7-b9d4ca2f76eb/6overlapping_circle_pattern.png)
 - change number of circles per line
 - change number of lines / spacing of lines
 - change shape of circles (what about horizontally fat ovals? vertically tall ovals?)
 - change placement or spacing of circles
-  > ![](https://cdn.hackclub.com/rescue?url=https://cloud-gs02m02vf-hack-club-bot.vercel.app/3circle_columns.png)
+  > ![](https://cdn.hackclub.com/01a28feb-3abd-7510-93cf-66dff7ee373b/3circle_columns.png)
 - change shapes (p5.js offers easy functions to make triangles, rectangles, and more)
 - p5.js knows where your mouse [x](https://p5js.org/reference/#/p5/mouseX) and [y](https://p5js.org/reference/#/p5/mouseY) coordinates are. You could have the seizure-inducing colors only on mouse over.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-q9b58bgf7-hack-club-bot.vercel.app/4sample4.png)
+![](https://cdn.hackclub.com/01a28feb-3ce9-7f6c-8f8e-d68c2adf7812/4sample4.png)
 
 **Examples:**
 

@@ -54,7 +54,7 @@ Now we can turn characters into numbers, add them together, and turn the result 
 
 So if I rotate `s` by `k`, I get `c`:
 
-![Rotating s by k to get c](https://cdn.hackclub.com/rescue?url=https://cloud-5ykpylz4d-hack-club-bot.vercel.app/9rotate_character.gif)
+![Rotating s by k to get c](https://cdn.hackclub.com/01a28ff2-e5d6-7fee-af17-f33a0bdc1a0e/9rotate_character.gif)
 
 Let’s break down that process:
 
@@ -200,7 +200,7 @@ print("Output: " + ciphertext)
 
 Now let's rotate a whole `string` of characters by a single character:
 
-![Rotating secretmessage by k to get combodwocckqo](https://cdn.hackclub.com/rescue?url=https://cloud-f7e7al8ty-hack-club-bot.vercel.app/0rotate_string.gif)
+![Rotating secretmessage by k to get combodwocckqo](https://cdn.hackclub.com/01a28ff2-e8aa-7a4f-9bc6-f8948826b927/0rotate_string.gif)
 
 We’re going to add a new function called `encrypt`, right after `encrypt_character`. This function goes over every character in your message, and puts it through `encrypt_character`:
 
@@ -315,7 +315,7 @@ print("Output: " + ciphertext)
 
 Now let's rotate a `string` by another `string`:
 
-![Rotating “secretmessage” by “key” to get “ciabirwiqceeo”](https://cdn.hackclub.com/rescue?url=https://cloud-5ykpylz4d-hack-club-bot.vercel.app/4encrypt_string.gif)
+![Rotating “secretmessage” by “key” to get “ciabirwiqceeo”](https://cdn.hackclub.com/01a28ff2-eae1-788b-8273-0cb14a0f64b0/4encrypt_string.gif)
 
 _This_ is the full **Vigenere Cipher**!
 
@@ -463,11 +463,11 @@ For each character, there is some other character where if you add them together
 
 So if b=1 in our alphabet, then its inverse is z=25 (because 1+25=0 on our wheel). By the same logic, if k=10 then its inverse is q=16:
 
-![Inverting “k” to get “q”](https://cdn.hackclub.com/rescue?url=https://cloud-5ykpylz4d-hack-club-bot.vercel.app/6invert_character.gif)
+![Inverting “k” to get “q”](https://cdn.hackclub.com/01a28ff2-ed4e-7984-8bc7-21a86fc9df6a/6invert_character.gif)
 
 To get the inverse of “key”, we just apply the same process to every character in our key:
 
-![Inverting “key” to get “qwc”](https://cdn.hackclub.com/rescue?url=https://cloud-5ykpylz4d-hack-club-bot.vercel.app/7invert_string.gif)
+![Inverting “key” to get “qwc”](https://cdn.hackclub.com/01a28ff2-ef78-7ddb-84d8-a6e62af332fb/7invert_string.gif)
 
 So the inverse of “key” is “qwc”. If we use this key on “ciabirwiqceeo”, it turns back into “secretmessage”:
 

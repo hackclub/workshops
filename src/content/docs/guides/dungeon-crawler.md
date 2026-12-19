@@ -10,7 +10,7 @@ topics: [Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-3oy6wuv14.vercel.app/0screenshot__1430_.png"
+thumbnail: "https://cdn.hackclub.com/01a28fea-5e31-7169-8a5f-412b4e0bb5a0/0screenshot__1430_.png"
 imported: true
 ---
 
@@ -20,7 +20,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Dungeon crawlers are cool, so let's make our own. You can even make your own custom map! In this workshop, we will be creating a dungeon crawler overworld with Python and the turtle library.
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-3oy6wuv14.vercel.app/0screenshot__1430_.png" width="900" alt="Dungeon Crawler Example">
+<img src="https://cdn.hackclub.com/01a28fea-5e31-7169-8a5f-412b4e0bb5a0/0screenshot__1430_.png" width="900" alt="Dungeon Crawler Example">
 
 <img src="https://media2.giphy.com/media/QYECbEHYafe9O/200.gif" width="380" alt="Knight Dancing Gif">
 
@@ -34,7 +34,7 @@ Let's begin!
 
 We're going to use [Repl.it](https://repl.it/~), a free, online code editor, to create the project. Get started by going to [repl.it/languages/python3](https://repl.it/languages/python3).
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-eyujimcxl.vercel.app/0screenshot__1431_.png" width="600" alt="Python Repl">
+<img src="https://cdn.hackclub.com/01a28fea-61de-7906-89a2-0f7e56bb3597/0screenshot__1431_.png" width="600" alt="Python Repl">
 
 Once your repl spins up, start by importing the [turtle](https://docs.python.org/3/library/turtle.html) library at the top of the `main.py` file. If you haven't used it before, Turtle allows us to easily add graphics in Python.
 
@@ -377,7 +377,7 @@ turtle.mainloop()
 - `turtle.mainloop()` tells the window to wait for the user to do something
 
 ## The Text File
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-4dguhfgxx.vercel.app/0screenshot__1432_.png" width="380" alt="Map Text File">
+<img src="https://cdn.hackclub.com/01a28fea-64f8-7b99-ad79-a8f97fa51f14/0screenshot__1432_.png" width="380" alt="Map Text File">
 
 Alright, we're almost there! Finally, let's add the text file that we've been writing code for throughout this workshop.
 

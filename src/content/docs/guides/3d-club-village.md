@@ -9,7 +9,7 @@ topics: [Tools]
 languages: ["Spline"]
 difficulty: beginner
 time: "60 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-c73eqxeoz-hack-club-bot.vercel.app/00village_thumbnail_50.webp"
+thumbnail: "https://cdn.hackclub.com/01a28fe6-e2b3-77c5-aa93-8c47584324b3/00village_thumbnail_50.webp"
 slides: "https://www.figma.com/proto/DYnMTevG5DWxHDcVstUzIE/Jam-Presentation---3D-Club-Village?type=design&node-id=1-2&t=F8dabi5Vvsa5m6pz-0&scaling=contain&page-id=0%3A1"
 imported: true
 ---
@@ -17,11 +17,11 @@ imported: true
 Imagine a world where you have the power to shape the landscape and design your dream buildings. **Today, we'll dive into the fundamentals of 3D modeling by building our own sky islands and collaborate by merging them into a community sky village.**
 
 Here's an example of what you'll be able to make:
-![Individual demo](https://cdn.hackclub.com/rescue?url=https://cloud-b1g9hwiu1-hack-club-bot.vercel.app/0image.png)
+![Individual demo](https://cdn.hackclub.com/01a28fe6-9847-7df5-8be9-b2d991821649/0image.png)
 [Demo](https://app.spline.design/file/dd7decef-bf50-4ca5-bff5-d76ba64513c4)
 
 And... here's an example of a sky village if you put multiple islands together!
-![Group collab demo](https://cdn.hackclub.com/rescue?url=https://cloud-8oi5u7dkg-hack-club-bot.vercel.app/0image.png)
+![Group collab demo](https://cdn.hackclub.com/01a28fe6-9bae-78ac-969e-4f286727343a/0image.png)
 [Demo](https://app.spline.design/file/652cf287-958a-4b01-a818-b6a09868f645)
 
 So without further ado, let's get started!
@@ -71,7 +71,7 @@ Start thinking about what you want on your own island: your dream mansion on a m
 
 <div>
 
-![Creating your island - Step 1A](https://cdn.hackclub.com/rescue?url=https://cloud-3klicbvir-hack-club-bot.vercel.app/9creatingisland-1a.gif)
+![Creating your island - Step 1A](https://cdn.hackclub.com/01a28fe6-a185-7f0e-ad7d-d79a88288684/9creatingisland-1a.gif)
 
 </div>
 <div>
@@ -85,7 +85,7 @@ Rotate the square flat and change the size to 500x500.
 
 <div>
 
-![Creating your island - Step 1B](https://cdn.hackclub.com/rescue?url=https://cloud-3klicbvir-hack-club-bot.vercel.app/8creatingisland-1b.gif)
+![Creating your island - Step 1B](https://cdn.hackclub.com/01a28fe6-a657-7838-8ccd-ebee3d67181c/8creatingisland-1b.gif)
 
 </div>
 <div>
@@ -117,7 +117,7 @@ Keep in mind that you can always change these settings anytime as you add more s
 
 <div>
 
-![Creating your island - Step 2A](https://cdn.hackclub.com/rescue?url=https://cloud-3klicbvir-hack-club-bot.vercel.app/7creatingisland-2a.gif)
+![Creating your island - Step 2A](https://cdn.hackclub.com/01a28fe6-aa05-73f1-9ccd-a225272d2835/7creatingisland-2a.gif)
 
 </div>
 <div>
@@ -134,7 +134,7 @@ Adjust settings:
 
 <div>
 
-![Creating your island - Step 2B](https://cdn.hackclub.com/rescue?url=https://cloud-3klicbvir-hack-club-bot.vercel.app/6creatingisland-2b.gif)
+![Creating your island - Step 2B](https://cdn.hackclub.com/01a28fe6-ae47-770b-a585-80ef76cdedf8/6creatingisland-2b.gif)
 
 </div>
 <div>
@@ -160,7 +160,7 @@ In the toolbar, select the `Vertex (V)` select tool.
 
 <div>
 
-![Creating your island - Step 2C](https://cdn.hackclub.com/rescue?url=https://cloud-3klicbvir-hack-club-bot.vercel.app/5creatingisland-2c.gif)
+![Creating your island - Step 2C](https://cdn.hackclub.com/01a28fe6-b1a7-74de-9271-722b949bbdd9/5creatingisland-2c.gif)
 
 </div>
 <div>
@@ -179,7 +179,7 @@ Exit (”X”) out and drag the roof down. Repeat the above steps until the roof
 
 <div>
 
-![Creating your island - Step 2D](https://cdn.hackclub.com/rescue?url=https://cloud-3klicbvir-hack-club-bot.vercel.app/4creatingisland-2d.gif)
+![Creating your island - Step 2D](https://cdn.hackclub.com/01a28fe6-b684-75bc-aded-472fa5d694d0/4creatingisland-2d.gif)
 
 </div>
 <div>
@@ -202,7 +202,7 @@ In the toolbar, select the `Loop Cut (C)` tool.
 
 <div>
 
-![Creating your island - Step 2E](https://cdn.hackclub.com/rescue?url=https://cloud-3klicbvir-hack-club-bot.vercel.app/3creatingisland-2e.gif)
+![Creating your island - Step 2E](https://cdn.hackclub.com/01a28fe6-bd62-76db-ad57-709f2ab30250/3creatingisland-2e.gif)
 
 </div>
 <div>
@@ -224,7 +224,7 @@ Repeat the above steps on the body.
 
 <div>
 
-![Creating your island - Step 3A](https://cdn.hackclub.com/rescue?url=https://cloud-3klicbvir-hack-club-bot.vercel.app/2creatingisland-3a.gif)
+![Creating your island - Step 3A](https://cdn.hackclub.com/01a28fe6-c242-7f1a-b34d-243a7e26e191/2creatingisland-3a.gif)
 
 </div>
 <div>
@@ -238,7 +238,7 @@ Click the background to deselect all objects. Adjust scene settings:
 
 <div>
 
-![Creating your island - Step 3B](https://cdn.hackclub.com/rescue?url=https://cloud-3klicbvir-hack-club-bot.vercel.app/1creatingisland-3b.gif)
+![Creating your island - Step 3B](https://cdn.hackclub.com/01a28fe6-c5bf-7551-bfb0-4ed7bdaabcf7/1creatingisland-3b.gif)
 
 </div>
 <div>
@@ -264,7 +264,7 @@ In “Ramp”, select colors for dirt and grass and adjust their positions.
 
 <div>
 
-![Creating your island - Step 3C](https://cdn.hackclub.com/rescue?url=https://cloud-3klicbvir-hack-club-bot.vercel.app/0creatingisland-3c.gif)
+![Creating your island - Step 3C](https://cdn.hackclub.com/01a28fe6-c95e-75e4-9fdf-cd08ec45e5e3/0creatingisland-3c.gif)
 
 </div>
 <div>
@@ -284,7 +284,7 @@ Repeat for the walls and the roof. Make it your own!
 
 <div>
 
-![Creating your island - Step 4](https://cdn.hackclub.com/rescue?url=https://cloud-kv6txjh6s-hack-club-bot.vercel.app/4creatingisland-4.png)
+![Creating your island - Step 4](https://cdn.hackclub.com/01a28fe6-cd52-738a-aa48-ea36e35b249c/4creatingisland-4.png)
 
 </div>
 <div>
@@ -308,7 +308,7 @@ Add rounding and color to them as well.
 
 <div>
 
-![Creating your island - Step 5](https://cdn.hackclub.com/rescue?url=https://cloud-kv6txjh6s-hack-club-bot.vercel.app/3creatingisland-5.png)
+![Creating your island - Step 5](https://cdn.hackclub.com/01a28fe6-cfdb-7961-9a7e-f3579188afde/3creatingisland-5.png)
 
 </div>
 <div>
@@ -331,7 +331,7 @@ Add rounding and color to them as well. Try using a Depth material for a gradien
 
 <div>
 
-![Creating your island - Step 6](https://cdn.hackclub.com/rescue?url=https://cloud-kv6txjh6s-hack-club-bot.vercel.app/2creatingisland-6.gif)
+![Creating your island - Step 6](https://cdn.hackclub.com/01a28fe6-d365-74bd-8efa-a4c2fd316e4a/2creatingisland-6.gif)
 
 </div>
 <div>
@@ -368,7 +368,7 @@ Drag the origin of the layer to the tree and adjust the end position.
 
 <div>
 
-![Creating your island - Step 7](https://cdn.hackclub.com/rescue?url=https://cloud-kv6txjh6s-hack-club-bot.vercel.app/1creatingisland-7.gif)
+![Creating your island - Step 7](https://cdn.hackclub.com/01a28fe6-d737-7580-a764-72f9780dbd0d/1creatingisland-7.gif)
 
 </div>
 <div>
@@ -408,7 +408,7 @@ Now you know the basics of Spline, **it's time to start making the island your o
 ### Spline’s asset library
 Spline has a ***huge*** library of 3D models and scenes for you to use in your project! Sprinkle little details into your island or add full building prefabs to form towns and parks.
 
-![Spline's asset library](https://cdn.hackclub.com/rescue?url=https://cloud-kv6txjh6s-hack-club-bot.vercel.app/0splinelibrary.png)
+![Spline's asset library](https://cdn.hackclub.com/01a28fe6-db05-78e4-9a5a-14a1d615952f/0splinelibrary.png)
 
 ## Build a collaborative sky village by linking islands 🌉
 Collaboration is one of the most fun and fulfilling aspects of design and making, and Spline makes it super easy! If you're working with a group or wanna collab with a few friends, let's build a sky village!
@@ -421,10 +421,10 @@ Note: Spline's free tier currently only has 2 additional editor seats. (file own
 </aside>
 
 1. Have the club/group leader create a new file on Spline. Share the file with the rest of the group with editing privileges.
-![Linking islands - Step 1](https://cdn.hackclub.com/rescue?url=https://cloud-mn9anfpic-hack-club-bot.vercel.app/0image.png)
+![Linking islands - Step 1](https://cdn.hackclub.com/01a28fe6-dd85-7000-8bec-8b3e35d18e40/0image.png)
 
 2. Copy and paste each island into this master file. Connect them with bridges in the asset library or find your own creative way to link the islands!
-![Group collab demo](https://cdn.hackclub.com/rescue?url=https://cloud-8oi5u7dkg-hack-club-bot.vercel.app/0image.png)
+![Group collab demo](https://cdn.hackclub.com/01a28fe6-9bae-78ac-969e-4f286727343a/0image.png)
 
 ## What's next 🔮
 3D modeling literally has limitless possibilities. Here are a few:
@@ -447,7 +447,7 @@ Keep in mind that some export options are only available to the paid tiers. 😐
 </aside>
 
 1. In the toolbar, click on "Export". There will be options on the left-hand side for various file formats to export to.
-![Exporting](https://cdn.hackclub.com/rescue?url=https://cloud-ctimzr33x-hack-club-bot.vercel.app/0image.png)
+![Exporting](https://cdn.hackclub.com/01a28fe6-e05d-723d-b499-40bd57a181e9/0image.png)
 
 ### Jams to do next
 > Looking for more 3D jams? I gotchu!

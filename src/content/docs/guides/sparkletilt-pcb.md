@@ -9,7 +9,7 @@ topics: [Hardware]
 languages: ["C"]
 difficulty: advanced
 time: "8 hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-ibgx5zvea-hack-club-bot.vercel.app/00001__1__50_50.webp"
+thumbnail: "https://cdn.hackclub.com/01a28ff1-286f-7452-8bd0-b2313faef398/00001__1__50_50.webp"
 imported: true
 ---
 
@@ -21,7 +21,7 @@ Let's design an Arduino Nano-compatible microcontroller board using KiCAD!
 
 If you follow through these 4 jams, your finished SparkleTilt will look something like this - but with your very own design customizations!
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-izep2lpej-hack-club-bot.vercel.app/031picture.jpg)
+![](https://cdn.hackclub.com/01a28ff1-175a-736b-8db8-a9be39b3d998/031picture.jpg)
 
 
 <details>
@@ -116,7 +116,7 @@ These are global labels. Unlike the RESET label, these work on all pages of the 
 
 ### Headers
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-nbfq15yho-hack-club-bot.vercel.app/15.png)
+![](https://cdn.hackclub.com/01a28ff1-198b-7485-8a15-9892a3700e6c/15.png)
 
 First, we have the traditional Arduino Nano pinout [Search: Arduino_Nano_v3] connected to our labels, telling the ECAD software we want these headers connected to the prespecified microcontroller pins. Since this whole board is running at 5V, just mark 3V3 as NC (No Connect).
 
@@ -128,7 +128,7 @@ Once you have a label, you can press 'x' to flip it horizontally.
 
 We start with the 16 Pin USB 2.0 Type C receptacle, C165948.
 
-![image](https://cdn.hackclub.com/rescue?url=https://cloud-mu5k1d6dk-hack-club-bot.vercel.app/1usb.png)
+![image](https://cdn.hackclub.com/01a28ff1-1c24-7e22-a318-ce47f56e65d6/1usb.png)
 
 NC: SBU1/2 and Shield/Shell (shield is only for hosts).
 
@@ -143,7 +143,7 @@ Then, to tell the USB-C port that we are drawing power from it, CC1 and CC2 have
 You can download the KiCAD CH340N footprint here: [ch340n.kicad_sym](https://cdn.hackclub.com/rescue?url=https://cloud-b6v3rkn29-hack-club-bot.vercel.app/0ch340n.kicad_sym). Then, put it in your project folder and add it to your symbol library in Preferences > Manage Symbol Libraries > Project Specific Libraries.
 
 
-![image](https://cdn.hackclub.com/rescue?url=https://cloud-mu5k1d6dk-hack-club-bot.vercel.app/0ch.png)
+![image](https://cdn.hackclub.com/01a28ff1-1e33-7df6-9e61-cb1702f88c50/0ch.png)
 
 Now, we can connect our UART chip, the CH340N. Both D+ and D- from the USB-C connector go to D+/- on the CH340N. As specified in its datasheet, both V3 and VCC get 100nF decoupling capacitors. RTS goes to RESET through another 100nF capacitor; this capacitor makes the RESET pin briefly pulse low instead of staying low forever (avoiding bootlooping the MCU).
 
@@ -155,7 +155,7 @@ RXD and TXD (USB directionality), are connected to their microcontroller pins D1
 
 Now you have a simple Arduino Nano-compatible board schematic! Check out Part 2 to turn this into a PCB, or jump to Part 3 to add more features to this board[^2].
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-mu5k1d6dk-hack-club-bot.vercel.app/201full-kicad.svg)
+![](https://cdn.hackclub.com/01a28ff1-2043-7d63-a01e-e6b59f3a0292/201full-kicad.svg)
 
 {/* footnotes */}
 
@@ -287,7 +287,7 @@ Click 'Open PCB in board editor' in the schematic view.
 
 In the PCB editor, click on 'Edit board setup'. This is where we will set the constraints of our design.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-h0ccsbxz9-hack-club-bot.vercel.app/06.png)
+![](https://cdn.hackclub.com/01a28ff1-22ea-7fa6-8bbd-fa62161a4dad/06.png)
 
 Then, in Design Rules > Pre-defined Sizes, specify how wide you want your traces, vias, and differential pairs will be. KiCAD will let you pick between the options here when designing your board. We will set a track width of 0.3mm for signal traces, 0.5mm for power traces, and 0.7mm diameter vias with a 0.3mm hole[^6]. 
 
@@ -386,7 +386,7 @@ To route tracks, follow the Ratsnest (thin blue lines connecting matching nets),
 
 Try to use the higher thickness 0.5mm trace for sensitive applications like the decoupling capacitors, clock, power lines, etc if you can fit it, and 0.3mm for regular data lines[^6].
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-mu5k1d6dk-hack-club-bot.vercel.app/4screenshot_20230921_041203.png)
+![](https://cdn.hackclub.com/01a28ff1-2592-7fbd-9359-330fe797834f/4screenshot_20230921_041203.png)
 
 The following images are how router the traces:
 
@@ -769,7 +769,7 @@ Full Board:
 This is the full schematic:
 
 This is what my board looks like (the CH340N is missing because I messed up the traces in v1):
-![](https://cdn.hackclub.com/rescue?url=https://cloud-izep2lpej-hack-club-bot.vercel.app/031picture.jpg)
+![](https://cdn.hackclub.com/01a28ff1-175a-736b-8db8-a9be39b3d998/031picture.jpg)
 
 I can't wait to see how you remix this. You can share your designs and get feedback on the Hack Club Slack. We'll discuss programming this board in Part 5 of this jam! (Coming Soon)
 

@@ -9,7 +9,7 @@ topics: [CAD]
 languages: ["CAD"]
 difficulty: intermediate
 time: "1-2 hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-c6t1n4k65-hack-club-bot.vercel.app/0000image__4___1__50.webp"
+thumbnail: "https://cdn.hackclub.com/01a28fe6-959e-7a3d-90ae-15aae36dfce2/0000image__4___1__50.webp"
 imported: true
 ---
 
@@ -17,7 +17,7 @@ imported: true
 
 ## Part 1: Preparing Your Forge and Forging the Blade
 
-![Fire](https://cdn.hackclub.com/rescue?url=https://cloud-bwybtmgkd-hack-club-bot.vercel.app/0image.png)
+![Fire](https://cdn.hackclub.com/01a28fe5-dc50-71cc-80ca-92530da99b00/0image.png)
 
 (3D Modeled fire credits to Thiên Huỳnh Quốc)
 
@@ -54,7 +54,7 @@ CAD can be split into two major types: 2D CAD and 3D CAD.
 
 ###### 2D CAD
 
-![A 2D CAD Floor Plan](https://cdn.hackclub.com/rescue?url=https://cloud-b9hkk1e7s-hack-club-bot.vercel.app/0image.png)
+![A 2D CAD Floor Plan](https://cdn.hackclub.com/01a28fe5-df0a-711d-ae84-974dee14ece2/0image.png)
 
 (Barki, Hichem & Fadli, Fodil & Shaat, Ahmed & Boguslawski, Pawel & Mahdjoubi, Lamine. (2015). BIM Models Generation From 2D CAD Drawings And 3D Scans: An Analysis Of Challenges And Opportunities For AEC Practitioners. 10.2495/BIM150311.)
 
@@ -62,7 +62,7 @@ CAD can be split into two major types: 2D CAD and 3D CAD.
 
 ###### 3D CAD
 
-![3D CAD Manufacturing Part](https://cdn.hackclub.com/rescue?url=https://cloud-2ciz1c7b0-hack-club-bot.vercel.app/0image.png)
+![3D CAD Manufacturing Part](https://cdn.hackclub.com/01a28fe5-e1e1-71de-a63a-54f33ae2f4fb/0image.png)
 
 (Osborne, Angela, 6-21-2022, "Autodesk Fusion 360 Unifies Design, Manufacturing Process," Production Machining, https://www.productionmachining.com/products/autodesk-fusion-360-unifies-design-manufacturing-process)
 
@@ -70,7 +70,7 @@ CAD can be split into two major types: 2D CAD and 3D CAD.
 
 ###### CAD in Industry
 
-![Some Industry Uses](https://cdn.hackclub.com/rescue?url=https://cloud-2iy9idjv7-hack-club-bot.vercel.app/0image.png)
+![Some Industry Uses](https://cdn.hackclub.com/01a28fe5-e4e2-7bc6-81c3-2d08847205ae/0image.png)
 
 (Michael Gigante, 7-15-2020, "Computer-Aided Design (CAD): State of Category," G2, https://www.g2.com/articles/computer-aided-design-cad-state-of-category)
 ^ Provides a lot of cool insights about uses of CAD in the Market today
@@ -153,7 +153,7 @@ I found many very interesting communities on discord. All of them are filled wit
 
 Welcome to your TinkerCAD Dashboard! 
 
-![TinkerCAD Home](https://cdn.hackclub.com/rescue?url=https://cloud-9lm6dohxy-hack-club-bot.vercel.app/0image.png)
+![TinkerCAD Home](https://cdn.hackclub.com/01a28fe5-e7ac-74ad-ba24-bd0cf169676d/0image.png)
 
 On the left is your profile. Everything here is self explanatory, and Collections is equivalent to folders (or I guess something like an armory to store collections of items). 
 
@@ -167,13 +167,13 @@ At the middle-top of the screen you can find many different things. From left to
 
 If you scroll down a bit, you can find the three types of things that TinkerCAD currently allows you to make. 
 
-![Scrolled Down](https://cdn.hackclub.com/rescue?url=https://cloud-3y9wqx163-hack-club-bot.vercel.app/0image.png)
+![Scrolled Down](https://cdn.hackclub.com/01a28fe5-ebb8-72ec-a52a-d82560f76ae2/0image.png)
 
 We'll start with the first one, a 3D design. Create a new one, and let's hop in!
 
 ### Learning the Ways of the Craft
 
-![BP](https://cdn.hackclub.com/rescue?url=https://cloud-r7su62mp4-hack-club-bot.vercel.app/0image.png)
+![BP](https://cdn.hackclub.com/01a28fe5-eea6-74b1-8101-ca130059363d/0image.png)
 
 Woah...
 
@@ -185,7 +185,7 @@ Did you expect this forge to be realistic, and accurate to the Middle Ages?
 
 NO! Like many fantasy worlds, we have ***MAGIC*** to speed up your forging process!
 
-![Magic](https://cdn.hackclub.com/rescue?url=https://cloud-6r1vkcvp3-hack-club-bot.vercel.app/0image.png)
+![Magic](https://cdn.hackclub.com/01a28fe5-f182-751d-880d-712fdece0fef/0image.png)
 
 These are your magical tools that do the basic functions for you.
 
@@ -208,7 +208,7 @@ If you're using the spellbook Mac Book, just use Cmd instead.
 
 #### Top Right: Magic Simulations
 
-![Sims](https://cdn.hackclub.com/rescue?url=https://cloud-fknezgu6z-hack-club-bot.vercel.app/0image.png)
+![Sims](https://cdn.hackclub.com/01a28fe5-f554-762e-9f4c-574e11b21773/0image.png)
 
 From left to right, they are:
 
@@ -220,7 +220,7 @@ Invite Collaborators
 
 #### Just Below That: Taking it out of the Forge
 
-![Exporting](https://cdn.hackclub.com/rescue?url=https://cloud-iap0mf39z-hack-club-bot.vercel.app/0image.png)
+![Exporting](https://cdn.hackclub.com/01a28fe5-f7ca-7d54-bd45-7e3a5b7fc313/0image.png)
 
 First, the blue buttons below let you create workplanes, rulers, and notes. 
 
@@ -230,7 +230,7 @@ Below this is the gallery of shapes, and to the right are additional tools. We w
 
 #### The Workplane: Your Anvil
 
-![Workplane](https://cdn.hackclub.com/rescue?url=https://cloud-1a8ccnyrn-hack-club-bot.vercel.app/0image.png)
+![Workplane](https://cdn.hackclub.com/01a28fe5-fab4-71d2-9431-3c8cecac781b/0image.png)
 
 Finally we get to the biggest thing on the screen. This is where all of your items are going to go. 
 
@@ -254,13 +254,13 @@ TinkerCAD's assistants already made the base materials for our sword, so that yo
 
 Remember the shapes panel to the very right? Now we are going to introduce that. 
 
-![Sidebar](https://cdn.hackclub.com/rescue?url=https://cloud-guk4phez0-hack-club-bot.vercel.app/0image.png)
+![Sidebar](https://cdn.hackclub.com/01a28fe5-fea3-7301-b4fa-784ba776f9f0/0image.png)
 
 This side panel shows you all the shapes for your project. These basic shapes let you create the basic parts of your model from common polyhedrons, and there are many shapes that others have made already, which you can find by expanding the drop-down bar and clicking on another collection.
 
 Alright, now let's place a cube into the workspace. Drag the red cube onto the workplane (or just click twice). A small menu should pop up: 
 
-![ObjMenu](https://cdn.hackclub.com/rescue?url=https://cloud-uelpmjkk4-hack-club-bot.vercel.app/0image.png)
+![ObjMenu](https://cdn.hackclub.com/01a28fe6-031b-7fe9-912f-f1f603f8d2ce/0image.png)
 
 These are the shape's **Attributes**. Each shape has its own unique attributes, but generally all shapes have at least one. 
 
@@ -274,13 +274,13 @@ We will address what Solid and Hole means in part 2! We will explore that in par
 
 As a 3D Modeler (or Blacksmith, however you prefer to call yourself), you need to practice the skill of generalizing an object into its basic, regular polyhedron pieces. Or in other words, you have to break an object up into its basic shapes (if you are an artist, it's like breaking an animal's leg into quadrilaterals for easier drawing).
 
-![bird](https://cdn.hackclub.com/rescue?url=https://cloud-lo854k5el-hack-club-bot.vercel.app/0image.png)
+![bird](https://cdn.hackclub.com/01a28fe6-05c9-7658-8354-6fc78cb372ec/0image.png)
 
 (Administrator, 12-6-2020, "Week Starting 7th December," Space Aylesbury, https://www.spaceaylesbury.org/week-starting-7th-december-breaking-down-a-drawing-into-shapes-part-1/)
 
 We will practice this on the blade. Let's look at how a sword's blade usually looks (along with my terrible drawing).
 
-![Sword Breakdown](https://cdn.hackclub.com/rescue?url=https://cloud-2a8js3e0d-hack-club-bot.vercel.app/0screenshot_2023-08-03_at_1.54.34_pm.png)
+![Sword Breakdown](https://cdn.hackclub.com/01a28fe6-08a4-7b25-b04e-73aa37476284/0screenshot_2023-08-03_at_1.54.34_pm.png)
 
 (Militarysurplusworld.Com Based On Idosell, n.d., "Ferrum sword -Magnum," militarysurplusworld)
 
@@ -288,7 +288,7 @@ Looks like a long, almost rectangular shape, with a triangle attached to the end
 
 And let's also look at the cross-section. 
 
-![Blade Cross Sections](https://cdn.hackclub.com/rescue?url=https://cloud-ffm4mev78-hack-club-bot.vercel.app/0image.png)
+![Blade Cross Sections](https://cdn.hackclub.com/01a28fe6-0cf3-7e24-a157-8a83eff4d616/0image.png)
 
 (Starr Z. Davies, n.d., "Wednesday Warriors," starrzdavies.com)
 
@@ -334,13 +334,13 @@ Let me tell you the ways of the 3D Modeling Blacksmith. There's 3 ways to make a
 
 Let's take a look at the sidebar again, and cross out everything that doesn't look even remotely workable. We need sharp edges, right? We can cross out all the rounded shapes.
 
-![Crossed out bad options](https://cdn.hackclub.com/rescue?url=https://cloud-d7x8mzz7m-hack-club-bot.vercel.app/0image.png)
+![Crossed out bad options](https://cdn.hackclub.com/01a28fe6-0fa2-7284-8a67-90657f6fb1a3/0image.png)
 
 Let's go through our options and try each one. First is addition. We know that we want a rhombus shape, and a rhombus is basically just two triangles. The green triangular prism seems up to the job. Let's drag it onto the workplane.
 
 Oh right, let me tell you the basic controls. Click to select, Hold right click and drag to change perspective, and scroll to zoom. Press shift while dragging with right click to slide your perspective. If you want to return to a cardinal direction, just click a face, edge, or vertex of the little cube at the top left.
 
-![Selecting a Shape](https://cdn.hackclub.com/rescue?url=https://cloud-ekuqoiqkx-hack-club-bot.vercel.app/0image.png)
+![Selecting a Shape](https://cdn.hackclub.com/01a28fe6-12a6-7d90-9a1b-e36d729b9955/0image.png)
 
 The blue highlight shows what you are clicking, the white squares at the bottom allow you to modify the length and width when you drag it, and the black dots only change one dimension if you want to (for instance) lock the width and only modify the length. The top white dot also lets you only modify the height.
 
@@ -350,39 +350,39 @@ The three arrow things indicate rotations. We will be using that now.
 
 We want to rotate this so it stands upright. Click and hole on the little rotation button you see on the top right (you may want to change perspectives, since if you are just looking at the front you won't see it)
 
-![Rotation Ring](https://cdn.hackclub.com/rescue?url=https://cloud-kyclafb1o-hack-club-bot.vercel.app/0image.png)
+![Rotation Ring](https://cdn.hackclub.com/01a28fe6-1596-7408-bae3-0e110da4ce99/0image.png)
 
 Now a ring will pop up. Drag it around the ring, but hold it over the bigger inside ticks instead of the smaller outside ticks. Doing this makes your shape snap to 45 degree increments instead of making it less precise.
 
-![Rotated](https://cdn.hackclub.com/rescue?url=https://cloud-7m6d0lwtj-hack-club-bot.vercel.app/0image.png)
+![Rotated](https://cdn.hackclub.com/01a28fe6-1a30-7cd6-9ebf-37bc7c0cfd50/0image.png)
 
 Great! It's upright! We'll need another prism, so just go ahead and make another one, but rotate it the other way. You can also drag the shape to move it around
 
 Now let's align and merge.
 
-![Two aligned](https://cdn.hackclub.com/rescue?url=https://cloud-68ym5um4a-hack-club-bot.vercel.app/0image.png)
+![Two aligned](https://cdn.hackclub.com/01a28fe6-1f7a-76f6-8c9d-ba0602dfb66f/0image.png)
 
 Move it until it's roughly touching. The line between them will be very thin.
 
-![Two Touching](https://cdn.hackclub.com/rescue?url=https://cloud-k5j0yfozs-hack-club-bot.vercel.app/0image.png)
+![Two Touching](https://cdn.hackclub.com/01a28fe6-22f4-745f-8f21-e70b899c0e52/0image.png)
 
 Next, hold shift and select both shapes. Look to the top right, the group symbol should light up.
 
-![Group Button](https://cdn.hackclub.com/rescue?url=https://cloud-fb1jdb1yr-hack-club-bot.vercel.app/0image.png)
+![Group Button](https://cdn.hackclub.com/01a28fe6-2611-7bfa-848a-899ade61ea71/0image.png)
 
-![Selected](https://cdn.hackclub.com/rescue?url=https://cloud-q9pyttv6b-hack-club-bot.vercel.app/0image.png)
+![Selected](https://cdn.hackclub.com/01a28fe6-289d-7f9f-9e3c-08f5b0e4c357/0image.png)
 
 Click it and after a while, the line between should dissapear. You've grouped a shape! 
 
-![Merged](https://cdn.hackclub.com/rescue?url=https://cloud-7o9iz07ko-hack-club-bot.vercel.app/0image.png)
+![Merged](https://cdn.hackclub.com/01a28fe6-2b88-741b-889e-c8a8567f40cd/0image.png)
 
 Now just stretch it a bit with the little black dot at the bottom.
 
-![Selected Bottom Dot](https://cdn.hackclub.com/rescue?url=https://cloud-1zlkxugpq-hack-club-bot.vercel.app/0image.png)
+![Selected Bottom Dot](https://cdn.hackclub.com/01a28fe6-30c7-72f6-b617-c9ef3953b251/0image.png)
 
 The number indicates now long in millimeters it is. Click and type into it to indicate a length if you would like, or just drag the black dot that should have just turned red. 
 
-![Stretched](https://cdn.hackclub.com/rescue?url=https://cloud-adhbzxjbq-hack-club-bot.vercel.app/0image.png)
+![Stretched](https://cdn.hackclub.com/01a28fe6-3524-7315-868e-64f70e68665b/0image.png)
 
 Great! That's one way of forging the stem. The other way, using the modification technique, will be left as an exercise to the reader (always wanted to say that)
 
@@ -410,7 +410,7 @@ Now, just drag the top white dot upwards, and you now have a long blade! For now
 
 Remember the dimensions of the bottom? Just click on a white dot to check.
 
-![Check Dimensions](https://cdn.hackclub.com/rescue?url=https://cloud-ozsdfln1l-hack-club-bot.vercel.app/0image.png)
+![Check Dimensions](https://cdn.hackclub.com/01a28fe6-38d6-7ea9-bd84-6d67ebd986b3/0image.png)
 
 20 mm by 50 mm. Let's now make the tip. Let's also go a bit faster now that you've learn the basics. 
 
@@ -418,43 +418,43 @@ Drag a yellow pyramid onto the plane, and rotate it 45 degrees to align with the
 
 Edit its dimensions to match with the base. 
 
-![Sword Tip](https://cdn.hackclub.com/rescue?url=https://cloud-22l1svwby-hack-club-bot.vercel.app/0image.png)
+![Sword Tip](https://cdn.hackclub.com/01a28fe6-3b65-75fd-94e3-32c00110de95/0image.png)
 
 Let's use a neat little tool called align. select both shapes with shift, now click this new button on the top right.
 
-![Align Button](https://cdn.hackclub.com/rescue?url=https://cloud-22l1svwby-hack-club-bot.vercel.app/1image.png)
+![Align Button](https://cdn.hackclub.com/01a28fe6-3ddd-7aee-89b3-f3ec9b04167b/1image.png)
 
 Black dots should pop up. Each one aligns the shapes in a different dimension. We are interested in the ones in the middle of the base. 
 
-![Align Dots](https://cdn.hackclub.com/rescue?url=https://cloud-m5wixe5jx-hack-club-bot.vercel.app/0image.png)
+![Align Dots](https://cdn.hackclub.com/01a28fe6-406a-76ab-b4e2-141a04d72256/0image.png)
 
 You should get this. 
 
-![Inside](https://cdn.hackclub.com/rescue?url=https://cloud-m5wixe5jx-hack-club-bot.vercel.app/1image.png)
+![Inside](https://cdn.hackclub.com/01a28fe6-42c1-75cb-8b15-e9283e99ee54/1image.png)
 
 Press "d" to situate it on the workplane, and drag the pyramid up using the arrow until it aligns with the base, much like we did earlier with the two green triangles.
 
-![Aligned Vertically](https://cdn.hackclub.com/rescue?url=https://cloud-m5wixe5jx-hack-club-bot.vercel.app/2image.png)
+![Aligned Vertically](https://cdn.hackclub.com/01a28fe6-458f-78ca-83d4-1cfe175f8b37/2image.png)
 
 Group them together, and you have a short blade!
 
-![Short Blade](https://cdn.hackclub.com/rescue?url=https://cloud-m5wixe5jx-hack-club-bot.vercel.app/3image.png)
+![Short Blade](https://cdn.hackclub.com/01a28fe6-4946-7cef-833a-cfe13ad28f48/3image.png)
 
 Don't worry if it changed entirely to yellow or green, TinkerCAD assigns colors based on its parts to the grouped whole. just click on it, and then this in the sidebar to change color if you would like. 
 
-![Item Color](https://cdn.hackclub.com/rescue?url=https://cloud-m5wixe5jx-hack-club-bot.vercel.app/4image.png)
+![Item Color](https://cdn.hackclub.com/01a28fe6-4cdd-719d-abee-30e49ecc70e4/4image.png)
 
 To lengthen the blade, let's drag the top white dot upwards, but not before zooming out first so we have more space. 
 
-![Top Dot Drag](https://cdn.hackclub.com/rescue?url=https://cloud-m5wixe5jx-hack-club-bot.vercel.app/5image.png)
+![Top Dot Drag](https://cdn.hackclub.com/01a28fe6-4fdd-76ce-9673-2d9d25f5581b/5image.png)
 
 Feel free to click this button and ungroup to resize the stem and tip individually. 
 
-![Ungroup](https://cdn.hackclub.com/rescue?url=https://cloud-m5wixe5jx-hack-club-bot.vercel.app/6image.png)
+![Ungroup](https://cdn.hackclub.com/01a28fe6-53f5-7bab-b4b9-c7b7044aeefb/6image.png)
 
 Great! You now have a blade of the legends!!!
 
-![End Blade](https://cdn.hackclub.com/rescue?url=https://cloud-m5wixe5jx-hack-club-bot.vercel.app/7image.png)
+![End Blade](https://cdn.hackclub.com/01a28fe6-5646-78d5-a06f-4526772c6d86/7image.png)
 
 
 
@@ -492,11 +492,11 @@ See you next time!
 
 ## Part 2: Crafting Weapons, Shields, and Armor in TinkerCAD
 
-![Excalibur?](https://cdn.hackclub.com/rescue?url=https://cloud-jtvxpzl1c-hack-club-bot.vercel.app/0image.png)
+![Excalibur?](https://cdn.hackclub.com/01a28fe6-5918-7fff-9441-102a4dfc17f8/0image.png)
 
 *(Mountains and crystal models from TinkerCAD's Library)*
 
-![woscenery](https://cdn.hackclub.com/rescue?url=https://cloud-jtvxpzl1c-hack-club-bot.vercel.app/1image.png)
+![woscenery](https://cdn.hackclub.com/01a28fe6-5bab-778c-8618-8b00417cded9/1image.png)
 
 *(and now without scenery)*
 
@@ -520,7 +520,7 @@ Remember to use the handout from last time!
 
 Let's do a similar process with 
 
-![Wikipedia Image of Sword Parts](https://cdn.hackclub.com/rescue?url=https://cloud-jtvxpzl1c-hack-club-bot.vercel.app/2image.png)
+![Wikipedia Image of Sword Parts](https://cdn.hackclub.com/01a28fe6-5ed4-7cbc-9088-8e3ccf26a715/2image.png)
 
 When you are modeling (like when you are programming), it's always helpful to break big items into smaller parts. Modeling individual pieces and grouping them together is always easier than trying to do the whole thing. 
 
@@ -543,7 +543,7 @@ Let's take a look at a real one
 
 It looks already quite simple, but we can make it simpler. It's basically the same as the blade (a diamond prism shape) but stretched way wider and being shorter.
 
-![Hilt Base](https://cdn.hackclub.com/rescue?url=https://cloud-lpi8legia-hack-club-bot.vercel.app/0image.png)
+![Hilt Base](https://cdn.hackclub.com/01a28fe6-6188-7261-ab85-c05072c4b2c9/0image.png)
 
 If you wanted a straight handguard, we are done. But we can do better than that. 
 
@@ -557,33 +557,33 @@ In this case, let's try subtraction since it's hard to add a curve or do anythin
 
 Let's grab a cylinder and rotate it 90 degrees. Stretch it out lengthwise and decrease its height to make its curve more gradual. 
 
-![Cylinder Modifying](https://cdn.hackclub.com/rescue?url=https://cloud-lpi8legia-hack-club-bot.vercel.app/1image.png)
+![Cylinder Modifying](https://cdn.hackclub.com/01a28fe6-641f-7db7-add7-2b322ff5a8b3/1image.png)
 
 Let's duplicate it (either by using Ctrl C and Ctrl V, or just Ctrl D). Move it so that they are barely touching, and use our old friend the align tool to, well, align them. 
 
-![Align](https://cdn.hackclub.com/rescue?url=https://cloud-lpi8legia-hack-club-bot.vercel.app/2image.png)
+![Align](https://cdn.hackclub.com/01a28fe6-6729-72ec-b681-b068ae82da58/2image.png)
 
 Notice how I will only click the red dot (align width-wise) and not the middle dot on the long side, since that will just make them overlap. We get this:
 
-![Cyl2](https://cdn.hackclub.com/rescue?url=https://cloud-lpi8legia-hack-club-bot.vercel.app/3image.png)
+![Cyl2](https://cdn.hackclub.com/01a28fe6-69a3-7360-bf3b-b241b4224714/3image.png)
 
 Group them, and align them with the red hilt body. You can make a few adjustments to the height and length of the cylinder abomination, and make sure to move it up a bit since we want to cut the top, not the bottom of the red shape.
 
-![Example](https://cdn.hackclub.com/rescue?url=https://cloud-lpi8legia-hack-club-bot.vercel.app/4image.png)
+![Example](https://cdn.hackclub.com/01a28fe6-6c46-74ca-88ff-a6099262fe84/4image.png)
 
 Now we address what you see here: Holes. 
 
-![Holes](https://cdn.hackclub.com/rescue?url=https://cloud-lpi8legia-hack-club-bot.vercel.app/5image.png)
+![Holes](https://cdn.hackclub.com/01a28fe6-713a-7994-8a02-33b3d0dd6921/5image.png)
 
 You're probably wondering how we can do subtraction, if so far all I showed you is combining two shapes into one. To that I say, we use **holes**. 
 
 Grouping a hole with a solid cuts holes in it. Let's make the orange shape a hole, and then use the group tool on it and the red shape. 
 
 Before the grouping:
-![pregroup](https://cdn.hackclub.com/rescue?url=https://cloud-lpi8legia-hack-club-bot.vercel.app/6image.png)
+![pregroup](https://cdn.hackclub.com/01a28fe6-74e9-76f4-b744-5416b6ba9f62/6image.png)
 
 After the grouping:
-![postgroup](https://cdn.hackclub.com/rescue?url=https://cloud-lpi8legia-hack-club-bot.vercel.app/7image.png)
+![postgroup](https://cdn.hackclub.com/01a28fe6-772f-745b-a6e8-099f26d26e45/7image.png)
 
 A small tip with holes: remember that you can use an object you've already cut shapes out of as another hole! 
 
@@ -593,7 +593,7 @@ A small tip with holes: remember that you can use an object you've already cut s
 
 With this technique I made the bottom curve as well. Try to figure out how I did that as a challenge, or simply move on if you'd like. 
 
-![chal](https://cdn.hackclub.com/rescue?url=https://cloud-lpi8legia-hack-club-bot.vercel.app/8image.png)
+![chal](https://cdn.hackclub.com/01a28fe6-7995-7b65-af20-7af3bac6aba0/8image.png)
 
 Great! You've made it past the most difficult part! You can stay here to decorate more, but for our purposes (whether you did the challenge or not) this hilt is more than enough. Now let's move on. 
 
@@ -605,15 +605,15 @@ This is much easier. All we need is a cylinder that shrinks as you get higher. I
 
 If you search up frustum you will probably see diagrams like this:
 
-![Cone Frustum](https://cdn.hackclub.com/rescue?url=https://cloud-fb5vv4641-hack-club-bot.vercel.app/0image.png)
+![Cone Frustum](https://cdn.hackclub.com/01a28fe6-7d82-7366-a5c8-b3464ece7996/0image.png)
 
 Hey, isn't that just a cone but with the tip cut out? We can do that with holes!
 
 Since you already know how to use holes (and are probably tired with my rambling), I'm not going to elaborate much. I'll just show pictures.
 
-![frust1](https://cdn.hackclub.com/rescue?url=https://cloud-fb5vv4641-hack-club-bot.vercel.app/1image.png)
+![frust1](https://cdn.hackclub.com/01a28fe6-7fc4-7619-b207-c24977007acf/1image.png)
 
-![f2](https://cdn.hackclub.com/rescue?url=https://cloud-fb5vv4641-hack-club-bot.vercel.app/2image.png)
+![f2](https://cdn.hackclub.com/01a28fe6-8204-7f90-8c3a-143646b188ed/2image.png)
 
 Easy right? Shapes like this gets easier and easier to identify as you model more and more.
 
@@ -625,18 +625,18 @@ I'm just going to show some pictures of me making an easy cylinder pommel if you
 
 This simple cylinder pommel is just making each part separately, aligning and fusing. The tutorial video in the slides gives an even easier example that doesn't even include the center sphere.
 
-![c1](https://cdn.hackclub.com/rescue?url=https://cloud-cof3vpycd-hack-club-bot.vercel.app/0image.png)
+![c1](https://cdn.hackclub.com/01a28fe6-84cb-7cb7-9961-0617bcb61691/0image.png)
 
-![c2](https://cdn.hackclub.com/rescue?url=https://cloud-cof3vpycd-hack-club-bot.vercel.app/1image.png)
+![c2](https://cdn.hackclub.com/01a28fe6-876e-7ad5-9b07-613a38abc297/1image.png)
 
-![c3](https://cdn.hackclub.com/rescue?url=https://cloud-cof3vpycd-hack-club-bot.vercel.app/2image.png)
+![c3](https://cdn.hackclub.com/01a28fe6-8bc5-70c9-b7ab-8143b69d75b8/2image.png)
 
 
 ### Fusing the Pieces
 
 Let's look at our inventory.
 
-![Inventory](https://cdn.hackclub.com/rescue?url=https://cloud-bl0ftjpng-hack-club-bot.vercel.app/0image.png)
+![Inventory](https://cdn.hackclub.com/01a28fe6-8eff-7dac-9890-efea39f4809d/0image.png)
 
 (I just made all of them a bit smaller because TinkerCAD was yelling at me about a size limit... oops)
 
@@ -644,7 +644,7 @@ A video of the fusing process is within the slides again, but this is basically 
 
 After some resizing and combination, we are (FINALLY) done!
 
-![End product](https://cdn.hackclub.com/rescue?url=https://cloud-bl0ftjpng-hack-club-bot.vercel.app/1image.png)
+![End product](https://cdn.hackclub.com/01a28fe6-9398-78b0-bcd2-ab081f368f6c/1image.png)
 
 (You can recolor parts by ungrouping it, then recoloring each piece by selecting it, clicking the "solid" button, and pressing a different color.)
 

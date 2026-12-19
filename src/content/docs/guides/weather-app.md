@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["HTML", "JavaScript", "CSS"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-w7f0jvahc.vercel.app/0weather-app.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff3-22d7-7c4e-8ae2-9e81d6c9fedd/0weather-app.png"
 imported: true
 last_checked: 2026-12-19
 ---
@@ -356,17 +356,17 @@ For this project, we will be using a weather API which is given by [OpenWeather]
 
 To start with, you will have to create an account on OpenWeather to generate an API key for yourself.
 
-![login](https://cdn.hackclub.com/rescue?url=https://cloud-dk4z6apbz.vercel.app/0login.gif)
+![login](https://cdn.hackclub.com/01a28ff3-14c4-7a8d-9c89-857c655e2ea7/0login.gif)
 
 After you have registered, head over to the [API](https://openweathermap.org/api) section.
 
 We will be using the `Current Weather Data` API. Subscribe to the API and after that, you will receive the key in your [profile](https://home.openweathermap.org/api_keys).
 
-![api_key](https://cdn.hackclub.com/rescue?url=https://cloud-1uiy34o6d.vercel.app/0api_key.gif)
+![api_key](https://cdn.hackclub.com/01a28ff3-17c1-736f-b2b1-4d3102ae9ae7/0api_key.gif)
 
 After setting up the key we will now read the docs to know in which format does the API responds. The [docs](https://openweathermap.org/current) contain the format for API call, under `By City name` tab.
 
-![api_docs](https://cdn.hackclub.com/rescue?url=https://cloud-2r7ixfrb6.vercel.app/0api.gif)
+![api_docs](https://cdn.hackclub.com/01a28ff3-1a8e-7ccc-b5c3-819861f2dc9c/0api.gif)
 
 The format of the API looks something like this:
 
@@ -609,7 +609,7 @@ Yippee! We have now finished coding our weather app and the App is ready to be u
 
 To see the result, click the green `Run` button at the top of your repl.
 
-![app](https://cdn.hackclub.com/rescue?url=https://cloud-9ofo2uek2.vercel.app/0repl.gif)
+![app](https://cdn.hackclub.com/01a28ff3-1d87-7ea3-a84b-903b60a849dc/0repl.gif)
 
 ## 6. Hacking
 
@@ -632,4 +632,4 @@ Here are some things which you should consider to improve your knowledge of APIs
 Last but not the least, be as creative and dynamic as possible. This is only a headstart and I am sure after this workshop you will create
 some amazing projects.
 
-![yayy](https://cdn.hackclub.com/rescue?url=https://cloud-m158dsxpf.vercel.app/0yay.gif)
+![yayy](https://cdn.hackclub.com/01a28ff3-2008-78df-b00e-8b97ee3f672e/0yay.gif)

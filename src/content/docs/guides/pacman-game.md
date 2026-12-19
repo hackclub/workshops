@@ -18,7 +18,7 @@ last_checked: "2026-12-19"
 This project uses Python's `turtle` graphics and the external `freegames` package. Run it with a local Python installation that includes Tk support; many browser-only editors cannot display a turtle window. Install the dependency from a terminal with `python -m pip install freegames`.
 :::
 
-![Pac-Man gif](https://cdn.hackclub.com/rescue?url=https://cloud-k9b5z9yni.vercel.app/0pacman.gif)
+![Pac-Man gif](https://cdn.hackclub.com/01a28fed-aad3-78fb-abc9-14e0c2f8cfad/0pacman.gif)
 
 ## Introduction
 
