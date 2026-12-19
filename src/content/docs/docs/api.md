@@ -44,7 +44,7 @@ Because the files are static:
 
 | Endpoint | Returns | Top-level keys |
 | --- | --- | --- |
-| [`/api/v1/index.json`](/api/v1/index.json) | Links to every endpoint and the OpenAPI document | `apiVersion`, `description`, `openapi`, `endpoints` |
+| [`/api/v1/index.json`](/api/v1/index.json) | Links to every endpoint, the OpenAPI document and the legacy feeds | `apiVersion`, `description`, `openapi`, `endpoints`, `legacy` |
 | [`/api/v1/catalog.json`](/api/v1/catalog.json) | Everything in one response: guides, programs, topics and stats | `apiVersion`, `generatedAt`, `stats`, `guides`, `programs`, `topics` |
 | [`/api/v1/guides.json`](/api/v1/guides.json) | Full record for every guide | `apiVersion`, `generatedAt`, `count`, `guides` |
 | `/api/v1/guides/{slug}.json` | One full guide record, such as `/api/v1/guides/javascript-snake.json` | the guide record itself |
@@ -53,6 +53,7 @@ Because the files are static:
 | [`/api/v1/topics.json`](/api/v1/topics.json) | Every topic | `apiVersion`, `generatedAt`, `count`, `topics` |
 | `/api/v1/topics/{slug}.json` | One topic, such as `/api/v1/topics/hardware.json` | the topic record itself |
 | [`/api/v1/search-index.json`](/api/v1/search-index.json) | A smaller guide record, for search boxes and filters | `apiVersion`, `generatedAt`, `count`, `guides` |
+| `/api/guides.json`, `/api/programs.json`, `/api/topics.json` | The unversioned feeds, kept for existing users (see [Versions and compatibility](#versions-and-compatibility)) | Each has its own smaller shape; the same as before the v1 API |
 | [`/api/v1/stats.json`](/api/v1/stats.json) | Counts by type, difficulty and program status | `apiVersion`, `generatedAt`, `guideCount`, `programCount`, `topicCount`, `linkCount`, `unverifiedGuideCount`, `outdatedGuideCount`, `byType`, `byDifficulty`, `byProgramStatus` |
 
 List responses share a small envelope: `apiVersion` (the API version, currently `1.0.0`), `generatedAt` (an ISO 8601 time) and `count` (the length of the array). Single-record endpoints return the record directly, without an envelope, so `guides/javascript-snake.json` is the guide object itself.
@@ -71,8 +72,8 @@ Each guide in `guides.json` and `catalog.json` has these fields:
 | `type` | string | `guide`, `workshop`, `jam`, `batch` or `link`. |
 | `url` | string | The guide's page on this site. |
 | `external` | string or null | For `type: "link"`, the address the guide sends people to. Otherwise `null`. |
-| `authors` | array | Each `{ name, github }`. `github` is a username or `null`. |
-| `credits` | array | Other contributions, each with a name and an optional link. Empty when there are none. |
+| `authors` | array | Each author has a `name`, and a `github` username when the author has one. `github` is left out otherwise. |
+| `credits` | array | Other contributions. Each has `name`, `for` (what the person contributed) and, when there is one, a `url`. Empty when there are none. |
 | `topics` | string array | The topics the guide belongs to, such as `["Web", "Games"]`. |
 | `languages` | string array | The programming and markup languages used, such as `["Python"]`. |
 | `tags` | string array | Free-text tags from the guide's front matter. |
@@ -80,7 +81,7 @@ Each guide in `guides.json` and `catalog.json` has these fields:
 | `time` | string or null | The author's time estimate, such as `"2 hours"`. |
 | `minutes` | number or null | `time` as a number of minutes. `null` when `time` cannot be read. |
 | `ysws` | string or null | The program slug, such as `advent`, when the guide belongs to one. |
-| `program` | object or null | A compact program record for that program. |
+| `program` | object or null | A compact program record: `slug`, `name`, `status`, `url`, `site`, `icon`, `logo`, `art` and `color`. The [program record](#program-record) section says what each one means. |
 | `source` | string or null | Where the guide was first written, when it was imported. |
 | `license` | string or null | The license the source states, such as `"No license in the source repo"`. |
 | `lastChecked` | string or null | The date (`YYYY-MM-DD`) the guide was last reviewed. |
@@ -101,7 +102,7 @@ Image addresses are absolute URLs, so you can use them directly.
 {
   "slug": "guides/javascript-snake",
   "title": "JavaScript Snake",
-  "type": "guide",
+  "type": "workshop",
   "url": "https://hackclub-guides.vercel.app/guides/javascript-snake/",
   "topics": ["Games"],
   "languages": ["JavaScript"],
@@ -118,7 +119,7 @@ Image addresses are absolute URLs, so you can use them directly.
 }
 ```
 
-The values above are an example. Read the live file for current data.
+The values above are an example. Read the live file for current data. The live `type` for this guide is `workshop`.
 
 ## Program record
 
@@ -130,10 +131,11 @@ The values above are an example. Read the live file for current data.
 | `status` | `running`, `upcoming` or `ended`. |
 | `url` | The program's page on this site. |
 | `site` | The program's own website, or `null`. |
-| `icon`, `logo` | Absolute image addresses. |
+| `icon`, `logo` | Absolute image addresses, or `null` when the program has none. |
 | `art` | Attribution for the artwork, or `null`. |
 | `color` | The program's accent colour as a hex code. |
-| `submit`, `help` | Links to submit a project and to get help, or `null`. |
+| `submit` | A link to submit a project, or `null`. |
+| `help` | `{ channel, url }` for the program's help channel, or `null`. |
 | `guideCount` | How many guides belong to the program. |
 | `guideSlugs` | The slugs of those guides, for looking them up in `guides.json`. |
 
@@ -185,7 +187,7 @@ const { guides } = await (await fetch(`${BASE}/api/v1/search-index.json`)).json(
 const words = 'arduino led'.toLowerCase().split(/\s+/);
 
 const hits = guides.filter((g) => {
-  const text = [g.title, g.description, ...g.topics, ...g.languages, ...g.tags].join(' ').toLowerCase();
+  const text = [g.title, g.description, ...g.topics, ...g.languages, ...g.tags, g.program?.name ?? ''].join(' ').toLowerCase();
   return words.every((w) => text.includes(w));
 });
 ```
