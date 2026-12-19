@@ -58,7 +58,7 @@ While *Extrude* may get you by 80% of the time in CAD, learning other tools can 
 | extrude | the basic extrude; extends a sketch perpendicular to the sketch plane |
 | revolve | revolves a sketch around an axis; good for objects like vases or bottles |
 | sweep | extends a sketch along a custom path (often another sketch perpendicular to the other sketch plane); good for pipes or tubes |
-| loft | connects the edges between two sketches; good for adapters or in my case, keycaps! | <br/>
+| loft | connects the edges between two sketches; good for adapters or in my case, keycaps! |
 ![loft example](https://github.com/user-attachments/assets/09380cb1-fe62-4bfb-9561-9b6d1e5486e6)
 > an example of loft in action! I used **Offset Plane** to create the other sketch, then used loft to create the general shape of the keycap
 

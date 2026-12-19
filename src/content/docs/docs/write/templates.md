@@ -26,7 +26,7 @@ The script asks "Kind of guide" too, and Enter picks build. It copies the templa
 ## Start from a template by hand
 
 1. Create `src/content/docs/guides/your-guide.md`.
-2. Paste the front matter from [the fields page](/write/front-matter/). For a reference guide, add `finish: false` on its own line.
+2. Paste the front matter from [the fields page](/docs/write/front-matter/). For a reference guide, add `finish: false` on its own line.
 3. Paste everything after the notes at the top of `.github/templates/build.md` (or `reference.md`), starting at the first `##` heading.
 
 Delete the `<!-- ... -->` notes as you go. Readers never see them, but the checklist asks you to remove them before you open a pull request.

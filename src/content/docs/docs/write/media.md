@@ -40,7 +40,7 @@ Or put the link inside a sentence, and the sentence stays while the video appear
 Watch [how the wiring goes together](https://youtu.be/dQw4w9WgXcQ) before you start.
 ```
 
-A walkthrough for the whole guide goes in the front matter instead, as [`video:`](/write/front-matter/). It shows above the guide.
+A walkthrough for the whole guide goes in the front matter instead, as [`video:`](/docs/write/front-matter/). It shows above the guide.
 
 A video file you host yourself, like an `.mp4` on its own line, gets a normal video player.
 
