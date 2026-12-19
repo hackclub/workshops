@@ -14,7 +14,7 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-![VNC Thumbnail](https://cdn.hackclub.com/rescue?url=https://cloud-cfy7t0wj8-hack-club-bot.vercel.app/3thumbnail.png)
+![VNC Thumbnail](https://cdn.hackclub.com/01a28ff0-024b-70b0-bad1-3eca168f67d1/3thumbnail.png)
 
 While building a project with Raspberry Pi, a monitor may not always be accessible. VNC lets you view or control the Raspberry Pi OS desktop from another device on the same network. Avoid exposing VNC directly to the public internet; use a trusted local network or VPN.
 
@@ -34,7 +34,7 @@ Open "Terminal" (usually located on the task bar of Raspberry Pi OS) and enter t
 sudo apt-get update
 ```
 
-![Terminal with apt-get update](https://cdn.hackclub.com/rescue?url=https://cloud-cfy7t0wj8-hack-club-bot.vercel.app/2terminal.png)
+![Terminal with apt-get update](https://cdn.hackclub.com/01a28ff0-04f6-77ac-8983-a3c393347c92/2terminal.png)
 
 This command makes sure Raspberry Pi OS and pieces of software installed are up to date. Wait until the command finishes executing.
 
@@ -46,7 +46,7 @@ sudo raspi-config
 
 This command opens this configuration window in the terminal.
 
-![raspi-config](https://cdn.hackclub.com/rescue?url=https://cloud-cfy7t0wj8-hack-club-bot.vercel.app/1raspi_config.png)
+![raspi-config](https://cdn.hackclub.com/01a28ff0-0765-720e-b240-34bbb2be3fbd/1raspi_config.png)
 
 The VNC server is disabled by default. To enable it in the current Raspberry Pi OS desktop, open **Preferences > Control Centre**, select **Interfaces**, switch **VNC** on, and save the change. From a terminal, run `sudo raspi-config`, then select **Interface Options > VNC** and enable it.
 
@@ -54,15 +54,15 @@ The menu names in older releases differ:
 
 - Navigate to Interfacing Options.
 
-![raspi-config Options](https://cdn.hackclub.com/rescue?url=https://cloud-cfy7t0wj8-hack-club-bot.vercel.app/0raspi_config_options.png)
+![raspi-config Options](https://cdn.hackclub.com/01a28ff0-09d1-7796-ae92-5e1c65064c05/0raspi_config_options.png)
 
-![raspi-config Interfacing](https://cdn.hackclub.com/rescue?url=https://cloud-czrwfg3up-hack-club-bot.vercel.app/7raspi_config_interfacing.png)
+![raspi-config Interfacing](https://cdn.hackclub.com/01a28ff0-0cbf-779f-880e-a9359c467ffd/7raspi_config_interfacing.png)
 
 - Scroll down and select VNC > Yes, and select "finish" when done.
 
-![Enable Graphical Remote](https://cdn.hackclub.com/rescue?url=https://cloud-czrwfg3up-hack-club-bot.vercel.app/5enable_graphical_remote.png)
+![Enable Graphical Remote](https://cdn.hackclub.com/01a28ff0-0f63-7322-8d03-4a351903c8bf/5enable_graphical_remote.png)
 
-![Confirm](https://cdn.hackclub.com/rescue?url=https://cloud-czrwfg3up-hack-club-bot.vercel.app/4confirm.png)
+![Confirm](https://cdn.hackclub.com/01a28ff0-1193-7335-9317-8565014d6ecb/4confirm.png)
 
 That's it! You have enabled the VNC server on your Pi.
 
@@ -94,13 +94,13 @@ _Note: Your PC/smartphone needs to be on the same network that you Pi is connect
 
 1. Open the VNC app and click the **+** icon. Type in the IP address of your Pi.
 
-![Android Connect Step 1](https://cdn.hackclub.com/rescue?url=https://cloud-czrwfg3up-hack-club-bot.vercel.app/0android_connect_1.png)
+![Android Connect Step 1](https://cdn.hackclub.com/01a28ff0-13d5-745c-9a48-1397fdf9ce85/0android_connect_1.png)
 
-![Android Connect Step 2](https://cdn.hackclub.com/rescue?url=https://cloud-czrwfg3up-hack-club-bot.vercel.app/1android_connect_2.png)
+![Android Connect Step 2](https://cdn.hackclub.com/01a28ff0-15f9-7bef-958e-73c285cc9213/1android_connect_2.png)
 
-![Android Connect Step 3](https://cdn.hackclub.com/rescue?url=https://cloud-czrwfg3up-hack-club-bot.vercel.app/2android_connect_3.png)
+![Android Connect Step 3](https://cdn.hackclub.com/01a28ff0-1818-7d22-b607-ff72bf91e2e8/2android_connect_3.png)
 
-![Android Connect Step 4](https://cdn.hackclub.com/rescue?url=https://cloud-czrwfg3up-hack-club-bot.vercel.app/3android_connect_4.png)
+![Android Connect Step 4](https://cdn.hackclub.com/01a28ff0-1a19-708c-9281-1467f37bc85b/3android_connect_4.png)
 
 2. Click connect, and you will be prompted to confirm your connection. After confirming, simply enter your identity to log into your Pi.
 
@@ -108,7 +108,7 @@ Use the username and password for the account you created during Raspberry Pi OS
 
 Then click "Continue".
 
-![VNC View](https://cdn.hackclub.com/rescue?url=https://cloud-cfy7t0wj8-hack-club-bot.vercel.app/4vnc_view.png)
+![VNC View](https://cdn.hackclub.com/01a28ff0-1c54-7c01-a816-f770fe499eb2/4vnc_view.png)
 
 You will be welcomed with the fascinating UI of Raspberry Pi OS.
 

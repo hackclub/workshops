@@ -11,7 +11,7 @@ languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "1-2 hours"
 last_checked: 2026-12-19
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-hj0zqh901.vercel.app/0summary_image.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff3-2fb5-7d02-81b8-076bcf6fd9c1/0summary_image.png"
 imported: true
 ---
 
@@ -22,7 +22,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 In this workshop, you'll build a weather grapher that graphs the average temperature in a city over a date range. We'll use Open-Meteo's geocoding API to turn a city name into coordinates, the Meteostat JSON API to get weather data, and Chart.js to graph it. This workshop should take around 20-30 minutes to complete.
 
 This is what you'll build by the end of this workshop:  
-![Example Gif With End Result](https://cdn.hackclub.com/rescue?url=https://cloud-7seldit0m.vercel.app/0end_result.gif)    
+![Example Gif With End Result](https://cdn.hackclub.com/01a28ff3-25a2-7a6c-9b4a-94c644755e7c/0end_result.gif)    
 
 Live Demo with Code: Repl  
 Final Product (without code): Live    
@@ -121,7 +121,7 @@ At this point, the body of your HTML file should look like this:
 ```
 This is what we've built so far:   
 
-![Image of Current User Interface](https://cdn.hackclub.com/rescue?url=https://cloud-iqs31da3d.vercel.app/0user_interface.png) 
+![Image of Current User Interface](https://cdn.hackclub.com/01a28ff3-286b-7b9f-9db2-9bdb0eb0f66c/0user_interface.png) 
 
 
 We're finally done with the HTML! It's time to tackle the JavaScript.   
@@ -289,7 +289,7 @@ Read more about everything that `fetch()` has to offer [here](https://javascript
 
 If we `console.log(data)`, you'll see the response object with `meta` and `data` properties. The `meta` property contains additional information about the API request. The `data` property contains nearby stations, each with a station ID.
 
-![Image of Station Data Response Object](https://cdn.hackclub.com/rescue?url=https://cloud-ks3i4va0o.vercel.app/0station_data.png)   
+![Image of Station Data Response Object](https://cdn.hackclub.com/01a28ff3-2ad2-741c-a037-9b33abf7fcb3/0station_data.png)   
 (Note: This image was taken in the console of the Chrome browser.)    
 
 If we happen to pick a weather station without any data, we should handle it with an alert message, shown below. If there is data, we'll just always pick the first weather station in the response for the sake of this workshop.   
@@ -339,7 +339,7 @@ let data = await promise.json(); // Convert the response to JSON format.
 ```
 If you `console.log(data)`, then you'll see an object with the `data` and `meta` properties, like we saw before. The `data` property contains an array of many objects, each object containing weather data for one specific data.   
 
-![Image of Weather Data Response Object](https://cdn.hackclub.com/rescue?url=https://cloud-25az1z0r1.vercel.app/0weather_data.png)
+![Image of Weather Data Response Object](https://cdn.hackclub.com/01a28ff3-2d92-785c-8fe0-5686967c477a/0weather_data.png)
 
 First, check that the response contains an array of daily records. Some records may not include an average temperature, so we'll skip those. The function returns an object with the dates and temperatures that remain.
 

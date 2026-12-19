@@ -33,7 +33,7 @@ KiCad doesn't come with the microcontroller or the screen we'll be using, so I m
 3. Select `tamagotchi.kicad_sym` from the folder you unzipped.
 4. Make sure it shows up in the list, then press **OK**.
 
-![The Symbol Libraries window in KiCad. The folder icon at the bottom left is Add Existing.](/guides/tamagotchi/symbol-libraries.png)
+![The Symbol Libraries window in KiCad. The folder icon at the bottom left is Add Existing.](https://cdn.hackclub.com/01a28fe5-5262-78c7-ad8e-4ae8c75c07ed/symbol-libraries.png)
 
 ### 2. Import the footprint library
 

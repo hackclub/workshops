@@ -11,7 +11,7 @@ languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "1 hour"
 last_checked: "2026-12-19"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-qmqu378mz.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28fec-8c27-7ad6-aaa8-1147c7ec3522/0image.png"
 imported: true
 ---
 
@@ -21,7 +21,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Do you like memes? Ever wanted to make your own, but didn't know which apps to install? Don't worry because in this workshop, you'll be creating your own ***Meme Generator***—or as I like to call it, the *Meme-Genie*.
 
-![Meme Generator demo](https://cdn.hackclub.com/rescue?url=https://cloud-i6md9xxdx.vercel.app/0image.png)
+![Meme Generator demo](https://cdn.hackclub.com/01a28fec-79e8-7e7a-976a-dde8527da43f/0image.png)
 
 Let's get started!
 
@@ -41,7 +41,7 @@ We'll be using an online code editor called [repl.it](https://repl.it) for this 
 
 To get started, go to [https://repl.it/languages/html](https://repl.it/languages/html). Your coding environment will spin up in just a few seconds!
 
-![Excited doge](https://cdn.hackclub.com/rescue?url=https://cloud-4560ajsyp.vercel.app/0giphy.gif)
+![Excited doge](https://cdn.hackclub.com/01a28fec-7ca6-7934-a836-ca7045d6ad81/0giphy.gif)
 
 ## Part 3: Building The Project
 
@@ -59,7 +59,7 @@ Let's start by making a structure for our Meme Generator website.
 
 * Next, we want our memes to have two text fields: ***Top Text*** and ***Bottom Text***, something like this:
 
-    ![Meme showing top text and bottom text](https://cdn.hackclub.com/rescue?url=https://cloud-ejplvs3dg.vercel.app/0image.png)
+    ![Meme showing top text and bottom text](https://cdn.hackclub.com/01a28fec-7f49-764b-b97f-b8b2a030eb05/0image.png)
 
     To achieve this we'll use two `<textarea>` tags after our `<h1>` tag:
 
@@ -136,7 +136,7 @@ Our HTML code so far:
 
 If you run the website now by clicking the green "Run" button at the top, you'll notice that the elements look kinda weird, something like this:
 
-![website without div tags](https://cdn.hackclub.com/rescue?url=https://cloud-4qhf2j8gs.vercel.app/0image.png)
+![website without div tags](https://cdn.hackclub.com/01a28fec-81bb-74a0-a2ba-92c394676de2/0image.png)
 
 To fix this problem, we have the mighty `<div>` tag which we'll be using to seperate out the different elements!
 
@@ -174,7 +174,7 @@ So, wrap all the different elements inside the `<div>` tags, like this:
 
 Now run the website again. It should look something like this:
 
-![website with div tags](https://cdn.hackclub.com/rescue?url=https://cloud-bvqyk1aj4.vercel.app/0image.png)
+![website with div tags](https://cdn.hackclub.com/01a28fec-842d-70c5-97ae-94d5d44fd46c/0image.png)
 
 And with this we've completed the HTML part!
 
@@ -440,7 +440,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
 **_And with this, we've finished coding our Meme-Genie! Check out what you've just built by clicking the "Run" Button at the top._**
 
-![Final Output](https://cdn.hackclub.com/rescue?url=https://cloud-8kdhhtdj0.vercel.app/0ezgif.com-gif-maker.gif)
+![Final Output](https://cdn.hackclub.com/01a28fec-8698-7c91-85cc-59230156db8e/0ezgif.com-gif-maker.gif)
 
 >Note: To save the generated meme, you can right click the meme and click "save as..."
 
@@ -475,7 +475,7 @@ If you're having trouble signing up, ask your club leader or someone on the [Hac
 
 ### Part 6: Sharing with the Community
 
-![Doge getting appreciation](https://cdn.hackclub.com/rescue?url=https://cloud-jhccbrn2s.vercel.app/0tenor.gif)
+![Doge getting appreciation](https://cdn.hackclub.com/01a28fec-89b6-7fc1-a423-289cd5b5a8fa/0tenor.gif)
 
 Now that you have finished building an awesome project, you should share it with your friends or with our world wide Hack Club Community!
 

@@ -9,7 +9,7 @@ topics: [Games, Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "2-3 hours"
-thumbnail: "/guides/story-game.webp"
+thumbnail: "https://cdn.hackclub.com/01a28fe5-d5ed-7dcc-a6b1-bfecf67eaf28/story-game.webp"
 video: "https://cdn.hackclub.com/rescue?url=https://cloud-9mn1z1s9z-hack-club-bot.vercel.app/0coose_your_own_adventure_game.mp4"
 imported: true
 ---
@@ -60,7 +60,7 @@ Here is the example code of what we're going to create!: https://replit.com/@Con
 Building a Choose Your Own Adventure Game is kinda like making a **pizza**! First, the base! The most important part, and the thing that 
 holds everything up... *drum roll please...* the storyline!
 
-![The storyline, the base of all games, is like the dough of a pizza. ](https://cdn.hackclub.com/rescue?url=https://cloud-kck0n0txs-hack-club-bot.vercel.app/0copy_of_copy_of_arial.gif)
+![The storyline, the base of all games, is like the dough of a pizza. ](https://cdn.hackclub.com/01a28ff1-b2c9-70a3-93ae-0f3e6e7ad8a8/0copy_of_copy_of_arial.gif)
 
 ## What Makes Text Based Adventure Games SO Playable?
 
@@ -78,7 +78,7 @@ So what's the most important part? Planning.
 
 ## Game Design
 
-![You need to branch out with Gane Design](https://cdn.hackclub.com/rescue?url=https://cloud-d4qej17bj-hack-club-bot.vercel.app/0story2.gif)
+![You need to branch out with Gane Design](https://cdn.hackclub.com/01a28ff1-b5a6-7074-b370-5daf0805b4cf/0story2.gif)
 
 ### Choosing a Theme or Setting! 
 
@@ -101,7 +101,7 @@ The best part is the sky's the limit! Keep brainstorming until you find somethin
 Also consider the potential story choices, depth, and player engagement.
 
 ### Planning Game Structure!
-![Planning a player's journey](https://cdn.hackclub.com/rescue?url=https://cloud-ojeynixq6-hack-club-bot.vercel.app/0untitled_design-removebg-preview.png)
+![Planning a player's journey](https://cdn.hackclub.com/01a28ff1-b812-7781-bf88-bf5c408750b6/0untitled_design-removebg-preview.png)
 
 Define what the game structure by figuring out the overall goal that players will strive to achieve. It can be finding treasure, surviving 
 on an abandoned island, solving a mystery, or saving the world!
@@ -113,7 +113,7 @@ Now figure out your player's choices. Imagine a tree, and each choice is a diffe
 points in the narrative where the player's choices will affect the outcome. 
 
 ### Characters!
-![Characters](https://cdn.hackclub.com/rescue?url=https://cloud-8yiaur9jb-hack-club-bot.vercel.app/0untitled_design__2_.gif)
+![Characters](https://cdn.hackclub.com/01a28ff1-bbb6-7b56-9cce-07e00ef761af/0untitled_design__2_.gif)
 
 This is also a good time to figure out any potential non-player characters (NPC's). These are characters that the player can interact with 
 and can make the storyline richer.  
@@ -135,11 +135,11 @@ Once you're all done writing everything up- let's start programming!
 
 
 ## Setting Up Replit
-![Replit.com Home Page](https://cdn.hackclub.com/rescue?url=https://cloud-rmnz8besq-hack-club-bot.vercel.app/0replit_sigh_up.gif) 
+![Replit.com Home Page](https://cdn.hackclub.com/01a28ff1-c01c-7d01-97ed-bb05bfcd1aa3/0replit_sigh_up.gif) 
 
 Before continuing further, make sure to set up or log in to your https://replit.com account. 
 
-![Create a New Repl](https://cdn.hackclub.com/rescue?url=https://cloud-lthzt6trl-hack-club-bot.vercel.app/0untitled_design.gif)
+![Create a New Repl](https://cdn.hackclub.com/01a28ff1-c2f8-709a-a923-d07c208d8d54/0untitled_design.gif)
 
 Once there click on 'Create a New Repl'
 
@@ -322,7 +322,7 @@ Go to the next level now!
 ##  Level 2: Sonic Sagas
 ### Adding Music and Style to your Text-Based Adventure Game
 
-![Adding music and style](https://cdn.hackclub.com/rescue?url=https://cloud-3usasijgs-hack-club-bot.vercel.app/0copy_of_arial.gif)
+![Adding music and style](https://cdn.hackclub.com/01a28ff1-c646-719c-b3b6-7e273aa8f77d/0copy_of_arial.gif)
 
 Once again, great job in finishing ***Level 1: The Storyteller's Forge***. Now we're moving on to the second layer of the **pizza**, the 
 *sauce*! A cool add-on that gives a kick of flavor! In this level, we will be learning how to add background music, sound effects, text 
@@ -552,7 +552,7 @@ Go to the next level now!
 
 ### Creating a Graphical User Interface 
 
-![Putting everything together](https://cdn.hackclub.com/rescue?url=https://cloud-8dmeqbifb-hack-club-bot.vercel.app/0arial.gif)
+![Putting everything together](https://cdn.hackclub.com/01a28ff1-cae5-7b85-b1d5-9e6ecc5113bc/0arial.gif)
 
 Once again, great job in finishing **_Level 2: Sonic Sagas_**. Now we're moving on to the third and **final** layer of the **pizza**, 
 the *cheese*! It's the thing that all of our users will get to see and experience first before the storyline, music, etc. ***THE GUI!*** 
@@ -813,7 +813,7 @@ Keep storing each part of your in `def` functions... after you're done, let's ge
 
 We've been talking a lot about windows and frames-- but what are they and what's the difference? Lastly, *how* do we *MAKE* them?
 
-![Comparing windows and frames](https://cdn.hackclub.com/rescue?url=https://cloud-p55izwnla-hack-club-bot.vercel.app/0digital.png)
+![Comparing windows and frames](https://cdn.hackclub.com/01a28ff1-cf50-7037-85ab-82d706b39b8a/0digital.png)
 
 This might sound crazy but imagine a house. The window is like an entire house. It has its own structure, windows and doors (title bar, 
 and controls), walls (size of window), etc. and it is the main thing that the user interacts with. 

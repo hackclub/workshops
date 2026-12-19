@@ -10,7 +10,7 @@ topics: [Games]
 languages: ["C#"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-qb14h5sfw.vercel.app/0screenshot__1442_.png"
+thumbnail: "https://cdn.hackclub.com/01a28fe8-09aa-7b91-b9f2-9222e9a150a9/0screenshot__1442_.png"
 imported: true
 ---
 
@@ -18,7 +18,7 @@ imported: true
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-qb14h5sfw.vercel.app/0screenshot__1442_.png" width="380" alt="Battleship Guessing Example">
+<img src="https://cdn.hackclub.com/01a28fe8-09aa-7b91-b9f2-9222e9a150a9/0screenshot__1442_.png" width="380" alt="Battleship Guessing Example">
 
 In this workshop, we're going to make a fully-functional implementation of the popular game Battleship, in C#! Ready to get started?
 
@@ -30,7 +30,7 @@ Final Demo and Code
 
 We're going to use [Repl.it](https://repl.it/~), a free, online code editor, to create the project. To get started, visit [repl.it/languages/c#](https://repl.it/languages/c#).
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-7dbilwpvc.vercel.app/0screenshot__1402_.png" width="600" alt="C# Repl">
+<img src="https://cdn.hackclub.com/01a28fe8-0c0d-73ae-968c-c157c66b3a02/0screenshot__1402_.png" width="600" alt="C# Repl">
 
 Don't worry if you've never written C# before. As long as you've written code in most languages before, you'll be able to easily pick it up!
 

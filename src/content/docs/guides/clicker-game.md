@@ -10,7 +10,7 @@ topics: [Games, Web]
 languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-a2dkhe77f.vercel.app/0screen_shot_2020-12-26_at_12.20.26_am.png"
+thumbnail: "https://cdn.hackclub.com/01a28fe8-ab01-78d0-ae9b-abaf1079a3ff/0screen_shot_2020-12-26_at_12.20.26_am.png"
 imported: true
 last_checked: "2026-12-19"
 ---
@@ -23,7 +23,7 @@ In this workshop, we'll be building a clicker game! By the end of this workshop,
 
 [Live demo](/demos/clicker-game/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/final)
 
-![A screenshot of a page with a red background and a number in the center](https://cdn.hackclub.com/rescue?url=https://cloud-hr9ez7m8r.vercel.app/0clicker.gif)
+![A screenshot of a page with a red background and a number in the center](https://cdn.hackclub.com/01a28fe8-a0ac-74a2-a312-b4626f4d412d/0clicker.gif)
 
 ## Getting started
 
@@ -74,7 +74,7 @@ Now we have our `<h1>` tag, so all we need to do is put the `count` variable ins
 
 Now, when we test, everything should work... or not? Try it out and see what happens.
 
-![A screen recording showing numbers being printed to the browser console when the page is clicked, with no page updates](https://cdn.hackclub.com/rescue?url=https://cloud-rbqvdgtkm.vercel.app/0screen_recording_2020-11-20_at_10.04.52_pm.gif)
+![A screen recording showing numbers being printed to the browser console when the page is clicked, with no page updates](https://cdn.hackclub.com/01a28fe8-a390-7ca4-aa3b-f0641b9b627e/0screen_recording_2020-11-20_at_10.04.52_pm.gif)
 
 As you can see, the variable is still being increased every time we click, which we can tell because we can see the updated count being printed to the console. But, for some reason, the page isn't updating. Why is that? Well, we have to explicitly tell React to re-render a certain component when we want to update it - otherwise, it'll stay the same as it was from the initial render when we first load the page. How do we do that? That's where the React `useState()` hook comes in. 
 
@@ -158,7 +158,7 @@ This new line initializes a variable named `count` and sets its initial value to
 
 Now let's see if everything works!
 
-![A screen recording showing a large number on a page being incremented on click](https://cdn.hackclub.com/rescue?url=https://cloud-4q8ijirlb.vercel.app/0screen_recording_2020-11-24_at_5.40.24_pm.gif)
+![A screen recording showing a large number on a page being incremented on click](https://cdn.hackclub.com/01a28fe8-a7ac-77a0-86d5-a276f97c1e9c/0screen_recording_2020-11-24_at_5.40.24_pm.gif)
 
 That's cool, but what about when we want to reset? Sure, we could just refresh the page, but that's not very elegant. Let's use the keyboard to reset `count` to 0. React components can render many times, so register this listener once with `useEffect` and remove it when the component unmounts. Make sure `useEffect` is included in the React import at the top of `App.jsx` (for example, `import React, { useEffect, useState } from 'react';`). Add this before the `return` statement.
 

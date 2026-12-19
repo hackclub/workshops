@@ -10,15 +10,15 @@ topics: [Web]
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-na8vxu9zy.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28fee-93b5-7159-a41f-179ebf8ed469/0image.png"
 imported: true
 ---
 
 Today, We'll be creating a simple bubbles map using a popular JavaScript library [`Leaflet`](https://leafletjs.com/). In fact the React version of it - [`React-Leaflet`](https://react-leaflet.js.org/).
 
-![React Leaflet's Epic Logo](https://cdn.hackclub.com/rescue?url=https://cloud-d2ma3vev0.vercel.app/0image.png)
+![React Leaflet's Epic Logo](https://cdn.hackclub.com/01a28fee-90a1-72bc-a08b-dc186fb277d5/0image.png)
 
-[![Populous Cities](https://cdn.hackclub.com/rescue?url=https://cloud-na8vxu9zy.vercel.app/0image.png)](https://9jq66.csb.app/)
+[![Populous Cities](https://cdn.hackclub.com/01a28fee-93b5-7159-a41f-179ebf8ed469/0image.png)](https://9jq66.csb.app/)
 
 Here's the [source code](https://codesandbox.io/s/populous-cities-9jq66).
 
@@ -108,7 +108,7 @@ Voila! We can see the map of the world rendered on the browser!
 
 Learn more about the [`TileLayer component`](https://react-leaflet.js.org/docs/api-components#tilelayer).
 
-![map of the world](https://cdn.hackclub.com/rescue?url=https://cloud-9rkjo4k27.vercel.app/0image.png)
+![map of the world](https://cdn.hackclub.com/01a28fee-960f-72a1-9e82-9223833e91e0/0image.png)
 
 Here, we finish building a very basic map of the world using `react-leaflet`!
 
@@ -156,7 +156,7 @@ Explanation: We create an async function `fetchCities` inside `useEffect` which 
 
 Now, we can see our data stored inside the `cities` state!
 
-![data stored inside the cities state](https://cdn.hackclub.com/rescue?url=https://cloud-hd193mw81.vercel.app/0image.png)
+![data stored inside the cities state](https://cdn.hackclub.com/01a28fee-98dd-7525-a1c8-755030672c5a/0image.png)
 
 **NOTE:** This can be seen in the console.
 
@@ -260,7 +260,7 @@ Learn more about the [`CircleMarker component`](https://react-leaflet.js.org/doc
 
 Woah! Woah! Woah! Look what you just built! We have a bubble mapped perfectly for each city and also with a varying size!
 
-![Bubble Mapped for each city](https://cdn.hackclub.com/rescue?url=https://cloud-4rqd9f1k2.vercel.app/0image.png)
+![Bubble Mapped for each city](https://cdn.hackclub.com/01a28fee-9bd2-7a50-b6a2-1c0c7406b888/0image.png)
 
 The most populous city has a bigger circle and the less populous cities have a slightly smaller circle and so on!
 
@@ -297,7 +297,7 @@ Learn more about the [`Tooltip component`](https://react-leaflet.js.org/docs/api
 
 Annnd we can see the tooltip on hover! Yippee!
 
-![Tooltip popup image](https://cdn.hackclub.com/rescue?url=https://cloud-6jxscag6y.vercel.app/0image.png)
+![Tooltip popup image](https://cdn.hackclub.com/01a28fee-9e76-7c74-a454-d4ec673b9693/0image.png)
 
 ![WOOOOOWWW](https://media.giphy.com/media/M33UV4NDvkTHa/giphy.gif)
 
@@ -395,7 +395,7 @@ First, let's remove the continuity of the map. This can be simply done by adding
 </MapContainer>
 ```
 
-![Demo after writing the following code](https://cdn.hackclub.com/rescue?url=https://cloud-5zffcevb4.vercel.app/01.gif)
+![Demo after writing the following code](https://cdn.hackclub.com/01a28fee-a204-780d-be14-f83ce08a6a0c/01.gif)
 
 YAY! We now have our map as a single layer and not as an infinite map! Exactly as we wanted!
 
@@ -451,7 +451,7 @@ Now, we'll also set the `maxBoundsViscosity` prop in the `MapContainer`. If maxB
 
 Now if you check your map, we have fixed all the little bugs and its looks much better now!
 
-![Final Demo](https://cdn.hackclub.com/rescue?url=https://cloud-gejk7ab8m.vercel.app/02.gif)
+![Final Demo](https://cdn.hackclub.com/01a28fee-a4b7-7cb0-8325-9067d3a45d60/02.gif)
 
 <details><summary>Your Final Code</summary>
 

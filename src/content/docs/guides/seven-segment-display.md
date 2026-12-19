@@ -10,7 +10,7 @@ topics: [Hardware]
 languages: ["C"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-7mie21955.vercel.app/01final_circuit.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff0-b1b9-7e86-b46c-bdc842cbc3ff/01final_circuit.png"
 imported: true
 ---
 
@@ -32,7 +32,7 @@ You will be redirected to the `Dashboard`.
 
 Now click on `Create new Circuit`.
 
-![new circuit](https://cdn.hackclub.com/rescue?url=https://cloud-gjkck0spr.vercel.app/0screenshot_2020-12-26_090325.png)
+![new circuit](https://cdn.hackclub.com/01a28ff0-ac6c-7499-80d4-e58d333e2680/0screenshot_2020-12-26_090325.png)
 
 Just click on the name at the top left and rename your project.
 
@@ -104,7 +104,7 @@ First, select the components from basic to all; by default, it will be chosen as
 
 Let us start with dragging the Arduino board.
 
-![draging](https://cdn.hackclub.com/rescue?url=https://cloud-i27ey1nq6.vercel.app/0draggin_the_arduino.gif)
+![draging](https://cdn.hackclub.com/01a28ff0-af2f-7ff7-b5e5-23803dfc7ffb/0draggin_the_arduino.gif)
 
 The next component is our seven segment display. You can get it by typing the name in the search box provided. After finding it, just drag it from there to the workspace and place it beside the Arduino board. Also, drag a push-button and 7 resistors onto the screen. You will find them just by typing the name in the search box. Drag it and place it on the workspace.
 

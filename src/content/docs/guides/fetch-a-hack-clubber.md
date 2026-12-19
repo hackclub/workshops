@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-a1hqcjanz.vercel.app/ezgif-7-3455d319b9c1.gif"
+thumbnail: "https://cdn.hackclub.com/01a28fea-7a1a-7cc2-8597-b14166074bc7/ezgif-7-3455d319b9c1.gif"
 imported: true
 ---
 
@@ -60,7 +60,7 @@ To help you out, I've prepared some starter code. Open it up with Repl.it (Googl
 
 Click `Run ➤` and you'll see what our interface is going to look like. Right now, it's just introducing me ([@sampoder](https://github.com/sampoder))
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-486h0t7p5.vercel.app/screenshot_2020-09-24_at_10.49.25_pm.png" width="450" alt="Our starter project">
+<img src="https://cdn.hackclub.com/01a28fea-7781-7bb6-b961-f0c4c40e7989/screenshot_2020-09-24_at_10.49.25_pm.png" width="450" alt="Our starter project">
 
 Next, you're going to want to open `pages/index.js`, this is where we're going to be writing all of our code for the project.
 
@@ -220,7 +220,7 @@ No peeking, the solution is:
 )}
 ```
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-a1hqcjanz.vercel.app/ezgif-7-3455d319b9c1.gif" width="450" alt="It's working!">
+<img src="https://cdn.hackclub.com/01a28fea-7a1a-7cc2-8597-b14166074bc7/ezgif-7-3455d319b9c1.gif" width="450" alt="It's working!">
 
 ### Polishing off our site ✨
 

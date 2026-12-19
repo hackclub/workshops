@@ -28,7 +28,7 @@ Goals for this workshop:
 
 Your final design looks like this:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-87w3ufs57-hack-club-bot.vercel.app/2p_final.png)
+> ![](https://cdn.hackclub.com/01a28fee-c40a-722e-8ffe-4d9411ecbf8f/2p_final.png)
 
 Here is a link to a [live demo][final_output].
 
@@ -57,19 +57,19 @@ programming ecosystem!
 
 ### 1) In a new window, open https://github.com
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-qoier551d-hack-club-bot.vercel.app/7c9_v2_setup_1.png)
+> ![](https://cdn.hackclub.com/01a28fee-c71b-79fc-b79b-23e2230885a1/7c9_v2_setup_1.png)
 
 ### 2) Create an account with a valid email
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-qoier551d-hack-club-bot.vercel.app/8c9_v2_setup_2.png)
+> ![](https://cdn.hackclub.com/01a28fee-ca18-79f7-b9b1-ba1c6a795832/8c9_v2_setup_2.png)
 
 ### 3) Click "Sign up for GitHub"
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-qoier551d-hack-club-bot.vercel.app/9c9_v2_setup_3.png)
+> ![](https://cdn.hackclub.com/01a28fee-cdc4-7d6e-a65c-c65dc491ceca/9c9_v2_setup_3.png)
 
 ### 4) Ignore everything on the page and click "Finish sign up"
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-nldkz0v6l-hack-club-bot.vercel.app/0finish_signup.png)
+> ![](https://cdn.hackclub.com/01a28fee-d260-7d8e-95c4-64125d37087d/0finish_signup.png)
 
 And now we're done creating a GitHub account!
 
@@ -80,13 +80,13 @@ Now that we have a GitHub account:
 1. Open https://jsbin.com in a new window
 2. Click "Login or Register"
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ebxsp7rxf-hack-club-bot.vercel.app/5login_or_register.gif)
+> ![](https://cdn.hackclub.com/01a28fee-d5cd-7e8f-b279-decb79b2b94b/5login_or_register.gif)
 
 ## 4) Login with GitHub
 
 Now click "Authorize application"
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-qoier551d-hack-club-bot.vercel.app/2authorize_application.png)
+> ![](https://cdn.hackclub.com/01a28fee-d8ee-756f-b47b-b3d2e475a881/2authorize_application.png)
 
 And we're all set!
 
@@ -97,25 +97,25 @@ code.
 
 Go ahead and close the popup:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-i0rf32p1a-hack-club-bot.vercel.app/2close.gif)
+> ![](https://cdn.hackclub.com/01a28fee-dc8d-763e-8efa-fb0571ce6398/2close.gif)
 
 Then delete everything on the left. We don't need it right now.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-f0vcinjqb-hack-club-bot.vercel.app/2delete.gif)
+> ![](https://cdn.hackclub.com/01a28fee-e030-7f07-8902-5b147ab5e1e5/2delete.gif)
 
 Then write your name in the text box. My name is `Jonathan Leung` so that's
 what I will write:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ebxsp7rxf-hack-club-bot.vercel.app/2jonathan_leung.gif)
+> ![](https://cdn.hackclub.com/01a28fee-e380-7146-b399-cfc6b29f82ff/2jonathan_leung.gif)
 
 Notice that what you write on the left side of the screen is reflected
 on the right.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ebxsp7rxf-hack-club-bot.vercel.app/4left.png)
+> ![](https://cdn.hackclub.com/01a28fee-e6da-7991-981e-03d096ee853e/4left.png)
 
 Note that we are writing "HTML" code.
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-87w3ufs57-hack-club-bot.vercel.app/7right.png)
+> ![](https://cdn.hackclub.com/01a28fee-ea61-7930-8272-5c90d5e5519a/7right.png)
 
 <!-- This is a link to the original image in case any changes
      want to be made in the future: ![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/portfolio/img/original.png) -->
@@ -131,11 +131,11 @@ Ah, we also need to add a description! Let's add it!
 Go ahead and write a short 1 sentence description about yourself. Don't worry
 about getting it perfect, you can always change it later!
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ob0ex4uaq-hack-club-bot.vercel.app/4welcome.gif)
+> ![](https://cdn.hackclub.com/01a28fee-edc4-76ed-a7f8-299dd1c0e68d/4welcome.gif)
 
 Hmm... It looks funny on the right side:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-ob0ex4uaq-hack-club-bot.vercel.app/2space.png)
+> ![](https://cdn.hackclub.com/01a28fee-f0f5-712f-b655-f6a674782849/2space.png)
 
 Let's understand why:
 
@@ -165,11 +165,11 @@ put it inside of a heading tag, like so:
 
 Let's try it:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-nldkz0v6l-hack-club-bot.vercel.app/6heading.gif)
+> ![](https://cdn.hackclub.com/01a28fee-f454-710f-8fec-ab0120c95869/6heading.gif)
 
 And voila! This is our result:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-nldkz0v6l-hack-club-bot.vercel.app/4heading_result.png)
+> ![](https://cdn.hackclub.com/01a28fee-f7d6-7753-bab4-1c40d6fcc4a9/4heading_result.png)
 
 Hey, look, it's all big and bold!
 
@@ -182,7 +182,7 @@ least important.
 
 If we write out all the tags (don't bother doing this):
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-nldkz0v6l-hack-club-bot.vercel.app/3h1_through_h6.png)
+> ![](https://cdn.hackclub.com/01a28fee-fa38-7dc9-9197-d2d2521e06e5/3h1_through_h6.png)
 
 we see that the closer the tag is to h1, the larger the text.
 
@@ -204,13 +204,13 @@ Note that many HTML tags have both an "opening" and "closing tag"
 
 Now we need to put the description in the appropriate tag:
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-f0vcinjqb-hack-club-bot.vercel.app/3description_next.png)
+> ![](https://cdn.hackclub.com/01a28fee-fd1c-75d8-83f0-5eae1bd70ce2/3description_next.png)
 
 ## The HTML Paragraph Tag
 
 When you look at a different website, say the Wall Street Journal, we can see
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-nldkz0v6l-hack-club-bot.vercel.app/5heading_wsj.png)
+> ![](https://cdn.hackclub.com/01a28fee-ffd8-7716-bd08-5d5989ce9003/5heading_wsj.png)
 
 > ![](https://cdn.hackclub.com/rescue?url=https://cloud-87w3ufs57-hack-club-bot.vercel.app/4paragraph_wsj.png)
 
@@ -230,7 +230,7 @@ Like so:
 
 It doesn't look like much changed but it has!
 
-> ![](https://cdn.hackclub.com/rescue?url=https://cloud-87w3ufs57-hack-club-bot.vercel.app/2p_final.png)
+> ![](https://cdn.hackclub.com/01a28fee-c40a-722e-8ffe-4d9411ecbf8f/2p_final.png)
 
 ## Adding the image
 

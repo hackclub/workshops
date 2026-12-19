@@ -22,7 +22,7 @@ The **XIAO ESP32-C3** is a tiny computer called a microcontroller (MCU). It runs
 
 Press **A** to open the symbol library and search for `XIAO-ESP32-C3`. Click it, then click anywhere on the sheet to place it.
 
-![The XIAO-ESP32-C3 placed on the schematic sheet.](/guides/tamagotchi/schematic-xiao.png)
+![The XIAO-ESP32-C3 placed on the schematic sheet.](https://cdn.hackclub.com/01a28fe5-4d57-79b2-8bda-32b1de3f9790/schematic-xiao.png)
 
 ### Power symbols
 
@@ -47,7 +47,7 @@ Next, connect the rest of the power pins the same way:
 
 When you're done, it should look like this:
 
-![The XIAO with its power pins connected to +5V, GND, +3V3 and +BATT symbols.](/guides/tamagotchi/schematic-power.png)
+![The XIAO with its power pins connected to +5V, GND, +3V3 and +BATT symbols.](https://cdn.hackclub.com/01a28fe5-4e47-7369-91f2-123ddb941f84/schematic-power.png)
 
 ## Add the screen
 
@@ -62,7 +62,7 @@ Now we need to connect the screen:
 
 Pin 5 on the microcontroller is SDA and pin 6 is SCL. These are the XIAO's I2C pins, so make sure the screen's SDA goes to pin 5 and its SCL goes to pin 6!
 
-![The OLED screen connected to the XIAO and the power symbols.](/guides/tamagotchi/schematic-oled.png)
+![The OLED screen connected to the XIAO and the power symbols.](https://cdn.hackclub.com/01a28fe5-4ee4-7697-8f4a-a935118eb6c1/schematic-oled.png)
 
 **What are SDA, SCL, and GND?**
 
@@ -81,7 +81,7 @@ Press **W** to start drawing wires:
 - Connect one side of each button to a `GND` symbol.
 - Connect the other side of **SW1** to **D1** (pin 2), **SW2** to **D2** (pin 3), and **SW3** to **D3** (pin 4) on the XIAO.
 
-![Three SW_Push buttons wired to GND and to pins D1, D2 and D3 of the XIAO.](/guides/tamagotchi/schematic-buttons.png)
+![Three SW_Push buttons wired to GND and to pins D1, D2 and D3 of the XIAO.](https://cdn.hackclub.com/01a28fe5-4fd6-72ad-be0e-ed50722812b2/schematic-buttons.png)
 
 **What is a GPIO pin?**
 
@@ -133,7 +133,7 @@ Click a part on the left, then double-click its footprint on the right to assign
 
 Your window should look like this when you're done:
 
-![The Assign Footprints window with a footprint assigned to every part.](/guides/tamagotchi/assign-footprints.jpg)
+![The Assign Footprints window with a footprint assigned to every part.](https://cdn.hackclub.com/01a28fe5-5056-725d-827b-447ea19703a0/assign-footprints.jpg)
 
 Click **Apply, Save Schematic & Continue**, then press **OK**.
 
@@ -141,7 +141,7 @@ Click **Apply, Save Schematic & Continue**, then press **OK**.
 
 Your schematic should look like this:
 
-![The finished schematic, with the battery connected and no-connect flags on the unused pins.](/guides/tamagotchi/schematic-final.png)
+![The finished schematic, with the battery connected and no-connect flags on the unused pins.](https://cdn.hackclub.com/01a28fe5-5153-7838-a82c-253b509d8691/schematic-final.png)
 
 - ☐ Every part is wired
 - ☐ Unused pins have X flags

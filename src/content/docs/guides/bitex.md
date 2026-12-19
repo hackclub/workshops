@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "CSS", "HTML"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-cf7gkmekh.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28fe8-0e99-7361-bff0-324835f07370/0image.png"
 imported: true
 last_checked: "2026-12-19"
 ---
@@ -27,7 +27,7 @@ Today we'll be building a simple chrome extension which is based on web technolo
 
 Here's how it will look like:
 
-![Demo of how our extension will look like](https://cdn.hackclub.com/rescue?url=https://cloud-cf7gkmekh.vercel.app/0image.png)
+![Demo of how our extension will look like](https://cdn.hackclub.com/01a28fe8-0e99-7361-bff0-324835f07370/0image.png)
 
 Here's the source code.
 
@@ -55,7 +55,7 @@ If there is something which is really important for any chrome extension, then i
 
 First, click on `'Add file'`.
 
-![visual guide to creating manifest](https://cdn.hackclub.com/rescue?url=https://cloud-7l16l8dgo.vercel.app/0image.png)
+![visual guide to creating manifest](https://cdn.hackclub.com/01a28fe8-1129-713e-b72c-c98e60cbf490/0image.png)
 
 Then, name your file as `manifest.json`.
 
@@ -90,7 +90,7 @@ The popup fetches prices from CoinGecko, so declare that API host in `host_permi
 
 And with this, we finish building our manifest!
 
-![done!](https://cdn.hackclub.com/rescue?url=https://cloud-6zi5qojcb.vercel.app/0image.png)
+![done!](https://cdn.hackclub.com/01a28fe8-13e3-7b31-a5ca-ae6d7e43202a/0image.png)
 
 ### 2) HTML
 
@@ -108,13 +108,13 @@ Let's start building the UI for our extension. Building an extension's UI is no 
 
 **NOTE:** Download `bitcoin.png` from [here](https://cdn.hackclub.com/rescue?url=https://cloud-94v45750t.vercel.app/0image.png) and simply drag and drop it into your repl!
 
-![demo on how to drag and drop files in repl.it](https://cdn.hackclub.com/rescue?url=https://cloud-hv94fl1nv.vercel.app/01.gif)
+![demo on how to drag and drop files in repl.it](https://cdn.hackclub.com/01a28fe8-1662-7175-8713-69871dd2f65f/01.gif)
 
 We simply create a `div` element containing a heading, an image and also another `div` which will display `Loading...` for now.
 
 You should see something like this in your preview window:
 
-![Demo of the code written so far](https://cdn.hackclub.com/rescue?url=https://cloud-gxzis4tsg.vercel.app/0image.png)
+![Demo of the code written so far](https://cdn.hackclub.com/01a28fe8-18b3-72fa-80ad-d74f40326b80/0image.png)
 
 What mess have we created! It definitely needs some styles! Let's add CSS in the next section!
 
@@ -165,7 +165,7 @@ Here, we simply set its font family to `Merriweather` and its font size is set t
 
 Yay! Now we have a far better UI compared to what we had earlier!
 
-![live demo of code written so far](https://cdn.hackclub.com/rescue?url=https://cloud-ljmv9ffqq.vercel.app/0image.png)
+![live demo of code written so far](https://cdn.hackclub.com/01a28fe8-1acd-7fa2-9235-8ebc4da4c9cc/0image.png)
 
 ### 4) JavaScript
 
@@ -345,7 +345,7 @@ fetchData();
 
 If you `RUN` this code, you should see something like this!
 
-![Preview of the code written so far](https://cdn.hackclub.com/rescue?url=https://cloud-m1crtq110.vercel.app/0image.png)
+![Preview of the code written so far](https://cdn.hackclub.com/01a28fe8-1d79-76e7-9540-c0fd67ece67a/0image.png)
 
 We haven't yet implemented the CSS for the classes `increased` and `decreased` due to which we don't see the green/red color for the price change percentage. Let's do that finally!
 
@@ -369,7 +369,7 @@ The `increased` class gets a greenish color and similarly, the `decreased` class
 
 Now if you `RUN` the code, you'll see that everything works perfectly as we expected!
 
-![Demo of code written so far](https://cdn.hackclub.com/rescue?url=https://cloud-cf7gkmekh.vercel.app/0image.png)
+![Demo of code written so far](https://cdn.hackclub.com/01a28fe8-0e99-7361-bff0-324835f07370/0image.png)
 
 And now its finally time to turn this into an extension!
 
@@ -379,21 +379,21 @@ And now its finally time to turn this into an extension!
 
 First we'll need to download our code. For this, simply click on the 3 vertical dots on the left and select the option `Download as zip`.
 
-![visual tutorial on how to do it](https://cdn.hackclub.com/rescue?url=https://cloud-5vz6fh264.vercel.app/0image.png)
+![visual tutorial on how to do it](https://cdn.hackclub.com/01a28fe8-2011-78d4-b8a9-3581c06a0abb/0image.png)
 
 Once you have download the zip file. Extract it. It will then give you a folder of your repl's name with our code inside!
 
 Next, navigate to `chrome://extensions` in your chrome browser. You'll see a list of all your installed extensions!
 
-![image of chrome extensions page](https://cdn.hackclub.com/rescue?url=https://cloud-36ht9ja6n.vercel.app/0image.png)
+![image of chrome extensions page](https://cdn.hackclub.com/01a28fe8-225f-761b-ace8-2f47ac8da131/0image.png)
 
 On the top right corner, make sure you have `Developer mode` turned on. If not, make sure you turn it on!
 
-![developer mode image](https://cdn.hackclub.com/rescue?url=https://cloud-q7rpbmt3e.vercel.app/0image.png)
+![developer mode image](https://cdn.hackclub.com/01a28fe8-24ea-7f2c-956f-4c4166837ad2/0image.png)
 
 Now you'll see 3 new options popped up! Click on the `Load unpacked` option and select the folder containing your code!
 
-![Load unpacked option](https://cdn.hackclub.com/rescue?url=https://cloud-btsj473k8.vercel.app/0image.png)
+![Load unpacked option](https://cdn.hackclub.com/01a28fe8-272d-78e0-be45-d6fe96218dcf/0image.png)
 
 And there we go! We successfully installed our extension into our chrome browser! Now you'll be able to see your extension's icon in the chrome toolbar!
 

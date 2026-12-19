@@ -37,47 +37,47 @@ Then download the Cayenne app from the Google Play Store or Apple Store, or you 
 
 1. Create your free account.
 
-![Cayenne Sign In](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/4cayenne_sign_in.png)
+![Cayenne Sign In](https://cdn.hackclub.com/01a28fe9-261d-7a64-8384-c86cd5943124/4cayenne_sign_in.png)
 
 2. Click the **+** on the right top side to add new devices.
 
-![Cayenne List](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/3cayenne_list.png)
+![Cayenne List](https://cdn.hackclub.com/01a28fe9-28a6-7603-b676-1811b7167e91/3cayenne_list.png)
 
 3. Select the Raspberry Pi icon
 
-![Add Device](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/0add_device.png)
+![Add Device](https://cdn.hackclub.com/01a28fe9-2adf-77be-a500-c2e466d9040d/0add_device.png)
 
 4. Follow the instructions and search for your Raspberry Pi
 
-![My Devices](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/9my_devices.png)
+![My Devices](https://cdn.hackclub.com/01a28fe9-2d0d-7c5f-ab51-0ba240d85dc4/9my_devices.png)
 
-![Looking for Devices](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/8looking_for_devices.png)
+![Looking for Devices](https://cdn.hackclub.com/01a28fe9-2f9d-75a9-ba01-06a43559f024/8looking_for_devices.png)
 
 5. Cayenne will automatically detect your Raspberry Pi. If it did not automatically connect you, you can also manually type in the IP address of your Pi. See [this workshop](../remote-viewing-raspi/) for how to find your IP address.
 
-![Your Raspberry Pi](https://cdn.hackclub.com/rescue?url=https://cloud-6hpcu9pdc-hack-club-bot.vercel.app/3your_raspi.png)
+![Your Raspberry Pi](https://cdn.hackclub.com/01a28fe9-3283-7913-b0de-64a618a7d2fb/3your_raspi.png)
 
 6. Select your Raspberry Pi and click setup. This will then initialize the installation of required files on to the Raspberry Pi.
 
-![Setup Button](https://cdn.hackclub.com/rescue?url=https://cloud-6hpcu9pdc-hack-club-bot.vercel.app/2setup_button.png)
+![Setup Button](https://cdn.hackclub.com/01a28fe9-34cc-7ab1-8c22-b53a6e7eb991/2setup_button.png)
 
 7. It will take 5 min or so to complete this setup. You can go enjoy a a nice afternoon snack while you wait, or you can just sit back and relax.
 
-![Installing Libraries](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/7installing_libraries.png)
+![Installing Libraries](https://cdn.hackclub.com/01a28fe9-36fb-74de-8005-c10659743a91/7installing_libraries.png)
 
 8. Once it is done, select your device from the interface.
 
-![Select Device](https://cdn.hackclub.com/rescue?url=https://cloud-6hpcu9pdc-hack-club-bot.vercel.app/1select_device.png)
+![Select Device](https://cdn.hackclub.com/01a28fe9-3932-7385-8d9b-5913bcb8bf94/1select_device.png)
 
 9. You will be able to see various parameters on the screen, and on the other tab you can see the state and details about GPIO.
 
-![Device Dashboard](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/6device_dashboard.png)
+![Device Dashboard](https://cdn.hackclub.com/01a28fe9-3b7d-7b6b-8fdb-833572251531/6device_dashboard.png)
 
-![Pin Dashboard](https://cdn.hackclub.com/rescue?url=https://cloud-6hpcu9pdc-hack-club-bot.vercel.app/0pin_dashboard.png)
+![Pin Dashboard](https://cdn.hackclub.com/01a28fe9-3dc2-73af-b19d-2a71bab52b3d/0pin_dashboard.png)
 
 10. Now connect your LED to your Raspberry Pi using a breadboard and two jumper wires. Follow the diagram below.
 
-![Circuit](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/5circuit.png)
+![Circuit](https://cdn.hackclub.com/01a28fe9-4040-75ea-9d41-ef3937bdc18b/5circuit.png)
 
 Positive end of the LED should be connected to GPIO 17 of Raspberry Pi. The negative end can be connected to any of the GND available in the Raspberry Pi.
 
@@ -87,7 +87,7 @@ Follow the Raspberry Pi GPIO specification sheet for clarification.
 
 11. Click the + icon on the top right section of the first tab and select light from the actuators and then light switch.
 
-![Add Light](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/1add_light_1.png)
+![Add Light](https://cdn.hackclub.com/01a28fe9-42ee-75ef-8128-5771bd02431a/1add_light_1.png)
 
 12. Fill in the information needed as specified below:
 
@@ -99,7 +99,7 @@ Follow the Raspberry Pi GPIO specification sheet for clarification.
 - Leave the other two fields as is.
 - Then click add button below.
 
-![Add Light 2](https://cdn.hackclub.com/rescue?url=https://cloud-41hi5qh48-hack-club-bot.vercel.app/2add_light_2.png)
+![Add Light 2](https://cdn.hackclub.com/01a28fe9-45b2-7d87-bbbb-5a9df34f96a8/2add_light_2.png)
 
 That's it, you have successfully configured your Raspberry Pi. A button should appear on the interface. Now click that button that you have created, and you should see the LED turning ON! 💡
 

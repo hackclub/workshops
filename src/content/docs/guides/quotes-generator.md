@@ -10,14 +10,14 @@ topics: [Web]
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-kuvixvb93.vercel.app/0quotes-generator.png"
+thumbnail: "https://cdn.hackclub.com/01a28fef-c1cf-7db5-aed3-e27e874c3911/0quotes-generator.png"
 imported: true
 last_checked: "2026-12-19"
 ---
 
 In this workshop, we'll be building a random quotes generator using an API in React. By the end of it, you'll have learned about handling APIs in React, as well as some cool concepts like React Hooks!
 
-[![Quotes Generator](https://cdn.hackclub.com/rescue?url=https://cloud-fl1p1zjes.vercel.app/0image.png)](https://rzfit.csb.app/)
+[![Quotes Generator](https://cdn.hackclub.com/01a28fef-a942-7f8b-8358-9bfd8d659a31/0image.png)](https://rzfit.csb.app/)
 
 Here's the [source code](https://codesandbox.io/s/random-quotes-generator-rzfit).
 
@@ -37,7 +37,7 @@ To get started, go to this [starter code](https://codesandbox.io/s/quotesgenerat
 
 Let's first have a look at our project's starter code.
 
-![image of directories in our project](https://cdn.hackclub.com/rescue?url=https://cloud-9ne6wtuvp.vercel.app/0image.png)
+![image of directories in our project](https://cdn.hackclub.com/01a28fef-abb1-775a-a765-31ecf6c4888b/0image.png)
 
 First, there are 2 main directories and a `package.json` file. We'll ignore the `package.json` file for now and let's have a look at the 2 directories, namely, `public/` and `src/`.
 
@@ -87,17 +87,17 @@ We built a very basic UI for our project and everything is self-explanatory here
 
 This is what your preview window should look like:
 
-![Preview window](https://cdn.hackclub.com/rescue?url=https://cloud-1ugc07d1z.vercel.app/0image.png)
+![Preview window](https://cdn.hackclub.com/01a28fef-ae65-780b-bab8-255d4d4c3d8d/0image.png)
 
 ### 3) API Call
 
 Basically, we'll be making an API request to a url which will return us a json of quotes and their authors. Then we'll store this data in a state using the `useState` hook so we can re-render our component whenever it changes.
 
-![useState's epic picture](https://cdn.hackclub.com/rescue?url=https://cloud-90fxjk0al.vercel.app/0image.png)
+![useState's epic picture](https://cdn.hackclub.com/01a28fef-b108-70bb-9fb7-07621d4035a4/0image.png)
 
 The url where we will make the request is `https://type.fit/api/quotes`. If you open this link in the browser, you'll see a json file full of quotes!
 
-![What you see in the browser](https://cdn.hackclub.com/rescue?url=https://cloud-h7wzq13xb.vercel.app/0image.png)
+![What you see in the browser](https://cdn.hackclub.com/01a28fef-b39a-7dcb-811b-76b15c6aa384/0image.png)
 
 Let's start working with it.
 
@@ -121,7 +121,7 @@ Explanation: We create a `url` variable using `const` so its value never changes
 
 Now let's write a function which will make the API request and fetch the data from that URL. We'll use `async functions` because it will return us a promise. We'll also use `await` inside the `async function`.
 
-![Image of async await which looks cool](https://cdn.hackclub.com/rescue?url=https://cloud-b58j7jpbu.vercel.app/0image.png)
+![Image of async await which looks cool](https://cdn.hackclub.com/01a28fef-b621-716e-8a6b-3814579f9090/0image.png)
 
 The `await` operator is used to wait for a `Promise` to either resolve or reject. It can only be used inside an `async function`.
 
@@ -147,7 +147,7 @@ Explanation: Inside our `async` function, we add a `try` / `catch` block, which 
 
 The `catch` block will simply catch an error (if any) and then log it to the console.
 
-![try catch example](https://cdn.hackclub.com/rescue?url=https://cloud-oxjmrq4w2.vercel.app/0image.png)
+![try catch example](https://cdn.hackclub.com/01a28fef-b91c-7112-8968-c3d4b9fec11b/0image.png)
 
 Our `async` function is complete and we can now use the data we got from the API request.
 
@@ -225,7 +225,7 @@ export default function App() {
 
 The next thing we want to implement is that we want to get a random quote everytime our website is loaded. This can easily be done by creating a `useEffect` hook inside our component, calling our `getQuotes()` function in it and passing an empty dependency array to it.
 
-![useEffect's photo](https://cdn.hackclub.com/rescue?url=https://cloud-q749otmin.vercel.app/0image.png)
+![useEffect's photo](https://cdn.hackclub.com/01a28fef-bbbd-7147-9d91-5a723687cece/0image.png)
 
 **Note:** Make sure you import `useEffect` from `react`.
 
@@ -316,7 +316,7 @@ export default function App() {
 </details>
 
 This what our project looks like:
-![Final Preview](https://cdn.hackclub.com/rescue?url=https://cloud-i1q4mn5yo.vercel.app/0final_preview.gif)
+![Final Preview](https://cdn.hackclub.com/01a28fef-bf20-7662-acd0-4b3c5757ba04/0final_preview.gif)
 
 Yay! We are done! We learnt how to handle APIs in React and we built a simple but sweet random quotes generator!!
 

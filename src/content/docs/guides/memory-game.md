@@ -20,7 +20,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Memory Game, also known as Matching Game, is a simple card game where you need to match pairs by turning over two cards at a time. In this workshop, we are going to build a simple memory game using JavaScript. Take a peek at the final project and the code.
 
-![Final Project](https://cdn.hackclub.com/rescue?url=https://cloud-lrj071vrh.vercel.app/0memory_game.gif)
+![Final Project](https://cdn.hackclub.com/01a28fec-8e9e-7398-9356-db9ddafbf365/0memory_game.gif)
 
 Live demo and source code.
 
@@ -36,7 +36,7 @@ Live demo and source code.
 
 ## Prerequisites
 
-![prerequisites](https://cdn.hackclub.com/rescue?url=https://cloud-h9glprsfs.vercel.app/0prerequisites.png)
+![prerequisites](https://cdn.hackclub.com/01a28fec-918c-70b8-a0ff-16215d655632/0prerequisites.png)
 You should have basic knowledge of HTML5, CSS3, and JavaScript. We will use some in-built functions of JavaScript. Also, the styling will be as simple as possible.
 
 ## Setup
@@ -45,7 +45,7 @@ You should have basic knowledge of HTML5, CSS3, and JavaScript. We will use some
 
 Fork the starter repl here. Your development environment will be ready in a few seconds!
 
-![Repl](https://cdn.hackclub.com/rescue?url=https://cloud-oyhes1lns.vercel.app/0memory-game-starter.png)
+![Repl](https://cdn.hackclub.com/01a28fec-9462-79b5-9ff4-c00b15da856e/0memory-game-starter.png)
 
 It contains an empty `index.html` file linked with `style.css` and `script.js` files.
 
@@ -95,7 +95,7 @@ Create a `div` element with a class of `board`. We will create the game board us
 
 Click the Run button to check your output, whether all the tags are working.
 
-![CSS output](https://cdn.hackclub.com/rescue?url=https://cloud-mv8zkaxw2.vercel.app/0screenshot_2020-10-31_133838.png)
+![CSS output](https://cdn.hackclub.com/01a28fec-971c-74e5-962c-a9b6b73c9776/0screenshot_2020-10-31_133838.png)
 
 All the styles are prewritten in the starter template. You will see this kind of output. 👆
 
@@ -256,7 +256,7 @@ Press the run button and see your game board.
 
 It looks like this with all the cards turned down (i.e., placeholder images).
 
-![Temporary output](https://cdn.hackclub.com/rescue?url=https://cloud-2vppbtbp1.vercel.app/0jsop.png)
+![Temporary output](https://cdn.hackclub.com/01a28fec-9ae9-7958-938e-f4fa5c87ba15/0jsop.png)
 
 ## Flip Card
 
@@ -366,11 +366,11 @@ function flipCard() {
 Don't forget to uncomment the event-listener of the card.
 Comment the `if` statement in the `flipCard` function and check whether the images are changing or not. The output works like this.
 
-![Flip card](https://cdn.hackclub.com/rescue?url=https://cloud-odqx6kfb8.vercel.app/0flipcard.gif)
+![Flip card](https://cdn.hackclub.com/01a28fec-9f2f-7901-919e-a82fadbe05c5/0flipcard.gif)
 
 We created a flippable game board.
 
-![Wooo!!](https://cdn.hackclub.com/rescue?url=https://cloud-bos4syje4.vercel.app/0woo__.gif)
+![Wooo!!](https://cdn.hackclub.com/01a28fec-a326-79d1-9f86-53fbe438f329/0woo__.gif)
 
 Now that we have flipping cards let's handle the matching logic.
 
@@ -411,7 +411,7 @@ else if (cardsClicked[0] === cardsClicked[1]) {
 
 Once we have a match, the blank cards are still "clickable", which's a flaw as far as user experience goes.
 
-![clickable](https://cdn.hackclub.com/rescue?url=https://cloud-fmitdekvd.vercel.app/0removeevent.gif)
+![clickable](https://cdn.hackclub.com/01a28fec-a728-7a1d-8ae3-5405becca3f8/0removeevent.gif)
 
 So we have to remove the "click" event listener of the matched pairs. The [removeEventListener()](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener) method removes from the EventTarget an event listener previously registered.
 
@@ -511,11 +511,11 @@ cardArray.sort(() => 0.5 - Math.random())
 
 Finally, we finished our memory game.
 
-![Hooray!!!](https://cdn.hackclub.com/rescue?url=https://cloud-4ddhwjoi2.vercel.app/0hooray.gif)
+![Hooray!!!](https://cdn.hackclub.com/01a28fec-aa91-797c-90c7-b1832d8923e0/0hooray.gif)
 
 Check the final code here.
 
-![final output](https://cdn.hackclub.com/rescue?url=https://cloud-cz47beweb.vercel.app/0final-memory-game.gif)
+![final output](https://cdn.hackclub.com/01a28fec-ae15-7132-b6a4-cc569a500e24/0final-memory-game.gif)
 
 ## Hacking
 

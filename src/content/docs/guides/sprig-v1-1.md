@@ -41,7 +41,7 @@ Below are instructions for assembling your Sprig console.
 
 4. Turn the board over, and put the clear plastic backings on. The first piece should have a D-pad cutout; the solid piece should be on top. The screw holes and D-pad cutout may need to be cleared out - you can use the included allen wrench to break off any excess plastic from the holes. Make sure to peel off the protective film on the front and back of each piece!
 
-![Photo of a protective plastic film being peeled off of an acrylic piece](https://cdn.hackclub.com/rescue?url=https://cloud-6po09tv9d-hack-club-bot.vercel.app/3peel-plastic.jpg)
+![Photo of a protective plastic film being peeled off of an acrylic piece](https://cdn.hackclub.com/01a28ff1-7d4a-71d2-b6fa-f4656fca4aa7/3peel-plastic.jpg)
 
 
 

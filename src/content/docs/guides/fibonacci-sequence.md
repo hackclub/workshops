@@ -10,7 +10,7 @@ topics: [Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-97au21fhb.vercel.app/0fibonacci-test2.png"
+thumbnail: "https://cdn.hackclub.com/01a28fea-7dbf-7fc5-9918-c715c912bd75/0fibonacci-test2.png"
 imported: true
 last_checked: 2026-12-19
 ---
@@ -21,13 +21,13 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop, we will walk through how to build **a Fibonacci graph generator!**
 
-![Fibonacci graph](https://cdn.hackclub.com/rescue?url=https://cloud-97au21fhb.vercel.app/0fibonacci-test2.png)
+![Fibonacci graph](https://cdn.hackclub.com/01a28fea-7dbf-7fc5-9918-c715c912bd75/0fibonacci-test2.png)
 
 The Fibonacci sequence is a peculiar series of numbers from classical mathematics that has found applications in advanced mathematics, nature, statistics, and computer science.
 
 The Fibonacci sequence is a series of numbers where a number is the addition of the last two numbers, starting with 0, and 1. 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55… and so on.
 
-![pascals triangle](https://cdn.hackclub.com/rescue?url=https://cloud-jdkgsy3xx.vercel.app/02-pascals-triangle-science-photo-library.jpg)
+![pascals triangle](https://cdn.hackclub.com/01a28fea-8036-70c8-9a4e-0371edbc0dae/02-pascals-triangle-science-photo-library.jpg)
 
 You may have seen Pascal's Triangle in math class. The diagonals in Pascal's triangle add up to the Fibonacci sequence.
 
@@ -39,7 +39,7 @@ Final demo and code
 
 ## Getting started
 
-![Create a repl](https://cdn.hackclub.com/rescue?url=https://cloud-dqnxiplyi.vercel.app/0fibo-repl.png)
+![Create a repl](https://cdn.hackclub.com/01a28fea-8289-73de-befd-3ccd811a08e8/0fibo-repl.png)
 
 We're going to be using [Repl.it](https://repl.it), a free, online code editor, to code our project. To get started, visit [repl.it/languages/python3](https://repl.it/languages/python3). Your coding environment will spin up instantly!
 
@@ -218,7 +218,7 @@ def arcLine(n, length, angle):
 
 And here is the golden curve it generates!
 
-![Golden Curve with rectangles](https://cdn.hackclub.com/rescue?url=https://cloud-97au21fhb.vercel.app/0fibonacci-test2.png)
+![Golden Curve with rectangles](https://cdn.hackclub.com/01a28fea-7dbf-7fc5-9918-c715c912bd75/0fibonacci-test2.png)
 
 
 ## Invoking the functions

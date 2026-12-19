@@ -10,13 +10,13 @@ topics: [AI]
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-h61jcon63.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28fe9-d5be-7f65-ad28-badf1928e346/0image.png"
 imported: true
 ---
 
 Have you seen all the hype around machine learning and wondered what it's about and how to get started? Well, you're in the right place. In this workshop, we will be training a simple machine learning model to classify handwritten digits.
 
-![overview of different stages/phases of tutorial](https://cdn.hackclub.com/rescue?url=https://cloud-h61jcon63.vercel.app/0image.png)
+![overview of different stages/phases of tutorial](https://cdn.hackclub.com/01a28fe9-d5be-7f65-ad28-badf1928e346/0image.png)
 
 ## Getting Started
 
@@ -75,7 +75,7 @@ y_train original shape (60000,)
 
 Code in Colab is separatered into "cells", so you can separate the code you write and work with different data at different stages. Let's create a new code cell by hovering your mouse on the bottom of the current code cell:
 
-![gif showing creating a new cell](https://cdn.hackclub.com/rescue?url=https://cloud-hhas3ruy1.vercel.app/0screen_recording_2021-01-18_at_5.44.07_pm.gif)
+![gif showing creating a new cell](https://cdn.hackclub.com/01a28fe9-d99f-709f-affd-a1d69e5b89b1/0screen_recording_2021-01-18_at_5.44.07_pm.gif)
 
 Before preparing the dataset, let us look at some samples of training data. When approaching machine learning problems, visualizing data, when possible, is a great thing to do since it gives useful insights. We can do this using Matplotlib, a Python library that allows us to create simple plots and images from mathematical data.
 
@@ -162,7 +162,7 @@ As you can see, each image is a matrix of size 28 pixels by 28 pixels. Each pixe
 
 ### Preparing the Data for Training
 
-![diagram showing converting 28x28 image to 784 vector](https://cdn.hackclub.com/rescue?url=https://cloud-iyr53pwod.vercel.app/0image.png)
+![diagram showing converting 28x28 image to 784 vector](https://cdn.hackclub.com/01a28fe9-dbae-7c6f-88f9-d818e0931105/0image.png)
 
 The neural network will take a single vector for training, so the 28x28 images have to be changed into a single 784 dimensional vector. Also we must normalize the pixel values to be from [0->1] instead of [0->255].
 
@@ -371,7 +371,7 @@ print(Y_train[0])
 
 Now we will build our neural network. The high-level tf.keras API makes this part much easier and does the heavy lifting for us. We will use a simple 3 layer fully-connected network.
 
-![neural network diagram](https://cdn.hackclub.com/rescue?url=https://cloud-b5i7d98ox.vercel.app/0image.png)
+![neural network diagram](https://cdn.hackclub.com/01a28fe9-ddc1-75f1-b28e-f6feafc4b1d2/0image.png)
 
 In a new cell, add:
 

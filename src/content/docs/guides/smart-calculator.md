@@ -10,7 +10,7 @@ topics: [Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-p6k9fe5b9.vercel.app/0smart-calc.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff1-0e3b-71d3-aa41-c79881f2d913/0smart-calc.png"
 imported: true
 last_checked: 2026-12-19
 ---
@@ -23,7 +23,7 @@ In this workshop, we are going to make a calculator which can add, multiply, div
 
 For example: *Hey calc, can you give me the lcm of 9 and 3* and it will provide you with the LCM (least common multiple) of those two numbers.
 
-![How it works](https://cdn.hackclub.com/rescue?url=https://cloud-aqhjdvc7o.vercel.app/0how-calc-works.png)
+![How it works](https://cdn.hackclub.com/01a28ff1-0bd0-72fc-81ac-c2ecdf8674c4/0how-calc-works.png)
 
 Final Product and Code
 

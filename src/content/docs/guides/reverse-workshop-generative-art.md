@@ -14,7 +14,7 @@ imported: true
 
 Let's create something like this:
 
-![Workshop's target project](https://cdn.hackclub.com/rescue?url=https://cloud-7m2tx179d-hack-club-bot.vercel.app/0gif1.gif)
+![Workshop's target project](https://cdn.hackclub.com/01a28ff0-4661-71e4-ba15-c0711f3c5c93/0gif1.gif)
 
 This is another reverse workshop, instead of telling you how to make something step-by-step I'm going to give you some inspiration and the materials you need to make it.
 

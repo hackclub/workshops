@@ -10,7 +10,7 @@ topics: [Games]
 languages: ["C#"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-qziue462l.vercel.app/0screenshot__1420_.png"
+thumbnail: "https://cdn.hackclub.com/01a28fec-6a96-720d-843b-75042991a217/0screenshot__1420_.png"
 imported: true
 ---
 
@@ -18,7 +18,7 @@ imported: true
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-qziue462l.vercel.app/0screenshot__1420_.png" width="380" alt="Mad Libs Example">
+<img src="https://cdn.hackclub.com/01a28fec-6a96-720d-843b-75042991a217/0screenshot__1420_.png" width="380" alt="Mad Libs Example">
 
 Mad Libs is a fun game to play with friends (KEEP THE RESPONSES PG!), so let's create our own. Don't worry, I'll walk you through it, so you can become the world's second funniest person (I'm the first).
 
@@ -30,7 +30,7 @@ Check out the demo and final code!
 
 We're going to use [Repl.it](https://repl.it/~), a free, online code editor, to create the project. Get started by visiting [repl.it/languages/csharp](https://repl.it/languages/csharp).
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-7dbilwpvc.vercel.app/0screenshot__1402_.png" width="600" alt="C# Repl">
+<img src="https://cdn.hackclub.com/01a28fe8-0c0d-73ae-968c-c157c66b3a02/0screenshot__1402_.png" width="600" alt="C# Repl">
 
 ## Creating a New Text File
 
@@ -38,7 +38,7 @@ We're creating a new text file in order to put our Mad Libs prompt in. A text fi
 
 Create a new file and name it `madlib.txt`. Put in your own prompt and surround the things that you want to ask the user with asterisks (\*).
 
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-7epyavre2.vercel.app/0screenshot__1403_.png" width="900" alt="Creating New Text File">
+<img src="https://cdn.hackclub.com/01a28fec-6d51-7224-8e51-6fc4a240e1e6/0screenshot__1403_.png" width="900" alt="Creating New Text File">
 
 ## Initial Statements
 

@@ -39,7 +39,7 @@ All Chrome extensions start with a `manifest`, which is simply a `.json` file th
 
 To load our extension into Chrome, navigate to [chrome://extensions](chrome://extensions), toggle developer mode, and click "Load unpacked extension." Select your working directory (the one containing your manifest), and you should see a card that looks like this:
 
-![Load unpacked extension](https://cdn.hackclub.com/rescue?url=https://cloud-jb7qtjkxy-hack-club-bot.vercel.app/0load_unpacked_extension.png)
+![Load unpacked extension](https://cdn.hackclub.com/01a28fe8-7c15-72b5-b097-03143b49a43c/0load_unpacked_extension.png)
 
 ## Adding an Interface
 
@@ -150,7 +150,7 @@ body {
 
 To view our popup, reload the extension and click on the "H" icon in the extensions menu (top right of the browser window). You'll see a popup that looks like this:
 
-![popup](https://cdn.hackclub.com/rescue?url=https://cloud-jb7qtjkxy-hack-club-bot.vercel.app/1popup.png)
+![popup](https://cdn.hackclub.com/01a28fe8-7eac-76c6-a8b2-b90d47621ff4/1popup.png)
 
 Because the `#notepad` div element has `contenteditable` attribute, you'll be able to type right into the div without any extra `input` elements. Typing on a virtual sticky note is nice, but a sticky note that erases itself every browser session is not very useful. We can remedy this by using some useful Chrome APIs.
 

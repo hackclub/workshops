@@ -9,7 +9,7 @@ topics: [Web]
 languages: ["JS", "JavaScript", "HTML"]
 difficulty: beginner
 time: "30-45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-k50jkthdw.vercel.app/0particle-physics-summary.png"
+thumbnail: "https://cdn.hackclub.com/01a28fed-c4ab-74ac-9dc8-44b537ede360/0particle-physics-summary.png"
 imported: true
 ---
 

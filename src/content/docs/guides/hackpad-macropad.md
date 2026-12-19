@@ -59,7 +59,7 @@ The `.sym` files are symbol libraries, while the `.pretty` folder contains the f
 The **schematic** of a PCB is what defines all the different connections of your PCB, so we're going to start with it first!
 
 First, open KiCad up KiCad and create a new project, then click on the "Schematic Editor" button:
-![Screenshot of button](/docs/v1/schematicbutton.png)
+![Screenshot of button](https://cdn.hackclub.com/01a28fe5-5357-7b55-877f-f7922f1f1947/schematicbutton.png)
 
 This should open up the schematic editor. Once you're in, press the A key on your keyboard. This should open up a menu where you can add add components. Search for the following and add them:
 

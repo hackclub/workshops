@@ -10,13 +10,13 @@ topics: [Games]
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-ak4m6yygi.vercel.app/0final_output.gif"
+thumbnail: "https://cdn.hackclub.com/01a28fec-b057-7c3d-a4aa-e00dfa45a22b/0final_output.gif"
 imported: true
 ---
 
 Have you ever heard about the popular BBC micro:bit? In this workshop we are going to work with BBC micro:bit and create a basis **Flappy Bird Game** using it. Check out the final project.
 
-[![Final Project](https://cdn.hackclub.com/rescue?url=https://cloud-ak4m6yygi.vercel.app/0final_output.gif)
+[![Final Project](https://cdn.hackclub.com/01a28fec-b057-7c3d-a4aa-e00dfa45a22b/0final_output.gif)
 
 Here's the [demo/code](https://makecode.microbit.org/_i6g2xLFeTTfP).
 
@@ -89,7 +89,7 @@ Here, the variable `bird` is declared in TypeScript and initiated as `null`. One
 
 The `game.createSprite(x,y)` creates a sprite(our bird) in position (x, y) on the 5x5 grid of LEDs. 
 
-![microbit-coordinates](https://cdn.hackclub.com/rescue?url=https://cloud-aqjebemlu.vercel.app/0coordinates.png)
+![microbit-coordinates](https://cdn.hackclub.com/01a28fec-b2b3-7b34-ac3e-eba45ab6b72c/0coordinates.png)
 
 > ⚠ **Note:** A sprite is like a little LED creature you can tell what to do.
 
@@ -332,7 +332,7 @@ If you are using hardware, connect the micro:bit to PC using USB cable. Now Clic
 
 You're all set. Now you can just play the game. 😋
 
-![game](https://cdn.hackclub.com/rescue?url=https://cloud-ak4m6yygi.vercel.app/0final_output.gif)
+![game](https://cdn.hackclub.com/01a28fec-b057-7c3d-a4aa-e00dfa45a22b/0final_output.gif)
 
 That's it! You created a simple Flappy Bird game on a micro:bit. ✌
 

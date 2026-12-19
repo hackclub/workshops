@@ -23,7 +23,7 @@ We can read all the content on websites, but wouldn't it be cool if we could aut
 
 Final Result and Code
 
-![Terminal output with covid data](https://cdn.hackclub.com/rescue?url=https://cloud-aui60bjja.vercel.app/0screen_shot_2021-01-13_at_4.01.40_pm.png)
+![Terminal output with covid data](https://cdn.hackclub.com/01a28fef-f757-7179-af4e-1b5e5f59c65b/0screen_shot_2021-01-13_at_4.01.40_pm.png)
 
 ## Prerequisites
 You should have a basic understanding of **HTML** and **Python** and how to use variables and objects.
@@ -36,7 +36,7 @@ Spin up a Python3 repl by [clicking here](https://repl.it/languages/python3).
 
 Before we can start coding, we need to install a couple of external libraries. Follow the image below to find where to add the packages. Once in this menu you will need to install `beautifulsoup4`, `requests`, and `lxml`.
 
-![Repl.it packages menu](https://cdn.hackclub.com/rescue?url=https://cloud-p5pdve0kf.vercel.app/0ezgif.com-video-to-gif.gif)
+![Repl.it packages menu](https://cdn.hackclub.com/01a28fef-fa09-762c-b9c1-a43752f0f3ab/0ezgif.com-video-to-gif.gif)
 
 #### What each package does
  `requests` is a Python library which makes it very easy to request a webpage. Requesting a webpage means we give the `requests` library a url and it returns all the HTML from the url we provide.
@@ -213,7 +213,7 @@ You can now get live COVID19 data, but more importantly you are now primed with 
 Here is the final code you can view and edit:
 Final Result and Code
 
-![Sponge bob done gif](https://cdn.hackclub.com/rescue?url=https://cloud-5bmb4t5tp.vercel.app/0completed.gif)
+![Sponge bob done gif](https://cdn.hackclub.com/01a28fef-fce7-7e2b-a0e0-8ab863b1e823/0completed.gif)
 
 ## Hacking
 You can check out more advanced/in depth projects here. 
@@ -232,4 +232,4 @@ Webscrape Hack Club Bank
 ## What now?
 
 Go out there and create your own project! I'm sure you will blow us away
-![Mind blown](https://cdn.hackclub.com/rescue?url=https://cloud-p23nck0rj.vercel.app/0amazed.gif)
+![Mind blown](https://cdn.hackclub.com/01a28fef-ffaf-7cc5-9afd-b73069ad0d68/0amazed.gif)

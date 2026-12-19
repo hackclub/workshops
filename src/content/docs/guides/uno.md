@@ -19,7 +19,7 @@ last_checked: 2026-12-19
 
 This page covers the **Arduino Uno Rev3**, based on the ATmega328P. It does not describe the **Uno R4 Minima** or **Uno R4 WiFi**; those are separate boards with different microcontrollers. See the official pages for the [Uno R4 Minima](https://docs.arduino.cc/hardware/uno-r4-minima/) and [Uno R4 WiFi](https://docs.arduino.cc/hardware/uno-r4-wifi/).
 
-![arduino uno](https://cdn.hackclub.com/rescue?url=https://cloud-91tpnpgls-hack-club-bot.vercel.app/0arduino-uno.jpg)
+![arduino uno](https://cdn.hackclub.com/01a28ff2-61ba-7264-b035-1d83bac1c0ba/0arduino-uno.jpg)
 
 **Arduino Uno** is a microcontroller board based on the ATmega328P. It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. You can tinker with your UNO without worrying too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again. "Uno" means one in Italian and was chosen to mark the release of Arduino Software (IDE) 1.0. The Uno board and version 1.0 of Arduino Software (IDE) were the reference versions of Arduino, now evolved to newer releases. The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform; for an extensive list of current, past or outdated boards see the Arduino index of boards.
 
@@ -53,7 +53,7 @@ The ATmega328 has 32 KB (with 0.5 KB occupied by the bootloader). It also has 2 
 
 ## Pin Mapping
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-91tpnpgls-hack-club-bot.vercel.app/1atmega168pinmap2.png)
+![](https://cdn.hackclub.com/01a28ff2-6400-7a92-815b-f2bb674d2552/1atmega168pinmap2.png)
 
 ## Arduino IDE
 

@@ -10,7 +10,7 @@ topics: [Games]
 languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-ncfiwbm25-hack-club-bot.vercel.app/0demo.gif"
+thumbnail: "https://cdn.hackclub.com/01a28fec-7304-702c-839e-9a854e2bda81/0demo.gif"
 imported: true
 ---
 
@@ -22,10 +22,10 @@ Your mission is to build your own version of [The Scary Maze Game](http://www.pl
 
 Navigate your mouse through the maze without touching the walls:
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-ncfiwbm25-hack-club-bot.vercel.app/0demo.gif)
+![](https://cdn.hackclub.com/01a28fec-7304-702c-839e-9a854e2bda81/0demo.gif)
 
-[![](https://cdn.hackclub.com/rescue?url=https://cloud-ncfiwbm25-hack-club-bot.vercel.app/2bttn_play_now.png)][demo_output]
-[![](https://cdn.hackclub.com/rescue?url=https://cloud-ncfiwbm25-hack-club-bot.vercel.app/3bttn_view_code.png)][demo]
+[![](https://cdn.hackclub.com/01a28fec-75ac-7d59-9cab-4c1df3dea545/2bttn_play_now.png)][demo_output]
+[![](https://cdn.hackclub.com/01a28fec-77b9-7e41-ae23-454dc2d64596/3bttn_view_code.png)][demo]
 
 [demo]: https://jsbin.com/gist/58278dcbe1d720678fec17561a112be7
 [demo_output]: https://jsbin.com/gist/58278dcbe1d720678fec17561a112be7

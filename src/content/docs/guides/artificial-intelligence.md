@@ -9,7 +9,7 @@ topics: [AI]
 languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "4 hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-dzrl19x7a-hack-club-bot.vercel.app/00overall_thumbnail.webp"
+thumbnail: "https://cdn.hackclub.com/01a28fe7-dda8-7c3c-8b5b-21996a19d40e/00overall_thumbnail.webp"
 imported: true
 last_checked: 2026-12-18
 ---
@@ -62,7 +62,7 @@ You may be familiar already with smart voice assistants such as Siri, Alexa, or 
 
 You will be building a similar program. Call it, and it will turn on. It will turn your speech into text, and then input your transcript into a GPT model (through an API). The GPT model will then create a response which is turned into speech. The program will essentially talk back to you.
 
-![diagram detailing the parts of our project](https://cdn.hackclub.com/rescue?url=https://cloud-essfp77oh-hack-club-bot.vercel.app/0group_1.png)
+![diagram detailing the parts of our project](https://cdn.hackclub.com/01a28fe7-681f-78e4-9e90-5119dc820c9d/0group_1.png)
 
 In this part, we'll be training the model to detect when the keyword is evoked with Teachable Machine.
 
@@ -72,13 +72,13 @@ We're going to be starting with teachable machine, a web-based tool that allows 
 
 We want to make sure that our AI Companion can recognize an audio or visual keyword! Just like a smart voice assistant:
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-iosp3gjlp-hack-club-bot.vercel.app/0image.png)
+![](https://cdn.hackclub.com/01a28fe7-6ab7-7d70-8d43-4b38feb9bc93/0image.png)
 
 Head over to [Teachable Machine](https://teachablemachine.withgoogle.com/train) and create a new project. I'm going to be creating an audio project! Keep in mind that you can use any of the three projects; your keyword could be a key-hand-motion or key-object that is held in front of the camera.
 
 Anything that is obvious enough to be detected in order to prompt the AI Companion will work here!
 
-![teachable machine dashboard](https://cdn.hackclub.com/rescue?url=https://cloud-cffjo14g3-hack-club-bot.vercel.app/0screenshot_2023-06-27_154600.png)
+![teachable machine dashboard](https://cdn.hackclub.com/01a28fe7-6d53-7a58-94a0-3ddc09b73ceb/0screenshot_2023-06-27_154600.png)
 
 Once you choose your project from the dashboard, you should see the different classes. Let's focus on what we want to train the model to learn/look out for first.
 
@@ -86,17 +86,17 @@ Once you choose your project from the dashboard, you should see the different cl
 
 I want my AI Orpheus to respond to me whenever I say "Orpheus". Rename Class 2 to match your keyword, and don't copy mine! Your AI Companion should be completely your own.
 
-![renaming teachable machine classes](https://cdn.hackclub.com/rescue?url=https://cloud-jefx2fwob-hack-club-bot.vercel.app/0teachable.gif)
+![renaming teachable machine classes](https://cdn.hackclub.com/01a28fe7-6ffe-796f-9cd3-a4cfd867d0a6/0teachable.gif)
 
 It's almost as if you have two piles of stickers. Think of each sticker as a sample of training data.
 
 You can add existing stickers (or samples) to the piles (or classes) to make it more clear what the characteristics of each class are.
 
-![two piles of stickers](https://cdn.hackclub.com/rescue?url=https://cloud-7cg6bj1c5-hack-club-bot.vercel.app/0img_8125.jpg)
+![two piles of stickers](https://cdn.hackclub.com/01a28fe7-72f6-7baa-8f3d-34b49321e3c6/0img_8125.jpg)
 
 Then the machine learning model can take and entirely new sample that you give it as input and use the data in the existing classes to sort it.
 
-![sorting stickers into respective piles based on existing data](https://cdn.hackclub.com/rescue?url=https://cloud-jjpf3syuu-hack-club-bot.vercel.app/0jams_gifs__1_.gif)
+![sorting stickers into respective piles based on existing data](https://cdn.hackclub.com/01a28fe7-79cf-7e2c-9fc7-1097054140c2/0jams_gifs__1_.gif)
 
 ### Train Your Model
 
@@ -112,7 +112,7 @@ If I had even more stickers in the piles it would be even easier to sort new sti
 
 Also make sure to record lots of silence and background noise as well in different settings (in a classroom, hallway, outside, alone, etc) so the model is good at detecting when nothing is being said. We want there to be a clear distinction between when the keyword is said vs. when it is not said.
 
-![adding audio samples to teachable machine classes](https://cdn.hackclub.com/rescue?url=https://cloud-lmzin6jbg-hack-club-bot.vercel.app/0website_gifs.gif)
+![adding audio samples to teachable machine classes](https://cdn.hackclub.com/01a28fe7-81b6-7cae-98b9-de3bd1011b24/0website_gifs.gif)
 
 ### Finish and Export
 
@@ -122,27 +122,27 @@ And you don't have to stop there: try creating another class that'll make it eas
 
 For example, I know the word "amorphous" sort of sounds like Orpheus, but isn't exactly the keyword. Currently, the model still gets a little confused and assumes that someone saying "amorphous" is partially saying Orpheus.
 
-![false keyword detected](https://cdn.hackclub.com/rescue?url=https://cloud-3kt0jz704-hack-club-bot.vercel.app/0screenshot_2023-06-28_105128.png)
+![false keyword detected](https://cdn.hackclub.com/01a28fe7-8423-71bd-b8be-554e447887ab/0screenshot_2023-06-28_105128.png)
 
 I'm going to make a separate class for the word "amorphous" so it no longer confuses the model.
 
 Back to our sticker and basket analogy, this is just me creating another basket so people aren't confused on where to put stickers when sorting them.
 
-![sorting sticker into wrong pile](https://cdn.hackclub.com/rescue?url=https://cloud-b0mbeaace-hack-club-bot.vercel.app/0ad30c6eb-346a-4ba3-aa9e-954783f524a9_1.gif)
+![sorting sticker into wrong pile](https://cdn.hackclub.com/01a28fe7-8f40-7bf2-9b02-16b740ba8ea9/0ad30c6eb-346a-4ba3-aa9e-954783f524a9_1.gif)
 
 Look at the image below. Now the model is less confused when I say the similar-sounding-but-not-actually-the-keyword word.
 
-![teachable machine recognizes false keyword](https://cdn.hackclub.com/rescue?url=https://cloud-hvxyjcxd6-hack-club-bot.vercel.app/0screenshot_2023-06-28_105711.png)
+![teachable machine recognizes false keyword](https://cdn.hackclub.com/01a28fe7-9ceb-724b-a03f-ed67f520bf53/0screenshot_2023-06-28_105711.png)
 
 You've essentially created another pile!
 
-![sorting sticker into correct pile](https://cdn.hackclub.com/rescue?url=https://cloud-mjrezffaw-hack-club-bot.vercel.app/0975da332-06c1-4bf0-95d7-e35546326741.gif)
+![sorting sticker into correct pile](https://cdn.hackclub.com/01a28fe7-a538-7352-8b52-eab64521fc99/0975da332-06c1-4bf0-95d7-e35546326741.gif)
 
 #### Click the Export Model Button
 
 Once you're here you should see an "Update my cloud model" button. Make sure you do this!
 
-![update my cloud model button](https://cdn.hackclub.com/rescue?url=https://cloud-crblb6kcm-hack-club-bot.vercel.app/0screenshot_2023-06-28_142611.png)
+![update my cloud model button](https://cdn.hackclub.com/01a28fe7-ad67-724b-959c-008128448b9e/0screenshot_2023-06-28_142611.png)
 
 Now you can show off your work by sending people the shareable link.
 
@@ -150,7 +150,7 @@ To finish our model we'll **copy the shareable link as well as the tensorflow.js
 
 Make sure to save your teachable machine to drive so it can be accessed later. Next time, instead of creating a new project, you can open this existing project from drive.
 
-![saving project to drive](https://cdn.hackclub.com/rescue?url=https://cloud-iibkonedk-hack-club-bot.vercel.app/0image.png)
+![saving project to drive](https://cdn.hackclub.com/01a28fe7-b01e-70f8-9218-8f554bf0744a/0image.png)
 
 Great! Now you've finished with the teachable machine. You've trained a machine learning model with a dataset to understand and recognize when it's being called to "turn on".
 
@@ -186,7 +186,7 @@ Yay! We've just created the following two constants:
 1. `URL` represents the URL of the Teachable Machine model we will be using
 2. `THRESHOLD` represents the confidence threshold for recognizing a specific word
 
-![teachable machine output](https://cdn.hackclub.com/rescue?url=https://cloud-f437a9orj-hack-club-bot.vercel.app/0image.png)
+![teachable machine output](https://cdn.hackclub.com/01a28fe7-b260-71a5-8a87-3d6b40edc1ba/0image.png)
 *(Feel free to set the threshold number to any amount you like! I've got it set for 90% or higher accuracy in recognition. This is essentially that output bar you see moving in the teachable machine).*
 
 Now we are going to create one big function that all the other functions + our teachable machine code will sit inside. It's an event handler that runs once the window is finished loading to ensure that the code inside only runs after all the HTML content has been loaded:
@@ -355,14 +355,14 @@ Now open your project through Live Server in a new tab. Don't worry if it's blan
 
 Now click ctrl+shift+i to open the inspect element and move to the console tab. If you look under choices you'll be able to see the text that has come back!
 
-![console printing response to keyword being said](https://cdn.hackclub.com/rescue?url=https://cloud-2sz1omo3w-hack-club-bot.vercel.app/0image.png)
+![console printing response to keyword being said](https://cdn.hackclub.com/01a28fe7-b4ac-784b-819e-559ad21a9430/0image.png)
 
 Yay! Now watch the console print "Hey" every time you say the keyword!
 
 ### Additional Challenge Hacking! (recommended)
 
 The creation doesn't have to stop here! Here are some Jam Hacks™ that you can experiment with:
-![jam hacks](https://cdn.hackclub.com/rescue?url=https://cloud-f7mhrygov-hack-club-bot.vercel.app/0jam_hacks_2.gif)
+![jam hacks](https://cdn.hackclub.com/01a28fe7-b752-7632-8a0d-2b744e45437c/0jam_hacks_2.gif)
 
 - I've made the keyword an audio one but what if we tried using a visual/image model instead? *(My friend Thomas is testing to see what would happen if the teachable machine was trained to notice if you raised your hand or waved a flag!*)
 - What would happen if you added multiple keywords?
@@ -389,7 +389,7 @@ Although this Jams goes over the fundamentals of using AI and ML, reign all your
 
 In fact I encourage that you go out of your way to think of the most bizarre uses of your program. Take a look at what an AI came up with as ideas.
 
-![chatgpt response with ideas for projects](https://cdn.hackclub.com/rescue?url=https://cloud-jmwnkv7lq-hack-club-bot.vercel.app/0image.png)
+![chatgpt response with ideas for projects](https://cdn.hackclub.com/01a28fe7-b9ff-7205-be68-672f66b3193f/0image.png)
 
 In this part, we'll start coding our web app with JavaScript and HTML to set up our speech to text feature, start listening function, and stop listening function!
 
@@ -436,7 +436,7 @@ Some of these will be invisible at first, so let's add some CSS:
 
 ### Let's Get Orpheus to Speak!
 
-![orpheus plushie gif](https://cdn.hackclub.com/rescue?url=https://cloud-lsz4bcbfi-hack-club-bot.vercel.app/0jams_gifs.gif)
+![orpheus plushie gif](https://cdn.hackclub.com/01a28fe7-bc97-70d5-acca-1fe99911481c/0jams_gifs.gif)
 
 Now we can create the two functions to first output the response through text onto the screen and then to output the speech
 
@@ -517,7 +517,7 @@ recognizer.listen(
 
 In case it wasn't obvious enough, here is what we changed:
 
-![before and after for code](https://cdn.hackclub.com/rescue?url=https://cloud-8s76y8brd-hack-club-bot.vercel.app/0jams_gifs.png)
+![before and after for code](https://cdn.hackclub.com/01a28fe7-c0f0-7d1b-9438-83245610a156/0jams_gifs.png)
 
 Notice that we replaced `console.log` with `speak('Hey!').then(() => ...)`. Because we used promises, we can say, once speak is done done running, we can **then** move on to the next thing, which is `console.log`ging "Done speaking
 
@@ -639,7 +639,7 @@ window.onload = () => {
 ### Additional Challenge Hacking! (recommended)
 
 It's that time you've all been waiting for! Let's Hack our Jam! Try doing one of the following:
-![jam hacks](https://cdn.hackclub.com/rescue?url=https://cloud-f7mhrygov-hack-club-bot.vercel.app/0jam_hacks_2.gif)
+![jam hacks](https://cdn.hackclub.com/01a28fe7-b752-7632-8a0d-2b744e45437c/0jam_hacks_2.gif)
 
 - Try adding a setting that lets people choose their voice option
 - Have you ever looked into [Eleven Labs](https://beta.elevenlabs.io/) AI voices? How might one go about incorporating their API into this project for more realistic voices?
@@ -661,7 +661,7 @@ Welcome back to our little journey to create a walking talking Orpheus AI Compan
 
 In the first part of the Jams, we used Teachable machine to train a model in order to recognize the keyword "Orpheus". We then used a local project folder to create an empty site that would print a message in the console every time the keyword was detected to be said.
 
-![console printing response to keyword being said](https://cdn.hackclub.com/rescue?url=https://cloud-2sz1omo3w-hack-club-bot.vercel.app/0image.png)
+![console printing response to keyword being said](https://cdn.hackclub.com/01a28fe7-b4ac-784b-819e-559ad21a9430/0image.png)
 
 In the second part of the Jams, we gave Orpheus a voice! Now instead of printing out a message in the console, our AI Companion would speak and say it out loud.
 
@@ -758,7 +758,7 @@ Try saying the keyword and Orpheus will say "Hey" back.
 
 Now try saying something else to your AI Companion and watch as it `console.log`s what you said! Woah! 
 
-![console.log of speech](https://cdn.hackclub.com/rescue?url=https://cloud-mzlajhso5-hack-club-bot.vercel.app/0image.png)
+![console.log of speech](https://cdn.hackclub.com/01a28fe7-c3c5-7603-adb4-0f7c09d2caeb/0image.png)
 
 And now do you see how useful promises are? We can wait for `speak()` to finish before we start `hear()`ing, and then only after the computer is done hearing do we log the message.
 
@@ -801,12 +801,12 @@ Now the process is:
 
 Yay! Now Orpheus can hear you and convert your voice into text.
 
-![final demo of speech being printed as text on screen](https://cdn.hackclub.com/rescue?url=https://cloud-d37x8o6qj-hack-club-bot.vercel.app/0image.png)
+![final demo of speech being printed as text on screen](https://cdn.hackclub.com/01a28fe7-c692-773f-a593-8eb669d234ee/0image.png)
 
 ### Additional Challenge Hacking! (recommended)
 
 It's that time you've all been waiting for! Let's Hack our Jam! Try doing one of the following:
-![jam hacks](https://cdn.hackclub.com/rescue?url=https://cloud-f7mhrygov-hack-club-bot.vercel.app/0jam_hacks_2.gif)
+![jam hacks](https://cdn.hackclub.com/01a28fe7-b752-7632-8a0d-2b744e45437c/0jam_hacks_2.gif)
 
 - Change up your character! We're doing Orpheus but you don't have to.
 - Our UI is also going to look like a smart phone & text messaging system. But I encourage everyone to do their own play on this AI Companion. What if your screen has a sound visualizer?
@@ -825,7 +825,7 @@ In the next part, we'll dive deeper into APIs and integrate an OpenAI GPT chat m
 
 In the first part of the Jams, we used Teachable machine to train a model in order to recognize the keyword "Orpheus". We then used a local project folder to create an empty site that would print a message in the console every time the keyword was detected to be said.
 
-![console printing response to keyword being said](https://cdn.hackclub.com/rescue?url=https://cloud-2sz1omo3w-hack-club-bot.vercel.app/0image.png)
+![console printing response to keyword being said](https://cdn.hackclub.com/01a28fe7-b4ac-784b-819e-559ad21a9430/0image.png)
 
 In the second part of the Jams, we gave Orpheus a voice! Now instead of printing out a message in the console, our AI Companion would speak and say it out loud.
 
@@ -845,14 +845,14 @@ Now, in the fourth and final part, we will finally incorporate the OpenAI API to
 1. Make an account and login to https://platform.openai.com/
 2. Go to API keys and create a new API key. *Make sure to save it! never share it! As you can see in the demo, we haven't provided our own API key in the project for this reason.*
 
-![API keys on OpenAI](https://cdn.hackclub.com/rescue?url=https://cloud-n3hgshowm-hack-club-bot.vercel.app/0image.png)
+![API keys on OpenAI](https://cdn.hackclub.com/01a28fe7-c8e6-7f5d-bf15-449f370083f4/0image.png)
 
 We will be using an OpenAI GPT chat model, the most accessible and recently updated set of models that can understand & generate both natural language and code. There are also models such as Whisper (that can convert audio into text) or Dall-e (that can generate and edit images based on a prompt).
 
 ###### There's Two Parts to Implementing a Text Model
 Firstly, the AI needs to be able to generate its own ideas. Next, the AI must complete text suggestions, such as how Google tries to guess what you're searching.
 
-![google autocomplete](https://cdn.hackclub.com/rescue?url=https://cloud-ae241kl1y-hack-club-bot.vercel.app/0image.png)
+![google autocomplete](https://cdn.hackclub.com/01a28fe7-cc8b-7dcb-8d42-aadf26b770d9/0image.png)
 
 This will allow us to have a conversation with the AI!
 
@@ -960,7 +960,7 @@ Tokens are common sequences of characters found in text and what the models use 
 
 The OpenAI tokenizer (https://platform.openai.com/tokenizer) can be used to visually demonstrate how an API would tokenize a string of text, as well as how many tokens it would be.
 
-![tokenizer](https://cdn.hackclub.com/rescue?url=https://cloud-1sxrk5p2x-hack-club-bot.vercel.app/0image.png)
+![tokenizer](https://cdn.hackclub.com/01a28fe7-d07f-7ed8-8785-8c9138862655/0image.png)
 
 *General rule: 1 token generally corresponds to ~4 characters of text for common English text or 3/4 of a word. this is roughly 100 tokens ~= 75 words.*
 
@@ -1173,7 +1173,7 @@ html {
 ### Additional Challenge Hacking! (recommended)
 
 It's that time you've all been waiting for! Let's Hack our Jam! Try doing one of the following:
-![jam hacks](https://cdn.hackclub.com/rescue?url=https://cloud-f7mhrygov-hack-club-bot.vercel.app/0jam_hacks_2.gif)
+![jam hacks](https://cdn.hackclub.com/01a28fe7-b752-7632-8a0d-2b744e45437c/0jam_hacks_2.gif)
 
 Use any one of the APIs in your own project. Here are some examples:
 
@@ -1187,4 +1187,4 @@ Use any one of the APIs in your own project. Here are some examples:
 
 You've created a project with artificial intelligence and machine learning. Now go forth and be hacky!
 
-![orpheus celebration dance](https://cdn.hackclub.com/rescue?url=https://cloud-12ntu5q74-hack-club-bot.vercel.app/0jams_gifs__1_.gif)
+![orpheus celebration dance](https://cdn.hackclub.com/01a28fe7-d55b-7662-8a77-c99afdafa323/0jams_gifs__1_.gif)

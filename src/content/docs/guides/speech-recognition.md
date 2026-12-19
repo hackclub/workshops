@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "CSS", "HTML"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-ekrhqwq4i.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff1-2d01-7cbd-b07b-f8d86979bf61/0image.png"
 imported: true
 last_checked: 2026-12-19
 ---
@@ -21,7 +21,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop, you'll learn how to make a speech recognition app in just 20 minutes! Follow along with me and see how easy it is 🚀
 
-![Speech recognition app](https://cdn.hackclub.com/rescue?url=https://cloud-ekrhqwq4i.vercel.app/0image.png)
+![Speech recognition app](https://cdn.hackclub.com/01a28ff1-2d01-7cbd-b07b-f8d86979bf61/0image.png)
 
 The original live demo and code were hosted on Replit, which no longer serves them, so they aren't linked here.
 
@@ -33,7 +33,7 @@ This workshop requires a very basic knowledge of HTML and JavaScript. Don’t wo
 
 For this workshop we will use a free, online code editor, such as [vscode.dev](https://vscode.dev). Create a new HTML project to get started.
 
-![Setup](https://cdn.hackclub.com/rescue?url=https://cloud-qbmylslty.vercel.app/0image.png)
+![Setup](https://cdn.hackclub.com/01a28fe6-ea27-7fb3-aa44-d531409757ba/0image.png)
 
 ## HTML
 
@@ -67,7 +67,7 @@ Here's what your HTML body will look like once you've done this:
 
 This is the result of the code above:
 
-![HTML](https://cdn.hackclub.com/rescue?url=https://cloud-hz3x1xvwh.vercel.app/0image.png)
+![HTML](https://cdn.hackclub.com/01a28ff1-2fde-7e5e-9c5c-55dc56bd07e0/0image.png)
 
 Nice! This is all the HTML we need to write. Now, let's add some styling.
 
@@ -103,7 +103,7 @@ Let's break this down:
 
 Here's how our website looks so far:
 
-![CSS Result 1](https://cdn.hackclub.com/rescue?url=https://cloud-383ylgdfq.vercel.app/0image.png)
+![CSS Result 1](https://cdn.hackclub.com/01a28ff1-327c-7979-88d3-f17b848dc82e/0image.png)
 
 And finally, we'll style the `button` and `textarea` elements.
 
@@ -136,7 +136,7 @@ Let's break this down:
 
 Finally, this is how our website looks like:
 
-![CSS Final result](https://cdn.hackclub.com/rescue?url=https://cloud-qxesrc5a6.vercel.app/0image.png)
+![CSS Final result](https://cdn.hackclub.com/01a28ff1-35c7-7b3e-8c36-4b80d2522607/0image.png)
 
 ## JavaScript
 
