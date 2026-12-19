@@ -16,7 +16,9 @@ Put pictures and clips next to your guide, in `src/content/docs/guides/`, and us
 - **A caption:** add it in quotes after the path: `![the finished board](./board.png "Mine took an hour to solder")`.
 - **Side by side:** put two to four picture lines right under each other, with no empty line between them. They show as a row, and swipe as a gallery when opened.
 
-Keep pictures reasonably small (a phone photo is often several megabytes; resize it first). After your pull request is merged, a script moves them to the Hack Club CDN, so they load fast.
+Keep pictures under 8 MB (a phone photo is often several megabytes; resize it first). The build checks every picture a pull request changes. After your pull request is merged, a script moves them to the Hack Club CDN, so they load fast.
+
+No install? Drag the picture into your pull request's description and use the link GitHub gives you. [Update a guide](/docs/write/update/#add-pictures) shows the steps, and `npm run update-guide -- <guide> --image <file>` does the copying and resizing for you on your computer.
 
 ## Short clips
 
