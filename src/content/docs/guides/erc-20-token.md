@@ -5,7 +5,7 @@ type: jam
 authors:
   - { name: "briyandyju09", github: "briyandyju09" }
 source: "https://jams.hackclub.com/jam/erc-20-token"
-topics: [Web]
+topics: [Blockchain]
 languages: ["Solidity"]
 difficulty: beginner
 time: "1 hour"

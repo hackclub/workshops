@@ -6,7 +6,7 @@ authors:
   - { name: "aaryanporwal", github: "aaryanporwal" }
 source: "https://workshops.hackclub.com/cli_app_with_nodejs/"
 license: "CC BY-SA 4.0"
-topics: [Terminal, Web]
+topics: [Terminal]
 languages: ["JavaScript", "Bash"]
 difficulty: beginner
 time: "1 hour"
