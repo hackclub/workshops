@@ -36,7 +36,7 @@ If anything is unclear, 9 times out of 10 you can usually google it; that being 
 
 There's also [this](https://hackpad.hackclub.com/resources) giant wall of resources to reference!
 
-{/* <!-- **I also go through all these steps in [this YouTube video](https://youtu.be/IsD3lDX75ZI), so you can follow along if you're stuck!** --> */}
+<!-- **I also go through all these steps in [this YouTube video](https://youtu.be/IsD3lDX75ZI), so you can follow along if you're stuck!** -->
 
 First, we're going to start with...
 
