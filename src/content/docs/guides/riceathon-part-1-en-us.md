@@ -44,7 +44,7 @@ Next, we need to prepare something to boot from. I assume you don't have a CD, a
 Once you have flashed the USB, plug it into your computer and boot into the USB. You can do this by pressing the boot menu key on your computer. This is usually `F12` or `F2`, otherwise you can find your correct key [here](https://www.wikihow.com/Enter-BIOS)
 
 When you boot into the USB you will be greeted with this screen:
-Hit <ENTER> to continue. You should see something like this:
+Hit `Enter` to continue. You should see something like this:
 
 # Installing Arch Linux
 

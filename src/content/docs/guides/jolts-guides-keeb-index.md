@@ -14,14 +14,12 @@ this. The guide covers everything from schematic to typing.
 
 We suggest a **60% or 65% layout** if this is your first time.
 
-<PartsList />
-
-<Warning title="Hot iron, real fumes">
+:::caution[Hot iron, real fumes]
 Solder in a ventilated space and put the iron in its stand every time it
 leaves your hand. If you've never soldered before, spend fifteen minutes
-with <Tool slug="soldering-iron" /> first - this guide assumes the
+with a soldering iron first - this guide assumes the
 basics.
-</Warning>
+:::
 
 ## What you'll build
 

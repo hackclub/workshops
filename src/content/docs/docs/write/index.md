@@ -3,7 +3,7 @@ title: Write a guide
 description: The ways to make a guide, the steps from idea to pull request, and where each part is explained.
 ---
 
-A guide is one Markdown file in `src/content/docs/guides/`. You fill in a few fields at the top, write the steps underneath and open a pull request. That's all of it.
+A guide is one plain Markdown file, `your-guide.md`, in `src/content/docs/guides/`. You fill in a few fields at the top, write the steps underneath in ordinary Markdown and open a pull request. There are no imports or components to learn. That's all of it.
 
 The build reads the fields and fails with a list if one is missing or wrong. It doesn't read your writing, so that part is up to you and the person who reviews it.
 
