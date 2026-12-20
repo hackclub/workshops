@@ -3,7 +3,7 @@ title: Format the text
 description: How to write headings, lists, checklists, code, callouts and tables so the guide looks right on the site.
 ---
 
-Guides are written in Markdown, which is plain text with a few symbols that turn into headings, lists and code. You only need a handful of them, and this page has those. Each example shows what you type.
+Guides are written in plain Markdown, which is text with a few symbols that turn into headings, lists and code. It's the same Markdown you write in a GitHub README or comment, with no imports or components, so a guide reads the same in your pull request's preview as on the site. You only need a handful of symbols, and this page has those. Each example shows what you type.
 
 ## Headings
 
@@ -75,7 +75,22 @@ The language colors the code. Common ones are `js`, `python`, `cpp`, `sh`, `json
 
 ## Callouts
 
-A callout is for something the reader mustn't miss. Put it on its own, between `:::` lines:
+A callout is for something the reader mustn't miss. Write it the way GitHub does, as a quote that starts with the kind:
+
+```md
+> [!NOTE]
+> This works with the 3.3 V board only.
+
+> [!TIP]
+> Copy the whole folder instead of each file.
+
+> [!WARNING]
+> Unplug the board before you touch the wires.
+```
+
+The kinds are `NOTE` (plain information), `TIP` (a shortcut or a good idea), `IMPORTANT` (something the reader needs to know), `WARNING` (something that can go wrong) and `CAUTION` (something that can break things or hurt someone). GitHub shows the same box in your pull request, so you can see it before the guide is merged.
+
+When a callout needs its own heading, put it between `:::` lines instead, with the title in square brackets:
 
 ```md
 :::note
@@ -91,7 +106,7 @@ Unplug the board before you touch the wires.
 :::
 ```
 
-The kinds are `note` (plain information), `tip` (a shortcut or a good idea), `caution` (something that can go wrong) and `danger` (something that can break things or hurt someone). A `[Title]` after the kind gives the callout a heading.
+Here the kinds are `note`, `tip`, `caution` and `danger`. A `[Title]` after the kind gives the callout a heading. Both ways look the same on the site.
 
 Use them sparingly. When every step has one, none of them stands out.
 

@@ -10,6 +10,7 @@ Go through this list before you open your pull request. The pull request form ha
 - [ ] Every picture and clip has alt text, and every file link works.
 - [ ] Topics come from the list with the main one first, and languages are spelled like other guides.
 - [ ] Every step has a numbered heading and says what the reader should see.
+- [ ] The guide is a plain `.md` file, with no `import` lines or `<Component>` tags.
 - [ ] The `<!-- ... -->` notes from the template are gone, and so are any sections you didn't use.
 - [ ] Your callouts are few, and each one says something the reader mustn't miss.
 - [ ] If you added a YSWS program, its page, icon and logo are in.
