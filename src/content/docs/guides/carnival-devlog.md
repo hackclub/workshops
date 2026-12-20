@@ -17,7 +17,7 @@ finish: false
 
 A devlog is a short record of the work you did on a project. Write it for someone who was not there: a future teammate, a friend, or you in a few months. They should be able to tell what changed, how it works, and what you learned.
 
-This is about documenting your process as you build. For a guide to building a blog to publish posts on, see [The Journal card](/guides/the-journal-card).
+This is about documenting your process as you build.
 
 ## What to include
 

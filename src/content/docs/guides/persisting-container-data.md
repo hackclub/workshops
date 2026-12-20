@@ -1,6 +1,6 @@
 ---
 title: "Persisting container data"
-description: "This concept page will teach you the significance of data persistence in Docker"
+description: "Keep a container's data when the container is deleted: Docker volumes, bind mounts, Docker Compose, backups, and which one to use."
 type: guide
 authors:
   - { name: "Ad-archer", github: "AD-Archer" }
@@ -10,8 +10,9 @@ source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guid
 license: "none"
 ysws: cloudfall
 topics: [Web]
+languages: ["Bash", "YAML"]
 difficulty: beginner
-time: "30 minutes"
+time: "45 minutes"
 imported: true
 ---
 
@@ -20,38 +21,141 @@ imported: true
 CloudFALL was a Hack Club program that has ended, so its points, tiers and prizes no longer apply. The guide itself still works.
 :::
 
-When a container starts, it uses the files and configuration provided by the image. Each container is able to create, modify, and delete files and does so without affecting any other containers. When the container is deleted, these file changes are also deleted.
+When a container starts, it uses the files and configuration provided by its image. Each container can create, change and delete files without affecting any other container. But when the container is deleted, those changes are deleted with it.
 
-While this ephemeral nature of containers is great, it poses a challenge when you want to persist the data. For example, if you restart a database container, you might not want to start with an empty database. So, how do you persist files?
+That's great for keeping things clean, and a problem as soon as your container holds something you care about. Restart a database container and you don't want an empty database. Update your music server and you don't want to lose your playlists. This guide shows how to keep that data safe.
 
-### Container volumes
+If containers are new to you, read [What is a container?](/guides/what-is-a-container/) first. You'll need [Docker](https://docs.docker.com/get-started/get-docker/) installed to follow along.
 
-Volumes are a storage mechanism that provide the ability to persist data beyond the lifecycle of an individual container. Think of it like providing a shortcut or symlink from inside the container to outside the container. 
+## See the problem for yourself
 
-As an example, imagine you create a volume named `log-data`. 
+Start a small Linux container, write a file in it, and leave:
+
+```console
+$ docker run --name test -it alpine sh
+/ # echo "hello" > /notes.txt
+/ # cat /notes.txt
+hello
+/ # exit
+```
+
+Now delete the container and start a new one from the same image:
+
+```console
+$ docker rm test
+$ docker run --rm -it alpine cat /notes.txt
+cat: can't open '/notes.txt': No such file or directory
+```
+
+The file is gone. Every new container starts fresh from its image.
+
+## Container volumes
+
+A **volume** is storage that Docker keeps outside of any one container, so it lasts after the container is deleted. Think of it as a shortcut from a folder inside the container to a place outside it.
+
+Make a volume named `log-data`:
 
 ```console
 $ docker volume create log-data
 ```
 
-When starting a container with the following command, the volume will be mounted (or attached) into the container at `/logs`:
+Then start a container with the volume attached (Docker calls it **mounted**) at `/logs` inside the container:
 
 ```console
 $ docker run -d -p 80:80 -v log-data:/logs docker/welcome-to-docker
 ```
 
-If the volume `log-data` doesn't exist, Docker will automatically create it for you. 
+The `-v log-data:/logs` part reads as "volume name, colon, folder inside the container". If the volume `log-data` doesn't exist yet, Docker makes it for you.
 
-When the container runs, all files it writes into the `/logs` folder will be saved in this volume, outside of the container. If you delete the container and start a new container using the same volume, the files will still be there.
+Everything the container writes into `/logs` is saved in the volume. Delete the container, start a new one with the same `-v` option, and the files are still there.
+
+Try it with the example from before:
+
+```console
+$ docker run --rm -v notes:/data alpine sh -c 'echo "hello" > /data/notes.txt'
+$ docker run --rm -v notes:/data alpine cat /data/notes.txt
+hello
+```
+
+Two different containers, both deleted straight after they ran (that's what `--rm` does), and the note survived in the `notes` volume.
 
 > **Sharing files using volumes**
 >
-> You can attach the same volume to multiple containers to share files between containers. This might be helpful in scenarios such as log aggregation, data pipelines, or other event-driven applications.
+> You can attach the same volume to several containers to share files between them. This helps with things like collecting logs from many services in one place, or handing files from one step of a pipeline to the next.
 
-### Managing volumes
+## Bind mounts: use a folder you can see
 
-Volumes have their own lifecycle beyond that of containers and can grow quite large depending on the type of data and applications you’re using. The following commands will be helpful to manage volumes:
+A volume lives somewhere Docker manages. A **bind mount** uses a folder on your own computer instead, so you can open the files directly. Give `-v` a full path, starting with `/` (or `./` for a folder next to you), instead of a name:
 
-- `docker volume ls` - list all volumes
-- `docker volume rm <volume-name-or-id>` - remove a volume (only works when the volume is not attached to any containers)
-- `docker volume prune` - remove all unused (unattached) volumes
+```console
+$ mkdir music
+$ docker run -d -v "$(pwd)/music:/music" deluan/navidrome
+```
+
+Now anything in your `music` folder shows up in the container at `/music`, and anything the container writes there appears in your folder.
+
+| | Volume | Bind mount |
+|---|---|---|
+| Where the data lives | A place Docker manages | A folder you choose |
+| How you write it | `-v name:/path` | `-v /full/path:/path` |
+| Good for | Databases and app data you don't edit by hand | Config files, media libraries, code you're working on |
+| Works the same on every computer | Yes | Only if the folder exists there too |
+
+A common setup uses both: a bind mount for your media or config, and a volume for the app's own database.
+
+## Volumes in Docker Compose
+
+Most self-hosted apps come with a `compose.yaml` file instead of a long `docker run` command. Volumes go in it like this:
+
+```yaml
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: change-me
+    volumes:
+      - db-data:/var/lib/postgresql/data   # a named volume
+      - ./init:/docker-entrypoint-initdb.d # a bind mount from the folder next to this file
+
+volumes:
+  db-data:
+```
+
+Named volumes also need listing under the top-level `volumes:` key, as `db-data` is here. Run `docker compose up -d` to start it, and `docker compose down` to stop it. `down` keeps your volumes. Only `docker compose down -v` deletes them, so be careful with `-v`.
+
+## Managing volumes
+
+Volumes have their own life, separate from containers, and they can grow large. These commands help:
+
+- `docker volume ls`: list all volumes
+- `docker volume inspect <name>`: see where a volume lives and when it was made
+- `docker volume rm <name>`: remove a volume (only works when no container is using it)
+- `docker volume prune`: remove every volume that no container is using. Check the list first, since this deletes data for good.
+
+## Back up a volume
+
+A volume is only as safe as the disk it's on. To back one up, run a throwaway container that mounts the volume and a folder of yours, and packs the volume into a file:
+
+```console
+$ docker run --rm -v db-data:/data -v "$(pwd):/backup" alpine tar czf /backup/db-data.tar.gz -C /data .
+```
+
+To put it back into a volume:
+
+```console
+$ docker run --rm -v db-data:/data -v "$(pwd):/backup" alpine tar xzf /backup/db-data.tar.gz -C /data
+```
+
+Stop the app that uses the volume before you back it up, so you don't copy a database halfway through a write.
+
+## When things go wrong
+
+- **My data disappeared after an update.** Check the new container uses exactly the same `-v` name or path as the old one. A typo makes a brand new, empty volume.
+- **Permission denied.** The app inside the container runs as a particular user, and may not be allowed to write to your bind-mounted folder. Many images take `PUID` and `PGID` settings for this; check the image's page.
+- **Which folder should I mount?** It's different for each app. The image's documentation (on [Docker Hub](https://hub.docker.com) or the project's site) says which folders hold its data.
+
+## Next steps
+
+- Put this to use with a real app: [Navidrome](/guides/navidrome/), [Jellyfin](/guides/jellyfin/) and [Immich](/guides/immich/) all keep their data in volumes.
+- Learn why moving big files between folders can be slow, and how to fix it, in [Hardlinks and Instant Moves](/guides/hardlinks-and-instant-moves-atomic-moves/).
+- Read Docker's own guide to [persisting container data](https://docs.docker.com/get-started/docker-concepts/running-containers/persisting-container-data/).
