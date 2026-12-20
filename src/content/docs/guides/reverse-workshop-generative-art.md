@@ -35,7 +35,7 @@ A few tips:
 
 Click on "Examples" > "Canvas Starter"
 
-<img width="1204" alt="Examples window" src="https://user-images.githubusercontent.com/27078897/141502840-742144d2-8b45-4254-8e87-d4bad254a74e.png">
+<img width="1204" alt="Examples window" src="https://cdn.hackclub.com/01a294f2-933c-7616-b89e-15e8bcf491ab/141502840-742144d2-8b45-4254-8e87-d4bad254a74e.png">
 
 ## Examples
 
@@ -43,7 +43,7 @@ Click on "Examples" > "Canvas Starter"
 
 Copy code snippets from these examples to compose your drawing. 
 
-<img width="1185" alt="Examples page" src="https://user-images.githubusercontent.com/27078897/141502874-ae243edd-2c53-46bf-a31c-d437d1a343ae.png">
+<img width="1185" alt="Examples page" src="https://cdn.hackclub.com/01a294f2-93b8-70e9-b634-e1af3fb40c8a/141502874-ae243edd-2c53-46bf-a31c-d437d1a343ae.png">
 
 If you're having trouble getting something interesting to happen you can take a look at [this example](https://hackclub.github.io/live-editor/?file=rec0dC5MA1jcNF7hP). But be **warned** it may spoil some of the fun of figuring out how to do it yourself.
 

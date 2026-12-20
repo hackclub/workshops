@@ -163,7 +163,7 @@ Therefore, I click `W` (for wire) and connect the mounting holes as such:
 
 This is the general schematic for Astable Mode:
 
-![F55UTLKH78T8OJF](https://github.com/user-attachments/assets/ca7259a8-c5da-4e9a-b017-76e3486fff61)
+![F55UTLKH78T8OJF](https://cdn.hackclub.com/01a294f2-3e5d-73b4-8ff5-7c0d4e0fe043/ca7259a8-c5da-4e9a-b017-76e3486fff61.webp)
 
 At the end, this is what it should look like:
 
