@@ -3,7 +3,7 @@ title: A complete example
 description: A whole small guide, with notes on why each part is written the way it is. Copy it as a starting point.
 ---
 
-Here is a short guide from top to bottom. Copy the file, change the words, and you have a working start. The notes under it explain why it looks the way it does.
+You've read the rules, and now you'd like to see one guide that follows all of them. Here it is, top to bottom. Copy the file, change the words, and you have a working start. The notes under it explain why each part is written the way it is.
 
 ````md
 ---
@@ -97,3 +97,7 @@ The video link sits inside a sentence, so the sentence stays and the player appe
 Test it lets readers check their work, What's next sends them somewhere, and Credits names anyone whose work you used.
 
 One more thing. `VIDEO_ID`, `./led-on.png` and the breadboard link are placeholders. Replace them before you open the pull request, or your reader gets a broken video, a missing picture and a page that doesn't exist.
+
+## What this doesn't cover
+
+It's a guide that builds something. A guide that explains an idea, like how Git commits work, has other sections, and [Start from a template](/docs/write/templates/) shows them. And it's short on purpose. A real guide for a bigger project has more steps, but each one still follows the same pattern: what to do, then what you should see.

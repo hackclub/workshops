@@ -25,9 +25,9 @@ A few things that help:
 
 - Explain a new word the first time you use it, or link to a guide that does.
 - Ask the question the reader is about to ask, then answer it. "Why does the page not change? Because the browser kept the old file. Hit refresh."
-- Say why, not just what. "Save the file first, otherwise the preview shows the old version" beats "Save the file".
+- Say why, not only what. "Save the file first, otherwise the preview shows the old version" beats "Save the file".
 - Be honest about the rough bits. If a step is fiddly, say so. If something only works on one system, say that too.
-- Skip the cheering. "Now we will unlock the full power of CSS!" tells the reader nothing. "Add this line and the heading turns red" tells them everything.
+- Skip the cheering. "Now we harness the full power of CSS" tells the reader nothing. "Add this line and the heading turns red" tells them everything.
 
 ## Steps
 
