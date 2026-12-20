@@ -1,7 +1,7 @@
 ---
 title: "Git & GitHub"
 description: "Set up Git, commit a project, push it to GitHub and use branches to try things safely."
-topics: [Tools, Web]
+topics: [Tools]
 difficulty: beginner
 time: "45 minutes"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/04-git-and-github.md

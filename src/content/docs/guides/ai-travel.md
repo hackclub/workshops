@@ -1,11 +1,11 @@
 ---
 title: "Make an AI Trip Planner for a Club Adventure"
-description: "This Jam will teach you how to use ChatGPT and AI to create a trip itinerary planner. It is extremely customizable and gives a foundation for you to expand upon with your own ideas!"
+description: "This guide will teach you how to use ChatGPT and AI to create a trip itinerary planner. It is extremely customizable and gives a foundation for you to expand upon with your own ideas!"
 type: jam
 authors:
   - { name: "ShubhamPatilsd" }
 source: "https://jams.hackclub.com/jam/ai-travel"
-topics: [AI, Web]
+topics: [AI, Clubs]
 languages: ["HTML", "JS", "JavaScript"]
 difficulty: intermediate
 time: "1.5-2 hours"
@@ -13,6 +13,10 @@ thumbnail: "https://cdn.hackclub.com/01a28fe7-65c1-7c95-bd71-d8e020addff5/00000i
 slides: "https://www.figma.com/proto/eT0znn6hYdESlhCSfmmwBG/Untitled?type=design&node-id=1-2&t=jECJDbIDCUZQwKjc-1&scaling=contain&page-id=0%3A1&mode=design"
 imported: true
 ---
+
+:::note[Replit]
+This guide uses Replit, and we are looking for people who would like to redo it for another platform.
+:::
 
 :::caution[Some tools have changed]
 It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different. It also uses the older OpenAI model `gpt-3.5-turbo`, so pick a current model from OpenAI's model list where it names that one.
@@ -30,13 +34,13 @@ This is where we can use AI and code to solve our problem by making an AI travel
 Try it out here!
 
 ## Steps
-1. Clone a starter template for HTML CSS and JS 
-2. Add inputs: trip destination, trip start date, trip end date
-3. Configure OpenAI API and get your API key 
-4. Validate that all inputs are filled in
-5. Send a request to the OpenAI API, with a custom prompt including all the details. Make sure the response comes back in JSON
-7. When results come back, parse the JSON and display the events in a list
-8. Go on your next trip
+1. Clone a starter template for HTML, CSS, and JS.
+2. Add inputs for the trip destination, start date, and end date.
+3. Configure the OpenAI API and get your API key.
+4. Validate that all inputs are filled in.
+5. Send a request to the OpenAI API with a custom prompt that includes all the details. Make sure the response comes back in JSON.
+6. When the results come back, parse the JSON and display the events in a list.
+7. Go on your next trip.
 
 ## Humble beginnings
 So, you decide to get started! You log onto your laptop and then realize that your school has disabled downloading _anything_ to your computer.
@@ -78,7 +82,9 @@ If you save and run your code, on the right side of your screen you should be ab
 Now that we can input our trip destination, we need to define some travel dates. The process is similar to adding a text input, but instead of having an `<input/>` of `type="text"`, we have an input that has `type="date"`.
 
 
-&lt;Dropdown title={`What does changing it to "date" do?`}>
+<details>
+<summary>What does changing it to "date" do?</summary>
+
 Having a `type` of `"date"` tells the browser to render a calendar picker where we can select a date. So, to have a start and end date, we will have two `<input/>` elements with `type="date"`
 
 </details>
@@ -259,9 +265,9 @@ You know how all of our current input elements have a `type` attached to them? W
 
 </details>
 
-&lt;Dropdown
-title={`Think with your club, how could we create a button that says "Submit"?`}
->
+<details>
+<summary>Think with your club, how could we create a button that says "Submit"?</summary>
+
   So here is what that would look like:
   ```html
    <input type="submit" value="Submit" />
@@ -748,7 +754,8 @@ Go to `index.html` again and add a `<div>` element with any `id`. This is how ou
 ```
 
 
-**Back to our JavaScript code!**\n
+**Back to our JavaScript code!**
+
 This is what it looks like right now:
 ```js
 fetch('...',{
@@ -854,7 +861,7 @@ Now, `htmlGenerated` needs to be added to the website.
 ```js
 let htmlGenerated=""
 
-for(const events of events){
+for(const event of events){
   ...
 }
 ```
@@ -862,7 +869,7 @@ for(const events of events){
 ```js
 let htmlGenerated=""
 
-for(const events of events){
+for(const event of events){
   //add it on
   htmlGenerated += `<div>
 

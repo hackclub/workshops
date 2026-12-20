@@ -2,6 +2,7 @@
 title: "Page Color Picker (advanced guide)"
 description: "Build a Chrome extension that picks a color from the current page and copies its hex value."
 topics: [Web]
+languages: ["JavaScript", "HTML", "CSS"]
 difficulty: advanced
 time: "2 hours"
 source: https://github.com/hackclub/widget/blob/main/docs/guides/page-color-picker.md
@@ -10,6 +11,8 @@ license: "No license in the source repo"
 # Page Color Picker (advanced guide)
 
 Add a popup, content script messages, and browser APIs: pick a color from the current page and copy its hex value.
+
+You will write the logic in JavaScript, build the popup with HTML and style it with CSS, and use JSON in `manifest.json` to tell Chrome about the extension.
 
 ## 1. Make the folder
 
