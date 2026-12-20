@@ -9,8 +9,13 @@ Go through this list before you open your pull request. The pull request form ha
 - [ ] The front matter is complete. See [the fields](/docs/write/front-matter/).
 - [ ] Every picture and clip has alt text, and every file link works.
 - [ ] Topics come from the list with the main one first, and languages are spelled like other guides.
+- [ ] The guide does one thing. You can say what the reader ends up with in one sentence, without the word "and".
 - [ ] Every step has a numbered heading and says what the reader should see.
+<<<<<<< HEAD
 - [ ] The guide is a plain `.md` file, with no `import` lines or `<Component>` tags.
+=======
+- [ ] You read it out loud once. Anything that sounds like a brochure is rewritten the way you'd say it to a friend.
+>>>>>>> 4ebb2327 (Make the templates and writing docs sound like a person, and push guides to stay small)
 - [ ] The `<!-- ... -->` notes from the template are gone, and so are any sections you didn't use.
 - [ ] Your callouts are few, and each one says something the reader mustn't miss.
 - [ ] If you added a YSWS program, its page, icon and logo are in.
