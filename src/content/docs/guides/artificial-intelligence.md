@@ -865,7 +865,7 @@ APIs are really simple! there's 4 main requests for HTTP request methods:
 
 > APIs (or Application Programming Interfaces) are like a digital restaurant, they are the waiter that goes between you (the client) and the kitchen (the server). Requests are sent from you the client to the server to perform actions.
 
-![a skit where the client asks the API for breakfast, and the API brings the request to the server and comes back with it](./artificial-intelligence/digital-restaurant.gif)
+![a skit where the client asks the API for breakfast, and the API brings the request to the server and comes back with it](https://cdn.hackclub.com/01a294f2-3cf7-7fd5-8791-b32b10102e8c/digital-restaurant.gif)
 
 <table>
   <thead>
