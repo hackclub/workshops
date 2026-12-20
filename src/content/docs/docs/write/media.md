@@ -21,9 +21,9 @@ Readers can tap any picture to see it full screen, and move on to the other pict
 
 For pictures side by side, put them on lines right under each other, with no empty line between. Two or three show in a row, and four make a grid of two by two.
 
-Each picture has to stay under 8 MB. That matters, because a phone photo is often several megabytes, so shrink it first. When you open a pull request, a check fails on a missing picture file, a file over 8 MB, or a `private-user-images.githubusercontent.com` link, which stops working after a few minutes. After the pull request is merged, a script moves the pictures to the Hack Club CDN so they load fast.
+Each picture has to stay under 8 MB. That matters, because a phone photo is often several megabytes, so shrink it first. When you open a pull request, a check fails on a missing picture file, a file over 8 MB, or a `private-user-images.githubusercontent.com` link, which stops working after a few minutes. After the pull request is merged, the pictures move to the Hack Club CDN by themselves, so they load fast. That covers picture files next to the guide and links GitHub gave you for a dragged-in picture. You don't run anything, and the guide's links are changed to the CDN copies for you.
 
-Put the picture next to the guide in `src/content/docs/guides/`, or in a folder named after it, like `src/content/docs/guides/blink/`, and link it as `./board.png` or `./blink/board.png`. And if you can't add files, drag the picture into your pull request's description and use the link GitHub gives you. [Update a guide](/docs/write/update/#add-pictures) has the steps. On your own computer, `npm run update-guide -- <guide> --image <file>` copies and shrinks a picture for you.
+Put the picture next to the guide in `src/content/docs/guides/`, or in a folder named after it, like `src/content/docs/guides/blink/`, and link it as `./board.png` or `./blink/board.png`. And if you can't add files, drag the picture into your pull request's description and use the link GitHub gives you. It moves to the CDN after merge like a file does. [Update a guide](/docs/write/update/#add-pictures) has the steps. On your own computer, `npm run update-guide -- <guide> --image <file>` copies and shrinks a picture for you.
 
 ## Short clips
 

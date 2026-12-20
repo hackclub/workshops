@@ -52,6 +52,8 @@ GitHub hosts any picture you drag into a pull request, so nothing has to go in t
 4. Paste the line where the picture goes, and put what it shows inside the `[ ]`, like `![the LED wired to pin 13](https://github.com/user-attachments/assets/...)`.
 5. Press **Commit changes**. It goes into the same pull request.
 
+That's all. Once the pull request is merged, the picture is copied to the Hack Club CDN and the link in the guide is changed to the CDN copy, with nothing for you to do.
+
 ### On your computer
 
 The update script copies the picture next to the guide, shrinks a big photo and prints the line to paste:
