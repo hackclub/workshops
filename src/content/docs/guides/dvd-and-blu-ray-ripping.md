@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/ripping-dvds.md"
 license: "none"
 ysws: cloudfall
-topics: [Games, Terminal]
+topics: [Tools]
 difficulty: beginner
 time: "1 hour"
 imported: true

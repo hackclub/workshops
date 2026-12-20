@@ -6,7 +6,7 @@ authors:
   - { name: "maxwofford", github: "maxwofford" }
 source: "https://jams.hackclub.com/jam/components-in-a-cap"
 topics: [Hardware]
-languages: ["EasyEDA"]
+languages: []
 difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28fe9-0903-72f4-a362-1958d8960333/00componentsinhat__1_.png"

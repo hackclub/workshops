@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/immich.md"
 license: "none"
 ysws: cloudfall
-topics: [Terminal]
+topics: [Web, Terminal]
 languages: ["Bash"]
 difficulty: beginner
 time: "30 minutes"

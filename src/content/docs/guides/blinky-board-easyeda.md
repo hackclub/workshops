@@ -20,7 +20,7 @@ Hi there! This is a tutorial on how to make a 555 LED Chaser board otherwise kno
 
 ## Blinky Board (Preferred)
 
-[Check out the (preferred) KiCad version here!](https://blueprint.hackclub.com/starter-projects/blinky)
+[Check out the KiCad version here!](/guides/blinky-board-kicad/)
 
 ## Here is what we will be building:
 

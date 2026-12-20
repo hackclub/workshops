@@ -24,7 +24,7 @@ Here's the [source code](https://codesandbox.io/s/populous-cities-9jq66).
 
 ## Part 1: Prerequisites
 
-You should know the basics of React and I recommend you to follow [this](https://workshops.hackclub.com/react_calendar/) workshop before proceeding further. If you're having trouble, feel free to ask [me](https://app.slack.com/client/T0266FRGM/user_profile/U014ND5P1N2) or anyone in the [Hack Club Slack](https://hackclub.com/slack/)!
+You should know the basics of React. Before proceeding, work through the [Mini Calendar guide](/guides/react-calendar/). If you're having trouble, feel free to ask [me](https://app.slack.com/client/T0266FRGM/user_profile/U014ND5P1N2) or anyone in the [Hack Club Slack](https://hackclub.com/slack/)!
 
 ## Part 2: Setup
 

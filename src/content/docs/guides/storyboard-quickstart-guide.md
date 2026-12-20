@@ -1,6 +1,6 @@
 ---
 title: "Storyboard Quickstart Guide"
-description: "Don't know where to start? Follow along with this guide by @lilyn and you'll learn everything you need to make your very own visual novel for Storyboard :D"
+description: "Set up Ren'Py and GitHub, write branching dialogue, and export a visual novel to share."
 type: guide
 authors:
   - { name: "kat", github: "ikealoverkat" }
@@ -14,14 +14,14 @@ time: "1 hour"
 imported: true
 ---
 
-Hi everyone! Because we want our submissions to be accordingly to what y’all did, we want everyone to not miss anything. That’s why Lilyn is bringing you all a QUICKSTART GUIDE!  With simple steps to follow! I made this because the page was empty for an eternity so here it is! I hope you find it easy to follow and if you don’t, you can contact @lilyn on Slack in case you have questions. NOW LET’S BEGIN!!!!!!
+This quickstart by @lilyn walks through setting up Ren'Py and GitHub, writing a short branching story, and exporting a visual novel. You can also use it as a reference while building your own project.
 
 ## Steps: 
 
 ### **1. Set up Github!**
 
-1) Go to [Github.com](http://Github.com) and create an account if you don’t have one.   
-2) Install Github Desktop! It will be easier to push commits from an easier interface and a linked folder! (this is the link to GitHub desktop: [Github Desktop](https://github.com/apps/desktop?locale=es-419) )  
+1) Go to [GitHub](https://github.com/) and create an account if you don’t have one.
+2) Install [GitHub Desktop](https://desktop.github.com/). It gives you a visual way to manage commits and publish your project.
    
 
 | Tip just in case!: “I use OneDrive” |
@@ -37,7 +37,7 @@ Hi everyone! Because we want our submissions to be accordingly to what y’all d
 
 ### **2. Set up Ren’Py!: What do I do now with GitHub installed?**
 
-1) The next step is of course to download Ren’Py, the engine for visual novels! First go to [the Ren'Py download page](https://renpy.org/) and download the one that’s for your operating system. Once you download it, go to your downloads folder and unzip it.   
+1) Download Ren'Py for your operating system from [the official Ren'Py site](https://www.renpy.org/). Unzip the download, then open the Ren'Py launcher.
 2) Now open the Ren’Py launcher! It should look something like this:   
    ![Screenshot](https://storyboard.hackclub.com/docs-images/quickstart/image3.png)  
      
@@ -304,7 +304,7 @@ AGAIN, IF YOU USE ONEDRIVE, READ THE BEGINNING OF THE QUICKSTART GUIDE!!!
 
 ### **8. SHOW YOUR VISUAL NOVEL TO THE WORLD!!!!!**
 
-1) Go to [itch.io](http://itch.io) and make an account if you don’t have one. Itch is basically a Steam but for Indie assets, games and content.!  
+1) Go to [itch.io](https://itch.io) and make an account if you don’t have one. Itch is a platform for indie games, assets, and other creative work.
 2) Once you have created your account, go to Dashboard, and click on “Create new project”. Give it a title, a short description, and then upload the files Ren’Py distributed.   
 3) It’s preferable if you have a web playable game, so go to “kind of project” and select “HTML”, so you can have both downloadable files and the playable on browser.   
 4) Upload your files! After it finishes uploading a window will appear down the upload, for you to tick on a box saying something like this: 

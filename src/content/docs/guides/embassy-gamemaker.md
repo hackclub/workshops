@@ -1,6 +1,6 @@
 ---
-title: "A game in GameMaker"
-description: "Make a playable 2D game in GameMaker, from sprites and objects to rooms you can run and share."
+title: "A platformer in GameMaker"
+description: "Build a small platformer in GameMaker with sprites, object events, collisions, and rooms."
 topics: [Games]
 difficulty: beginner
 time: "3 hours"

@@ -1,12 +1,12 @@
 ---
 title: "Make an AI Trip Planner for a Club Adventure"
-description: "This guide will teach you how to use ChatGPT and AI to create a trip itinerary planner. It is extremely customizable and gives a foundation for you to expand upon with your own ideas!"
+description: "Build a trip planner with a browser form and a server endpoint that keeps your AI provider key private."
 type: jam
 authors:
   - { name: "ShubhamPatilsd" }
 source: "https://jams.hackclub.com/jam/ai-travel"
 topics: [AI, Clubs]
-languages: ["HTML", "JS", "JavaScript"]
+languages: ["HTML", "JavaScript"]
 difficulty: intermediate
 time: "1.5-2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe7-65c1-7c95-bd71-d8e020addff5/00000image__2___1_-2_50.webp"
@@ -14,12 +14,8 @@ slides: "https://www.figma.com/proto/eT0znn6hYdESlhCSfmmwBG/Untitled?type=design
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different. It also uses the older OpenAI model `gpt-3.5-turbo`, so pick a current model from OpenAI's model list where it names that one.
+:::caution[Keep your provider key on the server]
+Never paste an AI API key into `script.js`, HTML, or any other file sent to the browser. Visitors can inspect browser code and network requests. In this guide, the browser sends trip details to your own Node server, and only the server reads the key from an environment variable. Do not commit your `.env` file.
 :::
 
 As a club, it's time to have a 5-day club retreat! Y'all can go on vacation anywhere, but the question is, where?
@@ -31,974 +27,335 @@ However, you might have run into a problem: you can't think of things to do! For
 This is where we can use AI and code to solve our problem by making an AI travel itinerary planner:
 ![Live Demo Gif](https://cdn.hackclub.com/01a28fe7-3e22-713e-8b50-76e6b0a6c3a5/0plantripwithaigif.gif)
 
-Try it out here!
+There is no verified live demo link for this guide.
 
-## Steps
-1. Clone a starter template for HTML, CSS, and JS.
-2. Add inputs for the trip destination, start date, and end date.
-3. Configure the OpenAI API and get your API key.
-4. Validate that all inputs are filled in.
-5. Send a request to the OpenAI API with a custom prompt that includes all the details. Make sure the response comes back in JSON.
-6. When the results come back, parse the JSON and display the events in a list.
-7. Go on your next trip.
+## What you'll build
 
-## Humble beginnings
-So, you decide to get started! You log onto your laptop and then realize that your school has disabled downloading _anything_ to your computer.
+The page collects a destination and two dates. A small Node server checks those values, asks an AI provider for an itinerary, checks the returned data, and sends a simple JSON response back to the page. The browser then adds each event to the page using DOM methods, so model text is treated as text and never as HTML.
 
-You take two deep breaths and realize that you can just use Replit to do this.
+You need Node.js 20.6 or newer. You can use Replit's Node.js template or install Node on your computer. The examples use Node's built-in HTTP server and `fetch`, so no extra packages are needed. The API key must be provided as a Replit Secret or a local `.env` value.
 
-So you go to Replit and sign up for an account.
-![login page](https://cdn.hackclub.com/01a28fe7-40e4-7969-9619-430c0872f3bb/0pasted_image_20230714142545.png)
+## 1. Create the page
 
-Then, you create a new project with the HTML, CSS, and JS template
-![create repl](https://cdn.hackclub.com/01a28fe7-4353-79ec-91f9-e93af5890823/1pasted_image_20230714142701.png)
+Create `index.html`, `style.css`, and `script.js` in your project. The names matter because the server below serves these three files.
 
-
-## Inputting information
-For our code to know the details of our club trip, we need to have some way to input the destination and dates of our trip.
-
-
-<details>
-<summary>How can we do this?</summary>
-
-
-1. Making an `<input>` element for the location of the trip 
-2. Making another `<input>` element for the start date of the trip 
-3. Making a third `<input>` element for the end date of the trip 
-
-
-</details>
-
-### Inputting trip location
-While there are many places we can visit in this world, the club must only select one. To do that, we have to add an `<input/>` element of type `text` to your HTML code and give it an easy-to-remember `name`:
-```html
-<input type="text" name="location" />
-```
-You should put this between the `<body></body>` tags in your HTML!
-
-If you save and run your code, on the right side of your screen you should be able to see a textbox that you can type in!
-
-### Adding trip dates
-Now that we can input our trip destination, we need to define some travel dates. The process is similar to adding a text input, but instead of having an `<input/>` of `type="text"`, we have an input that has `type="date"`.
-
-
-<details>
-<summary>What does changing it to "date" do?</summary>
-
-Having a `type` of `"date"` tells the browser to render a calendar picker where we can select a date. So, to have a start and end date, we will have two `<input/>` elements with `type="date"`
-
-</details>
-
-Underneath your `location` input, add two of these and assign them unique names:
-```html
-<input type="date" name="myUniqueName" />
-```
-
-At this stage, you should have something like this:
-![result](https://cdn.hackclub.com/01a28fe7-45f4-77d2-b9a9-7b07a9150ba1/2pasted_image_20230715110807.png)
-
-
-### Adding more inputs
-Hey, sometimes we need more customization for our trips. We can do this by adding more `<input/>` elements that serve different purposes!
-
-<details>
-<summary>Here are some ideas for more inputs:</summary>
-
-1. Specifying the types of activities (e.g. outdoors, museums, food only)
-2. Specifying the budget that your club has for this trip
-3. Having one club member plan meals and have another club member plan activities
-
-</details>
-
-## Configuring ChatGPT
-ChatGPT. ChatGPT is the magical black box of the modern age. We don't know how it works, but it can spit out useful information, and we can especially use it to plan a club outing. 
-
-![chatgpt gif](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHNhMXRoN2U4ZzVjcGVhM2lzamgwZHZsdTl1MW96bTZnbDh6b253MCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/qAtZM2gvjWhPjmclZE/giphy.gif)
-
-ChatGPT is actually so powerful that you can give it any trip destination and it will spit out a planned itinerary back. It's practically magic!
-
-Usually, we're used to interacting with ChatGPT using their [website](https://chatgpt.com) like so:
-![](https://images.squarespace-cdn.com/content/v1/5f04f767ded4a14e876e6190/e99dd562-e62c-469b-8301-3eb8b2dd0f9c/YouTube+Script.gif)
-
-However, we can't go and interact with the website using our code! This is why we use the official ChatGPT API.
-
-## What's an API?
-API Textbook Definition:
->  A · P · I <br/>
-> An application programming interface (API) is a specification intended to be used as an interface by software components to communicate with each other.
-
-Our Cool And Easy to Digest™ Definition:
-> A · P · I <br/>
-> **An API is the way our code can talk to someone else's code.** Sounds weird right? In this case, OpenAI has their ChatGPT code running in some server somewhere, and our app needs to use ChatGPT. Many people like us also want to use ChatGPT in our code, so OpenAI created something called the "ChatGPT API" so we can use ChatGPT's code in our app.
-
-
-<details>
-<summary>So which API are we using?</summary>
-
-Great question! Let's break down the API structure for ChatGPT!
-![explanation of API](https://cdn.hackclub.com/01a28fe7-4896-7e80-9e5c-21ea4c795841/0hack_club_jam.png)
-
-We are going to be using the `/v1/chat/completions` endpoint to get the job done; it's the core technology behind ChatGPT!
-
-> *Psst: Get it? Completions? Like how ChatGPT can "complete" an answer to a prompt?*
-
-</details>
-
-<details>
-<summary>How do I talk to an API?</summary>
-
-Don't worry, talking to APIs is much easier than talking to people ;)
-
-We can send a ***"request"*** to our API in order to talk to it.
-
-</details>
-
-### Types of Requests
-There are four types of requests: GET, POST, PUT, and DELETE
-
-![](https://cdn.hackclub.com/01a28fe7-4b35-7748-9d40-4501dd21c528/0image2.png)
-
-> GET: We tell the API to fetch some data for us to use<br/>
-> POST: We tell the API to create some data for us<br/>
-> PUT: We tell the API to update some data for us<br/>
-> DELETE: Obviously, we tell the API to delete some data for us
-
-We can select which type of request we want to send from our client!
-
-> ⚠️🚨 **Make sure to specify the correct request type!** For example, if you send a `GET` request to an endpoint that requires a `POST` request, your request won't go through :(
-
-### Communicating with the ChatGPT API
-The ChatGPT API that we're using (`https://api.openai.com/v1/chat/completions`) requires a `POST` request.
-
-<details>
-<summary>But hey! POST is for creating data right? Shouldn't we use GET instead, because we're asking for data from the API?</summary>
-
-
-Well, the truth is that API developers set the request type arbitrarily. There's no hard rule on whether to set your API endpoint to use `GET`, `POST`, `PUT`, or `DELETE`, it's completely up to the person making that API.
-
-And since the person making that API wants to build it quickly, they choose the easiest/best option to use, in this case, it is a `POST` request.
-
-</details>
-
-<details>
-<summary>But why is POST the easiest/best in this situation?</summary>
- 
-
-[Security](https://security.stackexchange.com/questions/33837/get-vs-post-which-is-more-secure). A `POST` request is more secure than a `GET` request.
-
-</details>
-### Request Body
-Since we're going to be sending a `POST` request, that also means that we have to send a **request body** as well.
-
-Think of the request as a cardboard box and the body being the stuff that goes inside that box. We (our browser) can then package and ship that box to the API.
-
-![explanation of api request body](https://cdn.hackclub.com/01a28fe7-4d76-7725-9364-956e57f9e280/0untitled.png)
-
-Here's the request body that we use to communicate with the ChatGPT API:
-```json
-{
-      'model': 'gpt-3.5-turbo',
-      'messages': [
-        {
-          'role': 'user',
-          'content': `What US state is Shelburne in?`
-        }
-    ],
-}
-```
-
-Let's break this down:
-- `model` is selecting which "brain" ChatGPT uses. Some brains are specialized in things other than text, such as image processing or writing code, but we want to use the one that's the smartest and has an overarching view of the world: `gpt-3.5-turbo`. This is the model that the ChatGPT website uses, so it's always a good choice.
-- `messages` is an array of the JSON objects (the messages) that you want to sent to this "brain" of ChatGPT. The main use of having this array is to add previous responses in order to ask ChatGPT follow-up questions (e.g. "What US state is Shelburne in?", "What country is that state in?")
-- The structure of a message:
-  - `role` is the person who is saying the message. In this case, since we are sending the message, we will assume the role of `user`
-  - `content` is the actual message that you want to send to ChatGPT (*psst: This is what you type in on the ChatGPT website*)
-
-## Let's get back to coding!
-![we've got an app to code meme](https://i.imgflip.com/7t49qs.jpg)
-
-Go to `script.js` from your Replit editor and create a function. I called it `getItinerary()` but feel free to call it anything!
-
-```js
-function getItinerary() {
-  console.log("hello there!")
-}
-```
-
-### Getting the value of our `<input/>`s
-Remember the `<input/>` elements that we created in `index.html`? Yeah, we need to extract the information that the user inputs into them!
-
-### Wrapping with `<form/>`
-To get the value of our input elements, we need to wrap them with the `<form/>` element. Think of this as an element that bundles our inputs into an easy-to-manage way.
+In `index.html`, add the form and an empty element where results will appear:
 
 ```html
- <form>
-    <input type="text" name="location" />
-    <input name="startdate" type="date">
-    <input name="enddate" type="date">
-  </form>
-```
-
-<details>
-<summary>Hmm, we have a form, but no way to submit it?</summary>
-
-Yes, that's correct.
-
-</details>
-
-
-**We need to add a submit button!** 
-
-<details>
-<summary>Is this a regular &lt;button/>?</summary>
-
-  
-  Not really. Our browser will render it as a button, but in reality, it is another `<input/>` element.
-
-</details>
-
-
-<details>
-<summary>What? How would an &lt;input/> element be a button?</summary>
-
-You know how all of our current input elements have a `type` attached to them? Well that's the secret behind the submit button: it's an `<input/>` element with `type="submit"`
-
-</details>
-
-<details>
-<summary>Think with your club, how could we create a button that says "Submit"?</summary>
-
-  So here is what that would look like:
-  ```html
-   <input type="submit" value="Submit" />
-  ```
-  The `type` specifies that this input element is the button that submits the form. The `value` is the actual text that shows up on the button.
-
-</details>
-
-
-<details>
-<summary>Where should I put this button?</summary>
-
-For the form to be submitted, the button should be placed inside the `<form/>` tags! Our code for the form should now look like this:
-
-```html
- <form>
-    <input type="text" name="location" />
-    <input name="startdate" type="date">
-    <input name="enddate" type="date">
-    <input type="submit" value="Submit" />
-  </form>
-```
-
-
-</details>
-
-## Getting the values into our JavaScript code
-If you submit the form right now, all it does is reload and clear the values from the form.
-
-<details>
-<summary>Why is this happening?</summary>
-
-Since we haven't told the form where/how to submit its information, it's doing nothing right now. **We can tell the form how to submit information using the `onsubmit` property**
-
-</details>
-
-We can add this to the opening form tag like so:
-```html
-<form onsubmit="">
-```
-
-Ideally, this form should be able to pass the values of our `<input/>` parameters to our JavaScript code, so we can set the `onsubmit` property to the name of our function in the `script.js` file. In my case, it would look like this:
-
-```html
-<form onsubmit="getItinerary()"
-```
-
-> *⚠️ Key tip*: Keep ALL of your HTML code below the `<script src="script.js"></script>` tag for your JavaScript to run  
-
-Let's try running this and see if we get a `console.log` in the browser console!
-
-Hint: Open the developer tools in Replit to see the console! It's the wrench icon right here:
-![open the wrench icon in replit to see dev tools](https://cdn.hackclub.com/01a28fe7-4fed-77f7-b497-2ecc419f4cc8/0image.png)
-
----
-
-**WHAT?** That didn't work?
-
-Hmm, [seems like we need to debug this out](https://www.youtube.com/watch?v=ySDX02WD0og)
-
-<details>
-<summary>
-Riddle me this: what's the current behavior of the code right now?
-</summary>
-
-Hmm, it seems like the browser is refreshing without even running the code!
-
-</details>
-
-<details>
-<summary>How do you think we should go about fixing it?</summary>
-
-We could sit here for hours trying to think of our solutions, but how about we save some time and Google it! 
-
-</details>
-
-After a little searching, I found [this](https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault). Maybe it could help us?
-
-The form's default action is to just refresh the page, but we need to prevent that (since we need it to run our JavaScript code).
-
-The `preventDefault()` function needs to be run from our JavaScript, and `onsubmit` is considered an event, so we can pass this event to our JS code!
-
-We can pass the event like so:
-```html
-<form onsubmit="getItinerary(event)">
-```
-
-Then, in our JavaScript, we can accept the event as a function parameter:
-```js
-function getItinerary(event) {...}
-```
-
-Then, we can run `event.preventDefault()` to prevent the form from just refreshing the page:
-```js
-function getItinerary(event) {
-  event.preventDefault()
-  console.log("Hello there")
-}
-```
-
-Nice! We just got something in the console!
-![console.log output showing in the console](https://cdn.hackclub.com/01a28fe7-52b9-71ce-9e81-c209c8d5af7d/0image.png)
-
-### We're making so much progress! Great work!
-![great work gif](https://gifdb.com/images/high/great-job-guys-jimmy-fallon-wsvujhpbhgk80bh7.gif)
-
-### Another secret in `event`
-> Now, how do we actually get the values that the user types/selects in our `<input/>` elements?
-
-**Through our very trusty `event` parameter!**
-
-More specifically, we can access them under [`event.target`](https://developer.mozilla.org/en-US/docs/Web/API/Event/target)
-
-```js
-//ex: San Francisco
-event.target.NAME_OF_INPUT.value
-```
-
-The code above is an example of how we can get the value of any of our inputs.
-
-Go ahead, under the `event.preventDefault()`, add three more `console.log` calls to get the value of each `<input/>` (remember to substitute the `NAME_OF_INPUT` with the actual name of the input elements. In my case, they would be something like `location`, `startdate`, and `enddate`).
-
-Here's how I did it (if you have different `<input/>` names you should use those):
-```js
-function getItinerary(event) {
-
-  event.preventDefault()
-
-  console.log(event.target.location.value);
-  console.log(event.target.startdate.value);
-  console.log(event.target.enddate.value);
-  
-  console.log("Hello there")
-}
-```
-
-**Also remember to add any additional input elements that you made at the start!**
-
-Run your code, type in your location and dates, click submit, and check in the console! This is what I got:
-![result with everything printed](https://cdn.hackclub.com/01a28fe7-55ce-724b-b777-d12ca9b63248/0image.png)
-
-## Interacting with the ChatGPT API
-This is going great so far! We have all the values from our input elements. Now the only thing left is to communicate with the ChatGPT API.
-
-### Calling the API with `fetch`
-![](https://media.tenor.com/h2ADJoJya-YAAAAd/playing-fetch-playing.gif)
-To make a request to our API, we're going to be using something called `fetch`. It's a tool baked into every browser, and it enables us to send HTTP requests.
-
-Here's a general skeleton of how to use `fetch`:
-
-```js
-fetch('API_URL', {
-    method: '', //GET, POST, PUT, DELETE
-    //optional, meant for security checks (authentication)
-    headers: {
-      ...
-    },
-    //NOT needed with GET request
-    body: JSON.stringify({
-     ...
-    })
-})
-```
-
-> _Break it down for me_
-
-Sure!
-- `API_URL` is the first parameter of the `fetch` function. Here, we should put the URL of the API that we want to make a request to.
-- `method` is the type of HTTP request that we want to send (remember `GET`, `POST`, `PUT`, `DELETE`?)
-- `headers` is meant for authentication data such as an API key. It basically allows us to put information so that the API can verify if we are allowed to access an endpoint! This is not always required, but the ChatGPT API requires us to add this information.
-- `body` is the body of the request (the stuff that we put inside it)
-
-**Let's add this skeleton to our code**
-Copy paste that and put it underneath all the `console.log` statements that we had. 
-
-> Don't mind the red squiggly lines/errors that come up, we'll resolve those! 
-> ![cat red error gif](https://media.tenor.com/TY8N6z1MGKsAAAAM/evil-cat-red-screen-evil-cat.gif)
-
-Let's replace a couple of those placeholder values:
-<details>
-<summary>What should we replace API_URL with?</summary>
-
-We should replace it with `https://api.openai.com/v1/chat/completions`
-
-</details>
-
-<details>
-<summary>What should we replace method with?</summary>
-
-We should replace it with `POST`
-
-</details>
-
-
-> 👋 _Psst:_ If you're a club leader, check out [`#open-ai-token`](https://hackclub.slack.com/archives/C05L8BSDJJ3/p1692286725598219) in the [Slack](https://hackclub.com/slack) for an alternative to the OpenAI API!
-
-Let's make some of those changes:
-```js
-fetch('https://api.openai.com/v1/chat/completions', {
-    method: 'POST',
-    //optional, meant for security checks (authentication)
-    headers: {
-      ...
-    },
-    //NOT needed with GET request
-    body: JSON.stringify({
-     ...
-    })
-})
-```
-
-### What's this `headers` thing?
-Well, some APIs need to verify that we're authorized to use them. This could be because it's too expensive to run those APIs and they need some way to limit usage or keep track of who is using them.
-
-Let's add something to our diagram:
-![headers are like the labels on a package](https://cdn.hackclub.com/01a28fe7-58ae-7638-960f-f38f1c2dfe5f/0untitledheaders.png)
-
-You know how the labels on a package can identify who sent the package? Likewise, request headers also identify who is sending the request.
-
-Most often, APIs use something called an **API key** to check who sent the information. They distribute these keys and each one is unique, which means that given a key, they can find out who they handed it out to.
-
-![the api developer hands out keys to each unique user](https://cdn.hackclub.com/01a28fe7-5b6c-779a-8381-d6dbf66af253/0keyexplanation.png)
-
-To contact the ChatGPT API, we need to send these `headers` in the `fetch` request:
-```js
-headers: {
-      'Content-Type': 'application/json',
-      'Authorization': 'Bearer OPENAI_API_KEY'
-},
-```
-
-Let's break this down:
-- `Content-Type` tells the API what kind of data the `headers` and `body` are. In this case, we are sending both in `JSON` format, so we specify that we're sending `JSON`.
-- `Authorization` is to send the API key that we have
-
-**Hmm, what API Key should I get?**
-Good observation, we need an API key. Here are the steps on how to do so:
-1. Create an account on the [OpenAI Platform](https://platform.openai.com/)
-2. Go to the API keys page:![click the user profile and in the popup, click view api keys](https://cdn.hackclub.com/01a28fe7-5e17-77cb-a5d6-3277bb0b4936/0image.png)
-3. Create a new API key secret:![button to create new api key secret](https://cdn.hackclub.com/01a28fe7-60b4-7f04-8898-b0ba8e066f24/0image.png)
-4. Replace `OPENAI_API_KEY` with your new API key!
-
-Now, your `fetch` request should look something like this:
-```js
-fetch('https://api.openai.com/v1/chat/completions', {
-    method: 'POST',
-    //optional, meant for security checks (authentication)
-    headers: {
-      'Content-Type': 'application/json',
-      'Authorization': 'Bearer OPENAI_API_KEY'
-  },
-    //NOT needed with GET request
-    body: JSON.stringify({
-     ...
-    })
-})
-```
-
-### What should I put in `body`?
-Remember, the code that we had earlier for the request body? We need to modify that a little bit.
-
-Here's what we're starting with:
-```json
-{
-      'model': 'gpt-3.5-turbo',
-      'messages': [
-        {
-          'role': 'user',
-          'content': `What US state is Shelburne in?`
-        }
-    ],
-}
-```
-
-The main thing we need to edit is the value in `messages`. We can keep the `role` as it is, but we need to change `content`.
-
-Now what exactly should our `content` be? Well, it has to be a prompt for ChatGPT!
-
-Take some time with your club to think of a prompt. If one of your club members is making a meal planner for your trip, their prompt should include something about food. If you have additional `<input/>` elements that specify the type of trip, you should add them here.
-
-<details>
-<summary>How do I add &lt;input/> values in the prompt?</summary>
-
-You can do this using [template literal strings](https://www.w3schools.com/js/js_string_templates.asp)
-
-For example, you could do something like this to add the location to your prompt (remember to use backticks for the string):
-
-```js
-'content':`plan a trip to ${event.target.location.value}`
-```
-
-</details>
-
-
-If you need some inspiration here is what my prompt looks like:
-```js
-{
-      'model': 'gpt-3.5-turbo',
-      'messages': [
-        {
-          'role': 'user',
-          'content': `plan a trip itinerary for someone going to ${event.target.location.value} from ${event.target.startdate.value} to ${event.target.enddate.value}. have about 3 or 4 things to do per day. respond ONLY with an array that has JSON objects with the parameters \`date\` \`eventTitle\` \`startTime\` \`endTime\`
-          \`\`\`
-          `
-        }
-    ],
-}
-```
-
-Here, we're asking for a response in `JSON` format so that we can parse it later on. In this array of `JSON` objects, it will have the date, title, start time, and end time of each event in our trip itinerary. It will give us about 3-4 events per day, which will be great for our users!
-
-Notice how we are asking ChatGPT to return certain values in our JSON. Think about what else we could ask it to return.
-
-<details>
-<summary>Here are some ideas</summary>
-
-1. The estimated cost of the trip/each event
-2. How far each event is from the previous one
-3. How long it would take to get there from the previous event
-
-</details>
-
-> **Note:** I'm using `event.target.location.value`, `event.target.startdate.value`, and `event.target.enddate.value` here. If you used different values you should change these, along with the custom inputs that you added
-
-## Progress check
-Your `fetch` request should look something like this now (with your own custom prompt):
-```js
-fetch('https://api.openai.com/v1/chat/completions', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'Authorization': 'Bearer OPENAI_API_KEY'
-    },
-
-    body: JSON.stringify({
-      'model': 'gpt-3.5-turbo',
-      'messages': [
-        {
-          'role': 'user',
-          'content': `plan a trip itinerary for someone going to ${event.target.location.value} from ${event.target.startdate.value} to ${event.target.enddate.value}. have about 3 or 4 things to do per day. respond ONLY with an array that has JSON objects with the parameters \`date\` \`eventTitle\` \`startTime\` \`endTime\`
-          \`\`\`
-          `
-        }
-      ],
-    })
-  })
-```
-
-## Parsing the API response
-At this point, we are making a request to the ChatGPT API, but we aren't getting its output. 
-
-Our `fetch` call returns a [JavaScript promise](https://javascript.info/promise-basics), so we need to use `.then()` to get the response from the API.
-
-```js
-fetch('...',{
-...    
-).then(result => result.json()) //convert to JSON
-```
-
-Our first `.then()` **resolves** the API request and extracts what it returns. It then converts it to JSON, which contains all of the itinerary details.
-
-However, `result.json()` returns ***another*** promise. 
-<details>
-<summary>What should we do in this case?</summary>
-
-We need to add another `.then()`!
-
-</details>
-
-
-
-```js
-fetch('...',{
-...    
-).then(result => result.json()) //convert to JSON
- .then(eventsResponse =>{
-   console.log(eventsResponse)
- })
-```
-
-Here is an example of what `eventsResponse` looks like:
-```json
-{
-  "id": "chatcmpl-7eGsZyLk57VhjL9NE5BTMB7fxLGyh",
-  "object": "chat.completion",
-  "created": 1689832359,
-  "model": "gpt-3.5-turbo-0613",
-  "choices": [
-    {
-      "index": 0,
-      "message": {
-        "role": "assistant",
-        "content": "..."
-      },
-      "finish_reason": "stop"
-    }
-  ],
-  "usage": {
-    "prompt_tokens": 76,
-    "completion_tokens": 276,
-    "total_tokens": 352
-  }
-}
-```
-
-This is JSON output, and we need to get to the `content` key. We can do that with `eventsResponse.choices[0].message.content`:
-```js
-fetch('...',{
-...    
-).then(result => result.json()) //convert to JSON
- .then(eventsResponse =>{
-   console.log(eventsResponse)
-   console.log(eventsResponse.choices[0].message.content)
- })
-```
-
-If we run this and check the second `console.log`, we'll see a massive (almost cryptic) string. This is [because `content` is of type `string`, not a JavaScript Object.](https://www.youtube.com/watch?v=912_cPllMyg)
-
-Here's how we can convert `content` to a JS object:
-```js
-fetch('...',{
-...    
-).then(result => result.json()) //convert to JSON
- .then(eventsResponse =>{
-  const events = JSON.parse(eventsResponse.choices[0].message.content)
-
-  console.log(events)
- })
-```
-Now, the variable `events` is a JavaScript object, and we can access the data that it has!
-
-If we `console.log(events)`, it should look something like this:
-```js
-[
-  {
-    "date": "2023-07-19",
-    "eventTitle": "Visit Golden Gate Bridge",
-    "startTime": "10:00",
-    "endTime": "12:00"
-  },
-  {
-    "date": "2023-07-19",
-    "eventTitle": "Explore Fisherman's Wharf",
-    "startTime": "14:00",
-    "endTime": "17:00"
-  },
-  {
-    "date": "2023-07-19",
-    "eventTitle": "Enjoy dinner at Chinatown",
-    "startTime": "18:00",
-    "endTime": "20:00"
-  },
-  {
-    "date": "2023-07-20",
-    "eventTitle": "Visit Alcatraz Island",
-    "startTime": "09:00",
-    "endTime": "12:00"
-  },
-  {
-    "date": "2023-07-20",
-    "eventTitle": "Explore the Exploratorium",
-    "startTime": "14:00",
-    "endTime": "17:00"
-  },
-  {
-    "date": "2023-07-20",
-    "eventTitle": "Watch a baseball game at AT&T Park",
-    "startTime": "19:00",
-    "endTime": "22:00"
-  }
-]
-```
-
-## Adding itinerary events to the page
-This has been going great so far! We're so close, we just need to add a couple of things.
-
-Now we need to show the itinerary on the main page. We can do this by adding a new HTML "card" for each event in the itinerary.
-
-Go to `index.html` again and add a `<div>` element with any `id`. This is how our JavaScript code identifies which element to add the itinerary to.
-
-> Note: put this underneath the `<form>`
-```html
-<div id="eventlist"></div>
-```
-
-
-**Back to our JavaScript code!**
-
-This is what it looks like right now:
-```js
-fetch('...',{
-...    
-).then(result => result.json()) //convert to JSON
- .then(eventsResponse =>{
-  const events = JSON.parse(eventsResponse.choices[0].message.content)
-
-  console.log(events)
- })
-```
-
-Since `events` is an array of JS objects, we can use a simple `for` loop to go through the array. In the loop, we can generate some HTML with the event's details in order to add it to the page.
-
-First, let's create a `for` loop:
-```js
-for(const event of events){
-
-}
-```
-
-Now, `event` represents each individual event in the itinerary. Here's an example of how it looks:
-```js
-{
-    date: "2023-07-19",
-    eventTitle: "Visit Golden Gate Bridge",
-    startTime: "10:00",
-    endTime: "12:00"
-},
-```
-
-Let's edit the loop to give us back some HTML!
-```js
-for(const event of events){
-  let htmlGenerated = `<div>
-
-      <h3>${event.eventTitle}</h3>
-      <p>${new Date(event.date).toLocaleDateString(undefined, { dateStyle: "medium" })}</p>
-
-      <p>${event.startTime} - ${event.endTime}</p>
-
-      </div>`
-}
-```
-
-Let's break some things down here:
-- We're creating a string that has HTML elements inside of it. This is sort of a "template"
-- Then, we can add the details of each specific event using template literals
-
-<details>
-<summary>What's going on with the event.date here?</summary>
-
- 
-It looks scary, I know. Let's break that down:
-- If we look at `event.date`, it looks very unreadable. Let's make it readable!
-- `.toLocalDateString()` makes our date look very pretty and readable. Here's `dateStyle:"medium"` shortens it (instead of `December 10th, 2023`, we get `Dec 10, 2023`)
-- The `.toLocalDateString()` function needs a `Date` object to work with
-- Since `event.date` is a `string`, we convert it to a date with `new Date()`
-
-
-</details>
-
-<details>
-<summary>Remember to add anything else we requested from ChatGPT. Here are some ideas we can do with that data:</summary>
-
-1. With the estimated cost of the trip/each event, express that cost in terms of Starbucks frappucinos (for example, a $20 ticket to a museum would be 4-5 Starbucks fraps)
-2. Convert the distance from each itinerary event and express it in terms of Subway sandwiches
-3. Express the time needed to drive between destinations in terms of dog days (i.e. it would take 1 dog day to drive between Vermont and New Hampshire) 
-
-</details>
-
-If we `console.log` the variable `htmlGenerated` now, we should get something like this:
-```
-<div> <h3>Cable Car Ride</h3> <p>Jul 19, 2023</p> <p>3:30 PM - 5:30 PM</p> </div>
-```
-
-Notice how it looks like HTML? Now we need to add this to the page.
-
-**Back to the `fetch` request!**
-Here's how it's lookin' right now:
-```js
-fetch('...',{
-...    
-).then(result => result.json()) //convert to JSON
- .then(eventsResponse =>{
-  const events = JSON.parse(eventsResponse.choices[0].message.content)
-  for(const event of events){
-    let htmlGenerated = `<div>
-
-      <h3>${event.eventTitle}</h3>
-      <p>${new Date(event.date).toLocaleDateString(undefined, {dateStyle: "medium" })}</p>
-
-      <p>${event.startTime} - ${event.endTime}</p>
-
-      </div>`
-  }
- })
-```
-
-Now, `htmlGenerated` needs to be added to the website.
-
-1. Let's move the `htmlGenerated` declaration outside the `for` loop like so:
-```js
-let htmlGenerated=""
-
-for(const event of events){
-  ...
-}
-```
-2. Then, tack on each generated string to this `htmlGenerated variable` like so:
-```js
-let htmlGenerated=""
-
-for(const event of events){
-  //add it on
-  htmlGenerated += `<div>
-
-      <h3>${event.eventTitle}</h3>
-      <p>${new Date(event.date).toLocaleDateString(undefined, {dateStyle: "medium" })}</p>
-
-      <p>${event.startTime} - ${event.endTime}</p>
-
-      </div>`
-}
-```
-
-Now that all the events are in HTML in `htmlGenerated`, we now have to shove this all inside the `<div/>` we created earlier:
-```html
-<div id="eventlist"></div>
-```
-
-Under the `for` loop, we can add this line of code:
-```js
-document.getElementById("eventlist").innerHTML += htmlGenerated
-```
-
-Let's break this down:
-1. We select the `<div>` from our HTML code
-2. We put our HTML of events inside the `<div/>`
-
-This would mimic writing HTML like this, for example:
-```html
-<div id="eventlist">
-  <div> <h3>Cable Car Ride</h3> <p>Jul 19, 2023</p> <p>3:30 PM - 5:30 PM</p> </div>
-</div>
-```
-
-Notice how our event is inside the `<div/>`, which means that it will now get rendered on the page!
-
-This is my entire `script.js` file as of now:
-```js
-function getItinerary(e) {
-
-    e.preventDefault()
-
-    console.log(e.target.location.value)
-
-    fetch('https://api.openai.com/v1/chat/completions', {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json',
-            'Authorization': 'Bearer OPEN_AI_API_KEY'
-        },
-
-        body: JSON.stringify({
-            'model': 'gpt-3.5-turbo',
-            'messages': [{
-                'role': 'user',
-                'content': `plan a trip itinerary for someone going to ${e.target.location.value} from ${e.target.startdate.value} to ${e.target.enddate.value}. have about 3 or 4 things to do per day. respond ONLY with an array that has JSON objects with the parameters \`date\` \`eventTitle\` \`startTime\` \`endTime\`
-          \`\`\`
-          `
-            }],
-        })
-    }).then(result => result.json()).then(eventsResponse => {
-
-        const events = JSON.parse(eventsResponse.choices[0].message.content)
-        let htmlGenerated = ""
-        for (const event of events) {
-            //add it on
-            htmlGenerated += `<div>
-      <h3>${event.eventTitle}</h3>
-      <p>${new Date(event.date).toLocaleDateString(undefined, {dateStyle: "medium" })}</p>
-
-      <p>${event.startTime} - ${event.endTime}</p>
-
-      </div>`
-        }
-
-        document.getElementById("eventlist").innerHTML = htmlGenerated
-    });
-}
-```
-
-And this is my `index.html` file:
-```html
-<!DOCTYPE html>
-<html>
-
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
-</head>
-
-<body>
-  Hello world
-  <script src="script.js"></script>
-
-  <form onsubmit="getItinerary(event)">
-    <input type="text" name="location" />
-    <input name="startdate" type="date">
-    <input name="enddate" type="date">
-    <input type="submit" value="Submit" />
-  </form>
-  
-  <div id="eventlist"></div>
-</body>
-
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Club trip planner</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <h1>Plan a club trip</h1>
+      <form id="trip-form">
+        <label>
+          Destination
+          <input name="location" type="text" maxlength="120" required>
+        </label>
+        <label>
+          First day
+          <input name="startDate" type="date" required>
+        </label>
+        <label>
+          Last day
+          <input name="endDate" type="date" required>
+        </label>
+        <button type="submit">Make itinerary</button>
+      </form>
+      <p id="status" role="status" aria-live="polite"></p>
+      <section id="event-list" aria-label="Suggested itinerary"></section>
+    </main>
+  </body>
 </html>
 ```
 
-## Done! 🎉
+The `name` values let JavaScript read each input. `required` helps the browser catch an empty form, but the server must check too: someone can call an endpoint without using your page.
 
-Now, if you run this code, and type in some inputs, you should get a trip itinerary beautifully displayed on your screen!
+## 2. Add a little styling
 
-**Result:**
-![result](https://cdn.hackclub.com/01a28fe7-6357-7458-9281-ee8e105373c2/0image.png)
+Put this in `style.css`:
 
+```css
+body {
+  max-width: 46rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
 
----
+form, #event-list {
+  display: grid;
+  gap: 1rem;
+}
 
-# What next?
+label { display: grid; gap: .35rem; }
+input, button { padding: .65rem; font: inherit; }
+.event { border: 1px solid #bbb; border-radius: .5rem; padding: 1rem; }
+```
 
-![](https://i.giphy.com/media/KkOCoWiqwTztjUPZRR/giphy.webp)
+## 3. Understand the API request
 
-And now we have our club trip planned! You might be wondering what we should do now. Since we have the core functionality, you're free to take this demo home and tinker with it!
+An API is a way for one program to talk to another. Here, the browser talks to our server, and the server talks to the AI provider. The browser sends a `POST` request because it includes trip details in a request body. `POST` does not encrypt data; use HTTPS when the app is online.
 
-**Ideas:**
-Maybe we can add some functionality to only go to Starbucks or only go to boba shops on the trip? Maybe we can make it look a bit nicer! The possibilities are endless.
+The browser-to-server body will look like this:
 
-![you're a wizard](https://media.tenor.com/IoIn9W74-lcAAAAC/youre-a-wizard-hagrid.gif)
+```json
+{
+  "location": "San Francisco",
+  "startDate": "2026-07-19",
+  "endDate": "2026-07-21"
+}
+```
 
-We hope that you've built this and came out with more knowledge about ChatGPT! 
+The server creates a different request for the provider. The API key is sent only in the server's `Authorization` header. The example uses the Chat Completions API with JSON mode. Choose a model available to your API account and set its name in `OPENAI_MODEL`; see [OpenAI's model documentation](https://platform.openai.com/docs/models). A model's answer is still untrusted input, so the server validates it before returning anything.
 
-Now you're truly an AI wizard 😎
+## 4. Configure the server
+
+Create `package.json`:
+
+```json
+{
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
+```
+
+Create `.gitignore` and make sure it contains:
+
+```text
+.env
+node_modules/
+```
+
+For local development, create `.env`:
+
+```dotenv
+OPENAI_API_KEY=put_your_secret_key_here
+OPENAI_MODEL=gpt-4o-mini
+PORT=3000
+```
+
+Replace the placeholder with a key from your provider account. Keep `.env` on your computer and never paste its contents into chat, screenshots, or source control. On Replit, add `OPENAI_API_KEY` and `OPENAI_MODEL` under Tools → Secrets instead; secrets are environment variables for the server. Use your provider's current model list if the example model is unavailable to your account.
+
+## 5. Add the server endpoint
+
+Create `server.mjs`. It serves the page and defines `POST /api/itinerary`. It checks that the location and dates are valid, limits a trip to 14 days, handles provider and JSON errors, and returns `{ "events": [...] }` to the browser.
+
+```js
+import { createServer } from "node:http";
+import { readFile } from "node:fs/promises";
+
+const port = Number(process.env.PORT ?? 3000);
+const apiKey = process.env.OPENAI_API_KEY;
+const model = process.env.OPENAI_MODEL;
+
+const pageFiles = new Map([
+  ["/", ["index.html", "text/html; charset=utf-8"]],
+  ["/index.html", ["index.html", "text/html; charset=utf-8"]],
+  ["/script.js", ["script.js", "text/javascript; charset=utf-8"]],
+  ["/style.css", ["style.css", "text/css; charset=utf-8"]],
+]);
+
+function sendJson(res, status, value) {
+  res.writeHead(status, { "Content-Type": "application/json; charset=utf-8" });
+  res.end(JSON.stringify(value));
+}
+
+function isDate(value) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+  const date = new Date(`${value}T00:00:00Z`);
+  return !Number.isNaN(date.valueOf()) && date.toISOString().slice(0, 10) === value;
+}
+
+async function readJson(req) {
+  let body = "";
+  for await (const chunk of req) {
+    body += chunk;
+    if (body.length > 16_384) throw new Error("Request body is too large.");
+  }
+  return JSON.parse(body);
+}
+
+function validEvents(events, startDate, endDate) {
+  return Array.isArray(events) && events.length > 0 && events.length <= 60 && events.every((event) =>
+    event &&
+    typeof event.eventTitle === "string" && event.eventTitle.trim().length > 0 && event.eventTitle.length <= 160 &&
+    isDate(event.date) && event.date >= startDate && event.date <= endDate &&
+    typeof event.startTime === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(event.startTime) &&
+    typeof event.endTime === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(event.endTime)
+  );
+}
+
+async function handleItinerary(req, res) {
+  if (!apiKey || !model) {
+    sendJson(res, 500, { error: "The server is missing its AI provider configuration." });
+    return;
+  }
+  if (!req.headers["content-type"]?.includes("application/json")) {
+    sendJson(res, 415, { error: "Send the trip details as JSON." });
+    return;
+  }
+
+  let trip;
+  try {
+    trip = await readJson(req);
+  } catch {
+    sendJson(res, 400, { error: "The request body must be valid JSON under 16 KB." });
+    return;
+  }
+
+  const { location, startDate, endDate } = trip ?? {};
+  if (typeof location !== "string" || !location.trim() || location.trim().length > 120 || !isDate(startDate) || !isDate(endDate)) {
+    sendJson(res, 400, { error: "Enter a destination and valid start and end dates." });
+    return;
+  }
+  const days = (Date.parse(`${endDate}T00:00:00Z`) - Date.parse(`${startDate}T00:00:00Z`)) / 86_400_000;
+  if (days < 0 || days > 13) {
+    sendJson(res, 400, { error: "The end date must be on or after the start date, and trips can be at most 14 days." });
+    return;
+  }
+
+  const prompt = `Suggest 2 or 3 realistic activities per day for a club trip to ${location.trim()} from ${startDate} through ${endDate}. Return an object with an "events" array. Each event must have exactly these fields: "date" (YYYY-MM-DD), "eventTitle" (string), "startTime" (24-hour HH:MM), and "endTime" (24-hour HH:MM). Use dates inside the trip range. Do not include markdown.`;
+
+  try {
+    const upstream = await fetch("https://api.openai.com/v1/chat/completions", {
+      method: "POST",
+      headers: {
+        "Authorization": `Bearer ${apiKey}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        model,
+        response_format: { type: "json_object" },
+        messages: [{ role: "user", content: prompt }],
+      }),
+      signal: AbortSignal.timeout(30_000),
+    });
+
+    if (!upstream.ok) {
+      sendJson(res, 502, { error: "The AI provider could not make an itinerary. Check the server logs and provider settings." });
+      console.error("AI provider returned HTTP", upstream.status);
+      return;
+    }
+
+    const completion = await upstream.json();
+    const text = completion.choices?.[0]?.message?.content;
+    if (typeof text !== "string") throw new Error("The provider response had no message text.");
+    const result = JSON.parse(text);
+    if (!validEvents(result.events, startDate, endDate)) throw new Error("The provider returned an invalid events array.");
+    sendJson(res, 200, { events: result.events });
+  } catch (error) {
+    console.error("Itinerary request failed:", error instanceof Error ? error.message : "unknown error");
+    sendJson(res, 502, { error: "Could not read a valid itinerary from the AI provider. Please try again." });
+  }
+}
+
+export const server = createServer(async (req, res) => {
+  const url = new URL(req.url ?? "/", "http://localhost");
+  if (req.method === "POST" && url.pathname === "/api/itinerary") {
+    await handleItinerary(req, res);
+    return;
+  }
+  if (req.method === "GET" && pageFiles.has(url.pathname)) {
+    const [file, type] = pageFiles.get(url.pathname);
+    try {
+      const contents = await readFile(new URL(`./${file}`, import.meta.url));
+      res.writeHead(200, { "Content-Type": type });
+      res.end(contents);
+    } catch {
+      res.writeHead(404);
+      res.end("Page file not found. Create index.html, script.js, and style.css first.");
+    }
+    return;
+  }
+  res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+  res.end("Not found");
+});
+
+if (process.env.NODE_ENV !== "test") {
+  server.listen(port, () => console.log(`Trip planner running at http://localhost:${port}`));
+}
+```
+
+The provider response has a `choices` array whose first message contains JSON text. The server parses that text once, validates the events, then returns its own stable `{ events }` shape. The browser never has to know the provider's response format. The model may suggest places or opening hours that are out of date, so check details before booking.
+
+## 6. Send the form from the browser
+
+Put this in `script.js`. The browser checks the HTTP status before reading JSON and shows a useful error when something goes wrong.
+
+```js
+const form = document.querySelector("#trip-form");
+const statusMessage = document.querySelector("#status");
+const eventList = document.querySelector("#event-list");
+
+form.addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const formData = new FormData(form);
+  const trip = {
+    location: String(formData.get("location") ?? "").trim(),
+    startDate: String(formData.get("startDate") ?? ""),
+    endDate: String(formData.get("endDate") ?? ""),
+  };
+
+  statusMessage.textContent = "Planning your trip…";
+  eventList.replaceChildren();
+
+  try {
+    const response = await fetch("/api/itinerary", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(trip),
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error ?? "The request failed.");
+    if (!Array.isArray(result.events)) throw new Error("The server sent an unexpected response.");
+
+    for (const event of result.events) {
+      const card = document.createElement("article");
+      card.className = "event";
+      const title = document.createElement("h2");
+      title.textContent = event.eventTitle;
+      const date = document.createElement("p");
+      date.textContent = new Date(`${event.date}T00:00:00`).toLocaleDateString(undefined, { dateStyle: "medium" });
+      const time = document.createElement("p");
+      time.textContent = `${event.startTime}–${event.endTime}`;
+      card.append(title, date, time);
+      eventList.append(card);
+    }
+    statusMessage.textContent = result.events.length ? "Here are some ideas. Check details before you go!" : "No activities were returned.";
+  } catch (error) {
+    statusMessage.textContent = error instanceof Error ? error.message : "Something went wrong. Please try again.";
+  }
+});
+```
+
+`textContent` places each generated value on the page as text. Avoid putting AI output into `innerHTML`: a response can contain markup or scripts, even when your prompt asks for plain text.
+
+## 7. Run it
+
+For local development, load `.env` and start the server from the project folder:
+
+```sh
+node --env-file=.env server.mjs
+```
+
+Open `http://localhost:3000`, enter a destination and dates, and submit. In Replit, add the secrets first, then use the Run button or run `npm start` in the Shell and open the web preview. The server and page must use the same origin so `/api/itinerary` reaches this server.
+
+If the page says the server is missing configuration, check the server's environment variables and restart it. If the provider rejects the request, confirm the key, model access, and billing in your provider account. Never print the API key in logs to debug it.
+
+This example has no sign-in or request rate limit. Before putting it on a public URL, add protection against automated requests so other people cannot use your provider quota. Keep the provider key in the hosting platform's secret settings.
+
+## What next?
+
+Try adding an activity preference, estimated cost, or accessibility needs to the form. Validate every new field on the server too, and render it with `textContent` or another safe DOM method. AI suggestions can be inaccurate: verify opening times, travel distances, accessibility, and prices before making plans.
+
+This guide is adapted from [ShubhamPatilsd's original AI Travel jam](https://jams.hackclub.com/jam/ai-travel). Thanks for making and sharing the original learning material!

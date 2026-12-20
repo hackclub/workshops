@@ -6,7 +6,7 @@ authors:
   - { name: "YashKalbande", github: "YashKalbande" }
 source: "https://workshops.hackclub.com/python_turtle/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: [Graphics]
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"

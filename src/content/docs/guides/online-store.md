@@ -1,7 +1,7 @@
 ---
 title: "Design Your Own Digital Store"
-description: "In this workshop, you'll be designing your own online store with Figma! In the next jam, we'll be using the Shopify API to turn this into a real store."
-type: jam
+description: "Design your own online store with Figma, from products to colors and layout."
+type: workshop
 authors:
   - { name: "ryanchou-dev", github: "ryanchou-dev" }
 source: "https://jams.hackclub.com/jam/online-store"
@@ -33,7 +33,7 @@ Here's an example of what a finished product might look like! however, your proj
 
 ---
 
-This is a Hack Club workshop that helps you create **your very own store** on the web! You'll design everything from the products you'll sell to the colors and feel of the website. In the end, you'll get a chance to pitch your design to the workshop hosts and compete for the title of &lt;font color="#7CFC00">Best Designer&lt;/font>!
+In this workshop, you'll design **your very own store** on the web, from the products you'll sell to the colors and feel of the website. When you're finished, share your design and explain the choices you made.
 
 If your website looks like something you would make, you did a great job 🎉
 Otherwise, go back and brainstorm ways to make your project ✨ unique ✨

@@ -6,7 +6,7 @@ authors:
   - { name: "maggie-j-liu", github: "maggie-j-liu" }
 source: "https://jams.hackclub.com/jam/hacker-card"
 topics: [Hardware]
-languages: ["EasyEDA"]
+languages: []
 difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/019d2a9c-2b04-75a5-9dbe-dca14b0452d5/000hacker_card_jam_thumbnail__1__50.webp"

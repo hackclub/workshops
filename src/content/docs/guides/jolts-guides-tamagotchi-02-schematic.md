@@ -6,6 +6,7 @@ difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/02-schematic.mdx
 license: "No license in the source repo"
+build_next: [jolts-guides-tamagotchi-03-pcb-layout]
 ---
 
 The schematic is the circuit as an idea: which pin connects to what, and

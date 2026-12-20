@@ -1,6 +1,6 @@
 ---
-title: "Make your first game"
-description: "For your first game, you're going to build **Coin Chase** in LÖVE."
+title: "Make your first game with LÖVE"
+description: "Build Coin Chase in LÖVE with Lua, learning movement, collisions, animation, sound, and saving."
 type: guide
 authors:
   - { name: "Karo Roghzai", github: "Mostlime12195" }

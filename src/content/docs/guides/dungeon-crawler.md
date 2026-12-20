@@ -6,7 +6,7 @@ authors:
   - { name: "JakeGerber", github: "JakeGerber" }
 source: "https://workshops.hackclub.com/dungeon_crawler/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: [Games]
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"

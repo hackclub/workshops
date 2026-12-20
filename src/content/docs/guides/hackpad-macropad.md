@@ -8,7 +8,7 @@ source: https://github.com/hackclub/hackpad/blob/main/website/src/pages/hackpad/
 license: MIT
 ysws: hackpad
 topics: [Hardware, CAD]
-languages: [KiCad, Fusion 360]
+languages: []
 difficulty: beginner
 time: 5-8 hours
 last_checked: 2026-12-19

@@ -7,6 +7,7 @@ time: "6 hours total"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/usb-hub/index.md
 license: "No license in the source repo"
 finish: false
+build_next: [macondo-docs-en-usb-hub-schematics]
 ---
 # USB Hub Guide
 Made by [@Rudy](https://github.com/Outdatedcandy92)

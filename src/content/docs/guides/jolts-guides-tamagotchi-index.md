@@ -6,6 +6,7 @@ difficulty: advanced
 time: "15 hours total"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/index.mdx
 license: "No license in the source repo"
+build_next: [jolts-guides-tamagotchi-01-getting-started]
 finish: false
 ---
 A Tamagotchi you designed yourself: your own circuit board with a screen,
@@ -13,6 +14,16 @@ three buttons, and a buzzer, in a case you modeled and printed. This guide
 walks the whole journey - schematic → PCB → fabrication → enclosure - and
 by the end you'll know KiCad well enough to design boards that don't exist
 yet.
+
+## Follow the build
+
+1. [Get started with KiCad](../jolts-guides-tamagotchi-01-getting-started/)
+2. [Draw the schematic](../jolts-guides-tamagotchi-02-schematic/)
+3. [Lay out the PCB](../jolts-guides-tamagotchi-03-pcb-layout/)
+4. [Fix footprints](../jolts-guides-tamagotchi-04-footprint-fixes/)
+5. [Route and check the board](../jolts-guides-tamagotchi-05-routing/)
+6. [Order the board](../jolts-guides-tamagotchi-06-order-your-board/)
+7. [Design the enclosure](../jolts-guides-tamagotchi-07-enclosure/)
 
 :::caution[Make it yours]
 Your board should NOT look like this one at the end. This is the base

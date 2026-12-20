@@ -1,5 +1,5 @@
 ---
-title: "Blinky Board"
+title: "Blinky Board (EasyEDA)"
 description: "Design a 555 LED chaser board in EasyEDA, a first hardware project."
 topics: [Hardware]
 difficulty: beginner
@@ -13,9 +13,9 @@ Made by @CAN
 
 Hi there! This is a tutorial on how to make a 555 LED Chaser board otherwise known as a “Blinky Board”. You can follow this tutorial, customize your design and you will be shipped the parts to build it! 
 
-## Blinky Board (Preferred)
+## KiCad version
 
-[Check out the (preferred) KiCad version here!](/Hardware/Starter Projects/blinky/)
+[Check out the KiCad version here!](/guides/twisted-docs-blinky/)
 
 ## Here is what we will be building:
 

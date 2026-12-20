@@ -6,7 +6,7 @@ authors:
   - { name: "JakeGerber", github: "JakeGerber" }
 source: "https://workshops.hackclub.com/scalable_snowman/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: [Graphics]
 languages: ["Python", "Go"]
 difficulty: beginner
 time: "1 hour"

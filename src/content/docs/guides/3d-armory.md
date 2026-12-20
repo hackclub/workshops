@@ -664,9 +664,7 @@ Here's a cool website for that: <a href="https://homebrewery.naturalcrit.com/"> 
 
 If you want to move on with more modeling, there are many different ways to move forward!
 
-First, I would recommend the "Build your own 3D club village" Jam by linkai101! It involves the use of Spline, a slightly more advanced web-based system. 
-
-It is here: <a href="https://code-jams.hackclub.dev/jam/3d-club-village"> https://code-jams.hackclub.dev/jam/3d-club-village </a>.
+First, I recommend [Build your own 3D club village](../3d-club-village/), by linkai101. It uses Spline, a slightly more advanced web-based 3D modeling tool.
 
 #### Other Programs
 

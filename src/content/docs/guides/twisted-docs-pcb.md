@@ -7,6 +7,7 @@ time: "2 hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/USB Hub/pcb.md
 license: "No license in the source repo"
 ysws: twisted
+build_next: [twisted-docs-ordering]
 ---
 
 Made by [@Rudy](https://github.com/Outdatedcandy92)
@@ -44,7 +45,7 @@ A few finishing touches that make a board feel like a finished product rather th
 
 Once your board is routed and polished, it's ready to send off for manufacturing.
 
-**Next:** [Ordering →](/Hardware/Starter Projects/USB Hub/ordering/)
+**Next:** [Ordering →](/guides/twisted-docs-ordering/)
 
 <aside class="callout">
 
