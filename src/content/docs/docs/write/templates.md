@@ -13,8 +13,8 @@ If they couldn't, because the whole point is to build a weather station or a Dis
 
 | Template | Sections |
 | --- | --- |
-| `build.md` | What you'll build, What you need, numbered Steps, Test it, What's next, Credits. The guide ends with a "You built it" card. |
-| `reference.md` | What it is, Why it matters, How it works, Words to know, Try it, Common mistakes, What to read next, Credits. It sets `finish: false`, so there's no "You built it" card. |
+| `build.md` | What you'll build, What you need, numbered Steps, Test it, What this doesn't cover, What's next, Credits. The guide ends with a "You built it" card. |
+| `reference.md` | What it is, Why it matters, How it works, What this doesn't cover, Words to know, Try it, Common mistakes, What to read next, Credits. It sets `finish: false`, so there's no "You built it" card. |
 
 A guide that lives on another site doesn't use a template at all. The script writes one line with the link, and the card opens that site.
 
