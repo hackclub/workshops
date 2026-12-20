@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/muse/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+languages: ["Muse", "JavaScript"]
 difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fec-e057-79b0-b4f7-6f15a09f6b9c/0demo.png"
@@ -15,7 +16,7 @@ imported: true
 
 **Think your meetings are too quiet? Not anymore 🔊!** We wanted to make a tool that would make coding in a workshop lively, interactive, and which would require very little explanation before you can get started hacking, so we made Muse.
 
-Muse is a simple language for making music. It is embedded inside of JavaScript. You can get started with Muse as your first experience programming or you can make complicated JavaScript laced compositions if you're an audio algorithm wizard.
+Muse is a simple language for making music. It is embedded inside of JavaScript. You can get started with Muse as your first experience programming or you can make complicated JavaScript laced compositions if you're an audio algorithm wizard. In this guide you write your songs in Muse, and JavaScript is the host language that Muse is embedded in.
 
 To get a sense of how small Muse is the sample below uses pretty much every construct in the language.
 

@@ -7,6 +7,7 @@ authors:
 source: "https://waveform.hackclub.com/tutorial"
 license: "none"
 topics: [Web]
+languages: ["HTML", "JavaScript"]
 difficulty: beginner
 time: "1 hour"
 last_checked: "2026-12-19"
@@ -28,7 +29,7 @@ if you're like me, you're probably not a musical genius, nor an artistic one. bu
 
 ![](https://waveform.hackclub.com/public/2lines.png) [joy division lines](https://labs.fluuu.id/lines/)
 
-when I started looking into building my own visualizer, I realized that I was super confused on figuring out how the webaudio API worked. the API is intended for special use audio applications, so piecing the API to visualizations can be a little confusing at first. this tutorial is intended for you to get a quickstart on the API and get a general idea of how it works. I won't be spoonfeeding you details on specifics on audio and visualizations, that is for you to figure out and experiment on!
+when I started looking into building my own visualizer, I realized that I was super confused on figuring out how the webaudio API worked. the API is intended for special use audio applications, so piecing the API to visualizations can be a little confusing at first. this tutorial is intended for you to get a quickstart on the API and get a general idea of how it works. You'll write the visualizer in JavaScript, and use a small piece of HTML for the start button. I won't be spoonfeeding you details on specifics on audio and visualizations, that is for you to figure out and experiment on!
 
 the web audio API works in a graph formation. you have an input node (which can be your microphone, or a playing piece of audio), some nodes in the middle (analyser/filters/gain/other effects), and the destination node. this entire graph operates in the audio context.
 

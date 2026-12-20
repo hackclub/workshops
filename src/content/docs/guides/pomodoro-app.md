@@ -25,9 +25,6 @@ You should have a beginner understanding of:
 - CSS
 - JavaScript
 
-**Here is a live App:**
-- Visit online website.
-
 # Setting up Your Coding Environment with VS Code
 
 VS Code is a powerful and popular code editor developed by Microsoft. It's highly recommended for its user-friendly interface and extensive capabilities.

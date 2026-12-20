@@ -14,6 +14,10 @@ thumbnail: "https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sampl
 imported: true
 ---
 
+:::note[Replit]
+This guide uses Replit, and we are looking for people who would like to redo it for another platform.
+:::
+
 :::caution[Some tools have changed]
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different. Cloud9 has closed, so use [GitHub Codespaces](https://github.com/features/codespaces) or [vscode.dev](https://vscode.dev) where it mentions Cloud9.
 :::
@@ -25,7 +29,7 @@ Links to a live demo and the final code below. This workshop should take around 
 
 Final Code
 
-Live Demo
+[Live Demo](http://prophetorpheus.github.io/geometric_pattern/)
 
 _Warning: the following demo involves flashing colors and is not recommended for those with a history of epilepsy._ There's also an [animated demo][animated_live_demo].
 

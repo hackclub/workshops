@@ -20,7 +20,7 @@ imported: true
 
 ### Introduction
 
-Welcome to Oscillart! My name’s Celeste, and I’m a 16-year old Hack Clubber from Atlanta, Georgia. I’m gonna be helping you through this Jam, which was created as a guided project for the Athena Awards.
+Welcome to Oscillart! My name’s Celeste, and I’m a 16-year old Hack Clubber from Atlanta, Georgia. I’m gonna be helping you through this workshop, which was created as a guided project for the Athena Awards.
 
 This project allows you to combine art, music, and computer science together to create your own web app using Javascript. When you type in the notes to your favorite song, your web app will create art and play music using the sine waves that depict the frequencies of those notes! You’ll make something that looks like this below:
 
@@ -49,9 +49,9 @@ There’s way more to learn about acoustics, but all you really need to understa
 
 </details>
 
-### Jam Layout
+### Workshop Layout
 
-This jam is laid out in **6 main parts (excluding intro)** (including deployment). Each part should take about an hour to complete, meaning if you’re running this through a Hack Club, you’ll probably wanna dedicate at least 6 club meetings to this project. If you’re doing this on your own, this YSWS should take about 6 hours. The parts will include:
+This workshop is laid out in **6 main parts (excluding intro)** (including deployment). Each part should take about an hour to complete, meaning if you’re running this through a Hack Club, you’ll probably wanna dedicate at least 6 club meetings to this project. If you’re doing this on your own, this YSWS should take about 6 hours. The parts will include:
 
 1. Using sine-wave frequencies to play sounds from our computer
 2. Drawing those sine-waves on the Javascript canvas
@@ -60,11 +60,11 @@ This jam is laid out in **6 main parts (excluding intro)** (including deployment
 5. Recording your submissions
 6. Deploying the app (and earning artifacts for the Athena Award!)
 
-Throughout this whole jam, I want to give as much help as possible while still letting you be creative! This jam expects you to have a **beginner knowledge of programming itself** (for example: you know what an if-statement is, you know what a loop is, etc.) but doesn’t require any knowledge of Javascript or any of the APIs we're gonna be using. In addition, a basic knowledge of music might be helpful (like knowing what the notes on the scale are) but is not required. :)
+Throughout this whole workshop, I want to give as much help as possible while still letting you be creative! This workshop expects you to have a **beginner knowledge of programming itself** (for example: you know what an if-statement is, you know what a loop is, etc.) but doesn’t require any knowledge of Javascript or any of the APIs we're gonna be using. In addition, a basic knowledge of music might be helpful (like knowing what the notes on the scale are) but is not required. :)
 
 If you get stuck, that’s totally fine!! Check out **#athena-award**, **#oscillart**, **#code**, or even dm me at **@thegrammarpolice**. I’d be happy to hop on a call or message with you while you figure it out.
 
-That said, if you have some more coding or Javascript experience, I totally encourage you to do this jam - and go above and beyond! 🚀 Throughout the Jam, there will be dropdowns with extra challenges. These challenges were often inspired by you all asking questions during **#oscillart** calls or slack parties, so if the challenge was inspired by someone’s question or exploration, I’ll give them credit.
+That said, if you have some more coding or Javascript experience, I totally encourage you to do this workshop - and go above and beyond! 🚀 Throughout the workshop, there will be dropdowns with extra challenges. These challenges were often inspired by you all asking questions during **#oscillart** calls or slack parties, so if the challenge was inspired by someone’s question or exploration, I’ll give them credit.
 
 Remember, to get your submission approved, your site must do the following:
 
@@ -367,7 +367,7 @@ frequency(notenames.get(usernotes));
 
 <br />
 
-Yay!! You’ve done it! If you add a note name into your textbox (or whatever your key are), and then press the submit button, you should hear the corresponding frequency play from your computer!! So proud of you for getting through this first part of the jam. 
+Yay!! You’ve done it! If you add a note name into your textbox (or whatever your key are), and then press the submit button, you should hear the corresponding frequency play from your computer!! So proud of you for getting through this first part of the workshop. 
 
 Here's my result:
 
@@ -1075,11 +1075,11 @@ Let’s do a quick rundown on what we’re gonna do in this section. We are goin
 
 ### Section 1: A webm’s worth a thousand words
 
-You’ve done all this work of creating **incredible, customizable sine-wave art**. Don’t you want to share it with the world? In this part of the jam, you’re going to add in a feature to record your art work and music in one file, so that you can share it with all your friends!
+You’ve done all this work of creating **incredible, customizable sine-wave art**. Don’t you want to share it with the world? In this part of the workshop, you’re going to add in a feature to record your art work and music in one file, so that you can share it with all your friends!
 
-Plus, whether you’re doing this jam during Athena or not, when you submit your project, you can share your favorite clip of your artwork/music that you downloaded, and it’ll be featured in the gallery! Learn more at [oscillart.athena.hackclub.com](https://oscillart.athena.hackclub.com/).
+Plus, whether you’re doing this workshop during Athena or not, when you submit your project, you can share your favorite clip of your artwork/music that you downloaded, and it’ll be featured in the gallery! Learn more at [oscillart.athena.hackclub.com](https://oscillart.athena.hackclub.com/).
 
-Now, to record both the JS canvas and the audio we’re producing, we’re going to be using the **Javascript Media Recording API**. Again, there will be a lot of complex syntax in this jam. Don’t worry, don’t stress - I’ll be here the whole time explaining what all the code means. Just crack your knuckles and get ready to code! First, let’s initialize some blank variables outside of a function. You can put this anywhere before the function starts.
+Now, to record both the JS canvas and the audio we’re producing, we’re going to be using the **Javascript Media Recording API**. Again, there will be a lot of complex syntax in this workshop. Don’t worry, don’t stress - I’ll be here the whole time explaining what all the code means. Just crack your knuckles and get ready to code! First, let’s initialize some blank variables outside of a function. You can put this anywhere before the function starts.
 
 ```js
 var blob, recorder = null;

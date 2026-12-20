@@ -289,9 +289,6 @@ Click the green "Run" button at the top of the page. You should see some colorfu
 
 And with that, you should now have a working—although very basic—simulation of gravity between particles. This simulation is roughly what would happen in real life with these exact masses and distances. The values themselves are a bit over exaggerated to be more visually interesting.
 
-- Final Code
-- Final Project
-
 ## What to Do Next?
 
 Try changing some values and see how they affect the simulation. Add some extra features like creating a particle on click, anti-particles, or maybe apply this concept in a whole different way?

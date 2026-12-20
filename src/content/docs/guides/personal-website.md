@@ -16,8 +16,6 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-_Build your site & [get a free bubble tea!](https://boba.hackclub.com)_
-
 Prophet Orpheus, our mascot, is here to guide you through making your own personal website.
 
 It will look something like this:
@@ -346,8 +344,6 @@ And just like that, your new changes are now published at the URL `USERNAME.gith
 _Give it 2 minutes to deploy your changes the first time!_
 
 ![Two people singing and moving side to side in a car](https://cdn.hackclub.com/01a28fee-2c45-7271-9e01-ca6322ed0242/1celebrate_rush_hour.gif)
-
-_For a limited time: [get a free bubble tea](https://hack.club/boba) after your site deploys_
 
 ## Part V: Hacking
 

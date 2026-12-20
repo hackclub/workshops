@@ -1,6 +1,6 @@
 ---
 title: "Build your own 3D club village"
-description: "In this jam, you'll create your very own virtual sky village with Spline, a web-based 3D modeling software."
+description: "In this workshop, you'll create your very own virtual sky village with Spline, a web-based 3D modeling software."
 type: jam
 authors:
   - { name: "linkai101", github: "linkai101" }
@@ -416,11 +416,11 @@ Collaboration is one of the most fun and fulfilling aspects of design and making
 <aside class="jam-comment">
 <p class="jam-comment-by">A note from @linkai101</p>
 
-Note: Spline's free tier currently only has 2 additional editor seats. (file owner + 2 other editors) You could still make it work if everyone sends their islands to the leader(s) who links them together.
+Note: Spline's free tier currently only has 2 additional editor seats. (file owner + 2 other editors) You could still make it work if everyone sends their islands to you, and you link them together.
 
 </aside>
 
-1. Have the club/group leader create a new file on Spline. Share the file with the rest of the group with editing privileges.
+1. Create a new file on Spline. Share it with the rest of the group with editing privileges.
 ![Linking islands - Step 1](https://cdn.hackclub.com/01a28fe6-dd85-7000-8bec-8b3e35d18e40/0image.png)
 
 2. Copy and paste each island into this master file. Connect them with bridges in the asset library or find your own creative way to link the islands!
