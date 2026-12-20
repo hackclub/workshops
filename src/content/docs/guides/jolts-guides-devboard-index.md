@@ -19,8 +19,6 @@ any help, feel free to resort to the repository!
 
 ![Finished RP2040 devboard](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250930162537.png)
 
-<PartsList />
-
 Now let's start off with the basic question, what's an SoC! An SoC or system
 on chip, basically has all the basic components like SRAM, processors, USB
 controllers, and other peripherals you'll break out onto your board. The
@@ -32,14 +30,14 @@ would suggest completing the hackpad tutorial and maybe a keyboard before
 trying to make your own devboard, not because you won't be able to make it,
 but you'll understand how it works a bit better.
 
-<Warning title="Two editors, one project">
+:::caution[Two editors, one project]
 PCB's essentially have 2 main parts, the schematic, and the actual PCB. The
 schematic is basically a wiring diagram, that shows how everything will
 connect, but isn't like exactly where the components are placed or how thick
 your traces are, it's solely to show how everything is wired, not where. The
 PCB editor is where you'll place down all your components and route
 everything for when you get it actually manufactured.
-</Warning>
+:::
 
 *This is how our schematic will look when done the tutorial:*
 

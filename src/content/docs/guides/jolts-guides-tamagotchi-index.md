@@ -14,13 +14,11 @@ walks the whole journey - schematic → PCB → fabrication → enclosure - and
 by the end you'll know KiCad well enough to design boards that don't exist
 yet.
 
-<Warning title="Make it yours">
+:::caution[Make it yours]
 Your board should NOT look like this one at the end. This is the base
 Tamagotchi - you're expected to add your own components and switch it up
 to personalize it. Spice it up! Add some flavor!
-</Warning>
-
-<PartsList />
+:::
 
 The XIAO-ESP32-C3 is the MCU - the tiny computer that runs your code and
 drives everything else. It wins here because it's affordable, has WiFi and

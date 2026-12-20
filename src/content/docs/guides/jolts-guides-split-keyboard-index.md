@@ -22,8 +22,6 @@ In this tutorial we are going to use the same form factor board as in
 the hackpad tutorial, but with different internals. Instead of a rp2040
 it has a nrf52840 chip inside, which has wireless capabilities.
 
-<PartsList />
-
 If you want to dive a little bit deeper before starting, Joe Scotto has
 some good videos on
 [how keyboards work](https://www.youtube.com/watch?v=7LyziNdFlew&list=PLBD2IS_t_iWZDMdG_ZF57x9Ebm3kxKqxF)
@@ -34,9 +32,9 @@ This guide is made by @koeg on Slack, so if you have any questions about
 this ask in #stasis-support and tag me. The source files of this project
 can be found in this [repo](https://github.com/mito-keyboard/mito-simplified).
 
-<Warning title="Hot iron, real fumes">
+:::caution[Hot iron, real fumes]
 Solder in a ventilated space and put the iron in its stand every time it
 leaves your hand. If SMD is new to you, spend fifteen minutes with
-<Tool slug="soldering-iron" /> first - the 1N5819 SOD-123 diodes are
+soldering iron first - the 1N5819 SOD-123 diodes are
 small.
-</Warning>
+:::
