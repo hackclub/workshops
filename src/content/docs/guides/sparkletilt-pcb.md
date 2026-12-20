@@ -35,7 +35,7 @@ If you follow through these 4 jams, your finished SparkleTilt will look somethin
 
 If you are not already familiar with the basics of using an ECAD tool like EasyEDA or KiCAD, check out another jam like [the PCB Hacker card](../../../jam/hacker-card). The rest of this workshop will assume you know how to draw a schematic from pictures.
 
-{/* Ideally a better version of this video will be made by a Hack Clubber, but this is the best basic video we have now */}
+<!-- Ideally a better version of this video will be made by a Hack Clubber, but this is the best basic video we have now -->
 [This YouTube video](https://www.youtube.com/watch?v=EPH23zhPg50) demonstrates the basics of navigating around KiCAD.
 
 In addition, the rest of the workshop assumes you know basic electronics terms like:
@@ -169,7 +169,7 @@ Now you have a simple Arduino Nano-compatible board schematic! Check out Part 2 
 
 ![](https://cdn.hackclub.com/01a28ff1-2043-7d63-a01e-e6b59f3a0292/201full-kicad.svg)
 
-{/* footnotes */}
+<!-- footnotes -->
 
 [^1]: Thanks to Hugo Hu for his instructable, this schematic is based on that design: https://www.instructables.com/ATmega328P-Corgi-Arduino/
 
@@ -666,7 +666,7 @@ You can solve other DRC issues pretty easily.
 ![](https://cdn.hackclub.com/rescue?url=https://cloud-r3x168b9x-hack-club-bot.vercel.app/5552.webp)
 
 
-{/* will automatically have footnotes header */}
+<!-- will automatically have footnotes header -->
 [^1]: More info at https://eepower.com/resistor-guide/resistor-standards-and-codes/resistor-sizes-and-packages/#
       Also, we're only using 0805 in Part 2, not Part 3.
 
@@ -973,7 +973,7 @@ This is what my board looks like (the CH340N is missing because I messed up the 
 
 I can't wait to see how you remix this. You can share your designs and get feedback on the Hack Club Slack. We'll discuss programming this board in Part 5 of this jam! (Coming Soon)
 
-{/* the markdown renderer for GFM ought to automatically add a "Footnotes" header right around here */}
+<!-- the markdown renderer for GFM ought to automatically add a "Footnotes" header right around here -->
 [^1]: https://learn.adafruit.com/li-ion-and-lipoly-batteries/voltages
 [^2]: In practice, you may see Neopixels running happily from 3.3V microcontrollers, but can't rely on that. The MCU's voltage might be on the lower end and output slightly under 3.3V, your USB line might be outputting 5.2V and now the limit is at 3.65V, etc. It's best to keep a margin of error.
 [^3]: https://youtu.be/osfgkFyq7lA?t=127
