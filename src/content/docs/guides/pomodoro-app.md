@@ -25,6 +25,8 @@ You should have a beginner understanding of:
 - CSS
 - JavaScript
 
+[Live demo](/demos/pomodoro-app/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/pomodoro-app/final)
+
 # Setting up Your Coding Environment with VS Code
 
 VS Code is a powerful and popular code editor developed by Microsoft. It's highly recommended for its user-friendly interface and extensive capabilities.

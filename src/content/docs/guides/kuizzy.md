@@ -28,7 +28,7 @@ Love [Kahoot](https://kahoot.com/)? I do! Today we're making a Kahoot clone—Ku
 - [Socket.io](https://socket.io/), a [WebSocket protocol](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) library which lets our webpage maintain a persistent connection with the server, 
 - and [Node.js](https://nodejs.org/).
 
-Here's the [final code](https://github.com/khrj/hackclub-workshops/blob/main/showcase/Kuizzy/app.js).
+Here's the [final code](https://github.com/khrj/hackclub-workshops/tree/main/showcase/Kuizzy). Kuizzy needs a Node.js server for its game rooms, so there's no live demo: to try the finished game, download that folder, run `npm install` and then `node app.js` in it, and open `http://localhost:3000`.
 
 If you get stuck anywhere in this workshop, I'm @KhushrajRathod -- feel free to ping me.
 
