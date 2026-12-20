@@ -249,7 +249,7 @@ Then select the right layer in the menu and hit okay.
 
 You can see the final result below.
 
-![Screen Shot 2022-10-06 at 3 19 32 PM](https://user-images.githubusercontent.com/27078897/194400337-fe6d60cc-f94d-486c-86d1-afc7c729e8fb.png)
+![Screen Shot 2022-10-06 at 3 19 32 PM](https://cdn.hackclub.com/01a295ae-0d4a-742a-be55-8e324c6ed0c4/194400337-fe6d60cc-f94d-486c-86d1-afc7c729e8fb.png)
 
 ### Mechanical
 
@@ -257,35 +257,35 @@ The back covers of the Sprig are laser cut. To produce them we designed the comp
 
 When we open up Fusion we are confronted with a blank project.
 
-![Screen Shot 2022-10-19 at 10 43 37 AM](https://user-images.githubusercontent.com/27078897/196723858-a0de57a8-0654-4a74-b01e-00327531ba66.png)
+![Screen Shot 2022-10-19 at 10 43 37 AM](https://cdn.hackclub.com/01a295ae-0de9-71d5-b877-f0294dfc14ab/196723858-a0de57a8-0654-4a74-b01e-00327531ba66.png)
 
 Let's insert a reference image of the Sprig into the program.
 
-![Screen Shot 2022-10-19 at 10 48 31 AM](https://user-images.githubusercontent.com/27078897/196725066-005cfafb-1918-4f85-9a0e-0e28ddf94543.png)
+![Screen Shot 2022-10-19 at 10 48 31 AM](https://cdn.hackclub.com/01a295ae-0e8a-7d7c-a653-2ebd6263d226/196725066-005cfafb-1918-4f85-9a0e-0e28ddf94543.png)
 
 We have to set the proper scale of the reference image. I do this by first drawing a reference rectangle to scale.
 
-![Screen Shot 2022-10-19 at 12 08 59 PM](https://user-images.githubusercontent.com/27078897/196745856-9a200c58-3a86-4852-856c-d9eebb0f1d3b.png)
+![Screen Shot 2022-10-19 at 12 08 59 PM](https://cdn.hackclub.com/01a295ae-0f59-7e70-b4d4-c104a6ee95dd/196745856-9a200c58-3a86-4852-856c-d9eebb0f1d3b.png)
 
 Then scale the canvas to fit inside the rectangle.
 
-![Screen Shot 2022-10-19 at 12 10 26 PM](https://user-images.githubusercontent.com/27078897/196746140-6d726315-74d9-4b82-9acc-bab0b4d375ab.png)
+![Screen Shot 2022-10-19 at 12 10 26 PM](https://cdn.hackclub.com/01a295ae-0fe7-71a7-9f7e-4bf96fc966fc/196746140-6d726315-74d9-4b82-9acc-bab0b4d375ab.png)
 
 We can now sketch out the backplate.
 
-![Screen Shot 2022-10-19 at 12 18 30 PM](https://user-images.githubusercontent.com/27078897/196747972-aca06797-1b54-485b-a472-10b36307187e.png)
+![Screen Shot 2022-10-19 at 12 18 30 PM](https://cdn.hackclub.com/01a295ae-10dc-7f39-bb83-a184ed646eab/196747972-aca06797-1b54-485b-a472-10b36307187e.png)
 
 Then extrude it.
 
-![Screen Shot 2022-10-19 at 12 19 10 PM](https://user-images.githubusercontent.com/27078897/196748056-4b09f584-510f-41dd-89f5-de400e6c728f.png)
+![Screen Shot 2022-10-19 at 12 19 10 PM](https://cdn.hackclub.com/01a295ae-1179-78f8-b033-4f37ce1921bf/196748056-4b09f584-510f-41dd-89f5-de400e6c728f.png)
 
 Add some fillets so we don't cut our fingers.
 
-![Screen Shot 2022-10-19 at 12 19 55 PM](https://user-images.githubusercontent.com/27078897/196748245-515a38e0-9007-4e48-bdc2-57e8e0cbb5b1.png)
+![Screen Shot 2022-10-19 at 12 19 55 PM](https://cdn.hackclub.com/01a295ae-1267-70a1-9de0-aed16dda0594/196748245-515a38e0-9007-4e48-bdc2-57e8e0cbb5b1.png)
 
 And mirror it to have the complimentary piece.
 
-![Screen Shot 2022-10-19 at 12 20 26 PM](https://user-images.githubusercontent.com/27078897/196748389-c3d8f499-fabe-4873-897b-0ec491fcedae.png)
+![Screen Shot 2022-10-19 at 12 20 26 PM](https://cdn.hackclub.com/01a295ae-1356-74d0-b6df-7332019af986/196748389-c3d8f499-fabe-4873-897b-0ec491fcedae.png)
 
 ## The Firmware
 
@@ -293,11 +293,11 @@ For the firmware we're using a modified version of [Kaluma](https://kalumajs.org
 
 To load firmware onto the Pico depress the white button on the Pico and plug it into your computer while holding the button down. This will put the Pico in Bootload mode.
 
-![PXL_20221019_142858245](https://user-images.githubusercontent.com/27078897/196720476-4bbf0c88-cee0-429f-8cf7-890ec68986d5.jpg)
+![PXL_20221019_142858245](https://cdn.hackclub.com/01a295ae-1441-70f4-8047-ec24984b38d7/196720476-4bbf0c88-cee0-429f-8cf7-890ec68986d5.jpg)
 
 The Pico will show up as a USB device.
 
-![Screen Shot 2022-10-19 at 10 30 47 AM](https://user-images.githubusercontent.com/27078897/196720590-a6f986ed-9c6d-4e2a-b514-baffa38864a2.png)
+![Screen Shot 2022-10-19 at 10 30 47 AM](https://cdn.hackclub.com/01a295ae-1527-78ce-88fd-55252a50ff62/196720590-a6f986ed-9c6d-4e2a-b514-baffa38864a2.png)
 
 Download the UF2 of our [SprigOS from GitHub](https://github.com/hackclub/sprig/blob/main/pico-os.uf2) and drop it onto the RPI-RP2.
 
