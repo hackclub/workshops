@@ -17,6 +17,7 @@ These give you everything of one kind at once.
 | [`/api/v1/search-index.json`](/api/v1/search-index.json) | Every guide, but only the fields a search box needs, so it's much smaller. |
 | [`/api/v1/catalog.json`](/api/v1/catalog.json) | All of the above in one file, plus the stats. |
 | [`/api/v1/stats.json`](/api/v1/stats.json) | Counts: guides, programs and topics, by type, difficulty and program status. |
+| [`/api/v1/programs/status/running.json`](/api/v1/programs/status/running.json) | Only the programs with one status. Replace `running` with `upcoming` or `ended`. |
 
 Each list comes wrapped like this, with the items in a named array:
 
@@ -42,6 +43,17 @@ Put an item's slug in the address to get just that item. These come back as the 
 | `/api/v1/topics/{slug}.json` | [`/api/v1/topics/hardware.json`](/api/v1/topics/hardware.json) |
 
 A guide's slug in the lists looks like `guides/javascript-snake`. Drop the `guides/` part when you use it in the address.
+
+## Guides for one program or topic
+
+These give you the full guide records for one program or one topic, so you don't have to filter `guides.json` yourself.
+
+| Address | Example |
+| --- | --- |
+| `/api/v1/guides/by-program/{slug}.json` | [`/api/v1/guides/by-program/advent.json`](/api/v1/guides/by-program/advent.json) |
+| `/api/v1/guides/by-topic/{slug}.json` | [`/api/v1/guides/by-topic/hardware.json`](/api/v1/guides/by-topic/hardware.json) |
+
+Both come wrapped like the other lists, with `apiVersion`, `generatedAt`, `count` and a `guides` array.
 
 ## Which one should I use?
 
