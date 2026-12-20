@@ -3,7 +3,7 @@ title: Update a guide
 description: How to fix or update a guide that's already here, in a pull request that's quick to review.
 ---
 
-Tools change, links die and steps stop working. Say you're following a guide and step 4 tells you to click a button that no longer exists. You can fix that in a few minutes, and every update pull request uses the same short format so a reviewer can check it quickly.
+You're following a guide, and step 4 tells you to click a button that doesn't exist anymore. Tools change, and links die. Fixing it takes a few minutes, and every update pull request uses the same short format, so a reviewer can check it quickly.
 
 ## The format
 
@@ -81,6 +81,10 @@ It means the guide was built around Replit, which has changed a lot since, and n
 To redo one, pick a platform and follow the guide on it from the first step, rewriting each step and screenshot to match what you actually see. When it works, delete the Replit note (and the second note, if it's there) and send it as an update pull request in the format above. Say in the description which platform you used.
 
 Writing a new guide that depends on Replit? Add the same note as the first thing under the front matter. On a phone, notes at the top of a guide fold into a single line the reader can open, so they won't push the guide off the first screen.
+
+## What this doesn't cover
+
+An update keeps the guide doing the same thing. If your change would make the reader end up with something different, it's a new guide, and [Write a guide](/docs/write/) is the path for it. A reviewer also can't check every step on every setup, so say in the description what you ran it on.
 
 ## Can't fix it?
 

@@ -3,7 +3,7 @@ title: Format the text
 description: How to write headings, lists, checklists, code, callouts and tables so the guide looks right on the site.
 ---
 
-Guides are written in plain Markdown, which is text with a few symbols that turn into headings, lists and code. It's the same Markdown you write in a GitHub README or comment, with no imports or components, so a guide reads the same in your pull request's preview as on the site. You only need a handful of symbols, and this page has those. Each example shows what you type.
+You wrote a step, opened the preview, and the code came out as one long line of plain text. That's Markdown doing what you told it, which wasn't what you meant. Guides are written in plain Markdown, which is text with a few symbols that turn into headings, lists and code. It's the same Markdown you write in a GitHub README or comment, with no imports or components, so a guide reads the same in your pull request's preview as on the site. You only need a handful of symbols, and this page has those. Each example shows what you type.
 
 ## Headings
 
@@ -15,7 +15,7 @@ Use `##` for each section and `###` for each step. Skip `#`, because the title i
 ### 1. Wire the LED
 ```
 
-The headings build the table of contents beside the page, so the number and name of a step are what readers scan for. Don't skip a level either, like a `###` straight under the title.
+The headings build the table of contents beside the page, so the number and name of a step are what readers scan for. Keep each one short and plain, like "The wiring". And don't skip a level, like a `###` straight under the title.
 
 ## Text and code
 
@@ -108,7 +108,7 @@ Unplug the board before you touch the wires.
 
 Here the kinds are `note`, `tip`, `caution` and `danger`. A `[Title]` after the kind gives the callout a heading. Both ways look the same on the site.
 
-Use them sparingly. When every step has one, none of them stands out.
+Use them sparingly. Why? When every step has one, none of them stands out.
 
 Callouts at the very top of a guide, before the first paragraph, fold into a single "before you start" line on a phone, so the guide itself starts on the first screen. So keep those short.
 
@@ -134,3 +134,7 @@ Text between `<!--` and `-->` is for you, and readers never see it. The template
 ## Avoid
 
 A `#` heading, since `##` does the job. Raw HTML like `<div>` or `<img>`, because Markdown covers everything the site needs. And a code block with no language or `title=`, which leaves readers guessing what they're looking at.
+
+## What this doesn't cover
+
+This is the small set of Markdown a guide needs. The full language has more, and we haven't tried all of it here. If you use something unusual, check how it looks with `npm run dev` before you open the pull request.
