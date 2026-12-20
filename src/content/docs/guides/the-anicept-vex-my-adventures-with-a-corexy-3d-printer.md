@@ -94,7 +94,7 @@ Here's a very simple BOM and explanation to get you on your feet:
 I personally love the Klicky probe. The way it works is it's a tiny micro switch with a dock at the back of the printer. The printhead moves back to the dock and picks it up with magnets, which also convey the voltage + and - (for an LED) and signal for button presses. The micro switch sticks out from the printhead and acts as a Z-probe and as the Z-limit switch. The printhead then docks the Klicky, so that the nozzle isn't blocked anymore, and goes on to printing. It's only 7 bucks as compared to the BLTouch's $30-$40 price mark, making it pretty great for its price. I was able to mount it quite discreetly on the printhead and made a cute lil dock for it at the back of the printer.
 
 The reason a lot of people choose BLTouch instead is that it's plug and play with most mainboards, unlike the Klicky which needs some fancy wiring, and instead of having to dock it, you just fasten it to the printhead and it automatically pushes out a little probing stick every time you need to probe. It's very very handy, but beware: knockoffs abound. If you get a BLTouch, you _must_ get one that says "BLTouch" on the side. Not "3DTouch," "BLTouch"!! People have done tests, and 3DTouches are the least accurate, most worthless probes you can buy. The list of authorized sellers and legitimate BLTouches is at their website, [https://antclabs.com/](https://antclabs.com/). I almost fell for a 3DTouch, and it cost me a lot of design work when I realized they were so bad. Proof:  
-![image](https://github.com/user-attachments/assets/86b0304b-b777-44cf-989e-7bc04ac06a2e)
+![image](https://cdn.hackclub.com/01a294f2-ae54-72b1-9585-ad5a578aeb2d/86b0304b-b777-44cf-989e-7bc04ac06a2e.png)
 
 In my own CoreXY design, I failed to put two 5015 blower fans for the part cooling. This rookie mistake is costing me now, due to a lack of cooling with dual 4010 blowers. I'll still be able to print PETG well, but PLA may suffer. Dual 5015s are more than enough for any printer.
 
@@ -182,7 +182,7 @@ For a one-motor, three-screw setup, your BOM might look like this instead:
 If both come out at the same price, I'd go with three motors and three screws. Far more reliable, and easier to design.
 
 Here's my belted Z-axis (two screw, not 3) if it gives you an idea of how it works:    
-![image](https://github.com/user-attachments/assets/4897effb-94c3-497b-a71a-ba9155c3d3f1)
+![image](https://cdn.hackclub.com/01a294f2-af18-7c5f-a111-b57b3bf8f7d3/4897effb-94c3-497b-a71a-ba9155c3d3f1.png)
 
 ### Electronics
 
@@ -274,7 +274,7 @@ Unfortunately, there's not a lot else I can say technically about design. (Edit:
 
 I do have a few tips, however. First, always make sure your belt routing is straight. The line from the motor pulleys to the idlers on the gantry and from the gantry idlers to the printhead (note: the routing from the motor pulleys to the stationary idlers doesn't need to be straight) should be perfectly even, at the risk of having uneven belt tension when moving the gantry and printhead. Besides that, it looks nice and even. Speaking of the idlers, always give them good solid mounts, preferably printed out of PETG. They'll go under a lot of stress, and you really don't want the mount to snap in the middle of a print. This pic shows what mine look like:
 
-![big fat idlers](https://github.com/user-attachments/assets/d2d2b588-725e-40de-a32c-162f42d0eeaa)
+![big fat idlers](https://cdn.hackclub.com/01a294f2-afcd-79ad-94bc-9e7786a5041e/d2d2b588-725e-40de-a32c-162f42d0eeaa.png)
 
 This should be obvious, but make sure that your intricate parts can actually be taken apart. Midway through my printhead design, I realized that it was physically impossible to assemble or disassemble it for the simple yet elusive reason that the screws you need to access are only accessible if the printhead is disassembled. This meant that when assembling  and when everything was in place, the screws were unreachable and when disassembling they couldn't be seen. This took about a day and a half to fix, a day and a half when I could have been finishing the design. Looking back it's actually quite funny lool
 
@@ -314,7 +314,7 @@ Speaking of, it might be worth CNC milling an aluminum bed holder. It'll be infi
 This was the stage that my parents hated the most. My dad would always walk in, look around for a second or two, take it all in, and ask "are you quite done yet?" It looked like a cyclone tore through a mad scientist's lab, with parts and printer guts strewn everywhere. I filled up two big boxes (with the parts that weren't stuck under my bed or cluttering up my desk) with parts to spare. I constantly lost stuff, but it was all part of the adventure!!!1!1!!1
 
 ![my room](https://hc-cdn.hel1.your-objectstorage.com/s/v3/75b8dca63f04614fd6006cddec8ff5beddf1ea86_image.png)
-![my room 2](https://github.com/user-attachments/assets/b75b8d23-dfe9-43da-a1b4-59925aa6190b)
+![my room 2](https://cdn.hackclub.com/01a294f2-b08c-7e80-a2c7-0636077e617f/b75b8d23-dfe9-43da-a1b4-59925aa6190b.png)
 ![my desk](https://hc-cdn.hel1.your-objectstorage.com/s/v3/84f6426e2366c77fe131413302d71adbf8f4091f_image.png)
 
 This is the most rewarding part of the printer. Printing out the pieces, and putting them all together, it's like seeing your imagination truly turn into reality. You'll have a printer that you know inside and out, that you know every nook and cranny of. You'll have your own machine, your own design, sitting in front of you, just asking to be turned on. And it'll be fantastic.
@@ -335,7 +335,7 @@ After you're done installing Klipper, you can start tuning your newly powered pr
 Sometimes, getting started can be quite challenging. The Vex was a pain in the neck to get working, due to sad design considerations and unforeseen issues. For instance, the motors somehow were skipping like crazy with even _mid-ranged_ accels. My first semi-successful benchy was incredibly short, for the simple yet evasive reason that the Z axis motor wasn't getting enough amps to provide the necessary torque. But I promise you: the effort pays off. It's always really cool to see your first successful benchy peel off the plate.
 
 You know a guide is good when the author is funny: (ellis's 3dp guide)  
-![image](https://github.com/user-attachments/assets/cbfcd245-3786-48fd-9436-2c3f442c3bef)
+![image](https://cdn.hackclub.com/01a294f2-b17f-7a3c-8c6d-be2267052a7a/cbfcd245-3786-48fd-9436-2c3f442c3bef.png)
 
 
 ## The End
@@ -343,4 +343,4 @@ Wow! Three steps, a ton of work, and a bucketful of blood, sweat, and tears late
 
 ~ anicetus
 
-![image](https://github.com/user-attachments/assets/f8660b92-98d5-4486-a890-b0d06d332357)
+![image](https://cdn.hackclub.com/01a294f2-b21e-7823-af15-8a4e7868cf00/f8660b92-98d5-4486-a890-b0d06d332357.png)

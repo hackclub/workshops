@@ -207,7 +207,7 @@ Do I need pull-up resistors on SDA and SCL?
 
 I checked the [datasheet](https://www.lcsc.com/datasheet/C5248080.pdf) attached on the LCSC page and found that VCC should be connected to 3V3.
 
-![](https://github.com/user-attachments/assets/15b279c4-acc2-40db-b04b-2e664e778855)
+![](https://cdn.hackclub.com/01a294f2-7756-7a31-8852-6ccc7d1e52de/15b279c4-acc2-40db-b04b-2e664e778855.png)
 
 So I connected it like this:
 
@@ -261,7 +261,7 @@ Press `Q` → click the pin to place the no-connect flag
 
 This is my final schematic! Let's make the PCB now. First, let's assign footprints. Click this:
 
-![](https://github.com/user-attachments/assets/7fdab501-5c92-4df0-b032-ab40fdc7018a)
+![](https://cdn.hackclub.com/01a294f2-7849-76ce-8398-d6c7611f5c39/7fdab501-5c92-4df0-b032-ab40fdc7018a.png)
 
 Then assign the corresponding EasyEDA / OPL parts! For the buttons, import from [here](https://www.lcsc.com/product-detail/C2888493.html)!
 
@@ -275,7 +275,7 @@ Then assign the corresponding EasyEDA / OPL parts! For the buttons, import from 
 
 Now, press this and open the PCB viewer:
 
-![Open PCB viewer](https://github.com/user-attachments/assets/5bbc50fa-dbe2-4ab1-b301-5c360a974529)
+![Open PCB viewer](https://cdn.hackclub.com/01a294f2-78bf-7cd8-9f56-c28a76d27dcf/5bbc50fa-dbe2-4ab1-b301-5c360a974529.png)
 
 ---
 

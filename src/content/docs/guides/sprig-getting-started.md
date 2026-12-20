@@ -42,10 +42,10 @@ setLegend(
 
 Click on bitmap to open up the pixel editor and draw an image for our sprite.
 
-<!-- ![Screen Recording 2022-07-18 at 12 24 08 PM](https://user-images.githubusercontent.com/27078897/179599823-be112b5d-3fe6-4c7f-b1ca-d741ef5b5bcb.gif) -->
-<!-- ![Screen Recording 2022-10-24 at 2 59 17 PM](https://user-images.githubusercontent.com/27078897/197604643-2a59cc85-5a07-446d-95b3-d9be844b62c0.gif) -->
+<!-- ![Screen Recording 2022-07-18 at 12 24 08 PM](https://cdn.hackclub.com/01a294f2-a3c5-7cda-b660-f783b4dde2b8/179599823-be112b5d-3fe6-4c7f-b1ca-d741ef5b5bcb.gif) -->
+<!-- ![Screen Recording 2022-10-24 at 2 59 17 PM](https://cdn.hackclub.com/01a294f2-a47e-7873-8096-31a32a11937f/197604643-2a59cc85-5a07-446d-95b3-d9be844b62c0.gif) -->
 
-![Screen Recording 2023-03-06 at 5 58 18 PM](https://user-images.githubusercontent.com/27078897/197604643-2a59cc85-5a07-446d-95b3-d9be844b62c0.gif)
+![Screen Recording 2023-03-06 at 5 58 18 PM](https://cdn.hackclub.com/01a294f2-a47e-7873-8096-31a32a11937f/197604643-2a59cc85-5a07-446d-95b3-d9be844b62c0.gif)
 
 
 The bitmap is stored as a string. To take a look at it click on the little arrow next to the line number. You can minimize it by clicking the area again.
@@ -146,8 +146,8 @@ Right now we only have one level.
 Click on `map` to open up the map editor. 
 __Make sure you hit run__ to load the legend before editting the map.
 
-<!-- ![Screen Recording 2022-07-18 at 3 17 36 PM](https://user-images.githubusercontent.com/27078897/179600230-f29db474-9fcb-4829-94e5-d2f283bd03ad.gif) -->
-<!-- ![Screen Recording 2022-10-24 at 3 03 39 PM](https://user-images.githubusercontent.com/27078897/197605676-4c1e7a9b-3acc-41f5-a958-8e15dc55ba91.gif) -->
+<!-- ![Screen Recording 2022-07-18 at 3 17 36 PM](https://cdn.hackclub.com/01a294f2-a53a-72d2-b4be-f2d9417e7ea1/179600230-f29db474-9fcb-4829-94e5-d2f283bd03ad.gif) -->
+<!-- ![Screen Recording 2022-10-24 at 3 03 39 PM](https://cdn.hackclub.com/01a294f2-a5c8-7354-afed-38b8ab8478c2/197605676-4c1e7a9b-3acc-41f5-a958-8e15dc55ba91.gif) -->
 
 ![Screen Recording 2023-03-06 at 3 03 39 PM](https://cdn.hackclub.com/01a28ff1-6650-7eb5-b8f7-c30ccf553c5e/020230306_170018.gif)
 
@@ -204,10 +204,10 @@ onInput("d", () => {
 });
 ```
 
-<!-- ![Screen Recording 2022-07-18 at 3 20 09 PM](https://user-images.githubusercontent.com/27078897/179600584-3d5de630-6a63-436c-9c39-e811b592be12.gif) -->
-<!-- ![Screen Recording 2022-10-24 at 3 05 41 PM](https://user-images.githubusercontent.com/27078897/197607562-15d0146f-329c-4b90-ac91-584d1290528e.gif) -->
+<!-- ![Screen Recording 2022-07-18 at 3 20 09 PM](https://cdn.hackclub.com/01a294f2-a691-77a9-9d78-3aaa34542edb/179600584-3d5de630-6a63-436c-9c39-e811b592be12.gif) -->
+<!-- ![Screen Recording 2022-10-24 at 3 05 41 PM](https://cdn.hackclub.com/01a294f2-a72d-7003-8cd0-dee91fbbd7ad/197607562-15d0146f-329c-4b90-ac91-584d1290528e.gif) -->
 
-![Screen Recording 2023-03-06 at 5 03 05 PM](https://user-images.githubusercontent.com/27078897/197607562-15d0146f-329c-4b90-ac91-584d1290528e.gif)
+![Screen Recording 2023-03-06 at 5 03 05 PM](https://cdn.hackclub.com/01a294f2-a72d-7003-8cd0-dee91fbbd7ad/197607562-15d0146f-329c-4b90-ac91-584d1290528e.gif)
 
 
 ### Adding Behaviors
@@ -222,10 +222,10 @@ setSolids([ player, box, wall ]);
 
 Now those sprites won't overlap.
 
-<!-- ![Screen Recording 2022-07-18 at 3 21 10 PM](https://user-images.githubusercontent.com/27078897/179600717-804753a6-4498-4432-b9f4-8bee9633adb3.gif) -->
-<!-- ![Screen Recording 2022-10-24 at 3 11 59 PM](https://user-images.githubusercontent.com/27078897/197606834-9c3c3e48-84bd-49a3-938e-43eea8ea05ce.gif) -->
+<!-- ![Screen Recording 2022-07-18 at 3 21 10 PM](https://cdn.hackclub.com/01a294f2-a7db-7583-823a-457497fcdc42/179600717-804753a6-4498-4432-b9f4-8bee9633adb3.gif) -->
+<!-- ![Screen Recording 2022-10-24 at 3 11 59 PM](https://cdn.hackclub.com/01a294f2-a8a7-7816-b5d8-2a69a4e2654b/197606834-9c3c3e48-84bd-49a3-938e-43eea8ea05ce.gif) -->
 
-![Screen Recording 2023-03-06 at 5 26 39 PM](https://user-images.githubusercontent.com/27078897/197606834-9c3c3e48-84bd-49a3-938e-43eea8ea05ce.gif)
+![Screen Recording 2023-03-06 at 5 26 39 PM](https://cdn.hackclub.com/01a294f2-a8a7-7816-b5d8-2a69a4e2654b/197606834-9c3c3e48-84bd-49a3-938e-43eea8ea05ce.gif)
 
 We want the player to push boxes though, we can set this behavior with `setPushables`.
 
@@ -239,8 +239,8 @@ The arguement passed to set pushables means that every sprite of type `player` o
 
 Let's see what that looks like now.
 
-<!-- ![Screen Recording 2022-07-18 at 3 22 43 PM](https://user-images.githubusercontent.com/27078897/179601035-0e7b751c-2767-47ea-b2bd-5d0497b4547f.gif) -->
-<!-- ![Screen Recording 2022-10-24 at 3 13 13 PM](https://user-images.githubusercontent.com/27078897/197606970-76f14b26-b3b2-44dd-ac96-a3459613a7b9.gif) -->
+<!-- ![Screen Recording 2022-07-18 at 3 22 43 PM](https://cdn.hackclub.com/01a294f2-a963-74a1-a44c-e26d095c5736/179601035-0e7b751c-2767-47ea-b2bd-5d0497b4547f.gif) -->
+<!-- ![Screen Recording 2022-10-24 at 3 13 13 PM](https://cdn.hackclub.com/01a294f2-aa12-7fc1-9db4-c48d8904fde3/197606970-76f14b26-b3b2-44dd-ac96-a3459613a7b9.gif) -->
 
 ![Screen Recording 2023-03-06 at 5 08 53 PM](https://cdn.hackclub.com/01a28ff1-6a2f-7242-abfa-e9f3a6787cd5/020230306_170757.gif)
 
@@ -284,8 +284,8 @@ p.w.
 ];
 ```
 
-<!-- ![Screen Recording 2022-07-18 at 3 24 08 PM](https://user-images.githubusercontent.com/27078897/179601256-55d6a5cd-7135-490a-bb46-1ed3d8537e06.gif) -->
-<!-- ![Screen Recording 2022-10-24 at 3 14 43 PM](https://user-images.githubusercontent.com/27078897/197607684-45683107-fb28-4900-95ff-cd0b1b69c1f5.gif) -->
+<!-- ![Screen Recording 2022-07-18 at 3 24 08 PM](https://cdn.hackclub.com/01a294f2-ab23-7c5f-913b-db153aa308e7/179601256-55d6a5cd-7135-490a-bb46-1ed3d8537e06.gif) -->
+<!-- ![Screen Recording 2022-10-24 at 3 14 43 PM](https://cdn.hackclub.com/01a294f2-abf1-7e8d-b405-4ed09a089311/197607684-45683107-fb28-4900-95ff-cd0b1b69c1f5.gif) -->
 
 ![Screen Recording 2023-03-06 at 5 43 02 PM](https://cdn.hackclub.com/01a28ff1-6d1e-7186-b858-f80998eed3da/020230306_174220.gif)
 
