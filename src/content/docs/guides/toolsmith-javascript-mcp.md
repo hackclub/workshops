@@ -3,7 +3,6 @@ title: Build an MCP Tool in JavaScript
 description: Follow Toolsmith's JavaScript tutorial for creating a Model Context Protocol tool.
 type: guide
 source: "https://toolsmith.hackclub.com/guide-js.html"
-imported: true
 license: none
 ysws: toolsmith
 topics: [AI, APIs]

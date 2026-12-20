@@ -3,7 +3,6 @@ title: Keep a Useful Project Journal
 description: Trek's advice for documenting build decisions, progress and lessons learned.
 type: guide
 source: "https://github.com/hackclub/trek-ysws/blob/main/docs/design/how-to-journal.md"
-imported: true
 license: none
 ysws: trek
 topics: [Writing, Hardware]
@@ -33,7 +32,7 @@ We’ll be reviewing this way too\! After submitting your design, awesome people
 
 1. Your decisions make sense - we want your project to work!
 2. Your work is original
-3. Your design is good to [ship](/docs/requirements/shipping)
+3. Your design is good to ship
 
 ## How do you Journal?
 
