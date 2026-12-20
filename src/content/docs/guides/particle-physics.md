@@ -27,7 +27,9 @@ All of the different particles will act like planets in orbit. They'll all apply
 
 When you are done with this workshop, you should end up with something similar to this!
 
-[![Final product](https://camo.githubusercontent.com/588608bd77901d32e460818794b2832627e4a785d69bee0821115166d7be3a1b/68747470733a2f2f636c6f75642d6f64646a696971356b2e76657263656c2e6170702f3073756d6d6172792e676966)](https://camo.githubusercontent.com/588608bd77901d32e460818794b2832627e4a785d69bee0821115166d7be3a1b/68747470733a2f2f636c6f75642d6f64646a696971356b2e76657263656c2e6170702f3073756d6d6172792e676966)
+[![Colourful particles orbiting each other](https://cdn.hackclub.com/01a28fed-c4ab-74ac-9dc8-44b537ede360/0particle-physics-summary.png)](/demos/particle-physics/)
+
+[Live demo](/demos/particle-physics/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/particle-physics/final)
 
 This workshop should take 30-45 minutes to complete.
 
@@ -211,9 +213,9 @@ function draw () {
 }
 ```
 
-The [`setup()`](https://github.com/hackclub/hackclub/blob/main/workshops/particle_physics) function is run once at the beginning of the program to do any setup you might need. We use it to create the canvas using [`createCanvas()`](https://github.com/hackclub/hackclub/blob/main/workshops/particle_physics). This creates a 400x400 pixel canvas for us to draw on.
+The [`setup()`](https://p5js.org/reference/p5/setup/) function is run once at the beginning of the program to do any setup you might need. We use it to create the canvas using [`createCanvas()`](https://p5js.org/reference/p5/createCanvas/). This creates a 400x400 pixel canvas for us to draw on.
 
-The [`draw()`](https://github.com/hackclub/hackclub/blob/main/workshops/particle_physics) function is run every frame of the program. This can be used to update the animation every frame. We will use it to perform the the physics updates and draw the particles to the canvas.
+The [`draw()`](https://p5js.org/reference/p5/draw/) function is run every frame of the program. This can be used to update the animation every frame. We will use it to perform the the physics updates and draw the particles to the canvas.
 
 This file is where we're going to write all the program logic, from creating the `Particle`s we just wrote, to applying physics to them and animating them.
 

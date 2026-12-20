@@ -27,6 +27,8 @@ _We recommend going through this workshop in Google Chrome._
 
 This workshop should take around 1 hour.
 
+[Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/collaborative-sketch/final). It runs once you paste in your own Firebase project's config, which Part I shows how to make. The original live demo is no longer online, and a shared demo here would let anyone draw over everyone else's work.
+
 ---
 
 Draw with one or more friends! In this project we'll be combining HTML, p5.js, Firebase, and jQuery to create a collaborative sketchpad. We'll use p5.js to manipulate the drawing space, Firebase to keep track of our drawing in terms of points that we've marked in our drawing, and jQuery to easily manipulate HTML elements.
