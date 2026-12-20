@@ -3,7 +3,7 @@ title: Difficulty and time
 description: What the difficulty and time of a guide mean, how to measure the time, and how to pick the difficulty level.
 ---
 
-Every guide has two ratings at the top: a `difficulty` and a `time`. Readers use them to decide whether a guide fits their skills and the hour they have free. But a rating only helps if everyone means the same thing by it, so this page says what each one means.
+You finish a guide, run through it once in 25 minutes, and write `time: "25 minutes"`. But is that the time for you or for someone who's never opened the tool before? It's not the same number, and it's the question this page answers. Every guide has two ratings at the top, a `difficulty` and a `time`, and readers use them to decide whether a guide fits their skills and the hour they have free. A rating only helps if everyone means the same thing by it, so here's what each one means.
 
 ## The beginner reader
 
@@ -14,11 +14,11 @@ Both ratings are written for a beginner reader. That's someone who:
 - has never used this tool, language or hardware before,
 - has not written code, or has written only a little.
 
-A beginner doesn't know the words a guide uses until the guide explains them. So if a step needs a skill the guide doesn't teach, the guide isn't for beginners.
+A beginner doesn't know the words a guide uses until the guide explains them. So if a step needs a skill the guide doesn't teach, the guide isn't for beginners. That's the test to keep in mind for everything below.
 
 ## Difficulty
 
-Difficulty is about skills, not length. A long guide with easy steps is still `beginner`.
+Difficulty is about skills, not length. A long guide with easy steps is still `beginner`, and a five-minute guide that needs soldering isn't.
 
 | Level | What it means for a beginner reader |
 | --- | --- |
@@ -26,7 +26,7 @@ Difficulty is about skills, not length. A long guide with easy steps is still `b
 | `intermediate` | One real skill is needed, and the guide assumes it: basic programming, basic CAD, basic electronics, or using a terminal. Some steps need a choice. Problems are likely, and the guide says what to check. |
 | `advanced` | Several skills are needed at once, or one hard skill, such as surface-mount soldering, PCB design, firmware, or building a server. Steps often have no single answer. Debugging is expected and isn't walked through. |
 
-If you can't decide between two levels, pick the harder one. A reader who finds a guide easier than it said is pleased. A reader who gets stuck gives up.
+If you can't decide between two levels, pick the harder one. Why? A reader who finds a guide easier than it said is pleased, and a reader who gets stuck gives up.
 
 ### What raises the difficulty
 
@@ -72,7 +72,7 @@ Time is the active time a beginner reader needs to finish the guide once, from o
 | Build one part of the project from scratch (a model, a circuit, a function) | 30 to 60 minutes |
 | Assemble hardware, per stage | 15 minutes |
 
-Add the steps up, then add setup and any waiting. Then read the total as a beginner would. If a step is harder than its rate, raise it.
+Add the steps up, then add setup and any waiting. Then read the total as a beginner would, and ask whether it feels right. If a step is harder than its rate, raise it.
 
 ### Rounding
 
@@ -85,6 +85,8 @@ If the fastest and slowest paths differ by half or more, give a range, such as `
 
 ## Examples
 
+These are five real kinds of guide, with the rating each would get and the reason.
+
 | Guide | Difficulty | Time | Why |
 | --- | --- | --- | --- |
 | Change a colour in a web page | `beginner` | `"15 minutes"` | Two or three changes, one browser, and the result shows at once. |
@@ -95,10 +97,14 @@ If the fastest and slowest paths differ by half or more, give a range, such as `
 
 ## Checking your rating
 
-Before you open a pull request, check that:
+One last pass before you open the pull request. Check that:
 
 - the difficulty matches the skills listed at the top of this page,
 - the time comes from the step rates above, for a beginner reader, and not from how long you took,
 - setup and waiting are counted,
 - optional extras are marked as optional and left out,
 - shipping and fabrication lead times are left out, and the guide says so.
+
+## What this doesn't cover
+
+The rates are a starting point, not a stopwatch. A guide with an odd step, like a long download or a fiddly part, can need more than they add up to, and then you should raise the time. They also say nothing about how good a guide is. A `beginner` guide isn't a lesser one.

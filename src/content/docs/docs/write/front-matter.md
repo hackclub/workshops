@@ -3,7 +3,7 @@ title: Front matter (the fields)
 description: Every field at the top of a guide, what it's for, the values it accepts, and what the build checks.
 ---
 
-The lines between the two `---` marks at the top of a guide are its front matter. That's how the site learns the title, topics, difficulty and time. The script writes it for you, but if you're making the file by hand, start from this:
+You've made a new file and you're not sure what goes at the very top. That part is the front matter, the lines between the two `---` marks, and it's how the site learns a guide's title, topics, difficulty and time. The script writes it for you. But if you're making the file by hand, start from this:
 
 ```md
 ---
@@ -22,7 +22,7 @@ last_checked: 2026-12-18
 ---
 ```
 
-Put text in quotes, especially text with a colon in it. A list can sit in `[ ]` on one line, or run down the page with a `-` before each item.
+Put text in quotes, especially text with a colon in it, because a colon in bare text can break the file. A list can sit in `[ ]` on one line, or run down the page with a `-` before each item.
 
 ## Every guide needs
 
@@ -56,7 +56,7 @@ The first topic is the main one. It decides which sidebar group and breadcrumb t
 | `source` | Where the guide first appeared, if you moved it here. | `"https://workshops.hackclub.com/…"` |
 | `thumbnail` | A picture for the guide's card and banner: a web address, or a path to a file in `public/`. Without one, the card gets a drawing in its topic's color. A `./cover.png` next to the guide only shows once the image upload has run after a merge. | `"https://cdn.hackclub.com/…"` |
 | `video` | A walkthrough, shown above the guide. It has to be a YouTube link or a link to an `.mp4`, `.webm` or `.mov` file. A Vimeo link here shows nothing, so put it in the body instead. | `"https://youtu.be/…"` |
-| `slides` | A slide deck, shown above the guide. Google Slides and Figma links play in the page. Any other link shows as an "Open the slides" link. | `"https://docs.google.com/presentation/…"` |
+| `slides` | A slide deck, shown above the guide. Google Slides, Figma, Canva, Pitch and Slides.com links, OneDrive or SharePoint embed links, and PowerPoint files at a web address play in the page. Any other link, such as Keynote, shows as an "Open the slides" link. | `"https://docs.google.com/presentation/…"` |
 | `build_next` | Up to 3 guide file names, without `.md`, for "What to build next". Leave it out and the site picks guides for you. | `["blink", "keyboard"]` |
 | `finish` | Set it to `false` to hide the "You built it" card at the end. Reference guides do this. | `false` |
 | `license` | The original's licence, if the guide isn't under this repo's. Write `none` if the source has no open licence. | `"CC BY-SA 4.0"` |

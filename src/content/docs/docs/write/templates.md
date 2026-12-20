@@ -3,7 +3,7 @@ title: Start from a template
 description: The guide templates, what each is for, and how to start a new guide from one.
 ---
 
-Staring at an empty file is the worst part of writing a guide. So we made two templates. Each one is just a guide with the headings already in place and a few notes telling you what goes where. You fill it in, delete the notes, and you're done. They live in `.github/templates/`.
+Staring at an empty file is the worst part of writing a guide. So we made two templates. Each one is a guide with the headings already in place and a few notes telling you what goes where. You fill it in, delete the notes, and you're done. They live in `.github/templates/`.
 
 ## Which one do I use?
 
