@@ -11,8 +11,6 @@ credits:
   - { name: "cloudglides", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/cloudglides" }
 ---
 
-# A game in GameMaker
-
 GameMaker puts the workflow in your hands: sprites, objects, rooms. You can get something playable in an evening.
 
 ## Setup

@@ -14,8 +14,6 @@ time: 5-8 hours
 last_checked: 2026-12-19
 ---
 
-# How to make your own macropad!
-
 Hey there! Want to make your own macropad but have no clue where to start? Right this way!
 
 In this guide, we'll go over how to make a simple 3-key macropad as an example, step-by step.

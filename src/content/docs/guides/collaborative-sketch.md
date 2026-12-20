@@ -25,11 +25,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 _We recommend going through this workshop in Google Chrome._
 
-Links to a live demo and the final code below. This workshop should take around 1 hour.
-
-**Live Demo**
-
-**Final Code**
+This workshop should take around 1 hour.
 
 ---
 

@@ -2,6 +2,7 @@
 title: "React Native app guide"
 description: "Build a React Native app that runs on your phone, from setup to your first screen."
 topics: [Web]
+languages: ["JavaScript"]
 difficulty: intermediate
 time: "3 hours"
 source: https://github.com/hackclub/pixl/blob/main/docs/280-react-native.md
@@ -11,8 +12,6 @@ credits:
   - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
 last_checked: "2026-12-19"
 ---
-
-# React Native app guide
 
 ^ React Native plus Expo gets a real app onto your actual phone, hot-reloading as you type.
 

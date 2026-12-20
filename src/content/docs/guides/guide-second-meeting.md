@@ -9,8 +9,6 @@ license: "No license in the source repo"
 finish: false
 ---
 
-# The Second Meeting
-
 The second meeting will pick up where the first left off. The majority of the
 meeting will be free-form time for hackers to continue expanding their portfolio
 websites. At the end of the meeting, everyone will come up to the front of the

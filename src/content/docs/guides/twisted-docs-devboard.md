@@ -9,8 +9,6 @@ license: "No license in the source repo"
 ysws: twisted
 ---
 
-# Let's Design an RP2040 Devboard!
-
 Made by @Kai Pereira
 
 

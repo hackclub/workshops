@@ -7,8 +7,6 @@ time: "1 hour"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/03-javascript-basics.md
 license: "No license in the source repo"
 ---
-# JavaScript Basics
-
 JavaScript makes a page interactive. It can respond to clicks, change content, fetch data, and more. HTML and CSS show the page. JavaScript makes the page do things.
 
 ## What you will build

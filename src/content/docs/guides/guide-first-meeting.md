@@ -9,8 +9,6 @@ license: "No license in the source repo"
 finish: false
 ---
 
-# The First Meeting
-
 At the first meeting, start by explaining that Hack Club allows people to learn and build things together over the course of the year. Then have members begin building their _first real thing™_ (a personal website) using our [Personal Website](https://www.canva.com/design/DAGr1zQLfE4/eqe5sSP6hE9-4SZez72QFA/view?utm_content=DAGr1zQLfE4&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h25bb5bce98) workshop.
 
 That said, this is just our recommendation. You know your club best. Feel free to run any workshop or project that fits your community better.

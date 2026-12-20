@@ -9,8 +9,6 @@ license: "No license in the source repo"
 finish: false
 ---
 
-# Student Sign-ups
-
 Now for the most important part of this whole process: actually getting people to come to your club.
 
 There are generally two primary channels for driving sign-ups:

@@ -8,8 +8,6 @@ source: https://github.com/hackclub/slash-z-guide/blob/main/guide/2_scheduled_me
 license: "No license in the source repo"
 finish: false
 ---
-# 2. Scheduled Meetings
-
 ## Calendar Add-on
 
 Most club meetings are recurring and scheduled ahead of time. Slash-Z has a Google Calendar add-on that lets you schedule meetings inside Google Calendar.
