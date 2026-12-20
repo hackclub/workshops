@@ -40,7 +40,7 @@ Go to [EasyEDA](https://easyeda.com/editor) and create a new project (File > New
 
 For our design, we're going to need a USB-A connector that plugs into our computer. Click the `Libraries` button on the left toolbar, and search for `C98125`.
 
-![Screenshot 2024-07-14 022430](https://github.com/user-attachments/assets/52e27925-0a72-4a68-a602-4311b9e291ee)
+![Screenshot 2024-07-14 022430](https://cdn.hackclub.com/01a294f2-b2d7-7365-86d2-1d1c3615ec03/52e27925-0a72-4a68-a602-4311b9e291ee.png)
 
 Once you select it, click the `Place` button to add the part to our project. It might look a little different than the images in this tutorial, but that's okay.
 
@@ -324,8 +324,8 @@ _You might already have a pink rectangle lying around from when you first import
 
 If your male USB port has a pink line in the footprint, make sure it's **outside** of the board outline. Some USB ports are "sink components," which means that they go below the board. This makes sure to give them ample room.
 
-![](https://github.com/user-attachments/assets/ab60dfac-8d52-4314-9388-d7945c2770b0)
-![](https://github.com/user-attachments/assets/d746092d-cd29-41b9-9dc7-de4a335959eb)
+![](https://cdn.hackclub.com/01a294f2-b376-7d3d-9476-1091cfdf6187/ab60dfac-8d52-4314-9388-d7945c2770b0.png)
+![](https://cdn.hackclub.com/01a294f2-b611-71f2-8774-174712328195/d746092d-cd29-41b9-9dc7-de4a335959eb.png)
 
 
 

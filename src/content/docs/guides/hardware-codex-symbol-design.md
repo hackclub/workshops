@@ -43,42 +43,42 @@ Then just change the name to whatever you want, in this case, "button" (please n
 
 Now go look at your datasheet and add the number of pins you need! (If you can, try to match the actual layout, but it doesn't matter.) \
 (_Ps, the pin tool is here ->_) \
-<img width="400" alt="Screenshot 2025-06-24 at 00 39 46" src="https://github.com/user-attachments/assets/93aa54e3-5d0c-45ca-9f31-d21c72622bf1" />
-<img width="400" alt="Screenshot 2025-06-24 at 00 42 10" src="https://github.com/user-attachments/assets/dd84efce-97e5-47cc-bc75-57b4b1dd7e58" />
+<img width="400" alt="Screenshot 2025-06-24 at 00 39 46" src="https://cdn.hackclub.com/01a294f2-7975-7ff2-8701-27b32e99924a/93aa54e3-5d0c-45ca-9f31-d21c72622bf1.png" />
+<img width="400" alt="Screenshot 2025-06-24 at 00 42 10" src="https://cdn.hackclub.com/01a294f2-7b47-7691-b919-1287cd601db1/dd84efce-97e5-47cc-bc75-57b4b1dd7e58.png" />
 
 According to the datasheet, I need 6 pins in a 3x2 layout: \
-<img width="400" alt="Screenshot 2025-06-24 at 00 45 58" src="https://github.com/user-attachments/assets/69584dec-4729-4114-80b6-3b2fb01beb47" />
-<img width="400" alt="Screenshot 2025-06-24 at 00 45 25" src="https://github.com/user-attachments/assets/12b5019b-f678-4dc2-9344-5c32fcb67cae" />
+<img width="400" alt="Screenshot 2025-06-24 at 00 45 58" src="https://cdn.hackclub.com/01a294f2-7c15-73d6-a9a3-4278c59a232d/69584dec-4729-4114-80b6-3b2fb01beb47.png" />
+<img width="400" alt="Screenshot 2025-06-24 at 00 45 25" src="https://cdn.hackclub.com/01a294f2-7cb3-720f-8ead-d80cc421ca77/12b5019b-f678-4dc2-9344-5c32fcb67cae.png" />
 
 After you've done this, you could just stop there but don't fear adding a rectangle as a background or even some text! \
 
-<img width="400" alt="Screenshot 2025-06-24 at 00 47 03" src="https://github.com/user-attachments/assets/5cb10835-d1df-44f2-85b5-4444ee374891" />
+<img width="400" alt="Screenshot 2025-06-24 at 00 47 03" src="https://cdn.hackclub.com/01a294f2-7d2f-73fb-abf3-36e5be722cc2/5cb10835-d1df-44f2-85b5-4444ee374891.png" />
 
 Save your file with ctrl+s! (or cmd+s for the macos users) (tux+s??? okay imma stop there)
 
 ## Step 3 : Create the footprint!
 
 Now let's open the footprint editor!! \
-<img width="400" alt="Screenshot 2025-06-24 at 00 58 45" src="https://github.com/user-attachments/assets/b19295e5-d5dc-4c65-bcfe-58b9dcfe4d1b" /> \
+<img width="400" alt="Screenshot 2025-06-24 at 00 58 45" src="https://cdn.hackclub.com/01a294f2-7de3-79c6-801c-e9fd1328c9bc/b19295e5-d5dc-4c65-bcfe-58b9dcfe4d1b.png" /> \
 Just repeat what you did in the symbol editor to make a new footprint! (the lib doesnt need to be named the same way, dw too much about it) \
 \_Note: because this is a component wich is mounted through holes (long poles on the component that go through the pcb), I'm going to select the Through Hole option when creating my footprint but if you have a SMD component, the process should be very similar (= just copper pads on the surface) \
-<img width="400" alt="Screenshot 2025-06-24 at 01 00 46" src="https://github.com/user-attachments/assets/3079266e-2d46-4491-89ed-30acf3e39248" /> \
+<img width="400" alt="Screenshot 2025-06-24 at 01 00 46" src="https://cdn.hackclub.com/01a294f2-7e73-7c8c-99e2-71fb83b6604d/3079266e-2d46-4491-89ed-30acf3e39248.png" /> \
 
 Now that you're in the footprint editor, you're going to do almost the same thing, creating new real pins this time! \
-<img width="400" alt="Screenshot 2025-06-24 at 01 03 33" src="https://github.com/user-attachments/assets/d5209eb9-636d-4262-a527-15b021cf7045" /> \
+<img width="400" alt="Screenshot 2025-06-24 at 01 03 33" src="https://cdn.hackclub.com/01a294f2-7f18-740a-bbce-969362a782bc/d5209eb9-636d-4262-a527-15b021cf7045.png" /> \
 Be careful because this time, this will really appear on your pcb as it is on your footprint! You need to make sure every dimension is corresponding to the datasheet! \
 _ You can use the datasheet and the ruler tool!!_ \
 
-<img width="400" alt="Screenshot 2025-06-24 at 01 04 27" src="https://github.com/user-attachments/assets/05d81c61-e59a-4795-9fe9-abc93d605df8" /> \
-<img width="400" alt="Screenshot 2025-06-24 at 01 06 45" src="https://github.com/user-attachments/assets/30a38062-d15d-49a9-a0f7-06d1d881ef13" /> \
+<img width="400" alt="Screenshot 2025-06-24 at 01 04 27" src="https://cdn.hackclub.com/01a294f2-7fd7-7f8d-a8cb-c275733c4971/05d81c61-e59a-4795-9fe9-abc93d605df8.png" /> \
+<img width="400" alt="Screenshot 2025-06-24 at 01 06 45" src="https://cdn.hackclub.com/01a294f2-8077-79ed-9ad8-6fdb5880c0b9/30a38062-d15d-49a9-a0f7-06d1d881ef13.png" /> \
 At the end you should have something like this: (Make sure the pins/pads numbers correspond to your datasheet EXACTLY!!!) \
-<img width="400" alt="Screenshot 2025-06-24 at 01 09 06" src="https://github.com/user-attachments/assets/3db09d6a-80a2-4782-8ce1-881bee707158" /> \
+<img width="400" alt="Screenshot 2025-06-24 at 01 09 06" src="https://cdn.hackclub.com/01a294f2-811d-7deb-91a2-6ab9739d0f27/3db09d6a-80a2-4782-8ce1-881bee707158.png" /> \
 Once everything is finished, just save with ctr+s (or... tux ...)
 
 ## Step 4 : Using all of this mess!!
 
 Now that you sucessfully created all of your symbols/footprints you can go back to your schematic editor and add it like any other component just by typing its name!
 
-<img width="1083" alt="Screenshot 2025-06-24 at 01 12 10" src="https://github.com/user-attachments/assets/9d5da0eb-bba7-46ac-b5e0-7044a6989cb9" /> \
+<img width="1083" alt="Screenshot 2025-06-24 at 01 12 10" src="https://cdn.hackclub.com/01a294f2-81b8-7334-9a38-36c801a7512e/9d5da0eb-bba7-46ac-b5e0-7044a6989cb9.png" /> \
 _Last note: don't forget to assign it a footprint by double clicking then changing the footprint field!_ \
 On this, i'm going to sleep, I hope this helped someone and if you see any error, just dm me on slack!
