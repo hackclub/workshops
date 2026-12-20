@@ -21,6 +21,8 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 This workshop should take around 1 hour.
 
+[Live demo](/demos/that-was-easy/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/that-was-easy/final)
+
 ---
 
 Hey there! Today we're gonna build a replica of the Staples Easy Button that'll make sounds when clicked.
@@ -213,9 +215,7 @@ We'll be storing the Audio object in a variable. A variable in JavaScript is som
 var thatWasEasy
 ```
 
-Go ahead and download our "That was easy" audio from the link below
-
-The original download link is no longer available, so ask a mentor for a copy of the audio file.
+Go ahead and download our "That was easy" audio: [that_was_easy.mp3](https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/main/examples/that-was-easy/final/that_was_easy.mp3). (The workshop's original sound file is no longer online, so this one was recorded with a speech synthesiser. Any short sound file works, so you can record your own too.)
 
 Once you've downloaded the audio file, click on the three dots above the file tree and select the "Upload file" option
 
