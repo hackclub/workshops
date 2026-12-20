@@ -2,6 +2,7 @@
 title: "BakeBuild"
 description: "Model a cookie, get it printed for you, and receive a cookie grant."
 type: jam
+ysws: bakebuild
 authors:
   - { name: "Kaympe20" }
 source: "https://jams.hackclub.com/jam/bakebuild"

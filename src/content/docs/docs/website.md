@@ -54,7 +54,7 @@ For new or updated tutorials, use the separate [Write a guide](/docs/write/) wor
 | Icons, program artwork and public downloads | `public/` |
 | Guide and program API records | `src/lib/api.ts` |
 | API routes | `src/pages/api/` |
-| API schema and field reference | `src/lib/openapi.ts`, `src/content/docs/api.md` |
+| API schema and field reference | `src/lib/openapi.ts`, `src/content/docs/docs/api/` |
 
 The topic and program sidebar sections are generated from the guide and YSWS front matter. The hand-written **Help out** links are in `astro.config.mjs`; add a link there when you create a new documentation page that should appear in that group.
 
