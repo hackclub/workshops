@@ -6,7 +6,7 @@ authors:
   - { name: "iamsid47", github: "iamsid47" }
 source: "https://workshops.hackclub.com/fibonacci_sequence/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: [Graphics]
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"

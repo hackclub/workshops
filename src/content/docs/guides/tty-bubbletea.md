@@ -355,7 +355,7 @@ case "enter":
 If you go ahead and run your app now, you will see that now you can add new tasks to the list, by typing in the text input and hitting Enter.
 
 ## Part 5: Conclusion
-We've now reached the end of this guide! Congrats on making it to the end. You're now left with a very simple TODO application made in Go + BubbleTea.
+We've now reached the end of this guide! Congrats on making it to the end. You're now left with a very simple TODO application made in Go + Bubble Tea.
 
 There are a lot of ways to proceed from here, I'll name a few:
 - Make your app really POP using the [LipGloss](https://github.com/charmbracelet/lipgloss), the styling toolkit for Bubble Tea

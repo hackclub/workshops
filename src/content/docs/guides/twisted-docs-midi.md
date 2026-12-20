@@ -1,7 +1,8 @@
 ---
-title: "Mini Midi Magic"
-description: "Follow a kickstart guide to designing your own MIDI keyboard."
+title: "Design a MIDI Controller"
+description: "Design a MIDI controller around the Orpheus Pico and program its firmware with CircuitPython."
 topics: [Hardware]
+languages: [Python]
 difficulty: intermediate
 time: "4 hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/midi.md

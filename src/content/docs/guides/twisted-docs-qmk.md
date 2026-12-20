@@ -1,7 +1,8 @@
 ---
 title: "QMK on a Keyboard!"
-description: "Make your keyboard work with QMK firmware, step by step."
+description: "Set up QMK firmware for a custom keyboard, with an RP2040 and Raspberry Pi Pico example."
 topics: [Hardware]
+languages: [C]
 difficulty: intermediate
 time: "3 hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Resources/qmk.md

@@ -1,11 +1,12 @@
 ---
 title: "Make Your First 2D Game with Sprig"
-description: "Get started making your very first game with the Sprig game engine, using JavaScript! Sprig is a great tool for both beginners and advanced programmers, and if you make a game, you can get a free DIY handheld console! Follow this four-part series in order, and you'll get to make your very own puzzle game."
+description: "Learn Sprig and JavaScript by building a Sokoban puzzle, then expanding it into a maze game with your own mechanics."
 type: batch
 authors:
   - { name: "recursiveforte", github: "recursiveforte" }
 source: "https://jams.hackclub.com/batch/sprig"
 topics: [Games]
+languages: [JavaScript]
 difficulty: beginner
 time: "5 hours"
 thumbnail: "https://cdn.hackclub.com/01a28ff1-a1d4-721a-b93c-35ed18b5918b/00003__1_-2.webp"
@@ -16,7 +17,7 @@ imported: true
 
 ## Part 1: Getting familiar with the Sprig Engine + Make your first puzzle!
 
-At Hack Club we believe strongly that the best way to learn to code is by making creative, interesting, meaningful projects. Sprig is a project by Hack Club that enables anyone to do just that - we've created a web editor that both beginners and more advanced programmers can have fun making games in, and an accompanying handheld console that you can get for free by publishing your own game!
+Sprig is Hack Club's browser-based editor and game engine for making tile-based games in JavaScript. This series starts with a Sokoban-style push-block puzzle, then turns it into a maze game you can customize.
 
 By the end of today's session, we'll be making our first project in Sprig: a [Sokoban](https://en.wikipedia.org/wiki/Sokoban)-style push block game!
 
@@ -47,7 +48,7 @@ There are hundreds more games in the [Sprig Gallery](https://sprig.hackclub.com/
 #### Why should I bother with Sprig?
 Sprig is an awesome tool to get started in programming! Sprig uses the [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) programming language, which is one of the most popular in the world. By coding games in Sprig, you'll get familiar with the language used to code many of the world's websites, apps, and games. Additionally, many of the concepts you'll learn are applicable to all of programming.
 
-By completing your own game in Sprig, you'll also qualify to receive a [Sprig Console](https://github.com/hackclub/sprig-hardware); it's a DIY kit to make a handheld console, and it can run any Sprig game you build on a computer! 
+Sprig also has an open-source DIY handheld. Check the [Sprig hardware repository](https://github.com/hackclub/sprig-hardware) for current console information and eligibility; publishing a game alone does not guarantee a console.
 
 ### 2. Let’s explore the world of Sprig
 
@@ -55,8 +56,7 @@ By completing your own game in Sprig, you'll also qualify to receive a [Sprig Co
 
 This video shows you around the world of sprig.
 
-Start your adventure here https://sprig.hackclub.com/  
-From there, check out the gallery of games submitted by teenagers from all over the world. https://sprig.hackclub.com/gallery
+Start in the [Sprig editor](https://sprig.hackclub.com/) and browse the [Sprig Gallery](https://sprig.hackclub.com/gallery) for games and examples.
 
 Note that you can open any game in the gallery to see its code. In fact, this is a great way to learn coding– see how other hackers solved their game design problems!  
 Try clicking on one now!
@@ -84,19 +84,19 @@ Click on the gallery up top.
 
 ![](https://cdn.hackclub.com/01a28ff1-93ac-7012-9d10-43f3d33afd69/0gallery___sprig.png)
 
-We’ll be following the getting_started tutorial. Click it.
+We’ll be following Sprig’s [Getting Started tutorial](https://sprig.hackclub.com/gallery/getting_started). Open it from the gallery if it does not appear in the editor.
 
 ![](https://cdn.hackclub.com/01a28ff1-963d-7462-91a5-f1647c4010f0/0getting_started___sprig.png)
 
-In the HELP screen there are both a TOOLKIT of functions particular to Sprig, and a TUTORIAL for “Getting_Started.” Follow the instructions there to build your first Sokobon Puzzle!
+In the **Help** screen, you can find both a toolkit of Sprig functions and the **Getting Started** tutorial. Follow it to build your first Sokoban puzzle.
 
-Click the "remix" button in the top right corner, so that your changes will be saved.
+Click **Remix** in the top-right corner before editing so the game is saved to your account.
 
 ### 4. Wrap-up!
 Congratulations! By finishing this session, you just made your first game in Sprig!  
 
 ![](https://cdn.hackclub.com/01a28ff1-994b-717e-97e0-1eff6d6b09d0/0image.png)
-Next session and for the next 2 sessions, we’ll be building on our knowledge and creating a maze game from scratch. Click here to advance to the next session.
+The next three parts build on this puzzle and guide you through creating and customizing a maze game.
 
 ## Part 2: Maze Game (Part 1/3): Characters, Enemies and Maps.
 
@@ -116,7 +116,7 @@ Today, we'll be learning to make a maze game in Sprig! By the end of this jam, y
 
 The tutorial includes hidden hints that you can use if you need. Try your best to work through the challenges using your resources (using the Sprig help, Google, and asking the people around you is all encouraged!) but don't be afraid to use the hints if you need to.
 
-Click here for a demo of what you could make today.
+Use the [maze game starter](https://sprig.hackclub.com/gallery/maze_game_starter) to preview the project for this part.
 
 Important note: If you’re interested in getting a free Sprig game console for a Game submission, you’ll need to make unique gameplay mechanics beyond the scope of this tutorial (click [here](https://github.com/hackclub/sprig/blob/main/docs/GET_A_SPRIG.md) for the criteria to get a console). We suggest expanding this game to make it more original, or creating a new one once you’ve learned the basics here!
 
@@ -124,7 +124,7 @@ Important note: If you’re interested in getting a free Sprig game console for 
 Let's think about how you can make your game unique while following this tutorial! After you take a look at the demo, take a few minutes with a piece of paper and make some sketches for what your game's characters and objects could look like, what kind of story/theme could be crafted around them, and how you can make your own maze game that is unique to you.
 
 ### Starting the tutorial
-Let's head to [this page](https://sprig.hackclub.com/gallery/maze_game_starter) and get started with the tutorial! It's in the bottom right corner, just like the getting started tutorial was in session 1. Make sure to click the "Remix" button in the top right corner so your code changes will be saved.
+Open the [maze game starter tutorial](https://sprig.hackclub.com/gallery/maze_game_starter). Use **Remix** in the top-right corner to save your own copy before changing the code.
 
 ### Wrap-up!
 Congratulations!! By finishing this tutorial, you just made your own game from scratch!

@@ -7,7 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/geometric_pattern/"
 license: "CC BY-SA 4.0"
 topics: [Web]
-languages: ["JavaScript", "HTML", "Go"]
+languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sample1.png"

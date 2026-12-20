@@ -1,6 +1,6 @@
 ---
 title: "QMK On a Keyboard"
-description: "Make your keyboard work with the Quantum Mechanical Keyboards Firmware"
+description: "Set up QMK firmware for a custom keyboard, with an RP2040 and Raspberry Pi Pico example."
 type: guide
 authors:
   - { name: "nimit vijayvargee" }
@@ -11,6 +11,7 @@ source: "https://github.com/hackclub/blueprint/blob/main/docs/resources/qmk.md"
 license: "none"
 ysws: blueprint
 topics: [Hardware]
+languages: [C]
 difficulty: beginner
 time: "2-3 hours"
 imported: true

@@ -1,6 +1,6 @@
 ---
 title: "Make Your Own Music Visualizer"
-description: "Learn how to make an reactive music visualizer!"
+description: "Learn how to make a reactive music visualizer."
 type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }

@@ -1,6 +1,6 @@
 ---
 title: "Build your own 3D club village"
-description: "In this workshop, you'll create your very own virtual sky village with Spline, a web-based 3D modeling software."
+description: "Create a virtual sky village with Spline, a web-based 3D modeling tool."
 type: jam
 authors:
   - { name: "linkai101", github: "linkai101" }
@@ -18,11 +18,11 @@ Imagine a world where you have the power to shape the landscape and design your 
 
 Here's an example of what you'll be able to make:
 ![Individual demo](https://cdn.hackclub.com/01a28fe6-9847-7df5-8be9-b2d991821649/0image.png)
-[Demo](https://app.spline.design/file/dd7decef-bf50-4ca5-bff5-d76ba64513c4)
+[Individual island demo](https://app.spline.design/file/dd7decef-bf50-4ca5-bff5-d76ba64513c4)
 
 And... here's an example of a sky village if you put multiple islands together!
 ![Group collab demo](https://cdn.hackclub.com/01a28fe6-9bae-78ac-969e-4f286727343a/0image.png)
-[Demo](https://app.spline.design/file/652cf287-958a-4b01-a818-b6a09868f645)
+[Collaborative village demo](https://app.spline.design/file/652cf287-958a-4b01-a818-b6a09868f645)
 
 So without further ado, let's get started!
 

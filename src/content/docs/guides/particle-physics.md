@@ -6,7 +6,7 @@ authors:
   - { name: "sahitid", github: "sahitid" }
 source: "https://jams.hackclub.com/jam/particle-physics"
 topics: [Web]
-languages: ["JS", "JavaScript", "HTML"]
+languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "30-45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fed-c4ab-74ac-9dc8-44b537ede360/0particle-physics-summary.png"

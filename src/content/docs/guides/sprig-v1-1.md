@@ -12,6 +12,8 @@ Your Sprig console is a piece of open source hardware and can also be used as a 
 
 Below are instructions for assembling your Sprig console.
 
+These steps are for hardware revision 1.1. If your board is revision 1.0, follow the [revision 1.0 assembly guide](/guides/sprig-v1-0/) instead; some parts and assembly details differ.
+
 ## What's in the box
 
 

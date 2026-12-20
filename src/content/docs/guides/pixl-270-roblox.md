@@ -2,6 +2,7 @@
 title: "Roblox guide"
 description: "Make your first Roblox game with Roblox Studio, step by step."
 topics: [Games]
+languages: [Luau]
 difficulty: beginner
 time: "2 hours"
 source: https://github.com/hackclub/pixl/blob/main/docs/270-roblox.md

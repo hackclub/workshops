@@ -7,6 +7,7 @@ time: "5-7 hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/USB Hub/index.md
 license: "No license in the source repo"
 ysws: twisted
+build_next: [twisted-docs-schematics]
 ---
 
 Made by [@Rudy](https://github.com/Outdatedcandy92)
@@ -71,7 +72,7 @@ On top of the solder mask sits the **silkscreen** layer — the text and graphic
 
 Now that you're comfortable navigating EasyEDA, it's time to put that knowledge into practice on the next page.
 
-**Next:** [Schematics →](/Hardware/Starter Projects/USB Hub/schematics/)
+**Next:** [Schematics →](/guides/twisted-docs-schematics/)
 
 <aside class="callout">
 

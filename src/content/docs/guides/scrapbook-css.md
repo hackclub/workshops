@@ -172,12 +172,12 @@ So can you do it? The solution is [here](#spinner-solution).
 
 ## **Crazy CSS Animations - Part 2** **✌︎**
 
-Animations can also happen when you hover over an element as well. This is through pseudo-classes, a word that you can add to your selector to specify a specific state. For example, `.header-title-avatar :hover` applies when the avatar is being hovered over.
+Animations can also happen when you hover over an element. This is through pseudo-classes, which you add to a selector to specify a state. For example, `.header-title-avatar:hover` applies when the avatar is hovered over.
 
 What we're going to do in this section is to have it so that when we hover over a post it gets bigger. As each post has a class of `post` we can do this with the following:
 
 ```css
-.post :hover {
+.post:hover {
   transform: scale(1.02);
 }
 ```

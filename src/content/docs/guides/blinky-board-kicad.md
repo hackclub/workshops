@@ -20,7 +20,7 @@ Hi there! This is a tutorial on how to make a 555 LED Chaser board otherwise kno
 
 ## Blinky Board (Alternative)
 
-[Check out the EasyEDA version here!](https://blueprint.hackclub.com/starter-projects/blinkyeda)
+[Check out the EasyEDA version here!](/guides/blinky-board-easyeda/)
 
 ## What We Will Build
 

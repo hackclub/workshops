@@ -7,6 +7,7 @@ time: "2 hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/USB Hub/schematics.md
 license: "No license in the source repo"
 ysws: twisted
+build_next: [twisted-docs-pcb]
 ---
 
 Made by [@Rudy](https://github.com/Outdatedcandy92)
@@ -46,7 +47,7 @@ Aim for a clean schematic that's much easier to debug, share, and come back to l
 
 With your schematic wired up, it's time to lay it out as a physical board.
 
-**Next:** [PCB →](/Hardware/Starter Projects/USB Hub/pcb/)
+**Next:** [PCB →](/guides/twisted-docs-pcb/)
 
 <aside class="callout">
 

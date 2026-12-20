@@ -1,6 +1,6 @@
 ---
-title: "A platformer in Godot"
-description: "Build a small platformer with Godot 4.3 or newer, then export it to the web."
+title: "A platformer in Godot 4"
+description: "Build a small Godot 4 platformer with CharacterBody2D, scenes, and a web export."
 type: guide
 authors:
   - { name: "cloudglides", github: "cloudglides" }
