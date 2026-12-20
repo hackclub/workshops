@@ -6,7 +6,7 @@ authors:
   - { name: "Prithul0218", github: "Prithul0218" }
 source: "https://workshops.hackclub.com/line_following_robot/"
 license: "CC BY-SA 4.0"
-topics: [Hardware, Web]
+topics: [Hardware]
 languages: ["C++"]
 difficulty: beginner
 time: "4-6 hours"

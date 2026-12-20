@@ -9,8 +9,6 @@ license: "No license in the source repo"
 finish: false
 ---
 
-# Workshop Days
-
 Here's our suggested schedule:
 
 - Wait for hackers to arrive (5 minutes)

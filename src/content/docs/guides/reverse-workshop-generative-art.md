@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/reverse_workshop_generative_art/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+languages: ["HTML", "JavaScript"]
 difficulty: beginner
 time: "45 minutes"
 imported: true
@@ -18,7 +19,7 @@ Let's create something like this:
 
 This is another reverse workshop, instead of telling you how to make something step-by-step I'm going to give you some inspiration and the materials you need to make it.
 
-I recommend working in the live editor but the whole project is just an HTML file so you can use the environment you are most comfortable with. To run this meeting show your club the example target project. After that have people open up this page. Most of the workshop will be spent in the editor and on the examples page finding useful code snippets (both linked below). It's okay if people don't make the example target project exactly. It's a source of inspiration not a prescription.
+I recommend working in the [live editor](https://hackclub.github.io/live-editor/) but the whole project is just an HTML file so you can use the environment you are most comfortable with. To run this meeting show your club the example target project. After that have people open up this page. Most of the workshop will be spent in the editor and on the examples page finding useful code snippets (both linked below). It's okay if people don't make the example target project exactly. It's a source of inspiration not a prescription.
 
 This workshop is all about taking simple ideas and examples and composing them together into more interesting programs.
 

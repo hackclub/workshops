@@ -8,8 +8,6 @@ source: https://github.com/hackclub/riceathon/blob/main/docs/better-guide/part-3
 license: "No license in the source repo"
 ysws: riceathon
 ---
-# Ricing your desktop
-
 What even is ricing?
 
 (Stolen off some website)

@@ -13,8 +13,6 @@ time: "5 minutes"
 finish: false
 ---
 
-# Build a project you can finish
-
 Writing code is only part of finishing a project. A clear first version keeps the work manageable and gives you something real to improve.
 
 ## Keep the first version small

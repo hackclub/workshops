@@ -13,6 +13,10 @@ thumbnail: "https://cdn.hackclub.com/01a28fe8-d7af-7777-8545-c217eb390683/0demo.
 imported: true
 ---
 
+:::note[Replit]
+This guide uses Replit, and we are looking for people who would like to redo it for another platform.
+:::
+
 :::caution[Some tools have changed]
 It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::

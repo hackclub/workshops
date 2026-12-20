@@ -9,8 +9,6 @@ license: "No license in the source repo"
 finish: false
 ---
 
-# Running an Event
-
 Welcome, (future) event organizers! Hack Club is not only an active community of student makers and leaders, but also a large network of students who organize and support programs where they can share their passion with other students. You are going to do great things—**you can change students' lives!**
 
 This section of the leadership guide is partially adapted from the **[CodeDay] Organizer Guide**. You can find the original guides here: [Organizer Guide], [Day-Of Guide]. We appreicate all the staff and community members of [Srnd.org] who contributed to the original guides.

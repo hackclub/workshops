@@ -2,13 +2,12 @@
 title: "Rust Improvement Engine (beginner guide)"
 description: "Build a Chrome extension content script that replaces every Rust mention on a page with Blazing Fast."
 topics: [Web]
+languages: ["JavaScript"]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/widget/blob/main/docs/guides/rust-improvement-engine.md
 license: "No license in the source repo"
 ---
-# Rust Improvement Engine (beginner guide)
-
 Build a content script that changes text on a page: every "Rust" becomes "Blazing Fast".
 
 ## 1. Make the folder

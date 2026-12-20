@@ -6,13 +6,17 @@ authors:
   - { name: "sohamb117", github: "sohamb117" }
 source: "https://workshops.hackclub.com/python_stock_viewer/"
 license: "CC BY-SA 4.0"
-topics: [Terminal, Web]
+topics: [Terminal]
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28fef-a6a7-716f-a816-a86acd14ce65/0545f63e3d1003e629450f6017d83582d.jpg"
 imported: true
 ---
+
+:::note[Replit]
+This guide uses Replit, and we are looking for people who would like to redo it for another platform.
+:::
 
 :::caution[Some tools have changed]
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.

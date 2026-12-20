@@ -7,7 +7,6 @@ time: "4 hours"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/minecraft-modding.md
 license: "No license in the source repo"
 ---
-# Make a Minecraft Mod, Get Free Minecraft
 By [@KaiDevrim](https://github.com/KaiDevrim)
 
 New to modding? You are in exactly the right place. This walkthrough takes you from a blank IntelliJ window to a working mod with a custom item, a creative inventory tab, and a block, one small step at a time. You do not need to have written Java before, and we explain every piece as we go.

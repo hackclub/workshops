@@ -5,7 +5,7 @@ type: batch
 authors:
   - { name: "recursiveforte", github: "recursiveforte" }
 source: "https://jams.hackclub.com/batch/sprig"
-topics: [Games, Web]
+topics: [Games]
 difficulty: beginner
 time: "5 hours"
 thumbnail: "https://cdn.hackclub.com/01a28ff1-a1d4-721a-b93c-35ed18b5918b/00003__1_-2.webp"

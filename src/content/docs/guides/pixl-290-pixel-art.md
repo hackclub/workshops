@@ -11,8 +11,6 @@ credits:
   - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
 ---
 
-# Pixel art guide
-
 ^ Pixel art is mostly about constraint. Good sprites come from clear shapes and a tight palette, not from being able to draw.
 
 ## Recommended software

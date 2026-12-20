@@ -14,204 +14,183 @@ thumbnail: "https://cdn.hackclub.com/01a28feb-f7f2-7e59-a563-63d6645c4d9d/0demo.
 imported: true
 ---
 
-Welcome to this new adventure of yours. Supercop Orpheus needs your help saving Hack Island. What?? What is Hack Island? And what is going to happen to it? And Orpheus is also a Supercop! When did all of these happen?
+Supercop Orpheus needs your help to save Hack Island. Badlo Escobar, a constant trouble maker, has planted a bomb in the central library's server room. If he gets away with it, the sacred knowledge of Hack Club will be lost. To stop him, you need to see his private chats. This is a story-based workshop about SQL and a web security problem called SQL injection.
 
-I know all of these sounds confusing to you. You are going to discover some of the secrets of Hack Club in this journey. We have been hiding them from you for a very long time (very very long time).
+## What you will do
 
-## Secrets!
+- Learn what SQL is and how `SELECT`, `WHERE`, and `AND` work.
+- See how SQL injection works on a login form.
+- Log in to Badlo's network and finish the mission.
 
-We at Hack Club have been hiding some secrets from you! But the time has come that we finally unveil them to you. Welcome to the club!
+## What you need
 
-## Hack Island!
+- A web browser.
+- Nothing to install. You only type into a few text boxes and read the SQL examples.
 
-Hack Island is a place which till this far has been hidden from the world! Here we have people with superpowers! Yeah! These people are known for making really cool things! This is their habitat. 
+## Steps
 
-We are better than Wakanda and Hogwarts combined (a bit of a promotion here :) ) and we use advanced technology to hide from the world.
+### Step 1: Get the clues from Agent Squirrel
 
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/hackisland.jpg" alt="Hack Island image" width="400px" />
-<br/><br/>
+Agent Squirrel has three clues:
 
-## Badlo Escobar 🤡
+- Badlo uses the Badlo Network website to chat with his associates.
+- His username is **badlo escobar**.
+- The website's database is written in **SQL**.
 
-Badlo Escobar is a constant trouble maker for the people of Hack Island. He owns the Badlo society and their society has its own social network. Badlo has only one aspiration, to destroy Hack Island’s resources and trouble its people! 
+**You should see:** you now know the website, the username, and that the database uses SQL. You do not know the password yet.
 
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/badlo.jpg" alt="badlo escobar image" width="400px" />
-<br/><br/>
+### Step 2: Open the Badlo Network website
 
-### Why is he doing it?
-
-Hmm, so very very long ago he submitted a PR for a workshop for the bounty program in which he copied someone else’s workshop (from Hack Club) and made the PR before them.
-
-The case was taken to Supercop Orpheus where the victim proved that they made the workshop first and hence Badlo was deprived of the bounty. This is what made Badlo the person he is today (shh, keep it a secret)
-
-## Supercop Orpheus
-
-Orpheus is the Supercop of Hack Island. They just came to know that Badlo has deployed a bomb in Hack Island’s central library’s server room. If he gets away with it, all of the sacred knowledge and wisdom of Hack Club will be gone forever. 
-
-This is why they need your help to stop Badlo!
-
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/needshelp.jpg" alt="Supercop Orpheus Image" width="300px" />
-<br/><br/>
-
-## The adventure begins!
-
-Okay, so before you can help Supercop Orpheus you need some info, right? We have a special person, **Agent Squirrel**, who is an agent of Hack Island. He has some info for us:
-
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/squirrel.jpg" alt="SQUIRREL image" width="400px" />
-
-- Badlo uses https://badlonetwork.vercel.app/ to chat with his associates. 
-- His username is **badlo escobar**
-- The database the website uses is **written in SQL (more about this coming ahead)**. 
-
-
-## Let’s visit the website
-
-Okay, so our friend Squirrel tells us that Badlo uses [https://badlonetwork.vercel.app/](https://badlonetwork.vercel.app/) to chat with his associates. If we can see his previous chats then it can lead us to something helpful! Let’s visit this website.
-
-So, after visiting [https://badlonetwork.vercel.app/](https://badlonetwork.vercel.app/) this is what we see.
+Open [https://badlonetwork.vercel.app/](https://badlonetwork.vercel.app/).
 
 <img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/website.png" alt="badlo network website" width="600px" />
 
-Okay, so it is asking for credentials, we have Badlo's username which is **badlo escobar** but we don't have his password. We need to bypass this security to be able to see his chats.
+**You should see:** a login page that asks for a username and a password. You have the username, but not the password. You need to get past this login.
 
-Hmm, so remember Squirrel told us the website’s database is written in SQL. Let’s dig into that first!
+### Step 3: Learn what a database table is
 
-## SQL
+SQL is a language for databases. A database stores information in **tables**. Each row in a table is a **record**. A table has named columns, such as `username` and `password`.
 
-The way you have HTML to make webpages in a similar way you have SQL to write databases. Databases store information. 
+Think of a table called `people` with a `username` column and a `password` column. Each row holds one person's login details.
 
-<img src="https://cdn.hackclub.com/01a28feb-f040-7897-b4aa-539c48dc2b71/0image.png" alt="SQL Logo" width="" />
+**You should see:** in your head, a grid where each row is one record.
 
-SQL stands for Structured Query Language. Databases written in SQL are **in the form of tables.** 
+### Step 4: Read every record with SELECT
 
-The below is a sample database storing data in the form of tables.
-
-<img src="https://cdn.hackclub.com/01a28feb-f29c-7682-970e-b5ee4f7fced4/0image.png" alt="SQL table image" width="" />
-
-We can retrieve information from this table by using SQL’s `SELECT` statement. Each row of the table is called a **record**.
-
-To retrieve all the rows in the table we will write the following command:
+The `SELECT` statement gets records from a table. Here is the command for all of them:
 
 ```sql
-
-SELECT * from TABLE_NAME ;
-
-```
-Here * means all records and TABLE_NAME is the name of the table whose records you want to have!
-
-If you want to get some specific records in SQL then you use the `WHERE` clause. For example, if you want a record with username “badlo escobar” and password “12345", you would write the following SQL.
-
-```sql
-
-SELECT * from TABLE_NAME WHERE username = 'badlo escobar' AND password = '12345' ;
-
+SELECT * FROM TABLE_NAME;
 ```
 
-Here, the record with username “badlo escobar” and password “12345” will be shown to us (if it exists). The keyword **AND** tells us that both of the statements need to be true i.e `username = 'badlo escobar'` and `password = '12345'`.
+- `SELECT` says you want to read data.
+- `*` means every column.
+- `FROM TABLE_NAME` names the table. Replace `TABLE_NAME` with a real table name.
 
-This was a small introduction to SQL for you.
+**You should see:** every record in the table.
 
-## SQL Injection
+### Step 5: Filter records with WHERE and AND
 
-Agent Squirrel told us that the website uses SQL for its database. Websites which use SQL are prone to a vulnerability known as SQL injection. Hmmm? Lemme explain it to you.
-
-<img src="https://cdn.hackclub.com/01a28feb-f54a-75f8-a944-3f69e52b6197/0image.png" alt="SQL Injection" width="500px" />
-
-So, to retrieve data from their database, websites run SQL commands in their backend and we can inject some SQL into these commands to mutate these statements for desirable results!
-
-This is the technique you will use to bypass the security. The way Orpheus has you for help, you can rely on me for some help too! See how friendly Hack Clubbers are!
-
-
-## More INFO
-
-Agent Squirrel has some new inputs for us. They say that they just got a sneak peek into badlonetworks’s source code and saw a line like this somewhere:
+The `WHERE` clause picks only the records that match a condition. `AND` means both conditions must be true:
 
 ```sql
+SELECT * FROM TABLE_NAME WHERE username = 'badlo escobar' AND password = '12345';
+```
 
+Text values go in single quotes. This command asks for a record where the username is `badlo escobar` **and** the password is `12345`.
+
+**You should see:** only the matching record, if one exists. If the username or password is wrong, you see no records.
+
+### Step 6: See how the login builds its SQL
+
+Agent Squirrel saw a line from Badlo Network's source code:
+
+```sql
 `SELECT * from people WHERE username = '${username}' AND password = '${password}' `
-
 ```
 
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/squirrel1.PNG" alt="squirrel image 1" width="400px" />
+- The backticks mark a **template string**, a JavaScript feature for building text.
+- `${username}` and `${password}` are placeholders. The site puts whatever you type in those boxes into the SQL.
 
-The SQL is written between **\`** strings, which are [template strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals) in JS.
+This is the weak spot. Your typed text becomes part of the SQL command. That is **SQL injection**.
 
-Awesome! so ${username} and ${password} are placeholders for the variable username and password in a JS template string.
-
-**This means that whatever we are typing in the username and password text fields might be being injected directly into the template string containing the SQL statement.**
-
-So, if in username I type **badlo escobar** and in password I type **password** then the template string will become:
+If you type `badlo escobar` as the username and `password` as the password, the site builds this:
 
 ```sql
-
-`SELECT * from people WHERE username  = 'badlo escobar' and password  = 'password'`
-
+SELECT * from people WHERE username = 'badlo escobar' AND password = 'password'
 ```
 
-Okay! So, **if in password** we type <b>' OR 1=1 -- </b> (_after **--** there should be a space_) and make the username 'badlo escobar', the SQL statement will become:
+**You should see:** your typed words placed inside the SQL command.
+
+### Step 7: Build the password trick
+
+Type this as the password:
+
+```
+' OR 1=1 -- 
+```
+
+Remember the space after `--`. Here is what each part does:
+
+- The first `'` closes the password string, so the password becomes empty.
+- `OR` means one of the two conditions only needs to be true.
+- `1=1` is always true.
+- `--` starts a **comment** in SQL. SQL ignores everything after it, including the leftover `'`.
+
+The site builds this command:
 
 ```sql
-
 SELECT * from people WHERE username = 'badlo escobar' AND password = '' OR 1=1 -- ' 
-
 ```
 
-When we make our password = <b> ' OR 1=1 -- </b>, then the **'** closes the string of our password variable making it an **empty string.**
+Because `1=1` is always true, the database returns a record. The site thinks the login is valid.
 
-In SQL **--** comments whatever is after it. So, **--** comments the leftover **'** string here and we get the above SQL command.
+**You should see:** the trick explained. Nothing has changed on the website yet.
 
-Now in an SQL command with an **OR** condition in it, any one of the conditions can be true. Here `1 = 1` is always true (because 1 = 1, isn't it?). So the SQL command will give a result back to the system which is not empty. This would fool a system into thinking that such a user exists.
+### Step 8: Log in with the trick
 
-So if we set our <b>password = ' OR 1=1 -- </b>  ( remember after **--** there should be a space ). Then no matter what the username and password are, we will be able to bypass the system. Which makes our hint that the username is **badlo escobar** useless. Why? Because if the password is equal to what we have discussed then no matter which username you use, you will bypass the security! 
+Open [https://badlonetwork.vercel.app](https://badlonetwork.vercel.app) and enter:
 
-## Hack Time 🐱‍💻
+- Username: `badlo escobar`
+- Password: `' OR 1=1 -- ` (with a space after `--`)
 
-Okay! It's finally time to perform the hack. Open the website [https://badlonetwork.vercel.app](https://badlonetwork.vercel.app) and type the following into the username and password inputs:
-
-- username  = badlo escobar
-- Password = ' OR 1=1 -- 
-
-Remember after **--** there should be a space. And then click on the Login button.
+Click **Login**.
 
 <img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/thehack.jpg" alt="thehack image" width="700px" />
 
-
-## Woooo!
-
-Yes, you just bypassed the system and what is in front of you is Badlo's chat with one of his associates. Let’s see what we can find here.
+**You should see:** you are logged in, and Badlo's chat with one of his associates is on screen.
 
 <img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/badlosecret.jpg" alt="Badlo's secret chat Image" width="700px" />
 
-Okay, so from the highlighted portion of the chat we know that:
+### Step 9: Find the passcode in the chat
 
-- We need to go to https://stopbadlomission.vercel.app/ 
-- We need to enter **badlo-is-great** as a passcode in the text field and then click on The cancel mission Button.
-- Try typing the passcode and not copy-pasting it, as sometimes along with the passcode we might end up copying a space character (which is not visible to us!).
+The highlighted part of the chat says:
+
+- Go to [https://stopbadlomission.vercel.app/](https://stopbadlomission.vercel.app/).
+- Enter **badlo-is-great** as the passcode.
+
+Type the passcode. Do not copy and paste it. A copied passcode can include a space you cannot see.
 
 <img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/passcode.jpg" alt="passcode entering image" width="700px" />
 
-Yesss! after entering the passcode you are only one click away from completing this mission! Just click the ** CANCEL MISSION ** button and see the magic!
+**You should see:** the passcode field filled in with `badlo-is-great`.
 
-## Thanks, Saviour!
+### Step 10: Cancel the mission
 
-Do you know what you just did by clicking that button? You saved Hack Island’s sacred knowledge and wisdom! You are a hero for the people, and now Orpheus knows they have someone to rely on if they get into trouble again!
+Click the **CANCEL MISSION** button.
+
+**You should see:** the workshop says this is the last step. One click completes the mission and saves Hack Island's knowledge.
+
+## Worked example: two logins, two results
+
+Compare a normal password with the trick. The username is `badlo escobar` in both cases.
+
+**Normal password `12345`:**
+
+```sql
+SELECT * from people WHERE username = 'badlo escobar' AND password = '12345'
+```
+
+This returns a record only if that password is correct.
+
+**Trick password `' OR 1=1 -- `:**
+
+```sql
+SELECT * from people WHERE username = 'badlo escobar' AND password = '' OR 1=1 -- '
+```
+
+This returns a record no matter what the real password is. The login passes.
+
+**You should see:** the normal login fails unless the password is right, and the trick passes every time.
+
+## Protect against SQL injection
+
+Learn how to stop this attack too. Read the guide here: [https://www.ptsecurity.com/ww-en/analytics/knowledge-base/how-to-prevent-sql-injection-attacks/](https://www.ptsecurity.com/ww-en/analytics/knowledge-base/how-to-prevent-sql-injection-attacks/)
 
 <img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/hackerman.jpg" alt="hacker man image" width="500px" />
 
-Be ready and keep learning. Badlo will not like this, and we need to hedge the Island from him. We need to be ready for his upcoming plans.
+## When you have superpowers, use them for good!
 
-You can learn to protect against SQL Injections here: https://www.ptsecurity.com/ww-en/analytics/knowledge-base/how-to-prevent-sql-injection-attacks/
-
-This is just the start of your adventure. Be ready for the next one! 
-
-## When you have superpowers then use them for good!
-
-I know you just learned a new trick. This was for educational purposes and hacking someone's system without their consent is a cybercrime. 
-
-This was made so you can be aware of the various ways in which people do cyber-attacks in the form of a story and how you can hedge against them!
-
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/superpower.jpg" alt="super power image" width="500px" />
-
-Hack Club doesn’t promote any misuse of the knowledge being provided here and is not responsible for your participation in any unlawful activities. Using the workshop for educational purposes is strictly advised.
+This workshop is for learning. Hacking someone's system without their consent is a cybercrime. The story shows how these attacks work so you can guard against them. Hack Club does not promote misuse of this knowledge and is not responsible for unlawful activity. Use this workshop for educational purposes only.
 
 **When you have superpowers, use them for good!**

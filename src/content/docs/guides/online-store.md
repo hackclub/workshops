@@ -1,6 +1,6 @@
 ---
 title: "Design Your Own Digital Store"
-description: "In this jam, you'll be designing your own online store with Figma! In the next jam, we'll be using the Shopify API to turn this into a real store."
+description: "In this workshop, you'll be designing your own online store with Figma! In the next jam, we'll be using the Shopify API to turn this into a real store."
 type: jam
 authors:
   - { name: "ryanchou-dev", github: "ryanchou-dev" }
@@ -33,7 +33,7 @@ Here's an example of what a finished product might look like! however, your proj
 
 ---
 
-This is a Hack Club Jam that helps you create **your very own store** on the web! You'll design everything from the products you'll sell to the colors and feel of the website. In the end, you'll get a chance to pitch your design to the workshop hosts and compete for the title of &lt;font color="#7CFC00">Best Designer&lt;/font>!
+This is a Hack Club workshop that helps you create **your very own store** on the web! You'll design everything from the products you'll sell to the colors and feel of the website. In the end, you'll get a chance to pitch your design to the workshop hosts and compete for the title of &lt;font color="#7CFC00">Best Designer&lt;/font>!
 
 If your website looks like something you would make, you did a great job 🎉
 Otherwise, go back and brainstorm ways to make your project ✨ unique ✨
@@ -42,7 +42,7 @@ Today, we'll be designing our website using [**Figma**](https://figma.com/), a d
 
 
 
-There are **6** important steps in this Jam! Feel free to backtrack and reference old points as you design your dream store!
+There are **6** important steps in this workshop! Feel free to backtrack and reference old points as you design your dream store!
 
 #### Outline:
 
@@ -423,7 +423,7 @@ Feel free to browse through and find something awesome for your design. One that
 
 If you'd like to implement this prototype into a working website, check out the jam "**Wielding the Elemental Magic of the Web (not evil)**" to figure out how to implement your design in HTML and CSS! Also, try enabling "**Dev Mode**" in Figma (a switch on the top right corner) to see property values in CSS and example code for some objects!
 
-It's been a blast jamming out with you! Catch you later :>
+It's been a blast building this with you! Catch you later :>
 <video controls style={{width: "400px"}}> <source src="https://cdn.hackclub.com/rescue?url=https://cloud-f39p2nwab-hack-club-bot.vercel.app/00718.mp4" type="video/mp4"/> </video>
 <br/>
 <small>"Oh, Christmas Tree" Kevin MacLeod (incompetech.com)

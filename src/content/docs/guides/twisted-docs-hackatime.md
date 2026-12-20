@@ -9,8 +9,6 @@ license: "No license in the source repo"
 ysws: twisted
 ---
 
-# Hackatime
-
 *Adapted from [Macondo's docs](https://macondo.hackclub.com/docs/hackatime).*
 
 [Hackatime](https://hackatime.hackclub.com/setup) is a free, open-source coding-time tracker built by Hack Club. It plugs into your editor through the WakaTime plugin ecosystem and sends a "heartbeat" whenever you type or save a file, so your hours get logged automatically — you don't need to journal every coding session just to get credit for it.

@@ -10,7 +10,7 @@ credits:
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/markdown.md"
 license: "MIT"
 ysws: highway
-topics: [Web]
+topics: [Tools]
 difficulty: beginner
 time: "30 minutes"
 last_checked: "2026-12-19"

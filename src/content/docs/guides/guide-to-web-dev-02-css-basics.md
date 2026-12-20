@@ -7,17 +7,46 @@ time: "1 hour"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/02-css-basics.md
 license: "No license in the source repo"
 ---
-# CSS Basics
+CSS (Cascading Style Sheets) controls how HTML looks: color, spacing, layout, and fonts. HTML gives a page its content. CSS gives it its style.
 
-CSS (Cascading Style Sheets) controls how HTML looks — color, spacing, layout, fonts.
+## What you will build
 
-## Linking a stylesheet
+A small page with a red heading, roomy paragraph text, and two boxes that sit side by side. You will write every piece of CSS yourself.
+
+## What you need
+
+- A code editor. Any editor works.
+- A web browser, such as Chrome, Firefox, or Edge.
+- A folder on your computer for two files: `index.html` and `style.css`.
+
+## Steps
+
+### Step 1: Make the HTML page
+
+Create `index.html` in your folder and paste this in:
 
 ```html
-<link rel="stylesheet" href="style.css">
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>My first styled page</h1>
+    <p>CSS changes how this text looks.</p>
+  </body>
+</html>
 ```
 
-## A rule looks like this
+A **tag** is a word inside angle brackets, such as `<h1>` or `<p>`. Tags mark up the content. `<h1>` is a main heading and `<p>` is a paragraph. The `<link>` tag in `<head>` loads your stylesheet. Its `href` is the file name, `style.css`.
+
+Create `style.css` in the same folder. Leave it empty for now.
+
+**You should see:** open `index.html` in your browser. The heading and paragraph show in the browser's plain default style: black text, a serif font, and a bold, large heading.
+
+### Step 2: Write your first rule
+
+A **rule** tells the browser how to style something. Put this in `style.css`:
 
 ```css
 h1 {
@@ -26,33 +55,85 @@ h1 {
 }
 ```
 
-- `h1` is the **selector** — which elements this rule applies to.
-- Everything inside `{ }` is a list of **property: value;** pairs.
+- The **selector** is `h1`. It picks which elements the rule applies to. This one picks every `<h1>`.
+- A **property** is the thing you want to change. Here they are `color` and `font-size`.
+- A **value** is what you set the property to. `#ec3750` is a color written as a hex code. `2rem` is a size. `rem` is a unit based on the page's text size, so `2rem` is about twice normal.
+- The `{ }` braces hold the list of property and value pairs.
 
-## Selecting things
+Save the file and reload the page (press F5).
+
+**You should see:** the heading is now a red-pink color and bigger. The paragraph has not changed.
+
+### Step 3: Style every paragraph
+
+Add this rule under the first one:
 
 ```css
-/* by tag */
-p { line-height: 1.5; }
-
-/* by class (class="card") */
-.card { border: 1px solid #ddd; }
-
-/* by id (id="header") */
-#header { position: sticky; }
-
-/* combinations */
-.card h2 { margin-top: 0; }
+p {
+  line-height: 1.5;
+}
 ```
 
-## The box model
+The selector `p` picks every paragraph. The property `line-height` sets the space between lines. The value `1.5` means one and a half times the text size.
 
-Every element is a box made of, from the inside out:
+**You should see:** the paragraph lines have more space between them. If your paragraph fits on one line, you will not see a change. Make the paragraph longer to test it.
 
-1. **content** - the text/image itself
-2. **padding** - space inside the border
-3. **border** - the edge of the box
-4. **margin** - space outside the border, between boxes
+### Step 4: Style a class
+
+A **class** is a name you give to an element so CSS can find it. Add this to the body in `index.html`:
+
+```html
+<div class="card">
+  <h2>Card title</h2>
+  <p>This box has a border.</p>
+</div>
+```
+
+A `<div>` is a plain box with no style of its own. `class="card"` gives it the class name `card`. In CSS, a class selector starts with a dot.
+
+Add this rule to `style.css`:
+
+```css
+.card {
+  border: 1px solid #ddd;
+}
+```
+
+The `border` property draws an edge around the box. The value `1px solid #ddd` means a 1-pixel thick, solid line in light gray.
+
+**You should see:** a thin light-gray border around the box. You can use the same class on as many elements as you want.
+
+### Step 5: Style one element with an id
+
+An **id** is a name you give to one element. It should be used only once on a page. An id selector starts with `#`. Add this to the body:
+
+```html
+<div id="header">Site header</div>
+```
+
+Add this rule to `style.css`:
+
+```css
+#header {
+  position: sticky;
+  top: 0;
+}
+```
+
+The `position: sticky` property keeps the element on screen while you scroll. `top: 0` tells it to stick to the top of the window.
+
+**You should see:** on a short page, nothing moves. Add enough text to make the page scroll. Then the header stays at the top while you scroll.
+
+### Step 6: Add space with padding and margin
+
+Every element is a box. From the inside out, a box has:
+
+1. **content**: the text or image itself
+2. **padding**: space inside the border
+3. **border**: the edge of the box
+4. **margin**: space outside the border, between boxes
+
+Add this rule to `style.css`:
 
 ```css
 .box {
@@ -62,7 +143,13 @@ Every element is a box made of, from the inside out:
 }
 ```
 
-## Layout with flexbox
+Then use it in your HTML: `<div class="box">Spaced box</div>`.
+
+**You should see:** a gap inside the border, between the text and the edge (padding). There is also a gap outside the border, between this box and the things around it (margin).
+
+### Step 7: Put boxes side by side with flexbox
+
+Flexbox lines up the items inside a box. Add this rule to `style.css`:
 
 ```css
 .layout {
@@ -71,6 +158,69 @@ Every element is a box made of, from the inside out:
 }
 ```
 
-`display: flex` turns a container's children into a row (by default) that you can align, space out, or wrap with a handful of extra properties (`justify-content`, `align-items`, `flex-wrap`).
+`display: flex` makes the element a **container**. Its direct children line up in a row. `gap: 16px` puts 16 pixels between them.
 
-Next up: [JavaScript Basics](#03-javascript-basics.md) to make the page interactive.
+Add this to the body:
+
+```html
+<div class="layout">
+  <div class="card">Box one</div>
+  <div class="card">Box two</div>
+</div>
+```
+
+**You should see:** "Box one" and "Box two" side by side, with a gap between them. Without `display: flex`, they would stack on top of each other.
+
+## Worked example
+
+Here is the whole page with everything together.
+
+`index.html`:
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>My first styled page</h1>
+    <p>CSS changes how this text looks. This sentence is long enough to wrap onto a second line when the window is narrow.</p>
+    <div class="layout">
+      <div class="card">Box one</div>
+      <div class="card">Box two</div>
+    </div>
+  </body>
+</html>
+```
+
+`style.css`:
+
+```css
+h1 {
+  color: #ec3750;
+  font-size: 2rem;
+}
+
+p {
+  line-height: 1.5;
+}
+
+.card {
+  padding: 16px;
+  border: 1px solid #ddd;
+}
+
+.layout {
+  display: flex;
+  gap: 16px;
+}
+```
+
+**You should see:** a red-pink heading, a paragraph with roomy lines, and two bordered boxes side by side.
+
+## Where to go next
+
+- Change the colors, sizes, and gaps, and reload to see each change.
+- Try the flexbox properties `justify-content`, `align-items`, and `flex-wrap` on `.layout`. They control how the items line up and wrap.
+- Next up: [JavaScript Basics](#03-javascript-basics.md) to make the page interactive.

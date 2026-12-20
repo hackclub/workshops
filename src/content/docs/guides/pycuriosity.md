@@ -6,7 +6,7 @@ authors:
   - { name: "agentblack-6000", github: "agentblack-6000" }
 source: "https://workshops.hackclub.com/pycuriosity/"
 license: "CC BY-SA 4.0"
-topics: [Web]
+topics: [Terminal]
 languages: ["Python", "Bash"]
 difficulty: beginner
 time: "40 minutes"
@@ -14,6 +14,10 @@ thumbnail: "https://cdn.hackclub.com/01a29051-0646-7cc6-90cd-029d8894ddba/0mars.
 imported: true
 last_checked: "2026-12-19"
 ---
+
+:::note[Replit]
+This guide uses Replit, and we are looking for people who would like to redo it for another platform.
+:::
 
 :::caution[Some tools have changed]
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.

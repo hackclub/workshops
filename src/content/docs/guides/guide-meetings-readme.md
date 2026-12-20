@@ -9,8 +9,6 @@ license: "No license in the source repo"
 finish: false
 ---
 
-# Meeting Templates
-
 As previously mentioned, Hack Club meetings generally alternate between running workshops and free-form hacking (with demos). From here on out, we'll refer to meetings with workshops as _workshop days_ and meetings with free-form hacking and demos as _hack days_.
 
 ## Slideshow Presentations

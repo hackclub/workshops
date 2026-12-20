@@ -9,8 +9,6 @@ license: "No license in the source repo"
 ysws: twisted
 ---
 
-# USB Hub
-
 Made by [@Rudy](https://github.com/Outdatedcandy92)
 
 *Adapted from [Macondo's docs](https://macondo.hackclub.com/docs/usb-hub).*
