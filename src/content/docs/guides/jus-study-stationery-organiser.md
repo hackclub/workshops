@@ -3,13 +3,12 @@ title: Design a Stationery Organiser in CAD
 description: Jus'STUDY's CAD tutorial for a stationery organiser.
 type: guide
 source: "https://github.com/hackclub/YSWS-jus-study/blob/master/client/docs/hw/stationary-organiser.mdx"
-imported: true
 license: none
 ysws: jus-study
 topics: [CAD]
 languages: [CAD]
-difficulty: beginner
-time: "30 minutes"
+difficulty: intermediate
+time: "1.5 hours"
 ---
 
 First of all, we're gonna use [Onshape](https://www.onshape.cad) for making our CAD which is a super cool and industrial grade CAD software, which RUNS ON WEB!!! Yes you heard it right, it runs on web.

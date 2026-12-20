@@ -3,7 +3,6 @@ title: Build an MCP Tool in Python
 description: Follow Toolsmith's Python tutorial for creating a Model Context Protocol tool.
 type: guide
 source: "https://toolsmith.hackclub.com/guide-python.html"
-imported: true
 license: none
 ysws: toolsmith
 topics: [AI, APIs]
@@ -42,7 +41,7 @@ Here's how it works:
 
 ## Setting Up Your Project
 
-We'll be writing this in Python. You can install Python from [https://python.org/](https://python.org/) (make sure to get Python 3.9 or higher).
+We'll be writing this in Python. You can install Python from [https://python.org/](https://python.org/) (make sure to get Python 3.11 or higher).
 
 Install FastMCP, which makes building MCP servers much easier:
 
@@ -206,7 +205,7 @@ version = "1.0.0"
 description = "A weather MCP server built with FastMCP"
 authors = [{name = "Your Name"}]
 dependencies = ["fastmcp", "requests"]
-requires-python = ">=3.9"
+requires-python = ">=3.11"
 
 [project.scripts]
 mcp-weather-server = "mcp_weather_server:main"

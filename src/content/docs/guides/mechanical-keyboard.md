@@ -3,7 +3,6 @@ title: "Design a mechanical keyboard"
 description: "Plan and design a mechanical keyboard, from the schematic to the case."
 type: guide
 source: "https://github.com/hackclub/jolts/blob/main/content/guides/keeb/index.mdx"
-imported: true
 license: none
 topics: [Hardware, CAD]
 difficulty: advanced
