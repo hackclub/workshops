@@ -9,8 +9,6 @@ license: "No license in the source repo"
 ysws: twisted
 ---
 
-# Hosting on Nest
-
 *Adapted from [Macondo's docs](https://macondo.hackclub.com/docs/nest-guide).*
 
 **TL;DR:** [Nest](https://hackclub.app/) is Hack Club's free Linux VPS (virtual private server). You get your own machine to deploy websites, APIs, bots, databases, or anything else that runs on a server. To start, request an account at [hackclub.app](https://hackclub.app/).

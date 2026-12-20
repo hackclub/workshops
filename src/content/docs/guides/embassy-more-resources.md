@@ -13,8 +13,6 @@ time: "10 minutes"
 finish: false
 ---
 
-# More learning resources
-
 When a guide stops being enough, these references are good places to keep learning.
 
 ## Games

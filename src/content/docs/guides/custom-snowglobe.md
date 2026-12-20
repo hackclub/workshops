@@ -1,6 +1,6 @@
 ---
 title: "Making a Custom Digital Snowglobe"
-description: "This Jam leads participants through a journey of creating their very own custom digital snowglobe that can even react to device motion!"
+description: "This workshop leads participants through a journey of creating their very own custom digital snowglobe that can even react to device motion!"
 type: jam
 authors:
   - { name: "VelocityDesign" }
@@ -13,6 +13,10 @@ thumbnail: "https://cdn.hackclub.com/01a28fe9-61fb-7bb4-b545-a4118981e052/0snowg
 slides: "https://www.figma.com/file/irzmIKLAgp2DC0Op6LL46d/Snowglobe?type=design&mode=design&t=D4GxfdgxV0G6w8MC-1"
 imported: true
 ---
+
+:::note[Replit]
+This guide uses Replit, and we are looking for people who would like to redo it for another platform.
+:::
 
 :::caution[Some tools have changed]
 It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
@@ -36,7 +40,7 @@ So, how would you like to create your own, virtual, shareable snowglobe? (I gues
 
 ![Demo](https://cdn.hackclub.com/01a28fe9-534a-7050-977f-7ea4283b465d/0ezgif.com-resize.gif)
 
-In this jam, we'll be making a custom, digital snowglobe (as implied by the title!) You'll be able to choose the background, particles, or even the music. [Here's a live demo of what we're building.](https://snowglobe.judahbrown.dev/)
+In this workshop, we'll be making a custom, digital snowglobe (as implied by the title!) You'll be able to choose the background, particles, or even the music. [Here's a live demo of what we're building.](https://snowglobe.judahbrown.dev/)
 
 # The Basics
 

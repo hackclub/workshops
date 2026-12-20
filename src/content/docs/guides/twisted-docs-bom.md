@@ -9,7 +9,6 @@ license: "No license in the source repo"
 ysws: twisted
 ---
 
-# Let's Design a Bill of Materials!
 ---
 > As you create hardware projects for Twisted, you will be required to include a BOM, or Bill of Materials, in .csv format. If you have any questions or suggestions, reach out in #hardware or DM @Tanishq Goyal!
 

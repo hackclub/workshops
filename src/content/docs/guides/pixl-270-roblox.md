@@ -11,8 +11,6 @@ credits:
   - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
 ---
 
-# Roblox guide
-
 ^ Roblox hands you multiplayer networking, server hosting and cross-platform clients for free, which is most of the hard part of a multiplayer game.
 
 ## Getting started

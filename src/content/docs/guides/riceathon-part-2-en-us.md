@@ -8,8 +8,6 @@ source: https://github.com/hackclub/riceathon/blob/main/docs/better-guide/part-2
 license: "No license in the source repo"
 ysws: riceathon
 ---
-# Installing additional packages
-
 In this guide, I have chosen to install base Arch Linux. The following guide will assume that you are using Arch, but any Arch derivative should be able to follow the following guides too.
 
 Also, a reminder that I have opinions, so these packages may not be the best for you :3

@@ -1,13 +1,13 @@
 ---
 title: Format the text
-description: How to write headings, lists, code, callouts and tables so the guide looks right on the site.
+description: How to write headings, lists, checklists, code, callouts and tables so the guide looks right on the site.
 ---
 
-A guide is written in Markdown. You type plain text, and a few symbols turn it into headings, lists and code. This page has the ones you'll use most. Each example shows what you type, then what readers see.
+Guides are written in Markdown, which is plain text with a few symbols that turn into headings, lists and code. You only need a handful of them, and this page has those. Each example shows what you type.
 
 ## Headings
 
-Use `##` for each section and `###` for each step. Don't use `#`: the title already is one.
+Use `##` for each section and `###` for each step. Skip `#`, because the title is already one.
 
 ```md
 ## What you need
@@ -15,11 +15,11 @@ Use `##` for each section and `###` for each step. Don't use `#`: the title alre
 ### 1. Wire the LED
 ```
 
-The headings make the table of contents on the right of the page, so a step's number and name are what readers scan for.
+The headings build the table of contents beside the page, so the number and name of a step are what readers scan for. Don't skip a level either, like a `###` straight under the title.
 
-## Paragraphs, bold and code
+## Text and code
 
-Leave an empty line between paragraphs. Use `**bold**` for a word that matters, `*italic*` for a new word the first time you use it, and backticks for code, file names and commands:
+Leave an empty line between paragraphs. Use `**bold**` for a word the reader mustn't miss and `*italic*` for a new word the first time it appears. Use backticks for code, file names and commands:
 
 ```md
 Open `index.html` and add **one line** at the top.
@@ -28,7 +28,7 @@ Run `npm install` once.
 
 ## Lists
 
-Use `-` for a list and `1.` for numbered steps. Keep items short; a list item that runs to four lines is usually two items.
+Start an item with `-`, or with `1.` for numbered steps. Keep items short. An item that runs to four lines is usually two items.
 
 ```md
 - A breadboard
@@ -36,19 +36,33 @@ Use `-` for a list and `1.` for numbered steps. Keep items short; a list item th
 - An ESP32
 ```
 
+## Checklists
+
+Start an item with `- [ ]` and it becomes a box the reader can tick. Imagine someone gathering parts for your guide, ticking each one off as it comes out of the drawer. That's what it's for.
+
+```md
+- [ ] A breadboard
+- [ ] Three jumper wires
+- [ ] An ESP32
+```
+
+The ticks are remembered in the reader's browser, for that page only, so they can close the tab and come back to the same place. Clicking the words ticks the box too, but clicking a link inside them doesn't. Nobody else sees the ticks, because they never leave that browser. And if the reader clears their browser data, they're gone.
+
+Use a checklist for parts to gather or things to check. The steps themselves belong under numbered headings.
+
 ## Links
 
-Write the words the reader clicks on, in square brackets, then the address:
+Put the words the reader clicks in square brackets, then the address in parentheses:
 
 ```md
 Read the [Arduino docs](https://docs.arduino.cc/).
 ```
 
-Link to another guide by its page: `[the Git basics guide](/guides/git-basics/)`. A link with its own words stays a plain link, even to a file: `[the parts list](/files/parts.pdf)`.
+To link to another guide, use its page address: `[the Git basics guide](/guides/git-basics/)`. A link with its own words stays a plain link, even when it points at a file: `[the parts list](/files/parts.pdf)`.
 
 ## Code blocks
 
-Put the code between three backticks, and say what language it is after the first set:
+Put the code between three backticks, with its language after the first set:
 
 ````md
 ```python title="blink.py"
@@ -57,14 +71,11 @@ led = Pin(2, Pin.OUT)
 ```
 ````
 
-- The **language** colours the code. Common ones: `js`, `python`, `cpp`, `sh`, `json`, `md`, `txt`.
-- **`title="…"`** names the file, so readers know where the code goes.
-- **Line numbers in braces** highlight the lines that matter: write ```` ```js {2,4} ```` and lines 2 and 4 light up.
-- For a terminal command, use `sh` and show the prompt only if it helps. Readers copy the code with the button in its corner.
+The language colors the code. Common ones are `js`, `python`, `cpp`, `sh`, `json`, `md` and `txt`. `title="…"` names the file, so readers know where the code goes. Numbers in braces highlight lines: ```` ```js {2,4} ```` lights up lines 2 and 4. For a terminal command, use `sh`. Readers copy a block with the button in its corner.
 
 ## Callouts
 
-Use a callout for something the reader must not miss. Put it on its own, with `:::` lines around it:
+A callout is for something the reader mustn't miss. Put it on its own, between `:::` lines:
 
 ```md
 :::note
@@ -80,11 +91,15 @@ Unplug the board before you touch the wires.
 :::
 ```
 
-The kinds are `note` (plain information), `tip` (a shortcut or a good idea), `caution` (something that can go wrong) and `danger` (something that can break things or hurt someone). Add `[Title]` after the kind to give it a heading. Use callouts sparingly: a guide with one on every step stops standing out.
+The kinds are `note` (plain information), `tip` (a shortcut or a good idea), `caution` (something that can go wrong) and `danger` (something that can break things or hurt someone). A `[Title]` after the kind gives the callout a heading.
+
+Use them sparingly. When every step has one, none of them stands out.
+
+Callouts at the very top of a guide, before the first paragraph, fold into a single "before you start" line on a phone, so the guide itself starts on the first screen. So keep those short.
 
 ## Tables
 
-Use a table for things to compare, like parts and their prices, or a list of pins:
+A table suits things you compare, like parts and prices, or a list of pins:
 
 ```md
 | Pin | Wire to |
@@ -93,17 +108,14 @@ Use a table for things to compare, like parts and their prices, or a list of pin
 | GND | the LED's short leg |
 ```
 
-## Pictures and video
+## Pictures and files
 
 Pictures, clips, videos and downloads have their own page: [pictures, videos and files](/docs/write/media/).
 
 ## Comments
 
-Text between `<!--` and `-->` is for you. Readers never see it. The templates use comments for their notes, so delete them before you open a pull request.
+Text between `<!--` and `-->` is for you, and readers never see it. The templates use comments for their notes. Delete them before you open the pull request.
 
-## Things to avoid
+## Avoid
 
-- A `#` heading. Use `##`.
-- Skipping a heading level, like a `###` straight under the title.
-- Raw HTML, like `<div>` or `<img>`. Markdown does everything the site needs.
-- Long lines of code without a `title=` or language, so readers can't tell what they're looking at.
+A `#` heading, since `##` does the job. Raw HTML like `<div>` or `<img>`, because Markdown covers everything the site needs. And a code block with no language or `title=`, which leaves readers guessing what they're looking at.

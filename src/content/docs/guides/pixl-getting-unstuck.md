@@ -13,8 +13,6 @@ time: "10 minutes"
 finish: false
 ---
 
-# Getting unstuck
-
 Everyone gets stuck. Finding the answer is part of making things, and a clear question helps other people help you.
 
 ## 1. Search first

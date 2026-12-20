@@ -8,8 +8,6 @@ source: https://github.com/hackclub/embassy/blob/main/content/guides/website.md
 license: "No license in the source repo"
 ---
 
-# Build a website
-
 A website is the easiest first project and the easiest to make feel personal. You need a text editor, a browser, and somewhere to put the files.
 
 ## What to make

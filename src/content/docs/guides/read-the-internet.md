@@ -6,12 +6,16 @@ authors:
   - { name: "RafaelCenzano", github: "RafaelCenzano" }
 source: "https://workshops.hackclub.com/read_the_internet/"
 license: "CC BY-SA 4.0"
-topics: [Terminal, Web]
+topics: [Terminal]
 languages: ["Python", "HTML"]
 difficulty: beginner
 time: "45 minutes"
 imported: true
 ---
+
+:::note[Replit]
+This guide uses Replit, and we are looking for people who would like to redo it for another platform.
+:::
 
 :::caution[Some tools have changed]
 It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.

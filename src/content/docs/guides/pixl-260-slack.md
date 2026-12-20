@@ -12,8 +12,6 @@ credits:
 last_checked: "2026-12-19"
 ---
 
-# Slack app guide
-
 ^ Hack Club runs on Slack, so a bot or integration is one of the more useful things you can build here. You'll actually use it.
 
 ## 1. Create your Slack app

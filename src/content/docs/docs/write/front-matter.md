@@ -3,7 +3,7 @@ title: Front matter (the fields)
 description: Every field at the top of a guide, what it's for, the values it accepts, and what the build checks.
 ---
 
-The lines between the two `---` lines at the top of a file are the front matter. It's how the site knows the title, the topics, the difficulty and the time. The script writes it for you. If you make the file by hand, start from this:
+The lines between the two `---` marks at the top of a guide are its front matter. That's how the site learns the title, topics, difficulty and time. The script writes it for you, but if you're making the file by hand, start from this:
 
 ```md
 ---
@@ -22,52 +22,62 @@ last_checked: 2026-12-18
 ---
 ```
 
-Text in quotes is safest, especially text with a colon in it. Lists go in `[ ]` on one line, or one item per line with a `-`.
+Put text in quotes, especially text with a colon in it. A list can sit in `[ ]` on one line, or run down the page with a `-` before each item.
 
-## Required fields
+## Every guide needs
 
-| Field | Allowed values | Example |
+| Field | What goes in it | Example |
 | --- | --- | --- |
-| `title` | Text, up to 120 characters. It also becomes the file name. | `"Make a weather station"` |
-| `description` | One line about what the reader makes, up to 200 characters | `"Read temperature with an ESP32…"` |
-| `authors` | A list of `name`, plus an optional `github` username that shows your picture | `- name: "Orpheus"` |
-| `topics` | One or more of Web, Games, Hardware, CAD, Bots, Terminal, AI, Clubs. The first is the main one. | `["Hardware", "Web"]` |
-| `difficulty` | `beginner`, `intermediate` or `advanced` | `beginner` |
-| `time` | A length with a unit. Time the whole guide with a reader in mind, not your own quick run. | `"45 minutes"`, `"2-3 hours"` |
-| `last_checked` | The date you last checked the guide works, as `YYYY-MM-DD`. Guides older than a year show as outdated. | `2026-12-18` |
+| `title` | Up to 120 characters. The script turns it into the file name. | `"Make a weather station"` |
+| `description` | One line about what the reader makes, up to 200 characters. It shows on the guide's card and under its title. | `"Read temperature with an ESP32…"` |
+| `authors` | A list of people. Each has a `name`, and a `github` username if you want your picture and a link to your profile. | `- name: "Orpheus"` |
+| `topics` | One or more topics, main one first. The script lists the topics to pick from, such as Web, Games, Hardware, CAD, Terminal and Clubs. | `["Hardware", "Web"]` |
+| `difficulty` | `beginner`, `intermediate` or `advanced`. [How to choose.](/docs/write/difficulty-and-time/) | `beginner` |
+| `time` | How long a beginner needs, with a unit. [How to work it out.](/docs/write/difficulty-and-time/) | `"45 minutes"`, `"2-3 hours"` |
+| `last_checked` | The day you last made sure the guide works, as `YYYY-MM-DD`. | `2026-12-18` |
 
-Link guides (`type: link`) need a `url` instead of `topics`, `difficulty` and `time`. Only the title and the topics are required for them in the build.
+Which of these does the build actually insist on? Only `title`, `topics`, `difficulty` and `time`. A missing `description`, `authors` or `last_checked` goes through, but each one leaves a gap. A guide with no `authors` is credited to Hack Club. One with no `last_checked` is marked unverified and sorts last under "Recently checked". And one whose date is more than a year old shows a notice saying a step may have changed.
+
+The first topic is the main one. It decides which sidebar group and breadcrumb the guide sits under. A topic that isn't in the script's list is accepted by the build, but it gets no description and a gray tile on the home page, so stick to the list.
+
+`time` can be anything the site can read as a length: `"45 minutes"`, `"2 hours"`, `"2-3 hours"`, `"1h30m"`. The Time filter and the "Shortest first" sort use it, and a range counts as its lower end. The script turns down a time with no unit, and anything over 30 characters.
 
 ## Optional fields
 
 | Field | What it does | Example |
 | --- | --- | --- |
-| `type` | `guide` (the default), or `link` for a guide on another site | `link` |
-| `url` | For `type: link`: the guide's address, starting with `https://` | `"https://example.com/guide"` |
-| `author` | One name, if you don't need `authors` | `"Orpheus"` |
-| `languages` | Languages and tools, spelled like other guides | `["Python"]` |
-| `tags` | Extra words the search finds the guide by, shown as chips | `["version control", "pcb"]` |
-| `ysws` | The file name of a program in `src/content/docs/ysws/`, without `.mdx` | `tty` |
-| `credits` | Anyone else to thank: art, photos, testing. Each has `name`, `for` and an optional `url`. | `[{ name: "Orpheus", for: "the photos" }]` |
-| `source` | Where the guide first lived, if it was moved from somewhere | `"https://workshops.hackclub.com/…"` |
-| `thumbnail` | A picture for the guide's card. Without one, the card gets a drawing for its topic. | `"https://cdn.hackclub.com/…"` |
-| `video` | A walkthrough video, shown above the guide. A YouTube or Vimeo link. | `"https://youtu.be/…"` |
-| `slides` | A slide deck for the guide, shown above it. A Google Slides link. | `"https://docs.google.com/presentation/…"` |
-| `build_next` | Up to 3 guide file names, without `.md`, for "What to build next". Left out, the site picks them. | `["blink", "keyboard"]` |
-| `finish` | Set `false` to hide the "You built it!" card. Reference guides need it. | `false` |
-| `license` | The original's licence, if the guide isn't under this repo's licence | `"CC BY-SA 4.0"` |
+| `type` | `guide` (the default), or `link` for a guide on another site. `workshop`, `jam` and `batch` are also accepted and appear on older guides. | `link` |
+| `url` | For `type: link`: where the card goes. It has to start with `https://` or `http://`. | `"https://example.com/guide"` |
+| `author` | One name, if you don't need `authors`. | `"Orpheus"` |
+| `languages` | Languages and tools, spelled the way other guides spell them. `js` and `ts` count as JavaScript and TypeScript. | `["Python"]` |
+| `tags` | Extra words the search matches, shown as chips. | `["version control", "pcb"]` |
+| `ysws` | The file name, without `.mdx`, of a program in `src/content/docs/ysws/`. | `tty` |
+| `credits` | Anyone else to thank, such as for art, photos or testing. Each has a `name`, a `for` and an optional `url`. | `[{ name: "Orpheus", for: "the photos" }]` |
+| `source` | Where the guide first appeared, if you moved it here. | `"https://workshops.hackclub.com/…"` |
+| `thumbnail` | A picture for the guide's card and banner: a web address, or a path to a file in `public/`. Without one, the card gets a drawing in its topic's color. A `./cover.png` next to the guide only shows once the image upload has run after a merge. | `"https://cdn.hackclub.com/…"` |
+| `video` | A walkthrough, shown above the guide. It has to be a YouTube link or a link to an `.mp4`, `.webm` or `.mov` file. A Vimeo link here shows nothing, so put it in the body instead. | `"https://youtu.be/…"` |
+| `slides` | A slide deck, shown above the guide. Google Slides and Figma links play in the page. Any other link shows as an "Open the slides" link. | `"https://docs.google.com/presentation/…"` |
+| `build_next` | Up to 3 guide file names, without `.md`, for "What to build next". Leave it out and the site picks guides for you. | `["blink", "keyboard"]` |
+| `finish` | Set it to `false` to hide the "You built it" card at the end. Reference guides do this. | `false` |
+| `license` | The original's licence, if the guide isn't under this repo's. Write `none` if the source has no open licence. | `"CC BY-SA 4.0"` |
+| `imported` | Set by the import script on guides it copied in. Leave it off your own. | `true` |
+
+A link guide gets no Credits box and no "You built it" card, so `finish` doesn't matter for it.
 
 ## What the build checks
 
-The build fails if:
+The build fails when:
 
-- a guide has no `title`, no `topics`, no `difficulty` or no `time`,
-- a link guide has no `url`,
-- `ysws` isn't a program that exists,
-- `topics` has a name that isn't in the list above, or `build_next` names a guide that doesn't exist.
+- a guide has no `difficulty`, no `time` or no `topics` (a link guide is exempt from all three),
+- a link guide has no `url`, or its `url` doesn't start with `http://` or `https://`,
+- `ysws` isn't the name of a program page,
+- `build_next` names a guide that doesn't exist, or lists more than three,
+- a field has the wrong kind of value, like a `difficulty` that isn't one of the three words.
 
-Everything else is checked when someone reviews the pull request. Every guide ends with a Credits box built from `authors`, `credits` and `source`, plus a link to everyone who edited the file on GitHub.
+The message names the file and what to change. What it doesn't check is topic names. A typo in `topics` goes straight through, so a reviewer has to catch it.
 
-:::tip[Want to share a link instead?]
-If the guide lives on another site, set `type: link` and `url:`. It shows up in the library like any other guide, and its card opens the link.
+Under every guide, a Credits box shows `authors`, `credits`, `source`, `license` and the program, with a link to everyone who has edited the file on GitHub.
+
+:::tip[Linking to a guide on another site?]
+Set `type: link` and `url:`. The guide shows up in the library like any other, and its card opens the link. Give it `topics`, `difficulty` and `time` too, so it turns up under the right topic and filters. The script asks for them anyway.
 :::

@@ -9,8 +9,6 @@ license: "No license in the source repo"
 ysws: twisted
 ---
 
-# Make a Custom Mouse
-
 [Duplicate this document](https://cad.onshape.com/documents/dc873a91dab732fb6d2334be/w/241c2014482818f7feb51fe4/e/4e6e0c7fa5f4e2a286b91a54) to get the official design files for the Bambu mouse kit.  
 
 Make sure to set the document units to mm!  

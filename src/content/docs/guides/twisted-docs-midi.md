@@ -9,8 +9,6 @@ license: "No license in the source repo"
 ysws: twisted
 ---
 
-# Mini Midi Magic
-
 Made by @nimit 
 
 ![](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/midi/710054274784eca36dca4ca7a384e5b2f1fd4c9c_image.webp)

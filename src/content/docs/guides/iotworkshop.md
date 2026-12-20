@@ -6,7 +6,7 @@ authors:
   - { name: "bajpai244", github: "bajpai244" }
 source: "https://workshops.hackclub.com/iotworkshop/"
 license: "CC BY-SA 4.0"
-topics: [Hardware, Web]
+topics: [Hardware]
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1.5 hours"

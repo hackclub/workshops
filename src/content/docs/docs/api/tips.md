@@ -3,31 +3,34 @@ title: Tips and troubleshooting
 description: Empty fields, errors, caching and calling the guides API from a browser.
 ---
 
-## Some fields are empty
+## Empty fields
 
-Many guides leave some fields out, so check before you use them:
+Many guides leave fields out, so check before you use them. `difficulty`, `time`, `minutes`, `ysws`, `program`, `source`, `license`, `lastChecked`, `thumbnail`, `slides` and `video` can all be `null`. `minutes` is `null` when `time` is missing or can't be read as a length, so compare with `!== null` before you do any maths on it.
 
-- `difficulty`, `time`, `minutes`, `ysws`, `program`, `source`, `license`, `lastChecked`, `thumbnail`, `slides` and `video` can be `null`. `minutes` is `null` whenever `time` is missing or unusual, so compare with `!== null` before you do maths.
-- `languages`, `tags`, `credits`, `buildNext` and `topics` are arrays and can be empty. Use `.includes()` on them, never `=== ''`.
-- Most imported guides have `unverified: true`. This does not mean they are wrong. It means no one has reviewed them since they were added.
-- A `license` other than the site's own is the source's stated license. Read it before you reuse text or pictures.
+`topics`, `languages`, `tags`, `credits` and `buildNext` are arrays, and they can be empty. Test them with `.includes()` or `.length`.
+
+Most guides have `unverified: true`. Does that mean they're wrong? No. It means nobody has put a `lastChecked` date on them yet. And a `license` other than the site's own is the licence the original source states, so read it before you reuse text or pictures.
 
 ## Errors
 
-| Situation | Response |
+| What you ask for | What you get |
 | --- | --- |
-| A file that exists | `200 OK`, with `Content-Type: application/json; charset=utf-8` |
-| A slug that does not exist, such as `/api/v1/guides/nope.json` | `404 Not Found` (the host's normal page) |
-| A method other than `GET` or `HEAD` | Not answered by the API. The API has no write operations, so send only `GET` or `HEAD`. |
+| A file that exists | `200 OK` with a JSON body |
+| A slug that doesn't exist, like `/api/v1/guides/nope.json`, or a status other than `running`, `upcoming` or `ended` | `404 Not Found`, which may be the host's normal error page and not JSON |
+| Anything but `GET` or `HEAD` | Not supported. The API only reads. |
 
-Because the API is static, there are no `4xx` errors for bad input. A typo in a URL is a `404`.
+The files are static, so there's no such thing as a bad request. A typo in the address is a 404, and that's the only error you'll meet.
 
-## How fresh the data is
+## Fresh data
 
-The files only change when the site is rebuilt, which happens each time a guide is added or changed. Compare `generatedAt` with the last time you fetched if you need to know whether anything is new.
+The files change when the site is rebuilt, which happens whenever a guide is added or changed. If you want to know whether anything is new, compare `generatedAt` with the last time you fetched.
 
-Keep a copy in your own app. Fetch `guides.json` once a day, or when your app starts, rather than on every page view.
+Keep a copy in your own app. Fetching `guides.json` when the app starts, or once a day, is plenty. The responses ask caches to hold them for five minutes in the browser and an hour in a shared cache, so asking more often won't get you newer data anyway.
 
-## Calling it from a web page
+## From a web page
 
-The API doesn't use cookies or logins, so any program can read it. Whether a web page on another site can call it straight from the browser depends on the server sending the `Access-Control-Allow-Origin` header. If your browser blocks the request with a CORS error, fetch the data from your server or a script instead, or keep a copy of the file with your site.
+The API has no cookies and no logins, so any program can read it. A web page on another site is a different matter. Imagine you put a `fetch` in your club's page and the console fills with a CORS error. The browser only lets a page read a response from another site when the server sends an `Access-Control-Allow-Origin` header.
+
+The site's code asks for that header (`*`, on every response), but the host has to pass it on. When this page was written, `guides.dino.icu` didn't send it, so a browser on another site shows the error. You can check what the host sends today with `curl -I https://guides.dino.icu/api/v1/stats.json`.
+
+If you do get the error, call the API from a server or a script instead, or save a copy of the file with your own site.

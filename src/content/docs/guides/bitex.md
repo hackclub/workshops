@@ -15,6 +15,10 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
+:::note[Replit]
+This guide uses Replit, and we are looking for people who would like to redo it for another platform.
+:::
+
 :::note
 Updated for Manifest V3 (current Chrome).
 :::

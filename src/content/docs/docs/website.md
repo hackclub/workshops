@@ -1,13 +1,13 @@
 ---
 title: Website guide
-description: How the Hack Club Guides website is organized, how to contribute code, and how its public API works.
+description: How to run the Hack Club Guides site on your computer, where each part lives, and how to send a code or data change.
 ---
 
-This page is for people changing the Hack Club Guides website or its data. For writing an individual project tutorial, follow [Write a guide](/docs/write/). The detailed response fields and examples live in the [JSON API reference](/docs/api/).
+This page is for people changing the site's code or data. If you're writing a tutorial, go to [Write a guide](/docs/write/) instead. The JSON feeds have their own [API reference](/docs/api/), with every field.
 
-## Run the site
+## Run it
 
-The site is built with Astro, Starlight and Svelte. It is generated as a static site, so the guide library and JSON feeds are created during the build.
+The site is built with Astro, Starlight and Svelte, and it's fully static. The guide library and the JSON feeds are made while the site builds, so there's no server or database to set up.
 
 ```sh
 git clone https://github.com/fazin-ahamed/hackclub-guides.git
@@ -16,51 +16,68 @@ npm ci
 npm run dev
 ```
 
-Open the local address printed by Astro, usually `http://localhost:4321`. Before opening a pull request, run:
+Open the address Astro prints, usually `http://localhost:4321`. Before you open a pull request, run both of these:
 
 ```sh
 npm run check
 npm run build
 ```
 
-The check reports Astro, TypeScript and content errors. The build confirms the static pages and API routes can all be generated.
+`npm run check` runs `astro check` and reports type and content errors. `npm run build` makes every page and API file, and it stops with a list of any guide that breaks the [front matter rules](/docs/write/front-matter/#what-the-build-checks). GitHub runs the same build on every pull request, so it's better to find out on your own computer first.
 
-## Propose a website change
+The other scripts in `package.json` are `new-guide`, `update-guide` and `check-pictures`. Those are for guide writers, and [Write a guide](/docs/write/) covers them. There's also `upload-images`, which moves pictures to the Hack Club CDN. It needs a CDN key and runs by itself in GitHub Actions after a merge, so you shouldn't need it.
 
-1. Fork the repository on GitHub, then clone your fork. If you already have write access, you can work from your checkout.
-2. Make a branch for the change:
+## Send a change
+
+1. Fork the repository on GitHub and clone your fork. If you already have write access, work from your own checkout.
+2. Make a branch:
 
    ```sh
-   git switch -c docs/short-description
+   git switch -c fix-sidebar-icon
    ```
 
-3. Make the change and run `npm run check` and `npm run build`.
-4. Commit and push your branch to your fork, then open a pull request against `fazin-ahamed/hackclub-guides` on `main`. Describe what changed and include screenshots for visible changes.
+3. Make the change, then run `npm run check` and `npm run build`.
+4. Commit, push, and open a pull request against `main` on `fazin-ahamed/hackclub-guides`. Say what changed, and add screenshots if people will see it.
 
-For new or updated tutorials, use the separate [Write a guide](/docs/write/) workflow. For website code and API changes, describe the affected page or endpoint so the review can check the right experience.
+A new or updated tutorial follows the [Write a guide](/docs/write/) steps instead. For a code or API change, name the page or endpoint it touches, so the reviewer knows what to open.
 
-## Where to make changes
+## Where files live
 
-| Area | Source |
+| What | Where |
 | --- | --- |
 | Written guides and link guides | `src/content/docs/guides/` |
 | YSWS program pages | `src/content/docs/ysws/` |
-| Content fields and validation | `src/content.config.ts`, `src/lib/guides.ts` |
+| Guide fields and the rules the build enforces | `src/content.config.ts`, `src/lib/guides.ts` |
 | Topic names, order, descriptions and colors | `src/lib/topics.ts` |
-| Home page guide search and filters | `src/components/GuideLibrary.svelte` |
-| Header search and theme controls | `src/overrides/` |
-| Sidebar groups, redirects and Starlight setup | `astro.config.mjs` |
-| Shared styles and motion | `src/styles/` |
-| Icons, program artwork and public downloads | `public/` |
-| Guide and program API records | `src/lib/api.ts` |
+| The home page: search, topic tabs and the Section, Program, Language, Level, Time and Sort filters | `src/components/GuideLibrary.svelte`, `src/components/Dropdown.svelte` |
+| Sections inside a topic (like "PCB design" under Hardware) and the rules that file a guide into one | `src/lib/sections.ts`, `src/lib/categories.ts` |
+| The sidebar's topic and section links, and the grid icon that opens one as tiles | `src/overrides/Sidebar.astro` |
+| Links that turn into videos, slides, PDFs and 3D models | `src/lib/embeds.ts`, `src/overrides/MarkdownContent.astro` |
+| Tickable checklists | `src/scripts/checklist.ts` |
+| Header, search and theme switch | `src/overrides/` |
+| Starlight setup, redirects from old guide addresses, and the main sidebar's fixed links | `astro.config.mjs` |
+| The sidebar on these docs pages | `src/lib/docs-nav.ts` |
+| Styles and motion | `src/styles/` |
+| Icons, program artwork and downloads | `public/` |
+| Guide and program records for the API | `src/lib/api.ts` |
 | API routes | `src/pages/api/` |
-| API schema and field reference | `src/lib/openapi.ts`, `src/content/docs/docs/api/` |
+| The OpenAPI document | `src/lib/openapi.ts` |
 
-The topic and program sidebar sections are generated from the guide and YSWS front matter. The hand-written **Help out** links are in `astro.config.mjs`; add a link there when you create a new documentation page that should appear in that group.
+The topic and program groups in the main sidebar are built from front matter, so a new guide or program appears without touching `astro.config.mjs`. The docs sidebar is the exception. It's a hand-written list, so a new page under `src/content/docs/docs/` won't show up until you add it to `src/lib/docs-nav.ts`.
+
+## Home page filters
+
+The home page has a row of topic tabs and a Filters bar. Every choice goes into the address, so a filtered list can be shared as a link, like `/?topic=Hardware&section=PCB%20design&level=beginner`. The parameters are `q` (search words), `topic`, `section`, `lang`, `level`, `time`, `ysws` and `sort`. `time` is `tiny`, `short`, `medium` or `long`, and `sort` is `az`, `easy`, `short` or `new`. Older links that use `category` instead of `section` still work.
+
+So when does the Section filter show up? Only once you've picked a topic, and only for a topic with more than 12 guides. A smaller topic stays one flat list.
+
+Web, Hardware and CAD are split by what a guide is about. The rules in `src/lib/categories.ts` look for words in the title first, then in the description. Every other topic is split by the guide's main language, which is the first one in `languages` that isn't HTML or CSS. A language with fewer than four guides goes under "Other", and if no language reaches four, the topic is split by category instead. When a topic is split by language, the dropdown is labelled Language and takes the place of the separate Language filter.
+
+The sidebar and each guide's breadcrumb get their sections from `src/lib/sections.ts` too, so a guide sits in the same place everywhere. The one exception is the Git and GitHub guides listed in that file. They have their own sidebar group, and on the home page they're a section of their topic.
 
 ## Add or update a program
 
-Create a page such as `src/content/docs/ysws/my-program.mdx`. Its filename is the program slug. The `program` front matter holds the public details:
+A program is a page such as `src/content/docs/ysws/my-program.mdx`. The file name is the program's slug, and the details go in `program:` in the front matter:
 
 ```yaml
 ---
@@ -76,19 +93,23 @@ program:
 ---
 ```
 
-Put the icon and logo in `public/programs/my-program/`. Give the logo a background color that keeps it legible. If artwork needs credit, use the `art` field. Set a guide's `ysws` to `my-program` to associate it with the program. The sidebar, guide badges and API then read the same source data. The build reports a guide that refers to a program slug with no matching page.
+`status` is `running`, `upcoming` or `ended`. `color` is the background the logo sits on, so pick one the logo is readable against. Put the icon and logo in `public/programs/my-program/`.
+
+There are a few optional fields. `background` is the program's own background picture. `art` says who made the artwork, and it's shown on the program page. `help` takes the program's Slack `channel` name and its channel `id`, and it's where "Stuck?" on the program's guides points.
+
+Copy the body from an existing page such as `tty.mdx`. Its `<Library ysws="tty" />` line lists the program's guides, so change the slug.
+
+To tie a guide to the program, set the guide's `ysws` to `my-program`. The sidebar, the program badges on guides and the API all read from this one page. And if a guide names a slug with no page, the build fails and lists the slugs that do exist.
+
+One more thing: a weekly GitHub Action compares each program's `status` with the Hack Club events API and opens a pull request when they differ. A person reviews every change, so nothing goes live on its own.
 
 ## How the API works
 
-The API is public, read-only JSON generated from the same content collection as the website. It has no database, sign-in or server-side filters. Deploying the site regenerates its catalog.
+The API is public, read-only JSON made from the same content as the site. There's no database, no sign-in and no server-side filtering, and every deploy rebuilds the files.
 
-- Start at [`/api/v1/index.json`](/api/v1/index.json) to discover endpoints.
-- Use the [`/api/v1/catalog.json`](/api/v1/catalog.json) snapshot for all guide, program and topic records at once.
-- Use `/api/v1/guides.json`, `/api/v1/programs.json` and `/api/v1/topics.json` for separate lists, or a detail route such as `/api/v1/guides/weather-grapher.json` for one record.
-- Use [`/api/v1/search-index.json`](/api/v1/search-index.json) for compact client-side search data, and [`/api/v1/stats.json`](/api/v1/stats.json) for counts.
-- The [OpenAPI document](/api/v1/openapi.json) describes the versioned routes and schemas. The [JSON API reference](/docs/api/) explains every field and includes a client example.
+Start at [`/api/v1/index.json`](/api/v1/index.json), which lists every endpoint. [`/api/v1/catalog.json`](/api/v1/catalog.json) has all guides, programs, topics and stats in one file. The lists are `guides.json`, `programs.json` and `topics.json`, and a detail route like `/api/v1/guides/weather-grapher.json` returns one record. [`search-index.json`](/api/v1/search-index.json) is a smaller guide list for search boxes, and [`stats.json`](/api/v1/stats.json) has the counts. The [OpenAPI document](/api/v1/openapi.json) describes all of it, and the [API reference](/docs/api/) explains each field.
 
-For example, fetch the guide list and filter it in the browser:
+Since the server doesn't filter anything, a client downloads a list and filters it itself:
 
 ```js
 const response = await fetch('/api/v1/guides.json');
@@ -96,29 +117,33 @@ const { guides } = await response.json();
 const hardwareGuides = guides.filter((guide) => guide.topics.includes('Hardware'));
 ```
 
-Every versioned response comes from `src/lib/api.ts`. Static routes live in `src/pages/api/v1/`; dynamic detail routes generate one file per known slug at build time. Keep response fields aligned across the serializer, `src/lib/openapi.ts` and the API reference when adding or changing metadata. Add a new route only when a consumer needs a distinct resource; the catalog and lists already include the full records.
+Every versioned record is built in `src/lib/api.ts`. The routes in `src/pages/api/v1/` are static, and the detail routes write one file per slug at build time. Add a new route only when a client needs something the catalog and lists don't already give it.
 
-The original `/api/guides.json`, `/api/programs.json` and `/api/topics.json` feeds remain for existing consumers. Keep their response shape compatible when updating the shared guide data. New integrations should use `/api/v1/`.
+The older `/api/guides.json`, `/api/programs.json` and `/api/topics.json` feeds are still served for apps that use them. Keep their shape as it is, and send new integrations to `/api/v1/`.
 
-The API permits cross-origin `GET` and `HEAD` requests. Its response helper sets JSON and CORS headers; `vercel.json` sets the matching edge cache and CORS headers for the deployed static files. If the site is hosted elsewhere, configure equivalent headers with that host. Static hosts may return their own 404 page for an unknown detail slug.
+### Headers
 
-## Add a content field or API field
+The route helper puts `Access-Control-Allow-Origin: *`, `Access-Control-Allow-Methods: GET, HEAD` and a cache header on every response. `vercel.json` sets the same three for a deploy on Vercel. A host that serves the built files on its own needs the same headers configured.
 
-When a guide needs new structured metadata:
+And that's a real gap right now. When this page was written, `guides.dino.icu` didn't send `Access-Control-Allow-Origin`, so a page on another site couldn't read the API from the browser. If you want that to work, the header has to be added where the site is hosted. An unknown detail slug gets the host's own 404 page.
 
-1. Define and validate the field in `src/content.config.ts`.
-2. Read it where needed in `src/lib/guides.ts` or `src/lib/api.ts`.
-3. If it belongs in the JSON API, update the API record type and serializer in `src/lib/api.ts`, the matching schema in `src/lib/openapi.ts`, and the [API reference](/docs/api/).
-4. Add the field to content that uses it and check the page and JSON output locally.
+## Add a field
 
-Keep the v1 meanings and types stable. Prefer adding an optional field over changing the meaning of an existing one. The API is static, so filtering, pagination or writes would need a hosting/runtime change and a separately designed contract.
+Say a guide needs a new piece of data. Here's the route it takes:
+
+1. Define it in `src/content.config.ts`, and add any rule the build should enforce to `src/lib/guides.ts`.
+2. Read it where it's used, in `src/lib/guides.ts` or `src/lib/api.ts`.
+3. If it belongs in the API, add it to the record type and the serializer in `src/lib/api.ts`, to the schema in `src/lib/openapi.ts`, and to the [API reference](/docs/api/).
+4. Use it in a guide, then check the page and its JSON locally.
+
+Prefer a new optional field over changing what an old one means, because clients depend on the v1 types. Filtering, pagination or writes would need a server, which means a hosting change and a new API design.
 
 ## Pull request checklist
 
-- [ ] Keep the change focused and explain what a reader or maintainer gains.
-- [ ] Run `npm run check` and `npm run build`.
-- [ ] For visual changes, check both light and dark themes and a narrow screen. Respect reduced-motion settings.
-- [ ] For content or API changes, verify the related guide/program page and API documentation stay in sync.
-- [ ] Do not commit credentials, private API keys or generated build output.
+- [ ] The change is focused, and the description says what a reader or maintainer gets from it.
+- [ ] `npm run check` and `npm run build` both pass.
+- [ ] A visual change looks right in the light and dark themes and on a narrow screen, and it respects reduced-motion settings.
+- [ ] A content or API change is reflected in the guide or program page and in the API docs.
+- [ ] No credentials, API keys or build output are committed.
 
-If the change affects the website's contributor workflow, update this page too.
+If your change alters how people contribute, update this page too.

@@ -6,7 +6,7 @@ authors:
   - { name: "1061999", github: "1061999" }
 source: "https://workshops.hackclub.com/set_up_raspi/"
 license: "CC BY-SA 4.0"
-topics: [Hardware, Web]
+topics: [Hardware]
 difficulty: beginner
 time: "45 minutes"
 imported: true

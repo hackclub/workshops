@@ -14,6 +14,10 @@ slides: "https://www.figma.com/proto/mxwZ1xrkPSWKDvU3VTX9Au/Hackaccino-Slides?pa
 imported: true
 ---
 
+:::note[Replit]
+This guide uses Replit, and we are looking for people who would like to redo it for another platform.
+:::
+
 :::caution[Some tools have changed]
 It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
@@ -31,9 +35,10 @@ If you've ever wanted to make your own immersive and expansive 3D worlds, you've
 6. Attributes
 7. Customization
 8. Deploying your site
-9. Wrapping up
+9. Getting a free frappuccino
+10. Wrapping up
 ## Setting up Replit 
-Go to Replit and create/log into an account:
+Go to [https://replit.com](https://replit.com) and create/log into an account:
 ![Replit authentication page](https://cdn.hackclub.com/01a28fe7-1181-78d9-b06a-faae5295908a/0image.png)
 
 Then, go ahead and create a project by going to "Create Repl" on the sidebar > selecting HTML, CSS, JS > giving it a title > hitting "Create Repl"
@@ -133,12 +138,18 @@ After it uploads, click "Open production deploy" to see your live site!
 
 ![image of opening deploy](https://cdn.hackclub.com/01a28fe7-3093-7b00-b7c3-5c7ab75929a8/0image.png)
 
+## Getting a free frappuccino
+
+You've put so much effort into getting your site up and running—we think you deserve a little treat after all that. Head over to https://github.com/hackclub/hackaccino, submit your pull request for review, and get a free Frappuccino!
+
+![frap spinning gif](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3B3M2xkM3FyczZhY2lrdzkxd3dycHA5Mzc0MW1laHF6Nzh1MGNhZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/2FazplK2PyGh3Rjby/giphy.webp)
+
 ## Wrapping up
 Awesome work on this site! To wrap up, we suggest sharing your site in our [Slack](https://hackclub.com/slack), it's where a bunch of cool teen coders are shipping projects daily and having fun with projects like these! Head over to the `#ship` channel and post about your project!
 
 Here's some cool stuff that Hack Clubbers have made:
 
-1. [Adrian De Gendt](https://github.com/Space1415/) made an amazing solar system model 
+1. [Adrian De Gendt](https://github.com/Space1415/) made an amazing [solar system model](https://subsequent-thoughtful-tarantula.glitch.me/) 
 ![solar system example from adrian de gendt](https://cdn.hackclub.com/01a28fe7-3338-7af5-8101-537971c6b5b8/0image.png)
 
 2. [Aayan Rahman](https://github.com/aayanrahman/) made [Bloxy](https://aayanrahman.github.io/HackaccinoGrant.github.io/), a block-game demo inspired by Minecraft 

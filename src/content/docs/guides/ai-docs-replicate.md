@@ -7,8 +7,6 @@ time: "30 minutes"
 source: https://github.com/hackclub/ai-docs/blob/main/guide/replicate.md
 license: "No license in the source repo"
 ---
-# Using Replicate Models
-
 The Hack Club AI API allows you to easily integrate and use models hosted on [Replicate](https://replicate.com/). This guide will walk you through the steps to get started with Replicate models using the Hack Club AI API.
 
 ## Finding Replicate Models
