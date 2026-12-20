@@ -1,6 +1,6 @@
 ---
 title: Pictures, videos and files
-description: How to add pictures, galleries, clips, YouTube and Vimeo videos, PDFs, slides, 3D models and downloads to a guide.
+description: How to add pictures, clips, videos, audio, slides, PDFs, 3D models, circuit boards, live code and downloads to a guide, and what each link turns into.
 ---
 
 You write pictures, clips, videos and files as ordinary Markdown, and the site turns each one into the right thing: a picture that opens full screen, a video that waits for a press of play, a 3D model you can turn. You never write HTML or components.
@@ -53,15 +53,34 @@ A video for the whole guide belongs in the front matter as [`video:`](/docs/writ
 
 A video file you host yourself, such as an `.mp4`, `.webm` or `.mov` address on its own line, gets a normal video player.
 
+## Audio
+
+An audio file on a line of its own gets a player with the file's name, a Download link and, for files in `public/files/`, its size.
+
+```md
+/files/startup-sound.mp3
+```
+
+It plays `.mp3`, `.wav`, `.ogg`, `.oga`, `.m4a`, `.aac`, `.flac` and `.opus`, as far as the reader's browser can. Spotify links (a track, album, playlist, episode, show or artist) and SoundCloud track or set links become those sites' own players. MIDI files (`.mid`, `.midi`) can't play in a browser, so they get a download card that says so.
+
 ## PDFs and slides
 
 All of these go on a line of their own.
 
-A PDF shows its pages in the guide, with Open and Download buttons, and it works on phones too. A Google Slides link shows the slides in the page. Share the deck so anyone with the link can view it, or readers won't be able to open them.
+A PDF shows its pages in the guide, with Open and Download buttons, and it works on phones too. Slides play in the page when they come from Google Slides, Canva, Pitch, Slides.com or Figma. For each, share the deck so anyone with the link can view it, or readers can't open it. For Canva, use "Share", then the view-only link. For Pitch, use the public link. For PowerPoint on OneDrive or SharePoint, use the address from "Embed" in PowerPoint for the web.
 
-A Figma link (`figma.com/proto`, `/file` or `/design`) shows the file in the page, with an "Open in Figma" link under it, and it needs the same sharing setting.
+A `.ppt`, `.pptx`, `.pps` or `.ppsx` file at a web address shows in Office's viewer. One in `public/` shows there too, but only on the live site, because Office has to download it from the web, and only if it is under 10 MB. While you work on your own computer it is a download card. Keynote (`.key`) and OpenDocument (`.odp`) have no viewer that works on a web page, so they are always a download card.
 
-PowerPoint is a little different. A `.ppt`, `.pptx`, `.pps` or `.ppsx` file at a web address shows in Office's viewer. But one kept in this repo becomes a download card, because Office can't reach files that aren't online yet. Keynote (`.key`) files always get a download card.
+## Code, circuits and projects
+
+A link to one of these on a line of its own runs in the page. The project has to be public.
+
+- CodePen pens, CodeSandbox, StackBlitz projects and p5.js web editor sketches.
+- Scratch projects (`scratch.mit.edu/projects/…`).
+- Google Docs and Sheets, once you publish them with File, Share, Publish to web. A normal sharing link stays a link.
+- Loom recordings (`loom.com/share/…`).
+
+A KiCad schematic or board (`.kicad_sch` or `.kicad_pcb`) shows a button that says "Show the schematic" or "Show the board". Pressing it loads [KiCanvas](https://kicanvas.org), a free viewer from another site, and draws the file. Nothing from KiCanvas loads until someone presses it, and the file always has a download card under it. KiCanvas needs a public address for the file. A file in `public/files/` works. So does a GitHub link to the file (the site turns it into the raw address), but a file on a site that blocks other sites from reading it won't draw, and the reader gets the download card instead. KiCanvas is still in alpha, so some files may not draw perfectly.
 
 ## 3D models
 
@@ -71,14 +90,65 @@ A model on a line of its own becomes a 3D viewer you can turn with a finger or t
 /files/case.stl
 ```
 
-The viewer reads `.stl`, `.glb`, `.gltf`, `.obj` and `.3mf`.
+The viewer reads `.stl`, `.glb`, `.gltf`, `.obj`, `.3mf`, `.fbx`, `.dae` and `.ply`. A STEP, Fusion, FreeCAD, OpenSCAD, Blender or SketchUp file has no viewer, so it gets a download card with a label saying what opens it.
+
+## Pictures on their own line
+
+A link or path to a `.png`, `.jpg`, `.gif`, `.webp`, `.avif` or `.svg` on a line of its own is shown as a picture, the same as `![](…)`. Use the `![alt](…)` form when you want your own alt text and caption.
 
 ## Other files
 
-Other downloadable files on a line of their own become a download card with the file's name, type and size. These types get a proper label: `.zip`, `.step` and `.stp`, `.f3d`, KiCad files (`.kicad_pcb`, `.kicad_sch`, `.kicad_pro`), Gerbers (`.gbr`, `.gerber`), `.uf2`, `.hex`, `.bin`, `.gcode` and `.dxf`.
+Any other file on a line of its own becomes a download card with the file's name, what it is, and its size. A few examples:
+
+| Kind | Files |
+| --- | --- |
+| Archives | `.zip`, `.7z`, `.rar`, `.tar`, `.gz` |
+| CAD and 3D printing | `.step`, `.stp`, `.iges`, `.igs`, `.f3d`, `.fcstd`, `.scad`, `.blend`, `.skp`, `.dwg`, `.dxf`, `.gcode` |
+| KiCad | `.kicad_sch`, `.kicad_pcb`, `.kicad_pro`, `.kicad_sym`, `.kicad_mod` |
+| Other electronics | Gerbers (`.gbr`, `.gtl`, `.gbl`, `.gts`, `.gbs`, `.gto`, `.gbo`, `.gtp`, `.gbp`, `.gm1`), drill files (`.drl`), Eagle (`.sch`, `.brd`), `.net`, `.dsn` |
+| Firmware | `.uf2`, `.hex`, `.bin`, `.elf` |
+| Source files | `.ino`, `.py`, `.js`, `.ts`, `.c`, `.cpp`, `.h`, `.rs`, `.go`, `.json`, `.yaml`, `.toml`, `.md`, `.txt` |
+| Documents and data | `.docx`, `.xlsx`, `.csv`, `.odt`, `.ods`, `.epub`, `.ipynb` |
+| Design files | `.psd`, `.ai`, `.xcf`, `.kra`, `.afdesign` |
+| Fonts | `.ttf`, `.otf`, `.woff`, `.woff2` |
+| Games | Scratch `.sb3`, Minecraft `.mcworld`, `.mcpack`, `.mcaddon`, `.schematic`, `.litematic`, ROMs such as `.nes`, `.gb`, `.gba`, `.ch8` |
+| Programs | `.apk`, `.exe`, `.msi`, `.dmg`, `.deb` |
+
+A source file in `public/files/` under 40 KB also gets a folded "Show the code" section under its card, so a reader can look before they download. Bigger files are only a card, and for long code a normal code block in the guide reads better.
+
+Programs get a reminder to only run files you trust. If you add a program, say where it came from.
+
+## Paste this, readers get this
+
+| Paste this on its own line | Readers get |
+| --- | --- |
+| A YouTube or Vimeo link | A video that loads when they press play |
+| A Loom share link | The Loom player |
+| `/files/clip.mp4` | A video player |
+| `/files/song.mp3` | An audio player with a download link |
+| A Spotify or SoundCloud link | That site's player |
+| `/files/guide.pdf` | The PDF's pages, with Open and Download |
+| A Google Slides, Canva, Pitch, Slides.com or Figma link | The slides or design, in the page |
+| `/files/deck.pptx` or a PowerPoint link | Office's viewer (live site, under 10 MB), plus a download link |
+| `/files/talk.key` | A download card |
+| A CodePen, CodeSandbox, StackBlitz, p5.js or Scratch link | The project, running in the page |
+| A published Google Doc or Sheet link | The document, in the page |
+| `/files/board.kicad_pcb` | A "Show the board" button, and a download card |
+| `/files/case.stl` or `.glb`, `.obj`, `.fbx`, `.ply` | A 3D model they can turn |
+| `/files/photo.webp` | A picture |
+| `/files/main.py` | A download card and a folded code view |
+| `/files/board.step` or a Gerber | A download card that says what it is |
+
+These need a public address. A private Google Doc, a CodePen set to private or a OneDrive link without "Embed" shows as a plain link, not an embed.
 
 ## Where files go
 
-Pictures and clips go next to the guide, as above. Everything else (a PDF, a model, a zip) goes in `public/files/`, which you may need to create, and is linked as `/files/your-file.pdf`. Use letters, numbers, dashes and dots in the name, with no spaces, or the path won't turn into an embed.
+Pictures and clips go next to the guide, as above. Everything else (a PDF, a model, a zip, an audio file) goes in `public/files/`, which you may need to create, and is linked as `/files/your-file.pdf`. Use letters, numbers, dashes and dots in the name, with no spaces, or the path won't turn into an embed.
 
 What happens if the file isn't in either place? You get a broken link on the live page. So open the guide with `npm run dev` before you send the pull request. A link with words of its own, like `[the parts list](/files/parts.pdf)`, stays an ordinary link.
+
+Keep files small. Anyone who opens the guide pays for them, so a 50 MB audio file or model is a bad idea. Link to it on another site instead.
+
+## Adding a new kind of link
+
+The list of what the site understands is the comment at the top of `src/lib/embeds.ts`. To add a service, open that file and find `embedFor`. Each service is one short block: a pattern for the address, the embed address built from the id it captures, and the words for the link under it. Copy a block like the CodePen one, check the embed address against the service's own instructions, and try it in a draft guide. For a new file type, add one line to `FILE_KINDS` in the same file with a plain name for it. Please update the table above when you do.
