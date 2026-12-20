@@ -11,8 +11,6 @@ credits:
   - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
 ---
 
-# Hackatime setup
-
 ^ Hackatime logs the time you spend coding in your editor, and that's what becomes pixels. Set it up before you start a project, not after.
 
 ## Installing it

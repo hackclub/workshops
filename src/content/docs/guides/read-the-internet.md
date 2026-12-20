@@ -6,7 +6,7 @@ authors:
   - { name: "RafaelCenzano", github: "RafaelCenzano" }
 source: "https://workshops.hackclub.com/read_the_internet/"
 license: "CC BY-SA 4.0"
-topics: [Terminal, Web]
+topics: [Terminal]
 languages: ["Python", "HTML"]
 difficulty: beginner
 time: "45 minutes"

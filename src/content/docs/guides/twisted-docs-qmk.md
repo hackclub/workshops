@@ -9,8 +9,6 @@ license: "No license in the source repo"
 ysws: twisted
 ---
 
-# QMK on a Keyboard!
-
 Written by nimit vijayvargee.
 
 ## Prerequisites:

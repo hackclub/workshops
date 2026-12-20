@@ -10,8 +10,6 @@ finish: false
 ysws: twisted
 ---
 
-# USB Hub: Ordering
-
 Made by [@Rudy](https://github.com/Outdatedcandy92)
 
 *Adapted from [Macondo's docs](https://macondo.hackclub.com/docs/usb-hub/ordering).*

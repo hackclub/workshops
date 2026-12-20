@@ -9,8 +9,6 @@ time: "1 hour"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/01-html-basics.md
 license: "No license in the source repo"
 ---
-# HTML Basics
-
 HTML (HyperText Markup Language) gives a web page its structure: headings, paragraphs, links, images, and so on. You don't need a framework to start. Plain HTML and CSS get you a real site.
 
 ## What you will build

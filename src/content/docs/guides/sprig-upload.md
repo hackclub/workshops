@@ -8,8 +8,6 @@ source: https://github.com/hackclub/sprig/blob/main/docs/UPLOAD.md
 license: "No license in the source repo"
 ---
 
-# Your Game, on Sprig ... in a Flash!
-
 So you have it, resting on your desk in front of you, in all of its spriggy glory: the handheld Sprig console!
 
 You created an incredible game to earn this thing, but uh ... you're not sure how to run that game on the device ...

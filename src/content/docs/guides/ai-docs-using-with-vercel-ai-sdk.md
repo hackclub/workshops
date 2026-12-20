@@ -7,8 +7,6 @@ time: "15 minutes"
 source: https://github.com/hackclub/ai-docs/blob/main/guide/using-with-vercel-ai-sdk.md
 license: "No license in the source repo"
 ---
-# Using with Vercel AI SDK
-
 This guide will show you how to use Hack Club AI with the Vercel AI SDK.
 
 ## Installation

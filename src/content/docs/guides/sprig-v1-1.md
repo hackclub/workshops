@@ -8,8 +8,6 @@ source: https://github.com/hackclub/sprig/blob/main/docs/assembly/v1.1.md
 license: "No license in the source repo"
 ---
 
-# Assembling your Sprig (HW rev. 1.1)
-
 Your Sprig console is a piece of open source hardware and can also be used as a hardware development kit (all the unused GPIO pins are broken out!). We made it into a game console and invite you to enjoy it as such. But we encourage you to make it something else! Feel free to use your Sprig or any of its components to make anything you can dream of!
 
 Below are instructions for assembling your Sprig console.

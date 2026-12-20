@@ -6,7 +6,7 @@ authors:
   - { name: "agentblack-6000", github: "agentblack-6000" }
 source: "https://workshops.hackclub.com/pycuriosity/"
 license: "CC BY-SA 4.0"
-topics: [Web]
+topics: [Terminal]
 languages: ["Python", "Bash"]
 difficulty: beginner
 time: "40 minutes"

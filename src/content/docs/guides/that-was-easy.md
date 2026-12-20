@@ -19,11 +19,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 ![](https://cdn.hackclub.com/01a28ff2-156c-7bf2-b61a-422340dd8149/2final.png)
 
-Links to a live demo and the final code below. This workshop should take around 1 hour.
-
-**Live Demo**
-
-**Final Code**
+This workshop should take around 1 hour.
 
 ---
 

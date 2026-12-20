@@ -9,8 +9,6 @@ license: "No license in the source repo"
 ysws: twisted
 ---
 
-# Wireless split
-
 Made by @koeg 
 
 <div class="flex justify-center my-8">

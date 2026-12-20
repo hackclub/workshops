@@ -8,7 +8,7 @@ source: "https://github.com/hackclub/tty/blob/main/guides/opentui.mdx"
 license: "MIT"
 ysws: tty
 topics: [Terminal, Web]
-languages: ["Bash"]
+languages: ["TypeScript", "Bash"]
 difficulty: beginner
 time: "30 minutes"
 imported: true

@@ -9,8 +9,6 @@ license: "No license in the source repo"
 finish: false
 ---
 
-# Venue Hunting
-
 In most ways, finding a venue isn't dramatically different from finding other sponsors:
 
 * Finding both venues and sponsors will require contacting local businesses.

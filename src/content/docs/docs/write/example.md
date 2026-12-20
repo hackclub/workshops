@@ -1,9 +1,9 @@
 ---
 title: A complete example
-description: A whole small guide, line by line, with notes on why each part is written the way it is. Copy it as a starting point.
+description: A whole small guide, with notes on why each part is written the way it is. Copy it as a starting point.
 ---
 
-This is a complete, short guide. Read it next to the file it describes. Copy the file, change the words, and you have a working start.
+Here is a short guide from top to bottom. Copy the file, change the words, and you have a working start. The notes under it explain why it looks the way it does.
 
 ````md
 ---
@@ -80,15 +80,20 @@ Try two LEDs that take turns. The site adds "What to build next" cards for other
 The wiring diagram is adapted from the MicroPython docs, used with thanks.
 ````
 
-## What each part is for
+## Why it looks like this
 
-- **The front matter** (between the two `---` lines) tells the site what the guide is. `title`, `description`, `topics`, `difficulty`, `time` and `last_checked` are the ones the build insists on. The [fields page](/docs/write/front-matter/) explains each one.
-- **The opening** says what the reader makes and why it's worth it, in two sentences. The picture under it shows the finished project, with a caption.
-- **What you need** lists everything before step one, and links a beginner guide for anything they might not know.
-- **Each step** has a numbered heading. Its text says what to do. The code block says which file it goes in. The last line of the step tells the reader what they should see.
-- **The callout** is for the one mistake most people make. Use one or two per guide, not one per step.
-- **The video link** on its own line plays inside the page. Put a sentence around the link instead, and the sentence stays while the video appears under it. See [pictures, videos and files](/docs/write/media/).
-- **Test it** lets readers check they did it right, and **What's next** sends them somewhere useful.
-- **Credits** names anyone whose work you used.
+The front matter, between the two `---` lines, tells the site what the guide is. The build needs `title`, `topics`, `difficulty` and `time`. The `description` isn't required, but it's what shows on the guide's card, so write one. The [fields page](/docs/write/front-matter/) covers every field.
 
-The `VIDEO_ID` and the picture paths in the example are placeholders. Replace them with real ones before you open a pull request, or the build and the checklist will catch them.
+The opening says what the reader will have at the end and why that's worth the time, in two sentences. The picture under it shows the finished project.
+
+"What you need" comes before step one on purpose. Imagine your reader at step 3, with the LED in their hand, finding out they never had a resistor. Anything a beginner might not know gets a link to a guide that explains it.
+
+Each step has a numbered heading, says what to do, and ends with what the reader should see. The code block names the file it goes in. If what they see doesn't match, they know to look back one step.
+
+The callout is for the one mistake most people make. One or two in a guide is plenty. Put one on every step and nobody notices any of them.
+
+The video link sits inside a sentence, so the sentence stays and the player appears under the paragraph. On a line of its own, it would become the player. The [media page](/docs/write/media/) has the details.
+
+Test it lets readers check their work, What's next sends them somewhere, and Credits names anyone whose work you used.
+
+One more thing. `VIDEO_ID`, `./led-on.png` and the breadboard link are placeholders. Replace them before you open the pull request, or your reader gets a broken video, a missing picture and a page that doesn't exist.

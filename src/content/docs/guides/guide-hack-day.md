@@ -9,8 +9,6 @@ license: "No license in the source repo"
 finish: false
 ---
 
-# Hack Days
-
 Here's our suggested schedule for Hack Days:
 
 1. Wait for hackers to arrive (5 minutes)

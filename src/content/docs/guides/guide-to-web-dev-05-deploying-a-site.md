@@ -9,8 +9,6 @@ time: "30 minutes"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/05-deploying-a-site.md
 license: "No license in the source repo"
 ---
-# Deploying a Site
-
 Once your site works locally, "deploying" just means putting the files somewhere the public internet can reach. *Deploying* is the process of putting your code into the environment where people can see it. *Hosting* means keeping those files on a server that is always on.
 
 ## What you will build

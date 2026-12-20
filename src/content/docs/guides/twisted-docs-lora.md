@@ -9,7 +9,6 @@ license: "No license in the source repo"
 ysws: twisted
 ---
 
-# Make a LoRa Puck!
 *note: this guide assumes some previous knowledge about KiCAD / basic electronics!*
 
 How does your smartphone send and receive signals? How can a car receive broadcasts? How does GPS work? Well, they answer to all these questions lies in one word: RADIO! Radio lies on the high-frequency end of the electromagnetic spectrum. The radio spectrum encompasses systems like amateur radio, satellite systems, and FM radio stations, each having their own **frequency**. In this guide, we'll learn how to leverage one section of frequencies, called the **ISM Band**, to send and receive our own signals.

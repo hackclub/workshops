@@ -3,13 +3,15 @@ title: Examples you can copy
 description: Short JavaScript and Python programs for common jobs with the guides API.
 ---
 
-Each example starts by downloading a list, then filters it in your code. In the JavaScript ones, set `BASE` first:
+Every example does the same two things: download a list, then filter it in your code. The JavaScript ones expect this near the top, and they work in a browser console or in a Node 18 or newer module:
 
 ```js
 const BASE = 'https://guides.dino.icu';
 ```
 
-## Quick beginner Python guides under an hour
+## Quick beginner Python guides
+
+Say you want something a beginner can finish in under an hour. Some guides have `minutes: null`, so the check for that comes first.
 
 ```js
 const { guides } = await (await fetch(`${BASE}/api/v1/guides.json`)).json();
@@ -25,7 +27,7 @@ const quickPython = guides.filter(
 for (const g of quickPython) console.log(g.title, g.url);
 ```
 
-## Every guide in one topic, grouped by program
+## One topic by program
 
 ```js
 const { guides } = await (await fetch(`${BASE}/api/v1/guides.json`)).json();
@@ -50,7 +52,9 @@ const hits = guides.filter((g) => {
 });
 ```
 
-## Python: count guides per language
+## Guides per language
+
+This one is Python, and it needs nothing outside the standard library.
 
 ```python
 import json
@@ -68,8 +72,10 @@ for lang, n in languages.most_common(10):
 ## Load one program and its guides
 
 ```js
-const program = await (await fetch(`${BASE}/api/v1/programs/advent.json`)).json();
+const program = await (await fetch(`${BASE}/api/v1/programs/embassy.json`)).json();
 const all = await (await fetch(`${BASE}/api/v1/guides.json`)).json();
 
 const guides = all.guides.filter((g) => program.guideSlugs.includes(g.slug));
 ```
+
+If you don't need the program's own details, `/api/v1/guides/by-program/embassy.json` gives you the same list in one request.
