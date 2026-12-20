@@ -24,7 +24,7 @@ The script takes flags too, for people who'd rather type one long command. Run `
 
 1. Pick a topic. Every guide has a main one, like Web, Hardware or Games, and the script lists them all. Search the library first, though. If a guide like yours already exists, [update that one](/docs/write/update/) instead.
 2. Make the file, with one of the four ways above. A [template](/docs/write/templates/) gives you the sections to fill in.
-3. Write it. Follow the [writing style](/docs/write/style/), [format the text](/docs/write/formatting/) and add pictures and videos as [the media page](/docs/write/media/) says.
+3. Write it. Follow the [writing style](/docs/write/style/), [format the text](/docs/write/formatting/) and add pictures and videos as [the media page](/docs/write/media/) says. Put a picture next to the guide, or drag it into your pull request and paste the link GitHub gives you. After merge, both move to the Hack Club CDN by themselves.
 4. Check it. Run `npm run dev` and open `http://localhost:4321/guides/your-guide-name/`.
 5. Open the pull request and go through the [checklist](/docs/write/checklist/). The pull request form has the same boxes.
 
