@@ -39,7 +39,7 @@ A kit containing:
 - 4x M3x8mm Screws
 - 4x M3x16mm Screws
 
-![BLARE-kit](/guides/blare-alarm-clock/BLARE-kit.jpg)
+![BLARE-kit](https://cdn.hackclub.com/01a297aa-4933-715f-97d2-f7726fa58969/BLARE-kit.jpg)
 
 If you ever get stuck, ask in the [#blare](https://hackclub.enterprise.slack.com/archives/C0BC47NPFT9) channel on the [Hack Club Slack](https://slack.hackclub.com/).
 
@@ -108,7 +108,7 @@ The schematic of a PCB is what defines all the different connections of your PCB
 
 First, open up KiCad and create a new project, then click on the `Schematic Editor` button:
 
-![schematic-editor](/guides/blare-alarm-clock/schematic-editor.webp)
+![schematic-editor](https://cdn.hackclub.com/01a297aa-49d1-705b-835c-14346f1ac974/schematic-editor.webp)
 
 This should open up the schematic editor. Once you're in, press the A key on your keyboard. This should open up a menu where you can add components. Search for the following and add them:
 
@@ -120,11 +120,11 @@ This should open up the schematic editor. Once you're in, press the A key on you
 
 After, your schematic should look something like this:
 
-![schematic-unwired](/guides/blare-alarm-clock/schematic-unwired.png)
+![schematic-unwired](https://cdn.hackclub.com/01a297aa-4a42-761f-8ccb-71c706a7fc28/schematic-unwired.png)
 
 Next, we need to actually wire these components together! To do so, press the `W` key on your keyboard. This should make a green wire start to appear.
 
-![schematic-wired](/guides/blare-alarm-clock/schematic-wired.png)
+![schematic-wired](https://cdn.hackclub.com/01a297aa-4ad8-73c0-b1f0-4cd8cf69e26a/schematic-wired.png)
 
 * To get the GND and +3V3 symbol, press `P` and search for it!
 * To get the labels, like SCL and SDA, press `L` and type what you want to name it! Labels are kinda like wireless connections, and they make it much easier to keep a clean schematic!
@@ -135,11 +135,11 @@ Next, we need to actually wire these components together! To do so, press the `W
 
 Once all the components are connected, we can start assigning footprints to the symbols we have here. Footprints are what gets physically drawn on the PCB. To do this, click the `Run footprint assignment tool` in the top right.
 
-![footprintassign](/guides/blare-alarm-clock/footprintassign.png)
+![footprintassign](https://cdn.hackclub.com/01a297aa-4bcf-74d2-a36f-0add766f27ac/footprintassign.png)
 
 This should open up a window where you can assign different footprints to your components! Assign them based on the image below:
 
-![footprint-assign](/guides/blare-alarm-clock/footprint-assign.png)
+![footprint-assign](https://cdn.hackclub.com/01a297aa-4c68-76a0-82ed-ff066f57bc52/footprint-assign.png)
 
 Once you're done, you can hit apply & save schematic. We're now officially done with the schematic! Onto making the physical PCB itself:
 
@@ -147,23 +147,23 @@ Once you're done, you can hit apply & save schematic. We're now officially done 
 
 Go back to KiCad project page, and hit the `PCB Editor` button. Once the PCB editor is open, hit the `Update PCB from schematic` button in the top right:
 
-![updatepcb](/guides/blare-alarm-clock/updatepcb.png)
+![updatepcb](https://cdn.hackclub.com/01a297aa-4cf7-77d0-b9f0-1ee041625011/updatepcb.png)
 
 It should have dumped all the components on the page. Right click the ESP32, buzzer, and 8 pin connector, and click "flip side". This should flip the footprint to the other side - this means when soldering, the keyswitches will be on the front of the pcb, and the rest will be on the back (inside the case)
 
 After that, arrange all the components like so:
 
-![pcb-unrouted](/guides/blare-alarm-clock/pcb-unrouted.png)
+![pcb-unrouted](https://cdn.hackclub.com/01a297aa-4d89-7975-b069-fe5782f0a336/pcb-unrouted.png)
 
 Now it's time to route the PCB! Hit X on your keyboard and hit any pad with a blue line coming off it. It should dim the entire screen and show you where to go. Route the PCB like so:
 
-![pcb-routed](/guides/blare-alarm-clock/pcb-routed.png)
+![pcb-routed](https://cdn.hackclub.com/01a297aa-4e2a-7d01-a742-0d0c08d23f66/pcb-routed.png)
 
 (to get the blue lines, change the layer on the right from `F.Cu` to `B.Cu`, or press `V`!)
 
 Our PCB is almost done, but we need one final step; we need to actually define the size of the board! Head on over to `Edge.cuts`, and draw a rectangle outline for our board:
 
-![pcb-boxed](/guides/blare-alarm-clock/pcb-boxed.png)
+![pcb-boxed](https://cdn.hackclub.com/01a297aa-4ea8-7adc-a265-cb0eb795af45/pcb-boxed.png)
 
 (you can use the `Measure Tool` on the right sidebar to see the size of your pcb! Make sure it's under 100mm in both directions)
 
@@ -171,11 +171,11 @@ Our PCB is almost done, but we need one final step; we need to actually define t
 
 After I'm happy with my routing, I like to make some small changes to help make my board more polished and unique! For this board, I just rounded the corners and did some edits to the silkscreen.
 
-![pcb-finished](/guides/blare-alarm-clock/pcb-finished.png)
+![pcb-finished](https://cdn.hackclub.com/01a297aa-4f4e-7d30-b309-270e720e2a5a/pcb-finished.png)
 
 (PS: You can hit the `3D Viewer` button in the top right(ish) for a cool view of your pcb!)
 
-![pcb-render](/guides/blare-alarm-clock/pcb-render.png)
+![pcb-render](https://cdn.hackclub.com/01a297aa-4fe3-7a05-847f-c4cb92c1cb9f/pcb-render.png)
 
 Some of your footprints might not automatically have 3d models associated with them, to add one, go to the footprint properties (Right Click - Properties, or `E`), `3D Models` tab, then find your model in the file explorer.
 
@@ -215,12 +215,12 @@ For any other files, such as step files, dimensions, or pcb footprints, check ou
 
 ### Creating a new document
 1. Click the `Create` button in the top left corner of the home page.
-![onshape-create](/guides/blare-alarm-clock/onshape-create.webp)
+![onshape-create](https://cdn.hackclub.com/01a297aa-5077-735f-91b0-90bce6129222/onshape-create.webp)
 
 2. Select `Document` from the dropdown.
 3. Give it a name.
 4. Click `OK`.
-![Onshape-document](/guides/blare-alarm-clock/Onshape-document.webp)
+![Onshape-document](https://cdn.hackclub.com/01a297aa-5132-7cd2-b4c7-cf1123363bf7/Onshape-document.webp)
 
 A new document opens with two default tabs at the bottom: a `Part Studio` and an `Assembly`. You’ll use both.
 
@@ -250,15 +250,15 @@ You **cannot** model new geometry in an Assembly. You need a Part Studio for tha
 2. Using the `+` in the bottom left, import your components: PCB with components, display, etc. This may take a minute to load. I like to click, `Combine in a single Part Studio` to simplify things a bit.
 3. Click on the PCB file highlight the whole thing, and use the `Composite Part` tool to make a single part you can import to the Assembly tab. Name this something like `PCB`.
 
-![CAD-composite](/guides/blare-alarm-clock/CAD-composite.png)
+![CAD-composite](https://cdn.hackclub.com/01a297aa-51a0-77c0-9446-d866a71f28dd/CAD-composite.png)
 
 4. In your Assembly tab, insert your screen and PCB so you can build around them. From there, move them around to where you want them to be relative to each other, I used fastened mates here.
 
-![CAD-Layout](/guides/blare-alarm-clock/CAD-Layout.webp)
+![CAD-Layout](https://cdn.hackclub.com/01a297aa-5230-7f34-ac97-fdcdb4eddceb/CAD-Layout.webp)
 
 5. Once you've laid out the PCB and the display how you'd like them to be in the clock, search for the tool `Create Part Studio in context` to open a new part studio with the parts we just imported as context. 
 
-![CAD-context](/guides/blare-alarm-clock/CAD-context.webp)
+![CAD-context](https://cdn.hackclub.com/01a297aa-52b3-7cf0-ad89-ac82042f985a/CAD-context.webp)
 
 This should leave you with something like this.
 
@@ -266,55 +266,55 @@ This should leave you with something like this.
 
 1. Create a sketch on the same plane as the bottom of the display, this will serve as the base sketch for our case.
 
-![CAD-emptysketch](/guides/blare-alarm-clock/CAD-emptysketch.webp)
+![CAD-emptysketch](https://cdn.hackclub.com/01a297aa-5324-78e0-9209-871782f58021/CAD-emptysketch.webp)
 
 2. Using the `Corner rectangle` and `Dimension` tools, draw 2 rectangles, one offset from the PCB by at least 0.5mm (use the `Project` tool to use the PCB's geometry as a reference!), and one offset from that for the walls. I did 8mm on all sides, except for the screen I did 3mm away from the front of the screen.
 
-![CAD-1](/guides/blare-alarm-clock/CAD-1.webp)
+![CAD-1](https://cdn.hackclub.com/01a297aa-53a9-7db1-a956-01e8fede9f9f/CAD-1.webp)
 
 3. Using the `Extrude` tool, first extrude the base down 3mm, then the walls up by 33mm.
 
-![CAD-2](/guides/blare-alarm-clock/CAD-2.webp)
-![CAD-3](/guides/blare-alarm-clock/CAD-3.webp)
+![CAD-2](https://cdn.hackclub.com/01a297aa-548f-7f5d-b234-fda41736feeb/CAD-2.webp)
+![CAD-3](https://cdn.hackclub.com/01a297aa-5514-73aa-8b76-78c990060454/CAD-3.webp)
 
 4. Now we have a rough case, but there's no mounting for our display yet. Make a new sketch (or use the old one if you want) on the bottom of the case. Using some rectangles, create a slot that the display can slide into, leave at least 0.5mm tolerance.
 
-![CAD-4](/guides/blare-alarm-clock/CAD-4.webp)
+![CAD-4](https://cdn.hackclub.com/01a297aa-55a1-7372-b987-b8f4d62f91ef/CAD-4.webp)
 
 ### Step 3: PCB Supports
 
 1. Now we're gonna make the support posts for the PCB. Make another sketch on the bottom of the case (or in the same one if you want), and use the `Center point circle` tool to make some 4.6mm diameter circles with the same center point as the holes on your pcb, this will fit our heatset inserts so we can screw the pcb down. (Pro tip: Use the `Equal` constraint to make all the circles the same size!) Then make some rectangles around these circles, these will be the support posts.
 
-![CAD-5](/guides/blare-alarm-clock/CAD-5.webp)
+![CAD-5](https://cdn.hackclub.com/01a297aa-5622-7400-8a3b-ccbc407e0089/CAD-5.webp)
 
 2. Extrude these posts up to the bottom of the pcb (You can use the `Up to face` feature in the extrude tool to make this exact!), leaving the holes.
 
-![CAD-6](/guides/blare-alarm-clock/CAD-6.webp)
+![CAD-6](https://cdn.hackclub.com/01a297aa-569d-7f89-8496-c2c7f38a3e04/CAD-6.webp)
 
 ### Top Plate
 
 1. Make some holes on the top of the case for some heatset inserts, this is how the top-plate will mount.
 
-![CAD-8](/guides/blare-alarm-clock/CAD-8.webp)
+![CAD-8](https://cdn.hackclub.com/01a297aa-573e-78d7-a958-0700911ff6e4/CAD-8.webp)
 
 2. Next make a quick sketch for your top-plate, make some 3.2mm holes for the screws to go through, and a rectangle cutout for the keyswitches, this should be offset at least 2mm from the keyswitches. Then just extrude that up by 3mm! Make sure you select `New` in your extrude tool. The top of the plate should be about the same height as the top of your keyswitch body.
 
-![CAD-9](/guides/blare-alarm-clock/CAD-9.webp)
-![CAD-10](/guides/blare-alarm-clock/CAD-10.webp)
+![CAD-9](https://cdn.hackclub.com/01a297aa-57cb-7759-bea9-a1145a409184/CAD-9.webp)
+![CAD-10](https://cdn.hackclub.com/01a297aa-5871-7e9b-be25-353e8760cc33/CAD-10.webp)
 
 ### Display, USB, and Buzzer Cutouts
 
 1. Now all you have left is a few simple cutouts. Make a cutout for your display:
 
-![CAD-13](/guides/blare-alarm-clock/CAD-13.webp)
+![CAD-13](https://cdn.hackclub.com/01a297aa-58e9-7767-8896-ee3552b23398/CAD-13.webp)
 
 2. USB Port:
 
-![CAD-15](/guides/blare-alarm-clock/CAD-15.webp)
+![CAD-15](https://cdn.hackclub.com/01a297aa-5966-75bb-a62b-d73049c4cedd/CAD-15.webp)
 
 3. And some holes for your buzzer noise to escape:
 
-![CAD-18](/guides/blare-alarm-clock/CAD-18.webp)
+![CAD-18](https://cdn.hackclub.com/01a297aa-59d7-7da2-8ae0-d0e49fe6a37e/CAD-18.webp)
 
 ### Step 6: Finishing Up
 
