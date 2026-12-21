@@ -6,7 +6,8 @@ authors:
   - { name: "JakeGerber", github: "JakeGerber" }
 source: "https://workshops.hackclub.com/drawing_shapes/"
 license: "CC BY-SA 4.0"
-topics: [Software]
+topics: ["Software"]
+category: "Graphics and art"
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"

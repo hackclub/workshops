@@ -9,7 +9,8 @@ credits:
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/building/python-fastapi.md"
 license: "none"
 ysws: raspapi
-topics: [Web, Terminal]
+topics: ["Web"]
+category: "APIs and backends"
 languages: ["Python", "Bash"]
 difficulty: beginner
 time: "30 minutes"

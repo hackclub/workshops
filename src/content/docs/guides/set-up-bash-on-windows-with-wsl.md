@@ -8,6 +8,7 @@ source: "https://bashed.hackclub.com/guides/windows"
 license: "none"
 ysws: bashed
 topics: [Terminal]
+category: "Start here"
 difficulty: beginner
 time: "30 minutes"
 imported: true

@@ -1,7 +1,9 @@
 ---
-title: "Ricing your desktop"
+title: "Rice your Linux desktop 3: make it yours"
 description: "Customize fonts, the Waybar status bar and other looks on a Linux desktop."
-topics: [Tools]
+topics: [Terminal]
+category: "Linux"
+order: 3
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/riceathon/blob/main/docs/better-guide/part-3/en-US.md

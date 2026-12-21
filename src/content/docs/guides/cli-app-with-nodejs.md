@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/cli_app_with_nodejs/"
 license: "CC BY-SA 4.0"
 topics: [Terminal]
+category: "Terminal apps"
 languages: ["JavaScript", "Bash"]
 difficulty: beginner
 time: "1 hour"
