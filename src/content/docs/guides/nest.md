@@ -10,8 +10,8 @@ credits:
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/hosting/nest.md"
 license: "none"
 ysws: raspapi
-topics: [Web]
-languages: ["Bash"]
+topics: [Web, Terminal]
+languages: ["Bash", "Python"]
 difficulty: beginner
 time: "30 minutes"
 imported: true
@@ -112,3 +112,5 @@ And that's it! Your API is now live on the internet. Give yourself a round of ap
 
 ## Custom Domains
 Do you have your own domain you want to connect? Let's set this up. In your DNS provider, set up a CNAME record for your desired domain (e.g. `jellybeans.dino.icu`) pointing to `username.hackclub.app`. Then, add a TXT record like so: `mycoolsite.com` -> `domain-verification=username`. Wait some time for the records to propagate, then add it in the same way you added the above subdomain in the Nest dashboard, but with your custom domain instead. After a moment, you should be able to access your API at your custom domain! If it doesn't work immediately, give it some time to propagate and try again.
+
+If you prefer to run your API on your own computer or server, see the [Cloudflare Tunnel](/guides/cloudflare-tunnels-selfhosted/) and [ngrok](/guides/ngrok-selfhosted/) walkthroughs. [PyCuriosity](/guides/pycuriosity/) is an example of a Python API project you could adapt for hosting.

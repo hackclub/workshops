@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/guides/ros2-package-guide/fundamentals.md"
 license: "MIT"
 ysws: waypoint
-topics: [Robotics, Tools]
+topics: [Robotics]
 languages: [Bash, Python]
 difficulty: beginner
 time: "1 hour"

@@ -9,8 +9,8 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/navidrome.md"
 license: "none"
 ysws: cloudfall
-topics: [Web]
-languages: ["Bash"]
+topics: [Web, Terminal]
+languages: ["Bash", "YAML"]
 difficulty: beginner
 time: "30 minutes"
 imported: true
@@ -171,3 +171,5 @@ Two things people often try that do not work:
   you can create a `navidrome.toml` config file in the `/data` folder and set the option `ND_CONFIGFILE=/data/navidrome.toml`.
 - If you use the [Jellyfin API](https://www.navidrome.org/docs/usage/features/jellyfin/) and want clients to find the server on your network,
   you must use host networking. See [Docker setup for auto-discovery](https://www.navidrome.org/docs/usage/features/jellyfin/#docker).
+
+For more background, see the [self-hosting guide](/guides/self-hosting/). To keep Navidrome's database and settings when you replace its container, follow [Persisting container data](/guides/persisting-container-data/).

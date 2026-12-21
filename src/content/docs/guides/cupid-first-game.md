@@ -1,5 +1,5 @@
 ---
-title: "Make your first game with LÖVE"
+title: "Make your first game in LÖVE"
 description: "Build Coin Chase in LÖVE with Lua, learning movement, collisions, animation, sound, and saving."
 type: guide
 authors:

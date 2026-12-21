@@ -25,24 +25,6 @@ If you are new to CAD, watch this beginner-friendly playlist [here](https://www.
 
 Launch FreeCAD from your system. Ensure that you have an up-to-date version of FreeCAD.
 
-## Open the Addon Manager
-
-![Open the Addon Manager](https://raw.githubusercontent.com/hackclub/shipfinity/main/site/public/freecad/img_1.png)
-
-Go to *Tools > Addon Manager* and search for *WakaTime*.
-
-## Install the FreeCAD-WakaTime Addon
-
-![Install the FreeCAD-WakaTime Addon](https://raw.githubusercontent.com/hackclub/shipfinity/main/site/public/freecad/img_2.png)
-
-Install the FreeCAD-WakaTime Addon from the *Addon Manager*.
-
-## Restart FreeCAD & Enable WakaTime
-
-![Restart FreeCAD & Enable WakaTime](https://raw.githubusercontent.com/hackclub/shipfinity/main/site/public/freecad/img_3.png)
-
-After restarting, **enable FreeCAD-WakaTime** by going to the *WakaTime* workbench and pressing the *Toggle WakaTime* button. Then, wait for the console to show *[WakaTime] Activated.*
-
 ## Create a New Parametric Body
 
 ![Create a New Parametric Body](https://raw.githubusercontent.com/hackclub/shipfinity/main/site/public/freecad/img_0.png)

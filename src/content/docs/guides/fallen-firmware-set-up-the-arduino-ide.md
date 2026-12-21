@@ -8,13 +8,16 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guid
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
-languages: ["Arduino"]
+languages: [C++]
 difficulty: intermediate
 time: "30 minutes"
+build_next: [fallen-firmware-match-the-pins-to-your-schematic]
 imported: true
 ---
 
 First, install the [Arduino IDE](https://www.arduino.cc/en/software/).
+
+The firmware in this sequence is C++ for the Seeed XIAO ESP32-C3.
 
 <details>
 <summary>What is Arduino IDE?</summary>

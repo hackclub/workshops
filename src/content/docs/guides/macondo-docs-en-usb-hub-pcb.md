@@ -1,7 +1,7 @@
 ---
 title: "USB Hub: PCB"
 description: Turn your schematic into a real board, place components in functional groups, route the data pairs, pour copper for power and ground, and add custom flair.
-topics: [Hardware, CAD]
+topics: [Hardware]
 difficulty: advanced
 time: "3 hours"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/usb-hub/pcb.md

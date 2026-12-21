@@ -10,7 +10,7 @@ source: "https://github.com/hackclub/highway/blob/main/app/views/guides/easyeda2
 license: "MIT"
 ysws: highway
 topics: [Hardware]
-languages: ["Bash", "C"]
+languages: [Bash]
 difficulty: beginner
 time: "30 minutes"
 imported: true

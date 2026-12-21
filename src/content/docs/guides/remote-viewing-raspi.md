@@ -1,5 +1,5 @@
 ---
-title: "Remote Viewing on a Raspberry Pi"
+title: "Remote Viewing on a Pi"
 description: "Use VNC to view or control a Raspberry Pi OS desktop from another device on your network."
 type: workshop
 authors:

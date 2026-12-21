@@ -1,6 +1,6 @@
 ---
-title: Design a Gridfinity Bin in Onshape
-description: Design a Gridfinity bin step by step in Onshape, from the base sketch to the lip and the holes.
+title: Design a 1x3 Gridfinity Bin in Onshape
+description: Design a 1x3 Gridfinity bin in Onshape, from the three-cell base sketch to the lip and compartments.
 type: guide
 authors:
   - name: Hack Club
@@ -15,9 +15,7 @@ finish: false
 imported: true
 ---
 
-:::caution[Check the dimensions]
-The original calls this a 1×2 bin, but its sketch instructions specify three 42 mm squares, 5 mm apart. Those dimensions have not been verified against the Gridfinity standard; check them before printing.
-:::
+The source's base sketch uses three 42 mm cells in one row, so this guide makes a 1x3 bin. The 5 mm gaps make the cell sketch 136 mm long; the 138 mm by 44 mm body leaves 1 mm of margin around it.
 
 ## Install Wakatime OnShape
 
@@ -27,13 +25,13 @@ Install the [Wakatime OnShape](https://github.com/JeffreyWangDev/onshape-wakatim
 
 ![Create base](https://raw.githubusercontent.com/hackclub/shipfinity/main/site/public/onshape/img_0.png)
 
-Create a new sketch (select "Top Plane") and 3x 42mm squares using the "Rectangle" tool (found in the sketch toolbar)
+Create a new sketch on the **Top Plane**. Use the **Rectangle** tool to draw three 42 mm by 42 mm squares in a single row. Leave a 5 mm gap between neighboring squares. This is a 1x3 base.
 
 ## Add constraints to base
 
 ![Add constraints to base](https://raw.githubusercontent.com/hackclub/shipfinity/main/site/public/onshape/img_1.png)
 
-Add constraints to the squares to make them 42mm x 42mm and 5mm apart. You can do this by selecting the "Horizontal constraint" tool and then clicking on the edges of the squares.
+Constrain each square to 42 mm by 42 mm and the two gaps to 5 mm. The three squares and their gaps span 136 mm by 42 mm (3 × 42 mm + 2 × 5 mm). Use the **Horizontal constraint** tool on the square edges to line them up.
 
 ## Extrude the base
 
@@ -45,7 +43,7 @@ When you finish your sketch (by clicking the green checkmark), click the "Extrud
 
 ![Main Body Walls](https://raw.githubusercontent.com/hackclub/shipfinity/main/site/public/onshape/img_3.png)
 
-Start a new sketch on top of the flat surface (the just extruded one). Draw the outer rectangle with a length of 138mm and width of 44mm (modify to fit your needs). Then, extrude it 29.6mm.
+Start a new sketch on the flat surface you just extruded. Draw the outer rectangle 138 mm long by 44 mm wide. That leaves a 1 mm margin around the 136 mm by 42 mm cell sketch. Then extrude it 29.6 mm.
 
 ## Fillet the corners
 

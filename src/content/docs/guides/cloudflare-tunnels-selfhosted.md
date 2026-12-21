@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/hosting/cf-tunnels.md"
 license: "none"
 ysws: raspapi
-topics: [Web]
+topics: [Web, Terminal]
 languages: ["Bash"]
 difficulty: beginner
 time: "30 minutes"
@@ -23,7 +23,7 @@ RaspAPI was a Hack Club program that has ended, so its points, tiers and prizes 
 
 Your API works! Fantastic. Now let's get it online so the world can access it.
 
-There are many ways to connect your API to the Internet, but one of the easiest and most secure ways is using **Cloudflare Tunnels**. This method allows you to expose your local server to the internet without opening any ports on your router. If you'd like to use a hosted method (that doesn't require you to run a server on your computer), check out TODO.
+There are many ways to connect your API to the Internet. **Cloudflare Tunnel** lets you expose an API that is already running on your own computer or server without opening ports on your router. If you'd rather run your API on Hack Club's hosting platform, see [Host your API on Nest](/guides/nest/). For another tunnel service, compare this with [ngrok](/guides/ngrok-selfhosted/).
 
 > However, you will need your own **domain** managed by Cloudflare. Flavortown offers domain grants, so [check it out](https://flavortown.hackclub.com) if you need one!
 
@@ -64,3 +64,5 @@ Now, whether you're using Docker or not, you should have Cloudflared running on 
 ![image](https://cdn.hackclub.com/019c2569-83c6-73a5-8e01-6b9b07abea60/image.png)
 
 Add your domain, pick a subdomain you like, and tada! Your API is now live on the internet. Give yourself a round of applause.
+
+If the API is still a project you're building, try [PyCuriosity](/guides/pycuriosity/) for a Python API example. The [self-hosting guide](/guides/self-hosting/) covers the wider setup behind running services at home.

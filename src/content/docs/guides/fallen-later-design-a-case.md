@@ -7,12 +7,15 @@ authors:
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi/later/case.mdx"
 license: "No license in the source repo"
 ysws: fallen
-topics: ["Hardware"]
+topics: [Hardware, CAD]
 languages: []
 difficulty: beginner
 time: "30 minutes"
+build_next: [fallen-later-firmware]
 imported: true
 ---
+
+This case fits the Tamagotchi PCB built around a Seeed XIAO ESP32-C3.
 
 A case protects your board and makes it feel like a real Tamagotchi. Design is iterative: expect to try a few versions. You can do this in Onshape or any CAD app.
 

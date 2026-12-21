@@ -1,13 +1,15 @@
 ---
 title: "Tamagotchi: Getting started"
 description: Set up your tools and project for building a handheld Tamagotchi-style game.
-topics: [Hardware, Games, CAD]
+topics: [Hardware, Games]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/01-getting-started.mdx
 license: "No license in the source repo"
 build_next: [jolts-guides-tamagotchi-02-schematic]
 ---
+
+This project uses a Seeed XIAO ESP32-C3.
 
 ### Install KiCad
 

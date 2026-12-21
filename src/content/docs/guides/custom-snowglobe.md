@@ -6,12 +6,13 @@ authors:
   - { name: "VelocityDesign" }
 source: "https://jams.hackclub.com/jam/custom-snowglobe"
 topics: [Web]
-languages: ["HTML", "JS", "JavaScript", "CSS"]
+languages: ["HTML", "JavaScript", "CSS"]
 difficulty: intermediate
 time: "60 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fe9-61fb-7bb4-b545-a4118981e052/0snowglobe.gif"
-slides: "https://www.figma.com/file/irzmIKLAgp2DC0Op6LL46d/Snowglobe?type=design&mode=design&t=D4GxfdgxV0G6w8MC-1"
+slides: "https://www.figma.com/proto/irzmIKLAgp2DC0Op6LL46d/Snowglobe?type=design&node-id=1-3&t=R9P5nSfR6B0jP1bd-1&scaling=contain&page-id=0%3A1&mode=design"
 imported: true
+last_checked: 2026-12-21
 ---
 
 :::note[Replit]

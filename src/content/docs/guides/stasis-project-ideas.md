@@ -1,13 +1,12 @@
 ---
-title: "Stasis: Project ideas"
+title: "Hardware project ideas"
 description: "Here's some inspiration for your next project! Please do not copy them directly — use them as a starting point for your own ideas."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/stasis/blob/main/app/dashboard/help/content/project-ideas.mdx"
 license: "No license in the source repo"
-ysws: stasis
-topics: ["Hardware"]
+topics: [Tools]
 difficulty: beginner
 time: "15 minutes"
 finish: false

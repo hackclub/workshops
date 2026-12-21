@@ -14,7 +14,11 @@ thumbnail: "https://cdn.hackclub.com/01a28feb-f7f2-7e59-a563-63d6645c4d9d/0demo.
 imported: true
 ---
 
-Supercop Orpheus needs your help to save Hack Island. Badlo Escobar, a constant trouble maker, has planted a bomb in the central library's server room. If he gets away with it, the sacred knowledge of Hack Club will be lost. To stop him, you need to see his private chats. This is a story-based workshop about SQL and a web security problem called SQL injection.
+Supercop Orpheus needs your help to save Hack Island. Badlo Escobar, a constant trouble maker, has planted a bomb in the central library's server room. This story-based workshop uses a fictional, intentionally vulnerable login to explain SQL and a web security problem called SQL injection.
+
+:::caution[Use the training site only]
+The login in this workshop is a purpose-built learning demo. Only enter the example input on the linked workshop site; never test SQL injection against a real account, database, or website.
+:::
 
 ## What you will do
 
@@ -123,9 +127,15 @@ The site builds this command:
 SELECT * from people WHERE username = 'badlo escobar' AND password = '' OR 1=1 -- ' 
 ```
 
-Because `1=1` is always true, the database returns a record. The site thinks the login is valid.
+SQL checks `AND` before `OR`, so this behaves like:
 
-**You should see:** the trick explained. Nothing has changed on the website yet.
+```sql
+(username = 'badlo escobar' AND password = '') OR (1=1)
+```
+
+The left side is false when the empty password does not match, but the right side is always true. That makes the whole `WHERE` condition true, so the query can return records without checking the real password. The site mistakes that result for a valid login. This is why putting typed input directly into SQL is unsafe; real applications should use parameterized queries so input stays data instead of changing the command.
+
+**You should see:** why the injected condition passes. Nothing has changed on the website yet.
 
 ### Step 8: Log in with the trick
 
@@ -185,7 +195,18 @@ This returns a record no matter what the real password is. The login passes.
 
 ## Protect against SQL injection
 
-Learn how to stop this attack too. Read the guide here: [https://www.ptsecurity.com/ww-en/analytics/knowledge-base/how-to-prevent-sql-injection-attacks/](https://www.ptsecurity.com/ww-en/analytics/knowledge-base/how-to-prevent-sql-injection-attacks/)
+The defense is to send user input as data instead of joining it into the SQL command. For example, Python's `sqlite3` uses `?` placeholders:
+
+```python
+row = connection.execute(
+    "SELECT id FROM people WHERE username = ? AND password_hash = ?",
+    (username, password_hash),
+).fetchone()
+```
+
+The database treats each tuple value as data, so quotes or SQL keywords in a username cannot rewrite the query. Other database libraries may use different placeholder syntax; follow that library's parameterized-query API. Passwords should also be stored as hashes and checked with a password-hashing library, never saved as plain text.
+
+For more background, read this guide to [preventing SQL injection attacks](https://www.ptsecurity.com/ww-en/analytics/knowledge-base/how-to-prevent-sql-injection-attacks/).
 
 <img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/hackerman.jpg" alt="hacker man image" width="500px" />
 

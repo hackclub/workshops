@@ -8,8 +8,7 @@ credits:
   - { name: "Highway", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/highway" }
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/mass-produced-pcb-guidelines.md"
 license: "MIT"
-ysws: highway
-topics: [Hardware]
+topics: [Tools]
 difficulty: beginner
 time: "30 minutes"
 imported: true
@@ -77,3 +76,5 @@ So I've been charged with the amazing opportunity of making the badges for under
 * Kidnap at least 2 more people to debug the code with you
 
 - Cyao <3
+
+For additional help with part selection and order preparation, see [Sourcing parts](/guides/hardware-codex-part-sourcing/), [Make a Bill of Materials](/guides/make-a-bom/), and [Ordering your PCB](/guides/ordering-your-pcb/).

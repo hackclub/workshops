@@ -1,13 +1,15 @@
 ---
 title: "Tamagotchi: Footprint fixes"
 description: Fix footprint mismatches before routing your Tamagotchi PCB.
-topics: [Hardware, Games, CAD]
+topics: [Hardware, Games]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/04-footprint-fixes.mdx
 license: "No license in the source repo"
 build_next: [jolts-guides-tamagotchi-05-routing]
 ---
+
+Check the Seeed XIAO ESP32-C3 and button footprints in this Tamagotchi design before routing.
 
 :::caution[Verify footprints before you route]
 Even when a component looks correct in the schematic, the footprint may

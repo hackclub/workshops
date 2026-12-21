@@ -1,6 +1,6 @@
 ---
 title: "Asset Libraries (Sprites, Backgrounds, etc.)"
-description: "Don't want to draw but need sprites or backgrounds for your VN? You can use asset libraries! Here are some helpful ones :D"
+description: "Find sprites and backgrounds for your visual novel with these asset libraries."
 type: guide
 authors:
   - { name: "kat", github: "ikealoverkat" }
@@ -8,7 +8,7 @@ authors:
 source: "https://github.com/hackclub/storyboard/blob/v3/src/lib/docs/assets.md"
 license: "none"
 ysws: storyboard
-topics: [AI]
+topics: [Tools]
 difficulty: beginner
 time: "30 minutes"
 imported: true

@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/persisting-container-data.md"
 license: "none"
 ysws: cloudfall
-topics: [Web]
+topics: [Web, Terminal]
 languages: ["Bash", "YAML"]
 difficulty: beginner
 time: "45 minutes"
@@ -121,6 +121,25 @@ volumes:
   db-data:
 ```
 
+Here is the same idea in a small music-server setup. The named volume keeps Navidrome's database and settings when you replace the container, while the bind mount lets the app read music files from a folder beside `compose.yaml`:
+
+```yaml
+services:
+  navidrome:
+    image: deluan/navidrome:latest
+    user: "1000:1000" # replace with the UID:GID that can read music and write app data
+    ports:
+      - "4533:4533"
+    volumes:
+      - navidrome-data:/data
+      - ./music:/music:ro
+
+volumes:
+  navidrome-data:
+```
+
+The `:ro` makes the music library read-only inside the container. Replace `1000:1000` with the IDs from `id -u` and `id -g` for an account that can read the music and write to the data volume. A newly created named volume may need its ownership adjusted before a non-root process can write to it. See the [Navidrome setup guide](/guides/navidrome/) for the full configuration and folder permissions.
+
 Named volumes also need listing under the top-level `volumes:` key, as `db-data` is here. Run `docker compose up -d` to start it, and `docker compose down` to stop it. `down` keeps your volumes. Only `docker compose down -v` deletes them, so be careful with `-v`.
 
 ## Managing volumes
@@ -157,5 +176,6 @@ Stop the app that uses the volume before you back it up, so you don't copy a dat
 ## Next steps
 
 - Put this to use with a real app: [Navidrome](/guides/navidrome/), [Jellyfin](/guides/jellyfin/) and [Immich](/guides/immich/) all keep their data in volumes.
+- For an overview of self-hosted services and their trade-offs, see [Self-hosting](/guides/self-hosting/).
 - Learn why moving big files between folders can be slow, and how to fix it, in [Hardlinks and Instant Moves](/guides/hardlinks-and-instant-moves-atomic-moves/).
 - Read Docker's own guide to [persisting container data](https://docs.docker.com/get-started/docker-concepts/running-containers/persisting-container-data/).

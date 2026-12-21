@@ -26,11 +26,13 @@ In this guide you will be learning how to make a wireless split keyboard
 
 This guide is meant to be an extension to the [hackpad guide](https://hackpad.hackclub.com/guide), so if you are a total beginner to keyboards/electronics, read that first, and then come back here :)
 
-In this tutorial we are going to use the same form factor board as in the hackpad tutorial, but with different internals. Instead of a rp2040 it has a nrf52840 chip inside, which has wireless capabilities.
+In this tutorial we are going to use the same form factor board as in the hackpad tutorial, but with different internals. The example uses a Nordic nRF52840 microcontroller, which has wireless capabilities.
+
+Firmware is configured with ZMK; this guide covers the keyboard hardware and links to the ZMK documentation rather than teaching a programming language.
 
 If you want to dive a little bit deeper before starting, Joe Scotto has some good videos on [how keyboard work](https://www.youtube.com/watch?v=7LyziNdFlew&list=PLBD2IS_t_iWZDMdG_ZF57x9Ebm3kxKqxF) and on [how kicad works](https://www.youtube.com/watch?v=8WXpGTIbxlQ&list=PLBD2IS_t_iWZDMdG_ZF57x9Ebm3kxKqxF&index=2)
 
-This guide is made by @koeg on slack, so if you have any questions about this ask in #blueprint-support and tag me. Thr source files of this project can be found in this [repo](https://github.com/mito-keyboard/mito-simplified).
+This guide is made by @koeg. The source files for the project are in this [repository](https://github.com/mito-keyboard/mito-simplified).
 
 ## Installing Libraries
 

@@ -11,8 +11,11 @@ topics: ["Hardware"]
 languages: []
 difficulty: intermediate
 time: "1 hour"
+build_next: [fallen-tamagotchi-customize-your-board]
 imported: true
 ---
+
+This PCB uses a Seeed XIAO ESP32-C3 with the OLED, buttons, and battery from the schematic.
 
 A **PCB** (printed circuit board) is the physical version of your schematic. Copper lines called **traces** connect the parts.
 

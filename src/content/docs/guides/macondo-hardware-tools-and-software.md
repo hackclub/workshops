@@ -1,13 +1,12 @@
 ---
-title: "Tools and Software"
+title: "Hardware tools and software"
 description: "Choose browser-based or desktop CAD and PCB tools for a hardware project."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/macondo/blob/main/content/docs/en/hardware-setup.md"
 license: "No license in the source repo"
-ysws: macondo
-topics: ["Hardware"]
+topics: [Tools]
 languages: []
 difficulty: beginner
 time: "15 minutes"

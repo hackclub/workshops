@@ -6,7 +6,7 @@ authors:
   - { name: "Hack Club staff" }
 source: "https://workshops.hackclub.com/preface/"
 license: "CC BY-SA 4.0"
-topics: [Web]
+topics: [Tools]
 difficulty: beginner
 time: "10 minutes"
 imported: true

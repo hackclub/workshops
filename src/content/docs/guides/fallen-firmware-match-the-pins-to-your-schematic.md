@@ -8,13 +8,16 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guid
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
-languages: ["Arduino"]
+languages: [C++]
 difficulty: intermediate
 time: "30 minutes"
+build_next: [fallen-firmware-set-up-the-pet]
 imported: true
 ---
 
 Before writing any code, open your `.kicad_sch` and confirm each component's connections to the MCU. Your pin mappings in firmware must match the schematic.
+
+This step targets the Seeed XIAO ESP32-C3 and uses C++ firmware.
 
 Trace each component to the MCU and record the GPIO number. KiCad shortcut: click a wire and press the backtick key (`` ` ``) to highlight the net.
 

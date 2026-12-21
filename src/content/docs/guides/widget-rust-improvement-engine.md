@@ -1,8 +1,9 @@
 ---
-title: "Rust Improvement Engine (beginner guide)"
-description: "Build a Chrome extension content script that replaces every Rust mention on a page with Blazing Fast."
+title: "Rust Improvement Engine (JavaScript browser extension)"
+description: "Build a JavaScript Chrome extension content script that replaces every Rust mention on a page with Blazing Fast."
 topics: [Web]
 languages: ["JavaScript"]
+tags: ["JavaScript", "Chrome extension", "browser extension"]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/widget/blob/main/docs/guides/rust-improvement-engine.md
