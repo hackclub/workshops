@@ -8,6 +8,8 @@ source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/06-case.
 license: "No license in the source repo"
 ---
 
+This case fits the mechanical keyboard built around a Raspberry Pi Pico (RP2040).
+
 The case is the outer shell that protects your PCB and gives your
 keyboard its look and feel. You'll design it in Onshape, a free
 browser-based CAD tool, and 3D print it.

@@ -45,6 +45,8 @@ Create `style.css` in the same folder. Leave it empty for now.
 
 **You should see:** open `index.html` in your browser. The heading and paragraph show in the browser's plain default style: black text, a serif font, and a bold, large heading.
 
+The browser reads the HTML, finds the `<link rel="stylesheet" href="style.css">`, then loads `style.css` from the same folder. If your CSS has no effect, check that the filename and folder match and that the link is inside `<head>`.
+
 ### Step 2: Write your first rule
 
 A **rule** tells the browser how to style something. Put this in `style.css`:
@@ -61,9 +63,13 @@ h1 {
 - A **value** is what you set the property to. `#ec3750` is a color written as a hex code. `2rem` is a size. `rem` is a unit based on the page's text size, so `2rem` is about twice normal.
 - The `{ }` braces hold the list of property and value pairs.
 
+Each declaration ends with a semicolon. If a rule stops working, check for a missing colon, semicolon, or brace. The browser ignores a declaration it cannot understand, so the rest of the rule may still work.
+
 Save the file and reload the page (press F5).
 
 **You should see:** the heading is now a red-pink color and bigger. The paragraph has not changed.
+
+If two rules set the same property on one element, the browser resolves the conflict using the **cascade**. A more specific selector usually wins: an id selector such as `#header` is more specific than a class such as `.card`, which is more specific than a tag such as `p`. If selectors have equal specificity, the later declaration wins. Prefer simple classes for most styling so it stays predictable.
 
 ### Step 3: Style every paragraph
 
@@ -104,6 +110,8 @@ The `border` property draws an edge around the box. The value `1px solid #ddd` m
 
 **You should see:** a thin light-gray border around the box. You can use the same class on as many elements as you want.
 
+Classes are useful when several elements should share a style. One element can have more than one class, separated by spaces: `<div class="card featured">`. In CSS, `.featured` selects every element with that class.
+
 ### Step 5: Style one element with an id
 
 An **id** is a name you give to one element. It should be used only once on a page. An id selector starts with `#`. Add this to the body:
@@ -124,6 +132,8 @@ Add this rule to `style.css`:
 The `position: sticky` property keeps the element on screen while you scroll. `top: 0` tells it to stick to the top of the window.
 
 **You should see:** on a short page, nothing moves. Add enough text to make the page scroll. Then the header stays at the top while you scroll.
+
+An id should be unique within the page. Use it when code or a link needs to identify one particular element; use a class when a style should apply to a group. Sticky positioning needs room to scroll and can be limited by a parent container, so it is fine if this short example seems unchanged.
 
 ### Step 6: Add space with padding and margin
 
@@ -148,6 +158,8 @@ Then use it in your HTML: `<div class="box">Spaced box</div>`.
 
 **You should see:** a gap inside the border, between the text and the edge (padding). There is also a gap outside the border, between this box and the things around it (margin).
 
+By default, padding and border are added outside a declared width. A common starting rule is `* { box-sizing: border-box; }`, which makes a declared width include its padding and border. You do not need a width for this exercise, but it can make later layouts easier to reason about.
+
 ### Step 7: Put boxes side by side with flexbox
 
 Flexbox lines up the items inside a box. Add this rule to `style.css`:
@@ -171,6 +183,18 @@ Add this to the body:
 ```
 
 **You should see:** "Box one" and "Box two" side by side, with a gap between them. Without `display: flex`, they would stack on top of each other.
+
+Flexbox affects the direct children of `.layout`. The `gap` belongs to the container, so you only declare it once. On a narrow screen, boxes may become cramped; add `flex-wrap: wrap` to let them move onto another row:
+
+```css
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+```
+
+CSS normally follows the HTML order. Use `justify-content` to distribute items along the main direction (a row by default), and `align-items` to line them up across it. Try `justify-content: space-between` and `align-items: center` and observe which direction each changes.
 
 ## Worked example
 
@@ -198,6 +222,10 @@ Here is the whole page with everything together.
 `style.css`:
 
 ```css
+* {
+  box-sizing: border-box;
+}
+
 h1 {
   color: #ec3750;
   font-size: 2rem;
@@ -214,6 +242,7 @@ p {
 
 .layout {
   display: flex;
+  flex-wrap: wrap;
   gap: 16px;
 }
 ```
@@ -224,4 +253,4 @@ p {
 
 - Change the colors, sizes, and gaps, and reload to see each change.
 - Try the flexbox properties `justify-content`, `align-items`, and `flex-wrap` on `.layout`. They control how the items line up and wrap.
-- Next up: [JavaScript Basics](#03-javascript-basics.md) to make the page interactive.
+- Next up: [JavaScript Basics](/guides/guide-to-web-dev-03-javascript-basics/) to make the page interactive. For a complete HTML and CSS project, continue with the [Personal Website workshop](/guides/personal-website/).

@@ -282,4 +282,4 @@ PS. I'm `@fayd` on Slack.
 
 ---
 
-The KanyeRest Quote Generator workshop by s1ntaxe770r ([source](https://workshops.hackclub.com/flask_quote_generator/), [code](https://github.com/s1ntaxe770r/KQG)), licensed CC BY-SA 4.0, is a Python and Flask version of a similar project. Its extra links and project examples are included above.
+For a Python server version of this project, try the [KanyeRest Quote Generator](/guides/kanye-rest-quote-generator/), a separate workshop by s1ntaxe770r using Flask, Jinja templates, and CSS.

@@ -8,14 +8,18 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/docs
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
-languages: []
+languages: [C++]
 difficulty: beginner
 time: "2 hours"
 finish: false
 imported: true
 ---
 
+For a separate Tamagotchi project organized as a seven-part build, see the [Jolts Tamagotchi guide](/guides/jolts-guides-tamagotchi-index/).
+
 **New to hardware & not sure where to start?** This Tamagotchi guide will help you make your own Tamagotchi pet from start to finish - no prior experience needed!
+
+This older all-in-one tutorial targets the Seeed XIAO ESP32-C3 and includes C++ firmware examples. For the newer ordered sequence, start with [Tamagotchi: How to make your own Tamagotchi pet](/guides/fallen-tamagotchi-how-to-make-your-own-tamagotchi-pet/).
 
 _Made by [@Tanuki](https://hackclub.enterprise.slack.com/team/U08R4Q9H8EB)_
 

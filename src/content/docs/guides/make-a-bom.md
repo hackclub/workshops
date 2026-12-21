@@ -1,6 +1,6 @@
 ---
-title: "Make a BOM"
-description: "How to make a Bill of Materials"
+title: "Make a Bill of Materials"
+description: "List, link, and cost the parts needed to build a hardware project."
 type: guide
 authors:
   - { name: "Sam Liu", github: "samdev-7" }
@@ -9,8 +9,7 @@ credits:
   - { name: "Blueprint", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/blueprint" }
 source: "https://github.com/hackclub/blueprint/blob/main/docs/resources/bom.md"
 license: "none"
-ysws: blueprint
-topics: [Hardware]
+topics: [Tools]
 difficulty: beginner
 time: "30 minutes"
 last_checked: "2026-12-19"
@@ -18,14 +17,8 @@ imported: true
 ---
 
 
-:::note[First written for Blueprint]
-Blueprint was a Hack Club program that has ended, so its points, tiers and prizes no longer apply. The guide itself still works.
-:::
+A BOM, or Bill of Materials, is a list of the parts needed to manufacture a finished product. For an electronics project, keep it in a spreadsheet and export a CSV copy with your design files.
 
----
-> As you create hardware projects for Blueprint, you will be required to include a BOM, or Bill of Materials, in .csv format. If you have any questions or suggestions, reach out in #blueprint-support or DM @Tanishq Goyal!
-
---- 
 ## What is a BOM? Why is this important?
 
 
@@ -36,10 +29,10 @@ A BOM, or Bill of Materials, is the comprehensive list of ==**all**== required p
 
 In industrial BOMs, you will generally include information such as part numbers, part names, descriptions, manufacturer/manufacturing method, etc. If you are interested, check out [this BOM writing guide](https://durolabs.co/blog/bill-of-materials-example/)
 
-![Manufactoring BOM Example!](https://blueprint.hackclub.com/old-cdn/fbea41efef552a6cc8830f589c44f6f3f2b8e236_pasted_image_20251017223635.webp)
-> This is is what industry BOMs look like. Thankfully, you won't have to deal with that for Blueprint! This format is pretty widespread, with robotics teams listing parts similarly as well. 
+![Example of a detailed manufacturing bill of materials](https://blueprint.hackclub.com/old-cdn/fbea41efef552a6cc8830f589c44f6f3f2b8e236_pasted_image_20251017223635.webp)
+This example shows a detailed manufacturing BOM. A small project can use a simpler table, but the same details make parts easier to identify and order.
 
-However, for Blueprint, your BOMs will look vastly different and is much less complex.  Here are the bare minimums for what you need for your Blueprint BOM:
+For a small hardware project, start with these columns:
 
 1. Product name
 2. Product link
@@ -47,7 +40,7 @@ However, for Blueprint, your BOMs will look vastly different and is much less co
 4. Product amount
 
 
-That's it! However, a good BOM exceeds the bare minimum requirement. A good BOM may include:
+That is enough to get started. A more useful BOM can also include:
 
 1. Product name
 2. Product description
@@ -58,7 +51,7 @@ That's it! However, a good BOM exceeds the bare minimum requirement. A good BOM 
 
 I find that this format allows me to track my costs easily. Although the minimum BOM looks simpler, the second example is much easier to actually use and read as you work on your project. 
 
-Here's an example! Note that these are flexible. I also included taxes in order to get the most accurate BOM possible. 
+Here's an example. Adapt the columns to your project; this one includes tax so the budget is visible. 
 
 | Item                              | Description        | Quantity | Unit Price ($) | Total Price ($) | URL                                                                                                                  | Running Total ($ with Tax) |     |
 | --------------------------------- | ------------------ | -------- | -------------- | --------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------- | --- |
@@ -111,4 +104,6 @@ This calculation represents the cumulative total of purchases including sales ta
 2. Select **Download**
 3. Choose **Comma separated values (.csv)**
 
-![BOM](https://blueprint.hackclub.com/old-cdn/3479c9e12046945013728171f0a0e4d705464fd1_image.webp)
+![Example BOM exported as a CSV file](https://blueprint.hackclub.com/old-cdn/3479c9e12046945013728171f0a0e4d705464fd1_image.webp)
+
+For the next step, see the [ordering guide](/guides/ordering-your-pcb/) and the [JLCPCB cost guide](/guides/jlcpcb-cost-optimizing/).

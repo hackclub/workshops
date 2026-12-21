@@ -8,7 +8,6 @@ source: https://github.com/hackclub/hackpad/blob/main/website/src/pages/hackpad/
 license: MIT
 ysws: hackpad
 topics: [Hardware]
-languages: [Soldering]
 difficulty: beginner
 time: 1 hour
 last_checked: 2026-12-19

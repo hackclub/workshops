@@ -9,6 +9,8 @@ source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/04-footp
 license: "No license in the source repo"
 ---
 
+This series uses a Raspberry Pi Pico (RP2040) as its controller.
+
 A footprint tells KiCAD the physical size and pad layout for each
 component on the PCB. Every symbol in your schematic needs one.
 

@@ -1,13 +1,15 @@
 ---
 title: "Tamagotchi: Order your board"
 description: Export files and order your Tamagotchi PCB from a board house.
-topics: [Hardware, Games, CAD]
+topics: [Hardware, Games]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/06-order-your-board.mdx
 license: "No license in the source repo"
 build_next: [jolts-guides-tamagotchi-07-enclosure]
 ---
+
+These fabrication files are for the Seeed XIAO ESP32-C3 Tamagotchi PCB.
 
 ### Gather your files
 

@@ -8,7 +8,7 @@ source: "https://fabricate.hackclub.com/docs/blare/firmware.md"
 license: "No license in the source repo"
 ysws: fabricate
 topics: ["Hardware"]
-languages: ["Arduino"]
+languages: [C++]
 difficulty: intermediate
 time: "1 hour"
 finish: false

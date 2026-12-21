@@ -66,6 +66,8 @@ Home servers are ideal for utilizing the BitTorrent protocol for downloading and
 
 ## Further reading
 
+For hands-on examples, try [running a Navidrome music server](/guides/navidrome/) and [keeping container data between updates](/guides/persisting-container-data/). If you are building an API, compare hosting it on [Nest](/guides/nest/) with exposing your own running server through [Cloudflare Tunnel](/guides/cloudflare-tunnels-selfhosted/) or [ngrok](/guides/ngrok-selfhosted/).
+
 - [Self-Hosting Guide](https://github.com/mikeroyal/Self-Hosting-Guide)
 - [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
 - [selfh.st](https://selfh.st/)

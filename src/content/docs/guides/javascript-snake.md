@@ -6,7 +6,7 @@ authors:
   - { name: "GurshanBrar", github: "GurshanBrar" }
 source: "https://workshops.hackclub.com/javascript_snake/"
 license: "CC BY-SA 4.0"
-topics: [Games, Web]
+topics: [Games]
 languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "2 hours"

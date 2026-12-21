@@ -8,17 +8,18 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guid
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
-languages: []
+languages: [C++]
 difficulty: intermediate
 time: "15 minutes"
+build_next: [fallen-firmware-set-up-the-arduino-ide]
 imported: true
 ---
 
-Firmware is the code that brings your Tamagotchi to life. You write it in the Arduino IDE and upload it to the XIAO over USB-C.
+Firmware is the C++ code that brings your Tamagotchi to life. This guide targets the Seeed XIAO ESP32-C3; use the Arduino IDE to compile and upload it over USB-C.
 
 ## Follow the firmware tutorial
 
-Head to the full [Firmware Setup Tutorial](https://fallout.hackclub.com/docs/guided-projects/tamagotchi-firmware) to program your board.
+Continue with the local [Tamagotchi firmware setup guide](/guides/fallen-firmware-set-up-the-arduino-ide/).
 
 ## Before you start
 

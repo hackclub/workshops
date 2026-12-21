@@ -1,6 +1,6 @@
 ---
 title: "Run your own Minecraft server"
-description: "A Minecraft server is a player or business-owned multiplayer game server for the 2011 Mojang Studios video game Minecraft."
+description: "Host your own Minecraft server with Paper and Docker Compose, and manage updates, backups, access, and plugins."
 type: guide
 authors:
   - { name: "Ad-archer", github: "AD-Archer" }
@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/minecraft-server.md"
 license: "none"
 ysws: cloudfall
-topics: [Games]
+topics: [Web, Games]
 languages: ["Bash"]
 difficulty: beginner
 time: "1 hour"

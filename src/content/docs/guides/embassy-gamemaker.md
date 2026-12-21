@@ -2,6 +2,7 @@
 title: "A platformer in GameMaker"
 description: "Build a small platformer in GameMaker with sprites, object events, collisions, and rooms."
 topics: [Games]
+languages: [GML]
 difficulty: beginner
 time: "3 hours"
 source: https://github.com/hackclub/embassy/blob/main/content/guides/gamemaker.md
@@ -38,6 +39,8 @@ grav = 0.5;
 jump = -12;
 ```
 
+These variables hold the player's horizontal and vertical speed, movement speed, gravity, and jump impulse. GameMaker's `y` coordinate increases downward, so a negative jump value moves the player up. Set them in the **Create** event so each player instance starts with the same values.
+
 Show the object in the room: add the player object to the room by selecting it in the asset list and clicking into the room.
 
 ## Make it move
@@ -55,6 +58,8 @@ vspd += grav;
 x += hspd;
 y += vspd;
 ```
+
+`keyboard_check` returns `1` while a key is held and `0` otherwise, so subtracting left from right gives `1`, `0`, or `-1` for the horizontal direction. The jump check only fires on a new spacebar press and only when `place_meeting` finds ground just below the player. Gravity then increases the downward speed, and the final two lines apply both speeds to the player's position.
 
 Add a few ground platforms: a sprite, an object `obj_ground`, and drag copies into the room. If the player falls through the floor, check that the ground object has a **collision mask** (the object's sprite properties) and that your Step code is on `obj_player`.
 
@@ -78,6 +83,8 @@ if place_meeting(x, y + vspd, obj_ground) {
 y += vspd;
 ```
 
+Each `place_meeting` call checks the position the player is about to enter. If that position overlaps a ground object, the loop moves one pixel at a time until the player is next to the surface, then clears that axis's speed. Checking the horizontal and vertical axes separately keeps the player from passing through a platform or sticking at its corner.
+
 That stops the corner-sticking and floor-sinking most first platformers have. If your platforms are a tilemap instead of objects, use `tilemap_get_at_pixel` or a simpler route: make one long `obj_ground` per platform.
 
 ## Enemies
@@ -91,6 +98,8 @@ if place_meeting(x + dir, y, obj_ground) {
 	dir *= -1;
 }
 ```
+
+`dir` is either `1` or `-1`, so multiplying it by `2` moves the enemy two pixels per step. The collision check looks one pixel ahead; when it finds a ground object, flipping `dir` makes the enemy walk back the other way.
 
 with `dir = 1` set in Create.
 

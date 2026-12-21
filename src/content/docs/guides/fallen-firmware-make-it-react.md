@@ -8,13 +8,16 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guid
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
-languages: ["Arduino"]
+languages: [C++]
 difficulty: intermediate
 time: "1 hour"
+build_next: [fallen-firmware-draw-it-and-run-it]
 imported: true
 ---
 
 ## Game Update Logic
+
+This C++ firmware example targets the Seeed XIAO ESP32-C3.
 
 Stats decay over time using [`millis()`](https://docs.arduino.cc/language-reference/en/functions/time/millis/) instead of [`delay()`](https://docs.arduino.cc/language-reference/en/functions/time/delay/). `delay()` blocks the entire program; `millis()` lets input and rendering continue.
 

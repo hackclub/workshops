@@ -1,6 +1,6 @@
 ---
 title: "Blinky Board (EasyEDA)"
-description: "Design a 555 LED chaser PCB in EasyEDA"
+description: "Design a 555 timer and CD4017 LED chaser board in EasyEDA; this circuit has no microcontroller."
 type: guide
 authors:
   - { name: "CAN" }
@@ -11,6 +11,7 @@ ysws: forge
 topics: [Hardware]
 difficulty: beginner
 time: "2 hours"
+build_next: [twisted-docs-blinky-assembly]
 imported: true
 ---
 
@@ -20,7 +21,7 @@ Hi there! This is a tutorial on how to make a 555 LED Chaser board otherwise kno
 
 ## Blinky Board (Preferred)
 
-[Check out the KiCad version here!](/guides/blinky-board-kicad/)
+Try the [KiCad version](/guides/blinky-board-kicad/) or continue with the separate [assembly guide](/guides/twisted-docs-blinky-assembly/).
 
 ## Here is what we will be building:
 

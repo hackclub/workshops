@@ -8,8 +8,7 @@ credits:
   - { name: "Highway", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/highway" }
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/JLC-cost-optimizing.md"
 license: "MIT"
-ysws: highway
-topics: [Hardware]
+topics: [Tools]
 difficulty: beginner
 time: "30 minutes"
 imported: true
@@ -47,3 +46,5 @@ Shipping is mostly based on weight, although UPS and FedEx also charge rural sur
 
 ## Tariffs (for the US)
 JLC charges tariffs at **60% when the order is placed**, and won't adjust it based on the actual rate the tariff is charged by customs, so once you place your order you're done. Because the tariffs are based on the order price, for every dollar you can save on the PCB you actually save $1.60.
+
+For general order checks, see the [ordering guide](/guides/ordering-your-pcb/) and [Hardware Codex ordering advice](/guides/hardware-codex-ordering/).

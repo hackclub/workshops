@@ -6,7 +6,7 @@ authors:
   - { name: "agentblack-6000", github: "agentblack-6000" }
 source: "https://workshops.hackclub.com/pycuriosity/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: [Web, Terminal]
 languages: ["Python", "Bash"]
 difficulty: beginner
 time: "40 minutes"
@@ -428,5 +428,7 @@ Here are some ways to expand on the project(repls linked below)-
 1. Add another API, in this example I've added the APOD API, but you could expand even further and potentially add all of [NASA's APIs](https://api.nasa.gov), and use the data to plot graphs, store images, etc.
 2. Integrate into a Flask app(replit), or a [Django app(how to write a Django app)](https://docs.djangoproject.com/en/4.1/intro/tutorial01/) if you're super experienced, to showcase all those images we collected, instead of just saving the first one.
 3. Create a GUI with Python's builtin [`tkinter`](https://docs.python.org/3/library/tkinter.html) module, because GUIs look nicer and cleaner compared to a command line application, and are more user friendly if you want to share your project with the world.
+
+Want to put an API project online after building it? See the hosting options for [Nest](/guides/nest/), [Cloudflare Tunnel](/guides/cloudflare-tunnels-selfhosted/) and [ngrok](/guides/ngrok-selfhosted/).
 
 Happy Hacking :)

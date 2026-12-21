@@ -8,7 +8,7 @@ credits:
   - { name: "Hardware Codex", for: "Hack Club hardware docs, the source of this guide", url: "https://github.com/qcoral/hardware-docs" }
 source: "https://github.com/qcoral/hardware-docs/blob/main/site/src/content/docs/other/ordering.md"
 license: "MIT"
-topics: [Hardware]
+topics: [Tools]
 difficulty: beginner
 time: "30 minutes"
 imported: true
@@ -40,3 +40,5 @@ Make sure you know what tools you'll need! It'll make working on your project go
 - do your research on the different manufacturing options for the services you use - this mainly applies to PCBs but it's really important you actually understand what you're getting
 - create a checklist for all the parts you need to order so that you don't miss anything; with complex projects it's super easy to miss a part or two and set back your project by weeks
 - get 3D printed parts from [printing legion](https://printlegion.hackclub.com) - your part will be printed by a real human that you can talk to.
+
+For a sample bill of materials, see [Make a Bill of Materials](/guides/make-a-bom/). For manufacturer-specific steps, see [Ordering your PCB](/guides/ordering-your-pcb/) and [JLCPCB cost optimization](/guides/jlcpcb-cost-optimizing/).

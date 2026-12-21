@@ -11,8 +11,11 @@ topics: ["Hardware"]
 languages: []
 difficulty: beginner
 time: "30 minutes"
+build_next: [fallen-tamagotchi-draw-the-schematic]
 imported: true
 ---
+
+This setup is for a Tamagotchi built around the Seeed XIAO ESP32-C3.
 
 ## Install KiCad
 

@@ -27,7 +27,7 @@ _We recommend going through this workshop in Google Chrome._
 
 This workshop should take around 1 hour.
 
-[Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/collaborative-sketch/final). It runs once you paste in your own Firebase project's config, which Part I shows how to make. The original live demo is no longer online, and a shared demo here would let anyone draw over everyone else's work.
+[Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/collaborative-sketch/final). It runs once you paste in your own Firebase project's config, which Part I shows how to make. **Live demo: offline.** The original demo is no longer online, and a shared demo here would let anyone draw over everyone else's work.
 
 ---
 

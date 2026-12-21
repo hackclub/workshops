@@ -70,6 +70,8 @@ console.log(count, userName);
 
 **You should see:** `0 Ava` in the console. If you add a line `userName = "Sam";`, the console shows an error. A `const` cannot change, so remove that line before you go on.
 
+`const` prevents assigning a new value to the variable; it does not freeze an object or array stored in that variable. Use `const` by default, and use `let` when the variable itself needs to be reassigned, as `count` will be. JavaScript values include strings (text), numbers, booleans (`true` or `false`), and `null` (an intentional empty value).
+
 ### Step 3: Write a function
 
 A **function** is a named set of steps you can run again and again. Add this to `app.js`:
@@ -93,6 +95,26 @@ greet("world")
 
 **You should see:** `"Hello, world!"` as the result in the console.
 
+The code inside a function runs when you call it. For example, `greet("Ava")` passes the string `"Ava"` into the `name` parameter and returns `"Hello, Ava!"`. A function can also do something without returning a value, such as updating the page in the next step.
+
+### Step 3.5: Make a choice with a condition
+
+An `if` statement runs code only when its condition is true. Add this after `greet`:
+
+```js
+function messageForCount(count) {
+  if (count === 0) {
+    return "No clicks yet";
+  }
+  return `Clicks: ${count}`;
+}
+
+console.log(messageForCount(0)); // No clicks yet
+console.log(messageForCount(3)); // Clicks: 3
+```
+
+The `===` operator checks whether two values are equal without converting their types. Here, any count that is not zero reaches the final `return`.
+
 ### Step 4: React to a click with an event
 
 An **event** is something that happens on the page, such as a click. An **event listener** is code that runs when an event happens. Add this to `app.js`:
@@ -115,6 +137,8 @@ Reload the page and click the button.
 
 **You should see:** the button text changes to `Clicked 1 times`, then `Clicked 2 times`, and so on.
 
+`querySelector` returns the first matching element, or `null` if it finds none. If you see an error that `addEventListener` cannot be read from `null`, check that the HTML id is spelled `my-button` and that the script runs after the button exists. Placing the script just before `</body>`, as above, ensures the button has been read first.
+
 ### Step 5: Change the page with the DOM
 
 The **DOM** (Document Object Model) is JavaScript's live view of the page's HTML. When your code changes an element in the DOM, the page changes right away. Add this line to `app.js`:
@@ -127,23 +151,35 @@ document.querySelector("h1").textContent = "New title";
 
 **You should see:** the heading changes from "Click counter" to "New title" as soon as the page loads.
 
-### Step 6: Fetch data
+### Step 6: Fetch data from the web
 
-`fetch` asks for a file or data and gets the answer later. Add this to `app.js`:
+`fetch` makes a web request and gets the answer later. Replace the contents of `app.js` with this example:
 
 ```js
-fetch("guide/manifest.json")
-  .then((res) => res.json())
-  .then((data) => console.log(data));
+async function loadTodo() {
+  try {
+    const response = await fetch("https://jsonplaceholder.typicode.com/todos/1");
+    if (!response.ok) {
+      throw new Error(`Request failed: ${response.status}`);
+    }
+    const todo = await response.json();
+    console.log(todo.title);
+  } catch (error) {
+    console.error("Could not load the example data:", error);
+  }
+}
+
+loadTodo();
 ```
 
-- `fetch("guide/manifest.json")` asks for that file.
-- `.then(...)` runs code once the answer arrives.
-- `res.json()` turns the answer into JavaScript data.
+- `async` lets a function use `await` to pause until a request finishes.
+- `response.ok` is false for an HTTP error such as a missing page; `fetch` does not throw for those by itself.
+- `response.json()` reads the response body and turns JSON text into JavaScript values.
+- `try` and `catch` let the code show a useful error if the network request fails.
 
-This needs a file called `guide/manifest.json` in your site. If the file is missing, the console shows an error. Some browsers also block `fetch` when you open the page straight from your computer. If you see a network or CORS error, run the site on a local server or in a hosted editor.
+This example needs an internet connection and the sample service to be available. Some browsers restrict requests when a page is opened directly from your computer. If you see a network or CORS error, run the site on a local server or in a hosted editor.
 
-**You should see:** the contents of `manifest.json` printed in the console as an object.
+**You should see:** the example task title printed in the console. Open the **Network** tab in browser developer tools to see the request and response. The service returns sample data, so it is safe to experiment with.
 
 ## Worked example
 
@@ -188,4 +224,5 @@ button.addEventListener("click", () => {
 
 - Add a second button and its own counter. Give it a new id.
 - Change the text in `greet` and call it again from the console.
-- Next, learn [Git & GitHub](#04-git-and-github.md) to save and share your code.
+- Add a paragraph with `id="status"`, then update it with `document.querySelector("#status").textContent` when the button is clicked.
+- Next, learn [Git & GitHub](/guides/guide-to-web-dev-04-git-and-github/) to save and share your code, then [Deploying a Site](/guides/guide-to-web-dev-05-deploying-a-site/) to publish it.

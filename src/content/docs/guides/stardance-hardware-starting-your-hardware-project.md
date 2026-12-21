@@ -1,13 +1,12 @@
 ---
-title: "Stardance: Starting your hardware project"
+title: "Starting your hardware project"
 description: "Hey there! This page covers how to get started with your hardware project and some advice for working on it!"
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/stardance/blob/main/app/views/guides/topics/hardware/starting-hardware.md"
 license: "No license in the source repo"
-ysws: stardance
-topics: ["Hardware"]
+topics: [Tools]
 languages: []
 difficulty: beginner
 time: "30 minutes"
@@ -40,15 +39,8 @@ You can find instructions on how to to make one [here](https://docs.github.com/e
 
 ## 3. Working on your design
 
-Once you've got everything set up, start working away! As mentioned in the [Hardware in Stardance 101](/guides/hardware) You'll need to record your progress using Lapse!
-
-![image](https://cdn.hackclub.com/019ed754-f542-78e8-9f98-ba11070e40e8/paste-1781729129346.png)
-_hit this button to record your progress!_
-
-If you're having issues with Lapse, you can write a markdown journal instead - you can find out more about that [here](https://codex.hackclub.com/shipping/journaling/)
+Once you've got everything set up, start working on your design. Record decisions, sketches, and problems as you go so you can retrace your steps. The [project journal guide](/guides/trek-journaling/) has ideas for what to include.
 
 One resource you should definitely check out is the [Hardware Codex](https://codex.hackclub.com) - it's a collection of design resources to help you along your journey making projects!
 
-Make sure to ask tons of questions in #stardance-help - the best source of advice is from your fellow hardware hackers!
-
-Once think you've finished your design, you'll be ready to submit your project! You should check out the "Submitting" section of the [Hardware in Stardance 101](/resources/hardware)
+Ask other hardware builders for feedback, and check component availability and manufacturing requirements before ordering.
