@@ -1,7 +1,9 @@
 ---
 title: "Blinky Board: solder it together"
 description: "Learn how to correctly assemble a Blinky Board, step by step."
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
+order: 3
 tags: ["555 timer"]
 difficulty: beginner
 time: "1 hour"

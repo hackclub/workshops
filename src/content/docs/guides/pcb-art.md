@@ -10,7 +10,8 @@ credits:
 source: "https://github.com/hackclub/solder/blob/main/src/pages/art.md"
 license: "MIT"
 ysws: solder
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 difficulty: beginner
 time: "30 minutes"
 imported: true

@@ -5,7 +5,8 @@ type: batch
 authors:
   - { name: "karmanyaahm", github: "karmanyaahm" }
 source: "https://jams.hackclub.com/batch/sparkletilt-pcb"
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 tags: ["atmega"]
 languages: ["C"]
 difficulty: advanced

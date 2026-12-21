@@ -6,7 +6,8 @@ authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://pathfinder.hackclub.com/"
 license: "none"
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 tags: ["xiao rp2040"]
 difficulty: intermediate
 time: "4+ hours"

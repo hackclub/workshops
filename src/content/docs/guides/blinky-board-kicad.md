@@ -8,7 +8,9 @@ authors:
 source: "https://github.com/hackclub/forge/blob/main/guides/blinky/guide.md"
 license: "none"
 ysws: forge
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
+order: 1
 thumbnail: "https://blueprint.hackclub.com/old-cdn/766c5aee15a8c57b1bd57467f3382fc68c0a627c_unnamed.gif"
 tags: ["555 timer"]
 difficulty: beginner
