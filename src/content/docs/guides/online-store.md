@@ -6,6 +6,7 @@ authors:
   - { name: "ryanchou-dev", github: "ryanchou-dev" }
 source: "https://jams.hackclub.com/jam/online-store"
 topics: [Web]
+category: "Websites and CSS"
 languages: ["Figma"]
 difficulty: beginner
 time: "45 minutes"

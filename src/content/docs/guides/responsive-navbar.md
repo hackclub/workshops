@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/responsive_navbar/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Websites and CSS"
 languages: ["CSS", "HTML", "JavaScript"]
 difficulty: beginner
 time: "1 hour"

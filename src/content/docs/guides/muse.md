@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/muse/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Music and sound"
 languages: ["Muse", "JavaScript"]
 difficulty: beginner
 time: "45 minutes"

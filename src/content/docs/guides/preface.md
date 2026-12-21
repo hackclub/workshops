@@ -6,7 +6,9 @@ authors:
   - { name: "Hack Club staff" }
 source: "https://workshops.hackclub.com/preface/"
 license: "CC BY-SA 4.0"
-topics: [Tools]
+topics: [Web]
+category: "Start here"
+order: 0
 difficulty: beginner
 time: "10 minutes"
 imported: true

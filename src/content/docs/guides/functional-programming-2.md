@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/functional_programming_2/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Web apps"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "25 minutes"

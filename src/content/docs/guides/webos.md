@@ -6,6 +6,7 @@ authors:
   - { name: "SerenityUX" }
 source: "https://jams.hackclub.com/batch/webOS"
 topics: [Web]
+category: "Web apps"
 languages: ["HTML", "JavaScript", "CSS"]
 difficulty: intermediate
 time: "8-10 hours"
