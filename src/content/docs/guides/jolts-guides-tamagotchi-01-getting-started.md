@@ -1,7 +1,7 @@
 ---
 title: "Tamagotchi console: Getting started"
 description: Set up your tools and project for building a handheld Tamagotchi-style game.
-topics: [Hardware, Games, CAD]
+topics: ["Hardware"]
 category: "Tamagotchi"
 order: 21
 difficulty: beginner

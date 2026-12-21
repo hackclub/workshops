@@ -10,6 +10,7 @@ source: "https://github.com/hackclub/highway/blob/main/app/views/guides/anicept-
 license: "MIT"
 ysws: highway
 topics: [CAD]
+category: "3D printing"
 difficulty: intermediate
 time: "30-45 minutes"
 imported: true

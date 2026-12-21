@@ -1,14 +1,17 @@
 ---
-title: "Squeak"
-description: "Make a Custom Mouse!"
+title: "Design a mouse in Onshape"
+description: "Design the case of a custom mouse in Onshape, from the base sketch to the buttons, wheel cut-out and screw bosses."
 type: guide
 authors:
   - { name: "Aarav J", github: "aaravjhamb" }
 source: "https://github.com/hackclub/forge/blob/main/guides/squeak/guide.md"
 license: "none"
+credits:
+  - { name: "Squeak", for: "the mouse kit and its design tutorial", url: "https://github.com/hackclub/squeak/blob/main/src/pages/Design.tsx" }
 ysws: forge
-topics: [Hardware, CAD]
-category: "Keyboards and macropads"
+topics: ["CAD", "Hardware"]
+languages: ["Onshape"]
+category: "Things to design"
 difficulty: beginner
 time: "2-3 hours"
 imported: true

@@ -8,6 +8,7 @@ source: https://github.com/hackclub/shipfinity/blob/main/site/src/app/guide/onsh
 license: none
 ysws: shipfinity
 topics: [CAD]
+category: "Learn CAD"
 languages: [Onshape]
 difficulty: intermediate
 time: "1 hour 30 minutes"

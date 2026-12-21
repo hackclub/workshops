@@ -2,6 +2,7 @@
 title: Hinges for 3D-printed parts
 description: Design butt, living and pin hinges in CAD so your 3D-printed parts can swing open.
 topics: [CAD]
+category: "3D printing"
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/concepts/hinges/index.mdx

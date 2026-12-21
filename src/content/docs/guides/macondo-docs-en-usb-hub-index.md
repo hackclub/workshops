@@ -1,7 +1,7 @@
 ---
 title: "USB hub: start here"
 description: Design your first custom USB hub PCB from scratch in EasyEDA, no electronics background needed. Start here to learn the EasyEDA editors before you build.
-topics: [Hardware, CAD]
+topics: ["Hardware"]
 category: "USB hub"
 order: 1
 difficulty: intermediate

@@ -1,7 +1,7 @@
 ---
 title: "USB hub: schematic"
 description: Draw the schematic for your USB hub in EasyEDA, from placing the SL2.1S and connectors to wiring power, data, pull resistors, and decoupling caps.
-topics: [Hardware, CAD]
+topics: ["Hardware"]
 category: "USB hub"
 order: 2
 difficulty: intermediate

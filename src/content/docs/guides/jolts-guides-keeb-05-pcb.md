@@ -2,7 +2,7 @@
 title: "Mechanical Keyboard: PCB layout"
 description: Lay out the keyboard switches and route the key matrix traces on your PCB.
 build_next: [jolts-guides-keeb-06-case]
-topics: [Hardware, CAD]
+topics: ["Hardware"]
 category: "Keyboards and macropads"
 order: 5
 difficulty: advanced
