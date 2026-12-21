@@ -49,6 +49,6 @@ Once your board is routed and polished, it's ready to send off for manufacturing
 
 <aside class="callout">
 
-Reviewers approve hardware builds based on your journals — keep logging your work. See [Good Journaling](/journals).
+Reviewers approve hardware builds based on your journals — keep logging your work. Keep your journal entries short and specific.
 
 </aside>
