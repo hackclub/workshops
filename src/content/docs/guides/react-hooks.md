@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/react_hooks/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Frameworks"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"

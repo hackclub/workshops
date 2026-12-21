@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/that_was_easy/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Web apps"
 languages: ["HTML", "JavaScript", "CSS"]
 difficulty: beginner
 time: "1 hour"

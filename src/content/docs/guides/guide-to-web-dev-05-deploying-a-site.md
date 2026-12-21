@@ -2,6 +2,8 @@
 title: "Deploying a Site"
 description: "Publish a static site for free with GitHub Pages, Vercel or Netlify."
 topics: [Web]
+category: "Start here"
+order: 5
 authors:
   - { name: "aaryanporwal", github: "aaryanporwal" }
 difficulty: beginner

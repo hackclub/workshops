@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/rick_roll/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Web apps"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"

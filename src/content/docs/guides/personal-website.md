@@ -9,6 +9,7 @@ credits:
 source: "https://workshops.hackclub.com/personal_website/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Websites and CSS"
 languages: ["HTML", "CSS"]
 difficulty: beginner
 time: "45 minutes"

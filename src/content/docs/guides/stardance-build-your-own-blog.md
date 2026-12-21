@@ -8,6 +8,7 @@ source: "https://stardance.hackclub.com/missions/blog/guide"
 license: "No license in the source repo"
 ysws: stardance
 topics: ["Web"]
+category: "Websites and CSS"
 languages: ["TypeScript"]
 difficulty: advanced
 time: "7 hours"

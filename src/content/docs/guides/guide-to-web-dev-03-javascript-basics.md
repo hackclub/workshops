@@ -2,6 +2,8 @@
 title: "JavaScript Basics"
 description: "Add JavaScript to a page with variables, functions, events, DOM updates and fetch."
 topics: [Web]
+category: "Start here"
+order: 3
 languages: [JavaScript]
 difficulty: beginner
 time: "1 hour"

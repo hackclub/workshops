@@ -2,6 +2,8 @@
 title: "Your first site, line by line"
 description: "Build a small personal site from two files, and learn what every line of its HTML and CSS does."
 topics: [Web]
+category: "Start here"
+order: 6
 languages: ["HTML", "CSS"]
 difficulty: beginner
 time: "1 hour"

@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/simple_clock/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Web apps"
 languages: ["JavaScript", "CSS", "HTML"]
 difficulty: beginner
 time: "1 hour"

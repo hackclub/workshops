@@ -7,6 +7,7 @@ authors:
 source: "https://tribute.athena.hackclub.com/"
 license: "none"
 topics: [Web]
+category: "Websites and CSS"
 difficulty: beginner
 time: "30 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29052-69a3-7dd5-a800-ae043ba9feb5/rescue"

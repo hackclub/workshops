@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/color_scheme_generator/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Frameworks"
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "45 minutes"
