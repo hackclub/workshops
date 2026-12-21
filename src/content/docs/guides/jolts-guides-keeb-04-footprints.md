@@ -2,7 +2,7 @@
 title: "Mechanical Keyboard: Assigning footprints"
 description: Assign switch, diode and MCU footprints to each part of your keyboard schematic.
 build_next: [jolts-guides-keeb-05-pcb]
-topics: [Hardware, CAD]
+topics: ["Hardware"]
 category: "Keyboards and macropads"
 order: 4
 difficulty: beginner

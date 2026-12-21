@@ -1,7 +1,7 @@
 ---
 title: "USB hub: PCB"
 description: Turn your schematic into a real board, place components in functional groups, route the data pairs, pour copper for power and ground, and add custom flair.
-topics: [Hardware, CAD]
+topics: ["Hardware"]
 category: "USB hub"
 order: 3
 difficulty: advanced

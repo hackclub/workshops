@@ -1,7 +1,7 @@
 ---
 title: "Tamagotchi console: PCB layout"
 description: Place and arrange the parts on the handheld Tamagotchi board.
-topics: [Hardware, Games, CAD]
+topics: ["Hardware"]
 category: "Tamagotchi"
 order: 23
 difficulty: advanced

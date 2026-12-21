@@ -1,7 +1,7 @@
 ---
 title: "Tamagotchi console: Order your board"
 description: Export files and order your Tamagotchi PCB from a board house.
-topics: [Hardware, Games, CAD]
+topics: ["Hardware"]
 category: "Tamagotchi"
 order: 26
 difficulty: beginner

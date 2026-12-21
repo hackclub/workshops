@@ -8,6 +8,7 @@ source: https://github.com/hackclub/shipfinity/blob/main/site/src/app/guide/free
 license: none
 ysws: shipfinity
 topics: [CAD]
+category: "Learn CAD"
 languages: [FreeCAD]
 difficulty: intermediate
 time: "2 hours"

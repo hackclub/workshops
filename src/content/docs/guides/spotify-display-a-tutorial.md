@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/stasis/blob/main/app/starter-projects/content/spotify-display.mdx"
 license: "none"
 ysws: stasis
-topics: [Hardware, CAD]
+topics: ["Hardware"]
 tags: ["esp32"]
 category: "Projects"
 languages: ["C++"]

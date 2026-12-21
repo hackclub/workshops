@@ -1,7 +1,7 @@
 ---
 title: "Tamagotchi console: Footprint fixes"
 description: Fix footprint mismatches before routing your Tamagotchi PCB.
-topics: [Hardware, Games, CAD]
+topics: ["Hardware"]
 category: "Tamagotchi"
 order: 24
 difficulty: intermediate

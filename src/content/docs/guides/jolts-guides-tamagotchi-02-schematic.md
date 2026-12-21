@@ -1,7 +1,7 @@
 ---
 title: "Tamagotchi console: Schematic"
 description: Draw the schematic for a Tamagotchi-style handheld game console.
-topics: [Hardware, Games, CAD]
+topics: ["Hardware"]
 category: "Tamagotchi"
 order: 22
 difficulty: intermediate

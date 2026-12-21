@@ -2,7 +2,7 @@
 title: "Mechanical Keyboard: Schematic"
 description: Draw the key matrix and microcontroller connections in your keyboard schematic.
 build_next: [jolts-guides-keeb-04-footprints]
-topics: [Hardware, CAD]
+topics: ["Hardware"]
 category: "Keyboards and macropads"
 order: 3
 difficulty: intermediate
