@@ -1,7 +1,10 @@
 ---
-title: Tamagotchi
+title: "Tamagotchi console: the full build"
 description: Build a handheld Tamagotchi-style game console, from schematic and PCB to enclosure.
-topics: [Hardware, Games]
+topics: [Hardware, Games, CAD]
+tags: ["xiao esp32-c3"]
+category: "Tamagotchi"
+order: 20
 difficulty: advanced
 time: "15 hours total"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/index.mdx

@@ -8,6 +8,9 @@ source: https://github.com/hackclub/hackpad/blob/main/website/src/pages/hackpad/
 license: MIT
 ysws: hackpad
 topics: [Hardware, CAD]
+tags: ["xiao rp2040", "qmk"]
+category: "Keyboards and macropads"
+order: 10
 languages: []
 difficulty: beginner
 time: 5-8 hours

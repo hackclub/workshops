@@ -10,6 +10,8 @@ source: "https://github.com/hackclub/stasis/blob/main/app/starter-projects/conte
 license: "none"
 ysws: stasis
 topics: [Hardware, CAD]
+tags: ["esp32"]
+category: "Projects"
 languages: ["C++"]
 difficulty: beginner
 time: "2-3 hours"

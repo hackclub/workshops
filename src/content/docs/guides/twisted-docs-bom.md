@@ -1,7 +1,8 @@
 ---
 title: "Let's Design a Bill of Materials!"
 description: "Learn how to make a Bill of Materials for your hardware project."
-topics: [Hardware]
+topics: ["Tools and resources", "Hardware"]
+category: "Hardware"
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Resources/bom.md

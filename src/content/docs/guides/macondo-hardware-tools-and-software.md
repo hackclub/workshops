@@ -6,7 +6,9 @@ authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/macondo/blob/main/content/docs/en/hardware-setup.md"
 license: "No license in the source repo"
-topics: [Tools]
+ysws: macondo
+topics: ["Tools and resources", "Hardware"]
+category: "Hardware"
 languages: []
 difficulty: beginner
 time: "15 minutes"

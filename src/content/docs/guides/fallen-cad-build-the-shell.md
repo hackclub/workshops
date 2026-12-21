@@ -7,7 +7,9 @@ authors:
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi-cad/build-the-shell.mdx"
 license: "No license in the source repo"
 ysws: fallen
-topics: ["CAD"]
+topics: ["Hardware", "CAD"]
+category: "Tamagotchi"
+order: 13
 languages: []
 difficulty: beginner
 time: "15 minutes"

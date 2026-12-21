@@ -7,6 +7,8 @@ authors:
 source: "https://workshops.hackclub.com/temperature_monitor/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
+tags: ["arduino uno"]
+category: "Arduino and microcontrollers"
 languages: ["C++"]
 difficulty: beginner
 time: "45 minutes"

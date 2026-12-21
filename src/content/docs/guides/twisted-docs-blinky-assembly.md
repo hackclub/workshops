@@ -1,7 +1,8 @@
 ---
-title: "Blinky Board Assembly Guide"
+title: "Blinky Board: solder it together"
 description: "Learn how to correctly assemble a Blinky Board, step by step."
 topics: [Hardware]
+tags: ["555 timer"]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Resources/blinky-assembly.md

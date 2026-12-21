@@ -1,5 +1,5 @@
 ---
-title: "Design a MIDI Controller (Example Design)"
+title: "Design a MIDI controller"
 description: "Trace a Raspberry Pi Pico-compatible MIDI controller with a key matrix, rotary encoders, a display, an audio DAC, and CircuitPython examples."
 type: guide
 authors:
@@ -11,7 +11,9 @@ credits:
   - { name: "Hack Club", for: "Original guide text and schematic illustrations", url: "https://github.com/hackclub/mini-midi-magic" }
 ysws: mini-midi-magic
 topics: [Hardware]
-languages: [CircuitPython]
+tags: ["raspberry pi pico", "circuitpython"]
+category: "Keyboards and macropads"
+languages: [Python]
 difficulty: intermediate
 time: "10-15 hours"
 finish: false

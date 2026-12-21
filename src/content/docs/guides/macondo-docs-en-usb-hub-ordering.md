@@ -1,7 +1,9 @@
 ---
-title: "USB Hub: Ordering"
+title: "USB hub: ordering"
 description: Run the DRC, then order your USB hub as an assembled PCBA from JLCPCB with the right color, finish, quantity, and BOM settings.
 topics: [Hardware]
+category: "USB hub"
+order: 4
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/usb-hub/ordering.md

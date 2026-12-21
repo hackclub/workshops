@@ -6,7 +6,9 @@ authors:
   - name: "Hack Club"
 source: "https://highway.hackclub.com/advanced/design-guide"
 license: "MIT"
-topics: [Tools]
+ysws: highway
+topics: ["Hardware"]
+category: "Start here"
 languages: []
 difficulty: intermediate
 time: "45 minutes"

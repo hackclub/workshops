@@ -7,7 +7,7 @@ authors:
 source: "https://pathfinder.hackclub.com/"
 license: "none"
 topics: [Hardware]
-languages: [C++]
+tags: ["xiao rp2040"]
 difficulty: intermediate
 time: "4+ hours"
 thumbnail: "https://cdn.hackclub.com/01a29051-33b8-7dac-a613-9d6b3e7912df/rescue"

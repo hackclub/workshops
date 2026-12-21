@@ -7,6 +7,8 @@ authors:
 source: "https://workshops.hackclub.com/line_following_robot/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
+tags: ["esp32"]
+category: "Robotics"
 languages: ["C++"]
 difficulty: beginner
 time: "4-6 hours"

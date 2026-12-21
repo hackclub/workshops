@@ -10,6 +10,8 @@ source: "https://github.com/hackclub/highway/blob/main/app/views/guides/doublero
 license: "MIT"
 ysws: highway
 topics: [Hardware]
+tags: ["raspberry pi pico"]
+category: "Keyboards and macropads"
 difficulty: beginner
 time: "1 hour"
 imported: true

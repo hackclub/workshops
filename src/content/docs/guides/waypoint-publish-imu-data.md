@@ -7,7 +7,9 @@ authors:
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/guides/ros2-package-guide/imu.md"
 license: "MIT"
 ysws: waypoint
-topics: ["Robotics"]
+topics: ["Hardware"]
+category: "Robotics"
+order: 7
 languages: ["Python"]
 difficulty: advanced
 time: "3 hours"

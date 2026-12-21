@@ -6,6 +6,7 @@ authors:
   - { name: "karmanyaahm", github: "karmanyaahm" }
 source: "https://jams.hackclub.com/batch/sparkletilt-pcb"
 topics: [Hardware]
+tags: ["atmega"]
 languages: ["C"]
 difficulty: advanced
 time: "8 hours"

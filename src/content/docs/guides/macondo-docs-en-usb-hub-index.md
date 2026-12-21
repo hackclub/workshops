@@ -1,7 +1,9 @@
 ---
-title: USB Hub
+title: "USB hub: start here"
 description: Design your first custom USB hub PCB from scratch in EasyEDA, no electronics background needed. Start here to learn the EasyEDA editors before you build.
-topics: [Hardware]
+topics: [Hardware, CAD]
+category: "USB hub"
+order: 1
 difficulty: intermediate
 time: "6 hours total"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/usb-hub/index.md

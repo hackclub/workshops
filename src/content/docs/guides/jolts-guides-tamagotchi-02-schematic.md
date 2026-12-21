@@ -1,7 +1,9 @@
 ---
-title: "Tamagotchi: Schematic"
+title: "Tamagotchi console: Schematic"
 description: Draw the schematic for a Tamagotchi-style handheld game console.
-topics: [Hardware, Games]
+topics: [Hardware, Games, CAD]
+category: "Tamagotchi"
+order: 22
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/02-schematic.mdx
