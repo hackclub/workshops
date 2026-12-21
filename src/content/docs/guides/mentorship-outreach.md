@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/mentorship_outreach/"
 license: "CC BY-SA 4.0"
 topics: [Clubs]
+category: "Meetings and events"
 difficulty: beginner
 time: "45 minutes"
 imported: true

@@ -108,6 +108,6 @@ For project documentation, see [Keep a Useful Project Journal](/guides/trek-jour
 - [Hack Club Slack](https://hackclub.com/slack/): ask questions and share what you build with thousands of teenagers who code.
 - [Hack Club Jams](https://jams.hackclub.com) and the [Hack Club YouTube channel](https://www.youtube.com/@hackclubhq): more projects and recorded workshops.
 
-On this site, explore [Your first site](/guides/pixl-130-first-site/), [a Godot platformer](/guides/embassy-godot/), [a GameMaker platformer](/guides/embassy-gamemaker/), and [Write a README and Markdown files](/guides/markdown-files/).
+On this site, explore [Your first site](/guides/pixl-130-first-site/), [a Godot platformer](/guides/godot-platformer/), [a GameMaker platformer](/guides/make-a-game-in-gamemaker/), and [Write a README and Markdown files](/guides/markdown-files/).
 
 This list started from [Embassy's resources page](https://github.com/hackclub/embassy/blob/main/content/guides/more-resources.md), copyright (c) 2026 cloudglides. The source repository's [MIT License](https://github.com/hackclub/embassy/blob/main/LICENSE) is also included [here](/licenses/embassy-MIT.txt).

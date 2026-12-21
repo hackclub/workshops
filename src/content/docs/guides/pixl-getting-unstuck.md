@@ -7,7 +7,8 @@ license: MIT
 ysws: pixl
 credits:
   - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
-topics: [Tools]
+topics: ["Tools and resources"]
+category: "Other"
 difficulty: beginner
 time: "10 minutes"
 finish: false

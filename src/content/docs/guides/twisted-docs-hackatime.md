@@ -1,7 +1,8 @@
 ---
 title: "Hackatime"
 description: "Set up Hack Club's free coding-time tracker so your hours count toward projects."
-topics: [Tools]
+topics: ["Tools and resources"]
+category: "Software"
 difficulty: beginner
 time: "15 minutes"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Software/hackatime.md

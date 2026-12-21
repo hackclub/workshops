@@ -2,6 +2,7 @@
 title: "Running an Event"
 description: "How to run a Hack Club event, from planning through the day itself."
 topics: [Clubs]
+category: "Meetings and events"
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/guide/blob/main/docs/events/README.md

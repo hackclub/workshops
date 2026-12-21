@@ -2,6 +2,7 @@
 title: "Using with Vercel AI SDK"
 description: "Connect the Vercel AI SDK to Hack Club AI by swapping in the OpenRouter provider and base URL."
 topics: [AI]
+category: "Use AI in your apps"
 difficulty: beginner
 time: "15 minutes"
 source: https://github.com/hackclub/ai-docs/blob/main/guide/using-with-vercel-ai-sdk.md

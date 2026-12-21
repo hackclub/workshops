@@ -1,6 +1,6 @@
 ---
 title: "Hardware design tips"
-description: "General advice for planning and designing a hardware project."
+description: "Stasis guide: General Tips."
 type: guide
 authors:
   - name: "Hack Club"

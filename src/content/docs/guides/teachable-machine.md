@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/teachable_machine/"
 license: "CC BY-SA 4.0"
 topics: [AI]
+category: "Machine learning"
 difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28ff2-09fd-7f00-97a0-181cfae79ff1/0demo-3.png"

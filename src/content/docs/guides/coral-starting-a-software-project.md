@@ -7,7 +7,8 @@ authors:
 source: "https://coral.hackclub.com/docs/building/starting-a-software-project"
 license: "No license in the source repo"
 ysws: coral
-topics: ["Tools"]
+topics: ["Tools and resources"]
+category: "Software"
 languages: []
 difficulty: beginner
 time: "1 hour"
