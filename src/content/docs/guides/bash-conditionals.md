@@ -8,6 +8,7 @@ source: "https://bashed.hackclub.com/guides/bash-conditionals"
 license: "none"
 ysws: bashed
 topics: [Terminal]
+category: "Shell scripting"
 difficulty: beginner
 time: "30 minutes"
 imported: true

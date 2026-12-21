@@ -1,7 +1,9 @@
 ---
-title: "Installing additional packages"
+title: "Rice your Linux desktop 2: install more packages"
 description: "Install and configure extra packages on an Arch Linux desktop."
 topics: [Terminal]
+category: "Linux"
+order: 2
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/riceathon/blob/main/docs/better-guide/part-2/en-US.md

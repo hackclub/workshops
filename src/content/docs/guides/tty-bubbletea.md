@@ -8,6 +8,7 @@ source: "https://github.com/hackclub/tty/blob/main/guides/bubbletea.mdx"
 license: "MIT"
 ysws: tty
 topics: [Terminal]
+category: "Terminal apps"
 languages: ["Go"]
 difficulty: beginner
 time: "1 hour"

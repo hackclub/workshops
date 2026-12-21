@@ -6,7 +6,7 @@ authors:
   - { name: "1061999", github: "1061999" }
 source: "https://workshops.hackclub.com/remote_viewing_raspi/"
 license: "CC BY-SA 4.0"
-topics: ["Hardware", "Terminal"]
+topics: ["Hardware"]
 tags: ["raspberry pi"]
 category: "Raspberry Pi"
 languages: ["Bash"]

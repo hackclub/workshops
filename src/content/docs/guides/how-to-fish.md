@@ -8,6 +8,7 @@ source: "https://bashed.hackclub.com/guides/how-to-fish"
 license: "none"
 ysws: bashed
 topics: [Terminal]
+category: "Shell scripting"
 difficulty: beginner
 time: "2 hours"
 imported: true

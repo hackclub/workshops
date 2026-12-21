@@ -7,7 +7,8 @@ authors:
 source: "https://folktale.hackclub.com/guide/4"
 license: "No license in the source repo"
 ysws: folktale
-topics: ["Terminal"]
+topics: ["Software"]
+category: "Learn to code"
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"

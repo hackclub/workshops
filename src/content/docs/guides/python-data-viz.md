@@ -6,7 +6,8 @@ authors:
   - { name: "maddieWillett-boop", github: "maddieWillett-boop" }
 source: "https://workshops.hackclub.com/python_data_viz/"
 license: "CC BY-SA 4.0"
-topics: [Software]
+topics: ["Software"]
+category: "Data and charts"
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"

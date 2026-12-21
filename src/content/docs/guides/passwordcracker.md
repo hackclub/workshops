@@ -6,7 +6,8 @@ authors:
   - { name: "bajpai244", github: "bajpai244" }
 source: "https://workshops.hackclub.com/passwordcracker/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: ["Software"]
+category: "Security and ciphers"
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"
