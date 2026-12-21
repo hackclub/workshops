@@ -81,19 +81,19 @@ A topic is every topic any guide uses, so a topic with only one or two guides st
 
 ```json
 {
-  "slug": "guides/embassy-godot",
-  "title": "A platformer in Godot",
-  "description": "Build a small platformer with Godot 4.3 or newer, then export it to the web.",
-  "url": "https://guides.dino.icu/guides/embassy-godot/",
+  "slug": "guides/godot-platformer",
+  "title": "Jumpstart: Build a Godot Platformer",
+  "description": "Create a platformer game using Godot, beginner-friendly",
+  "url": "https://guides.dino.icu/guides/godot-platformer/",
   "external": null,
   "topics": ["Games"],
   "languages": ["GDScript"],
   "tags": [],
   "difficulty": "beginner",
-  "time": "4-6 hours",
-  "minutes": 240,
-  "ysws": "embassy",
-  "program": { "slug": "embassy", "name": "Embassy" }
+  "time": "100 minutes",
+  "minutes": 100,
+  "ysws": null,
+  "program": null
 }
 ```
 
