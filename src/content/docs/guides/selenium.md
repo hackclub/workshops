@@ -30,7 +30,7 @@ This workshop should take around **_30 minutes_** to complete.
 
 A complete video version of this workshop is also available, **click on the below image to open and see the video version!**
 
-<a href="https://www.youtube.com/watch?v=qn7OMo3WLYc&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=2" target="blank" ><img alt="youtube video image" src="img/youtubevideo.png"></img></a>
+<a href="https://www.youtube.com/watch?v=qn7OMo3WLYc&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=2" target="blank" ><img alt="youtube video image" src="/guides/selenium/youtubevideo.png"></img></a>
 
 Here are some digital timestamp, which will help you to navigate through different sections of this workshop!
 
@@ -179,7 +179,7 @@ Now go to your python file and simply **double click on it to run it!**
   After running the script your output will look something like this! **Click on the image to see the video.**
 
  <a href="https://www.youtube.com/watch?v=AJJ_qFYRmgo&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=3" target="blank" >
- <img src="img/loginpageopen.png" ></img>
+ <img src="/guides/selenium/loginpageopen.png" ></img>
  </a>
 
 Congrats! You have completed your first Selenium Automation.
@@ -216,7 +216,7 @@ XPaths will be used here to **_select the element with which our automation scri
 
 **The below video (click on the image to see the video) will explain to you how to copy various Xpaths and select web elements with them.**
 
- <a href="https://www.youtube.com/watch?v=sst49wuyKn0& list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=6&pbjreload=101" target="blank">  <img alt="copy xpath video" src="img/xpathvideo1.png" ></img>
+ <a href="https://www.youtube.com/watch?v=sst49wuyKn0& list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=6&pbjreload=101" target="blank">  <img alt="copy xpath video" src="/guides/selenium/xpathvideo1.png" ></img>
  </a>
  <br/>
 
@@ -309,7 +309,7 @@ You need to find the **_Tweet TextField_** and store it in a variable by using *
 Watch the below video to know how to find them!
 **_Finding XPath of these elements is a little bit tricky so watching the below video is highly advisable._**
 
-<a src="https://www.youtube.com/watch?v=-yQYCtXVvVc&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=7" target="blank" > <img alt="youtube video image"  src="./img/xpathvideo2.png" ></img> </a>
+<a src="https://www.youtube.com/watch?v=-yQYCtXVvVc&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=7" target="blank" > <img alt="youtube video image"  src="/guides/selenium/xpathvideo2.png" ></img> </a>
 
 Now you have watched the video and have a good understanding of how this thing is going to work!
 

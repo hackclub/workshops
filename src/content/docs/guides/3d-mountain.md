@@ -200,7 +200,7 @@ Congrats!!! You've completed the workshop! Pretty simple, right?
 
 ## Hacking
 
-![congratulations g.i.f](https://cdn.hackclub.com/rescue?url=https://cloud-1th3ydnib.vercel.app/2workshop_happy.gif)
+![congratulations g.i.f](https://web.archive.org/web/20250921043638im_/https://cloud-1th3ydnib.vercel.app/2workshop_happy.gif)
 
 Now that you've explored how to make a basic 3D mountain, the possibilities are endless. Real data scientists use Python, along with the tools you used in this workshop, to make complex data visualizations. Here are a few examples I came up with that you can try—but try finding some interesting things you can do in addition to these!
 

@@ -13,6 +13,19 @@ time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-bj4vorj8t.vercel.app/examplebot.png"
 imported: true
 ---
+
+:::note[Set up without Replit]
+The original steps use Replit. You can do the same on your own computer:
+
+1. Install [Node.js](https://nodejs.org) 20 or newer, then run `npm init -y` and `npm install discord.js`.
+2. Run the bot with `node --env-file=.env index.js`.
+3. The code below is written for an old discord.js. In current versions, pass intents to `new Discord.Client()`, listen for `messageCreate` instead of `message`, and turn on the Message Content intent for your bot in the Discord developer portal.
+
+Where the text says to add a secret, put `NAME=value` lines in a file called `.env` and keep that file out of Git.
+
+Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
+:::
+
 In this workshop, we're going to create a Discord bot that allows users to save custom messages that they can have the bot send at any time. By the end you will have programmed a sweet bot to add to your Discord server!
 
 <img src="https://cdn.hackclub.com/rescue?url=https://cloud-bj4vorj8t.vercel.app/examplebot.png" width="380" alt="Message Example">
