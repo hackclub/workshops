@@ -51,6 +51,6 @@ With your schematic wired up, it's time to lay it out as a physical board.
 
 <aside class="callout">
 
-Keep journaling as you build! See [Good Journaling](/journals) for what reviewers look for.
+Keep journaling as you build! Keep your journal entries short and specific, since that's what reviewers look for.
 
 </aside>

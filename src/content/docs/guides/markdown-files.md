@@ -1,244 +1,229 @@
 ---
-title: "Markdown Files"
-description: "Write good looking READMEs and journals in Markdown, from titles to tables."
+title: "Write a README and Markdown files"
+description: "Explain what your project does, show how to try and run it, and use Markdown for clear READMEs and project journals."
 type: guide
 authors:
   - { name: "Taran The Idiot" }
   - { name: "Alex Ren", github: "qcoral" }
+  - { name: "Hack Club", github: "hackclub" }
 credits:
   - { name: "Highway", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/highway" }
+  - { name: "Violet", for: "original README guide for Phantom", url: "https://github.com/purestellenium/phantom" }
+  - { name: "cloudglides", for: "original README guide for Embassy and MIT copyright holder (2026)", url: "https://github.com/cloudglides" }
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/markdown.md"
 license: "MIT"
-ysws: highway
 topics: [Tools]
+languages: [Markdown]
 difficulty: beginner
-time: "30 minutes"
+time: "45 minutes"
 last_checked: "2026-12-19"
 imported: true
 finish: false
 ---
 
-
-:::note[First written for Highway]
-Highway was a Hack Club program that has ended, so its points, tiers and prizes no longer apply. The guide itself still works.
+:::note[About the original source]
+Highway has ended, so its points, tiers and prizes no longer apply. The Markdown and README advice in this guide is still useful.
 :::
 
-Written by: @Taran The Idiot
----
+A README is the front page of a project. It should help someone understand what the project does, see it in action, and run it without guessing. Project journals use the same Markdown syntax to record progress and decisions.
 
-Hello! Here I will be teaching you how to write nice looking Readmes and Journals and how to use .md files.\
-This is different from the How To Ship tutorial in that this shows you how to write in markdowns whereas the other one teaches you how to properly ship your project.
+## Plan your README
 
-## Basics
+Before writing, answer these questions:
 
-First we go over the basic things you need to know when making a markdown
+- What does the project do, and who is it for?
+- What should someone see before they install it?
+- What steps work from a fresh clone?
+- What languages, frameworks, libraries or hardware did you use?
+- What choices, challenges or next steps would help a reader understand the project?
 
-### Titles
+A README usually includes a short description, a demo or screenshot, working run instructions, and a list of the main tools. Remove any section that does not apply to your project.
 
----
-Titles separate large chunks of text into sections.\
-Sure you can just make these the size of a normal line but that doesnt really do an effective job at separation, especially when some titles are more important than others.
+## Start with this template
 
-To add a title to your Markdown, put a hashtag before the title.\
-It should look like this: `# title`\
-Make sure there is a space between the hashtag and title, otherwise it will look like\
-#title\
-which is not what you want.
+Replace the bracketed notes with details and commands from your own project:
 
-To add stuff like subheadings, add more hashtags.\
-`## h2` `### h3` and so on and so forth.
+````md
+# Project name
 
-Its pretty easy once you get the hang of it.
+One or two sentences: what it does and who it is for.
 
+## Demo
 
+- Live demo: [link]
+- Video: [link]
+- Screenshot: ![Describe what the screenshot shows](path/to/image.png)
 
-### New Lines
+## Run it locally
 
----
-In Markdown, a single newline is usually treated like a space, so the text continues on the same paragraph when rendered. Start a new paragraph by leaving a blank line. To force a line break without starting a new paragraph, end the line with two spaces or a backslash.
+1. Clone the repository:
+   ```sh
+   git clone https://github.com/you/project.git
+   cd project
+   ```
+2. Install dependencies:
+   ```sh
+   [your install command]
+   ```
+3. Start the project:
+   ```sh
+   [your run command]
+   ```
 
+## How it works
+
+Explain the main parts of the project, a challenge you solved, or what you would build next.
+
+## Built with
+
+- [Language, framework, library, or hardware]
+````
+
+## Show the real commands
+
+Use commands that work for your project. For a Node project, for example, the commands might look like this:
+
+````md
+### Development
+
+1. Clone the source code:
+   ```sh
+   git clone https://github.com/phthallo/site-v1 && cd site-v1
+   ```
+2. Install the project's dependencies:
+   ```sh
+   bun install
+   ```
+3. Start the development server at `localhost:4321`:
+   ```sh
+   bun run dev
+   ```
+4. Build the site:
+   ```sh
+   bun run build
+   ```
+````
+
+A Node project might use `npm install` and `npm run dev` instead. Link to any extra tools or accounts a reader needs. Run the steps from a fresh clone before publishing them.
+
+## Markdown basics
+
+Markdown is plain text with a few symbols for headings, lists, links and other formatting. These patterns work in a README or a project journal.
+
+### Headings
+
+Use one `#` for the page title and more `#` characters for smaller sections. Put a space after the marks:
+
+```md
+# Project name
+## Installation
+### Troubleshooting
 ```
+
+### Paragraphs and line breaks
+
+A blank line starts a new paragraph. A single newline usually continues the same paragraph. To force a line break without starting a new paragraph, end the line with two spaces or a backslash:
+
+```md
 First line\
 Second line
 ```
-The backslash is written at the end of the first line. You can also use two spaces there, though trailing spaces can be hard to see in an editor.
 
-#### Paragraph breaks
+### Lists and checklists
 
-To create a break for a paragraph you just press enter twice
+Use hyphens for a bullet list and numbers for an ordered list:
+
+```md
+- First item
+- Second item
+
+1. First step
+2. Second step
 ```
-hi
 
-How are you?
+A task list uses square brackets. Put an `x` inside when a task is complete:
+
+```md
+- [ ] Add setup instructions
+- [x] Check the links
 ```
-You dont put a backward slash on the last line of a paragraph, it wont do anything and you will be able to see the slash in the markdown.
 
+### Links and images
 
-### Lists
+Put the link text in square brackets, then the destination in parentheses. Add `!` before an image link and describe what the image shows:
+
+```md
+[Hack Club](https://hackclub.com)
+![A screenshot of the project](https://example.com/screenshot.png)
+```
+
+Store images with the project or use a stable image host, and check that each link opens.
+
+### Inline code and code blocks
+
+Use one backtick around a short command or file name, and three backticks around a block. Add a language name after the opening marks to enable syntax highlighting:
+
+````md
+Run `bun install` to install dependencies.
+
+```sh
+bun run dev
+```
+````
+
+### Tables, quotes and dividers
+
+A table uses pipes between cells and a row of at least three hyphens under the headings:
+
+```md
+| Tool | Purpose |
+| --- | --- |
+| Git | Track changes |
+| Markdown | Format text |
+```
+
+Start a quote with `>` and a horizontal divider with three or more hyphens on a line by themselves:
+
+```md
+> Keep instructions short and specific.
 
 ---
-Lists are useful for things like BOMs, checklists, etc
-
-#### Normal Lists
-```
-- lists look like this
-- use dashes and a space to make lists
-- no need to use \ here
-```
-- it looks like this if you do it right
-- lists are really nice for organising things
-
-
-#### Numbered Lists
-```
-1. Numbered Lists are similar to normal lists
-2. instead of - you use x.
-3. where x is the number
-```
-1. It looks like this when you do it
-2. numbered lists are nice for outlining steps and other uses.
-
-
-#### Check Lists
-```
-- [ ] Check list
-- [x] its same as a normal list but with square brackets
-- [ ] Make sure there is a gap between the squares
-```
-- [ ] They look like this
-- [x] The x marks whether the box has been ticked
-
-
-
-### Links
-
----
-Links are useful for things like your bom or inspiration sections of your readme.\
-Being able to put a hyper link without cluttering your page because its 100 characters long is really nice to have.
-Format your links like so:\
-` [Alt text](https://hackclub.com)`\
-Alt text is the text that the link appears as.\
-[it looks like this](https://hackclub.com)
-
-
-### Images
-
-
----
-Images are formatted similar to links but with an ! in front
-```
-![alt text](https://raw.githubusercontent.com/hackclub/highway/main/app/views/guides/path/image.png)
-```
-alt text is the text that appears if the image breaks/doesnt work
-
-you can use stuff like cdn links instead of paths but I personally prefer putting all my images in an assets folder and then using a filepath to them instead since its faster than individually uploading and copy-pasting cdn links.
-
-### Tables
-
-
----
-To make a table in markdown, you need to use lines(idk what the real name is and no I will not google it). they look like this: |\
-you can find then near your enter/return key
-
-Tables are formatted as so:
-```
-|Column1|Column2|Column3|etc etc|
-|-------|-------|-------|-------|
-|cel data|coolio|stinky|not blank|
-|alpha|beta|stinkier||
-```
-Each column is separated by a |.\
-The headings have a row underneath them that contain dashes(-). you need at minimum 3 dashes for each cell here.\
-To leave a box blank you just leave it with nothing in between the |s
-
-A table done properly should look like this:
-|Column1|Column2|Column3|etc etc|
-|-------|-------|-------|-------|
-|cel data|coolio|stinky|not blank|
-|alpha|beta|stinkier||
-
-## Advanced/Extra stuff
-
-
-
-### Formatting
-
----
-Woah, you wanna put ilalics and make your text bold, add code blocks and quotes? well look no further.
-
-
-
-#### Italics (aka slanted text)
-
----
-To put your text in *italics*, you need to add * to each end.\
-Like so:\
-`*hi*`
-
-*This makes the text Italic.*
-
-
-
-#### Bold (thick text)
-
----
-To make your text **bold**, add ** to each end.\
-Like so:\
-`**hi**`
-
-**This makes your text bold**
-
-
-
-#### Horizontal rules
-
----
-Three or more hyphens on a line by themselves create a horizontal rule, which visually separates sections. They do not create a line break within a paragraph.
-
----
-
-
-
-#### Code Blocks
-
----
-You have seen throughout this guide where I add the raw code and the places I put it look different.\
-How do I do this?\
-Through codeblocks.
-
-To use a code block, put `s on either end of the line.\
-Like so:
-```
-`hi`
-You can find this above the tab button
-It is not an apostrophe
 ```
 
-To add a big block of code that takes up multiple lines like above, use ``` on the line above and line below\
-Like so:
-~~~
+## Before you submit
+
+- Read the README as someone who has never seen the project.
+- Follow the install and run steps from a fresh clone, and fix anything that fails.
+- Check that every demo and resource link works.
+- Store screenshots and other assets in the repository or use a stable host.
+- Make sure the README's description and claims match the project.
+
+## Sources and license
+
+This merged guide combines Markdown advice from the [Highway guide](https://github.com/hackclub/highway/blob/main/app/views/guides/markdown.md), README advice from Violet's [Phantom guide](https://github.com/purestellenium/phantom), and cloudglides' [Embassy README guide](https://github.com/hackclub/embassy/blob/main/content/guides/readme.md). The Hack Club MIT notice is retained below; the Embassy source's full MIT notice is preserved in [embassy-MIT.txt](/licenses/embassy-MIT.txt).
+
+## License
+
+```text
+MIT License
+
+Copyright (c) 2026 Hack Club
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
-hi
-You can write multiple lines of code here
-its good for showing snippets of code
-```
-~~~
-
-You can use ~ instead of ` but I find the second one easier to use.
-
-
-
-#### Quotes
-
----
-To add a quote, use > in front of the line with a space.\
-`> There are weirdos in every breed`
-
-> This makes the text look like this
-
-Good for quoting texts, paste statements, code and whatever else you want to do with it.
-
-That should be everything you need to know about markdowns.\
-If you feel I have missed something or want to add something yourself, dm `@Taran The Idiot` on slack or make a pr to add it.
-
-If I see more bad readmes after this, I will find you.

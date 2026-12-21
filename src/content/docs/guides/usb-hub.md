@@ -12,6 +12,10 @@ thumbnail: "https://cdn.hackclub.com/01a28ff2-e2b7-7a80-8e39-cdfd5e286081/0usb_h
 imported: true
 ---
 
+For a separate, more detailed EasyEDA Pro project, see the [USB Hub guide series](/guides/macondo-docs-en-usb-hub-index/).
+
+This two-port design uses a CoreChips SL2.1A USB hub IC and has no programmable MCU or firmware.
+
 
 
 ## Part 1: Get familiar with PCBs + Make a blueprint!
@@ -202,7 +206,7 @@ Now let's move into the PCB editor to make our board.
 
 ## Part 2: Turn your blueprint into a board and order it!
 
-_If you haven't built a schematic yet, do so in Part 1 above. Just in case you can start with the [Schematic](https://cdn.hackclub.com/rescue?url=https://cloud-1we5i4we0-hack-club-bot.vercel.app/1schematic_schematic-usb-hub-2-port-jam_2023-08-10.pdf) and the [EasyEDA source](https://cdn.hackclub.com/rescue?url=https://cloud-1we5i4we0-hack-club-bot.vercel.app/0sch_schematic-usb-hub-2-port-jam_2023-08-10.json) we're starting with. Want to see the final result of this project? Here's a link to the final [EasyEDA Design](https://example.com)_
+_If you haven't built a schematic yet, do so in Part 1 above. You can also start with the [schematic PDF](https://cdn.hackclub.com/rescue?url=https://cloud-1we5i4we0-hack-club-bot.vercel.app/1schematic_schematic-usb-hub-2-port-jam_2023-08-10.pdf) and download the [EasyEDA schematic source JSON](https://cdn.hackclub.com/rescue?url=https://cloud-1we5i4we0-hack-club-bot.vercel.app/0sch_schematic-usb-hub-2-port-jam_2023-08-10.json)._ 
 
 # Building the board!
 

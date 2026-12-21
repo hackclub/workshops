@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/reference/set-up-ubuntu-for-ros.md"
 license: "MIT"
 ysws: waypoint
-topics: [Robotics, Tools]
+topics: [Tools]
 languages: [Bash]
 difficulty: beginner
 time: "30 minutes"

@@ -8,7 +8,7 @@ credits:
   - { name: "Hardware Codex", for: "Hack Club hardware docs, the source of this guide", url: "https://github.com/qcoral/hardware-docs" }
 source: "https://github.com/qcoral/hardware-docs/blob/main/site/src/content/docs/design/part-sourcing.md"
 license: "MIT"
-topics: [Hardware]
+topics: [Tools]
 difficulty: beginner
 time: "30 minutes"
 imported: true
@@ -17,13 +17,13 @@ finish: false
 
 Welcome to part sourcing! Here's a ton of tips for you to optimize your part selection & costs!
 
-If you're ever unsure of your BOM, send it in #highway! People can definitely help you pick better parts and make better decisions.
+If you're unsure about a bill of materials, ask in a hardware community or get feedback from an experienced builder.
 
 _author's note: this guide is slightly catered towards Hack Club specific things in some parts, notably on the "don't" section and just general frugality. I think if you're buying parts solo its good to just get extra things to play around with, but do that on your own money!_
 
 ## Overview
 
-When picking parts, PLEASE be resourceful! Make the most out of every dollar and don't take the entire budget just because you can. Every dollar you save goes towards the next program
+When picking parts, be resourceful. Make the most out of every dollar without buying more than your project needs. Every dollar you save can go toward future projects.
 
 #### Do's
 
@@ -37,6 +37,8 @@ When picking parts, PLEASE be resourceful! Make the most out of every dollar and
 - Buy a $40 module on amazon instead of waiting 2 weeks to get it for $5 instead
 
 At the end, everything should be in a BOM with links to specific parts.
+
+See [Make a Bill of Materials](/guides/make-a-bom/) for a practical format, then compare options in the [ordering guide](/guides/ordering-your-pcb/).
 
 ## Specific parts
 

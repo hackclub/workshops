@@ -6,7 +6,7 @@ authors:
   - { name: "quackduck", github: "quackduck" }
 source: "https://workshops.hackclub.com/shared_clipboard/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: [Software]
 languages: ["Go", "Bash"]
 difficulty: intermediate
 time: "1 hour 15 minutes"

@@ -9,6 +9,8 @@ source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/02-kicad
 license: "No license in the source repo"
 ---
 
+This series uses a Raspberry Pi Pico (RP2040) as its controller.
+
 ### Install KiCAD
 
 - Download and install the latest version of KiCAD from

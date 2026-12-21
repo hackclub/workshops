@@ -1,71 +1,67 @@
 ---
-title: "Assembling your Sprig (HW rev. 1.0)"
-description: "Assemble a Sprig handheld console from its PCB, buttons, screen and plastic layers (hardware rev. 1.0)."
+title: "Assemble your Sprig"
+description: "Assemble a Sprig handheld console, with parts and steps for hardware revisions 1.0 and 1.1."
 topics: [Hardware]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/sprig/blob/main/docs/assembly/v1.0.md
+credits:
+  - { name: "Sprig", for: "revision 1.1 assembly differences", url: "https://github.com/hackclub/sprig/blob/main/docs/assembly/v1.1.md" }
 license: "No license in the source repo"
 ---
 
-Your Sprig console is a piece of open source hardware and can also be used as a hardware development kit (all the unused GPIO pins are broken out!). We made it into a game console and invite you to enjoy it as such. But we encourage you to make it something else.
+Your Sprig console is open-source hardware and can also be used as a hardware development kit. These instructions cover both Sprig hardware revisions. Identify your board's revision before choosing parts and following the variant steps.
 
-Below are instructions for assembling your Sprig console.
+## Parts by revision
 
-These steps are for hardware revision 1.0. If your board is revision 1.1, follow the [revision 1.1 assembly guide](/guides/sprig-v1-1/) instead; some parts and assembly details differ.
+| Part | Revision 1.0 | Revision 1.1 |
+| --- | --- | --- |
+| Sprig PCB | 1 | 1 |
+| LCD screen | 1 | 1 |
+| Raspberry Pi Pico | 1 | 1 |
+| Clear backings | 4 (two with D-pad cutouts, two solid) | 4 (two with D-pad cutouts, two solid) |
+| Tactile button switches | 10 (use 8; 2 are spare) | 8 |
+| Screen hardware | 2 spacers, 2 M2×14 mm screws, 2 hex nuts | Not listed for this revision |
+| Backing hardware | 8 M2×10 mm screws, 8 hex nuts, Allen key | 8 M2×10 mm screws, 8 hex nuts, Allen key |
+| USB adapter or cable | 1 | 1 |
+| AAA batteries | 2 | 2 |
 
-## Contents
+Both revisions may include extra hardware.
 
-![Parts of game console laid out on a wooden table](https://cdn.hackclub.com/01a28ff1-7045-7c55-8e59-33cbdbefcb96/4everything.jpg)
-
-| Quantity | Item                                                                      |
-| -------- | ------------------------------------------------------------------------- |
-| 1        | Sprig PCB                                                                 |
-| 1        | LCD screen                                                                |
-| 1        | Raspberry Pi Pico                                                         |
-| 4        | clear backings (2 with D-pad cutouts, 2 solid)                            |
-| 1        | bag of 10 tactile button switches                                         |
-| 1        | bag of hardware for screen (2 spacers, 2 M2\*14mm screws, 2 hex nuts)\*    |
-| 1        | bag of hardware for backings (8 M2\*10mm screws, 8 hex nuts, allen key)\* |
-| 1        | adapter or micro-USB cable                                                |
-| 1        | bag of 2 AAA batteries                                                    |
-
-\* May include extra hardware.
-
-## Instructions
+## Assembly
 
 1. Connect the LCD screen to the pins on the top of the board.
 
-![Photo of a PCB with LCD attached](https://cdn.hackclub.com/01a28ff1-728a-7ad6-ac01-e3a87b6dc58e/2lcd-no-spacers.jpg)
+   ![Photo of the Sprig LCD connected to its PCB](https://cdn.hackclub.com/01a28ff1-728a-7ad6-ac01-e3a87b6dc58e/2lcd-no-spacers.jpg)
 
-2. Add spacers, put the longer screws through the holes, and screw the nuts on the back side.
+2. **Revision 1.0 only:** add the spacers, put the longer screws through the holes, and secure them with the nuts. Revision 1.1 does not list separate screen spacers or screws.
 
-![Photo of an LCD assembled with screws and spacers](https://cdn.hackclub.com/01a28ff1-74d2-73d9-bded-121954cbb2dc/1screws-through-spacers.jpg)
+   ![Photo of the Sprig LCD mounted with spacers and longer screws](https://cdn.hackclub.com/01a28ff1-74d2-73d9-bded-121954cbb2dc/1screws-through-spacers.jpg)
 
-3. Put 4 buttons in corresponding holes on each side of the board. You'll have 2 extra buttons.
+3. Put four buttons in the corresponding holes on each side of the board. Revision 1.0 includes two spare buttons.
 
-![Photo of a single button on a PCB](https://cdn.hackclub.com/01a28ff1-77a0-7dcb-ac9f-3e22ff490830/0singlebutton.jpg)
+   ![Photo of a tactile button on the Sprig PCB](https://cdn.hackclub.com/01a28ff1-77a0-7dcb-ac9f-3e22ff490830/0singlebutton.jpg)
 
-![Photo of a PCB with an LCD and 8 buttons](https://cdn.hackclub.com/01a28ff1-7aa7-7bf0-995c-bffc3b46fe2e/5all-buttons.jpg)
+   ![Photo of the Sprig PCB with its LCD and eight buttons installed](https://cdn.hackclub.com/01a28ff1-7aa7-7bf0-995c-bffc3b46fe2e/5all-buttons.jpg)
 
-4. Turn the board over, and put the clear backings on. The first piece should have a D-pad cutout; the solid piece should be on top. The screw holes and D-pad cutout may need to be cleared out. Make sure to peel off the protective film on the front and back of each piece.
+4. Turn the board over and put on the clear backings. Place a piece with a D-pad cutout first and a solid piece above it. Clear any blocked screw holes or cutouts and peel the protective film from both sides.
 
-![Photo of a protective plastic film being peeled off of an acrylic piece](https://cdn.hackclub.com/01a28ff1-7d4a-71d2-b6fa-f4656fca4aa7/3peel-plastic.jpg)
+   ![Photo of protective film being peeled from a Sprig backing](https://cdn.hackclub.com/01a28ff1-7d4a-71d2-b6fa-f4656fca4aa7/3peel-plastic.jpg)
 
-![Photo of a piece of plastic with a D-pad cutout on a PCB](https://cdn.hackclub.com/01a28ff1-8018-78a1-936f-31cce1aa87b7/4backing1.jpg)
+   ![Photo of a D-pad backing placed on the Sprig PCB](https://cdn.hackclub.com/01a28ff1-8018-78a1-936f-31cce1aa87b7/4backing1.jpg)
 
-![Photo of two plastic pieces stacked atop a PCB](https://cdn.hackclub.com/01a28ff1-833f-7700-8e4d-aa8e9f33cceb/3backing2.jpg)
+   ![Photo of two clear Sprig backings stacked on the PCB](https://cdn.hackclub.com/01a28ff1-833f-7700-8e4d-aa8e9f33cceb/3backing2.jpg)
 
-5. Put the shorter screws in holes and add nuts on the top side of the board. Tighten using the allen key provided. Repeat for the clear backings on the other side.
+5. Put the shorter screws through the backing holes and add nuts on the top side. Tighten with the included Allen key. Repeat for the backing on the other side.
 
-![Four screws securing 2 pieces of plastic to a PCB](https://cdn.hackclub.com/01a28ff1-859f-7b3c-ac87-a0acd3fe06c4/2backing-withscrews.jpg)
+   ![Photo of screws securing the clear backings to a Sprig PCB](https://cdn.hackclub.com/01a28ff1-859f-7b3c-ac87-a0acd3fe06c4/2backing-withscrews.jpg)
 
-6. Put in the Raspberry Pi Pico, with the USB port facing the outside edge of the board.
+6. Install the Raspberry Pi Pico. **Revision 1.0:** face its USB port toward the outside edge of the board. **Revision 1.1:** face the USB port toward the top of the Sprig; it is difficult to remove the Pico after installation, so check the orientation first.
 
-![Photo of a PCB](https://cdn.hackclub.com/01a28ff1-8858-705e-aad3-258c5214745a/0pico.jpg)
+   ![Photo showing the Raspberry Pi Pico installed in a Sprig PCB](https://cdn.hackclub.com/01a28ff1-8858-705e-aad3-258c5214745a/0pico.jpg)
 
-7. Put in 2 AAA batteries.
+7. Insert the two AAA batteries.
 
-![Photo of an assembled handheld game console](https://cdn.hackclub.com/01a28ff1-8b26-75f9-ba84-bf89bb19b11f/0img_1613.jpg)
+   ![Photo of an assembled Sprig handheld game console](https://cdn.hackclub.com/01a28ff1-8b26-75f9-ba84-bf89bb19b11f/0img_1613.jpg)
 
-**Now you can start uploading games to your Sprig! See the [upload guide](../UPLOAD.md) for instructions on how to set up your Raspberry Pi Pico.** ➡️
+When assembly is complete, follow the [Sprig upload guide](/guides/sprig-upload/) to set up the Raspberry Pi Pico and upload a game.

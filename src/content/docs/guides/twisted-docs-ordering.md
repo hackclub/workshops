@@ -30,6 +30,6 @@ Before checking out, double-check the Bill of Materials page — make sure every
 
 <aside class="callout">
 
-Once your order is placed, keep journaling while you wait and while you assemble/test the board when it arrives. See [Good Journaling](/journals) for what reviewers look for, and check the current Twisted site for any program-specific shipping instructions.
+Once your order is placed, keep journaling while you wait and while you assemble/test the board when it arrives. Keep your journal entries short and specific, since that's what reviewers look for, and check the current Twisted site for any program-specific shipping instructions.
 
 </aside>

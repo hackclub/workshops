@@ -1,5 +1,5 @@
 ---
-title: "A platformer in Godot 4"
+title: "Embassy: Godot 4 Platformer"
 description: "Build a small Godot 4 platformer with CharacterBody2D, scenes, and a web export."
 type: guide
 authors:

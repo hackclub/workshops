@@ -6,7 +6,7 @@ authors:
   - { name: "raz8153", github: "raz8153" }
 source: "https://workshops.hackclub.com/py_christmas/"
 license: "CC BY-SA 4.0"
-topics: [Graphics]
+topics: [Software]
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"

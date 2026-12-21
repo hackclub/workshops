@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/guides/ros2-package-guide/workspace.md"
 license: "MIT"
 ysws: waypoint
-topics: [Robotics, Tools]
+topics: [Robotics]
 languages: [Bash, Python]
 difficulty: intermediate
 time: "1-2 hours"

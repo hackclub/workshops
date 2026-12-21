@@ -6,7 +6,7 @@ authors:
   - { name: "polytroper", github: "polytroper" }
 source: "https://workshops.hackclub.com/vigenere_cipher/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: [Software]
 languages: ["Python"]
 difficulty: beginner
 time: "2 hours"

@@ -13,6 +13,8 @@ last_checked: "2026-12-20"
 
 When a guide stops being enough, these are good places to keep learning. Everything here is free to use (some sites ask you to sign up first). Each topic has its own section, so jump to the one you're working on.
 
+New to workshops? Read the [Preface](/guides/preface/) for a few useful reminders before you start.
+
 Found something great that isn't here? [Add it](/docs/write/update/): this list is meant to grow.
 
 ## Web
@@ -49,6 +51,10 @@ On this site: [HTML Basics](/guides/guide-to-web-dev-01-html-basics/), [CSS Basi
 - [Adafruit Learn](https://learn.adafruit.com/) and [SparkFun tutorials](https://learn.sparkfun.com/tutorials): beginner-friendly wiring and component explanations.
 - [Arduino docs](https://docs.arduino.cc/) and [Raspberry Pi documentation](https://www.raspberrypi.com/documentation/): the official guides for both boards.
 - [Falstad circuit simulator](https://www.falstad.com/circuit/): try a circuit in your browser before you build it.
+
+On this site, start with [Starting a hardware project](/guides/coral-starting-a-hardware-project/). For design feedback and references, see [Stasis design tips](/guides/stasis-design-tips/) and [Stasis design resources](/guides/stasis-design-resources/). The Stasis pages were written for that program, so check current program requirements before using any program-specific advice.
+
+When you are ready to source and order parts, see [Sourcing parts](/guides/stasis-sourcing-parts/), the general [PCB ordering guide](/guides/hardware-codex-ordering/), and [Ordering your PCB](/guides/ordering-your-pcb/). For a parts list, use [Make a Bill of Materials](/guides/make-a-bom/). These guides include examples from their original programs; check current rules and prices before ordering.
 
 ## CAD and 3D printing
 
@@ -92,11 +98,15 @@ On this site: start with [Learn how to use an API](/guides/learn-how-to-use-an-a
 - [Choose a License](https://choosealicense.com/): help choosing an open-source licence.
 - [Git reference](https://git-scm.com/docs), [Learn Git Branching](https://learngitbranching.js.org) (a visual game) and [GitHub Skills](https://skills.github.com) (hands-on courses on GitHub).
 
-On this site: [Markdown Files](/guides/markdown-files/) and [Write a README](/guides/write-a-readme/).
+On this site: [Write a README and Markdown files](/guides/markdown-files/).
+
+For project documentation, see [Keep a Useful Project Journal](/guides/trek-journaling/). It was written for Trek, so treat its review requirements as program-specific.
 
 ## Hack Club
 
 - [Hack Club Slack](https://hackclub.com/slack/): ask questions and share what you build with thousands of teenagers who code.
 - [Hack Club Jams](https://jams.hackclub.com) and the [Hack Club YouTube channel](https://www.youtube.com/@hackclubhq): more projects and recorded workshops.
+
+On this site, explore [Your first site](/guides/pixl-130-first-site/), [a Godot platformer](/guides/embassy-godot/), [a GameMaker platformer](/guides/embassy-gamemaker/), and [Write a README and Markdown files](/guides/markdown-files/).
 
 This list started from [Embassy's resources page](https://github.com/hackclub/embassy/blob/main/content/guides/more-resources.md), copyright (c) 2026 cloudglides. The source repository's [MIT License](https://github.com/hackclub/embassy/blob/main/LICENSE) is also included [here](/licenses/embassy-MIT.txt).

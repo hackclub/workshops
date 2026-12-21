@@ -7,7 +7,7 @@ authors:
 source: "https://github.com/hackclub/go-ship/blob/main/public/guides/taskfile.md"
 license: "MIT"
 ysws: go-ship
-topics: [Tools, Terminal]
+topics: [Software]
 languages: [Go, YAML, Bash]
 difficulty: beginner
 time: "30 minutes"

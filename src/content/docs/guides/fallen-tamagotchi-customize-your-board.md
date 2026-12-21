@@ -11,8 +11,11 @@ topics: ["Hardware"]
 languages: []
 difficulty: beginner
 time: "15 minutes"
+build_next: [fallen-later-design-a-case]
 imported: true
 ---
+
+These finishing steps apply to the Seeed XIAO ESP32-C3 Tamagotchi PCB.
 
 ## Add silkscreen
 

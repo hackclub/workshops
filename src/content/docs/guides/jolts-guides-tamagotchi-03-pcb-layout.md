@@ -1,13 +1,15 @@
 ---
 title: "Tamagotchi: PCB layout"
 description: Place and arrange the parts on the handheld Tamagotchi board.
-topics: [Hardware, Games, CAD]
+topics: [Hardware, Games]
 difficulty: advanced
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/03-pcb-layout.mdx
 license: "No license in the source repo"
 build_next: [jolts-guides-tamagotchi-04-footprint-fixes]
 ---
+
+This PCB layout is for the Seeed XIAO ESP32-C3 Tamagotchi board.
 
 :::caution[100 × 100 mm, max]
 Your finished board must fit within 100 × 100 mm - lay everything out

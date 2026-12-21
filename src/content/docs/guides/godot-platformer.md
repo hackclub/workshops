@@ -1,5 +1,5 @@
 ---
-title: "Build a Godot Platformer Game (Jumpstart)"
+title: "Jumpstart: Build a Godot Platformer"
 description: "Create a platformer game using Godot, beginner-friendly"
 type: jam
 authors:

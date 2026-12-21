@@ -1,13 +1,12 @@
 ---
-title: "Stasis: Design resources"
+title: "Hardware design resources"
 description: "Here's a general list of resources & links that may be useful to you!"
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/stasis/blob/main/app/dashboard/help/content/design-resources.mdx"
 license: "No license in the source repo"
-ysws: stasis
-topics: ["Hardware"]
+topics: [Tools]
 difficulty: beginner
 time: "30 minutes"
 finish: false

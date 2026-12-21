@@ -8,13 +8,16 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guid
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
-languages: ["Arduino"]
+languages: [C++]
 difficulty: intermediate
 time: "1 hour"
+build_next: [fallen-firmware-make-it-react]
 imported: true
 ---
 
 ## Includes and Hardware Configuration
+
+This C++ firmware example targets the Seeed XIAO ESP32-C3.
 
 Add the required includes and configure the display and pin constants.
 

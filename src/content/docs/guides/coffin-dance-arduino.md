@@ -7,7 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/coffin_dance_arduino/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
-languages: ["C", "Go"]
+languages: ["C++"]
 difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28fe8-adeb-74b6-9172-af5be9e78e90/0thumbnail.png"
@@ -17,6 +17,8 @@ imported: true
 _Want to build this & get your arduino for free? High schoolers in the US can get an electronics kit for free through The Bin._
 
 # Meme Songs with Arduino
+
+This workshop uses an Arduino-compatible board and C++ sketches in Tinkercad.
 
 ![thumbnail](https://cdn.hackclub.com/01a28fe8-adeb-74b6-9172-af5be9e78e90/0thumbnail.png)
 
@@ -29,11 +31,11 @@ We are going to use Tinkercad's interactive circuit builder, which is excellent;
 **What You'll Learn**
 
 - How to wire a circuit, taking into account ground/power/signal
-- How to code in the Arduino C language
+- How to code in C++ for Arduino
 
 **What You'll Need**
 
-- Extremely basic knowledge of any programming language, does not have to be Arduino C
+- Extremely basic knowledge of any programming language; it does not have to be C++
 - Basic knowledge of music notes
 
 **Final Circuit**
@@ -124,7 +126,7 @@ Remember the code window toggle button in the blue rectangle in the picture earl
 
 We're now ready to start coding! Go ahead and delete everything in the window and type out the following:
 
-```c
+```cpp
 void setup() {
     
 }
@@ -149,7 +151,7 @@ In the `setup()` function, we have to do 2 things:
 
 To do this, we need to specify that both those pins are going to be outputs, not inputs (since we're transmitting sound *from* the Arduino *to* the piezos):
 
-```c
+```cpp
 void setup() {
   pinMode(6, OUTPUT);
   pinMode(7, OUTPUT);
@@ -160,7 +162,7 @@ There are multiple pin modes besides OUTPUT, we just won't use them for this wor
 
 Let's try making some basic sounds! In the `loop()` function, add the following and hit the **Start Simulation** button when done. You should hear one note being played repeatedly!
 
-```c
+```cpp
 void loop() {
     tone(6, 261, 1000);
     delay(1000);
@@ -179,7 +181,7 @@ Line by line:
 
 Now, the point of having two piezos is for the sound to alternate between them! To do this, we need to keep track of the current speaker being used. Go ahead and add a variable that does this at the very top of the file, we'll come back to it later:
 
-```c
+```cpp
 int currentSpeaker = 6;
 
 void setup()
@@ -199,7 +201,7 @@ This code works, and we can by all means create a song with this, but typing out
 
 Let's create a new function underneath `setup()` , called `play()` that takes in two values, hertz and wait time in milliseconds. 
 
-```c
+```cpp
 void play(float hz, int wait) {
     
 }
@@ -207,7 +209,7 @@ void play(float hz, int wait) {
 
 Let's also assume we're only going to be using the piezo on pin 6 for now. Add the following inside the `play()` function:
 
-```c
+```cpp
 void play(float hz, int wait) {
   tone(6, hz, 1000);
   delay(200);
@@ -220,7 +222,7 @@ What did we do here? Since we're only using the piezo on pin 6, why do we have t
 
 Let's test this function out! Delete all the code inside `loop()` , and add this instead:
 
-```c
+```cpp
 void loop() {
   play(261, 500);
 }
@@ -230,7 +232,7 @@ Hit the **Start Simulation** button, and you should hear a note playing repeated
 
 How can we modify this now to alternate sounds between both piezos? Using [`if` statements](https://www.programiz.com/c-programming/c-if-else-statement)! Modify your `play()` function as below:
 
-```c
+```cpp
 void play(float hz, int wait) {
 
   tone(currentSpeaker, hz, 1000);
@@ -254,7 +256,7 @@ Hit **Start Simulation** once more and you should see the sounds alternating fro
 
 The hard part is done, let's make some music now! Referring to this link with all the possible notes and frequencies, here's how to play the coffin dance (replace `loop()` contents):
 
-```c
+```cpp
 void loop() {
 
   play(329, 200); // F-4

@@ -1,13 +1,15 @@
 ---
 title: "Tamagotchi: Schematic"
 description: Draw the schematic for a Tamagotchi-style handheld game console.
-topics: [Hardware, Games, CAD]
+topics: [Hardware, Games]
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/02-schematic.mdx
 license: "No license in the source repo"
 build_next: [jolts-guides-tamagotchi-03-pcb-layout]
 ---
+
+This schematic uses a Seeed XIAO ESP32-C3.
 
 The schematic is the circuit as an idea: which pin connects to what, and
 why. Everything you draw here becomes the PCB in the next page.

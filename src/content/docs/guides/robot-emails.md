@@ -6,7 +6,7 @@ authors:
   - { name: "rohan-bansal", github: "rohan-bansal" }
 source: "https://workshops.hackclub.com/robot_emails/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: [Software]
 languages: ["Python", "Go"]
 difficulty: beginner
 time: "45-60 minutes"

@@ -8,7 +8,7 @@ credits:
   - { name: "Hardware Codex", for: "Hack Club hardware docs, the source of this guide", url: "https://github.com/qcoral/hardware-docs" }
 source: "https://github.com/qcoral/hardware-docs/blob/main/site/src/content/docs/design/design-tips.md"
 license: "MIT"
-topics: [CAD]
+topics: [Tools, Hardware]
 difficulty: beginner
 time: "30 minutes"
 imported: true
@@ -23,7 +23,7 @@ Here are some tips on designing your own projects! They don't come in any partic
 
 <div style="display: flex; justify-content: center;">
 
-| Rounded corners                                                                                                                                                   | Unounded corners                                                                                                                                                |
+| Unrounded corners                                                                                                                                                | Rounded corners                                                                                                                                                   |
 | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | <img src="https://cdn.hackclub.com/019c6d97-18f2-72fa-b7ee-22e6db8c282e/image.png" alt="Unrounded corners" style="max-height: 35vh; width: auto; height: auto" /> | <img src="https://cdn.hackclub.com/019c6d98-dc58-7ecf-b45a-8c166a1c9a0f/image.png" alt="Rounded corners" style="max-height: 35vh; width: auto; height: auto" /> |
 

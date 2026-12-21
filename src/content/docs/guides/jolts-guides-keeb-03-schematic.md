@@ -9,6 +9,8 @@ source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/03-schem
 license: "No license in the source repo"
 ---
 
+This series uses a Raspberry Pi Pico (RP2040) as its controller.
+
 The schematic is where you define all the electrical connections. Think
 of it as the wiring diagram before you worry about physical placement.
 

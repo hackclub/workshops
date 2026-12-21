@@ -1,20 +1,21 @@
 ---
-title: "Stasis: Sourcing parts"
-description: "Welcome to part sourcing! This guide offers optimization tips for part selection and budgeting. Submit BOMs to #highway on Slack for community feedback."
+title: "Sourcing parts"
+description: "Practical advice for comparing parts, vendors, regional availability, and costs."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/stasis/blob/main/app/dashboard/help/content/sourcing-parts.mdx"
 license: "No license in the source repo"
-ysws: stasis
-topics: ["Hardware"]
+topics: [Tools]
 difficulty: beginner
 time: "30 minutes"
 finish: false
 imported: true
 ---
 
-Welcome to part sourcing! This guide offers optimization tips for part selection and budgeting. Submit BOMs to #highway on Slack for community feedback.
+Compare specifications, availability, shipping, and total cost before choosing parts. If you have a bill of materials, ask a hardware community or experienced builder to review it.
+
+See [Make a Bill of Materials](/guides/make-a-bom/) for a practical format to track parts and cost.
 
 ## Do's and Don'ts
 

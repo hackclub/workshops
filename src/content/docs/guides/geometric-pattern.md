@@ -27,7 +27,7 @@ What you'll build
 
 Links to a live demo and the final code below. This workshop should take around 1 hour.
 
-[Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/geometric-pattern/final) · [Live Demo](http://prophetorpheus.github.io/geometric_pattern/) · [Animated demo on this site](/demos/geometric-pattern/)
+[Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/geometric-pattern/final) · [Live Demo](http://prophetorpheus.github.io/geometric_pattern/)
 
 _Warning: the following demo involves flashing colors and is not recommended for those with a history of epilepsy._ There's also an [animated demo][animated_live_demo].
 
