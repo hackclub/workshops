@@ -1,5 +1,5 @@
 ---
-title: "Custom Devboard"
+title: "Design an RP2040 devboard"
 description: "A guide on how to make your own RP2040 Devboard"
 type: guide
 authors:
@@ -8,7 +8,8 @@ authors:
 source: "https://github.com/hackclub/forge/blob/main/guides/devboard/guide.md"
 license: "none"
 ysws: forge
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 tags: ["rp2040"]
 difficulty: intermediate
 time: "4+ hours"

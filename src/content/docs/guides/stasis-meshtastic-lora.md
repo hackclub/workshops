@@ -1,5 +1,5 @@
 ---
-title: "Stasis: Meshtastic LoRa Board"
+title: "Make a Meshtastic LoRa board"
 description: "Hello! In this guide, you will create a custom Meshtastic-enabled LORA board with a microcontroller, antenna, radio chip, and other things."
 type: guide
 authors:
@@ -7,7 +7,8 @@ authors:
 source: "https://github.com/hackclub/stasis/blob/main/app/starter-projects/content/meshtastic-lora.mdx"
 license: "No license in the source repo"
 ysws: stasis
-topics: ["Hardware"]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 tags: ["esp32-s3", "meshtastic"]
 difficulty: intermediate
 time: "1 hour"
