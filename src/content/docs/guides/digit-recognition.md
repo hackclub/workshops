@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/digit_recognition/"
 license: "CC BY-SA 4.0"
 topics: [AI]
+category: "Machine learning"
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"

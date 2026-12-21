@@ -4,7 +4,8 @@ description: Project-YSWS's article on planning and writing a useful guide.
 type: guide
 source: "https://github.com/hackclub/Project-YSWS/blob/master/src/content/overview/guide.md"
 license: none
-topics: [Writing]
+topics: ["Tools and resources"]
+category: "Other"
 difficulty: beginner
 time: "30 minutes"
 ---

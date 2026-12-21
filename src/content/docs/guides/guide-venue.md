@@ -2,6 +2,8 @@
 title: "Venue Hunting"
 description: "How to find and book a venue for your Hack Club event."
 topics: [Clubs]
+category: "Start a club"
+order: 2
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/guide/blob/main/docs/events/venue.md

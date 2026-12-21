@@ -2,6 +2,7 @@
 title: "2. Scheduled Meetings"
 description: "Install the Slash-Z Google Calendar add-on and schedule Zoom meetings for your club."
 topics: [Clubs]
+category: "Meetings and events"
 difficulty: beginner
 time: "15 minutes"
 source: https://github.com/hackclub/slash-z-guide/blob/main/guide/2_scheduled_meetings.md

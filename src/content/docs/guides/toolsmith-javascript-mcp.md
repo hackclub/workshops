@@ -5,7 +5,8 @@ type: guide
 source: "https://toolsmith.hackclub.com/guide-js.html"
 license: none
 ysws: toolsmith
-topics: [AI, APIs]
+topics: ["AI", "Web"]
+category: "Use AI in your apps"
 languages: [JavaScript]
 difficulty: intermediate
 time: "2 hours"

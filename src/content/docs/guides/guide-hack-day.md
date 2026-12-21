@@ -2,6 +2,7 @@
 title: "Hack Days"
 description: "A suggested schedule and plan for running a Hack Day."
 topics: [Clubs]
+category: "Meetings and events"
 difficulty: beginner
 time: "3 hours"
 source: https://github.com/hackclub/guide/blob/main/docs/meetings/hack_day.md

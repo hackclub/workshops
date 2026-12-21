@@ -2,6 +2,8 @@
 title: "Teacher Sponsor and Space"
 description: "How to find a teacher sponsor and a meeting space for your school Hack Club."
 topics: [Clubs]
+category: "Start a club"
+order: 1
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/guide/blob/main/docs/plan/teacher_sponsor.md

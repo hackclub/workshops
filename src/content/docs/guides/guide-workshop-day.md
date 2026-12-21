@@ -2,6 +2,7 @@
 title: "Workshop Days"
 description: "A suggested schedule and plan for a Hack Club workshop day."
 topics: [Clubs]
+category: "Meetings and events"
 difficulty: beginner
 time: "2 hours"
 source: https://github.com/hackclub/guide/blob/main/docs/meetings/workshop_day.md
