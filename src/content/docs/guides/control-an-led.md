@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/control_an_led/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
+tags: [IoT, Cayenne, Raspberry Pi]
 difficulty: beginner
 time: "30 minutes"
 imported: true

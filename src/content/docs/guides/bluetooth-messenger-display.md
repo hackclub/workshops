@@ -9,7 +9,8 @@ credits:
 source: "https://github.com/hackclub/stasis/blob/main/app/starter-projects/content/bluetooth.mdx"
 license: "none"
 ysws: stasis
-topics: [Hardware, CAD]
+topics: [Hardware]
+languages: [C++]
 difficulty: beginner
 time: "1 hour"
 imported: true

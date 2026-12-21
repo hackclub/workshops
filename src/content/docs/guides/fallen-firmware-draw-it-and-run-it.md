@@ -8,13 +8,16 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guid
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
-languages: ["Arduino"]
+languages: [C++]
 difficulty: intermediate
 time: "1 hour"
+build_next: [markdown-files]
 imported: true
 ---
 
 ## Pet Sprites
+
+This C++ firmware example targets the Seeed XIAO ESP32-C3. After uploading it, use [Write a README and Markdown files](/guides/markdown-files/) to document and share your project.
 
 Create 1-bit sprites for the pet using [draw-to-bit](https://draw-to-bit.vercel.app/), which exports pixel art as C byte arrays.
 

@@ -9,12 +9,15 @@ source: "https://github.com/hackclub/forge/blob/main/guides/flightcontroller/gui
 license: "none"
 ysws: forge
 topics: [Hardware]
+languages: [C, Python]
 difficulty: advanced
 time: "4+ hours"
 imported: true
 ---
 
 Made by @NotARoomba
+
+This guide designs a flight controller around an STM32 microcontroller. The firmware uses C, and the optional LCSC helper script uses Python.
 
 This is an advanced project. I recommend learning the basics of KiCad by making a small dev board or breadboard first. That said, anyone can follow along, as I'll go **_in-depth_** on how to build a flight controller.
 

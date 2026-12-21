@@ -11,10 +11,20 @@ topics: ["Hardware"]
 languages: []
 difficulty: beginner
 time: "30 minutes"
+build_next: [fallen-tamagotchi-setup]
 imported: true
 ---
 
 By the end of this workshop you will have designed a real circuit board for your own Tamagotchi: a screen, three buttons and a battery, all controlled by a tiny computer. **No experience needed!**
+
+This build uses a Seeed XIAO ESP32-C3. To make the design your own, you can change the board outline, add mood LEDs, draw custom silkscreen art, or write new animations and mini-games in the firmware.
+
+## Ideas to make it yours
+
+- **Change the shape.** Try a cat, a cloud, a ghost, or a slice of toast.
+- **Add LEDs** for a mood light or an attention signal.
+- **Draw your own art** on the silkscreen with KiCad's Image Converter.
+- **Give it a personality** with new firmware animations, mini-games, or a pet that reacts when ignored.
 
 ### Here's my Tamagotchi:
 
@@ -22,7 +32,7 @@ By the end of this workshop you will have designed a real circuit board for your
 
 > Your Tamagotchi should not look exactly like mine. Change the shape, add silkscreen art, rearrange components, etc. **Make it yours!**
 
-Stuck? Ask in [#fallen](https://hackclub.enterprise.slack.com/archives/C0BNNV3ASNP) on Slack.
+Stuck? Ask other hardware builders for help.
 
 Let's get started!
 

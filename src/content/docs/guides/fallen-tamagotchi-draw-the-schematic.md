@@ -11,8 +11,11 @@ topics: ["Hardware"]
 languages: []
 difficulty: intermediate
 time: "2 hours"
+build_next: [fallen-tamagotchi-design-the-board]
 imported: true
 ---
+
+This schematic is for the Seeed XIAO ESP32-C3, OLED, buttons, and battery used in the Tamagotchi build.
 
 A **schematic** is like a wiring diagram: it describes which components should be connected to each other. It doesn't say where they'll be placed on the board, and it doesn't physically connect them. We'll electrically connect up our components later in the **PCB Editor**!
 

@@ -1,13 +1,15 @@
 ---
 title: "Tamagotchi: Routing & DRC"
 description: Route the traces of your Tamagotchi board and clear the design rule checks.
-topics: [Hardware, Games, CAD]
+topics: [Hardware, Games]
 difficulty: advanced
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/05-routing.mdx
 license: "No license in the source repo"
 build_next: [jolts-guides-tamagotchi-06-order-your-board]
 ---
+
+This routing guide applies to the Seeed XIAO ESP32-C3 Tamagotchi PCB.
 
 A PCB is made of layers. Our boards are "two-layer" - two sheets of
 copper with the substrate between them:

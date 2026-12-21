@@ -1,5 +1,5 @@
 ---
-title: "BitTorrent"
+title: "How the BitTorrent Protocol Works"
 description: "BitTorrent is a communication protocol for peer-to-peer file sharing (P2P), which enables users to distribute data and electronic files over the Internet in a decentralized manner."
 type: guide
 authors:
@@ -8,8 +8,7 @@ credits:
   - { name: "CloudFALL", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/stern-docs" }
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/bittorrent.md"
 license: "none"
-ysws: cloudfall
-topics: [Hardware]
+topics: [Tools]
 difficulty: beginner
 time: "20 minutes"
 imported: true

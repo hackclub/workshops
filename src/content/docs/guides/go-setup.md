@@ -7,7 +7,7 @@ authors:
 source: "https://github.com/hackclub/go-ship/blob/main/public/guides/gosetup.md"
 license: "MIT"
 ysws: go-ship
-topics: [Tools]
+topics: [Software]
 languages: [Go, Bash]
 difficulty: beginner
 time: "15 minutes"

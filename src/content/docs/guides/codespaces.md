@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/building/codespaces.md"
 license: "none"
 ysws: raspapi
-topics: [Tools]
+topics: [Web]
 difficulty: beginner
 time: "30 minutes"
 imported: true

@@ -73,6 +73,23 @@ A *container* is a tag, like `<div>` or `<main>`, whose job is to hold other ele
 
 Add a few of these tags to the `<body>` of your page and reload it. Each one should appear in the order you wrote it.
 
+### Nest elements in a clear structure
+
+Elements can go inside other elements. The outer element is the **parent**; the elements inside it are **children**. Close children before their parents, and indent the code to make that structure easy to see:
+
+```html
+<main>
+  <section>
+    <h2>About me</h2>
+    <p>I like making small games.</p>
+  </section>
+</main>
+```
+
+Here, `<main>` contains a `<section>`, and the section contains a heading and paragraph. Avoid crossing tags, such as `<p><strong>Hello</p></strong>`, because the opening and closing order does not match.
+
+Use a heading for a title, a paragraph for prose, and a list for related items. Browsers can display text in a `<div>`, but meaningful elements help people using screen readers and make your page easier to maintain. A page usually has one main `<h1>` followed by headings that describe sections, such as `<h2>`.
+
 ## Step 3: Use attributes
 
 Attributes give a tag its details. A link needs an `href` attribute to say where it goes:
@@ -84,6 +101,24 @@ Attributes give a tag its details. A link needs an `href` attribute to say where
 You should see the text "Hack Club" on the page. Clicking it opens hackclub.com.
 
 Always give images an `alt` attribute, such as `<img src="cat.png" alt="A cat sitting on a keyboard">`. Screen readers read it aloud, and the browser shows it if the image fails to load.
+
+The `src` and `href` values can point to a web address or to a file in your project. For a local image, make a folder named `images`, put `cat.png` inside it, and write `src="images/cat.png"`. The path is relative to `index.html`. If the link or image does not work, check the spelling, capitalization, and folder names.
+
+For a link to another page in the same folder, use a relative path:
+
+```html
+<a href="about.html">About this project</a>
+```
+
+For a link that opens another site in a new tab, add `rel="noopener noreferrer"` with `target="_blank"`:
+
+```html
+<a href="https://hackclub.com" target="_blank" rel="noopener noreferrer">
+  Visit Hack Club
+</a>
+```
+
+Use an empty `alt=""` for an image that is purely decorative, so assistive technology can skip it. Describe the useful information in an image rather than starting every description with “image of”.
 
 ## Step 4: Style the page (optional)
 
@@ -115,6 +150,8 @@ Wrap your content in a `<main>` element so the box style applies. Reload the pag
 
 You should see the content centered on the screen, with light text on a dark background and a bordered box around the `<main>` area.
 
+The HTML file and stylesheet are separate: HTML decides which elements and words exist; CSS selects those elements and changes their appearance. The `<link>` element in `<head>` connects them. Keep `index.html` and `style.css` next to each other for the `href="style.css"` path above to work.
+
 ## Step 5: Plan a showcase page
 
 For a project like a portfolio or an item shop, split the page into three parts:
@@ -125,7 +162,7 @@ For a project like a portfolio or an item shop, split the page into three parts:
 
 Get this layout roughly right before you fuss over the details. You should be able to point at the header, grid, and footer in your page.
 
-Next, check out [CSS Basics](#02-css-basics.md) to make this structure look good.
+Next, check out [CSS Basics](/guides/guide-to-web-dev-02-css-basics/) to style this structure. If you want a longer project that builds a personal page from scratch, try the [Personal Website workshop](/guides/personal-website/). After you have a site, [Deploying a Site](/guides/guide-to-web-dev-05-deploying-a-site/) explains how to put it online.
 
 ---
 

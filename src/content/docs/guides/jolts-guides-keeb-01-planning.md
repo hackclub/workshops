@@ -9,6 +9,8 @@ source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/01-plann
 license: "No license in the source repo"
 ---
 
+This series uses a Raspberry Pi Pico (RP2040) as its controller.
+
 The point of this step is for you to have a vision of what you want to
 make, so you can easily execute on your idea.
 

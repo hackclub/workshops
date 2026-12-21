@@ -7,7 +7,7 @@ authors:
 source: "https://github.com/hackclub/go-ship/blob/main/public/guides/yourfirstgo.md"
 license: "MIT"
 ysws: go-ship
-topics: [Terminal]
+topics: [Software]
 languages: [Go]
 difficulty: beginner
 time: "30 minutes"

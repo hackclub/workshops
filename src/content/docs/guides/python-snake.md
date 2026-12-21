@@ -6,7 +6,7 @@ authors:
   - { name: "kyryloren", github: "kyryloren" }
 source: "https://workshops.hackclub.com/python_snake/"
 license: "CC BY-SA 4.0"
-topics: [Games, Terminal]
+topics: [Games]
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"

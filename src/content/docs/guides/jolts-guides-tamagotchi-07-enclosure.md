@@ -8,6 +8,8 @@ source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/07
 license: "No license in the source repo"
 ---
 
+This enclosure is designed around the Seeed XIAO ESP32-C3 Tamagotchi PCB.
+
 Time to give the board a body. Export the PCB from KiCad into your CAD
 platform - Onshape here, and this tutorial series is the fastest way in:
 

@@ -7,13 +7,14 @@ authors:
 source: "https://pathfinder.hackclub.com/"
 license: "none"
 topics: [Hardware]
+languages: [C++]
 difficulty: intermediate
 time: "4+ hours"
 thumbnail: "https://cdn.hackclub.com/01a29051-33b8-7dac-a613-9d6b3e7912df/rescue"
 imported: true
 ---
 
-It was made for Pathfinder, a Hack Club event that has ended, so its prizes are closed. The tutorial itself still works.
+This project uses a Seeed XIAO RP2040 and C++ firmware written as Arduino sketches. Pathfinder, the event this guide came from, has ended; the tutorial still works.
 
 make a custom PCB controller board and efidget
 

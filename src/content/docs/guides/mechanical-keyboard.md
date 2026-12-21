@@ -1,15 +1,27 @@
 ---
 title: "Design a mechanical keyboard"
-description: "Plan and design a mechanical keyboard, from the schematic to the case."
+description: "Plan and build a mechanical keyboard, from layout and schematic through PCB and case design."
 type: guide
 source: "https://github.com/hackclub/jolts/blob/main/content/guides/keeb/index.mdx"
 license: none
 topics: [Hardware, CAD]
 difficulty: advanced
 time: "12-16 hours"
+build_next: [jolts-guides-keeb-01-planning]
 ---
 
 A fully functional mechanical keyboard - custom PCB, custom case, custom firmware - from scratch. If you can hold a soldering iron, you can do this. The guide covers everything from schematic to typing.
+
+This build uses a Raspberry Pi Pico (RP2040). The verified Jolts tutorial is available as six ordered build steps:
+
+1. [Plan the keyboard layout and parts](/guides/jolts-guides-keeb-01-planning/)
+2. [Set up KiCad](/guides/jolts-guides-keeb-02-kicad-setup/)
+3. [Draw the schematic](/guides/jolts-guides-keeb-03-schematic/)
+4. [Assign footprints](/guides/jolts-guides-keeb-04-footprints/)
+5. [Lay out and route the PCB](/guides/jolts-guides-keeb-05-pcb/)
+6. [Design the case](/guides/jolts-guides-keeb-06-case/)
+
+For firmware, continue with [QMK on a keyboard](/guides/qmk-on-a-keyboard/).
 
 We suggest a **60% or 65% layout** if this is your first time.
 

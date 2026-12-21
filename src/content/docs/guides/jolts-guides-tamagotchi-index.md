@@ -1,7 +1,7 @@
 ---
 title: Tamagotchi
 description: Build a handheld Tamagotchi-style game console, from schematic and PCB to enclosure.
-topics: [Hardware, Games, CAD]
+topics: [Hardware, Games]
 difficulty: advanced
 time: "15 hours total"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/index.mdx
@@ -14,6 +14,10 @@ three buttons, and a buzzer, in a case you modeled and printed. This guide
 walks the whole journey - schematic → PCB → fabrication → enclosure - and
 by the end you'll know KiCad well enough to design boards that don't exist
 yet.
+
+This project uses a Seeed XIAO ESP32-C3.
+
+For another beginner-friendly Tamagotchi PCB walkthrough, see the [Fallen Tamagotchi tutorial](/guides/fallen-tamagotchi-tutorial/). The two guides are separate projects with different designs.
 
 ## Follow the build
 

@@ -6,7 +6,7 @@ authors:
   - { name: "bajpai244", github: "bajpai244" }
 source: "https://workshops.hackclub.com/dicegamereactnative/"
 license: "CC BY-SA 4.0"
-topics: [Games, Web]
+topics: [Games]
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1 hour"

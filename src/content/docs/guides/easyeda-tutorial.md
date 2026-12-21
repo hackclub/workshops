@@ -10,7 +10,7 @@ credits:
 source: "https://github.com/hackclub/solder/blob/main/src/pages/easyeda-tutorial.md"
 license: "MIT"
 ysws: solder
-topics: [Hardware]
+topics: [Hardware, CAD]
 difficulty: beginner
 time: "1 hour"
 imported: true
