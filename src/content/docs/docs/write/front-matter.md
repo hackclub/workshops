@@ -31,7 +31,7 @@ Put text in quotes, especially text with a colon in it, because a colon in bare 
 | `title` | Up to 120 characters. The script turns it into the file name. | `"Make a weather station"` |
 | `description` | One line about what the reader makes, up to 200 characters. It shows on the guide's card and under its title. | `"Read temperature with an ESP32…"` |
 | `authors` | A list of people. Each has a `name`, and a `github` username if you want your picture and a link to your profile. | `- name: "Orpheus"` |
-| `topics` | One or more topics, main one first. The script lists the topics to pick from, such as Web, Games, Hardware, CAD, Terminal and Clubs. | `["Hardware", "Web"]` |
+| `topics` | One or more topics, main one first: Web, Games, Hardware, Software, CAD, PCB, Bots, Terminal, AI, Clubs or Tools (shown as Tools and resources). | `["Hardware", "Web"]` |
 | `difficulty` | `beginner`, `intermediate` or `advanced`. [How to choose.](/docs/write/difficulty-and-time/) | `beginner` |
 | `time` | How long a beginner needs, with a unit. [How to work it out.](/docs/write/difficulty-and-time/) | `"45 minutes"`, `"2-3 hours"` |
 | `last_checked` | The day you last made sure the guide works, as `YYYY-MM-DD`. | `2026-12-18` |
@@ -49,6 +49,8 @@ The first topic is the main one. It decides which sidebar group and breadcrumb t
 | `type` | `guide` (the default), or `link` for a guide on another site. `workshop`, `jam` and `batch` are also accepted and appear on older guides. | `link` |
 | `url` | For `type: link`: where the card goes. It has to start with `https://` or `http://`. | `"https://example.com/guide"` |
 | `author` | One name, if you don't need `authors`. | `"Orpheus"` |
+| `category` | The subcategory inside the main topic, such as `Raspberry Pi` under Hardware or `Servers and self-hosting` under Web. The lists are in `src/lib/categories.ts`. Leave it out and the site picks one from the title. | `"Raspberry Pi"` |
+| `order` | The guide's place in a series inside its subcategory: 1, 2, 3. Guides with an order come first, in that order. | `2` |
 | `languages` | Languages and tools, spelled the way other guides spell them. `js` and `ts` count as JavaScript and TypeScript. | `["Python"]` |
 | `tags` | Extra words the search matches, shown as chips. | `["version control", "pcb"]` |
 | `ysws` | The file name, without `.mdx`, of a program in `src/content/docs/ysws/`. | `tty` |
