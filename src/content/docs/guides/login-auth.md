@@ -48,7 +48,7 @@ After signing in, you will see a page similar to this:
 
 In the image above, you'll see the `Go to console` button at the top right corner. Click on that, and you will be redirected to the console section.
 
-![Project page](https://cdn.hackclub.com/rescue?url=https://cloud-kfr44a6da.vercel.app/2.png)
+
 
 In the console section, you'll see all your Firebase projects and the `Add Project` button. Click on the `Add Project` button to create a new project.
 

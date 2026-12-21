@@ -13,6 +13,19 @@ time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-kfuekwrsa.vercel.app/0poll-bot-example.gif"
 imported: true
 ---
+
+:::note[Set up without Replit]
+The original steps use Replit. You can do the same on your own computer:
+
+1. Install [Rust](https://rustup.rs) and run `cargo new discord-bot`.
+2. Skip the wrapper `main.rs` that only runs `cargo run`.
+3. Run the bot with `cargo run`.
+
+Where the text says to add a secret, put `NAME=value` lines in a file called `.env` and keep that file out of Git. Load it before running, for example with `set -a; . ./.env; set +a` in a Unix shell.
+
+Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
+:::
+
 Discord bots are cool, right? Haven't you ever wanted to make your own?
 
 Well, today we're going to do exactly that, but this time we're using Rust! We're going to build a Discord bot that allows you to setup polls, and updates counts in real-time!

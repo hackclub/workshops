@@ -13,6 +13,18 @@ time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-6yjkou2ru.vercel.app/0screen_shot_2020-12-08_at_9.38.36_am.png"
 imported: true
 ---
+
+:::note[Set up without Replit]
+The original steps use Replit. You can do the same on your own computer:
+
+1. Install [Node.js](https://nodejs.org) 20 or newer, then run `npm init -y` and `npm install @slack/web-api axios`.
+2. Run the script with `node --env-file=.env index.js`.
+
+Where the text says to add a secret, put `NAME=value` lines in a file called `.env` and keep that file out of Git.
+
+Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
+:::
+
 <s>Having a plain old profile picture is so 2020. </s> Having a Slack Profile Picture that changes throughout the day is a great way to mix things up on Slack. In this workshop, we'll be learning how to make a dynamic profile picture that changes as the day progresses. We'll be using Node.js deployed as a [Vercel](https://vercel.com) Serverless Function and triggered by [cron-job.org](https://cron-job.org/en/). You'll be learning the basics of getting a Slack User Token, creating a Node.js program and deploying that program as a serverless function.
 
 ## Obtaining a Slack Token

@@ -13,6 +13,16 @@ time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-a1hqcjanz.vercel.app/ezgif-7-3455d319b9c1.gif"
 imported: true
 ---
+
+:::note[Set up without Replit]
+The original steps use Replit. You can do the same on your own computer:
+
+1. Install [Node.js](https://nodejs.org) and run `npx create-next-app@latest`. Choose the Pages Router.
+2. Run `npm run dev` and open `http://localhost:3000`. Logs from server code appear in your terminal.
+
+Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
+:::
+
 Hack Club is a global community full of amazing people, but how can we meet them? ~Like everything the solution is coding!~ We're going to be building a site that introduces you to a random Hack Clubber each time you visit the site. We're going to be using [Next.js](https://nextjs.org) and the [Hack Club Scrapbook API](https://scrapbook.hackclub.com/about/).
 
 ### Our data source
