@@ -8,7 +8,9 @@ credits:
   - { name: "Highway", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/highway" }
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/JLC-cost-optimizing.md"
 license: "MIT"
-topics: [Tools]
+ysws: highway
+topics: ["Tools and resources", "Hardware"]
+category: "Hardware"
 difficulty: beginner
 time: "30 minutes"
 imported: true

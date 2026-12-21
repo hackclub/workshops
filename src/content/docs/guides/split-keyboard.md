@@ -9,6 +9,8 @@ source: "https://github.com/hackclub/forge/blob/main/guides/split-keyboard/guide
 license: "none"
 ysws: forge
 topics: [Hardware]
+tags: ["xiao nrf52840", "zmk"]
+category: "Keyboards and macropads"
 difficulty: intermediate
 time: "4-6 hours"
 imported: true

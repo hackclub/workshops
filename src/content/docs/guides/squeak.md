@@ -8,6 +8,7 @@ source: "https://github.com/hackclub/forge/blob/main/guides/squeak/guide.md"
 license: "none"
 ysws: forge
 topics: [Hardware, CAD]
+category: "Keyboards and macropads"
 difficulty: beginner
 time: "2-3 hours"
 imported: true

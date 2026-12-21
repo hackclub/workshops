@@ -6,7 +6,9 @@ authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/stasis/blob/main/app/dashboard/help/content/design-tips.mdx"
 license: "No license in the source repo"
-topics: [Tools]
+ysws: stasis
+topics: ["Tools and resources", "Hardware"]
+category: "Hardware"
 difficulty: beginner
 time: "15 minutes"
 finish: false

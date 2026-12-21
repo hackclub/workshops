@@ -8,6 +8,8 @@ source: "https://github.com/hackclub/forge/blob/main/guides/hackpad/guide.md"
 license: "none"
 ysws: forge
 topics: [Hardware]
+tags: ["xiao rp2040", "kmk"]
+category: "Keyboards and macropads"
 languages: ["Python"]
 difficulty: beginner
 time: "5-8 hours"

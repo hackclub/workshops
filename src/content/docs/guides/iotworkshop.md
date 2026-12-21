@@ -7,6 +7,8 @@ authors:
 source: "https://workshops.hackclub.com/iotworkshop/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
+tags: ["arduino uno"]
+category: "Arduino and microcontrollers"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1.5 hours"

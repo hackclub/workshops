@@ -8,6 +8,7 @@ source: "https://torque.hackclub.com/docs/projects/what-is-a-good-project"
 license: "No license in the source repo"
 ysws: torque
 topics: ["Hardware"]
+category: "Start here"
 languages: []
 difficulty: beginner
 time: "30 minutes"

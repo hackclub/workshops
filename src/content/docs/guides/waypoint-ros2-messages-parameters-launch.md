@@ -7,7 +7,9 @@ authors:
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/guides/ros2-package-guide/messages-and-launch.md"
 license: "MIT"
 ysws: waypoint
-topics: ["Robotics"]
+topics: ["Hardware"]
+category: "Robotics"
+order: 4
 languages: ["Bash", "Python"]
 difficulty: intermediate
 time: "1 hour"

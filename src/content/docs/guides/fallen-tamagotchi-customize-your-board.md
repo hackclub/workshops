@@ -8,10 +8,13 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guid
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
+tags: ["xiao esp32-c3"]
+category: "Tamagotchi"
+order: 5
 languages: []
 difficulty: beginner
 time: "15 minutes"
-build_next: [fallen-later-design-a-case]
+build_next: [fallen-firmware-set-up-the-arduino-ide]
 imported: true
 ---
 

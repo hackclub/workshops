@@ -6,7 +6,9 @@ authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/guides/ros2-package-guide/polish.md"
 ysws: waypoint
-topics: [Robotics]
+topics: ["Hardware"]
+category: "Robotics"
+order: 12
 languages: ["Python"]
 difficulty: intermediate
 time: "1 hour"

@@ -7,7 +7,9 @@ authors:
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/guides/ros2-package-guide/driving.md"
 license: "MIT"
 ysws: waypoint
-topics: ["Robotics"]
+topics: ["Hardware"]
+category: "Robotics"
+order: 6
 languages: ["Python"]
 difficulty: advanced
 time: "4-6 hours"

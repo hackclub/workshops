@@ -9,7 +9,7 @@ source: "https://github.com/hackclub/forge/blob/main/guides/flightcontroller/gui
 license: "none"
 ysws: forge
 topics: [Hardware]
-languages: [C, Python]
+tags: ["stm32"]
 difficulty: advanced
 time: "4+ hours"
 imported: true

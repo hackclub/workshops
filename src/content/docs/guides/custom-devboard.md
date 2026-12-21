@@ -9,6 +9,7 @@ source: "https://github.com/hackclub/forge/blob/main/guides/devboard/guide.md"
 license: "none"
 ysws: forge
 topics: [Hardware]
+tags: ["rp2040"]
 difficulty: intermediate
 time: "4+ hours"
 imported: true

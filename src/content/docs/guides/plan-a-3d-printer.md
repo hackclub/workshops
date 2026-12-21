@@ -11,6 +11,7 @@ source: "https://github.com/hackclub/infill/blob/main/website/src/content/docs/o
 license: "MIT"
 ysws: infill
 topics: [Hardware, CAD]
+category: "Projects"
 difficulty: intermediate
 time: "1 hour"
 imported: true

@@ -8,6 +8,7 @@ source: "https://github.com/hackclub/stasis/blob/main/app/starter-projects/conte
 license: "No license in the source repo"
 ysws: stasis
 topics: ["Hardware"]
+tags: ["esp32-s3", "meshtastic"]
 difficulty: intermediate
 time: "1 hour"
 finish: false

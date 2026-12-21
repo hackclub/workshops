@@ -1,7 +1,9 @@
 ---
-title: "Tamagotchi: Enclosure"
+title: "Tamagotchi console: Enclosure"
 description: Design a case to hold your Tamagotchi board and display.
 topics: [Hardware, Games, CAD]
+category: "Tamagotchi"
+order: 27
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/07-enclosure.mdx

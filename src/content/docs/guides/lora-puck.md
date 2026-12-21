@@ -8,6 +8,7 @@ source: "https://github.com/hackclub/forge/blob/main/guides/lora/guide.md"
 license: "none"
 ysws: forge
 topics: [Hardware]
+tags: ["rp2040", "lora"]
 difficulty: advanced
 time: "6-8 hours"
 imported: true

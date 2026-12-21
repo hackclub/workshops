@@ -3,6 +3,8 @@ title: "Mechanical Keyboard: Plan your keyboard"
 description: Choose your keyboard layout, switches and features before you start the PCB.
 build_next: [jolts-guides-keeb-02-kicad-setup]
 topics: [Hardware, CAD]
+category: "Keyboards and macropads"
+order: 1
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/01-planning.mdx

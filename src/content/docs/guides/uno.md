@@ -7,7 +7,8 @@ authors:
 source: "https://workshops.hackclub.com/uno/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
-tags: ["Arduino Uno Rev3", "Reference"]
+category: "Arduino and microcontrollers"
+tags: ["Arduino Uno Rev3", "Reference", "arduino uno"]
 difficulty: beginner
 time: "45 minutes"
 imported: true

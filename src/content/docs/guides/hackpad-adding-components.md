@@ -8,6 +8,9 @@ source: "https://github.com/hackclub/hackpad/blob/main/website/src/pages/hackpad
 license: "MIT"
 ysws: hackpad
 topics: ["Hardware"]
+tags: ["xiao rp2040"]
+category: "Keyboards and macropads"
+order: 11
 languages: []
 difficulty: intermediate
 time: "1 hour"
