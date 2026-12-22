@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "MeghanaM4" }
 source: "https://github.com/hackclub/halflife/blob/main/src/lib/starters/guides/segments.ts"
+ysws: half-life
 topics: [Hardware]
 languages: ["Arduino", "Python"]
 difficulty: beginner

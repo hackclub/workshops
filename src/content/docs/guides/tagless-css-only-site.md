@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://tagless.hackclub.com/docs/resources/css-only-site"
+ysws: tagless
 topics: [Web]
 languages: ["CSS"]
 difficulty: intermediate

@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://tagless.hackclub.com/docs/tutorials/snake"
+ysws: tagless
 topics: [Web]
 languages: ["JavaScript"]
 difficulty: beginner

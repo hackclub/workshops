@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://braize.hackclub.com/guides/browser-engine/"
+ysws: braize
 topics: [Software]
 languages: ["C++"]
 difficulty: advanced

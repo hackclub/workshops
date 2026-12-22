@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://braize.hackclub.com/guides/browser-extension/"
+ysws: braize
 topics: [Web]
 languages: ["JavaScript"]
 difficulty: beginner

@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://braize.hackclub.com/guides/browser-buddy/"
+ysws: braize
 topics: [Tools]
 languages: []
 difficulty: intermediate
