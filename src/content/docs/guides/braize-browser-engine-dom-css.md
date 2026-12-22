@@ -199,4 +199,4 @@ Use this as `examples/hello.html`:
 <div class="card">DOM and CSS work :fire:</div>
 ```
 
-Next: [Part 2: Layout + Paint](https://braize.hackclub.com/guides/browser-engine-layout-paint/)
+Next: [Part 2: Layout + Paint](/guides/braize-browser-engine-layout-paint/)

@@ -34,7 +34,7 @@ Most sites today look the same: white background, gray text, a blue button, a he
 2. Think of 3-5 websites you love, a game's site, a band's site, a friend's portfolio. Don't copy them, just notice what they have in common.
 3. Write down 3 words for how you want your site to feel. Cozy? Chaotic? Spooky? Dreamy? Like a zine? Those 3 words will decide everything else.
 
-> Big rule for this whole guide: if your finished site looks like the code panels here, you're not done. Reviewers can tell when a project is a straight copy of a guide, and those get sent back.
+> Big rule for this whole guide: if your finished site looks like the code blocks here, you're not done. Make the colors, words and layout your own.
 
 ### Start Your Own Design Guide
 
@@ -83,7 +83,7 @@ React runs on Node, so you need that first.
 
 Vite is a tool that sets up a React project for you in a few seconds. Open your terminal in the folder where you keep your projects, and run these one at a time.
 
-1. Run the commands in the panel. If it asks you questions, pick React, then JavaScript.
+1. Run the commands below. If it asks you questions, pick React, then JavaScript.
 2. Open the link it prints, something like localhost:5173, in your browser.
 3. Open the my-site folder in VS Code.
 
@@ -112,7 +112,7 @@ Vite gave you a demo page with a spinning logo and a counter. Three files matter
 Go to github.com, make a new public repository called something like my-site, and don't add a README yet (you'll write a much better one later). Then, in your terminal, inside the my-site folder:
 
 1. Copy your repo's link from GitHub.
-2. Stop the dev server with ctrl+c, run the commands in the panel, then start it again with npm run dev.
+2. Stop the dev server with ctrl+c, run the commands below, then start it again with npm run dev.
 3. From now on, every time you finish something, run git add, git commit, and git push.
 
 ```bash
@@ -134,7 +134,7 @@ git commit -m "what-you-changed"
 git push
 ```
 
-> Make your messages actually describe the change, like "picked my palette" or "added the sound toggle". Future you will thank you, and so will your reviewer.
+> Make your messages actually describe the change, like "picked my palette" or "added the sound toggle". Future you will thank you.
 
 ## Pick Your Colors
 
@@ -206,7 +206,7 @@ button {
 }
 ```
 
-> The colors in this panel are the design guide's example palette. Please don't keep them! Use the ones you picked.
+> The colors in this block are the design guide's example palette. Please don't keep them! Use the ones you picked.
 
 ## Sizes, Spacing & Fonts
 
@@ -336,7 +336,7 @@ export default function Hero() {
 
 Props are how you hand information to a component, like arguments to a function. Instead of writing the same card three times, you make one ProjectCard and give it different props each time.
 
-1. Make ProjectCard.jsx with the code in the panel.
+1. Make ProjectCard.jsx with the code below.
 2. Use a card that fits your story. If your site isn't about projects, make it a SongCard, a PlanetCard, a RecipeStep, anything.
 
 `src/components/ProjectCard.jsx`:
@@ -507,7 +507,7 @@ Sound changes everything when it's done right, and people notice bad sound immed
 
 1. Find a short sound, 0.1 to 0.5 seconds. A click should feel like a click, not an interruption.
 2. Save it as click.mp3 in src/assets.
-3. Make a SoundButton component with the code in the panel.
+3. Make a SoundButton component with the code below.
 
 `src/components/SoundButton.jsx`:
 

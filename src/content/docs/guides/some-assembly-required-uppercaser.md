@@ -17,8 +17,6 @@ imported: true
 license: "CC BY-SA 4.0, code MIT"
 ---
 
-# Uppercaser
-
 WELCOME TO THE UPPERCASER PROGRAM!!!!!
 
 It's the first program I've written in assembly that actually does something (other than [hello world](https://github.com/hackclub/some-assembly-required/blob/main/code/x86-intel/hello-world/hello-world-mac.asm)). It's written in x86-64 assembly. For more information about x86-64 programs, check out the [README.md](https://github.com/hackclub/some-assembly-required/blob/main/code/x86-intel).
@@ -413,14 +411,3 @@ _main:
   mov rdi, 0         ; exit code 0
   syscall
 ```
-
-<br />
-
----
-
-<a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/instructions/stack.md">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
-  </picture>
-</a>
