@@ -26,7 +26,7 @@ Within an hour, follow the tutorial to create your [Sokoban](https://en.wikipedi
 
 In this game, your player’s objective will be to push the purple boxes onto all of the green goals.
 
-We’ve started coding this game, but need your help to finish it! Follow the steps below, and edit along in the editor to the left.
+We’ve started coding this game, but need your help to finish it! Follow the steps below, and edit along in the editor.
 
 There are hints and solutions along the way. Hints are guidance and solutions will provide actual code.
 
@@ -35,6 +35,184 @@ One final thing before we get started: ensure the gameplay window is active if y
 **And, if you get really stuck, come ask for help in the `#sprig` channel on the [Hack Club Slack](https://hackclub.com/slack).**
 
 Are you ready? Let's get started! 🌠
+
+## Starting code
+
+Open a [new game](https://sprig.hackclub.com/~/new-game) in the Sprig editor, replace everything in it with the code below and press Run.
+
+<details>
+<summary>Show the starting code.</summary>
+
+```js
+// define the sprites in our game
+const player = "p";
+const box = "b";
+const goal = "g";
+const wall = "w";
+
+// assign bitmap art to each sprite
+setLegend(
+  [ player, bitmap`
+................
+................
+................
+.......0........
+.....00.000.....
+....0.....00....
+....0.0.0..0....
+....0......0....
+....0......0....
+....00....0.....
+......00000.....
+......0...0.....
+....000...000...
+................
+................
+................`],
+  [ box, bitmap`
+................
+................
+................
+...88888888888..
+...8....8....8..
+...8....8....8..
+...8....8....8..
+...8....8....8..
+...88888888888..
+...8....8....8..
+...8....8....8..
+...8....8....8..
+...8....8....8..
+...88888888888..
+................
+................`],
+  [ goal, bitmap`
+................
+................
+................
+....444444......
+...44....44.....
+...4......4.....
+...4.......4....
+...4.......4....
+...4.......4....
+...44......4....
+....4......4....
+....44....44....
+.....444444.....
+................
+................
+................`],
+  [ wall, bitmap`
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000
+0000000000000000`]
+);
+
+// create game levels
+let level = 0; // this tracks the level we are on
+const levels = [
+  map`
+..p.
+.b.g
+....`,
+  map`
+p..
+.b.
+..g`,
+  map`
+p.wg
+.bw.
+..w.
+..w.`,
+  map`
+p...
+...b
+...b
+.bbg`,
+  map`
+...
+.p.
+...`,
+  map`
+p.w.
+.bwg
+....
+..bg`
+];
+
+// set the map displayed to the current level
+const currentLevel = levels[level];
+setMap(currentLevel);
+
+setSolids([ player, box, wall ]); // other sprites cannot go inside of these sprites
+
+// allow certain sprites to push certain other sprites
+setPushables({
+  [player]: []
+});
+
+// inputs for player movement control
+onInput("s", () => {
+  getFirst(player).y += 1; // positive y is downwards
+});
+
+onInput("d", () => {
+  getFirst(player).x += 1;
+});
+
+// input to reset level
+onInput("j", () => {
+  const currentLevel = levels[level]; // get the original map of the level
+
+  // make sure the level exists before we load it
+  if (currentLevel !== undefined) {
+    clearText("");
+    setMap(currentLevel);
+  }
+});
+
+// these get run after every input
+afterInput(() => {
+  // count the number of tiles with goals
+  const targetNumber = tilesWith(goal).length;
+  
+  // count the number of tiles with goals and boxes
+  const numberCovered = tilesWith(goal, box).length;
+
+  // if the number of goals is the same as the number of goals covered
+  // all goals are covered and we can go to the next level
+  if (numberCovered === targetNumber) {
+    // increase the current level number
+    level = level + 1;
+
+    const currentLevel = levels[level];
+
+    // make sure the level exists and if so set the map
+    // otherwise, we have finished the last level, there is no level
+    // after the last level
+    if (currentLevel !== undefined) {
+      setMap(currentLevel);
+    } else {
+      addText("you win!", { y: 4, color: color`3` });
+    }
+  }
+});
+```
+</details>
 
 ## Step 1
 
@@ -79,7 +257,7 @@ As mentioned before, the goal of the game is to push the purple boxes into green
 <details>
 <summary>Stuck? Show Hint.</summary>
 
-Search the toolkit for `setPushables` and edit the code in the editor accordingly.
+Search the [toolkit](/guides/sprig-toolkit-reference/) for `setPushables` and edit the code in the editor accordingly.
 </details>
 
 <details>
@@ -176,7 +354,7 @@ You're almost there, but the game is still missing something… sound effects!
 <details>
 <summary>Stuck? Show Hint.</summary>
 
-Check the "Toolkit" tab for information on tunes, music, and sound effects.
+Check the [toolkit](/guides/sprig-toolkit-reference/) for information on tunes, music, and sound effects.
 </details>
 
 <details>
@@ -251,4 +429,4 @@ If you're enjoying hacking on this Sokoban game, here are some ideas for how to 
 - have different boxes and goal types.
 - come up with your own mechanic!
 
-**If you need help, remember that the toolkit (at the top of this panel) is there for you. You can also ask in the `#sprig` channel in the [Hack Club Slack](https://hackclub.com/slack/).**
+**If you need help, remember that the [Sprig toolkit](/guides/sprig-toolkit-reference/) is there for you. You can also ask in the `#sprig` channel in the [Hack Club Slack](https://hackclub.com/slack/).**

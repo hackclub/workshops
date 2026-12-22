@@ -14,34 +14,26 @@ finish: false
 imported: true
 ---
 
-CodeBlockTab,
-    CodeBlockTabs,
-    CodeBlockTabsList,
-    CodeBlockTabsTrigger
-} from "fumadocs-ui/components/codeblock";
+Set up a JavaScript package, publish it to npm and update it later. Write a README that shows how to use it before you publish.
 
-### Installing Node.js [step]
+### Installing Node.js
 
 You need Node.js and npm (Node Package Manager) installed to publish packages. We recommend using a Node version manager like `fnm`.
 
-**fnm**
-
+**With fnm**
 1. Install `fnm` (Fast Node Manager)
 
-**Linux**
-
+On Linux:
 ```shell
 curl -fsSL https://fnm.vercel.app/install | bash
 ```
 
-**macOS**
-
+On macOS:
 ```shell
 curl -fsSL https://fnm.vercel.app/install | bash
 ```
 
-**Windows**
-
+On Windows:
 ```shell
 winget install Schniz.fnm
 ```
@@ -52,12 +44,11 @@ winget install Schniz.fnm
 fnm use --install-if-missing 20
 ```
 
-**Installer**
-
+**With the installer**
 1. Download the installer from https://nodejs.org/
 2. Run the installer and follow the prompts. npm is included automatically.
 
-### Creating a project [step]
+### Creating a project
 
 **Create your project directory**
 
@@ -110,7 +101,7 @@ tests/
 .env
 ```
 
-### Write your code [step]
+### Write your code
 
 Create your main entry point file (`index.js`).
 
@@ -126,7 +117,7 @@ module.exports = {
 
 Make sure your `README.md` is well-written and includes examples of how to import and use your code!
 
-### Distributing to npm [step] [#npm]
+### Distributing to npm
 
 1. Create an account on [npmjs.com](https://www.npmjs.com/signup).
 2. Open your terminal and log in using your credentials:
@@ -153,7 +144,7 @@ If you named your package `@yourusername/package-name`, npm assumes it is a priv
 `npm publish --access public`
 :::
 
-5. Go to `https://www.npmjs.com/package/your-package-name`.
+5. Go to `https://www.npmjs.com/package/your-package-name`. This is your package page.
 
 ---
 

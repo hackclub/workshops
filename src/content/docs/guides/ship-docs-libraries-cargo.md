@@ -13,30 +13,22 @@ finish: false
 imported: true
 ---
 
-CodeBlockTab,
-    CodeBlockTabs,
-    CodeBlockTabsList,
-    CodeBlockTabsTrigger
-} from "fumadocs-ui/components/codeblock";
+Set up a Rust project, publish it to crates.io and release binaries. Write a README that shows how to use it before you publish. For an application, doing both lets people either download it or build it with cargo.
 
-### Installing Rust [step]
+### Installing Rust
 
 You can install rust with `rustup` for the following platforms:
 
-**windows**
+On Windows:
 
-<div style={{paddingLeft: 10}}>
-    You can download `rustup-init.exe` from https://rust-lang.org/tools/install/
-</div>
+You can download `rustup-init.exe` from https://rust-lang.org/tools/install/
 
-**linux**
-
+On Linux:
 ```sh
 curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
 ```
 
-**macos**
-
+On macOS:
 ```sh
 curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh
 xcode-select --install # If you have done this before, you can ignore it
@@ -46,7 +38,7 @@ You would be able to select the options for installation. I would recommend proc
 
 After installing, you would have to restart the shell to load the `cargo` binary.
 
-### Creating a project [step]
+### Creating a project
 
 You can create a project with `cargo init`:
 
@@ -60,7 +52,7 @@ Alternatively if you want to create a library project, you can add `--lib` as ar
 cargo init <project_name> --lib
 ```
 
-### Adding dependency [step]
+### Adding dependency
 You can use `cargo add` and `cargo remove` to add/remove dependency. You can find all the different library available
 in https://crates.io/.
 
@@ -75,12 +67,12 @@ There are some common libraries that you might want to use:
 - [serde](https://crates.io/crates/serde) for data serialization
 - [tokio](https://crates.io/crates/tokio) for asynchronous runtime
 
-### Write your code [step]
+### Write your code
 
 Your main file will either be in `src/main.rs` or `src/lib.rs`, depend on whether you are making an application or library.
 Reference to https://doc.rust-lang.org/stable/ for resource to learn rust!
 
-### Distributing to crates.io [step] [#crates]
+### Distributing to crates.io
 
 1. Create an account on https://crates.io/, which would require you to sign in with your GitHub
 account.
@@ -88,12 +80,12 @@ account.
 2. Go to the [API token page](https://crates.io/settings/tokens) in account settings to create an API token.
 
 :::caution
-Do not share the API token to anyone else, as they might able to upload any crates under your user, and can
+Do not share the API token to anyone else, as they could publish crates under your account, and can
 potentially upload malicious software.
 :::
 
 3. Run `cargo login` on your machine and paste in the API token.
-4. Make sure your `Cargo.tmol` included `name`, `version`, `edition`, `repository`, `authors`, `readme`, `description`,
+4. Make sure your `Cargo.toml` included `name`, `version`, `edition`, `repository`, `authors`, `readme`, `description`,
 `license` under `[package]`, as they are required to upload to https://crates.io/
 
 For example:
@@ -113,13 +105,12 @@ license = "GPL-3.0"
 5. Write your README (very important!)
 6. Run `cargo publish`
 
-### Distribute to GitHub Release (Application only) [step]
+### Distribute to GitHub Release (Application only)
 1. Run `cargo build --release` to build the application in release mode
 :::note
 In cases where release mode take a long time to build, you might just want to use incremental debug build,
 or try to change the optimization configuration.
 :::
-
 2. Find the executable under `target/`
 3. Test locally if the executable run correctly
 4. Upload your executable to GitHub Release, with note on what OS and architecture it built for

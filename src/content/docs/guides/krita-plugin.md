@@ -51,8 +51,10 @@ For more information on what arguments to pass to the `Krita.newDocument()` func
 
 Nothing happened, because a document, like `Krita.instance()`, is just an object. You'll have to assign your document to a variable, then add it to the view, which will show the document in the GUI.
 
-`myDoc = Krita.instance().createDocument(int width, int height, QString name, QString colorModel, QString colorDepth, QString profile)  
-Krita.instance().activeWindow().addView(myDoc)`
+```python
+myDoc = Krita.instance().createDocument(int width, int height, QString name, QString colorModel, QString colorDepth, QString profile)
+Krita.instance().activeWindow().addView(myDoc)
+```
 
 ### Actions
 
@@ -71,31 +73,39 @@ Krita has a variety of actions that can be triggered in a script: the [Action Di
 
 To make your own action, make a `QAction` from the PyQt library (Krita's GUI framework):
 
-`from PyQt5.QtWidgets import QAction  
-  
-myaction = QAction("run my custom action")`
+```python
+from PyQt5.QtWidgets import QAction
+
+myaction = QAction("run my custom action")
+```
 
 and connect its signal to a slot:
 
-`def myfunc():  
-  print("hello from myfunc")  
-  
-myaction.triggered.connect(myfunc)`
+```python
+def myfunc():
+  print("hello from myfunc")
+
+myaction.triggered.connect(myfunc)
+```
 
 ### The GUI
 
 Krita uses a framework called [Qt](https://doc.qt.io/) (aka [PyQt](https://doc.qt.io/qtforpython-6/) in Python) to display graphics. We'll make a simple pop-up that can be accessed from the main menu. First, import[[1]](#footnote-1) PyQt and some of its modules so we can modify Krita's GUI.
 
-`from PyQt5.QtCore import *  
-from PyQt5.QtGui import *  
-from PyQt5.QtWidgets import *`
+```python
+from PyQt5.QtCore import *
+from PyQt5.QtGui import *
+from PyQt5.QtWidgets import *
+```
 
 Qt's API contains multiple modules for different purposes, the most common being QtCore (for non-GUI components), QtGui (for GUI windows, events, etc), and QtWidget (for GUI components like buttons).
 
 To make the pop-up window, we need to make a `QDialog` object (and optionally name it):
 
-`mypopup = QDialog()  
-mypopup.setWindowTitle("my awesome popup")`
+```python
+mypopup = QDialog()
+mypopup.setWindowTitle("my awesome popup")
+```
 
 `QDialog`s need a `QLayout` to determine the position of widgets inside its window. A common layout is `QVBoxLayout`, which is used to vertically position widgets.
 
@@ -106,28 +116,36 @@ Go ahead and [create](https://doc.qt.io/qt-6/qvboxlayout.html) a `QVBoxLayout`:
 We need to add widgets for our layout, like a button. A `QPushButton` works similarly to a `QAction`.  
 Create a `QPushButton` and connect its 'clicked' signal to a slot:
 
-`mybutton = QPushButton("click me!")  
-mybutton.clicked.connect(myfunc) #this function is defined above`
+```python
+mybutton = QPushButton("click me!")
+mybutton.clicked.connect(myfunc) #this function is defined above
+```
 
 Then add it to the layout, and set the layout as the `QDialog`'s layout:
 
-`mylayout.addWidget(mybutton)  
-mypopup.setLayout(mylayout)`
+```python
+mylayout.addWidget(mybutton)
+mypopup.setLayout(mylayout)
+```
 
 We're done with the pop-up window now! Run `mypopup.exec_()`[[2]](#footnote-2) to open up the popup window. When you click the button, you'll get some output in the console below.
 
 Let's add a menu to the main menu:
 
-`mainmenu = Krita.instance().activeWindow().qwindow().menuBar()  
-mymenu = mainmenu.addMenu("my menu")`
+```python
+mainmenu = Krita.instance().activeWindow().qwindow().menuBar()
+mymenu = mainmenu.addMenu("my menu")
+```
 
 Create a `QAction` that runs `mypopup.exec_()` when its signal is triggered:
 
-`def openpopup():  
-  mypopup.exec_()  
-  
-mymenuitem = QAction("run my custom action")  
-launchpopup.triggered.connect(openpopup)`
+```python
+def openpopup():
+  mypopup.exec_()
+
+mymenuitem = QAction("run my custom action")
+launchpopup.triggered.connect(openpopup)
+```
 
 Then add this action to the menu:
 
@@ -161,8 +179,10 @@ The main python file (myplugin.py) is structured as a class.
 
 \_\_init\_\_.py is the first Python file that gets executed when your plugin loads. Its job is to initialize the plugin.
 
-`from .myplugin import *  
-Krita.instance().addExtension(myclass(Krita.instance()))`
+```python
+from .myplugin import *
+Krita.instance().addExtension(myclass(Krita.instance()))
+```
 
 ## Resources
 

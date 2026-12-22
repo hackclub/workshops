@@ -42,13 +42,15 @@ A p5.js project is a website containing 3 files:
 
 *sketch.js* is where we'll be coding our p5.js animation. By default, *sketch.js* contains the following code:
 
-`function setup() {  
-  createCanvas(400, 400);  
-}  
-  
-function draw() {  
-  background(220);  
-}`
+```js
+function setup() {
+  createCanvas(400, 400);
+}
+
+function draw() {
+  background(220);
+}
+```
 
 There are two functions in *sketch.js*:
 
@@ -66,18 +68,20 @@ Make the background blue by changing the number in `background(220)` to a 3-valu
 
 Code runs from top to bottom. To make the grass for our snowman, we'll run the `rect()` function after `background()` to make a green block of grass:
 
-`function draw() {  
-  background(56, 161, 206); // or any blue you want  
-  
-  // grass  
-  fill(123, 201, 97); // or any green you want  
-  rect(  
-    0, // x-position  
-    300, // y-position  
-    400, // width  
-    100 // height  
-  );  
-}`
+```js
+function draw() {
+  background(56, 161, 206); // or any blue you want
+
+  // grass
+  fill(123, 201, 97); // or any green you want
+  rect(
+    0, // x-position
+    300, // y-position
+    400, // width
+    100 // height
+  );
+}
+```
 ![A blue sky with a grassy field](https://keyframe.hackclub.com/public/img/docs/p5js/grass.png)
 
 ### Documentation
@@ -88,24 +92,28 @@ Documentation is text that explains how software works or how to use it. In our 
 
 Place 3 [circle()](https://p5js.org/reference/p5/circle/) functions after the grassy field (`rect()`) to create the body.
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)Show solution
-`// snowman  
-fill(255);  
-//   x   y   diameter  
-circle(200, 300, 100); // bottom snowball  
-circle(200, 250, 100); // middle snowball  
-circle(200, 200, 100); // top`
+**Solution:**
+```js
+// snowman
+fill(255);
+//   x   y   diameter
+circle(200, 300, 100); // bottom snowball
+circle(200, 250, 100); // middle snowball
+circle(200, 200, 100); // top
+```
 
 Now give the snowman a carrot nose with the [triangle()](https://p5js.org/reference/p5/triangle/) function.
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)Show solution
-`// nose  
-fill(255, 153, 51); // or any orange you want  
-triangle(  
-  200, 200, // point 1  
-  200, 225, // point 2  
-  275, 212 // point 3  
-);`
+**Solution:**
+```js
+// nose
+fill(255, 153, 51); // or any orange you want
+triangle(
+  200, 200, // point 1
+  200, 225, // point 2
+  275, 212 // point 3
+);
+```
 
 Finally, add a smiley face using the [arc()](https://p5js.org/reference/p5/arc/) function!
 
@@ -126,10 +134,12 @@ Here's an example of an `arc()` function:
 ![Visual explainer on how to use the arc() function in p5.js](https://keyframe.hackclub.com/public/img/docs/p5js/arc.png)
 ![Unit circle marked with radians](https://keyframe.hackclub.com/public/img/docs/p5js/unitcircle.png)
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)Show solution
-`// mouth  
-fill(255);  
-arc(200, 225, 50, 25, 0, PI);`
+**Solution:**
+```js
+// mouth
+fill(255);
+arc(200, 225, 50, 25, 0, PI);
+```
 ![A white snowman with a nose and mouth sitting on a blue sky with a grassy field](https://keyframe.hackclub.com/public/img/docs/p5js/base.png)
 
 ### Getting mouse input
@@ -138,58 +148,70 @@ Let's code the snowman's eyes to follow our mouse pointer and blink when we clic
 
 Start with open eyes using the [circle()](https://p5js.org/reference/p5/circle/) function:
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)Show solution
-`// open eyes  
-fill(0);  
-circle(180, 180, 5);  
-circle(220, 180, 5);`
+**Solution:**
+```js
+// open eyes
+fill(0);
+circle(180, 180, 5);
+circle(220, 180, 5);
+```
 
 Then make the closed eyes with the [line()](https://p5js.org/reference/p5/line/) function.
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)Show solution
-`// closed eyes  
-//   x1  y1  x2  y2  
-line(168, 180, 176, 180);  
-line(208, 180, 216, 180);`
+**Solution:**
+```js
+// closed eyes
+//   x1  y1  x2  y2
+line(168, 180, 176, 180);
+line(208, 180, 216, 180);
+```
 
 To get the location of our mouse, we can pass the [mouseX](https://p5js.org/reference/p5/mouseX/) and [mouseY](https://p5js.org/reference/p5/mouseY/) variables (data values) as *parameters* (function input values) for `circle()`. Dividing these numbers keeps the eyes near their original position.
 
-`// open eyes  
-circle(172+mouseX/40, 180+mouseY/40, 5);  
-circle(212+mouseX/40, 180+mouseY/40, 5);`
+```js
+// open eyes
+circle(172+mouseX/40, 180+mouseY/40, 5);
+circle(212+mouseX/40, 180+mouseY/40, 5);
+```
 
 Try making the closed eyes follow the mouse position the same way!
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)Show solution
-`// closed eyes  
-//   x1        y1        x2        y2  
-line(168+mouseX/40, 180+mouseY/40, 176+mouseX/40, 180+mouseY/40);  
-line(208+mouseX/40, 180+mouseY/40, 216+mouseX/40, 180+mouseY/40);`
+**Solution:**
+```js
+// closed eyes
+//   x1        y1        x2        y2
+line(168+mouseX/40, 180+mouseY/40, 176+mouseX/40, 180+mouseY/40);
+line(208+mouseX/40, 180+mouseY/40, 216+mouseX/40, 180+mouseY/40);
+```
 ![A white snowman looking around sitting on a blue sky with a grassy field](https://keyframe.hackclub.com/public/img/docs/p5js/eyes.gif)
 
 To check if the mouse is clicked, we need to use an *if statement*. An *if statement* executes different lines of code depending if a statement is `true` or `false`. Here's what an if statement looks like:
 
-`if ( x ) {  
-  // this code runs if x is true  
-} else if ( y ) {  
-  // this code runs if x is false, but y is true  
-} else {  
-  // this code runs if both x and y are false  
-}`
+```js
+if ( x ) {
+  // this code runs if x is true
+} else if ( y ) {
+  // this code runs if x is false, but y is true
+} else {
+  // this code runs if both x and y are false
+}
+```
 
 The [mouseButton](https://p5js.org/reference/p5/mouseButton/) object has a *left* property that's set to `true` or `false` depending if the left mouse-click button is down. Use the `mouseButton.left` property in an if-statement to change the eyes from open to closed.
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)Show solution
-`if (mouseButton.left) {  
-  // closed eyes  
-  //   x1        y1        x2        y2  
-  line(168+mouseX/40, 180+mouseY/40, 176+mouseX/40, 180+mouseY/40);  
-  line(208+mouseX/40, 180+mouseY/40, 216+mouseX/40, 180+mouseY/40);  
-} else {  
-  // open eyes  
-  circle(172+mouseX/40, 180+mouseY/40, 5);  
-  circle(212+mouseX/40, 180+mouseY/40, 5);  
-}`
+**Solution:**
+```js
+if (mouseButton.left) {
+  // closed eyes
+  //   x1        y1        x2        y2
+  line(168+mouseX/40, 180+mouseY/40, 176+mouseX/40, 180+mouseY/40);
+  line(208+mouseX/40, 180+mouseY/40, 216+mouseX/40, 180+mouseY/40);
+} else {
+  // open eyes
+  circle(172+mouseX/40, 180+mouseY/40, 5);
+  circle(212+mouseX/40, 180+mouseY/40, 5);
+}
+```
 
 You now have a blinking snowman! Great job!
 
@@ -215,10 +237,12 @@ Before drawing images onto the canvas, you need to load them into p5.js with [lo
 
 Run `loadImage()` in the [setup()](#setupdraw) function: p5.js can crash if you try to load your images 60 times a second in the [draw()](#setupdraw) function!
 
-`async function setup() {  
-  hat = await loadImage("hat.png");  
-  bow = await loadImage("bow.png");  
-}`
+```js
+async function setup() {
+  hat = await loadImage("hat.png");
+  bow = await loadImage("bow.png");
+}
+```
 
 ![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)What's async and await?
 
@@ -228,9 +252,11 @@ To make a function asynchronous, add `async` in the front of the function. To ru
 
 Now that your images are loaded, you can call the [image()](https://p5js.org/reference/p5/image/) function in the [draw()](#setupdraw) function to insert the pictures into the canvas.
 
-`// hat and bow  
-image(hat, 165, 75);  
-image(bow, 175, 245);`
+```js
+// hat and bow
+image(hat, 165, 75);
+image(bow, 175, 245);
+```
 
 To scale the image down, divide the [width](https://p5js.org/reference/p5.Image/width/) and [height](https://p5js.org/reference/p5.Image/height/) properties:
 
@@ -238,7 +264,7 @@ To scale the image down, divide the [width](https://p5js.org/reference/p5.Image/
 
 Add the bow using another [image()](https://p5js.org/reference/p5/image/) function.
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)Show solution
+**Solution:**
 `image(bow,175,245, bow.width/4, bow.height/4);`
 
 Your snowman now has a fire fit!
@@ -253,24 +279,28 @@ We'll have the space key turn the background to night and make the snowman sad. 
 
 Make an [if statement](#ifstatement) that checks if `keyIsDown("Space")` is true. If the space key is pressed, [color the background](#background) black. Otherwise, color it blue.
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)Show solution
-`if (keyIsDown("Space")) {  
-  background(0);  
-} else {  
-  background(56, 161, 206); // or any blue you want  
-  
-}`
+**Solution:**
+```js
+if (keyIsDown("Space")) {
+  background(0);
+} else {
+  background(56, 161, 206); // or any blue you want
+
+}
+```
 
 (Want to use a different key? Take a look at the [KeyboardEvent.key](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_key_values) list!)
 
 For the smiley face, turn that smiley face into a frown by setting its start and stop values as 0 and PI.
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)Show solution
-`if (keyIsDown("Space")) {  
-  arc(200,230,50,25,PI,0);  
-} else {  
-  arc(200,225,50,25,0,PI);  
-}`
+**Solution:**
+```js
+if (keyIsDown("Space")) {
+  arc(200,230,50,25,PI,0);
+} else {
+  arc(200,225,50,25,0,PI);
+}
+```
 ![A snowman with a pink party hat and bowtie sitting on a blue sky with a grassy field, smiling but frowning when the sky turns dark](https://keyframe.hackclub.com/public/img/docs/p5js/final.gif)
 
 You've finished the tutorial! Congrats on making it this far! Now it's time to make your own animation.
