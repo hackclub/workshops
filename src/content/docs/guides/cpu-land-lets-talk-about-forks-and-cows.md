@@ -319,6 +319,8 @@ And finally, addressing the Unix allegations: I do feel bad that a lot of the ex
 
 ## Acknowledgements
 
+*This copy is lightly edited from the original at [cpu.land](https://cpu.land).*
+
 Thank you to all the humans who proofread me, encouraged me, and helped me brainstorm — especially Ani, B, Ben, Caleb, Kara, polypixeldev, Pradyun, Spencer, Nicky (who drew the wonderful elf in [chapter 4](/guides/cpu-land-becoming-an-elf-lord/)), and my lovely parents.
 
 If you are a teenager and you like computers and you are not already in the [Hack Club Slack](https://hackclub.com/slack), you should join right now. I would not have written this article if I didn't have a community of awesome people to share my thoughts and progress with. If you are not a teenager, you should [give us money](https://hackclub.com/philanthropy/) so we can keep doing cool things.
