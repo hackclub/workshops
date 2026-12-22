@@ -144,7 +144,7 @@ def openpopup():
   mypopup.exec_()
 
 mymenuitem = QAction("run my custom action")
-launchpopup.triggered.connect(openpopup)
+mymenuitem.triggered.connect(openpopup)
 ```
 
 Then add this action to the menu:

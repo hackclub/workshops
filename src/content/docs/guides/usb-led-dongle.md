@@ -58,7 +58,7 @@ Here we are defining that the VBUS pin is connected to the VBUS net. This net wi
 Next we are going to connect Pins 4&5 on the USB\_A symbol (Shield & GND), to a ground symbol. Press "p" and type "GND".
 
 What is Ground?
-Ground is the \*\*common\*\* reference point of a circuit. We call it 0 V, and the voltage of other circuit nodes is normally described relative to it. Ground is one large net, connected to any component that requires a return path (i.e. electrical)
+Ground is the **common** reference point of a circuit. We call it 0 V, and the voltage of other circuit nodes is normally described relative to it. Ground is one large net, connected to any component that requires a return path (i.e. electrical)
 
 GND is a net name, meaning anything connected to the GND symbol will be connected to the ground net.
 

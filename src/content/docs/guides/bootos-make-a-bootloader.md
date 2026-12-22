@@ -94,8 +94,6 @@ As you can see, `ah` (aka the first 8 bits of `ax`) were set to `0E`, and the se
 
 This is our first interrupt, and this code in particular, `0x10`, is usually associated with displaying things to the screen. Most resources call this interrupt the video interrupt, so I will be using this term going forward. Nothing can explain the idea of interrupts as a whole and this `0x10` interrupt as well as https://wiki.osdev.org/BIOS#INT_0x10 , so I highly recommend reading that now. As a whole, the osdev wiki is an amazing resource, and I'd definitely look there first for anything.
 
-(I should mention, AI tools are abysmal at osdev. Such a big part of osdev is planning and writing good, streamlined code, which AI is horrible at. Please, please do not heavily rely on AI)
-
 When an interrupt is called, the CPU generally looks at the `ah` register to figure out what to do, so calling int `0x10` while `ah` is `0x0e` tells it to display a character.
 
 Basically, the flow for most interrupts will be something like:

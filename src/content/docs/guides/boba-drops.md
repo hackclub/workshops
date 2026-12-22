@@ -16,7 +16,7 @@ imported: true
 
 The web is a place where you can share what you've done. This guide gets you your own corner of it. It was written by Lynn Beato for Boba Drops.
 
-If you get stuck, search for your question, ask an AI model or your club leader, or ask in the `#code` channel on Slack.
+If you get stuck, search for your question, ask your club leader, or ask in the `#code` channel on Slack.
 
 ## Set up
 
@@ -88,7 +88,7 @@ Pick colours that keep the text readable.
 
 ## Make it yours
 
-Change the colours, image, name, font and anything else. Boba Drops rejects sites that look exactly like the guide, and asks you not to use AI to write the code.
+Change the colours, image, name, font and anything else. Boba Drops rejects sites that look exactly like the guide.
 
 ## Publish it
 

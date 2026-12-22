@@ -564,6 +564,7 @@ It will play the `bg.mp3` that is located in the `assets` folder!
 	Find your own background lofi music and import it into your project, so you can play it instead.
 
 </details>
+
 ### Camera rotations
 
 I think we can agree that static cameras are boring so let's make ours to rotate!

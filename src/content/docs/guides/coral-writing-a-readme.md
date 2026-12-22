@@ -72,9 +72,9 @@ For a web app, this might be a live link. For a desktop project, it could be ins
 
 Give a quick explanation of the interesting technical or design choices. Why did you build it this way? What was tricky? What did you have to figure out? You don't need an essay, just enough for someone to understand how it works.
 
-### 7. Credits and AI disclosure
+### 7. Credits
 
-Credit people who helped, plus any libraries, tutorials, 3D models, fonts, art, or other assets you used. Be clear about AI too: say which tools you used and what you used them for.
+Credit people who helped, plus any libraries, tutorials, 3D models, fonts, art, or other assets you used.
 
 ## A README template to get you started
 
@@ -127,18 +127,15 @@ bun run build
 
 [People, tutorials, libraries, fonts, assets, and other help.]
 
-## AI disclosure
-
-[Which AI tools did you use, and what did you use them for?]
 ````
 
 ## A few things to avoid
 
-- Pasting in a full AI-written README. You know your project best, so explain it in your own words and check that everything is accurate.
+- Pasting in a README written for you. You know your project best, so explain it in your own words and check that everything is accurate.
 - Only listing the tools you used without explaining what the project actually does.
 - Forgetting screenshots, a demo link, or a way to try the project.
 - Leaving out setup steps or commands, or giving instructions that don't work.
-- Forgetting to credit outside help, assets, libraries, or AI use.
+- Forgetting to credit outside help, assets or libraries.
 - Saying a feature works when it's unfinished or broken. Be honest about what's ready and what isn't.
 
 Before sharing, check that someone else can tell what your project does and how to try it.

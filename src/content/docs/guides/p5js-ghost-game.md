@@ -397,7 +397,7 @@ And that's Ghost Hunt! Just like the [demo game here](https://ghostship.hackclub
 
 ## Make it unique
 
-Now it's time to **do your own thing**! We want you to learn and try new things on your own, and it's no fun if you copy it from the guide or from AI. Here are some ideas to get you started:
+Now it's time to **do your own thing**! We want you to learn and try new things on your own, and it's no fun if you only copy the guide. Here are some ideas to get you started:
 
 ### Your own enemies
 

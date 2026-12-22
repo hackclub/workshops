@@ -15,7 +15,7 @@ imported: true
 
 ## How a backend works
 
-### Here's a break down on how the [home\_page/demo/api](home.html) works. Checkout the full code [here](https://github.com/hackclub/express)!
+### Here's a break down on how the home\_page/demo/api works. Checkout the full code [here](https://github.com/hackclub/express)!
 
 Let's explore together the backend of this app. **_In this particular case, something we're gonna break down what we call an API._
 
@@ -209,14 +209,12 @@ i dare you to press the GET request button :3
   
   
 
-Don't like any of these, have an AI generate a list of three ideas for you to start working on!
-
-ideas... thought... help me with AI
+Don't like any of these? Write down three ideas of your own and start on one!
 
   
   
 
-That's it! you should definitely send a message in the [#athena-award](https://hackclub.slack.com/archives/C06T17NQB0B) channel if you have questions OR checkout the [resources](resources.html) page for additional details :3
+That's it! you should definitely send a message in the [#athena-award](https://hackclub.slack.com/archives/C06T17NQB0B) channel if you have questions OR check out the [resources](https://github.com/hackclub/express) page for additional details :3
 
 ## Start your first server
 
@@ -399,6 +397,5 @@ There are many ways you can deploy a node application. One of these ways is thro
 -   [Fetch API tutorial (GitHub)](https://github.com/dalisc/fetch-api-tutorial)
 -   [FreeCodeCamp: Backend Developer Overview](https://www.freecodecamp.org/news/back-end-developer/)
 -   [Your First Backend with Node.js](https://medium.com/@ibrahimhz/creating-your-first-backend-with-node-js-step-by-step-guide-892769af4cb0)
--   [Using Express.js with Vercel](<
-              https://vercel.com/guides/using-express-with-vercel>)
+-   [Using Express.js with Vercel](https://vercel.com/guides/using-express-with-vercel)
 -   [How to Deploy a Node.js App on Railway](https://alphasec.io/how-to-deploy-a-nodejs-app-on-railway/)
