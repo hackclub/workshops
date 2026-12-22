@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://rust.resolution.hackclub.com/guides/getting-started"
+ysws: resolution
 topics: [Terminal]
 languages: ["Rust"]
 difficulty: beginner

@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Utkarsh Chandel", github: "utkarshimo" }
 source: "https://github.com/hackclub/Alchemize/blob/main/src/routes/docs/markdown/getting-started/Setting%20Up%20Git.md"
+ysws: alchemize
 topics: [Tools]
 languages: []
 difficulty: beginner

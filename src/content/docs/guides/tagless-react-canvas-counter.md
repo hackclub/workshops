@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://tagless.hackclub.com/docs/tutorials/counter"
+ysws: tagless
 topics: [Web]
 languages: ["JavaScript", "React"]
 difficulty: intermediate

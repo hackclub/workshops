@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Tanishq Goyal", github: "TaniWanKenobi" }
 source: "https://github.com/hackclub/fallout/blob/main/docs/guided-projects/led-workshop.mdx"
+ysws: fallout
 topics: [Hardware]
 languages: []
 difficulty: beginner

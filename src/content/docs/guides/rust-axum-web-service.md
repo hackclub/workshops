@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://rust.resolution.hackclub.com/guides/web-service"
+ysws: resolution
 topics: [Web]
 languages: ["Rust", "SQL"]
 difficulty: intermediate

@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://rust.resolution.hackclub.com/guides/programming-language"
+ysws: resolution
 topics: [Software]
 languages: ["Rust"]
 difficulty: advanced

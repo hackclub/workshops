@@ -6,6 +6,7 @@ authors:
   - { name: "Leo McElroy", github: "leomcelroy" }
 source: "https://github.com/hackclub/blot/blob/main/guides/square-disarray.md"
 license: "MIT"
+ysws: blot
 topics: [Graphics]
 languages: ["JavaScript"]
 difficulty: beginner
