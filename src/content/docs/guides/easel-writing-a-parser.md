@@ -108,7 +108,7 @@ With our lexer, we looped through every character and checked if it could be a t
 
 First up: what do these have in common?
 
-![Illustration](/guides/easel/types.png)
+![Illustration](https://cdn.hackclub.com/01a29d45-95a2-7521-a446-610c2d688de6/types.png)
 
 :::note
 Like Froot Loop chunks sitting in Orpheus' stomach. Protests Orpheus: they're
@@ -135,7 +135,7 @@ Or 0th item.
 
 Well, I imagine we might have an array that looks like `[2 + 3, 5, 7]`. That first item in the array is not a literal anymore. It's a binary expression!
 
-![Illustration](/guides/easel/binop.png)
+![Illustration](https://cdn.hackclub.com/01a29d45-9625-70c8-a731-2f959d6bdc3d/binop.png)
 
 So things are kind of coming together now. Literals can form expressions. We don't just have to form binary expressions - we can also form _unary_ ones. Bet those are more rare, but surely you've seen them before: the NOT operator `!true`, for example.
 
@@ -474,7 +474,7 @@ Try it out with `node easel.js test.easel --dbg`! It's not really a complete pro
 
 This looks right, but there's just one minor problem... if we run that second node, this is what we get:
 
-![Illustration](/guides/easel/pemdas.png)
+![Illustration](https://cdn.hackclub.com/01a29d45-96be-783c-9d91-2807d723b1f3/pemdas.png)
 
 ### Dealing with order of operations
 

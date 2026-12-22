@@ -10,7 +10,7 @@ topics: [Bots]
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "2 hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-2xos4hsas.vercel.app/0screenshot_2020-11-16_at_1.00.14_pm.png"
+thumbnail: "https://cdn.hackclub.com/01a29d4e-5b70-791f-a0ec-a5420ee5d546/0screenshot_2020-11-16_at_1.00.14_pm.png"
 imported: true
 ---
 Ever wanted a todo list that's simple, easy, and integrated into your favorite messaging service? Well, today, we're building one!

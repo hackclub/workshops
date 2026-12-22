@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript", "HTML", "CSS"]
 difficulty: advanced
 time: "2 hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-pq5lbfiab.vercel.app/2cover.png"
+thumbnail: "https://cdn.hackclub.com/01a29d4e-6e91-7227-a4a1-9434e4be4b1b/2cover.png"
 imported: true
 ---
 

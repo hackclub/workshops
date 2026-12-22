@@ -50,7 +50,7 @@ Well, here’s some examples of things that the development teams at the Mason H
 
 [_Mason Hack Camp 2019 website_](https://web.archive.org/web/20201024151413/https://camp.masonhackclub.com/)  
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-3oid2r0cx.vercel.app/0pasted_image_1.png)
+![](https://cdn.hackclub.com/01a29d47-eb79-7062-b70c-0d17da204244/0pasted_image_1.png)
 
 _The AMs, Live Music Club website_
 

@@ -12,7 +12,7 @@ difficulty: intermediate
 time: "1 hour"
 imported: true
 ---
-![The finished feature extractor app classifying video](https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/1main.gif)
+![The finished feature extractor app classifying video](https://cdn.hackclub.com/01a29d47-d5e0-7e52-a256-7f17f3c4c309/1main.gif)
 
 [Demo](https://feature-extractor--jajoosam.repl.co) ⏯️ [Code](https://feature-extractor--jajoosam.repl.co/__repl) 👨‍💻 [Video Walkthrough](https://feature-extractor--jajoosam.repl.co/demo.mp4) 🎦
 
@@ -28,7 +28,7 @@ You should fork this repl - [https://repl.it/@jajoosam/feature-extractor-start](
 
 I've commented everything (except the CSS 😛) - so you should be able to go through the frontend and understand the basic layout of the app in a few minutes. Once you're done, head over to `script.js`
 
-![The starter project open in Replit](https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/3replit-ui-screenshot.png)
+![The starter project open in Replit](https://cdn.hackclub.com/01a29d47-e0b0-7405-b423-ffb55a251216/3replit-ui-screenshot.png)
 
 ## ✏️ Declaring the variables
 
@@ -145,7 +145,7 @@ buttonB.mousePressed(function () {
 
 `buttonA` and `buttonB` are nothing but the two different buttons we have in our app!
 
-![The two category buttons in the app](https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/5buttons.png)
+![The two category buttons in the app](https://cdn.hackclub.com/01a29d47-eb78-728d-9825-567489fe3f8a/5buttons.png)
 
 With `.mousePressed()` we're defining what happens when any of these buttons are pressed - which is:
 
@@ -175,7 +175,7 @@ train.mousePressed(function () {
 
 When the `Train 🚋` button on our app is pressed, we call `classifier.train()` - and with each iteration, the function we supply there is called - which is why we see the _[Loss](https://ml-cheatsheet.readthedocs.io/en/latest/loss_functions.html)_ value keep changing.
 
-![The loss value changing while the model trains](https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/4training.gif)
+![The loss value changing while the model trains](https://cdn.hackclub.com/01a29d47-f6cd-7ef4-99cd-e1ebc86647ed/4training.gif)
 
 When the _Loss_ value is `0`, then we hid the `Train 🚋` button, and show the previously hidden `Predict 🔮` button!
 
@@ -241,7 +241,7 @@ Here are a few ideas 💡
 
 ml5.js can do crazy things! You can integrate image classification into your own app [like I did](https://repl.it/talk/challenge/male-A-scavenger-hunt-with-image-classification/10185), find similar words which fit into a text, get a precise skeleton of human bodies and even transfer the styles in images - look at what my picture looks like, when composed with the style of a cool painting 🖌️
 
-![mepaint](https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/2painted-sam.png)
+![mepaint](https://cdn.hackclub.com/01a29d48-0098-7635-9151-fc4600b8283e/2painted-sam.png)
 
 You should take a look at the many [examples on the ml5.js website](https://ml5js.org/docs/quick-start) - or take a look at [Dan Shiffman's videos on ml5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y), he covers loads of things you can do with it - and explains everything with a ton of energy. I highly recommend watching his videos on the [Coding Train](https://www.youtube.com/user/shiffman) YouTube!
 

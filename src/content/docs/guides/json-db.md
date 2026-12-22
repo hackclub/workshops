@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-n3vum1qac.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a28fec-506c-77df-b69d-1357fc2b3da2/0image.png"
 imported: true
 ---
 

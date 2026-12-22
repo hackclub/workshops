@@ -10,7 +10,7 @@ topics: [Bots]
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-6yjkou2ru.vercel.app/0screen_shot_2020-12-08_at_9.38.36_am.png"
+thumbnail: "https://cdn.hackclub.com/01a28ff1-0946-7098-bb75-e3cf773470e3/0screen_shot_2020-12-08_at_9.38.36_am.png"
 imported: true
 ---
 
@@ -40,7 +40,7 @@ Name it whatever you'd like, and choose the workspace you'd like the app to be f
 On the next screen, find the `Add features and functionality` section and select `Permissions`.
 
   
-![Slack API Configuration Screen with an arrow pointing to permissions](https://cdn.hackclub.com/rescue?url=https://cloud-25utju6i9.vercel.app/0screenshot_2020-11-19_at_11.50.18_pm.png)
+![Slack API Configuration Screen with an arrow pointing to permissions](https://cdn.hackclub.com/01a28ff0-d9f9-7ed6-bd4f-bf6c4cc9d53a/0screenshot_2020-11-19_at_11.50.18_pm.png)
 
   
 
@@ -48,7 +48,7 @@ On this screen, scroll down to the `User Token Scopes` section and select the bu
 
   
 
-![OAuth Scope Selection on Slack API page](https://cdn.hackclub.com/rescue?url=https://cloud-1xkvojjl4.vercel.app/0screenshot_2020-11-19_at_11.55.09_pm.png)
+![OAuth Scope Selection on Slack API page](https://cdn.hackclub.com/01a28ff0-dc8a-734b-8923-f0e4cc3f804e/0screenshot_2020-11-19_at_11.55.09_pm.png)
 
   
 
@@ -56,7 +56,7 @@ In the pop-up box that follows, select `users.profile:write` and add that scope.
 
   
 
-![OAuth Scope Selection on Slack API page completed](https://cdn.hackclub.com/rescue?url=https://cloud-2ru7t5yz0.vercel.app/0screenshot_2020-11-20_at_12.00.03_am.png)
+![OAuth Scope Selection on Slack API page completed](https://cdn.hackclub.com/01a28ff0-e082-7232-80fd-0399ccfd8ce9/0screenshot_2020-11-20_at_12.00.03_am.png)
 
   
 
@@ -64,7 +64,7 @@ Scroll to the top of the page, click `Install to Workspace`, then `Allow` and th
 
   
 
-![Sample Token from Slack](https://cdn.hackclub.com/rescue?url=https://cloud-1spwslhyd.vercel.app/0screenshot_2020-11-20_at_12.05.54_am.png)
+![Sample Token from Slack](https://cdn.hackclub.com/01a28ff0-e2e8-761a-9891-3f88cb0ddf3e/0screenshot_2020-11-20_at_12.05.54_am.png)
 
   
 
@@ -79,11 +79,11 @@ To get started you are going to want to create a new Node.js  [repl.it](http://r
 Let's get going by adding your Slack token to your environment variables. What are environment variables? These are super secret variables that you don't want to store publicly. 
 
 Repl.it provides us an easy way to pass in these environment variables to our app, head over to the "Secrets" tab in the left sidebar:
-![Secrets tab in repl.it](https://user-images.githubusercontent.com/54525904/118370466-73263280-b5c5-11eb-96ee-511a11161b06.png)
+![Secrets tab in repl.it](https://cdn.hackclub.com/01a29d45-bfdc-7dda-9219-df2b2b0fcfb7/118370466-73263280-b5c5-11eb-96ee-511a11161b06.png)
 
 and inside the "key" type `SLACK_TOKEN` and inside the "value" section, paste in your Slack OAuth token and click on `Add new secret` button:
 
-![adding the secret in repl.it](https://user-images.githubusercontent.com/54525904/118370721-a7e6b980-b5c6-11eb-812e-e5bd3b1dc780.png)
+![adding the secret in repl.it](https://cdn.hackclub.com/01a29d45-c0ce-79c3-8894-0634205d09bb/118370721-a7e6b980-b5c6-11eb-812e-e5bd3b1dc780.png)
 
 
 Now, let's add two packages (`axios` & `@slack/web-api`) to our `index.js` file.
@@ -242,53 +242,53 @@ First, we'll add it to GitHub (a code hosting platform). If you don't have an ac
 
 Click the `Version Control` button:
 
-![Version Control Icon on Repl.it](https://cdn.hackclub.com/rescue?url=https://cloud-sg9h5hqot.vercel.app/0screenshot_2020-11-21_at_5.36.01_pm.png)
+![Version Control Icon on Repl.it](https://cdn.hackclub.com/01a28ff0-e531-78a0-a04f-ec87ce8f8d40/0screenshot_2020-11-21_at_5.36.01_pm.png)
 
 Then click the `Create a Git Repo` button
 
-![Create a Git Repo Button](https://cdn.hackclub.com/rescue?url=https://cloud-anmjphf23.vercel.app/0screenshot_2020-11-21_at_5.40.05_pm.png)
+![Create a Git Repo Button](https://cdn.hackclub.com/01a28ff0-e7a7-7eff-aa8e-a8c84c0a3595/0screenshot_2020-11-21_at_5.40.05_pm.png)
 
 Then click `Connect to GitHub`. The following process is different for different people so please follow the onscreen instructions.
 
-![Connect to GitHub Button](https://cdn.hackclub.com/rescue?url=https://cloud-f8t5l4xpe.vercel.app/0screenshot_2020-11-21_at_5.47.33_pm.png)
+![Connect to GitHub Button](https://cdn.hackclub.com/01a28ff0-ea34-74b8-b952-72ee11498b64/0screenshot_2020-11-21_at_5.47.33_pm.png)
 
 Once you get to this screen, copy this link.
 
-![Link to copy with arrow](https://cdn.hackclub.com/rescue?url=https://cloud-p50jnssri.vercel.app/0screenshot_2020-11-21_at_5.43.50_pm.png)
+![Link to copy with arrow](https://cdn.hackclub.com/01a28ff0-ec84-703b-9f47-923944ca9a12/0screenshot_2020-11-21_at_5.43.50_pm.png)
 
 Now head to vercel.com and register for an account.
 
 Once you have registered for Vercel, visit https://vercel.com/import and click this button:
 
-![Vercel Git Repo Button](https://cdn.hackclub.com/rescue?url=https://cloud-ah3kdl8r4.vercel.app/0screenshot_2020-11-21_at_5.52.09_pm.png)
+![Vercel Git Repo Button](https://cdn.hackclub.com/01a28ff0-eefc-780f-a901-d4728fbb1340/0screenshot_2020-11-21_at_5.52.09_pm.png)
 
 Paste in the link you previously copied and click continue. Click continue again and then deploy!
 
-![Congrats page](https://cdn.hackclub.com/rescue?url=https://cloud-o1laihfer.vercel.app/0screenshot_2020-11-21_at_5.56.17_pm.png)
+![Congrats page](https://cdn.hackclub.com/01a28ff0-f122-7c71-bf1d-c8448ae9d45e/0screenshot_2020-11-21_at_5.56.17_pm.png)
 
 If all goes to plan you should see this page, yay!! We have deployed it. Now we need to configure our environment variables. Open the dashboard up.
 
-![Click to open dashboard](https://cdn.hackclub.com/rescue?url=https://cloud-mbfalxjtt.vercel.app/0screenshot_2020-11-21_at_5.59.06_pm.png)
+![Click to open dashboard](https://cdn.hackclub.com/01a28ff0-f36d-777d-beff-788fa7355f52/0screenshot_2020-11-21_at_5.59.06_pm.png)
 
 Then open up the settings:
 
-![Open settings](https://cdn.hackclub.com/rescue?url=https://cloud-bw0zco82g.vercel.app/0screenshot_2020-11-21_at_6.00.33_pm.png)
+![Open settings](https://cdn.hackclub.com/01a28ff0-f5bb-7044-9f46-5ea95a0f9a8e/0screenshot_2020-11-21_at_6.00.33_pm.png)
 
 Create an environment secret for your Slack token with the following settings:
 
-![Add env variable](https://cdn.hackclub.com/rescue?url=https://cloud-1rw8v8j7g.vercel.app/0screenshot_2020-11-21_at_6.05.48_pm.png)
+![Add env variable](https://cdn.hackclub.com/01a28ff0-f810-7431-9d99-1c681fd4a8cb/0screenshot_2020-11-21_at_6.05.48_pm.png)
 
 Now we need to redeploy our app. You can do this by going to Deployments:
 
-![Deployments button](https://cdn.hackclub.com/rescue?url=https://cloud-ofbgibav5.vercel.app/0screenshot_2020-11-21_at_6.10.44_pm.png)
+![Deployments button](https://cdn.hackclub.com/01a28ff0-fa9a-7909-ba95-f98c968a6fbd/0screenshot_2020-11-21_at_6.10.44_pm.png)
 
 Then select the top one:
 
-![Selecting the top one](https://cdn.hackclub.com/rescue?url=https://cloud-hkb7mvp1m.vercel.app/0screenshot_2020-11-21_at_6.12.10_pm.png)
+![Selecting the top one](https://cdn.hackclub.com/01a28ff0-fce5-7904-aded-252c89e56d31/0screenshot_2020-11-21_at_6.12.10_pm.png)
 
 Then in the top right, click the three dots and then the redeploy button.
 
-![Redeploy button location](https://cdn.hackclub.com/rescue?url=https://cloud-fcenvvko0.vercel.app/0screenshot_2020-11-21_at_6.13.35_pm.png)
+![Redeploy button location](https://cdn.hackclub.com/01a28ff0-ff53-76f3-840c-580e6c051db6/0screenshot_2020-11-21_at_6.13.35_pm.png)
 
 Now try visiting `/api` on your url. You should see your profile picture change on Slack ;) Check it out! But... we don't want to have to visit this URL every time. So, let's automate that.
 
@@ -298,15 +298,15 @@ Now let's schedule when to trigger this API. Head on over to cron-job.org and cr
 
 Once you've logged into that account, click `Cronjobs`.
 
-![Cronjobs button](https://cdn.hackclub.com/rescue?url=https://cloud-6ep1r0ykr.vercel.app/0screenshot_2020-11-22_at_1.42.39_pm.png)
+![Cronjobs button](https://cdn.hackclub.com/01a28ff1-01ed-7a06-a5ff-1e5504fddfc3/0screenshot_2020-11-22_at_1.42.39_pm.png)
 
 Then create a new one!
 
-![Create new button](https://cdn.hackclub.com/rescue?url=https://cloud-rhrfjtuo7.vercel.app/0screenshot_2020-11-22_at_1.43.43_pm.png)
+![Create new button](https://cdn.hackclub.com/01a28ff1-0433-7024-9758-1c404086e7fb/0screenshot_2020-11-22_at_1.43.43_pm.png)
 
 Fill in the form with the following settings and click create:
 
-![Recommended Settings](https://cdn.hackclub.com/rescue?url=https://cloud-7lnp5ap0k.vercel.app/0screenshot_2020-11-22_at_1.45.03_pm.png)
+![Recommended Settings](https://cdn.hackclub.com/01a28ff1-0676-7a5b-98d6-a145b17e59a7/0screenshot_2020-11-22_at_1.45.03_pm.png)
 
 And wow... we're done!! Now throughout the day your profile picture will change depending on the time.
 

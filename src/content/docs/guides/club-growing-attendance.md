@@ -18,7 +18,7 @@ Hey everyone! I wanted to share something with you all.
 
 Below is one of my Hack Club meetings, just one **week** after a much smaller one.
 
-![A Hack Club meeting after attendance grew](https://cdn.hackclub.com/rescue?url=https://cloud-ovstjg39g.vercel.app/0image-20190730-192406.png)
+![A Hack Club meeting after attendance grew](https://cdn.hackclub.com/01a29d47-c769-719a-bc0a-1564011c5ed5/0image-20190730-192406.png)
 
 Here's something that helped me **increase member count from 8 to 14 in a week.**
 

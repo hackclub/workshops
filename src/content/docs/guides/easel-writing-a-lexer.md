@@ -21,7 +21,7 @@ Narrator: today I'm craving a smoothie, not tea. You can also have a smoothie. J
 
 _Wait_, she thinks. _I'm forgetting something_. She swings by the kitchen to pick up some tea. You can't forget the tea. Ambiance is rather important.
 
-![](/guides/easel/tea.png)
+![](https://cdn.hackclub.com/01a29d45-92c0-7e7b-b324-7827c0838e2a/tea.png)
 
 So it turns out that the first step to writing a language is to write a _lexer_. That's a funny word, but it just represents a tool that divides a language into chunks. These chunks are called _tokens_.
 
@@ -32,7 +32,7 @@ I talked to Orpheus about this for quite a while and apparently, Dinoese is
   quite easy. It just involves a lot of *rawr*s of different intensities. Hey hey! Potential programming language?
 :::
 
-![](/guides/easel/english-tokens.png)
+![](https://cdn.hackclub.com/01a29d45-933c-7293-a31c-fa8f2454c587/english-tokens.png)
 
 See? Tokens. Orpheus collects a lot of tokens, actually. Anyways, the point is that you can divide a sentence into multiple chunks that describe the structure of the sentence. It's even easier to do that for a programming language because the syntax is, well, so much easier to describe. No extra edge cases like there are in the English language.
 
@@ -46,7 +46,7 @@ I just took a look at the papers on Orpheus' desk. Apparently, she's running a
 
 Found it!
 
-![](/guides/easel/placeholder.png)
+![](https://cdn.hackclub.com/01a29d45-93e7-76d0-874d-c77f37b5bb9a/placeholder.png)
 
 There! That makes a lot more sense, hopefully. These are some of the different kinds of tokens we can represent. So how do we write code to represent this? Well, that's what Orpheus is going to do right now, in `lexer.js`:
 
@@ -104,7 +104,7 @@ Some programming languages let you use
 
 Coolio. Now that we have tokens, how do we go about creating a lexer? That's a bit of a harder thing to do. We know this:
 
-![](/guides/easel/lexer-diagram.png)
+![](https://cdn.hackclub.com/01a29d45-9506-7e97-ad0b-76806debd5e7/lexer-diagram.png)
 
 So we know we take a program, pass it into a lexer, and we get tokens out. We just need to figure out what's in that black box exactly.
 

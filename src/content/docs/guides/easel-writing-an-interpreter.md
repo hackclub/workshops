@@ -19,7 +19,7 @@ Narrator: It's a Sunday. Just wanted to remind you of the timeline.
 
 Orpheus has her smock and beret on today. She's ready to do some painting. She sits down at the computer. The smock is slightly awkward. The beret's about to fall off. I mean, this is probably because the smock and the beret are for humans and not dinosaurs, but I digress.
 
-![Illustration](/guides/easel/painter.jpg)
+![Illustration](https://cdn.hackclub.com/01a29d45-975e-7f4a-9f9d-a5bace50f683/painter.jpg)
 
 (Ok. Maybe the beret fits her nicely. I'm just saying the smock is a bit tiny though.)
 
@@ -746,7 +746,7 @@ painting()
 
 Congrats. You, you just wrote a programming language. That was pretty magical, wasn't it?
 
-![Illustration](/guides/easel/wizard.png)
+![Illustration](https://cdn.hackclub.com/01a29d45-97e4-74c6-bebc-207bdc61e19d/wizard.png)
 
 ## What about... interactivity?
 
@@ -765,7 +765,7 @@ Orpheus: This reminds me... we should get an easel in the terminal working. Or
 
 It's actually quite easy to do, and we have left a placeholder for it, if you remember in part one!
 
-![](/guides/easel/repl-time.png)
+![](https://cdn.hackclub.com/01a29d45-98bb-7b78-ad1a-23462908f8d8/repl-time.png)
 
 Let's head on over and fill that sad and empty else-statement now. The obvious first step: let's set up the interpreter and the scope.
 

@@ -9,7 +9,7 @@ topics: [Games, Web]
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "30 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-5kma4td0d-hack-club-bot.vercel.app/0kaboom.gif"
+thumbnail: "https://cdn.hackclub.com/01a29d47-f458-753b-959e-7a2d8e2aeb2f/0kaboom.gif"
 slides: "https://www.figma.com/proto/fUIpjYIAnybmQXUOr8rEPn/KaboomJam?type=design&node-id=1-2&t=phUMnwxbFt7UStva-1&scaling=contain&page-id=0%3A1&mode=design"
 imported: true
 ---
@@ -26,7 +26,7 @@ Where the text below mentions Glitch screens or links, use these steps instead. 
 :::
 
 Hello!! In this Jam, you will be designing and building a web game. When you're all done, it'll look a bit like this:
-![A demonstration of a completed platformer game](https://cdn.hackclub.com/rescue?url=https://cloud-4p2y0vzmm-hack-club-bot.vercel.app/0screen_recording_2023-08-04_at_11.06.53_am.gif)
+![A demonstration of a completed platformer game](https://cdn.hackclub.com/01a29d47-e74c-7ed9-b0a1-9dfde0887c10/0screen_recording_2023-08-04_at_11.06.53_am.gif)
 
 ## So how are we gonna do this?
 Here are the steps we'll go through to build your own game:
@@ -45,7 +45,7 @@ First, let's get started on [🎏 Glitch](https://glitch.com).
 </details>
 
 1. Go to [glitch.com](https://glitch.com) and click `Sign Up`.
-   ![Glitch.com's header, with an arrow pointing to the Sign Up button](https://cdn.hackclub.com/rescue?url=https://cloud-ic6sx4m6w-hack-club-bot.vercel.app/0scr-20230714-psiv-3.png)
+   ![Glitch.com's header, with an arrow pointing to the Sign Up button](https://cdn.hackclub.com/01a29d47-e81e-7439-aad8-2e904c554e11/0scr-20230714-psiv-3.png)
 2. Choose how you'd like to sign up - you can use a GitHub account or a Google account, or if you don't have either, click `Email Magic Link` and you'll get a link and code in your email. 
 3. Either click the link in the email or enter the code from the message in your browser.
 4. Wahoo! You're ready to code!
@@ -60,7 +60,7 @@ Before we go any further, let's take a look at the structure of a Kaboom game.
 kaboom()
 ```
 Every Kaboom game's code will start with this - it initializes the library and gets everything set up. Here's what it looks like:
-![A blank checkerboard canvas](https://cdn.hackclub.com/rescue?url=https://cloud-6n8dlncke-hack-club-bot.vercel.app/0image.png)
+![A blank checkerboard canvas](https://cdn.hackclub.com/01a29d47-e86b-7ff1-8ae9-ad3e101dff5d/0image.png)
 
 Pretty boring. Let's get some action going!
 ```js
@@ -75,7 +75,7 @@ pos(80, 40),
 ])
 ```
 This adds a sprite to the screen. 
-![The same background, but now there's a frog-bean-like sprite on it](https://cdn.hackclub.com/rescue?url=https://cloud-65jcy7vy5-hack-club-bot.vercel.app/0image.png)
+![The same background, but now there's a frog-bean-like sprite on it](https://cdn.hackclub.com/01a29d47-eaae-75e3-afbd-c8e70c8011fb/0image.png)
 
 Right now, it doesn't do much. Let's change that!
 ```js
@@ -121,7 +121,7 @@ Now, head back to your code. You'll notice I've left a comment in the code with 
 </details>
 
 Once you're done, your game should look a bit like this:
-![a screenshot of a platformer game with a wider platform and more coins](https://cdn.hackclub.com/rescue?url=https://cloud-7rnuby5u8-hack-club-bot.vercel.app/0image.png)
+![a screenshot of a platformer game with a wider platform and more coins](https://cdn.hackclub.com/01a29d47-ee47-754c-af11-764d414ee173/0image.png)
 
 > Psst.. here's a tip. Hit <kbd>F1</kbd>. See all those blue boxes? Those are the collision areas of each object in your game. Now hover over one of those objects. Now you can see every object's components! It's a bit like those [x-ray specs](https://en.wikipedia.org/wiki/X-ray_specs) that there used to be ads for in comic books, but it actually works. 
 > 
@@ -211,4 +211,4 @@ Now that you've made the perfect game, it's time to let others play it. Just fol
 5. Click the `Edit project` button to get back to coding.
 
 To get a link that your friends can use to play your game, click the big purple `Share` button at the top, then copy the `Live site` link.
-![A screenshot of Glitch's share dialog with the "Live site" link highlighted](https://cdn.hackclub.com/rescue?url=https://cloud-mmr3sh0b9-hack-club-bot.vercel.app/0image.png)
+![A screenshot of Glitch's share dialog with the "Live site" link highlighted](https://cdn.hackclub.com/01a29d47-eea8-7b5d-9ed1-82f36c1f713f/0image.png)
