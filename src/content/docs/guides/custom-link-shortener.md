@@ -207,7 +207,7 @@ app.get('/*', (req, res) => {
   * If there is a valid link returned, let's go and redirect to it.
   * [If there isn't a valid link, let's return a `404` error](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status). This error is standard among all web interfaces to mean: "Sorry, this information is missing/cannot be found."
 
-Your final code should look like this: https://rerpl.it/@ShreyGupta1/IdenticalFarflungTitles#index.js - If you click run, we should get a `404` error on the window because we haven't defined the root value.
+Your final code should look like this: https://replit.com/@ShreyGupta1/IdenticalFarflungTitles#index.js - If you click run, we should get a `404` error on the window because we haven't defined the root value.
 
 ![Window of the code saying 404 error](https://cdn.hackclub.com/rescue?url=https://cloud-k84z5v8b2.vercel.app/0image.png)
 

@@ -230,7 +230,7 @@ Now, we create a function to switch the model shown in the model-viewer. Model, 
 
 ```javascript
 function switchModel(model) {
-  //Set ios source
+  //Set src
   modalviewer.setAttribute('src', models[model].src)
 
   //Set ios source

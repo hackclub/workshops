@@ -92,7 +92,7 @@ So what is this URL and why is it so long?
 
 ## Formatting Query Results
 
-Now that this is completed, let's format our content. Head over to the `script.js` file and you should see a function called `hdnlr(response)`. Inside this function, add the following code:
+Now that this is completed, let's format our content. Head over to the `script.js` file and you should see a function called `hndlr(response)`. Inside this function, add the following code:
 
 ```javascript
 

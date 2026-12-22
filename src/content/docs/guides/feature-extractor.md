@@ -12,7 +12,7 @@ difficulty: intermediate
 time: "1 hour"
 imported: true
 ---
-![](https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/1main.gif)
+![The finished feature extractor app classifying video(https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/1main.gif)
 
 [Demo](https://feature-extractor--jajoosam.repl.co) ⏯️ [Code](https://feature-extractor--jajoosam.repl.co/__repl) 👨‍💻 [Video Walkthrough](https://feature-extractor--jajoosam.repl.co/demo.mp4) 🎦
 
@@ -28,7 +28,7 @@ You should fork this repl - [https://repl.it/@jajoosam/feature-extractor-start](
 
 I've commented everything (except the CSS 😛) - so you should be able to go through the frontend and understand the basic layout of the app in a few minutes. Once you're done, head over to `script.js`
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/3replit-ui-screenshot.png)
+![The starter project open in Replit(https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/3replit-ui-screenshot.png)
 
 ## ✏️ Declaring the variables
 
@@ -145,7 +145,7 @@ buttonB.mousePressed(function () {
 
 `buttonA` and `buttonB` are nothing but the two different buttons we have in our app!
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/5buttons.png)
+![The two category buttons in the app(https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/5buttons.png)
 
 With `.mousePressed()` we're defining what happens when any of these buttons are pressed - which is:
 
@@ -175,7 +175,7 @@ train.mousePressed(function () {
 
 When the `Train 🚋` button on our app is pressed, we call `classifier.train()` - and with each iteration, the function we supply there is called - which is why we see the _[Loss](https://ml-cheatsheet.readthedocs.io/en/latest/loss_functions.html)_ value keep changing.
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/4training.gif)
+![The loss value changing while the model trains(https://cdn.hackclub.com/rescue?url=https://cloud-jf8ewefgu-hack-club-bot.vercel.app/4training.gif)
 
 When the _Loss_ value is `0`, then we hid the `Train 🚋` button, and show the previously hidden `Predict 🔮` button!
 

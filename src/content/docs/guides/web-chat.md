@@ -106,7 +106,7 @@ The first step to making any UI is to think about how it'll look. Get some paper
 
 
 
-- We won't add stuff to the larger rectangle right now -- that'll happen when someone sends a message. Here's how a message will look
+- We won't add stuff to the larger rectangle right now -- that'll happen when someone sends a message. Each message will show the sender's name with their text.
 
 
 

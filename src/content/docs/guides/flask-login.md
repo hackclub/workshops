@@ -67,6 +67,7 @@ Let's start with importing the libraries we'll be using.
 ```python
 from flask import Flask, request
 import json
+from hashlib import md5
 from replit import db
 ```
 
@@ -203,6 +204,8 @@ The code in this route is more simple than the code for the other route.
 def login():
   username = request.args.get("username")
   password = request.args.get("password")
+  if username not in db:
+    return("User not found")
   value = db[username]
   jsonthingy = json.loads(value)
   if jsonthingy["password"] == md5(password.encode()).hexdigest():
@@ -277,6 +280,8 @@ def register():
 def login():
   username = request.args.get("username")
   password = request.args.get("password")
+  if username not in db:
+    return("User not found")
   value = db[username]
   jsonthingy = json.loads(value)
   if jsonthingy["password"] == md5(password.encode()).hexdigest():

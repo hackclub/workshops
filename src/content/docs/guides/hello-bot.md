@@ -71,7 +71,7 @@ There's quite a bit going on in that bit of code. So let's break it down. `bot.o
 
 ```js
 const Discord = require("discord.js")
-cons discord = new Discord.Client()
+const bot = new Discord.Client()
 bot.on("message", (message) => { 
   console.log(message.content)
   })
