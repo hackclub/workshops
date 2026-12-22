@@ -336,9 +336,9 @@ Three features, one special function, every core concept. You have a passing pro
 - [ ] Use one of `fetch`, `setTimeout`, or `setInterval`
 - [ ] Make every feature change the page so the user sees the change
 - [ ] Give your functions clear, simple names
-- [ ] Do all your own work. No AI, no copy-paste from the internet
+- [ ] Do all your own work. No copy-paste from the internet
 
-Read the full [requirements](requirements.html) one more time before you submit.
+Go through this list one more time before you submit.
 
 ## 9. Submit your site
 

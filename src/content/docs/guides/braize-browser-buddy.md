@@ -13,7 +13,7 @@ finish: false
 imported: true
 ---
 
-Browser buddy means a tiny helper app that makes browsing easier. Not a full browser. Not an AI operating system. One useful companion.
+Browser buddy means a tiny helper app that makes browsing easier. Not a full browser. One useful companion.
 
 Tiny goal:
 

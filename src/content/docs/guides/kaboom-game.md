@@ -43,6 +43,7 @@ First, let's get started on [🎏 Glitch](https://glitch.com).
            Glitch is a site that makes it super simple to build web apps. You can code in your browser and see your results live.
 
 </details>
+
 1. Go to [glitch.com](https://glitch.com) and click `Sign Up`.
    ![Glitch.com's header, with an arrow pointing to the Sign Up button](https://cdn.hackclub.com/rescue?url=https://cloud-ic6sx4m6w-hack-club-bot.vercel.app/0scr-20230714-psiv-3.png)
 2. Choose how you'd like to sign up - you can use a GitHub account or a Google account, or if you don't have either, click `Email Magic Link` and you'll get a link and code in your email. 
@@ -69,8 +70,8 @@ This loads in a sprite so you can use it later. You pass in a name for the sprit
 
 ```js
 add([ 
-	sprite("bean"), 
-	pos(80, 40), 
+sprite("bean"), 
+pos(80, 40), 
 ])
 ```
 This adds a sprite to the screen. 
@@ -79,10 +80,10 @@ This adds a sprite to the screen.
 Right now, it doesn't do much. Let's change that!
 ```js
 const bean = add([ 
-	sprite("bean"), 
-	pos(80, 40), 
-	area(),
-	body(),  
+sprite("bean"), 
+pos(80, 40), 
+area(),
+body(),  
 ]);
 ```
 In Kaboom, each *game object* is composed of multiple *components*. Each component will give the game object certain functionality.
@@ -118,6 +119,7 @@ Now, head back to your code. You'll notice I've left a comment in the code with 
            There's a place in the code where the level is laid out with symbols. Can you try to add more?
 
 </details>
+
 Once you're done, your game should look a bit like this:
 ![a screenshot of a platformer game with a wider platform and more coins](https://cdn.hackclub.com/rescue?url=https://cloud-7rnuby5u8-hack-club-bot.vercel.app/0image.png)
 
@@ -141,8 +143,8 @@ Try duplicating everything within the inner set of brackets and designing a new 
 <details>
 <summary>Done? Take a look at what it should look like.</summary>
   
-	   My level looked a bit like this, but you can make yours whatever you like! Notice how I added another line to the level in order to add more stuff.
-	   ```js
+My level looked a bit like this, but you can make yours whatever you like! Notice how I added another line to the level in order to add more stuff.
+```js
 const levels = [
 [
 // Design the level layout with symbols
@@ -169,25 +171,25 @@ Here are the general steps you'll need to do in order to do this. You can pull d
 <details>
 <summary>1. Import a sprite to use for the goal</summary>
   
-	   Go to the `📦 Assets` tab in your project and find a sprite you want to use for the goal. Click on it and choose `Copy URL`. Then find the place in the code where we load in sprites. Add your new sprite!
+Go to the `📦 Assets` tab in your project and find a sprite you want to use for the goal. Click on it and choose `Copy URL`. Then find the place in the code where we load in sprites. Add your new sprite!
 
 </details>
 <details>
 <summary>2. Add it to each level (except the last one)</summary>
   
-	   Remember when you added some more space to the previous level? Do that again, but use a _different_ symbol.
+Remember when you added some more space to the previous level? Do that again, but use a _different_ symbol.
 
 </details>
 <details>
 <summary>3. Map the symbol you used to your sprite</summary>
   
-	   Now take a look at the `renderNewLevel` function in the code. This function includes a dictionary of all the sprites used in each map. Go ahead and add the portal to that dictionary! 
+Now take a look at the `renderNewLevel` function in the code. This function includes a dictionary of all the sprites used in each map. Go ahead and add the portal to that dictionary! 
 
 </details>
 <details>
 <summary>4. Add some code to move to the next level</summary>
   
-	Look at the bottom of the code. Remember when you added code to make the coin collectable? Try to copy that for the portal. When the player hits the portal: you'll want to **increase the `levelID` counter** and **render the next level**.
+Look at the bottom of the code. Remember when you added code to make the coin collectable? Try to copy that for the portal. When the player hits the portal: you'll want to **increase the `levelID` counter** and **render the next level**.
 
 </details>
 

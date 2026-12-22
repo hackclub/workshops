@@ -218,7 +218,7 @@ For that, you need to use JavaScript. But before moving on, remember you saved s
 <script>
   // Your web app's Firebase configuration
   var firebaseConfig = {
-    apiKey: 'AIzaSyAVNeXl4cBro95I3dFWMaiT2rI88sqyBtc',
+    apiKey: 'YOUR_API_KEY',
     authDomain: 'loginauth-12.firebaseapp.com',
     databaseURL: 'https://loginauth-12.firebaseio.com',
     projectId: 'loginauth-12',
@@ -251,7 +251,7 @@ After adding it, your code should look like this:
 <script>
   // Your web app's Firebase configuration
   var firebaseConfig = {
-    apiKey: 'AIzaSyAVNeXl4cBro95I3dFWMaiT2rI88sqyBtc',
+    apiKey: 'YOUR_API_KEY',
     authDomain: 'loginauth-12.firebaseapp.com',
     databaseURL: 'https://loginauth-12.firebaseio.com',
     projectId: 'loginauth-12',
@@ -293,7 +293,7 @@ Here is your final HTML code:
     <script>
       // Your web app's Firebase configuration
       var firebaseConfig = {
-        apiKey: 'AIzaSyAVNeXl4cBro95I3dFWMaiT2rI88sqyBtc',
+        apiKey: 'YOUR_API_KEY',
         authDomain: 'loginauth-12.firebaseapp.com',
         databaseURL: 'https://loginauth-12.firebaseio.com',
         projectId: 'loginauth-12',

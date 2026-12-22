@@ -218,6 +218,7 @@ It just so happens that `binfmt_script` is one of those places that *assumes* `a
 - Filename of the script
 
 <blockquote>
+
 **Example: Argument Modification**
 
 Let's look at a sample `execve` call:
@@ -240,6 +241,7 @@ The modified `argv` finally passed to the Node interpreter will be:
 ```c
 [ "/usr/bin/node", "--experimental-module", "./script", "B", "C" ]
 ```
+
 
 </blockquote>
 

@@ -383,7 +383,7 @@ After running the script your output must look something like this!
 
 I want to say to you that you did a great job by completing this workshop. You are Awesome!
 
-![ You are awesom GIF ](https://cdn.hackclub.com/rescue?url=https://cloud-o7ypl7i5p-hack-club-bot.vercel.app/0awesome.gif
+![ You are awesom GIF ](https://cdn.hackclub.com/rescue?url=https://cloud-o7ypl7i5p-hack-club-bot.vercel.app/0awesome.gif)
 
 ## Conclusion
 
