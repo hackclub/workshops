@@ -15,7 +15,7 @@ We'll use a VS Code extension as our example, but the core concepts - listening 
 ## Requirements
 
 - Your extension must be **installable and testable by Shipwrights** without building from source. Provide the appropriate release artifact for your editor:
-  - **VS Code** - a `.vsix` file on GitHub Releases (see the [VS Code guide](/guides/ship-docs-extenstions-vscode/#packaging--publishing)).
+  - **VS Code** - a `.vsix` file on GitHub Releases (see the [VS Code guide](/guides/ship-docs-extenstions-vscode/#before-you-publish)).
   - **JetBrains** - a `.jar` or `.zip` plugin file on GitHub Releases.
   - **Vim/Neovim** - a plugin repository with clear install instructions for popular plugin managers (e.g., `vim-plug`, `lazy.nvim`).
   - **Other editors** - provide whatever installable format is standard for that editor's plugin ecosystem.
@@ -67,7 +67,7 @@ A heartbeat is a small JSON object sent as a `POST` request to the Hackatime API
 
 ## Building a Hackatime Extension (VS Code Example)
 
-This section walks through a complete VS Code implementation. If you haven't built a VS Code extension before, start with the [VS Code extension guide](/guides/ship-docs-extenstions-vscode/) to learn about scaffolding, project structure, and packaging.
+This section walks through a complete VS Code implementation. If you haven't built a VS Code extension before, start with the [VS Code extension guide](/guides/ship-docs-extenstions-vscode/) to learn about testing, packaging and publishing.
 
 ### Prerequisites
 
@@ -82,7 +82,7 @@ This section walks through a complete VS Code implementation. If you haven't bui
 yo code
 ```
 
-Choose **New Extension (TypeScript)**, name it something like `my-hackatime`, and open the project in VS Code. See the [VS Code guide](/guides/ship-docs-extenstions-vscode/#creating-an-extension) for full details on the prompts.
+Choose **New Extension (TypeScript)**, name it something like `my-hackatime`, and open the project in VS Code.
 
 ### Configure `package.json`
 
@@ -304,7 +304,7 @@ Press **F5** to launch the Extension Development Host. Open a project, type in s
 
 ### Package & Release
 
-Follow the [Packaging & Publishing](/guides/ship-docs-extenstions-vscode/#packaging--publishing) steps from the VS Code guide:
+Follow the [packaging steps](/guides/ship-docs-extenstions-vscode/#before-you-publish) from the VS Code guide:
 
 1. Install `vsce`: `npm install -g @vscode/vsce`
 2. Package: `vsce package`

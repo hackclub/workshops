@@ -223,4 +223,4 @@ After this works:
 
 Do one at a time. Browsers are swamp monsters.
 
-Back: [Browser Engine Guide](https://braize.hackclub.com/guides/browser-engine/)
+Back: [Browser Engine Guide](/guides/braize-browser-engine/)

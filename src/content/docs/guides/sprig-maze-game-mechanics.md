@@ -15,6 +15,8 @@ finish: false
 imported: true
 ---
 
+This follows on from [Maze Game: Characters, Enemies and Maps](/guides/sprig-maze-game-characters-enemies-maps/), so build that first. Functions and sprites are explained in the [Sprig toolkit](/guides/sprig-toolkit-reference/).
+
 ## Beginning
 ### Keys and locks
 ![](https://cdn.hackclub.com/rescue?url=https://cloud-mswaasys4-hack-club-bot.vercel.app/0screen_recording_2023-07-13_at_11.12.28.gif)
@@ -26,7 +28,7 @@ Add a system where you have to collect keys to unlock locks and get to the goal!
 <details>
 <summary>How can I detect when the player reaches the key?</summary>
 
-Look back to how we implemented goal detection in step 5 of session 2 (use an `if` statement with `tilesWith` after every input!).
+Look back to how we implemented goal detection in step 5 of [part 1](/guides/sprig-maze-game-characters-enemies-maps/) (use an `if` statement with `tilesWith` after every input!).
 </details>
 
 <details>
@@ -79,7 +81,7 @@ Add boxes that you have to push around in order to clear a path to the goal!
 <details>
 <summary>How do I add boxes as a new sprite?</summary>
 
-Take a look at the "Sprites and Tiles" section of the toolkit, or look at how we added sprites in Session 2.
+Take a look at the "Sprites and Tiles" section of the toolkit, or look at how we added sprites in [part 1](/guides/sprig-maze-game-characters-enemies-maps/).
 </details>
 
 <details>
@@ -167,7 +169,7 @@ coolFunction();
 <details>
 <summary>How do I reset the level once the counter hits zero?</summary>
 
-After every input, you'll want to use an `if` statement where you check if the counter equals zero. If it does, reset the level in the same way that it's reset in step 3 of session 2 (using `setMap`).
+After every input, you'll want to use an `if` statement where you check if the counter equals zero. If it does, reset the level in the same way that it's reset in step 3 of [part 1](/guides/sprig-maze-game-characters-enemies-maps/) (using `setMap`).
 </details>
 
 <details>
@@ -214,13 +216,13 @@ Add spots on the map which reset the level if the player steps on them!
 <details>
 <summary>How can I detect when the player steps on a trap?</summary>
 
-Look back to how we implemented goal detection in step 5 of session 2 (use an `if` statement with `tilesWith` after every input!).
+Look back to how we implemented goal detection in step 5 of [part 1](/guides/sprig-maze-game-characters-enemies-maps/) (use an `if` statement with `tilesWith` after every input!).
 </details>
 
 <details>
 <summary>How can I reset the level?</summary>
 
-Take a look at how we reset the level in step 3 of session 2! Use `setMap` with the current level.
+Take a look at how we reset the level in step 3 of [part 1](/guides/sprig-maze-game-characters-enemies-maps/)! Use `setMap` with the current level.
 </details>
 
 <details>

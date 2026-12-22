@@ -90,8 +90,8 @@ No plugin system. No engine abstraction. No “browser core manager factory”. 
 
 Read these in order:
 
-1. [Part 1: DOM + CSS](https://braize.hackclub.com/guides/browser-engine-dom-css/)
-2. [Part 2: Layout + Paint](https://braize.hackclub.com/guides/browser-engine-layout-paint/)
+1. [Part 1: DOM + CSS](/guides/braize-browser-engine-dom-css/)
+2. [Part 2: Layout + Paint](/guides/braize-browser-engine-layout-paint/)
 
 ## What To Skip At First
 

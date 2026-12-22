@@ -16,11 +16,9 @@ license: "CC BY-SA 4.0"
 
 Hey everyone! I wanted to share something with you all.
 
-Below, you can see a before and an after just one **week** between two of my Hack Club meetings.
+Below is one of my Hack Club meetings, just one **week** after a much smaller one.
 
-Before: 
-
-After: ![](https://cdn.hackclub.com/rescue?url=https://cloud-ovstjg39g.vercel.app/0image-20190730-192406.png)
+![A Hack Club meeting after attendance grew](https://cdn.hackclub.com/rescue?url=https://cloud-ovstjg39g.vercel.app/0image-20190730-192406.png)
 
 Here's something that helped me **increase member count from 8 to 14 in a week.**
 
