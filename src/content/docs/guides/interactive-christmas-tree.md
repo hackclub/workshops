@@ -257,7 +257,8 @@ Higher `z-index` values appear **on top** of lower ones.
 Just like the CSS file, you need to link your JavaScript file as well.
 Add this anywhere in your `<body>`:
 ```html
-<script src="script.js">```
+<script src="script.js"></script>
+```
 
 #### Working with dates
 
@@ -292,7 +293,7 @@ document.addEventListener('DOMContentLoaded', () => {
 ```
 
 This makes sure JavaScript runs **after the HTML has loaded**.
-This works by adding an event listener to `document` (which is the entire document) to see when it loads! Only then will it execute
+This works by adding an event listener to `document` (which is the entire document) to see when it loads! Only then will it execute the code inside.
 
 ```js
 star.addEventListener('click', changeStar);

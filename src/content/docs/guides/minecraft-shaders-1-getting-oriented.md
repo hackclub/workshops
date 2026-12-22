@@ -14,7 +14,7 @@ finish: false
 imported: true
 ---
 
-The code blocks in this part were live editors on the original page. To experiment with them, paste them into [ShaderToy](https://www.shadertoy.com/) and adjust as needed.
+The code blocks in this part were live editors on the original page. To experiment with the fragment shaders, paste them into [ShaderToy](https://www.shadertoy.com/). For the texture example, pick a texture for `iChannel0` and replace `texture2D(colortex0, uv)` with `texture(iChannel0, uv)`. ShaderToy has no vertex shaders, so the `mainVertex` examples are for reading only.
 
 This guide is a gentle step-by-step introduction into the world of Minecraft shaderpacks. You'll learn how to create a shader like this:
 
@@ -34,7 +34,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord) {
 
 We are given the **current pixel coordinate**, and we are expected to provide **a color for it**.
 
-This is GLSL - the **OpenGL Shading Language**. This is the language we will be using to write our shaders! We'll be learning more about it as we go on. During this guide, you'll notice a couple of sandboxes like the one above. I encourage you to mess around with them!
+This is GLSL - the **OpenGL Shading Language**. This is the language we will be using to write our shaders! We'll be learning more about it as we go on. During this guide, you'll see more examples like the one above. I encourage you to mess around with them!
 
 In fragment shaders, we usually also have access to at least one **texture**. Here's an example of a silly kitty being passed as our texture. We multiply all pixel values by 2x, making it twice as bright!
 
