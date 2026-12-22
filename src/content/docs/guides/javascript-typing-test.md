@@ -15,7 +15,7 @@ imported: true
 ---
 In this workshop, you're going to build a typing test website with HTML, CSS, and JavaScript! Here's what it'll look like:
 
-![Screenshot of the final site for the test portion](https://cdn.hackclub.com/rescue?url=https://cloud-1v9gb7z3j.vercel.app/0javascript_typing_test_final_image_1.png)
+![Screenshot of the final site for the test portion](https://cdn.hackclub.com/01a29d47-e424-73fc-8f51-fe3af4507635/0javascript_typing_test_final_image_1.png)
 
 [Final demo](https://javascript-typing-test-final.gurshanbrar.repl.co/)
 <br>
@@ -280,7 +280,7 @@ Finally, we set the display of our ```main``` container to ```'none'``` and the 
 
 ## Step 3: Hacking
 
-![Image resembling finishing a race](https://cdn.hackclub.com/rescue?url=https://cloud-ei7nqg21v.vercel.app/0finished.jpeg)
+![Image resembling finishing a race](https://cdn.hackclub.com/01a29d47-e520-75d4-aee9-5618fc98cba2/0finished.jpeg)
 
 Thats it! We've finished coding the typing test workshop. You should feel proud of yourself because you learned many new skills such as functions, backticks, operators, ```if``` statements, and more! This workshop is pretty hackable, though. Here are some examples of extending it:
 

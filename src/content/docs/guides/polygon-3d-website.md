@@ -22,15 +22,15 @@ So, you might be wondering how in the world do we make a 3d website?, and the an
 
 For Windows:  
 
-![Screenshot](/guides/polygon-3d-website/image1.png)
+![Screenshot](https://cdn.hackclub.com/01a29d45-9b2b-767f-bc14-8ae6dc71ecbc/image1.png)
 
 For MacOS:   
 
-![Screenshot](/guides/polygon-3d-website/image2.png)
+![Screenshot](https://cdn.hackclub.com/01a29d45-9bd2-73fa-906e-52c3a94e8d3c/image2.png)
 
 For Linux:  
 
-![Screenshot](/guides/polygon-3d-website/image3.png)
+![Screenshot](https://cdn.hackclub.com/01a29d45-9c3f-72c9-80dd-90791b68445d/image3.png)
 
 Now that we have Node.js installed on our computer, we can start downloading the packages for three.js and vite (it is a building tool we will be using to run our three.js site). 
 
@@ -50,7 +50,7 @@ This command will install vite onto your project. To test if everything has been
 
 If everything has been installed successfully, then you should see that the vite development server should run and you should have a local host live server generated and you should see something like this : 
 
-![Screenshot](/guides/polygon-3d-website/image4.png)
+![Screenshot](https://cdn.hackclub.com/01a29d45-9ccf-7b69-a674-b95b7d8a5cd4/image4.png)
 
 You can then head on over to the local host url and you will see your html file that you created and edited, or else if you hadn't then it would show a 404 error.
 
@@ -104,7 +104,7 @@ Now we can head on over to the index.html file and add in this snippet of code i
 Now go onto your local host server and you will see the cube that we added earlier in the code and you will also see that it moves around. You will be seeing something like this :   
    
 
-![Screenshot](/guides/polygon-3d-website/image5.png)
+![Screenshot](https://cdn.hackclub.com/01a29d45-9d37-73d1-9690-82906f6484ce/image5.png)
 
 Congratulations you have just completed the first part of the guide, In the next part we will learn how to add textures to shapes and we will create A DONUT :D
 
@@ -132,7 +132,7 @@ Let’s learn it by trying to add a texture to the cube we have already made, an
 
 In the code where we declare the cube, we are adding a new variable called texture in which we are using the texture loader to load the texture present in our code directory (replace the ‘zaid.png’ with the image you have stored in your directory). After that, in the material variable we are using the texture as a map for our cube. By updating the code with the new textures, when you run the development server again and open the local host url you should see a cube with your texture on it. In my case it looks like this :
 
-![Screenshot](/guides/polygon-3d-website/image6.png)
+![Screenshot](https://cdn.hackclub.com/01a29d45-9dd5-70a6-836a-e4e0897ca77d/image6.png)
 
 And that’s the simplest way to add textures to any shape geometry that you create. Now let’s add a donut into our website as we had promised above\!
 
@@ -357,7 +357,7 @@ Let's decode all this code one by one so that you understand what’s going on w
 
 And there you have it folks, you have officially completed your website and it should look something like this (hoping yours turned out the same :D)
 
-![Screenshot](/guides/polygon-3d-website/image7.png)
+![Screenshot](https://cdn.hackclub.com/01a29d45-9e7e-7834-a9fd-563277512b35/image7.png)
   
 Inspired by FireShip’s Tutorial Website
 

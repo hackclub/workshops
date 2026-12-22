@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["Python"]
 difficulty: intermediate
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-1x9c5m3zh.vercel.app/0screen-capture.gif"
+thumbnail: "https://cdn.hackclub.com/01a29d47-d794-7d3d-b076-338b9ec0f3e2/0screen-capture.gif"
 imported: true
 ---
 Open a website, say [GitHub](https://github.com). Okay, now sign in. What just happened? What did the code do? How does "Logging In" work? To find out, let's build a login system ourselves!
@@ -22,7 +22,7 @@ We'll have to:
 
 Here's a quick look at what we'll be making:
 
-![final product gif](https://cdn.hackclub.com/rescue?url=https://cloud-1x9c5m3zh.vercel.app/0screen-capture.gif)
+![final product gif](https://cdn.hackclub.com/01a29d47-d794-7d3d-b076-338b9ec0f3e2/0screen-capture.gif)
 
 This is a simple backend demo, but you can hook this up to ANY frontend you want - and I've provided a demo on how to do that at the bottom.
 
@@ -38,11 +38,11 @@ The [Flask](https://pypi.org/project/flask/) library in Python is what we'll use
 
 In order to test our Flask server, we'll need to send requests to the server. We can use Insomnia to do this. Insomnia is great because it is available for so many platforms. All you need is a Chrome browser. You can get Insomnia at the [Chrome Web Store](https://chrome.google.com/webstore/detail/insomnia-rest-client/gmodihnfibbjdecbanmpmbmeffnmloel?hl=en-US). You should see a screen like this:
 
-![Insomnia Web Store](https://cdn.hackclub.com/rescue?url=https://cloud-a7eisnzme.vercel.app/0image.png)
+![Insomnia Web Store](https://cdn.hackclub.com/01a29d47-d864-7603-8c6c-33dc280a6a96/0image.png)
 
 Press the "Add to Chrome" button, and then press "Add App."
 
-![Add to Chrome](https://cdn.hackclub.com/rescue?url=https://cloud-6j7h3tfkw.vercel.app/0image.png)
+![Add to Chrome](https://cdn.hackclub.com/01a29d47-dcab-77e0-b802-e38ea8f1c711/0image.png)
 
 We'll work more with Insomnia after writing our code.
 
@@ -51,13 +51,13 @@ We'll work more with Insomnia after writing our code.
 We'll be using [Repl.it](https://repl.it) to work on this, because it makes it very easy for us to run our webserver and code in Python. Let's set up our accounts.
 
 Go to [repl.it](https://repl.it). You should see something like this:
-![repl.it](https://cdn.hackclub.com/rescue?url=https://cloud-i5iknsq3z.vercel.app/0image.png)
+![repl.it](https://cdn.hackclub.com/01a29d47-db06-7ba0-8786-4bf9af448585/0image.png)
 
 Either press "Log In" or "Sign Up," depending on whether or not you already have an account. 
 Once you're done, you should see the "Home" page.
 Press either the plus icon in the top right or the "New Repl" button in the top left. You should see this screen: 
 
-![repl create](https://cdn.hackclub.com/rescue?url=https://cloud-f0le2m5gi.vercel.app/0image.png)
+![repl create](https://cdn.hackclub.com/01a29d47-db13-7b03-b76e-87f7e375a6fb/0image.png)
 
 Set the language to Python and the name to anything you want.
 
@@ -103,7 +103,7 @@ This function has a return value of "Hello World!" so that's what Flask will dis
 
 See it for yourself by clicking the green "Run" button at the top of the repl. Repl.it should automatically open a panel to allow you to view your Flask app. It should also have a URL to the app. 
 
-![Link](https://cdn.hackclub.com/rescue?url=https://cloud-94isv6yfc.vercel.app/0image.png)
+![Link](https://cdn.hackclub.com/01a29d47-e02c-77c7-9568-eb3949a9e4ad/0image.png)
 
 If you open the URL in a new tab and you should see "Hello World!" displayed. Congratulations, you've successfully finished creating your first route!
 
@@ -229,12 +229,12 @@ Let's launch the app (you can do this by going to `chrome://apps` in the URL bar
 
 You should see something like this:
 
-![Insomnia](https://cdn.hackclub.com/rescue?url=https://cloud-m4ukm1v5f.vercel.app/0image.png)
+![Insomnia](https://cdn.hackclub.com/01a29d47-de4c-79e9-8d86-0a83ca6ce4e4/0image.png)
 
 Click "Create a Request" and enter any request name, it doesn't really matter.
 
 You should see this:
-![Request](https://cdn.hackclub.com/rescue?url=https://cloud-ottonqsbw.vercel.app/0image.png)
+![Request](https://cdn.hackclub.com/01a29d47-df69-7c8e-b078-e97217ac6af3/0image.png)
 
 In the dropdown menu labeled "GET" by default, click it and set to POST. Insomnia will send a post request now.
 

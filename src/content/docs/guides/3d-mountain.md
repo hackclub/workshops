@@ -10,12 +10,12 @@ topics: [Graphics]
 languages: ["Python"]
 difficulty: intermediate
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-a08hob7s0.vercel.app/0workshop1.gif"
+thumbnail: "https://cdn.hackclub.com/01a29d45-cb57-78a8-87b7-59b81d1d8faf/0workshop1.gif"
 imported: true
 ---
 Mountains are fun! Here, check out this mountain on Google Maps:
 
-![Mount san bruno](https://cdn.hackclub.com/rescue?url=https://cloud-8at1ve02p.vercel.app/0ezgif.com-gif-maker.gif)    
+![Mount san bruno](https://cdn.hackclub.com/01a29d45-c437-7eda-8eeb-3c7b30a7b233/0ezgif.com-gif-maker.gif)    
 
 The reason I'm showing you this is because you're going to make your own mountain with Python! 🐍🚀
 
@@ -63,7 +63,7 @@ DataFrame = DataFrame.unstack()
 
 The `unstack()` function unstacks the row to columns. Here's a diagram that shows how it works:
 
-![unstack img](https://cdn.hackclub.com/rescue?url=https://cloud-5sfh036gn.vercel.app/0reshaping_unstack.png)
+![unstack img](https://cdn.hackclub.com/01a29d45-c715-7091-b03b-3f5d92505d32/0reshaping_unstack.png)
 
 Under that, add:
 
@@ -73,7 +73,7 @@ DataFrame = DataFrame.reset_index()
 
 When you concatenate, sort, join or do some rearrangements with your `DataFrame`, the index gets shuffled or out of order. To reset the index of a `DataFrame`, we use `reset_index()` to resort the indexes.
 
-![reset index](https://cdn.hackclub.com/rescue?url=https://cloud-8p15tas3t.vercel.app/0reshaping_unstack_.png)
+![reset index](https://cdn.hackclub.com/01a29d45-c456-7221-a672-7f5eb0b55f3d/0reshaping_unstack_.png)
 
 Under that, add:
 
@@ -130,7 +130,7 @@ This creates a three-dimensional plot.
 - `cmap` defines the colormap of the plot. We're using the `jet` colormap. Learn more about the different types of colormaps [here](https://matplotlib.org/tutorials/colors/colormaps.html).
 - `linewidth=0.2` makes the curves smoother.
 
-![colormap list](https://cdn.hackclub.com/rescue?url=https://cloud-hppbp7hy7.vercel.app/0colormap.gif)
+![colormap list](https://cdn.hackclub.com/01a29d45-c457-7788-b435-34cdf29a0933/0colormap.gif)
 
 Next, add:
 
@@ -194,7 +194,7 @@ plt.show()
 
 </details>
 
-![Demo](https://cdn.hackclub.com/rescue?url=https://cloud-ko9v4kpdg.vercel.app/0ezgif.com-gif-maker__1_.gif)
+![Demo](https://cdn.hackclub.com/01a29d45-cdae-73bb-a979-0f5e82a65847/0ezgif.com-gif-maker__1_.gif)
 
 Congrats!!! You've completed the workshop! Pretty simple, right?
 

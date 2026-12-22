@@ -35,37 +35,37 @@ They are characterized by it’s resistance, given by the formula R = V / I, whi
 
 If you put two resistors in series, their resistance combine: It is equivalent to one resistor that has the resistance of the sum of the two original resistors. When two or more resistors are parallel, their total resistance is given by the formula 1/Rtotal = 1/R1 + 1/R2 + 1/R3 + …
 
-![part](/guides/solder/resistor.png)
+![part](https://cdn.hackclub.com/01a29d45-a835-74f6-803a-c93c7ab81eaa/resistor.png)
 
 ### Photoresistor
 
 Photoresistors are basically the same as resistors, but their resistance decreases when they are subject to light, and increases when they are in the dark.
 
-![part](/guides/solder/photoresistor.png)
+![part](https://cdn.hackclub.com/01a29d45-a8bf-79bc-9367-64ad76bdd917/photoresistor.png)
 
 ### Capacitors
 
 Capacitors are like tiny batteries, they charge up when you apply a voltage across them, and their internal voltage increase. And discharge when the outside voltage is lower then their internal voltage.
 
-![part](/guides/solder/capacitor.png)
+![part](https://cdn.hackclub.com/01a29d45-a94a-74b5-ad64-b48858ebb872/capacitor.png)
 
 ### Buttons
 
 Buttons! Press ‘em and they will conduct a current. They have 4 pins, but each pair is actually connected together so it’s actually 2 pins.
 
-![part](/guides/solder/button.png)
+![part](https://cdn.hackclub.com/01a29d45-a9ca-705a-990c-5cbf17f5926b/button.png)
 
 ### Vibration motors
 
 Vibrates when current is passed through! Use potentiometers or resistors to limit their speed.
 
-![part](/guides/solder/motor.png)
+![part](https://cdn.hackclub.com/01a29d45-ab35-7fd4-8980-a1a3b0e666fc/motor.png)
 
 ### Potentiometer
 
 Potentiometers have 3 terminals, and act as a variable resistor. By connecting the two ends, they act as a constant resistor, but the pin in the middle is special, it has variable resistance from one end of the potentiometers to the middle pin. If you want adjustable resistance, just wire up one end of the potentiometer, and use the middle pin as output.
 
-![part](/guides/solder/potentiometer.png)
+![part](https://cdn.hackclub.com/01a29d45-abdf-7b3f-b637-6201e8781a11/potentiometer.png)
 
 ### Transistors
 
@@ -77,13 +77,13 @@ But the switches are not perfect, electricity will also conduct from the gate to
 
 The PNP transistor is the inverse of a NPN transistor: The base needs to be at a lower voltage than the emitter for electricity to flow. When the base is at the same voltage as the emitter, it doesn’t allow any electricity to pass through.
 
-![part](/guides/solder/transistor.png)
+![part](https://cdn.hackclub.com/01a29d45-ace5-7faf-bd68-542ba0b9552b/transistor.png)
 
 ### Diodes
 
 Diodes are simple electrical components that only allows electricity to flow in one direction. When you see a diode on the schematic, it is often represented with a small triangle with a bar, which represents that electricity can only flow in the direction the triangle is pointing to.
 
-![part](/guides/solder/diode.png)
+![part](https://cdn.hackclub.com/01a29d45-ad87-7b7e-a71c-61544ed1eab6/diode.png)
 
 ### LEDs
 
@@ -91,7 +91,7 @@ LEDs are the same as diodes (They are called Light Emitting **Diodes** after all
 
 Since it is a diode, it does matter which way you wire it. The triangle part should be pointing _towards_ ground, so here, the first pin should be connected to ground and the second pin should be connected to the power source.
 
-![part](/guides/solder/led.png)
+![part](https://cdn.hackclub.com/01a29d45-ae74-7c52-bd53-7946bb9e72d1/led.png)
 
 ### 555 Timer
 
@@ -101,6 +101,6 @@ It has multiple operating modes, but the most common is the astable mode, where 
 
 You can make a lot of cool things with this! [Here](https://www.build-electronic-circuits.com/555-timer/) is an article with a few examples.
 
-![part](/guides/solder/555timer.png)
+![part](https://cdn.hackclub.com/01a29d45-af15-7248-aadf-2ed74555e58d/555timer.png)
 
 On this page

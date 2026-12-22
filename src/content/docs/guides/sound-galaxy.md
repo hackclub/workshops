@@ -10,12 +10,12 @@ topics: [Graphics]
 languages: ["JavaScript", "HTML"]
 difficulty: intermediate
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-cz4d47utl-hack-club-bot.vercel.app/0demo-4.png"
+thumbnail: "https://cdn.hackclub.com/01a29d49-ff5e-7f1d-be18-544a56df9a5c/0demo-4.png"
 imported: true
 ---
 Sound visualization is one of the coolest things that modern-day web development tools have made accessible. There’s something surreal and indescribably satisfying about _seeing_ the sounds around you on your screen and somehow understanding what you’re seeing.
 
-![Colorful particles traveling vertically down the screen](https://cdn.hackclub.com/rescue?url=https://cloud-mtoslrg9r-hack-club-bot.vercel.app/2final-demo.gif)
+![Colorful particles traveling vertically down the screen](https://cdn.hackclub.com/01a29d4a-0003-7b81-9ad4-07b445a0c179/2final-demo.gif)
 
 In this workshop, you’re going to create a galaxy out of shimmering particles that expand and move based on microphone input, in less than 50 lines of code.
 
@@ -168,7 +168,7 @@ function draw() {
 
 If you run your repl now, you should see this:
 
-![Colorful particles randomly scattered on a white canvas](https://cdn.hackclub.com/rescue?url=https://cloud-mtoslrg9r-hack-club-bot.vercel.app/1draw.png)
+![Colorful particles randomly scattered on a white canvas](https://cdn.hackclub.com/01a29d4a-116e-7812-b975-0c6ff8bd1121/1draw.png)
 
 Nice! We've just given life to our particles! If you want to make your canvas look more like space, you can add
 

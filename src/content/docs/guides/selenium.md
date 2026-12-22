@@ -20,7 +20,7 @@ We will be automating the process of **logging in to twitter and posting a tweet
 
 It will look something like this:
 
-![Gif Image showing final demo](https://cdn.hackclub.com/rescue?url=https://cloud-ilrs0xyad-hack-club-bot.vercel.app/1final.gif)
+![Gif Image showing final demo](https://cdn.hackclub.com/01a29d48-0ae8-78f7-bf7c-d9f62d29c596/1final.gif)
 
 This is going to be super fun to make 🤘
 
@@ -30,7 +30,7 @@ This workshop should take around **_30 minutes_** to complete.
 
 A complete video version of this workshop is also available, **click on the below image to open and see the video version!**
 
-<a href="https://www.youtube.com/watch?v=qn7OMo3WLYc&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=2" target="blank" ><img alt="youtube video image" src="/guides/selenium/youtubevideo.png"></img></a>
+<a href="https://www.youtube.com/watch?v=qn7OMo3WLYc&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=2" target="blank" ><img alt="youtube video image" src="https://cdn.hackclub.com/01a29d45-9efc-7b81-8732-74e8618d480a/youtubevideo.png"></img></a>
 
 Here are some digital timestamp, which will help you to navigate through different sections of this workshop!
 
@@ -54,13 +54,13 @@ It requires the knowledge of most basic concepts of Python like variables, packa
 
 We are going to use [Chrome](https://www.google.com/chrome/) for our automation in this workshop, so make sure you have it on your computer.
 
-![Google chrome Image](https://cdn.hackclub.com/rescue?url=https://cloud-o7ypl7i5p-hack-club-bot.vercel.app/4chrome.png)
+![Google chrome Image](https://cdn.hackclub.com/01a29d48-0d27-7c3c-b898-d6454e802142/4chrome.png)
 
 - ### Installing Python and pip
 
 The script will be written in Python and hence requires you to have Python installed in your system. You can download python from [here.](https://www.python.org/downloads/)
 
-![ Python Logo ](https://cdn.hackclub.com/rescue?url=https://cloud-bo3r7vx1g-hack-club-bot.vercel.app/5pythonlogo.png)
+![ Python Logo ](https://cdn.hackclub.com/01a29d48-0fe8-7c3b-a63c-68f163dfe1b1/5pythonlogo.png)
 
 #### What is pip?
 
@@ -69,12 +69,12 @@ pip is the package management tool for Python, It is used to install and uninsta
 - **For Windows users**:-
   Open cmd ( command prompt ) and type **_pip -V_**. If a version shows up in the terminal that means pip is working fine!
 
-![windows pip confirmation image](https://cdn.hackclub.com/rescue?url=https://cloud-bo3r7vx1g-hack-club-bot.vercel.app/3pipconfirmationwindows.png)
+![windows pip confirmation image](https://cdn.hackclub.com/01a29d4a-0224-7081-a873-5ff20a8e8e0e/3pipconfirmationwindows.png)
 
 - **For Linux and Mac users**:-
   Open your terminal and type **_pip3 -V_** ( you use pip3 instead of pip ).
 
-![ windows pip confirmation image ](https://cdn.hackclub.com/rescue?url=https://cloud-bo3r7vx1g-hack-club-bot.vercel.app/2pip3confirmationlinux.png)
+![ windows pip confirmation image ](https://cdn.hackclub.com/01a29d4a-0a19-7266-8ffa-60eb6e430f6d/2pip3confirmationlinux.png)
 
 - **Troubleshooting**:-
   If you see an error when executing the pip or pip3 command than head over to these youtube videos, these might help!
@@ -90,13 +90,13 @@ We will first install Selenium via pip ( or pip3 if you are on a Mac or a Linux 
 - ### Windows users:-
 
   Open CMD (command prompt) and type **pip install selenium** and hit Enter.
-  ![selenium install image windows](https://cdn.hackclub.com/rescue?url=https://cloud-hskmgmmyh-hack-club-bot.vercel.app/3installseleniumwindows.png)
+  ![selenium install image windows](https://cdn.hackclub.com/01a29d48-0dba-7046-afca-4eeaa08b1c5a/3installseleniumwindows.png)
 
 - ### Mac and Linux users:-
 
   Open your terminal and type <b>pip3 install selenium</b> ( basically wherever pip is used in Windows, Mac a Linux Users should use pip3 ) and hit Enter.
 
-  ![selenium install image Linux](https://cdn.hackclub.com/rescue?url=https://cloud-hskmgmmyh-hack-club-bot.vercel.app/2installseleniumlinux.png)
+  ![selenium install image Linux](https://cdn.hackclub.com/01a29d4a-0293-711d-949d-db412d1f18c5/2installseleniumlinux.png)
 
 ### Installing webdriver-manager
 
@@ -112,13 +112,13 @@ Okay! So now in order to automate our browser we need something known as a drive
 
   Open CMD (command prompt) and type **pip install webdriver-manager** and hit Enter.
 
-  ![webdriver-manager install image window](https://cdn.hackclub.com/rescue?url=https://cloud-qxg20lifn-hack-club-bot.vercel.app/2webdriverinstallwindows.png)
+  ![webdriver-manager install image window](https://cdn.hackclub.com/01a29d48-1189-7988-9ba9-02b03a3803bf/2webdriverinstallwindows.png)
 
 - ### Mac and Linux users:-
 
   Open your terminal and type <b> pip3 install webdriver-manager </b> and hit Enter.
 
-  ![webdriver-manager install image linux](https://cdn.hackclub.com/rescue?url=https://cloud-qxg20lifn-hack-club-bot.vercel.app/1webdriverinstalllinux.png)
+  ![webdriver-manager install image linux](https://cdn.hackclub.com/01a29d4a-04a6-7efb-a124-b862c9fed218/1webdriverinstalllinux.png)
 
 Okay! So this was all you needed as an initial setup for this workshop, quite easy right 🤠
 
@@ -128,7 +128,7 @@ Now , from the next section, we will start coding this automation!
 
 Go to your system and make a file named automation.py ( although name is optional but I am going to use this name ) open this file in your favourite editor ( VSCode, Atom, Notepad etc ). I will be using [VSCode](https://code.visualstudio.com/) in this workshop.
 
-![making automation file GIF](https://cdn.hackclub.com/rescue?url=https://cloud-hskmgmmyh-hack-club-bot.vercel.app/6makingfile.gif)
+![making automation file GIF](https://cdn.hackclub.com/01a29d4a-0d61-7813-be7d-9dabe9003ce4/6makingfile.gif)
 
 ## Importing modules!
 
@@ -179,12 +179,12 @@ Now go to your python file and simply **double click on it to run it!**
   After running the script your output will look something like this! **Click on the image to see the video.**
 
  <a href="https://www.youtube.com/watch?v=AJJ_qFYRmgo&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=3" target="blank" >
- <img src="/guides/selenium/loginpageopen.png" ></img>
+ <img src="https://cdn.hackclub.com/01a29d45-9fb8-7a6f-98cd-26e869c917cb/loginpageopen.png" ></img>
  </a>
 
 Congrats! You have completed your first Selenium Automation.
 
-![funmeter GIF](https://cdn.hackclub.com/rescue?url=https://cloud-ilrs0xyad-hack-club-bot.vercel.app/4funmeter.gif)
+![funmeter GIF](https://cdn.hackclub.com/01a29d4a-0552-7406-bb1d-048e08c7a0a1/4funmeter.gif)
 
 ## Now automate the login process:
 
@@ -216,7 +216,7 @@ XPaths will be used here to **_select the element with which our automation scri
 
 **The below video (click on the image to see the video) will explain to you how to copy various Xpaths and select web elements with them.**
 
- <a href="https://www.youtube.com/watch?v=sst49wuyKn0& list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=6&pbjreload=101" target="blank">  <img alt="copy xpath video" src="/guides/selenium/xpathvideo1.png" ></img>
+ <a href="https://www.youtube.com/watch?v=sst49wuyKn0& list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=6&pbjreload=101" target="blank">  <img alt="copy xpath video" src="https://cdn.hackclub.com/01a29d45-a057-7eba-bc6a-54337a997ea4/xpathvideo1.png" ></img>
  </a>
  <br/>
 
@@ -298,7 +298,7 @@ Run the python file by double clicking on it.
 
 See, you twitter login has been automated😎 ( I know it feels awesome )
 
-![ magin GIF ](https://cdn.hackclub.com/rescue?url=https://cloud-hskmgmmyh-hack-club-bot.vercel.app/5magic.gif)
+![ magin GIF ](https://cdn.hackclub.com/01a29d4b-f3d0-7175-8a6e-df7e021e1c30/5magic.gif)
 
 ## Automating witing tweets!
 
@@ -309,7 +309,7 @@ You need to find the **_Tweet TextField_** and store it in a variable by using *
 Watch the below video to know how to find them!
 **_Finding XPath of these elements is a little bit tricky so watching the below video is highly advisable._**
 
-<a src="https://www.youtube.com/watch?v=-yQYCtXVvVc&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=7" target="blank" > <img alt="youtube video image"  src="/guides/selenium/xpathvideo2.png" ></img> </a>
+<a src="https://www.youtube.com/watch?v=-yQYCtXVvVc&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=7" target="blank" > <img alt="youtube video image"  src="https://cdn.hackclub.com/01a29d45-a192-726a-a6ea-e4169fea0774/xpathvideo2.png" ></img> </a>
 
 Now you have watched the video and have a good understanding of how this thing is going to work!
 
@@ -379,11 +379,11 @@ Run your script by double clicking on your file.
 
 After running the script your output must look something like this!
 
-![Gif Image showing final demo](https://cdn.hackclub.com/rescue?url=https://cloud-ilrs0xyad-hack-club-bot.vercel.app/1final.gif)
+![Gif Image showing final demo](https://cdn.hackclub.com/01a29d48-0ae8-78f7-bf7c-d9f62d29c596/1final.gif)
 
 I want to say to you that you did a great job by completing this workshop. You are Awesome!
 
-![ You are awesom GIF ](https://cdn.hackclub.com/rescue?url=https://cloud-o7ypl7i5p-hack-club-bot.vercel.app/0awesome.gif)
+![ You are awesom GIF ](https://cdn.hackclub.com/01a29d4a-06cf-7333-9684-d821e2423cd6/0awesome.gif)
 
 ## Conclusion
 

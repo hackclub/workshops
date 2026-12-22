@@ -236,7 +236,7 @@ There are instances where instructors will do things that require a stern talk. 
 
 ## Sample Schedule
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-opoj9n97p.vercel.app/0image-20190802-204106.png)
+![](https://cdn.hackclub.com/01a29d4e-2846-7e48-b9e8-e3f34d8522b8/0image-20190802-204106.png)
 
 An important distinction is that we always had one outdoor break every single day (O and Y were different groups of students), and instructors would go outside to play games with students (like Sharks & Minnows, Ninja, Tag, etc.).
 

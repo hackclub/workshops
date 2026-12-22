@@ -446,7 +446,7 @@ When you're done, to assemble the code, _Press SHIFT + COMMAND + B (On Windows, 
 
 <p align="center">
   <br />
-  <img width="460" height="300" src="https://user-images.githubusercontent.com/434355/50896184-972b4500-1408-11e9-9782-196184d6cd45.jpg">
+  <img width="460" height="300" src="https://cdn.hackclub.com/01a29d45-c162-7d17-b2af-9a637c8b6075/50896184-972b4500-1408-11e9-9782-196184d6cd45.jpg">
   <br />
   <span>
     <em>

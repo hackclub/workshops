@@ -10,14 +10,14 @@ topics: [Web]
 languages: ["JavaScript", "HTML"]
 difficulty: intermediate
 time: "2 hours"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-2nf3f60u4.vercel.app/0todo_app.png"
+thumbnail: "https://cdn.hackclub.com/01a29d47-e1ec-76fc-a78e-613d025b0e11/0todo_app.png"
 imported: true
 ---
 The combination of React and Firebase can move web applications to a whole new level. In this workshop, you will create an awesome full-stack To-do App using React for front-end and Firebase real-time database as back-end. By the end of this workshop, you will learn about Forms in React and implementing CRUD operations using Firebase. 
 
 We are going to build something similar to this. 👇
 
-![Final todo app](https://cdn.hackclub.com/rescue?url=https://cloud-2nf3f60u4.vercel.app/0todo_app.png)
+![Final todo app](https://cdn.hackclub.com/01a29d47-e1ec-76fc-a78e-613d025b0e11/0todo_app.png)
 
 Check out [live demo](https://Todo-App-Final.giridharhackclu.repl.co) and [source code](https://repl.it/@Giridharhackclu/Todo-App-Final#src/App.js).
 
@@ -40,7 +40,7 @@ Fork this starter repl [here](https://repl.it/@Giridharhackclu/todo-app-starter#
 
 After forking, press the `Run` button on the top. If you output something like this, you are good to go.
 
-![starter template](https://cdn.hackclub.com/rescue?url=https://cloud-5vj1vtivl.vercel.app/0todo-starter-template.png)
+![starter template](https://cdn.hackclub.com/01a29d47-e2e4-7ed0-8696-50b9668d04ed/0todo-starter-template.png)
 
 ## Creating a Firebase Project
 

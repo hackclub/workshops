@@ -56,7 +56,7 @@ Us: That’s fine. Take some candy and stickers anyway! Also, fill out our inter
 
 ## How It Went
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-3upss4n9t.vercel.app/0image1.jpg)
+![](https://cdn.hackclub.com/01a29d47-c9ed-7762-b79c-098a39ba4a0f/0image1.jpg)
 
 We set up our booth right at the entrance and had quite the eye-catching display, so we can be pretty confident in saying that every student that was there saw our booth. As a result of that, however, a lot of students standing around and just messing with different colors that the TV could change to. Which was a really good thing, but many of the students that were up there texting a color to change the background never really spoke to any of the club leaders, which I felt was a real shame. Overall, I would say that the club fair went pretty well and that as a club, we did just about everything that we could possibly do to attract students and try to get them to join the club.
 

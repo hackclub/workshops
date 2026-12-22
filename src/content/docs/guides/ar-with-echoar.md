@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["HTML", "JavaScript", "CSS"]
 difficulty: beginner
 time: "30 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-35h2h9f5s.vercel.app/0unknown.png"
+thumbnail: "https://cdn.hackclub.com/01a29d4e-44b2-71bb-8cfd-11b4ab9b626e/0unknown.png"
 imported: true
 ---
 In this workshop, we will talk about how to display 3D Models and show them in AR (Augmented Reality) inside an HTML webpage using EchoAR.

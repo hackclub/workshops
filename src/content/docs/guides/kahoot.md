@@ -10,7 +10,7 @@ topics: [Web]
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-h0ul1djmv.vercel.app/0image.png"
+thumbnail: "https://cdn.hackclub.com/01a29d47-f679-7577-8fe6-347696e8d13f/0image.png"
 imported: true
 ---
 Hey! This is an interactive activity for leaders to run with their clubs. 

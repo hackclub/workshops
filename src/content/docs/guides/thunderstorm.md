@@ -10,14 +10,14 @@ topics: [Web]
 languages: ["HTML", "JavaScript"]
 difficulty: beginner
 time: "30 minutes"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-5bblxtvxm-hack-club-bot.vercel.app/0screenshot_2023-04-15_at_1.17.54_pm.png"
+thumbnail: "https://cdn.hackclub.com/01a29d4d-ea64-746a-8ac9-be369aae826e/0screenshot_2023-04-15_at_1.17.54_pm.png"
 imported: true
 ---
 Ever wanted your own private, portable thunderstorm?
 
 Well I have, so I built one—[check it out here](https://thunderstorm--polytrope.repl.co).
 
-![Example of this project](https://cdn.hackclub.com/rescue?url=https://cloud-ohjasd9wa-hack-club-bot.vercel.app/0storm_tree.gif)
+![Example of this project](https://cdn.hackclub.com/01a29d4b-fd18-74c0-b625-3e748ae5e684/0storm_tree.gif)
 
 All you need is three simple parts:
 
@@ -508,11 +508,11 @@ Now if you hit Run, you should see a "landscape”—which is really just a blac
 
 Let's put something _on_ the landscape now. I used a picture of a tree, which I copied out of an old xkcd comic (thanks Randall Munroe!).
 
-![Example of this project with a Tree](https://cdn.hackclub.com/rescue?url=https://cloud-ohjasd9wa-hack-club-bot.vercel.app/0storm_tree.gif)
+![Example of this project with a Tree](https://cdn.hackclub.com/01a29d4b-fd18-74c0-b625-3e748ae5e684/0storm_tree.gif)
 
 But _you_ should use something of your own choosing! Code is creative—think about what would go well in a storm, find it on google, and maybe use an image editor to make it into a black silhouette…
 
-![Example of this project with a Mystery Emoji](https://cdn.hackclub.com/rescue?url=https://cloud-ohjasd9wa-hack-club-bot.vercel.app/1storm_poo.gif)
+![Example of this project with a Mystery Emoji](https://cdn.hackclub.com/01a29d4d-df9c-7425-a3b7-24e6574d0048/1storm_poo.gif)
 
 Drag/drop the image into your repl.it window to upload it into your project. Name the file something like "thing.png" or "thing.jpg" (whatever the original file was—probably .png or .jpg—use that).
 

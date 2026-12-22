@@ -25,7 +25,7 @@ This app uses the [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/F
 
 While you go through this demo, we highly encourage you to open your console (f12) and go to the network tab:3
 
-![network tab gif](/guides/express-backend/networktab.gif)  
+![network tab gif](https://cdn.hackclub.com/01a29d45-9941-719e-adc0-69d08b3ff2d9/networktab.gif)  
 
 ### 1. The frontend side is just a simple html form:
 
@@ -232,7 +232,7 @@ To start using Node.js in a codespace, navigate to [this repo](https://github.co
 
 Once you've done that, you should have a 'codespace' that looks like this:
 
-![](/guides/express-backend/codespace.png)
+![](https://cdn.hackclub.com/01a29d45-9a09-76b1-83d2-b45c79045bf5/codespace.png)
 
 Once you are there, navigate to the terminal and run the following command:
 
@@ -242,7 +242,7 @@ node server.js
 
 You should see a blank Hello World! appear!
 
-![](/guides/express-backend/terminal.gif)
+![](https://cdn.hackclub.com/01a29d45-9aa9-71fa-b394-01a1341c8c27/terminal.gif)
 
 Congrats! You're now a backend developer!
 

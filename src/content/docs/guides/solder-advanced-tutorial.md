@@ -23,11 +23,11 @@ imported: true
 
 The PCBs we are making has 2 layers. You can tell if a pad or trace is on the front or back by it’s color: Red means front and blue means back.
 
-![drawing](/guides/solder/frontback.png)
+![drawing](https://cdn.hackclub.com/01a29d45-a232-70fc-b35a-c2e225d3a00c/frontback.png)
 
 You can also place components on both sides. To change the side which a component is on, click F. If you want to start drawing from the other side, click V and draw your traces normally. At last, traces can also switch sides in the middle of routing: press V to add a via, which will take your trace to the other side of the board.
 
-![](/guides/solder/multiside.png)
+![](https://cdn.hackclub.com/01a29d45-a33d-78bb-8703-f566238217ca/multiside.png)
 
 In the PCB above, we can see that the battery holder is blue, so it’s on the backside. The text of the resistors are of a darker yellow, so they are also on the back side.
 
@@ -37,7 +37,7 @@ Routing all that GND traces is getting booring. How about we fill all the empty 
 
 Select _Draw Filled Zones_ on the right, and press on one end of your board to start drawing. You will be prompted a menu, where you should check both “F.Cu” and “B.Cu”. On the Net menu, select GND and press ok. Now you can continue drawing a area around your PCB!
 
-![](/guides/solder/pour.png)
+![](https://cdn.hackclub.com/01a29d45-a40b-70be-8d2b-e4986c3dc6b4/pour.png)
 
 After that’s done, press B to fill your zone, and voila! Your ground pour is done, and you won’t need to route your ground.
 

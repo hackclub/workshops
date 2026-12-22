@@ -10,13 +10,13 @@ topics: [Games]
 languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "1 hour"
-thumbnail: "https://cdn.hackclub.com/rescue?url=https://cloud-qqtj6180q-hack-club-bot.vercel.app/0whackamole_.png"
+thumbnail: "https://cdn.hackclub.com/01a29d4e-2270-7a90-b390-224421d629a2/0whackamole_.png"
 imported: true
 ---
 We'll be building the game Whackamole today! It's an extremely popular game where you click the "mole" before the timer runs out. It's a fun game, and pretty easy to build on your own. So today, you'll be doing exactly that: building Whackamole all by yourself.
 
 [Check out the Demo!](https://whackamole-demo.sohamb117.repl.co/)
-[![whackamole demo](https://cdn.hackclub.com/rescue?url=https://cloud-blecn0kdn-hack-club-bot.vercel.app/0image.png)](https://whackamole-demo.sohamb117.repl.co/)
+[![whackamole demo](https://cdn.hackclub.com/01a29d4e-20ad-743e-9992-e9a75a294fda/0image.png)](https://whackamole-demo.sohamb117.repl.co/)
 
 ### How to Build It
 
