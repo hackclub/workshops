@@ -256,7 +256,10 @@ First, add these two environment variables to the `.env` file (you can generate 
 ```ini
 BETTER_AUTH_URL="http://localhost:3000"
 BETTER_AUTH_SECRET="<YOUR_SECRET_HASH>"
+ALLOW_SIGNUP="true"
 ```
+
+`ALLOW_SIGNUP` is only for creating your own account. You will remove it in a moment.
 
 ### Creating the auth instance
 
@@ -274,7 +277,11 @@ export async function initAuth() {
   const client = mongooseInstance.connection.getClient();
   const instance = betterAuth({
     database: mongodbAdapter(client.db()),
-    emailAndPassword: { enabled: true },
+    emailAndPassword: {
+      enabled: true,
+      // Sign-up stays closed unless ALLOW_SIGNUP is set, so strangers cannot register
+      disableSignUp: process.env.ALLOW_SIGNUP !== "true",
+    },
   });
 
   return instance;
@@ -389,7 +396,11 @@ This is just a simple form with a user object state that keeps track of the logi
 
 Try signing up for an account and you should be able to see a new User entry in the `user` collection in MongoDB Atlas! Better Auth should have also created the `session` and `account` collections to keep track of other data — you usually don’t have to worry about those.
 
-> **Security status: incomplete.** This guide enables public email/password sign-up but does not configure email verification or another trusted way to create the owner account. The owner-email check in the post action is not safe to deploy until account registration is restricted or verified. Do not publish this blog with real write access until that gap is addressed.
+### Closing sign-up
+
+Now that your account exists, delete the `ALLOW_SIGNUP` line from `.env` and restart the dev server. From then on the server rejects new sign-ups, including requests sent straight to the API.
+
+This matters because your blog decides who may post by checking the email address, and nothing verifies that a new account really owns the address it signed up with. With sign-up open, anyone who registered your email before you did could post as you. Create your account first, and never add `ALLOW_SIGNUP` to your live site. If you want other authors later, add [email verification](https://better-auth.com/docs/concepts/email) before opening sign-up again.
 
 > **Heads up:** I sort of lied about the form being the last auth thing we have to do — but I actually didn’t lie. Adding the form was the last thing for implementing *authentication* (checking if someone’s credentials are correct and signing them in), but we still need to add *authorization*: actually checking whether the currently signed-in user has permission to post blog posts. We’ll be adding this when we get to the post creation page.
 
@@ -634,7 +645,7 @@ Vercel will automatically recognize the repo as a Next.js app and try to deploy 
 However, the first initial deployment will fail, since the MongoDB connection URI we set in the `.env` file is sensitive (gitignored) and isn’t committed to the repo — meaning Vercel can’t access it.
 
 1.  Click **Environment Variables** in the left sidebar.
-2.  Click **Add Environment Variable** and import the `.env` file to securely store these secrets.
+2.  Click **Add Environment Variable** and import the `.env` file to securely store these secrets. Check that `ALLOW_SIGNUP` is not in the list.
 3.  Change `BETTER_AUTH_URL` to the actual deployed URL (it’ll be something like `<your-blog-name>.vercel.app`) instead of localhost.
 4.  Save the variables and click **redeploy** for the changes to take effect.
 
