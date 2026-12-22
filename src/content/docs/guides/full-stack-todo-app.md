@@ -509,7 +509,7 @@ import firebase from '../Firebase'
 
 function Todo({ todo }) {
   return (
-    <div classsName="todo-item">
+    <div className="todo-item">
 
     </div>
   )

@@ -203,7 +203,7 @@ Let's add one more API endpoint that changes the background color.
 Head back over to the `index.js` file. After the last endpoint that you wrote, add:
 
 ```js
-app.post('background', (req, res) => {})
+app.post('/background', (req, res) => {})
 ```
 
 Before we proceed, we need to add another library: `body-parser`. Because we're going to send a POST request to this endpoint, we'll need to provide data, and we'll need a way to be able to extract and use that data.
@@ -223,7 +223,7 @@ app.use(bodyParser.json())
 
 Without this, the server would receive the POST request, but it wouldn't be able to see any of the data.
 
-Inside the `/background` API endpoint, add:
+Replace that empty endpoint with:
 
 ```js
 app.post('/background', (req, res) => {

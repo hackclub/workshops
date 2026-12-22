@@ -237,8 +237,8 @@ client.on('message', (message) => {
   // The !write command we previously wrote would be here
   if (message.content.startsWith(`${prefix}get `)) {
     let getMessage = message.content.slice(5)
-    let _msg = client.msgs[message.author.id][getMessage]
-    message.channel.send(_msg)
+    let _msg = (client.msgs[message.author.id] || {})[getMessage]
+    message.channel.send(_msg || 'No message saved under that name.')
   }
 }
 ```
@@ -261,6 +261,7 @@ client.on('message', (message) => {
   // The Write & Get Commands we wrote would be here
   if (message.content.startsWith(`${prefix}delete `)) {
     let getMessage = message.content.slice(8)
+    if (!client.msgs[message.author.id]) return message.channel.send('You have no saved messages.')
     delete client.msgs[message.author.id][getMessage]
     fs.writeFileSync('./msgs.json', JSON.stringify(client.msgs))
     message.channel.send(getMessage + ' has been deleted.')
@@ -355,12 +356,13 @@ client.on('message', (message) => {
 
   if (message.content.startsWith(`${prefix}get `)) {
     let getMessage = message.content.slice(5)
-    let _msg = client.msgs[message.author.id][getMessage]
-    message.channel.send(_msg)
+    let _msg = (client.msgs[message.author.id] || {})[getMessage]
+    message.channel.send(_msg || 'No message saved under that name.')
   }
 
   if (message.content.startsWith(`${prefix}delete `)) {
     let getMessage = message.content.slice(8)
+    if (!client.msgs[message.author.id]) return message.channel.send('You have no saved messages.')
     delete client.msgs[message.author.id][getMessage]
     fs.writeFileSync('./msgs.json', JSON.stringify(client.msgs))
     message.channel.send(getMessage + ' has been deleted.')

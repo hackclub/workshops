@@ -226,7 +226,7 @@ fn render_message(poll: &Poll) -> String {
     message_text.push(emoji);
     if total_answerers > 0 {
       let percent = num as f64 / total_answerers as f64 * 100.;
-      message_text.push_str(&format!(" {:.0}%", percent));
+      message_text.push_str(&format!(" ({:.0}%)", percent));
     }
     message_text.push(' ');
     message_text.push_str(answer);
@@ -968,7 +968,7 @@ fn render_message(poll: &Poll) -> String {
     message_text.push(emoji);
     if total_answerers > 0 {
       let percent = num as f64 / total_answerers as f64 * 100.;
-      message_text.push_str(&format!(" {:.0}%", percent));
+      message_text.push_str(&format!(" ({:.0}%)", percent));
     }
     message_text.push(' ');
     message_text.push_str(answer);
