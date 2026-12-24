@@ -10,7 +10,6 @@ credits:
   - { name: "Squeak", for: "the mouse kit and its design tutorial", url: "https://github.com/hackclub/squeak/blob/main/src/pages/Design.tsx" }
 ysws: forge
 topics: ["CAD", "Hardware"]
-languages: ["Onshape"]
 category: "Things to design"
 difficulty: beginner
 time: "2-3 hours"

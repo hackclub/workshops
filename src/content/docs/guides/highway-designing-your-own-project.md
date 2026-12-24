@@ -6,7 +6,6 @@ authors:
   - name: "Hack Club"
 source: "https://highway.hackclub.com/advanced/design-guide"
 license: "MIT"
-ysws: highway
 topics: ["Hardware"]
 category: "Start here"
 languages: []

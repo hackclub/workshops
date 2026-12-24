@@ -6,7 +6,6 @@ authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/stasis/blob/main/app/dashboard/help/content/design-resources.mdx"
 license: "No license in the source repo"
-ysws: stasis
 topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner

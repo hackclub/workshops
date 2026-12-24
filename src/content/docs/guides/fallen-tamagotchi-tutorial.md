@@ -11,7 +11,7 @@ topics: ["Hardware"]
 tags: ["xiao esp32-c3"]
 category: "Tamagotchi"
 order: 15
-languages: []
+languages: [C++]
 difficulty: beginner
 time: "2 hours"
 finish: false

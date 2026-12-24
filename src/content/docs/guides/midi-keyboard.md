@@ -13,7 +13,7 @@ ysws: mini-midi-magic
 topics: [Hardware]
 tags: ["raspberry pi pico", "circuitpython"]
 category: "Keyboards and macropads"
-languages: [Python]
+languages: [CircuitPython]
 difficulty: intermediate
 time: "10-15 hours"
 finish: false
