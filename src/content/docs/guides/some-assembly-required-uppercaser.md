@@ -9,6 +9,8 @@ authors:
   - { name: "Hack Club contributors" }
 source: "https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/uppercaser.md"
 topics: [Software]
+category: "How computers work"
+order: 14
 languages: ["Assembly"]
 difficulty: intermediate
 time: "1 hour"

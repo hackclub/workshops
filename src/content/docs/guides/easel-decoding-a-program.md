@@ -6,6 +6,8 @@ authors:
   - { name: "Hack Club" }
 source: "https://easel.hackclub.com/orpheus-decodes-program"
 topics: [Software]
+category: "Build a language or engine"
+order: 1
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "30 minutes"

@@ -7,6 +7,8 @@ authors:
 source: "https://rust.resolution.hackclub.com/guides/programming-language"
 ysws: resolution
 topics: [Software]
+category: "Build a language or engine"
+order: 6
 languages: ["Rust"]
 difficulty: advanced
 time: "4 hours"
