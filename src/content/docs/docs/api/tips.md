@@ -44,27 +44,21 @@ The files change when the site is rebuilt, which happens whenever a guide is add
 
 Keep a copy in your own app. Fetching `guides.json` when the app starts, or once a day, is plenty. [How fresh is the data](/docs/api/how-fresh-is-the-data/) has the details, including a script that downloads the big file only when something has changed.
 
-Don't count on the cache headers. The site's code asks caches to hold a file for five minutes in the browser and an hour in a shared cache, but the live host doesn't send them. We checked, and it sends an `ETag` and a `Last-Modified` and no `Cache-Control`.
+The live host asks caches to hold an API file for five minutes in the browser and an hour in a shared cache (`Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`). It also sends an `ETag` and a `Last-Modified`, so a cache can check cheaply whether a file changed.
 
 ## From a web page
 
 The API has no cookies and no logins, so any program can read it. A web page on another site is a different matter. Imagine you put a `fetch` in your club's page and the console fills with a CORS error. The browser only lets a page read a response from another site when the server sends an `Access-Control-Allow-Origin` header.
 
-The site's code asks for that header (`*`, on every response), but it's set when the route runs, not saved in the file, so a static host has to add it itself. The live host, `guides.dino.icu`, doesn't. We tested it. A request for `/api/v1/stats.json` with an `Origin` header comes back without `Access-Control-Allow-Origin`, and a browser on another site shows the error. You can check what the host sends today:
+The live host, `guides.dino.icu`, sends `Access-Control-Allow-Origin: *` on every API file, so a `fetch` from a page on any site works. You can check what it sends:
 
 ```sh
 curl -sI -H "Origin: https://example.com" https://guides.dino.icu/api/v1/stats.json
 ```
 
-If the output has no `access-control-allow-origin` line, the gap is still there.
+The output should have an `access-control-allow-origin: *` line. If a page still shows a CORS error, check that it fetches from `https://guides.dino.icu/api/...` and not from an old address, and open the page through a local server rather than straight from disk.
 
-So what do you do until it's fixed? There are three ways around it, and they all work today.
-
-1. **Call the API from a server or a script.** CORS is a browser rule. A Node script, a Python script or a bot isn't affected.
-2. **Keep a copy with your own site.** Download the files you need and put them next to your page, so the browser reads them from the same place it got the page. [Build a topic page](/docs/api/build-a-topic-page/#if-the-browser-blocks-it) has a script that does it.
-3. **Ask for the header.** It's a setting where the site is hosted. [How the API is built](/docs/website/how-the-api-is-built/#headers) explains what to ask for.
-
-A page served from the same address as the API, such as a script you run in the console of `guides.dino.icu` itself, isn't affected. That's how you can try a `fetch` from the browser right now.
+A page served from the same address as the API, such as a script you run in the console of `guides.dino.icu` itself, never needs the header at all.
 
 ## What this doesn't cover
 
