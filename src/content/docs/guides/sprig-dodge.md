@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/sprig_dodge/"
 license: "CC BY-SA 4.0"
 topics: [Games]
+category: "Sprig"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"

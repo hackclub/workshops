@@ -6,6 +6,8 @@ authors:
   - { name: "themagicfrog", github: "themagicfrog" }
 source: "https://jams.hackclub.com/jam/godot-platformer"
 topics: [Games]
+category: "Start here"
+languages: ["GDScript"]
 difficulty: beginner
 time: "100 minutes"
 thumbnail: "https://cdn.hackclub.com/019d2a83-a7c4-7bfd-a973-828dde0cbf11/Screenshot%202025-08-14%20at%209.16.19%E2%80%AFPM%20(1).png"

@@ -6,7 +6,8 @@ authors:
   - { name: "JakeGerber", github: "JakeGerber" }
 source: "https://workshops.hackclub.com/dice_rolling/"
 license: "CC BY-SA 4.0"
-topics: [Games]
+topics: ["Games"]
+category: "Classic games"
 languages: ["Python", "Go"]
 difficulty: beginner
 time: "1 hour"

@@ -4,7 +4,8 @@ description: "Free places to keep learning, grouped by topic: web, games, graphi
 type: guide
 credits:
   - { name: "cloudglides", for: "Embassy's resources page, which started this list (MIT)", url: "https://github.com/hackclub/embassy/blob/main/content/guides/more-resources.md" }
-topics: [Tools, Web, Games, Hardware]
+topics: ["Tools", "Web", "Games", "Hardware"]
+category: "Other"
 difficulty: beginner
 time: "10 minutes"
 finish: false

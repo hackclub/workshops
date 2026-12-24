@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/pico_8/"
 license: "CC BY-SA 4.0"
 topics: [Games]
+category: "Game engines"
 languages: ["Lua"]
 difficulty: beginner
 time: "2 hours"

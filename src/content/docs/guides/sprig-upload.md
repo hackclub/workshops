@@ -2,6 +2,7 @@
 title: "Your Game, on Sprig ... in a Flash!"
 description: "Upload your finished Sprig game so it runs on your physical Sprig console."
 topics: [Games]
+category: "Sprig"
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/sprig/blob/main/docs/UPLOAD.md

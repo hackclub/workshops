@@ -6,6 +6,7 @@ authors:
   - { name: "recursiveforte", github: "recursiveforte" }
 source: "https://jams.hackclub.com/batch/sprig"
 topics: [Games]
+category: "Sprig"
 languages: [JavaScript]
 difficulty: beginner
 time: "5 hours"

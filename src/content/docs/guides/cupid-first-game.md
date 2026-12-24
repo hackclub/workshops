@@ -8,6 +8,7 @@ source: "https://github.com/hackclub/cupid/blob/main/web/guides/first-game/guide
 license: "MIT"
 ysws: cupid
 topics: [Games]
+category: "Start here"
 languages: ["Lua"]
 difficulty: intermediate
 time: "4+ hours"

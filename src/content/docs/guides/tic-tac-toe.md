@@ -6,7 +6,8 @@ authors:
   - { name: "Prithul0218", github: "Prithul0218" }
 source: "https://workshops.hackclub.com/tic_tac_toe/"
 license: "CC BY-SA 4.0"
-topics: [Games]
+topics: ["Games"]
+category: "Games in the terminal"
 languages: ["Python"]
 difficulty: beginner
 time: "1 hour"

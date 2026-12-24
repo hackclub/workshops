@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/clicker_game/"
 license: "CC BY-SA 4.0"
 topics: [Games, Web]
+category: "Classic games"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"

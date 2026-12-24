@@ -6,7 +6,8 @@ authors:
   - { name: "JakeGerber", github: "JakeGerber" }
 source: "https://workshops.hackclub.com/craps_simulator/"
 license: "CC BY-SA 4.0"
-topics: [Terminal, Games]
+topics: ["Games"]
+category: "Games in the terminal"
 languages: ["C#"]
 difficulty: beginner
 time: "1 hour"
