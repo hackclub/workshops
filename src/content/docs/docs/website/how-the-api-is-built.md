@@ -42,9 +42,18 @@ The older feeds, `src/pages/api/guides.json.ts`, `programs.json.ts` and `topics.
 
 Here's the catch. Those headers are set when the route runs. In `npm run dev` it runs for each request, so you see them. In a static build the route ran once, at build time, and what's left on disk is only the JSON. A static host sends whatever headers it's configured to send for files.
 
-You can see the gap on the live site. It's served from the built files by Caddy, and a request for `/api/v1/stats.json` comes back with `Content-Type`, `ETag` and `Last-Modified`, but no `Access-Control-Allow-Origin` and no `Cache-Control`. So a page on another site can't read the API from the browser, and caches have nothing but the `ETag` to go on. Scripts and servers aren't affected, since CORS is a browser rule.
+The live site is served from the built files by Caddy on Nest, so its config adds the same headers for `/api/*`:
 
-The fix is a change where the files are served, not in this repository: add the same headers for `/api/*`. `vercel.json` is the example to copy. [How fresh is the data](/docs/api/how-fresh-is-the-data/) tells API users what to expect until then.
+```caddy
+@api path /api/*
+header @api {
+	Access-Control-Allow-Origin "*"
+	Access-Control-Allow-Methods "GET, HEAD"
+	Cache-Control "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+}
+```
+
+If you change the headers in `apiJson()`, change them in `vercel.json` and in that Caddy block too, or the live site and the code will disagree. A request for `/api/v1/stats.json` with an `Origin` header shows what the live site sends.
 
 ## Add an endpoint
 

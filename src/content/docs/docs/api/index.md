@@ -42,7 +42,7 @@ So what can't it do? Three things.
 
 It can't search or filter on the server. You download the list you need (the full guide list is around 500 KB) and filter it in your own code, the way [the recipes](/docs/api/recipes/) do. It can't give you live data either. The files only change when the site is rebuilt, and every list says when that was in `generatedAt`. And it can't take writes. It's read-only, so nothing you send can change the site.
 
-There's one more limit you should know about before you build a web page on it. The code asks for the header that lets a page on another site read the API, but the live host doesn't send it yet. Scripts, bots and servers aren't affected. Pages in a browser are. [Tips and troubleshooting](/docs/api/tips/#from-a-web-page) has the details and a way around it.
+You can build a web page on it too. The live host sends the header that lets a page on another site read the API, so a `fetch` from your own site works. [Tips and troubleshooting](/docs/api/tips/#from-a-web-page) has the details.
 
 ## In this section
 

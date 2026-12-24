@@ -124,4 +124,4 @@ Once when your program starts, or once a day, is plenty. Builds happen when peop
 
 There's no way to be told when something changes. The API has no webhooks and no feed, so you have to ask. It also can't say what changed. You compare two lists yourself, and [Get told about new guides](/docs/api/watch-for-new-guides/) shows how. And there's no "date added" on a guide. Nothing in the content records one.
 
-If you need the live host to send proper cache headers, or to allow pages on other sites to read the API, that's a change where the files are served. [How the API is built](/docs/website/how-the-api-is-built/#headers) explains the gap.
+The live host's cache and CORS headers are set where the files are served, not in this repository. [How the API is built](/docs/website/how-the-api-is-built/#headers) lists them.
