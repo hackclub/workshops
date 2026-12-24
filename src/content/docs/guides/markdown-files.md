@@ -77,6 +77,10 @@ Explain the main parts of the project, a challenge you solved, or what you would
 ## Built with
 
 - [Language, framework, library, or hardware]
+
+## AI use
+
+[Say whether you used AI, what you used it for, and what you reviewed or changed.]
 ````
 
 ## Show the real commands
@@ -197,6 +201,14 @@ Start a quote with `>` and a horizontal divider with three or more hyphens on a 
 - Check that every demo and resource link works.
 - Store screenshots and other assets in the repository or use a stable host.
 - Make sure the README's description and claims match the project.
+- If you used AI, say so clearly and accurately. Review generated text and code, and don't claim work you can't explain.
+
+## Examples to learn from
+
+- [phthallo's site](https://github.com/phthallo/site-v1)
+- [SnakeByte by Baishnabi Kumari](https://github.com/baishnabikumari/SnakeByte---Mini-Compiler)
+- [Radio Keychain by Alex Park](https://github.com/alx-alexpark/radio-keychain)
+- [Person Site by Evan Gan](https://github.com/evan-gan/evangan.com)
 
 ## Sources and license
 
