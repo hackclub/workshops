@@ -141,7 +141,7 @@ The text goes in with `textContent` and `append`, not by pasting strings into th
 
 ## Test it
 
-- **The Topic box stays empty and the page says "Loading".** Open the browser's console (F12). The red message there says what failed. A 404 means the address in `fetch` is wrong, so compare it with the addresses in [the endpoints list](/docs/api/endpoints/). A network error means the page couldn't reach the site at all, so check your connection, or use the copy below, which works without it.
+- **The Topic box stays empty and the page says "Loading".** Open the browser's console (F12). The red message there says what failed. A 404 means the address in `fetch` is wrong, so compare it with the addresses in [the endpoints list](/docs/api/endpoints/). A network error means the page couldn't reach the site at all, so check your connection and reload. Once you're back online, the copy below puts the files on your own site so the page no longer depends on this one.
 - **A topic says "Could not load that topic".** The slug in the address doesn't match a file. Use the slugs from `topics.json`.
 - **The count says 0 guides.** The level you picked has nothing in that topic. Try Any level.
 
