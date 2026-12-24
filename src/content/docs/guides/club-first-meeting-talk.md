@@ -6,6 +6,8 @@ authors:
   - { name: "Lachlan Campbell" }
 source: "https://github.com/hackclub/hackclub/blob/main/clubs/guides/first-meeting.md"
 topics: [Clubs]
+category: "Start a club"
+order: 7
 languages: []
 difficulty: beginner
 time: "4 minutes"
