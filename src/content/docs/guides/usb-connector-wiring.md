@@ -7,7 +7,8 @@ authors:
 source: "https://github.com/hackclub/OnBoard/blob/main/examples/ingredients/usb.md"
 license: "No license in the source repo"
 ysws: onboard
-topics: ["Hardware"]
+topics: ["PCB", "Hardware"]
+category: "Learn PCB design"
 languages: []
 difficulty: beginner
 time: "10 minutes"

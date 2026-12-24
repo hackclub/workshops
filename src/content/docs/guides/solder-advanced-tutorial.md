@@ -5,7 +5,9 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://solder.hackclub.com/advanced-tutorial"
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Learn PCB design"
+order: 13
 languages: []
 difficulty: intermediate
 time: "30 minutes"

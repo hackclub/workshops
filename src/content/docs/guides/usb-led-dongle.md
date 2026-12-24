@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://dongle.hackclub.com/guide"
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 languages: ["C++"]
 difficulty: intermediate
 time: "5 hours"

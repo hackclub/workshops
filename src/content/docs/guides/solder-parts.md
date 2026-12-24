@@ -5,7 +5,9 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://solder.hackclub.com/parts"
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Learn PCB design"
+order: 12
 languages: []
 difficulty: beginner
 time: "20 minutes"
