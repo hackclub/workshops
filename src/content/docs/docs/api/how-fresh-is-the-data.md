@@ -30,9 +30,9 @@ They grow as guides are added. A bot that downloads `guides.json` every minute m
 
 ## What the host sends
 
-Open the headers of a live response with `curl -I https://guides.dino.icu/api/v1/stats.json` and you'll see `Content-Type`, an `ETag` and a `Last-Modified`. You won't see a `Cache-Control`.
+Open the headers of a live response with `curl -I https://guides.dino.icu/api/v1/stats.json` and you'll see `Content-Type`, an `ETag`, a `Last-Modified` and a `Cache-Control`.
 
-The site's code does ask for one. It sets `Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`, which means five minutes in a browser, an hour in a shared cache, and up to a day of serving an old copy while a new one is fetched. `vercel.json` sets the same. But those headers are only sent where something runs the route, such as the dev server, or where the host is told to add them. On the live host nothing adds them, so how long a browser or a proxy keeps a copy is its own decision. Don't count on five minutes.
+That `Cache-Control` is `public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`, which means five minutes in a browser, an hour in a shared cache, and up to a day of serving an old copy while a new one is fetched. The site's code and `vercel.json` ask for the same, and the live host's Caddy config adds it to every API file. So a file you fetched can be up to five minutes old in your browser, and longer behind a shared cache.
 
 What you can count on is the `ETag`. It changes when the file changes, and you can send it back:
 
