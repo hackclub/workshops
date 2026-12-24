@@ -3,7 +3,7 @@ title: "Build Your Own Blog"
 description: "Build, customize, and publish your own fullstack blog site with Next.js, MongoDB and Better Auth."
 type: guide
 authors:
-  - name: "Hack Club"
+  - { name: "Tony", github: "tonymac129" }
 source: "https://stardance.hackclub.com/missions/blog/guide"
 license: "No license in the source repo"
 ysws: stardance
