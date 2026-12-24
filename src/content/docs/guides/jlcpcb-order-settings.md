@@ -7,7 +7,8 @@ authors:
 source: "https://github.com/hackclub/OnBoard/blob/main/docs/ordering_from_JLCPCB.md"
 license: "No license in the source repo"
 ysws: onboard
-topics: ["Hardware"]
+topics: ["Tools"]
+category: "Hardware"
 languages: []
 difficulty: beginner
 time: "20 minutes"
