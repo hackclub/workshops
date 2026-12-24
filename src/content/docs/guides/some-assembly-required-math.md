@@ -9,6 +9,8 @@ authors:
   - { name: "Hack Club contributors" }
 source: "https://github.com/hackclub/some-assembly-required/blob/main/guide/math/number-systems.md"
 topics: [Software]
+category: "How computers work"
+order: 12
 languages: ["Assembly"]
 difficulty: beginner
 time: "30 minutes"

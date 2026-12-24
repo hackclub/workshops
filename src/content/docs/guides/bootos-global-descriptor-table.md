@@ -6,6 +6,8 @@ authors:
   - { name: "Ingo Wolf" }
 source: "https://github.com/Choccy-vr/Boot-Web/blob/main/content/guides/notes/globalDescriptionTable.mdx"
 topics: [Software]
+category: "How computers work"
+order: 23
 languages: ["Assembly"]
 difficulty: advanced
 time: "45 minutes"

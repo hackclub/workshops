@@ -6,6 +6,8 @@ authors:
   - { name: "Hack Club" }
 source: "https://easel.hackclub.com/orpheus-writes-lexer"
 topics: [Software]
+category: "Build a language or engine"
+order: 2
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "2 hours"

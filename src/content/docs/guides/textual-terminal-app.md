@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Niko Yu" }
 source: "https://github.com/hackclub/haxmas/blob/main/src/content/day-9.md"
-topics: ["Tools"]
+topics: ["Terminal"]
+category: "Terminal apps"
 languages: ["Python"]
 difficulty: intermediate
 time: "2 hours"

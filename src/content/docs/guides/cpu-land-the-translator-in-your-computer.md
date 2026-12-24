@@ -7,6 +7,8 @@ authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/putting-the-you-in-cpu/blob/main/src/content/chapters/5-the-translator-in-your-computer.mdx"
 topics: [Software]
+category: "How computers work"
+order: 5
 languages: ["C"]
 difficulty: advanced
 time: "1 hour"

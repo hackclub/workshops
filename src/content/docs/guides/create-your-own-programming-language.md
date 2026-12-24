@@ -7,7 +7,8 @@ authors:
 source: "https://easel.hackclub.com/orpheus-finds-easel"
 license: "none"
 topics: ["Software"]
-category: "Programs to build"
+category: "Build a language or engine"
+order: 5
 languages: [JavaScript]
 difficulty: advanced
 time: "4-6 hours"

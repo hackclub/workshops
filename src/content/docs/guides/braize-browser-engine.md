@@ -7,6 +7,8 @@ authors:
 source: "https://braize.hackclub.com/guides/browser-engine/"
 ysws: braize
 topics: [Software]
+category: "Build a language or engine"
+order: 11
 languages: ["C++"]
 difficulty: advanced
 time: "15 minutes"

@@ -7,6 +7,8 @@ authors:
   - { name: "vandorena", github: "vandorena" }
 source: "https://github.com/hackclub/armed/blob/main/src/routes/assembly_guide/interactive/%2Bpage.svelte"
 topics: [Software]
+category: "How computers work"
+order: 16
 languages: ["Assembly"]
 difficulty: beginner
 time: "45 minutes"

@@ -7,6 +7,8 @@ authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/putting-the-you-in-cpu/blob/main/src/content/chapters/6-lets-talk-about-forks-and-cows.mdx"
 topics: [Software]
+category: "How computers work"
+order: 6
 languages: ["C"]
 difficulty: advanced
 time: "1 hour"

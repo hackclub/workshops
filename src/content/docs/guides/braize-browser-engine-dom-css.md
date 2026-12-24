@@ -7,6 +7,8 @@ authors:
 source: "https://braize.hackclub.com/guides/browser-engine-dom-css/"
 ysws: braize
 topics: [Software]
+category: "Build a language or engine"
+order: 12
 languages: ["C++"]
 difficulty: advanced
 time: "2 hours"
