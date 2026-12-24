@@ -57,7 +57,7 @@ Add this at the bottom of the file:
 
 Reload. The Topic box should now hold names like `Web (108)` and `Hardware (114)`, and the page says "14 topics loaded", or however many there are today. The text is what visitors see, and the second part of each `Option` is the value, which is the topic's slug. That's what goes into the address in the next step.
 
-If the box is still empty, jump to "Test it". The most likely reason is a browser rule, and there's a fix for it.
+If the box is still empty, jump to "Test it", which says how to tell what went wrong.
 
 ## 3. Show the guides
 
@@ -141,11 +141,11 @@ The text goes in with `textContent` and `append`, not by pasting strings into th
 
 ## Test it
 
-- **The Topic box stays empty and the page says "Loading".** Open the browser's console (F12). The red message there says what failed. A 404 means the address in `fetch` is wrong, so compare it with the addresses in [the endpoints list](/docs/api/endpoints/). A network error means the page couldn't reach the site at all, so check your connection, or use the copy below, which works without it.
+- **The Topic box stays empty and the page says "Loading".** Open the browser's console (F12). The red message there says what failed. A 404 means the address in `fetch` is wrong, so compare it with the addresses in [the endpoints list](/docs/api/endpoints/). A failed request with no status usually means a connection problem, so check your connection and reload. If it still fails while other sites load, the copy below puts the files on your own site, so the page reads them from the same place as itself.
 - **A topic says "Could not load that topic".** The slug in the address doesn't match a file. Use the slugs from `topics.json`.
 - **The count says 0 guides.** The level you picked has nothing in that topic. Try Any level.
 
-### If the browser blocks it
+### Keep your own copy
 
 Download the files you need and serve them from your own site. This script saves the topic list and every topic's guides into a folder called `api`. Save it as `copy-api.mjs`, next to `learn.html`:
 
