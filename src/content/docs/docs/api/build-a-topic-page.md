@@ -141,7 +141,7 @@ The text goes in with `textContent` and `append`, not by pasting strings into th
 
 ## Test it
 
-- **The Topic box stays empty and the page says "Loading".** Open the browser's console (F12). If it shows a red CORS message, check that `fetch` uses `https://guides.dino.icu/api/...`. [Tips and troubleshooting](/docs/api/tips/#from-a-web-page) has what else to check, and the copy below works too.
+- **The Topic box stays empty and the page says "Loading".** Open the browser's console (F12). If it shows a red message about a file it couldn't load, open `learn.html` through a local server such as `python -m http.server` instead of straight from disk. [Tips and troubleshooting](/docs/api/tips/#from-a-web-page) has what else to check, and the copy below works too.
 - **A topic says "Could not load that topic".** The slug in the address doesn't match a file. Use the slugs from `topics.json`.
 - **The count says 0 guides.** The level you picked has nothing in that topic. Try Any level.
 
