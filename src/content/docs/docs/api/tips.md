@@ -56,7 +56,7 @@ The live host, `guides.dino.icu`, sends `Access-Control-Allow-Origin: *` on ever
 curl -sI -H "Origin: https://example.com" https://guides.dino.icu/api/v1/stats.json
 ```
 
-The output should have an `access-control-allow-origin: *` line. If a page still shows a CORS error, check that it fetches from `https://guides.dino.icu/api/...` and not from an old address, and open the page through a local server rather than straight from disk.
+The output should have an `access-control-allow-origin: *` line. If a page still shows an error, read the message in the console: a 404 means the address is wrong, and a network error means the page couldn't reach the site at all.
 
 A page served from the same address as the API, such as a script you run in the console of `guides.dino.icu` itself, never needs the header at all.
 
