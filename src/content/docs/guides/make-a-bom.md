@@ -10,7 +10,7 @@ credits:
 source: "https://github.com/hackclub/blueprint/blob/main/docs/resources/bom.md"
 license: "none"
 ysws: blueprint
-topics: ["Tools and resources", "Hardware"]
+topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner
 time: "30 minutes"

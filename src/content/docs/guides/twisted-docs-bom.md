@@ -1,7 +1,7 @@
 ---
 title: "Let's Design a Bill of Materials!"
 description: "Learn how to make a Bill of Materials for your hardware project."
-topics: ["Tools and resources", "Hardware"]
+topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner
 time: "1 hour"

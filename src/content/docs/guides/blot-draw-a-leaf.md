@@ -7,7 +7,9 @@ authors:
 source: "https://github.com/hackclub/blot/blob/main/guides/leaf.md"
 license: "MIT"
 ysws: blot
-topics: [Graphics]
+topics: ["Software"]
+tags: ["blot"]
+category: "Blot drawings"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "30 minutes"

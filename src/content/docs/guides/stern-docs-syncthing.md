@@ -1,7 +1,7 @@
 ---
 title: "Syncthing"
 description: "Keep folders in sync across your devices with Syncthing, peer to peer."
-topics: ["Tools and resources"]
+topics: ["Tools"]
 category: "Other"
 difficulty: beginner
 time: "30 minutes"

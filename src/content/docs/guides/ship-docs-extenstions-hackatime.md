@@ -1,7 +1,7 @@
 ---
 title: Hackatime Extension
 description: Building a time-tracking editor extension for Hackatime
-topics: ["Tools and resources"]
+topics: ["Tools"]
 category: "Software"
 difficulty: advanced
 time: "3-5 hours"

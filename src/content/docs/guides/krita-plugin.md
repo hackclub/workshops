@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://wrangler.hackclub.com/docs/krita/"
-topics: [Graphics]
+topics: ["Software"]
+category: "Graphics and art"
 languages: ["Python"]
 difficulty: intermediate
 time: "2 hours"

@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Macondo" }
 ysws: macondo
-topics: ["Tools and resources"]
+topics: ["Tools"]
 category: "Software"
 difficulty: beginner
 time: "1 hour"

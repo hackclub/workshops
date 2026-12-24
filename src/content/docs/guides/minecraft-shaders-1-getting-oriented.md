@@ -6,7 +6,9 @@ authors:
   - { name: "ascpixi" }
   - { name: "Echo" }
 source: "https://github.com/hackclub/lumen/blob/main/src/content/docs/guides/01-getting-oriented.mdx"
-topics: [Games, Graphics]
+topics: ["Games"]
+category: "Minecraft"
+order: 11
 languages: ["GLSL"]
 difficulty: beginner
 time: "20 minutes"

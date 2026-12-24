@@ -9,7 +9,7 @@ credits:
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/mass-produced-pcb-guidelines.md"
 license: "MIT"
 ysws: highway
-topics: ["Tools and resources", "Hardware"]
+topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner
 time: "30 minutes"

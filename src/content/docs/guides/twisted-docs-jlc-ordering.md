@@ -1,7 +1,7 @@
 ---
 title: "How to Order from JLCPCB"
 description: "Step-by-step guide to ordering PCBs, and optionally assembly, from JLCPCB."
-topics: ["Tools and resources", "Hardware"]
+topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner
 time: "1 hour"

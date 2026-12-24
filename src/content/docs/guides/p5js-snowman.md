@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://keyframe.hackclub.com/docs/p5js/"
-topics: [Graphics]
+topics: ["Web"]
+category: "Graphics and animation"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1 hour"

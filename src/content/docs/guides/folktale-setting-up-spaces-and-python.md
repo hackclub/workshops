@@ -7,7 +7,7 @@ authors:
 source: "https://folktale.hackclub.com/guide/3"
 license: "No license in the source repo"
 ysws: folktale
-topics: ["Tools and resources"]
+topics: ["Tools"]
 category: "Software"
 languages: ["Python"]
 difficulty: beginner

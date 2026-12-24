@@ -7,7 +7,7 @@ authors:
 source: "https://coral.hackclub.com/docs/shipping/how-to-present-different-project-types"
 license: "No license in the source repo"
 ysws: coral
-topics: ["Tools and resources"]
+topics: ["Tools"]
 category: "Other"
 languages: []
 difficulty: beginner

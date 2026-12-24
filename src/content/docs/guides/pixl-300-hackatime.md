@@ -1,7 +1,7 @@
 ---
 title: "Hackatime setup"
 description: "Set up Hackatime so your coding hours are tracked automatically while you build."
-topics: ["Tools and resources"]
+topics: ["Tools"]
 category: "Software"
 difficulty: beginner
 time: "20 minutes"
