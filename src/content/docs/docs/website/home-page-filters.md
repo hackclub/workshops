@@ -17,7 +17,7 @@ The bar has up to six dropdowns:
 | --- | --- | --- |
 | Section | After you pick a topic that's split into sections | The topic's subcategories, such as "Raspberry Pi" or "Linux" |
 | Program | Always on the home page | A YSWS program. Running programs come first, then coming soon, then ended. A program with no guides is left out. |
-| Language | When the topic has guides in two or more languages | A guide's main language. Only languages with at least two guides in the topic are offered. |
+| Language | When at least one language has two or more guides in the topic | A guide's main language. Only languages with at least two guides in the topic are offered. |
 | Level | Always | `beginner`, `intermediate` or `advanced` |
 | Time | Always | One of four time bands |
 | Sort | Always | The order of the list |
@@ -79,7 +79,7 @@ Two numbers at the top of `sections.ts` decide when a split happens:
 | Constant | Value | What it means |
 | --- | --- | --- |
 | `SPLIT_AT` | 8 | A topic with more guides than this gets subcategories. A smaller one stays a flat list, unless one of its guides names a `category`. |
-| `MIN_CATEGORY` | 3 | A subcategory the rules found with fewer guides than this folds into the leftovers. A subcategory a guide names itself always shows. |
+| `MIN_CATEGORY` | 3 | A subcategory the rules found with fewer guides than this folds into the leftovers. A subcategory a guide names itself always shows. A topic can set its own `minCategory` in `categories.ts`; Games uses 2. |
 
 One special case: guides listed in `GITHUB_GUIDES` in `sections.ts` come out of their topic and into a "Git and GitHub" group, which is its own group in the sidebar and a section of their topic on the home page.
 
