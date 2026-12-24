@@ -11,7 +11,6 @@ topics: [Hardware]
 tags: ["xiao rp2040"]
 category: "Keyboards and macropads"
 order: 12
-languages: [Soldering]
 difficulty: beginner
 time: 1 hour
 last_checked: 2026-12-19

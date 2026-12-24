@@ -11,7 +11,7 @@ license: "MIT"
 ysws: highway
 topics: ["PCB", "Hardware"]
 category: "Learn PCB design"
-languages: ["Bash", "C"]
+languages: [Bash]
 difficulty: beginner
 time: "30 minutes"
 imported: true

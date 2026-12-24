@@ -1,6 +1,6 @@
 ---
 title: "Blinky Board: design it in KiCad"
-description: "Design a 555 LED chaser PCB in KiCad"
+description: "Design a 555 timer and CD4017 LED chaser board in KiCad; this circuit has no microcontroller."
 type: guide
 authors:
   - { name: "Tanishq Goyal" }

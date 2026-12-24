@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Hardware]
 tags: ["arduino"]
 category: "Arduino and microcontrollers"
-languages: ["C", "Go"]
+languages: ["C++"]
 difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28fe8-adeb-74b6-9172-af5be9e78e90/0thumbnail.png"

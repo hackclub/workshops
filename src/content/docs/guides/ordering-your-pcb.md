@@ -9,7 +9,6 @@ credits:
   - { name: "Solder", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/solder" }
 source: "https://github.com/hackclub/solder/blob/main/src/pages/ordering-your-pcb.md"
 license: "MIT"
-ysws: solder
 topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner

@@ -9,7 +9,6 @@ credits:
   - { name: "Blueprint", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/blueprint" }
 source: "https://github.com/hackclub/blueprint/blob/main/docs/resources/bom.md"
 license: "none"
-ysws: blueprint
 topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner

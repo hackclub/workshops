@@ -9,6 +9,7 @@ source: "https://github.com/hackclub/forge/blob/main/guides/flightcontroller/gui
 license: "none"
 ysws: forge
 topics: ["PCB", "Hardware"]
+languages: [C, Python]
 category: "Boards to build"
 tags: ["stm32"]
 difficulty: advanced

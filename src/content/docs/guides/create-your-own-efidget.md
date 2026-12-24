@@ -7,6 +7,7 @@ authors:
 source: "https://pathfinder.hackclub.com/"
 license: "none"
 topics: ["PCB", "Hardware"]
+languages: [C++]
 category: "Boards to build"
 tags: ["xiao rp2040"]
 difficulty: intermediate

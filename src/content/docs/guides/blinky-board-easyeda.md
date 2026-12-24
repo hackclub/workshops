@@ -1,6 +1,6 @@
 ---
 title: "Blinky Board: design it in EasyEDA"
-description: "Design a 555 LED chaser PCB in EasyEDA"
+description: "Design a 555 timer and CD4017 LED chaser board in EasyEDA; this circuit has no microcontroller."
 type: guide
 authors:
   - { name: "CAN" }
