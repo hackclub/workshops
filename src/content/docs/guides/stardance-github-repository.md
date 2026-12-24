@@ -7,7 +7,7 @@ authors:
 source: "https://stardance.hackclub.com/resources/github_repository"
 license: "No license in the source repo"
 ysws: stardance
-topics: ["Tools and resources"]
+topics: ["Tools"]
 category: "Software"
 languages: []
 difficulty: beginner

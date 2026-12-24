@@ -6,7 +6,9 @@ authors:
   - { name: "ascpixi" }
   - { name: "Echo" }
 source: "https://github.com/hackclub/lumen/blob/main/src/content/docs/guides/03-passes.mdx"
-topics: [Games, Graphics]
+topics: ["Games"]
+category: "Minecraft"
+order: 13
 languages: ["GLSL"]
 difficulty: intermediate
 time: "45 minutes"

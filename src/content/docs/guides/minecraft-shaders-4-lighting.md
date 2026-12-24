@@ -6,7 +6,9 @@ authors:
   - { name: "ascpixi" }
   - { name: "Echo" }
 source: "https://github.com/hackclub/lumen/blob/main/src/content/docs/guides/04-making-it-fancy.mdx"
-topics: [Games, Graphics]
+topics: ["Games"]
+category: "Minecraft"
+order: 14
 languages: ["GLSL"]
 difficulty: intermediate
 time: "1 hour"

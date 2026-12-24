@@ -1,7 +1,7 @@
 ---
 title: "Hackatime"
 description: "Set up Hack Club's free coding-time tracker so your hours count toward projects."
-topics: ["Tools and resources"]
+topics: ["Tools"]
 category: "Software"
 difficulty: beginner
 time: "15 minutes"

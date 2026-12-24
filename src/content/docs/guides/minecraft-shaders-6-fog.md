@@ -6,7 +6,9 @@ authors:
   - { name: "ascpixi" }
   - { name: "Echo" }
 source: "https://github.com/hackclub/lumen/blob/main/src/content/docs/guides/06-fog.mdx"
-topics: [Games, Graphics]
+topics: ["Games"]
+category: "Minecraft"
+order: 16
 languages: ["GLSL"]
 difficulty: intermediate
 time: "30 minutes"

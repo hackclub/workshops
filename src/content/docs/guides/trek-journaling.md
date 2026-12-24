@@ -5,7 +5,7 @@ type: guide
 source: "https://github.com/hackclub/trek-ysws/blob/main/docs/design/how-to-journal.md"
 license: none
 ysws: trek
-topics: ["Tools and resources", "Hardware"]
+topics: ["Tools", "Hardware"]
 category: "Other"
 difficulty: beginner
 time: "30 minutes"

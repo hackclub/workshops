@@ -10,7 +10,7 @@ credits:
 source: "https://github.com/hackclub/solder/blob/main/src/pages/ordering-your-pcb.md"
 license: "MIT"
 ysws: solder
-topics: ["Tools and resources", "Hardware"]
+topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner
 time: "30 minutes"

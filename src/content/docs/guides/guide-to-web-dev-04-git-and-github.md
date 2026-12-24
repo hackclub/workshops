@@ -1,7 +1,7 @@
 ---
 title: "Git & GitHub"
 description: "Set up Git, commit a project, push it to GitHub and use branches to try things safely."
-topics: ["Tools and resources"]
+topics: ["Tools"]
 category: "Software"
 difficulty: beginner
 time: "45 minutes"

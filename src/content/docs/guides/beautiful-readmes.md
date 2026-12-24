@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Anicetus" }
 source: "https://highway.hackclub.com/guides/beautiful-readmes"
-topics: [Writing]
+topics: ["Tools"]
+category: "Software"
 languages: ["Markdown", "HTML"]
 difficulty: beginner
 time: "20 minutes"

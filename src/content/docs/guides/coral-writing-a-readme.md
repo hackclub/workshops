@@ -6,7 +6,8 @@ authors:
   - { name: "Hack Club" }
 source: "https://coral.hackclub.com/docs/shipping/writing-a-readme"
 ysws: coral
-topics: [Writing]
+topics: ["Tools"]
+category: "Software"
 languages: ["Markdown"]
 difficulty: beginner
 time: "20 minutes"
