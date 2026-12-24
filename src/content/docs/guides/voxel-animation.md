@@ -1,6 +1,6 @@
 ---
 title: "Creating Your Own 3D Club Lofi Animation"
-description: "In this Jam, you'll be creating an awesome unique Lofi Animation using Voxels! It will be a lot of fun and you will have an awesome animation as a result!"
+description: "In this workshop, you'll create an awesome unique Lofi Animation using Voxels! It will be a lot of fun and you will have an awesome animation as a result!"
 type: jam
 authors:
   - { name: "GalaxyGamingBoy" }
@@ -17,7 +17,7 @@ imported: true
 :::note[Set up without Replit]
 The original steps use Replit. You can do the same on your own computer:
 
-The starter project for this jam is no longer available, so you need to create the files yourself. Save the code shown below as `index.html` with its script and style files, then serve the folder with `npx serve`.
+The starter project for this workshop is no longer available, so you need to create the files yourself. Save the code shown below as `index.html` with its script and style files, then serve the folder with `npx serve`.
 
 Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
 :::
@@ -25,15 +25,10 @@ Where the text below mentions Replit screens or links, use these steps instead. 
 ~60+ Minutes, Basic javascript and html knowledge needed
 ![demo_dot_webm](https://cdn.hackclub.com/01a29d4d-ef0c-7dd7-aa6a-a51449459972/0demo.gif)
 
-( _This is a demo animation, this jam encourages to create your **own!**_ )
+( _This is a demo animation. Make your **own** animation, not a copy of it!_ )
 
-Demo Animation
-Source Code of Demo
+The original demo and its source code were hosted on Replit and are offline now. The steps below build the same scene from scratch.
 
-**Note for leaders!**
-This jam will include a **gallery,** so you can **publish** your members animations in a form of a **playlist**. It will also include an online **tool** for merging **all** the videos together and adding music, till the website gets released you **must** create the playlist yourself.
-
-**Note for learners!**
 Creating your own lofi animation may seem **tedious and hard** at the start but after setting up the renderer everything after is a breeze ( like literally ).
 You will have so much fun! You **can do it!**
 
@@ -234,7 +229,7 @@ Phew that was a **lot**! But we can move over to the next session.
 The code snippets are already implemented so no need to worry about that!
 This section is purely informative.
 
-Now let's get to the **meat of this jam!**
+Now let's get to the **main part of this workshop!**
 
 ## THREE.JS Basics
 
@@ -661,10 +656,10 @@ TIPS
 3) Add objects to the scene on the run methid
 4) Change object position.rotation on run method *after* adding them to the scene.
 5) Use the tick variable to keep track of time in your animations
-6) Feel free to seek the demo code for more examples
+6) Look back at the code in this guide for more examples
 ```
 
-If you would like to learn how to add more shapes to use in your lofi animation, check out the jam's note, printed or digitally. They can also be found [here](https://cdn.hackclub.com/rescue?url=https://cloud-bt4376wp7-hack-club-bot.vercel.app/0three.js_ultimate_geometry_guide.pdf)
+If you would like to learn how to add more shapes to use in your lofi animation, check out the workshop's geometry notes [here](https://cdn.hackclub.com/rescue?url=https://cloud-bt4376wp7-hack-club-bot.vercel.app/0three.js_ultimate_geometry_guide.pdf)
 
 Farewell traveler!
 <img src="https://media1.giphy.com/media/6VriQO3GFRwwBVPbi4/giphy.gif?cid=ecf05e474dx0omnat02vthuv0n1komd3yefmcqhqljwguudnandep=v1_gifs_searchandrid=giphy.gif" width="25%"/>
@@ -769,5 +764,5 @@ scene.add(new THREE.AmbientLight(0xFFFFFF, 1)); // Add light so we can see the m
 ```
 
 Well now you should be able to see the models!
-And you now have reached the end! Congrats! I hope you make a **fine and awesome** jam.
+And you now have reached the end! Congrats! I hope you make a **fine and awesome** animation.
 I know you can do it!
