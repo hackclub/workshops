@@ -9,7 +9,8 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/minecraft-server.md"
 license: "none"
 ysws: cloudfall
-topics: [Web, Games]
+topics: ["Web", "Games"]
+category: "Servers and self-hosting"
 languages: ["Bash"]
 difficulty: beginner
 time: "1 hour"

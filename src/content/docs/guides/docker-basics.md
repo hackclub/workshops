@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://dockerize.hackclub.com/guide/docker-basics"
-topics: [Tools]
+topics: ["Web", "Terminal"]
+category: "Servers and self-hosting"
 languages: ["YAML"]
 difficulty: beginner
 time: "15 minutes"

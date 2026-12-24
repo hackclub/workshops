@@ -6,6 +6,8 @@ authors:
   - { name: "Belle" }
 source: "https://github.com/hackclub/some-assembly-required/blob/main/code/6502/README.md"
 topics: [Software]
+category: "How computers work"
+order: 15
 languages: ["Assembly"]
 difficulty: intermediate
 time: "1 hour"

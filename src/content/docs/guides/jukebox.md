@@ -9,7 +9,8 @@ credits:
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/jukebox.md"
 license: "MIT"
 ysws: highway
-topics: [Games]
+topics: ["Hardware", "Games"]
+category: "Projects"
 difficulty: beginner
 time: "4-6 hours"
 imported: true

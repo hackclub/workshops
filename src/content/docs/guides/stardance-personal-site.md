@@ -8,6 +8,7 @@ source: "https://stardance.hackclub.com/missions/personal-page/guide"
 license: "No license in the source repo"
 ysws: stardance
 topics: ["Web"]
+category: "Websites and CSS"
 languages: ["HTML"]
 difficulty: beginner
 time: "2 hours"

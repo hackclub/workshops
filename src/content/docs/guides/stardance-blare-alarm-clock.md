@@ -8,7 +8,9 @@ source: "https://blare.hackclub.com/docs/getting-started"
 license: "No license in the source repo"
 ysws: stardance
 topics: ["Hardware", "CAD"]
+category: "Projects"
 languages: ["C++"]
+tags: ["esp32", "xiao", "kicad", "onshape", "alarm clock", "pcb", "cad", "xiao esp32-c3"]
 difficulty: intermediate
 time: "6 hours"
 finish: false

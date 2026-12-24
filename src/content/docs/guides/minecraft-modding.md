@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/minecraft_modding/"
 license: "CC BY-SA 4.0"
 topics: [Games]
+category: "Minecraft"
 languages: ["Java"]
 difficulty: beginner
 time: "4-5 hours"

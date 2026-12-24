@@ -7,7 +7,9 @@ authors:
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi-cad/cut-the-holes.mdx"
 license: "No license in the source repo"
 ysws: fallen
-topics: ["CAD"]
+topics: ["Hardware", "CAD"]
+category: "Tamagotchi"
+order: 12
 languages: []
 difficulty: beginner
 time: "15 minutes"

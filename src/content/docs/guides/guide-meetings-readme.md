@@ -2,6 +2,7 @@
 title: "Meeting Templates"
 description: "Meeting templates for Hack Club clubs, alternating workshops with free-form hacking."
 topics: [Clubs]
+category: "Meetings and events"
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/guide/blob/main/docs/meetings/README.md

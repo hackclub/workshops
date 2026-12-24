@@ -10,7 +10,8 @@ credits:
 source: "https://github.com/hackclub/infill/blob/main/website/src/content/docs/overview/DesigningTips.md"
 license: "MIT"
 ysws: infill
-topics: [Hardware, CAD]
+topics: ["Hardware"]
+category: "Projects"
 difficulty: intermediate
 time: "1 hour"
 imported: true

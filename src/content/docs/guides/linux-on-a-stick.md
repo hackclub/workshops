@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/linux_on_a_stick/"
 license: "CC BY-SA 4.0"
 topics: [Terminal]
+category: "Linux"
 difficulty: beginner
 time: "45 minutes"
 last_checked: "2026-12-19"

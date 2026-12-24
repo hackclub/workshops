@@ -7,6 +7,8 @@ authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/putting-the-you-in-cpu/blob/main/src/content/chapters/2-slice-dat-time.mdx"
 topics: [Software]
+category: "How computers work"
+order: 2
 languages: []
 difficulty: intermediate
 time: "1 hour"

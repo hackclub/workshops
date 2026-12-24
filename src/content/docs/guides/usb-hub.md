@@ -1,11 +1,13 @@
 ---
-title: "Build a USB Hub"
+title: "Build a USB hub (jam)"
 description: "Ever have a keyboard, mouse, and more to plug in but only one free USB port to use? You probably fixed it with a USB hub– but how do they work? In this jam you'll build your own from scratch."
 type: batch
 authors:
   - { name: "maxwofford", github: "maxwofford" }
 source: "https://jams.hackclub.com/batch/usb-hub"
 topics: [Hardware]
+category: "USB hub"
+order: 10
 difficulty: intermediate
 time: "4-6 hours"
 thumbnail: "https://cdn.hackclub.com/01a28ff2-e2b7-7a80-8e39-cdfd5e286081/0usb_hub_jam_thumbnail.png"

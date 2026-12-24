@@ -2,6 +2,8 @@
 title: "HTML Basics"
 description: "Learn the skeleton of an HTML page, common tags and attributes."
 topics: [Web]
+category: "Start here"
+order: 1
 languages: [HTML]
 credits:
   - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }

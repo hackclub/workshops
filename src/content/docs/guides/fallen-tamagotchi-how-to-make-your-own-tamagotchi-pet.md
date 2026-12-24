@@ -8,6 +8,9 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guid
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
+tags: ["xiao esp32-c3"]
+category: "Tamagotchi"
+order: 1
 languages: []
 difficulty: beginner
 time: "30 minutes"

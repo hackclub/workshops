@@ -6,7 +6,9 @@ authors:
   - { name: "ascpixi" }
   - { name: "Echo" }
 source: "https://github.com/hackclub/lumen/blob/main/src/content/docs/guides/05-shadows.mdx"
-topics: [Games, Graphics]
+topics: ["Games"]
+category: "Minecraft"
+order: 15
 languages: ["GLSL"]
 difficulty: intermediate
 time: "1-2 hours"

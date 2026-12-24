@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
 ysws: phantom
-topics: [Tools]
+topics: ["Tools"]
+category: "Software"
 languages: [Git]
 difficulty: beginner
 time: "30 minutes"

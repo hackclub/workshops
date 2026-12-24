@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Rudy" }
 source: "https://github.com/hackclub/haxmas/blob/main/src/content/day-2.md"
-topics: ["Hardware"]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 languages: []
 difficulty: beginner
 time: "1-2 hours"

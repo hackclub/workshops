@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/atari_breakout/"
 license: "CC BY-SA 4.0"
 topics: [Games, Web]
+category: "Classic games"
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "45 minutes"

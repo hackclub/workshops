@@ -1,5 +1,5 @@
 ---
-title: "Let's make some hearts!"
+title: "Desktop pet: make it burst into hearts"
 description: "Add a one-shot particle burst to a Godot 2D project."
 type: guide
 authors:
@@ -8,6 +8,8 @@ source: "https://github.com/hackclub/playground/blob/main/app/assets/images/bloc
 license: "No license in the source repo"
 ysws: playground
 topics: ["Games"]
+category: "Game engines"
+order: 4
 languages: ["GDScript"]
 difficulty: intermediate
 time: "30 minutes"

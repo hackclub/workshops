@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/dicegamereactnative/"
 license: "CC BY-SA 4.0"
 topics: [Games]
+category: "Classic games"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1 hour"

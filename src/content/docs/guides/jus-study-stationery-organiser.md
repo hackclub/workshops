@@ -6,6 +6,7 @@ source: "https://github.com/hackclub/YSWS-jus-study/blob/master/client/docs/hw/s
 license: none
 ysws: jus-study
 topics: [CAD]
+category: "Things to design"
 languages: [CAD]
 difficulty: intermediate
 time: "1.5 hours"

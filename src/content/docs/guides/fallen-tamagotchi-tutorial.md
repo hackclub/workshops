@@ -1,6 +1,6 @@
 ---
-title: "Fallen: Tamagotchi Tutorial"
-description: "_Made by [@Tanuki](https://hackclub.enterprise.slack.com/team/U08R4Q9H8EB)_"
+title: "Tamagotchi: the whole build on one page"
+description: "Design a Tamagotchi pet in one long page: schematic, PCB, files, fabrication and the case."
 type: guide
 authors:
   - name: "Hack Club"
@@ -8,6 +8,9 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/docs
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
+tags: ["xiao esp32-c3"]
+category: "Tamagotchi"
+order: 15
 languages: [C++]
 difficulty: beginner
 time: "2 hours"

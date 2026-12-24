@@ -8,7 +8,8 @@ authors:
 source: "https://sterndocs.hackclub.com/cloudfall/self-hosting-basics"
 license: "No license in the source repo"
 ysws: cloudfall
-topics: ["Web", "Terminal"]
+topics: ["Web"]
+category: "Servers and self-hosting"
 languages: ["Bash"]
 difficulty: intermediate
 time: "45 minutes"

@@ -8,6 +8,7 @@ source: "https://explorables.hackclub.com/tutorial"
 license: "MIT"
 ysws: explorables
 topics: ["Web"]
+category: "Websites and CSS"
 languages: ["HTML", "CSS", "JavaScript"]
 difficulty: beginner
 time: "1 hour 30 minutes"

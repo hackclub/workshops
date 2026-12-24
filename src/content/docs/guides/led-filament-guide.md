@@ -6,7 +6,8 @@ authors:
   - { name: "MeghanaM4" }
 source: "https://github.com/hackclub/halflife/blob/main/src/lib/starters/guides/filament.ts"
 ysws: half-life
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Parts to design with"
 languages: ["Arduino", "Python"]
 difficulty: beginner
 time: "5 hours"

@@ -8,6 +8,7 @@ source: "https://github.com/hackclub/sprig/blob/main/games/maze_game_starter-0.m
 license: "MIT"
 ysws: sprig
 topics: ["Games"]
+category: "Sprig"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1 hour 30 minutes"

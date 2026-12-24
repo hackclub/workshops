@@ -11,6 +11,7 @@ source: "https://github.com/hackclub/highway/blob/main/app/views/guides/decorati
 license: "MIT"
 ysws: highway
 topics: [CAD]
+category: "Cases and enclosures"
 difficulty: beginner
 time: "1 hour"
 imported: true

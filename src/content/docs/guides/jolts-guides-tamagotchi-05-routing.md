@@ -1,7 +1,9 @@
 ---
-title: "Tamagotchi: Routing & DRC"
+title: "Tamagotchi console: Routing & DRC"
 description: Route the traces of your Tamagotchi board and clear the design rule checks.
-topics: [Hardware, Games]
+topics: ["Hardware"]
+category: "Tamagotchi"
+order: 25
 difficulty: advanced
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/05-routing.mdx

@@ -89,7 +89,7 @@ When it isn't `null`, it's a short record with `slug`, `name`, `status`, `url`, 
 | `guideCount` | number | at least 1 |
 | `guideSlugs` | string array | never empty |
 
-Three of the 14 topics have an empty description today: APIs, Robotics and Writing.
+Every topic in `src/lib/topics.ts` has a description. A topic a guide uses that isn't listed there gets `""`.
 
 ## Which file has what
 

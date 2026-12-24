@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Afia Khanom Ava" }
 source: "https://github.com/hackclub/sleepover/blob/main/public/pcb-tutorial/How%20to%20build%20your%20first%20PCB%2031ec530f0da8809b8a0acc2bc621650d.md"
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 languages: []
 difficulty: beginner
 time: "2 hours"

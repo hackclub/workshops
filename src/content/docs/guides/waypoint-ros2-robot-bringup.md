@@ -7,7 +7,9 @@ authors:
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/guides/robot-bringup.md"
 license: "MIT"
 ysws: waypoint
-topics: ["Robotics"]
+topics: ["Hardware"]
+category: "Robotics"
+order: 11
 languages: ["Bash", "Python"]
 difficulty: advanced
 time: "3-4 hours"

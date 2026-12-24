@@ -6,7 +6,8 @@ authors:
   - { name: "Hack Club" }
 source: "https://stardance.hackclub.com/resources/great_readme"
 ysws: stardance
-topics: [Writing]
+topics: ["Tools"]
+category: "Software"
 languages: ["Markdown"]
 difficulty: beginner
 time: "10 minutes"

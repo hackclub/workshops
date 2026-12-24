@@ -8,7 +8,8 @@ credits:
   - { name: "CloudFALL", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/stern-docs" }
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/bittorrent.md"
 license: "none"
-topics: [Tools]
+topics: ["Tools"]
+category: "Other"
 difficulty: beginner
 time: "20 minutes"
 imported: true

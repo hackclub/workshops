@@ -9,6 +9,7 @@ source: "https://github.com/hackclub/tty/blob/main/guides/kovid.mdx"
 license: "MIT"
 ysws: tty
 topics: [Terminal]
+category: "Terminal apps"
 tags: ["Advice", "Project ideas", "Reference"]
 difficulty: beginner
 time: "30 minutes"

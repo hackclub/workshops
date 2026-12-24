@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/twine/"
 license: "CC BY-SA 4.0"
 topics: [Games]
+category: "Visual novels"
 difficulty: beginner
 time: "1 hour"
 imported: true

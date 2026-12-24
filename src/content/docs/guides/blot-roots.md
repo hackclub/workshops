@@ -7,7 +7,9 @@ authors:
 source: "https://github.com/hackclub/blot/blob/main/guides/roots.md"
 license: "MIT"
 ysws: blot
-topics: [Graphics]
+topics: ["Software"]
+tags: ["blot"]
+category: "Blot drawings"
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "45 minutes"

@@ -7,6 +7,8 @@ authors:
 source: "https://workshops.hackclub.com/seven_segment_display/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
+tags: ["arduino uno"]
+category: "Arduino and microcontrollers"
 languages: ["C"]
 difficulty: beginner
 time: "1 hour"

@@ -1,5 +1,5 @@
 ---
-title: "EasyEDA 2 KiCad Guide!!!"
+title: "Move an EasyEDA project to KiCad"
 description: "A lot of us probably went through the pain of using EasyEDA when starting pcb designing."
 type: guide
 authors:
@@ -9,7 +9,8 @@ credits:
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/easyeda2kicad.md"
 license: "MIT"
 ysws: highway
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Learn PCB design"
 languages: [Bash]
 difficulty: beginner
 time: "30 minutes"

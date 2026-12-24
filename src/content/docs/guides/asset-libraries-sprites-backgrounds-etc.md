@@ -8,7 +8,8 @@ authors:
 source: "https://github.com/hackclub/storyboard/blob/v3/src/lib/docs/assets.md"
 license: "none"
 ysws: storyboard
-topics: [Tools]
+topics: ["Games", "AI"]
+category: "Game resources"
 difficulty: beginner
 time: "30 minutes"
 imported: true

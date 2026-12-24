@@ -6,7 +6,9 @@ authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://easel.hackclub.com/orpheus-finds-easel"
 license: "none"
-topics: [Terminal]
+topics: ["Software"]
+category: "Build a language or engine"
+order: 5
 languages: [JavaScript]
 difficulty: advanced
 time: "4-6 hours"

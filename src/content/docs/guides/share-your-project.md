@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Kai Pereira" }
 source: "https://share.hackclub.com/docs"
-topics: [Writing]
+topics: ["Tools"]
+category: "Other"
 languages: []
 difficulty: beginner
 time: "20 minutes"

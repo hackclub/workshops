@@ -2,6 +2,8 @@
 title: "CSS Basics"
 description: "Style a web page with CSS rules, selectors, the box model and flexbox."
 topics: [Web]
+category: "Start here"
+order: 2
 languages: [CSS]
 difficulty: beginner
 time: "1 hour"

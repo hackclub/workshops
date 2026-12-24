@@ -1,7 +1,8 @@
 ---
 title: "Syncthing"
 description: "Keep folders in sync across your devices with Syncthing, peer to peer."
-topics: [Tools]
+topics: ["Tools"]
+category: "Other"
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/syncthing.md

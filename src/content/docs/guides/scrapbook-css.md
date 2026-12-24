@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/scrapbook_css/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Websites and CSS"
 languages: ["CSS"]
 difficulty: beginner
 time: "45 minutes"

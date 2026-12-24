@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://docs.google.com/document/d/15haQAF_CrDK76eX_rkcP0wP0LHIMHzZbkuA0DTaHdJk/edit"
-topics: [Web, Graphics]
+topics: ["Web"]
+category: "Graphics and animation"
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "2 hours"

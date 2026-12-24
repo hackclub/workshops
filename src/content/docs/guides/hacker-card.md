@@ -5,7 +5,8 @@ type: jam
 authors:
   - { name: "maggie-j-liu", github: "maggie-j-liu" }
 source: "https://jams.hackclub.com/jam/hacker-card"
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 languages: []
 difficulty: beginner
 time: "1 hour"

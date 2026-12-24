@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/populous_cities/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Frameworks"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1 hour"

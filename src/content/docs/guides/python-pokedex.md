@@ -6,7 +6,8 @@ authors:
   - { name: "ryanchou-dev", github: "ryanchou-dev" }
 source: "https://workshops.hackclub.com/python_pokedex/"
 license: "CC BY-SA 4.0"
-topics: [Games, Terminal]
+topics: ["Software"]
+category: "Programs to build"
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"

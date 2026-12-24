@@ -6,7 +6,8 @@ authors:
   - { name: "0-0hyun", github: "0-0hyun" }
 source: "https://workshops.hackclub.com/python_password_generator/"
 license: "CC BY-SA 4.0"
-topics: [Terminal]
+topics: ["Software"]
+category: "Security and ciphers"
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"

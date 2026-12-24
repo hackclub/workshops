@@ -8,6 +8,7 @@ source: "https://stardance.hackclub.com/missions/wario-ware/guide"
 license: "No license in the source repo"
 ysws: stardance
 topics: ["Games"]
+category: "Game engines"
 languages: ["GDScript"]
 difficulty: intermediate
 time: "5 hours"

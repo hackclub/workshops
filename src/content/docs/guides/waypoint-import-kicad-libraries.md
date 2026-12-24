@@ -7,7 +7,8 @@ authors:
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/reference/how-to-import-kicad-libraries.md"
 license: "MIT"
 ysws: waypoint
-topics: ["Tools"]
+topics: ["PCB", "Hardware"]
+category: "Learn PCB design"
 languages: []
 difficulty: intermediate
 time: "30 minutes"

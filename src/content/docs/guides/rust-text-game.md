@@ -8,6 +8,7 @@ authors:
 source: "https://workshops.hackclub.com/rust_text_game/"
 license: "CC BY-SA 4.0"
 topics: [Games]
+category: "Games in the terminal"
 languages: ["Rust", "Bash"]
 difficulty: beginner
 time: "1-2 hours"

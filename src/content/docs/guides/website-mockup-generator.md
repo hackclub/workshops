@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/website_mockup_generator/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Web apps"
 languages: ["HTML", "JavaScript"]
 difficulty: beginner
 time: "1 hour"

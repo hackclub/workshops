@@ -9,15 +9,15 @@ The code is `src/components/GuideLibrary.svelte`, a Svelte component that `Libra
 
 ## The tabs and the bar
 
-At the top there's a row of topic tabs, each with its guide count, and under it a Filters bar. The tabs are every topic that's some guide's main topic, in the order of `src/lib/topics.ts`, minus the few listed in `hiddenTabs` in the component. A topic with no tab can still be searched and still has a sidebar group.
+At the top there's a row of topic tabs, each with its guide count, and under it a Filters bar. The tabs are every topic that's some guide's main topic, in the order of `src/lib/topics.ts`.
 
 The bar has up to six dropdowns:
 
 | Dropdown | When it shows | What it filters |
 | --- | --- | --- |
-| Section | After you pick a topic that's split into sections | The topic's sections, such as "PCB design" or "Python" |
+| Section | After you pick a topic that's split into sections | The topic's subcategories, such as "Raspberry Pi" or "Linux" |
 | Program | Always on the home page | A YSWS program. Running programs come first, then coming soon, then ended. A program with no guides is left out. |
-| Language | When the topic isn't split by language | A guide's main language. Only languages with at least two guides in the topic are offered. |
+| Language | When at least one language has two or more guides in the topic | A guide's main language. Only languages with at least two guides in the topic are offered. |
 | Level | Always | `beginner`, `intermediate` or `advanced` |
 | Time | Always | One of four time bands |
 | Sort | Always | The order of the list |
@@ -33,7 +33,7 @@ The big search box you see on a program's page isn't on the home page. The heade
 | `q` | Search words |
 | `topic` | A topic name, such as `Hardware`. Capitals don't matter. |
 | `section` | A section of that topic. The older name `category` still works. |
-| `lang` | A language. In a topic split by language, it picks that language's section. |
+| `lang` | A language |
 | `level` | `beginner`, `intermediate` or `advanced` |
 | `time` | `tiny`, `short`, `medium` or `long` |
 | `ysws` | A program's slug, such as `tty` |
@@ -68,27 +68,27 @@ The list shows 24 guides at a time, and a button under it adds 24 more. Any chan
 
 ## Sections and categories
 
-A topic with a hundred guides is too long to scroll, so big topics are split into sections. The sidebar, the Section dropdown and each guide's breadcrumb all use `src/lib/sections.ts`, so a guide sits in the same place everywhere. Four numbers at the top of that file decide when a split happens:
+A topic with a hundred guides is too long to scroll, so topics are split into subcategories, the sections you see in the sidebar and the Section dropdown. The sidebar, the dropdown and each guide's breadcrumb all use `src/lib/sections.ts`, so a guide sits in the same place everywhere.
+
+A guide picks its subcategory with `category` in its front matter, like `category: "Raspberry Pi"`. That always wins. A guide without one is placed by the rules in `src/lib/categories.ts`: each topic has a list of subcategories, each with a pattern, the patterns are tried from the top, and the first one that matches the title wins. If no title matches, the description gets a turn. A guide that matches nothing lands in the topic's leftover subcategory, such as "Web apps" or "Projects".
+
+Inside a subcategory, guides with an `order` come first, in that order, so a series reads part 1, part 2, part 3. The rest follow, easiest first. Picking a section on the home page keeps the same order.
+
+Two numbers at the top of `sections.ts` decide when a split happens:
 
 | Constant | Value | What it means |
 | --- | --- | --- |
-| `SPLIT_AT` | 12 | A topic with more guides than this gets sections. A smaller one stays a flat list. |
-| `MIN_LANGUAGE` | 4 | A language with fewer guides than this goes under "Other". |
-| `CATEGORY_AT` | 15 | A list longer than this can be split into categories. |
-| `MIN_CATEGORY` | 3 | A category with fewer guides than this folds into the rest. |
+| `SPLIT_AT` | 8 | A topic with more guides than this gets subcategories. A smaller one stays a flat list, unless one of its guides names a `category`. |
+| `MIN_CATEGORY` | 3 | A subcategory the rules found with fewer guides than this folds into the leftovers. A subcategory a guide names itself always shows. A topic can set its own `minCategory` in `categories.ts`; Games uses 2. |
 
-How a topic is split depends on the topic. Web, Hardware and CAD are split by what a guide is about (the code marks them `categoriesOnly`). The rules for that are in `src/lib/categories.ts`: each category has a pattern, the patterns are tried from the top, and the first one that matches the title wins. If no title matches, the description gets a turn. A guide that matches nothing lands in the topic's leftover category, such as "Web apps and tools" or "Hardware projects".
+One special case: guides listed in `GITHUB_GUIDES` in `sections.ts` come out of their topic and into a "Git and GitHub" group, which is its own group in the sidebar and a section of their topic on the home page.
 
-Every other topic is split by the guide's main language. That's the first language in `languages` that isn't HTML or CSS, and `js` and `ts` count as JavaScript and TypeScript. If no language reaches four guides, the topic falls back to categories. When a topic is split by language, the Section dropdown is labelled Language and takes the place of the separate Language filter.
+### Change or add a subcategory
 
-Two special cases. Guides listed in `GITHUB_GUIDES` in `sections.ts` come out of their topic and into a "Git and GitHub" group, which is its own group in the sidebar and a section of their topic on the home page. And the Crescent program gives each challenge its own guide, so a title like "The Arcade card" goes into a "Crescent cards" category.
+To move one guide, set its `category`. To add a subcategory to a topic, open `categories.ts`, find the topic's set, and put the new name in its `order` (the order readers see). Give it a rule too if new guides should land there without naming it.
 
-### Change or add a category
-
-Open `categories.ts` and find the topic's set. Say you want guides with "Docker" in the title to land under "Servers and APIs" in Web. That rule is already there, so you'd check the words in its pattern first. To add a new category, give it a rule and put its name in the set's `order`. The order is the order readers see, and it matters, since the first matching rule wins.
-
-Then check the result with `npm run dev`. A category only appears if at least three guides land in it, and a topic only splits if at least two categories survive that, so a new rule that only matches two guides doesn't make a category yet.
+Then check the result with `npm run dev`.
 
 ## What this doesn't cover
 
-Matching is by words in a title, not by meaning, so it gets some guides wrong. A guide called "Build a USB Hub" is filed under PCB design, which is right, and a guide that only mentions a keyboard in the middle of its description might not be filed anywhere useful. When that happens, change the guide's title or topic, or the rule. Nothing here is learned or guessed by a program. It's all patterns you can read.
+Matching is by words in a title, not by meaning, so a guide with no `category` can land in the wrong place. When that happens, give it a `category`. Nothing here is learned or guessed by a program. It's all patterns you can read.

@@ -7,6 +7,8 @@ authors:
 source: "https://workshops.hackclub.com/coffin_dance_arduino/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
+tags: ["arduino"]
+category: "Arduino and microcontrollers"
 languages: ["C++"]
 difficulty: beginner
 time: "1 hour"

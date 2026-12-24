@@ -1,11 +1,12 @@
 ---
 title: "Design a case"
-description: "Design a case"
+description: "Design a 3D-printable case around your PCB, from importing the board to the final shell."
 type: guide
 authors:
   - { name: "Fabricate" }
 ysws: fabricate
 topics: [CAD]
+category: "Cases and enclosures"
 difficulty: intermediate
 time: "2 hours"
 source: "https://fabricate.hackclub.com/docs/guides-case"

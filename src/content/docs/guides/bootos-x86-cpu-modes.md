@@ -6,6 +6,8 @@ authors:
   - { name: "Ingo Wolf" }
 source: "https://github.com/Choccy-vr/Boot-Web/blob/main/content/guides/notes/cpuModesArchitectures.mdx"
 topics: [Software]
+category: "How computers work"
+order: 22
 languages: ["Assembly"]
 difficulty: advanced
 time: "1 hour"
