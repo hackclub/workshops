@@ -43,7 +43,7 @@ Some source sites rate-limit the CDN's downloads. The script queues those pictur
 
 `astro.config.mjs` takes the site's address from `SITE_URL`, and falls back to `https://guides.dino.icu`. That address ends up in canonical links, in `og:url` and in the share pictures, which is why a build without `SITE_URL` set, like the one on GitHub, still points at the live site. It's also the base for every URL in the API. When the site moves to another address, that line is the one to change.
 
-`vercel.json` only matters if the site is deployed on Vercel. It sets the CORS and cache headers for `/api/`. The live site isn't on Vercel, so [the API's header gap](/docs/website/how-the-api-is-built/#headers) still stands there.
+`vercel.json` only matters if the site is deployed on Vercel. It sets the CORS and cache headers for `/api/`. The live site isn't on Vercel: its Caddy config on Nest sets the same headers, as [How the API is built](/docs/website/how-the-api-is-built/#headers) shows.
 
 ## What this doesn't cover
 

@@ -133,7 +133,7 @@ In Python, a 404 raises an `HTTPError` that you can catch with `except urllib.er
 
 ## What this doesn't cover
 
-It doesn't cover calling the API from a web page on another site. Browsers have a rule about that, and the live site doesn't currently meet it, so [Tips and troubleshooting](/docs/api/tips/#from-a-web-page) is where to read about it. It also doesn't cover filtering. The API can't do that for you, so you download a list and filter it yourself.
+It doesn't cover calling the API from a web page on another site. That works, since the live site sends the header browsers ask for, and [Tips and troubleshooting](/docs/api/tips/#from-a-web-page) has the details. It also doesn't cover filtering. The API can't do that for you, so you download a list and filter it yourself.
 
 ## What's next
 
