@@ -8,6 +8,7 @@ source: "https://shredder.hackclub.com/guides/godot/midi-plugin"
 license: "none"
 ysws: shredder
 topics: [Games]
+category: "Music and sound"
 difficulty: intermediate
 time: "2-3 hours"
 imported: true

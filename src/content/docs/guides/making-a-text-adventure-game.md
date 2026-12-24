@@ -7,7 +7,8 @@ authors:
 source: "https://github.com/hackclub/folktale/blob/main/guide/5-gamedev.md"
 license: "none"
 ysws: folktale
-topics: [Games, Terminal]
+topics: ["Games"]
+category: "Games in the terminal"
 languages: ["Python"]
 difficulty: beginner
 time: "2 hours"

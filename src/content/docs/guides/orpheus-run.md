@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/orpheus_run/"
 license: "CC BY-SA 4.0"
 topics: [Games, Web]
+category: "Classic games"
 languages: ["JavaScript", "CSS", "HTML"]
 difficulty: beginner
 time: "45 minutes"

@@ -8,6 +8,8 @@ source: "https://playground.hackclub.com/guide"
 license: "none"
 ysws: playground
 topics: ["Games"]
+category: "Game engines"
+order: 1
 languages: ["Godot"]
 difficulty: intermediate
 time: "3 hours"

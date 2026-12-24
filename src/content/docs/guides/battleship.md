@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/battleship/"
 license: "CC BY-SA 4.0"
 topics: [Games]
+category: "Games in the terminal"
 languages: ["C#"]
 difficulty: beginner
 time: "1 hour"
