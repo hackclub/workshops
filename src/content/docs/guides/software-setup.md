@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Macondo" }
 ysws: macondo
-topics: [Tools]
+topics: ["Tools"]
+category: "Software"
 difficulty: beginner
 time: "1 hour"
 source: "https://macondo.hackclub.com/docs/environment"

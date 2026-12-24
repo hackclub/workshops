@@ -6,7 +6,8 @@ authors:
   - { name: "JackTDC", github: "JackTDC" }
 source: "https://workshops.hackclub.com/rock_paper_scissors/"
 license: "CC BY-SA 4.0"
-topics: [Games]
+topics: ["Games"]
+category: "Games in the terminal"
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"

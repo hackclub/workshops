@@ -5,7 +5,8 @@ type: guide
 authors:
   - { name: "Sam Liu", github: "samdev-7" }
 source: "https://github.com/hackclub/cmd-k/blob/main/src/routes/guide/windows/+page.svx"
-topics: [Tools]
+topics: ["Software"]
+category: "Programs to build"
 languages: ["TypeScript", "React"]
 difficulty: beginner
 time: "1 hour"

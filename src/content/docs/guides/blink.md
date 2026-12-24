@@ -7,7 +7,9 @@ authors:
 source: "https://workshops.hackclub.com/blink/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
-languages: [C++]
+languages: ["C++"]
+tags: ["arduino uno"]
+category: "Arduino and microcontrollers"
 difficulty: beginner
 time: "45 minutes"
 last_checked: 2026-12-19

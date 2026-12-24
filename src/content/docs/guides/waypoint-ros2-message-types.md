@@ -7,7 +7,9 @@ authors:
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/reference/ros2-message-types.md"
 license: "MIT"
 ysws: waypoint
-topics: ["Robotics"]
+topics: ["Hardware"]
+category: "Robotics"
+order: 5
 languages: ["Python"]
 difficulty: intermediate
 time: "30 minutes"

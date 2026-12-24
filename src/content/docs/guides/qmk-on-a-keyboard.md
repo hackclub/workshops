@@ -11,6 +11,9 @@ source: "https://github.com/hackclub/blueprint/blob/main/docs/resources/qmk.md"
 license: "none"
 ysws: blueprint
 topics: [Hardware]
+tags: ["rp2040", "qmk"]
+category: "Keyboards and macropads"
+order: 7
 languages: [C]
 difficulty: beginner
 time: "2-3 hours"

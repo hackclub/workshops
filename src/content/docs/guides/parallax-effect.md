@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/parallax_effect/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Websites and CSS"
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "45 minutes"

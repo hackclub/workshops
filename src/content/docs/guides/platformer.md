@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/platformer/"
 license: "CC BY-SA 4.0"
 topics: [Games]
+category: "Classic games"
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "2-3 hours"

@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/hcload/"
 license: "CC BY-SA 4.0"
 topics: [Terminal]
+category: "Terminal apps"
 languages: ["JavaScript", "Bash", "TypeScript"]
 difficulty: beginner
 time: "1 hour"

@@ -7,7 +7,9 @@ authors:
 source: "https://github.com/hackclub/forge/blob/main/guides/lora/guide.md"
 license: "none"
 ysws: forge
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
+tags: ["rp2040", "lora"]
 difficulty: advanced
 time: "6-8 hours"
 imported: true

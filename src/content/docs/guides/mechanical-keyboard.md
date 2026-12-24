@@ -4,7 +4,10 @@ description: "Plan and build a mechanical keyboard, from layout and schematic th
 type: guide
 source: "https://github.com/hackclub/jolts/blob/main/content/guides/keeb/index.mdx"
 license: none
-topics: [Hardware, CAD]
+topics: ["Hardware"]
+tags: ["raspberry pi pico", "qmk"]
+category: "Keyboards and macropads"
+order: 0
 difficulty: advanced
 time: "12-16 hours"
 build_next: [jolts-guides-keeb-01-planning]

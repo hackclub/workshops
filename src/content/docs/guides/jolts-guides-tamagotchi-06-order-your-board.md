@@ -1,7 +1,9 @@
 ---
-title: "Tamagotchi: Order your board"
+title: "Tamagotchi console: Order your board"
 description: Export files and order your Tamagotchi PCB from a board house.
-topics: [Hardware, Games]
+topics: ["Hardware"]
+category: "Tamagotchi"
+order: 26
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/06-order-your-board.mdx

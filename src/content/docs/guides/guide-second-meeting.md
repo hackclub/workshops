@@ -2,6 +2,8 @@
 title: "The Second Meeting"
 description: "How to run your club's second meeting, picking up where the first one left off."
 topics: [Clubs]
+category: "Start a club"
+order: 8
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/guide/blob/main/docs/meetings/second_meeting.md

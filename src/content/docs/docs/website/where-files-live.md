@@ -15,7 +15,7 @@ Say you want to change the label on a filter, and you open the repository for th
 | Guide fields and the rules the build enforces | `src/content.config.ts`, `src/lib/guides.ts` |
 | Topic names, order, descriptions and colors | `src/lib/topics.ts` |
 | The home page: topic tabs and the Section, Program, Language, Level, Time and Sort filters | `src/components/GuideLibrary.svelte`, `src/components/Dropdown.svelte` |
-| Sections inside a topic (like "PCB design" under Hardware) and the rules that file a guide into one | `src/lib/sections.ts`, `src/lib/categories.ts` |
+| Subcategories inside a topic (like "Raspberry Pi" under Hardware) and the rules that file a guide into one | `src/lib/sections.ts`, `src/lib/categories.ts` |
 | The sidebar's topic and section links, and the grid icon that opens one as tiles | `src/overrides/Sidebar.astro` |
 | The header search | `src/overrides/Search.astro` |
 | Links that turn into videos, slides, PDFs and 3D models | `src/lib/embeds.ts`, `src/overrides/MarkdownContent.astro`, `src/scripts/media.ts` |
@@ -52,7 +52,9 @@ A topic exists as soon as a guide uses it. Write `topics: ["Music"]` and a Music
 
 The script that starts a new guide reads topic names from that same file, so a topic only shows up in the script's list once it's in `topicOrder`.
 
-Two more places know about topics by name. The tab icons on the home page are in `topicIcons` in `GuideLibrary.svelte`, and a topic with no icon gets a book. And `hiddenTabs`, in the same file, lists topics that stay in the sidebar and the API but get no tab. Today that's Writing, Graphics, Blockchain and Robotics.
+Two more places know about topics by name: the tab icons on the home page, in `topicIcons` in `GuideLibrary.svelte`, and the colors and icons of the drawn guide pictures, in `src/lib/covers.ts`. A topic with no icon gets a book.
+
+The subcategories inside each topic (Raspberry Pi under Hardware, Linux under Terminal) are in `src/lib/categories.ts`.
 
 How a big topic splits into sections is a different job, and [Home page filters](/docs/website/home-page-filters/#sections-and-categories) covers it.
 

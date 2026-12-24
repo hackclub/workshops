@@ -6,7 +6,8 @@ authors:
   - { name: "MatthewStanciu", github: "MatthewStanciu" }
 source: "https://workshops.hackclub.com/sound_galaxy/"
 license: "CC BY-SA 4.0"
-topics: [Graphics]
+topics: ["Web"]
+category: "Graphics and animation"
 languages: ["JavaScript", "HTML"]
 difficulty: intermediate
 time: "1 hour"

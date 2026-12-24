@@ -2,6 +2,7 @@
 title: "Pixel art guide"
 description: "Draw pixel art for games and projects with a small palette and simple tools."
 topics: [Games]
+category: "Game resources"
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/pixl/blob/main/docs/290-pixel-art.md

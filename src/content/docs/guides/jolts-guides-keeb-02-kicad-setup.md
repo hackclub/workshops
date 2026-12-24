@@ -2,7 +2,9 @@
 title: "Mechanical Keyboard: KiCAD setup"
 description: Install KiCad and set up a new project for your keyboard PCB.
 build_next: [jolts-guides-keeb-03-schematic]
-topics: [Hardware, CAD]
+topics: ["Hardware"]
+category: "Keyboards and macropads"
+order: 2
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/02-kicad-setup.mdx

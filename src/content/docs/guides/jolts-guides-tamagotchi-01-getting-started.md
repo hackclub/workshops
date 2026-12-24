@@ -1,7 +1,9 @@
 ---
-title: "Tamagotchi: Getting started"
+title: "Tamagotchi console: Getting started"
 description: Set up your tools and project for building a handheld Tamagotchi-style game.
-topics: [Hardware, Games]
+topics: ["Hardware"]
+category: "Tamagotchi"
+order: 21
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/01-getting-started.mdx

@@ -5,7 +5,8 @@ type: jam
 authors:
   - { name: "maxwofford", github: "maxwofford" }
 source: "https://jams.hackclub.com/jam/components-in-a-cap"
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 languages: []
 difficulty: beginner
 time: "1 hour"

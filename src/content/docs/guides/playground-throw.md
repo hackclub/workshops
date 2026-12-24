@@ -1,5 +1,5 @@
 ---
-title: "Let's throw the pet!"
+title: "Desktop pet: throw the pet"
 description: "Measure mouse velocity and use it to throw a Godot desktop pet."
 type: guide
 authors:
@@ -8,6 +8,8 @@ source: "https://github.com/hackclub/playground/blob/main/app/assets/images/bloc
 license: "No license in the source repo"
 ysws: playground
 topics: ["Games"]
+category: "Game engines"
+order: 2
 languages: ["GDScript"]
 difficulty: intermediate
 time: "30 minutes"

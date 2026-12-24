@@ -6,6 +6,7 @@ authors:
   - { name: "sahitid", github: "sahitid" }
 source: "https://jams.hackclub.com/batch/artificial-intelligence"
 topics: [AI]
+category: "Use AI in your apps"
 languages: ["JavaScript", "HTML", "CSS"]
 difficulty: beginner
 time: "4 hours"

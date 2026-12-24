@@ -9,6 +9,8 @@ authors:
   - { name: "Hack Club contributors" }
 source: "https://github.com/hackclub/some-assembly-required/blob/main/guide/introduction.md"
 topics: [Software]
+category: "How computers work"
+order: 11
 languages: ["Assembly"]
 difficulty: beginner
 time: "1 hour"

@@ -1,6 +1,6 @@
 ---
 title: "Make an AI Game in 40 Lines"
-description: "In this Jam, you will make your own AI Game in 40 lines of code using Wizard Orpheus! Wizard Orpheus is a JavaScript library that makes it easy peasy to build AI apps in JavaScript with minimal prior knowledge!"
+description: "In this workshop, you will make your own AI Game in 40 lines of code using Wizard Orpheus! Wizard Orpheus is a JavaScript library that makes it easy peasy to build AI apps in JavaScript with minimal prior knowledge!"
 type: jam
 authors:
   - { name: "zachlatta", github: "zachlatta" }
@@ -14,31 +14,73 @@ slides: "https://www.figma.com/proto/NbF4B2LzkN1GSYEEuSFkpp/AI-Orpheus?page-id=0
 imported: true
 ---
 
-:::note[Set up without Replit]
-The original steps use Replit. You can do the same on your own computer:
+In this workshop, you will make your own AI Game in 40 lines of code using Wizard Orpheus! [Wizard Orpheus](https://github.com/hackclub/wizard-orpheus) is a JavaScript library that makes it easy peasy to build AI apps in JavaScript with minimal prior knowledge!
 
-The starter project for this jam runs on Replit. To work on your own computer, download its files if the link still opens, install [Node.js](https://nodejs.org) and run them there. Where the text says to add a secret, put `NAME=value` lines in a file called `.env` and keep that file out of Git.
-
-Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
-:::
-
-In this Jam, you will make your own AI Game in 40 lines of code using Wizard Orpheus! [Wizard Orpheus](https://github.com/hackclub/wizard-orpheus) is a JavaScript library that makes it easy peasy to build AI apps in JavaScript with minimal prior knowledge!
-
-You will get to come up with your own story, game variables, and fun mechanics. The Jam concept & library was made by [Zach Latta](https://hackclub.slack.com/team/U0266FRGP) (founder of Hack Club) and the slides / document were produced by [Thomas](https://hackclub.slack.com/team/U041FQB8VK2).
+You will get to come up with your own story, game variables, and fun mechanics. The workshop concept & library were made by [Zach Latta](https://hackclub.slack.com/team/U0266FRGP) (founder of Hack Club) and the slides / document were produced by [Thomas](https://hackclub.slack.com/team/U041FQB8VK2).
 
 **Outline:**
-1. **Fork and Run Replit**
+1. **Set up the starter files**
 2. **Add ability for users to send a message**
 3. **Add ability for bot to respond**
 4. **Create a variable to keep score**
 5. **Update the background with variables** 
 6. **Customize prompt to make your own game**
 
-## Fork & Run Replit 
-Visit [hack.club/wow-starter](https://hack.club/wow-starter
-) and tap Fork & Run. You'll need to create a Replit account for this to work. 
+## Set up the starter files
 
-![Wizard Orpheus Fork & Run Gif](https://cdn.hackclub.com/01a28ff3-5fc6-74f0-aac5-e564ed35a7a3/0wizard-orpheus-fork-and-run.gif)
+Make a new folder for your game with three files in it. First, `index.html`:
+
+```html
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Our Game</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+  <p>You are a private investigator working to uncover secrets of the Capybara Cafe. Figure out the secret and win the game.</p>
+  <div id="conversation">
+  </div>
+
+  <textarea id="input" placeholder="Type here..."></textarea>
+  <br>
+  <i>Press enter to submit...</i>
+
+  <script src="https://wizard-orpheus.hackclub.dev/wizard_orpheus.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
+```
+
+Then `style.css`:
+
+```css
+html {
+  height: 100%;
+  width: 100%;
+}
+
+#input {
+  width: 400px;
+  height: 120px;
+}
+```
+
+And `script.js`, which holds your game's prompt:
+
+```js
+var myGame = new WizardOrpheus('', `
+You are an employee at the Capybara Cafe, a place rumored to use capybaras in its beverages. While the public face of the cafe is that of a charming spot offering coffee and tea, there are secrets about the ingredients used that must be kept from prying eyes, especially investigators who might disguise themselves as customers to unearth the truth.
+`)
+```
+
+The empty first argument means you don't need your own OpenAI key: Wizard Orpheus sends the game's messages through Hack Club's server. Open the folder in a terminal and run `npx serve`, then open the address it prints. The original workshop used a Replit starter with these same files.
+
 ## Add ability for users to send a message
 Currently when the user taps enter... 
 ![user tapping enter](https://cdn.hackclub.com/01a28ff3-62d3-74ad-a7be-ed2b693aeaa1/0noenter.gif)

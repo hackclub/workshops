@@ -11,6 +11,7 @@ source: "https://github.com/hackclub/highway/blob/main/app/views/guides/custom-k
 license: "MIT"
 ysws: highway
 topics: [CAD]
+category: "Things to design"
 difficulty: beginner
 time: "2-3 hours"
 imported: true

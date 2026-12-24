@@ -11,6 +11,7 @@ source: "https://github.com/hackclub/sprig/blob/main/docs/GETTING_STARTED.md"
 license: "MIT"
 ysws: sprig
 topics: [Games]
+category: "Sprig"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "1 hour"

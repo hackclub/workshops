@@ -8,6 +8,7 @@ source: "https://github.com/hackclub/shrink/blob/main/app/%28guides%29/app/guide
 license: "MIT"
 ysws: shrink
 topics: ["Web"]
+category: "Websites and CSS"
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "45 minutes"

@@ -6,6 +6,7 @@ authors:
   - { name: "ShubhamPatilsd" }
 source: "https://jams.hackclub.com/jam/ai-travel"
 topics: [AI, Clubs]
+category: "Use AI in your apps"
 languages: ["HTML", "JavaScript"]
 difficulty: intermediate
 time: "1.5-2 hours"

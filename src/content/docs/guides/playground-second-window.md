@@ -1,5 +1,5 @@
 ---
-title: "Let's give your pet a second window!"
+title: "Desktop pet: give it a second window"
 description: "Add a separate transparent window to a Godot desktop pet project."
 type: guide
 authors:
@@ -8,6 +8,8 @@ source: "https://github.com/hackclub/playground/blob/main/app/assets/images/bloc
 license: "No license in the source repo"
 ysws: playground
 topics: ["Games"]
+category: "Game engines"
+order: 3
 languages: ["GDScript"]
 difficulty: intermediate
 time: "30 minutes"

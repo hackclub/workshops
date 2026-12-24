@@ -7,6 +7,8 @@ authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/putting-the-you-in-cpu/blob/main/src/content/chapters/1-the-basics.mdx"
 topics: [Software]
+category: "How computers work"
+order: 1
 languages: []
 difficulty: intermediate
 time: "1 hour"

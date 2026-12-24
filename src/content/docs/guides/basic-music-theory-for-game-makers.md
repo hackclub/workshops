@@ -8,6 +8,7 @@ source: "https://shredder.hackclub.com/guides/music/theory"
 license: "none"
 ysws: shredder
 topics: [Games]
+category: "Music and sound"
 difficulty: beginner
 time: "30 minutes"
 imported: true

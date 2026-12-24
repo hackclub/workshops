@@ -6,6 +6,7 @@ authors:
   - { name: "ryanchou-dev", github: "ryanchou-dev" }
 source: "https://jams.hackclub.com/jam/online-store"
 topics: [Web]
+category: "Websites and CSS"
 languages: ["Figma"]
 difficulty: beginner
 time: "45 minutes"
@@ -421,7 +422,7 @@ Feel free to browse through and find something awesome for your design. One that
 ## Your next adventure.
 
 
-If you'd like to implement this prototype into a working website, check out the jam "**Wielding the Elemental Magic of the Web (not evil)**" to figure out how to implement your design in HTML and CSS! Also, try enabling "**Dev Mode**" in Figma (a switch on the top right corner) to see property values in CSS and example code for some objects!
+If you'd like to implement this prototype into a working website, work through [HTML Basics](/guides/guide-to-web-dev-01-html-basics/) and [CSS Basics](/guides/guide-to-web-dev-02-css-basics/) to build your design in HTML and CSS! Also, try enabling "**Dev Mode**" in Figma (a switch on the top right corner) to see property values in CSS and example code for some objects!
 
 It's been a blast building this with you! Catch you later :>
 <video controls style={{width: "400px"}}> <source src="https://cdn.hackclub.com/rescue?url=https://cloud-f39p2nwab-hack-club-bot.vercel.app/00718.mp4" type="video/mp4"/> </video>

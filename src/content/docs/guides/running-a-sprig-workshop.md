@@ -6,7 +6,8 @@ authors:
   - { name: "leomcelroy", github: "leomcelroy" }
 source: "https://workshops.hackclub.com/sprig/"
 license: "CC BY-SA 4.0"
-topics: [Games, Clubs]
+topics: ["Games", "Clubs"]
+category: "Sprig"
 languages: ["JavaScript"]
 difficulty: beginner
 time: "45 minutes"

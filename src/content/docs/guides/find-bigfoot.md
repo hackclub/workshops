@@ -8,6 +8,7 @@ authors:
 source: "https://workshops.hackclub.com/find_bigfoot/"
 license: "CC BY-SA 4.0"
 topics: [Games, Web]
+category: "Classic games"
 languages: ["HTML", "JavaScript", "CSS"]
 difficulty: beginner
 time: "1 hour"

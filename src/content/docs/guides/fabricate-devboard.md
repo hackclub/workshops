@@ -6,7 +6,8 @@ authors:
   - { name: "Hack Club" }
 source: "https://fabricate.hackclub.com/docs/guides-devboard"
 ysws: fabricate
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Boards to build"
 languages: ["KiCad"]
 difficulty: advanced
 time: "6-12 hours"

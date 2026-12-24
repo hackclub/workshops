@@ -15,7 +15,9 @@ credits:
 source: "https://github.com/hackclub/solder/blob/main/src/pages/tutorial.md"
 license: "MIT"
 ysws: solder
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Learn PCB design"
+order: 1
 difficulty: beginner
 time: "1 hour"
 imported: true

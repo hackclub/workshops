@@ -2,6 +2,7 @@
 title: "Using Replicate Models"
 description: "Call Replicate-hosted models through the Hack Club AI API with JavaScript and cURL examples."
 topics: [AI]
+category: "Use AI in your apps"
 difficulty: intermediate
 time: "30 minutes"
 source: https://github.com/hackclub/ai-docs/blob/main/guide/replicate.md

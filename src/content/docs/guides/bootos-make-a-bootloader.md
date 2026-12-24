@@ -6,6 +6,8 @@ authors:
   - { name: "Jackson" }
 source: "https://github.com/Choccy-vr/Boot-Web/blob/main/content/guides/from-scratch/bootloader.mdx"
 topics: [Software]
+category: "How computers work"
+order: 21
 languages: ["Assembly"]
 difficulty: advanced
 time: "2 hours"

@@ -6,6 +6,7 @@ authors:
   - { name: "Haggle" }
 ysws: haggle
 topics: [AI]
+category: "Machine learning"
 difficulty: intermediate
 time: "2 hours"
 source: "https://haggle.hackclub.com"

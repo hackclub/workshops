@@ -8,6 +8,7 @@ authors:
 source: "https://workshops.hackclub.com/hangman/"
 license: "CC BY-SA 4.0"
 topics: [Games]
+category: "Games in the terminal"
 languages: ["Java"]
 difficulty: beginner
 time: "1 hour"

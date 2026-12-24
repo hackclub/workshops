@@ -6,7 +6,8 @@ authors:
   - { name: "shivesh01", github: "shivesh01" }
 source: "https://workshops.hackclub.com/3d_mountain/"
 license: "CC BY-SA 4.0"
-topics: [Graphics]
+topics: ["Software"]
+category: "Data and charts"
 languages: ["Python"]
 difficulty: intermediate
 time: "1 hour"

@@ -8,7 +8,10 @@ source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guid
 license: "No license in the source repo"
 ysws: fallen
 topics: ["Hardware"]
-languages: [C++]
+tags: ["xiao esp32-c3", "arduino"]
+category: "Tamagotchi"
+order: 7
+languages: ["C++"]
 difficulty: intermediate
 time: "30 minutes"
 build_next: [fallen-firmware-set-up-the-pet]

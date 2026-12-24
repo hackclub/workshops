@@ -6,7 +6,9 @@ authors:
   - { name: "Hack Club", github: "hackclub" }
 ysws: phantom
 topics: [Games]
-languages: [GML]
+category: "Game engines"
+tags: ["gamemaker"]
+languages: ["GML"]
 difficulty: beginner
 time: "2-3 hours"
 last_checked: "2026-12-19"

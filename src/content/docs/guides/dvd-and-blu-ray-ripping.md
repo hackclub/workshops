@@ -9,7 +9,8 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/ripping-dvds.md"
 license: "none"
 ysws: cloudfall
-topics: [Tools]
+topics: ["Web"]
+category: "Servers and self-hosting"
 difficulty: beginner
 time: "1 hour"
 imported: true

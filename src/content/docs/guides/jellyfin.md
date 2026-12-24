@@ -9,7 +9,8 @@ credits:
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/jellyfin.md"
 license: "none"
 ysws: cloudfall
-topics: [Web, Terminal]
+topics: ["Web"]
+category: "Servers and self-hosting"
 languages: ["Bash"]
 difficulty: beginner
 time: "1 hour"

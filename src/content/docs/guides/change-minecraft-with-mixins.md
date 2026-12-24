@@ -8,6 +8,7 @@ source: "https://hackcraft.hackclub.com/guide/mixin"
 license: "none"
 ysws: hackcraft
 topics: [Games]
+category: "Minecraft"
 difficulty: intermediate
 time: "2 hours"
 imported: true

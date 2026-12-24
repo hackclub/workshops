@@ -5,7 +5,8 @@ type: guide
 source: "https://toolsmith.hackclub.com/guide-python.html"
 license: none
 ysws: toolsmith
-topics: [AI, APIs]
+topics: ["AI", "Web"]
+category: "Use AI in your apps"
 languages: [Python]
 difficulty: intermediate
 time: "1-2 hours"

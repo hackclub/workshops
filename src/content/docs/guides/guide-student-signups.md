@@ -2,6 +2,8 @@
 title: "Student Sign-ups"
 description: "How to get students to sign up for your Hack Club."
 topics: [Clubs]
+category: "Start a club"
+order: 3
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/guide/blob/main/docs/plan/student_signups.md

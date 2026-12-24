@@ -2,6 +2,8 @@
 title: "Mechanical Keyboard: Design the case"
 description: Design a 3D-printable case that fits your keyboard PCB and switches.
 topics: [Hardware, CAD]
+category: "Keyboards and macropads"
+order: 6
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/06-case.mdx

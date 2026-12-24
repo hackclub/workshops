@@ -1,7 +1,8 @@
 ---
-title: "Roblox guide"
+title: "Make a Roblox game in Luau"
 description: "Make your first Roblox game with Roblox Studio, step by step."
 topics: [Games]
+category: "Game engines"
 languages: [Luau]
 difficulty: beginner
 time: "2 hours"

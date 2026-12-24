@@ -6,6 +6,8 @@ authors:
   - { name: "Mingjie Jiang" }
 source: "https://github.com/hackclub/hackclub/blob/main/clubs/guides/first-club-meeting-video.md"
 topics: [Clubs]
+category: "Start a club"
+order: 6
 languages: []
 difficulty: beginner
 time: "8 minutes"

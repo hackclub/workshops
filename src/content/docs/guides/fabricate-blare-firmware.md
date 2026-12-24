@@ -8,7 +8,9 @@ source: "https://fabricate.hackclub.com/docs/blare/firmware.md"
 license: "No license in the source repo"
 ysws: fabricate
 topics: ["Hardware"]
-languages: [C++]
+tags: ["xiao esp32-c3", "arduino"]
+category: "Arduino and microcontrollers"
+languages: ["C++"]
 difficulty: intermediate
 time: "1 hour"
 finish: false

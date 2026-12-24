@@ -1,5 +1,5 @@
 ---
-title: "How to design your own footprint and symbol for KiCad!!"
+title: "Design your own KiCad footprint and symbol"
 description: "Who never encountered the eternal component that didn't have a footprint or symbol in KiCad?"
 type: guide
 authors:
@@ -8,7 +8,8 @@ credits:
   - { name: "Hardware Codex", for: "Hack Club hardware docs, the source of this guide", url: "https://github.com/qcoral/hardware-docs" }
 source: "https://github.com/qcoral/hardware-docs/blob/main/site/src/content/docs/user-contrib-guides/symbol-design.md"
 license: "MIT"
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
+category: "Learn PCB design"
 difficulty: beginner
 time: "30 minutes"
 imported: true

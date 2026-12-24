@@ -10,6 +10,7 @@ source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guid
 license: "none"
 ysws: cloudfall
 topics: [Web]
+category: "Servers and self-hosting"
 difficulty: beginner
 time: "45-60 minutes"
 imported: true

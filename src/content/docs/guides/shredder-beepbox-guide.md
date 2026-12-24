@@ -8,6 +8,7 @@ source: "https://shredder.hackclub.com/guides/music/beepbox"
 license: "No license in the source repo"
 ysws: shredder
 topics: ["Games", "Tools"]
+category: "Music and sound"
 languages: []
 difficulty: beginner
 time: "30 minutes"

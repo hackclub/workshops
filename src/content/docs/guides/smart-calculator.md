@@ -6,7 +6,8 @@ authors:
   - { name: "iamsid47", github: "iamsid47" }
 source: "https://workshops.hackclub.com/smart_calculator/"
 license: "CC BY-SA 4.0"
-topics: [Software]
+topics: ["Software"]
+category: "Programs to build"
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"

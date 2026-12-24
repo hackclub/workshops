@@ -8,8 +8,10 @@ authors:
 source: "https://github.com/hackclub/forge/blob/main/guides/flightcontroller/guide.md"
 license: "none"
 ysws: forge
-topics: [Hardware]
+topics: ["PCB", "Hardware"]
 languages: [C, Python]
+category: "Boards to build"
+tags: ["stm32"]
 difficulty: advanced
 time: "4+ hours"
 imported: true

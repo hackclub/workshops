@@ -1,7 +1,8 @@
 ---
 title: "Hosting on Nest"
 description: "Deploy your project on Hack Club's free Linux VPS, Nest."
-topics: [Web]
+topics: ["Tools", "Web"]
+category: "Software"
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Software/nest-guide.md

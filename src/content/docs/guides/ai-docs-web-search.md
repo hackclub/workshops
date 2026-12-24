@@ -2,6 +2,7 @@
 title: "Web Search for AI"
 description: "Add real-time web search to an AI app using the Hack Club AI API."
 topics: [AI]
+category: "Use AI in your apps"
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/ai-docs/blob/main/guide/web-search.md

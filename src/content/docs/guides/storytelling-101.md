@@ -8,6 +8,7 @@ source: "https://github.com/hackclub/storyboard/blob/v3/src/lib/docs/storytellin
 license: "none"
 ysws: storyboard
 topics: [Games]
+category: "Visual novels"
 difficulty: beginner
 time: "1 hour"
 imported: true

@@ -11,6 +11,7 @@ source: "https://github.com/hackclub/highway/blob/main/app/views/guides/keyboard
 license: "MIT"
 ysws: highway
 topics: [Hardware]
+category: "Keyboards and macropads"
 difficulty: beginner
 time: "n/a"
 imported: true

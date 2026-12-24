@@ -7,6 +7,8 @@ authors:
 source: "https://workshops.hackclub.com/leadership_team/"
 license: "CC BY-SA 4.0"
 topics: [Clubs]
+category: "Start a club"
+order: 4
 difficulty: beginner
 time: "15 minutes"
 last_checked: "2026-12-19"

@@ -9,7 +9,8 @@ license: "MIT"
 credits:
   - { name: "Hack Club", for: "Original guide and examples", url: "https://github.com/hackclub/the-carnival" }
 ysws: the-carnival
-topics: [Tools]
+topics: ["Tools"]
+category: "Software"
 difficulty: beginner
 time: "20 minutes"
 finish: false

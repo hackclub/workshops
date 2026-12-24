@@ -2,6 +2,8 @@
 title: "The First Meeting"
 description: "How to run your club's first meeting, step by step."
 topics: [Clubs]
+category: "Start a club"
+order: 5
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/guide/blob/main/docs/meetings/first_meeting.md

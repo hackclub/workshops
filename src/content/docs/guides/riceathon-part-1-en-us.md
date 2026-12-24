@@ -1,7 +1,9 @@
 ---
-title: "Installing Linux"
+title: "Rice your Linux desktop 1: install Linux"
 description: "Install base Arch Linux from the live ISO, covering partitions, chroot setup, locale and networking."
 topics: [Terminal]
+category: "Linux"
+order: 1
 difficulty: advanced
 time: "3 hours"
 source: https://github.com/hackclub/riceathon/blob/main/docs/better-guide/part-1/en-US.md

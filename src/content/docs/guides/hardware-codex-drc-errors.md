@@ -8,7 +8,8 @@ credits:
   - { name: "Hardware Codex", for: "Hack Club hardware docs, the source of this guide", url: "https://github.com/qcoral/hardware-docs" }
 source: "https://github.com/qcoral/hardware-docs/blob/main/site/src/content/docs/user-contrib-guides/drc-errors.md"
 license: "MIT"
-topics: [Tools]
+topics: ["PCB", "Hardware"]
+category: "Learn PCB design"
 difficulty: beginner
 time: "1 hour"
 imported: true

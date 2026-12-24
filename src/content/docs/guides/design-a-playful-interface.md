@@ -9,6 +9,7 @@ source: "https://github.com/hackclub/savepoint/blob/main/design/system/README.md
 license: MIT
 ysws: savepoint
 topics: [Web]
+category: "Websites and CSS"
 languages: [HTML, CSS]
 tags: [UI, visual design, accessibility, responsive design]
 difficulty: beginner

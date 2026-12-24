@@ -8,6 +8,7 @@ source: "https://github.com/hackclub/tty/blob/main/guides/ideas.mdx"
 license: "MIT"
 ysws: tty
 topics: [Terminal]
+category: "Terminal apps"
 tags: ["Project ideas", "Reference"]
 difficulty: beginner
 time: "30 minutes"

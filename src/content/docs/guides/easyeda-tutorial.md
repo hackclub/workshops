@@ -10,7 +10,9 @@ credits:
 source: "https://github.com/hackclub/solder/blob/main/src/pages/easyeda-tutorial.md"
 license: "MIT"
 ysws: solder
-topics: [Hardware, CAD]
+topics: ["PCB", "Hardware"]
+category: "Learn PCB design"
+order: 2
 difficulty: beginner
 time: "1 hour"
 imported: true

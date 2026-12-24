@@ -1,14 +1,17 @@
 ---
-title: "Intro to Pi"
-description: "An introduction to the credit card-sized super cool mini PC"
+title: "Intro to Raspberry Pi: meet it and set it up"
+description: "What a Raspberry Pi is, which model to pick, and how to install Raspberry Pi OS and boot it for the first time."
 type: workshop
 authors:
   - { name: "1061999", github: "1061999" }
 source: "https://workshops.hackclub.com/intro_to_raspi/"
 license: "CC BY-SA 4.0"
 topics: [Hardware]
+tags: ["raspberry pi"]
+category: "Raspberry Pi"
+order: 1
 difficulty: beginner
-time: "45 minutes"
+time: "1.5 hours"
 imported: true
 ---
 
@@ -18,7 +21,7 @@ imported: true
 
 Raspberry Pi is an extremely sleek and tiny computer. It is about the size of a normal credit card and runs on Linux based operating systems by default. This board can be considered a minified version of the motherboard in your PC. It probably can't offer the same level of processing capability as a normal PC, but it gets the job done.
 
-After choosing a model, continue with [Set Up a Pi](/guides/set-up-raspi/) to install the operating system and boot it.
+After choosing a model, the steps further down install the operating system and boot it.
 
 The Raspberry Pi is a full computer. It has a processor, graphics processor, and memory - everything you have in your PC, but a lot smaller. The Raspberry Pi can be used in situations where a full computer could be used. Some may use it to replace desktop computers, while others use them as personal mini servers, as media portals for TVs, or as cores to power fun projects. It can act as the brain of a robot, a controller a greenhouse, or even just the switch of a light bulb. The Raspberry Pi can be programmed to control and read electronic components using its GPIO pins. There are endless possibilities.
 
@@ -106,11 +109,66 @@ In the end, it is your decision that matters. Consider the goal of your project,
 
 Raspberry Pi supports a wide variety of Linux based Operating systems like Raspbian, Kodi, Ubuntu MATE, LibreELEC, also an IoT version of Windows 10 known as Windows 10 IoT Core and some unofficial third party operating systems like Kali Linux, RTAndroid, Flint OS, RetroPie.
 
-Officially supported operating systems can be downloaded from [https://raspberrypi.org](https://www.raspberrypi.org).
+The easiest way to put one on your Pi is Raspberry Pi Imager, which the next part walks through.
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/intro_to_raspi/img/raspberrypi_org.png)
+# Set up your Pi
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/intro_to_raspi/img/downloads.png)
+Originally from the Hack Club workshop "Set Up a Pi" (CC BY-SA 4.0), by 1061999.
+
+Setting up a Raspberry Pi is very easy. The steps may differ a little depending on your model.
+
+## What you need
+
+1. Raspberry Pi
+1. Micro SD card 8 GB and above
+1. Keyboard
+1. Mouse
+1. Monitor
+1. HDMI cable
+1. 5V smartphone charger (2A)
+1. A computer with an SD card slot (or an SD card adapter)
+
+## Video tutorial
+
+_Credits: [Raspberry Pi Foundation](http://www.raspberrypi.org) & MagPi team_
+
+[youtu.be/FoFruCqjDHU](https://youtu.be/FoFruCqjDHU)
+
+## Prepare the SD card
+
+Use **Raspberry Pi Imager**, the official tool from the Raspberry Pi Foundation, to write the operating system onto your SD card. Download it from [raspberrypi.com/software](https://www.raspberrypi.com/software/) and install it on your computer.
+
+Using an SD card adapter connect the SD card to your computer.
+
+![An SD card in an adapter, plugged into a laptop](https://cdn.hackclub.com/01a28ff0-9fb5-73e9-8258-a3f1d885c3b4/7sd_to_computer.jpg)
+
+Open Raspberry Pi Imager and:
+
+1. Click **Choose Device** and pick your Raspberry Pi model.
+2. Click **Choose OS** and select **Raspberry Pi OS**.
+3. Click **Choose Storage** and select your SD card. Double-check you picked the right drive, since everything on it will be erased.
+4. Click **Next**. Imager will ask for a **username**, a **password** and your **Wi-Fi** network during setup. Write these down, since you'll need the username and password to log in.
+5. Click **Write** and wait for it to finish.
+
+Put the SD card in the Raspberry Pi once Imager is done.
+
+## Boot it up
+
+![Plugging the cables into a Raspberry Pi](https://cdn.hackclub.com/01a28ff0-a1e8-74a6-b144-c642046906ec/5plug_in.gif)
+
+Insert the micro SD card inside the Raspberry Pi. Connect the Raspberry Pi to a monitor using an HDMI cable. Connect a 5v adapter to the power port.
+
+![The underside of a Raspberry Pi with the SD card in](https://cdn.hackclub.com/01a28ff0-a448-74c9-9513-53de35599fc4/4pi_underbelly.jpg)
+
+![The top of a Raspberry Pi with its cables plugged in](https://cdn.hackclub.com/01a28ff0-a72c-7f6a-8012-b7102c9eea69/3pi_topside.jpg)
+
+Power up the Pi. You should see the two indicator LEDs blinking and then the Raspberry Pi OS desktop will appear.
+
+![The Raspberry Pi OS desktop](https://cdn.hackclub.com/01a28ff0-a9c3-73c0-ab6d-3f0c2436b9f1/6raspbian.png)
+
+Log in with the username and password you set in Imager. Your Wi-Fi should already be connected from the setup step.
+
+That’s it! You have set up your Raspberry Pi. Try out the different software available in Raspberry Pi OS.
 
 ## Raspberry Pi GPIO pinout
 

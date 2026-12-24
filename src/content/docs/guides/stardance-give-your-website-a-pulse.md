@@ -8,6 +8,7 @@ source: "https://stardance.hackclub.com/missions/nasa-page/guide"
 license: "No license in the source repo"
 ysws: stardance
 topics: ["Web"]
+category: "Websites and CSS"
 languages: ["JavaScript"]
 difficulty: intermediate
 time: "3 hours"

@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/dialogue_tree/"
 license: "CC BY-SA 4.0"
 topics: [Games]
+category: "Visual novels"
 languages: ["C#"]
 difficulty: beginner
 time: "1 hour"

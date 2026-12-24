@@ -8,7 +8,8 @@ credits:
   - { name: "Hardware Codex", for: "Hack Club hardware docs, the source of this guide", url: "https://github.com/qcoral/hardware-docs" }
 source: "https://github.com/qcoral/hardware-docs/blob/main/site/src/content/docs/other/ordering.md"
 license: "MIT"
-topics: [Tools]
+topics: ["Tools", "Hardware"]
+category: "Hardware"
 difficulty: beginner
 time: "30 minutes"
 imported: true

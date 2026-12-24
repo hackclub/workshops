@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/firstnpmpackage/"
 license: "CC BY-SA 4.0"
 topics: [Terminal]
+category: "Terminal apps"
 languages: ["Bash", "JavaScript"]
 difficulty: beginner
 time: "1 hour"

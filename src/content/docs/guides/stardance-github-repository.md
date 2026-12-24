@@ -8,6 +8,7 @@ source: "https://stardance.hackclub.com/resources/github_repository"
 license: "No license in the source repo"
 ysws: stardance
 topics: ["Tools"]
+category: "Software"
 languages: []
 difficulty: beginner
 time: "20 minutes"

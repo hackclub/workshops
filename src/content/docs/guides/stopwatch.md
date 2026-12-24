@@ -7,6 +7,7 @@ authors:
 source: "https://workshops.hackclub.com/stopwatch/"
 license: "CC BY-SA 4.0"
 topics: [Web]
+category: "Web apps"
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "1 hour"

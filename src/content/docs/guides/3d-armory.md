@@ -6,6 +6,7 @@ authors:
   - { name: "thesuperRL" }
 source: "https://jams.hackclub.com/batch/3d-armory"
 topics: [CAD]
+category: "Learn CAD"
 languages: ["CAD"]
 difficulty: intermediate
 time: "1-2 hours"
