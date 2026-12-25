@@ -581,7 +581,7 @@ Click **Commit changes**.
 
 <h3 id="edit-your-readme">Edit Your README</h3>
 
-Finally, write your README and finish your repo the way Fallen's [Submission Guidelines](/docs/submitting) ask: what your project is and why you made it, how to use it, pictures (a screenshot of the full 3D model and of your PCB), and your BOM as a `.csv` with links.
+Finally, write your README and finish your repo the way Fallen's [Submission Guidelines](https://github.com/hackclub/fallen/blob/main/platform/app/frontend/docs/submitting.mdx) ask: what your project is and why you made it, how to use it, pictures (a screenshot of the full 3D model and of your PCB), and your BOM as a `.csv` with links.
 
 ---
 

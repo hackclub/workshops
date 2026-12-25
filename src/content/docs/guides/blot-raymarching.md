@@ -534,7 +534,7 @@ const dy = 0.005
 ```js
 function renderFrame(camera) {
   for (let y = -screenHeight/2; y < screenHeight/2; y+= dy) {
-    for (let x = -screenWidth/2; x < screenHeight/2; x+= dx) {
+    for (let x = -screenWidth/2; x < screenWidth/2; x+= dx) {
 ```
 
 At each point, we'll get the corresponding ray at that pixel:
