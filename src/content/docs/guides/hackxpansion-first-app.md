@@ -270,13 +270,15 @@ The convention is `app-<crate-name>`. The current flags are:
 
 ```toml
 [features]
-default = ["app-neon-beat", "app-snake-game"]
+default = ["app-neon-beat", "app-snake-game", "app-flappy-bird", "app-cube-game", "app-button-logger"]
 app-button-logger = ["xpanse-loader/app-button-logger"]
 app-cube-game = ["xpanse-loader/app-cube-game"]
 app-neon-beat = ["xpanse-loader/app-neon-beat"]
 app-snake-game = ["xpanse-loader/app-snake-game"]
 app-nes-emulator = ["xpanse-loader/app-nes-emulator"]
 app-doom = ["xpanse-loader/app-doom"]
+app-flappy-bird = ["xpanse-loader/app-flappy-bird"]
+app-bad-apple = ["xpanse-loader/app-bad-apple"]
 ```
 
 (The doom crate is called `doom-app`, so its flag is shortened to `app-doom`.)
@@ -287,12 +289,12 @@ Useful build commands (run from the `firmware` folder):
 
 ```sh
 cargo build -p xpanse
-# default build: Neon Beat + Snake only
+# default build: the apps listed under `default`
 
 cargo build -p xpanse --no-default-features --features app-my-app
 # build with only your app, for fast iteration
 
-cargo build -p xpanse --no-default-features --features app-neon-beat,app-snake-game,app-my-app
+cargo build -p xpanse --no-default-features --features app-neon-beat,app-snake-game,app-flappy-bird,app-cube-game,app-button-logger,app-my-app
 # your app plus the defaults
 
 cargo build -p xpanse --all-features
@@ -331,7 +333,7 @@ and in the `[features]` section of `firmware/xpanse/Cargo.toml`, where it turns 
 
 ```toml
 [features]
-default = ["app-neon-beat", "app-snake-game"]
+default = ["app-neon-beat", "app-snake-game", "app-flappy-bird", "app-cube-game", "app-button-logger"]
 # ...
 app-my-app = ["xpanse-loader/app-my-app"]
 ```
