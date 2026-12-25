@@ -18,7 +18,7 @@ room and demo their website. As in the first meeting, bringing food is a good
 idea 😉.
 
 [Click here][second_meeting_template] for our slideshow template for the second
-meeting. Feel free to [customize it](/meetings/?id=slideshow-presentations) to fit your club's style.
+meeting. Feel free to [customize it](/guides/guide-meetings-readme/#slideshow-presentations) to fit your club's style.
 
 Here's our suggested schedule:
 
