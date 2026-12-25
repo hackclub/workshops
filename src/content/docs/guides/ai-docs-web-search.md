@@ -21,7 +21,7 @@ LLMs have knowledge cutoffs and can hallucinate facts. By incorporating live sea
 ## Getting Started
 
 You'll need two API keys:
-1. **Hack Club AI** - for LLM inference ([get one here](/guide/authentication))
+1. **Hack Club AI** - for LLM inference ([get one here](/guides/ai-docs-getting-started/#authentication))
 2. **Hack Club Search** - for web search ([get one from the dashboard](https://search.hackclub.com))
 
 ## Basic Pattern
