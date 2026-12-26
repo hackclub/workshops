@@ -18,24 +18,25 @@ npm ci
 npm run dev
 ```
 
-Open the address Astro prints, usually `http://localhost:4321`. Edit a guide, a page or a component and the browser updates when you save.
+Open `http://localhost:4321`. Edit a page or a component and the browser updates when you save. After you edit a guide, refresh the page.
 
 Why `npm ci` and not `npm install`? It installs exactly what `package-lock.json` says, so you get the same versions as the build on GitHub. If you change a dependency on purpose, use `npm install` for that.
 
-One thing surprises people. While `npm run dev` is running, the header search can't find words inside guides. It still matches titles, topics, languages, tags and programs, but the "Inside guides" part uses an index the build makes. [Sidebar and search](/docs/website/sidebar-and-search/#search) says how. To try the whole thing, run `npm run build` and then `npm run preview`.
+One thing surprises people. The header search finds words inside guides with an index that only the build makes. Before your first build it still matches titles, topics, languages, tags and programs, but the "Inside guides" part stays empty. [Sidebar and search](/docs/website/sidebar-and-search/#search) says how. To try the finished site, run `npm run build` and then `npm start`.
 
 ## Check and build
 
-Before a pull request, run both of these:
+Before a pull request, run these three:
 
 ```sh
 npm run check
 npm run build
+npm test
 ```
 
-`npm run check` runs `astro check` and reports type and content errors. `npm run build` makes every page and every API file into `dist/`. It also stops if a guide breaks the [front matter rules](/docs/write/front-matter/#what-the-build-checks).
+`npm run check` has TypeScript look for mistakes in the code. `npm run build` makes every page and every API file into `.next/`, and then the search index. It also stops if a guide breaks the [front matter rules](/docs/write/front-matter/#what-the-build-checks). `npm test` looks through the built site for links, pictures and redirects that lead nowhere.
 
-GitHub runs the build on every pull request, but it doesn't run `npm run check`. So that one is up to you.
+GitHub runs all three on every pull request.
 
 ## When the build fails
 
@@ -48,7 +49,7 @@ Some guides need fixing:
 
 The message names the file and what to change. The same check catches a missing `difficulty` or `topics`, a `ysws` that isn't a program (it lists the programs that do exist), a `build_next` that names a guide that isn't there, and a link guide with a missing or wrong `url`. Fix the line and run the build again.
 
-It doesn't catch everything. A typo in a topic name goes straight through, and so does a broken link in the text. Those need a person.
+It doesn't catch everything. A typo in a topic name goes straight through, and so does a link to another site that no longer works. Those need a person.
 
 ## The other scripts
 
@@ -65,7 +66,7 @@ Some scripts aren't in `package.json` because you run them rarely. `scripts/buil
    git switch -c fix-sidebar-icon
    ```
 
-3. Make the change, then run `npm run check` and `npm run build`.
+3. Make the change, then run `npm run check`, `npm run build` and `npm test`.
 4. Commit, push, and open a pull request against `main` on `fazin-ahamed/hackclub-guides`. Say what changed, and add screenshots if people will see it.
 
 A new or updated tutorial follows the [Write a guide](/docs/write/) steps instead. For a code or API change, name the page or endpoint it touches, so the reviewer knows what to open.
