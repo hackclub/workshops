@@ -1,6 +1,6 @@
 ---
 title: How the API is built
-description: Where the JSON API comes from, how its routes work, which headers are set, and why a page on another site can't read it yet.
+description: Where the JSON API comes from, how its routes work, which headers are set, and how to add one.
 ---
 
 Someone asks for `/api/v1/guides/javascript-snake.json`, and a file comes back. There's no server working it out when they ask. So where did the file come from? It was written when the site was built, the same way every other page was. This page is about the code that writes it. If you want to use the API, the [API docs](/docs/api/) are what you need.
@@ -16,33 +16,25 @@ A few rules worth knowing, since they explain what clients see:
 - Guides come out sorted by title, and programs with the running ones first, then by name.
 - A guide with a redirect in `src/lib/redirects.mjs` isn't in the catalog.
 - `minutes` is `null` when the time can't be read. Inside the site the same value is `9999`, a number that sorts last, and the API turns it into `null` before it leaves.
-- Every address and image in a record is a full URL, built from the `site` setting in `astro.config.mjs`.
+- Every address and image in a record is a full URL, built from `SITE` in `src/lib/site.ts`.
 - A topic's slug is its name in lower case with anything that isn't a letter or number turned into a hyphen, by `topicSlug()`.
 
 ## Routes
 
-The routes are in `src/pages/api/v1/`:
+One file, `src/app/api/v1/[...path]/route.ts`, makes them all:
 
-| File | Address |
+| Part of the file | Address |
 | --- | --- |
-| `index.json.ts` | `/api/v1/index.json` |
-| `catalog.json.ts`, `guides.json.ts`, `programs.json.ts`, `topics.json.ts` | The lists and the whole catalog |
-| `search-index.json.ts`, `stats.json.ts`, `openapi.json.ts` | The search index, the counts and the OpenAPI document |
-| `guides/[slug].json.ts`, `programs/[slug].json.ts`, `topics/[slug].json.ts` | One record each |
-| `guides/by-program/[slug].json.ts`, `guides/by-topic/[slug].json.ts` | The guides of one program or topic |
-| `programs/status/[status].json.ts` | Programs with one status |
+| `single` | The files with one name: `index`, `catalog`, `guides`, `programs`, `topics`, `search-index`, `stats` and `openapi`, each at `/api/v1/<name>.json` |
+| `folders` | One file per record: `guides/<slug>.json`, `programs/<slug>.json`, `topics/<slug>.json`, `guides/by-program/<slug>.json`, `guides/by-topic/<slug>.json` and `programs/status/<status>.json` |
 
-Each one says `export const prerender = true`, which means "write this at build time". A route with `[slug]` in its name also exports `getStaticPaths`, which lists the slugs that exist. Astro writes one file per slug. A slug that isn't in the list has no file, so an unknown address on the live site gets the host's own 404 page, not JSON. The single-record routes also have code that answers a missing record with JSON `{ "error": ... }`, but Astro never reaches it, since a slug that isn't in `getStaticPaths` gets a 404 page first. That's true under `npm run dev` too.
+`generateStaticParams()` lists every address, and `dynamic = 'force-static'` has Next.js write each one at build time. An address that isn't in the list gets the site's 404 page, not JSON, because of `dynamicParams = false`.
 
-The older feeds, `src/pages/api/guides.json.ts`, `programs.json.ts` and `topics.json.ts`, don't use the catalog. They read the guides directly and have fewer fields. Leave their shape as it is, because apps depend on it.
+The older feeds, `/api/guides.json`, `/api/programs.json` and `/api/topics.json`, are in `src/app/api/[file]/route.ts` and don't use the catalog. They read the guides directly and have fewer fields. Leave their shape as it is, because apps depend on it.
 
 ## Headers
 
-`apiJson()` in `api.ts` builds every response. It sets `Content-Type`, `Access-Control-Allow-Origin: *`, `Access-Control-Allow-Methods: GET, HEAD` and `Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`. `vercel.json` sets the same last three for any `/api/` address on Vercel.
-
-Here's the catch. Those headers are set when the route runs. In `npm run dev` it runs for each request, so you see them. In a static build the route ran once, at build time, and what's left on disk is only the JSON. A static host sends whatever headers it's configured to send for files.
-
-The live site is served from the built files by Caddy on Nest, so its config adds the same headers for `/api/*`:
+`next.config.ts` sets three headers for every address under `/api/`: `Access-Control-Allow-Origin: *`, `Access-Control-Allow-Methods: GET, HEAD` and `Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`. So a page on any other site can read the API. `apiJson()` in `api.ts` sets the same ones on each answer, along with `Content-Type`. The live site is made of plain files, which carry no headers, so the server on Nest has to add the same three. Its settings aren't in this repository, but in Caddy they look like this:
 
 ```caddy
 @api path /api/*
@@ -53,17 +45,17 @@ header @api {
 }
 ```
 
-If you change the headers in `apiJson()`, change them in `vercel.json` and in that Caddy block too, or the live site and the code will disagree. A request for `/api/v1/stats.json` with an `Origin` header shows what the live site sends.
+If you change them in one place, change them in all three. A request for `/api/v1/stats.json` with an `Origin` header shows what the live site sends.
 
 ## Add an endpoint
 
 Most of the time you don't need one, since the lists already carry every field. Add a route when a client would otherwise have to download something big to find something small.
 
 1. Put the logic in `api.ts`, as a function that slices the catalog and returns the wrapper (`apiVersion`, `generatedAt`, `count` and the array).
-2. Add a route file in `src/pages/api/v1/` with `prerender = true`. Return `apiJson(...)`. If it has a `[slug]`, add `getStaticPaths`.
-3. Add its address to `endpoints` in `index.json.ts`, and to `paths` in `src/lib/openapi.ts`, with a schema if it returns a new shape.
+2. Add it to `single` in `src/app/api/v1/[...path]/route.ts`, or to `folders` if there's one file per guide, program or topic. A new folder also goes in `generateStaticParams()`.
+3. Add its address to `endpoints` in the same file, and to `paths` in `src/lib/openapi.ts`, with a schema if it returns a new shape.
 4. Describe it in [What you can get](/docs/api/endpoints/), and in [Fields at a glance](/docs/api/field-reference/) if it has new fields.
-5. Open the file in your browser, then run `npm run build` and look in `dist/api/v1/` for the new file.
+5. Open its address with `npm run dev`, then run `npm run build` and look in `.next/server/app/api/v1/` for the new file.
 
 ## What this doesn't cover
 
