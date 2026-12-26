@@ -1,9 +1,9 @@
 ---
 title: Deploys and checks
-description: What GitHub runs on a pull request and after a merge, how the site goes live, and what to do when a check turns red.
+description: What GitHub runs on a pull request and after a merge, what a host needs, and what to do when a check turns red.
 ---
 
-You open a pull request and a check starts. A few minutes later it's red, or green, and you'd like to know what it actually looked at. After you merge, the change turns up on the live site on its own. How? Three workflows in `.github/workflows/` do all of it, and none of them is long.
+You open a pull request and a check starts. A few minutes later it's red, or green, and you'd like to know what it actually looked at. Three workflows in `.github/workflows/` do all of it, and none of them is long.
 
 ## On a pull request
 
@@ -11,21 +11,19 @@ You open a pull request and a check starts. A few minutes later it's red, or gre
 
 First it checks pictures. It lists the files under `src/content` that your pull request adds or changes, and passes them to `scripts/check-pictures.mjs`. That script fails the check for a picture file that's missing, a file over 8 MB, and a link to `private-user-images.githubusercontent.com`, which stops working after a few minutes. A picture with no alt text only gets a warning. Each problem shows up on its line in the file, in the "Files changed" tab.
 
-Then it runs `npm ci` and `npm run build`. The build is the check that matters most. It fails when a guide breaks the [front matter rules](/docs/write/front-matter/#what-the-build-checks), and it fails when a page or a route throws while it's being made.
+Then it runs `npm ci`, `npm run check`, `npm run build` and `npm test`. The build is the check that matters most. It fails when a guide breaks the [front matter rules](/docs/write/front-matter/#what-the-build-checks), and it fails when a page or a route throws while it's being made. The tests then go through the built pages and fail on a link, a picture or a redirect of ours that leads nowhere.
 
 Imagine you push and the build turns red. Open the log and scroll to the last step that ran. If it's the build, the message names a file and a field, the same way it does on your computer. [Run it on your computer](/docs/website/run-it-locally/#when-the-build-fails) shows what they look like.
 
-What the workflow doesn't run is `npm run check`, and there are no automated tests. So a green tick means the site builds and the pictures are fine. It doesn't mean the writing is right, the code samples work or a page looks good. A reviewer reads for those.
+A green tick means the site builds and its own links work. It doesn't mean the writing is right, the code samples work or a page looks good. A reviewer reads for those.
 
-## After a merge
+## What a host needs
 
-When the pull request is merged, `build.yml` runs again on `main`. This time it also keeps the finished site, `dist/`, as an artifact for a day. Then a second job, Deploy, takes that artifact and publishes it.
+`build.yml` checks the site but doesn't put it anywhere. The site is a Next.js app, so its host builds it: `npm ci`, `npm run build`, then `npm start`. Vercel does that by itself for every merge once the repository is connected.
 
-Publishing means making a commit that holds only the built files and force-pushing it to a branch called `nest`. The step is named "Publish static files for Nest", and `guides.dino.icu` runs on Hack Club Nest, so that branch is what the live site serves. Nest's side of it isn't in this repository, and we can't see it from here.
+Every page and API file is made during the build, so the server has little to do. It sends old addresses on to new ones, adds the headers for `/api/`, and makes smaller copies of the pictures on our CDN. That last part, the redirects and the headers are why a plain file host isn't enough.
 
-Two details keep it safe. The job stops without doing anything if `main` has moved on since the build started, so an older build never replaces a newer one. A newer merge has its own run. And a `concurrency` setting means only one deploy runs at a time.
-
-If you wonder why a merged change isn't on the site yet, look at the Actions tab. The most likely answer is that the build or the deploy is still running.
+The dates under each guide come from git, so the host needs the whole history. On Vercel, set `VERCEL_DEEP_CLONE` to `true`, or every page shows the day of the last commit.
 
 ## Pictures and the CDN
 
@@ -43,10 +41,8 @@ A picture whose own site won't hand it over (it answers 403, say, or the site is
 
 ## The site address
 
-`astro.config.mjs` takes the site's address from `SITE_URL`, and falls back to `https://guides.dino.icu`. That address ends up in canonical links, in `og:url` and in the share pictures, which is why a build without `SITE_URL` set, like the one on GitHub, still points at the live site. It's also the base for every URL in the API. When the site moves to another address, that line is the one to change.
-
-`vercel.json` only matters if the site is deployed on Vercel. It sets the CORS and cache headers for `/api/`. The live site isn't on Vercel: its Caddy config on Nest sets the same headers, as [How the API is built](/docs/website/how-the-api-is-built/#headers) shows.
+`src/lib/site.ts` takes the site's address from `SITE_URL`, and falls back to `https://guides.dino.icu`. That address ends up in canonical links, in `og:url` and in the share pictures, so set `SITE_URL` where the site is built if it lives anywhere else. It's also the base for every URL in the API. When the site moves to another address, that line is the one to change.
 
 ## What this doesn't cover
 
-It doesn't cover previews. Nothing in this repository gives a pull request its own live copy of the site, so a reviewer who wants to see your change has to run it. Say what to open in the description, and add a screenshot.
+It doesn't cover previews. Unless the host makes one for each pull request, a reviewer who wants to see your change has to run it. Say what to open in the description, and add a screenshot.

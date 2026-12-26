@@ -23,8 +23,6 @@ program:
   submit: https://example.com/submit
 ---
 
-import Library from '../../../components/Library.astro';
-
 Two sentences about the program.
 
 ## Guides
@@ -52,7 +50,7 @@ Put the icon and logo in `public/programs/my-program/`. After that, set a guide'
 
 `icon` and `logo` can be a path in `public/` or a full `https://` address. Some programs point at the picture in their own repository. A path that starts with anything else is ignored.
 
-About `help`: the API returns it as `help: { channel, url }`, with the link built from the ID. The comment in `src/content.config.ts` says it's meant for a "Stuck?" link on the program's guides, but nothing on the site draws that link yet. If you add the link, this is the field to read.
+About `help`: the API returns it as `help: { channel, url }`, with the link built from the ID. The comment in `src/lib/content.ts` says it's meant for a "Stuck?" link on the program's guides, but nothing on the site draws that link yet. If you add the link, this is the field to read.
 
 A program with no guides still has a page, and the page says so and points at the writing docs. It's left out of the Program filter, and out of the header search too once it has ended.
 
