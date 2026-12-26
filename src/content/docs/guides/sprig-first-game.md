@@ -372,21 +372,21 @@ Once you've downloaded the file, you need to upload it to the Sprig gallery for 
 
 Start by signing up for a GitHub [account](https://github.com/signup). Once you have an account, go to the Sprig [repository](https://github.com/hackclub/sprig), and click "Fork" in the upper right corner. You'll be redirected to a page that looks like this:
 
-![Fork Sprig](https://sprig.hackclub.com/screenshots/fork.png)
+![Fork Sprig](https://cdn.hackclub.com/01a2b495-9c03-7c9c-add8-f74bbcdda710/fork.png)
 
 After you've forked the repo, open the `games` folder inside your fork, and then click on the "Add file" button you'll see in the upper right corner, and then "Upload file":
 
-![Add file to fork](https://sprig.hackclub.com/screenshots/upload.png)
+![Add file to fork](https://cdn.hackclub.com/01a2b495-a3bc-7951-b210-f3b148fd6d75/upload.png)
 
 You can add your game file, and then scroll down to the bottom and click "Commit file".
 
 If you want to add a thumbnail to your game in the gallery, you can! By default, it will be the first map of your game. If you want to change this though, you can. Just take a screenshot of your game in PNG format, go to the `img` folder inside the `games` folder, and then upload the image there. Make sure to name your image file the filename for your game!
 
-![Add thumbnail to fork](https://sprig.hackclub.com/screenshots/thumbnail.png)
+![Add thumbnail to fork](https://cdn.hackclub.com/01a2b495-acad-710e-9925-f938cbcbf83c/thumbnail.png)
 
 The last thing to do is open a pull request, which will update the official gallery with your game. On your fork's main page, click on "Contribute", then "Open Pull Request" and "Create Pull Request". Name your pull request with the name of your game, and in the description box, write a description of your game and your coding experience.
 
-![Open pull request in fork](https://sprig.hackclub.com/screenshots/contribute.png)
+![Open pull request in fork](https://cdn.hackclub.com/01a2b495-b60c-78bf-8ee8-ee05b0366bce/contribute.png)
 
 Once you're done, click "Create pull request"! We'll take a look at your game, and once it's approved, your game will appear in the gallery!
 

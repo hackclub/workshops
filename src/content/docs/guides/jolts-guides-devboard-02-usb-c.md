@@ -18,7 +18,7 @@ using USB-C because it's standard and fast!
   sure you pick **"receptacle"** and not plug because a plug would plug
   into your laptop instead of having a cable plug into it.
 
-  ![USB-C receptacle symbol](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925103733.png)
+  ![USB-C receptacle symbol](https://cdn.hackclub.com/01a2b49b-a332-7950-ba17-58849a3f65b6/Pasted-20image-2020250925103733.png)
 
 Now let's explain each of these pins:
 - **SHIELD/GND** will both go to ground, shield is conductive material
@@ -38,7 +38,7 @@ Now let's explain each of these pins:
 - Now that we know what everything does, let's wire it up. Shield/GND go
   to GND:
 
-  ![Shield and GND wired](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925105339.png)
+  ![Shield and GND wired](https://cdn.hackclub.com/01a2b49b-ac81-719f-8dd0-d301f5eaa2c9/Pasted-20image-2020250925105339.png)
 
 ### Label the data lines
 
@@ -53,7 +53,7 @@ Now let's explain each of these pins:
 - Tap **global label** in the right hand toolbar, type in the name for
   your label (**USB_D+** and **USB_D-**), and add them to the pins:
 
-  ![Global labels on the data lines](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925164006.png)
+  ![Global labels on the data lines](https://cdn.hackclub.com/01a2b49b-b524-70d8-ac7f-9de6035781c8/Pasted-20image-2020250925164006.png)
 
 ### Pull down the CC pins
 
@@ -62,7 +62,7 @@ Now let's explain each of these pins:
   type **"r"** the shorthand for resistors, and then place it down and
   edit the value to be 5.1K:
 
-  ![CC pulldown resistors](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925163923.png)
+  ![CC pulldown resistors](https://cdn.hackclub.com/01a2b49b-bcbb-7a0a-b444-ffa44fd1640a/Pasted-20image-2020250925163923.png)
 
 - The CC pulldowns are one of the most common examples of pull resistors in
   the wild - here pulling the line *down* to GND to tell the receptacle to
@@ -95,7 +95,7 @@ it's small and we don't really have any thermal issues with a devboard.
 - Add in the **NCP1117-3.3_SOT223** symbol, wire GND and attach VBUS to the
   VI (voltage input) of the LDO.
 
-  ![LDO input wired](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925163857.png)
+  ![LDO input wired](https://cdn.hackclub.com/01a2b49b-c5c7-741c-b43b-2ba324339e3c/Pasted-20image-2020250925163857.png)
 
 Remember to always keep your schematic clean and feel free to use up quite
 a bit of space. Now like the decoupling capacitors on our RP2040, we need
@@ -108,7 +108,7 @@ to handle the large voltage ripples when moving a voltage down.
 - So we need to place two, 10uF capacitors on each side of the LDO, for
   input/output, so add them into your schematic:
 
-  ![Bulk caps on the LDO](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925163830.png)
+  ![Bulk caps on the LDO](https://cdn.hackclub.com/01a2b49b-cca6-7da6-b000-0bc8f0c3edc1/Pasted-20image-2020250925163830.png)
 
 ### Label the power rails
 
@@ -117,7 +117,7 @@ to handle the large voltage ripples when moving a voltage down.
   the LDO. We might use 5V to power some other devices so we'll want to
   provide a power line for that too:
 
-  ![Power rails labelled](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925163756.png)
+  ![Power rails labelled](https://cdn.hackclub.com/01a2b49b-d5f0-7f55-a248-44d76a15ce87/Pasted-20image-2020250925163756.png)
 
 ## Termination resistors
 
@@ -131,7 +131,7 @@ are called *termination resistors*.
 - Wire the USB D+ and D- pairs into the MCU USB_DP and USB_DM (the P is
   for + and the M is for -) through 27 ohm resistors:
 
-  ![Termination resistors in place](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925164239.png)
+  ![Termination resistors in place](https://cdn.hackclub.com/01a2b49b-dcf5-7af8-b32d-01baaad716d1/Pasted-20image-2020250925164239.png)
 
 ### Mark the data labels bidirectional
 
@@ -143,5 +143,5 @@ are called *termination resistors*.
   inwards, so double click on all the D+ and D- labels and set them to
   bidirectional:
 
-  ![Bidirectional labels](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250926064330.png)
+  ![Bidirectional labels](https://cdn.hackclub.com/01a2b49b-e639-7581-ac42-2974fc0b6a63/Pasted-20image-2020250926064330.png)
 

@@ -21,11 +21,11 @@ Timers are common in electronics. Here are a couple examples of how to use them:
 
 Here's a simple timer circuit in action:
 
-![](https://cloud-bc8fblv1k-hack-club-bot.vercel.app/0image.png)
+![](https://cdn.hackclub.com/01a2b495-cf68-769b-b832-8d37394035ce/0image.png)
 
 The diagram labels the output 1800Hz, but with the values shown (R1 = R2 = 4kΩ, C1 = 100nF) the standard formula, f = 1.44 / ((R1 + 2 × R2) × C1), gives about 1200Hz.
 
-<!-- ![](https://cloud-i4fta41h4-hack-club-bot.vercel.app/0screenshot_2024-03-02_at_10.25.05.png) -->
+<!-- ![](https://cdn.hackclub.com/01a2b495-e369-712f-a1fd-39a13b60c133/0screenshot_2024-03-02_at_10.25.05.png) -->
 
 ## How fast do you run it?
 
@@ -73,9 +73,9 @@ Here's an example using a potentiometer to change the frequency of the timer.
 
 When `Switch 1` is pressed, the timer will oscillate at one frequency, but when `SW2` is pressed, it'll operate at a higher frequency. 
 
-<!-- ![](https://cloud-1aeqdw5du-hack-club-bot.vercel.app/0image.png) -->
+<!-- ![](https://cdn.hackclub.com/01a2b495-e367-7992-aa7d-98b4eea25b9a/0image.png) -->
 
-![](https://cloud-m216uvuch-hack-club-bot.vercel.app/0image.png)
+![](https://cdn.hackclub.com/01a2b495-eeea-7ba9-97b8-05069364086f/0image.png)
 
 If you ever want a handy tool to calculate the frequency of your 555 timer, check out this calculator:
 https://ohmslawcalculator.com/555-astable-calculator

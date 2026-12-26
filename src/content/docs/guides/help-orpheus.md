@@ -47,7 +47,7 @@ Agent Squirrel has three clues:
 
 Open [https://badlonetwork.vercel.app/](https://badlonetwork.vercel.app/).
 
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/website.png" alt="badlo network website" width="600px" />
+<img src="https://cdn.hackclub.com/01a2b49a-2dc4-7b97-8ea7-86ec0074fb72/website.png" alt="badlo network website" width="600px" />
 
 **You should see:** a login page that asks for a username and a password. You have the username, but not the password. You need to get past this login.
 
@@ -146,11 +146,11 @@ Open [https://badlonetwork.vercel.app](https://badlonetwork.vercel.app) and ente
 
 Click **Login**.
 
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/thehack.jpg" alt="thehack image" width="700px" />
+<img src="https://cdn.hackclub.com/01a2b49a-3706-74fd-9070-cb38a79d0dd9/thehack.jpg" alt="thehack image" width="700px" />
 
 **You should see:** you are logged in, and Badlo's chat with one of his associates is on screen.
 
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/badlosecret.jpg" alt="Badlo's secret chat Image" width="700px" />
+<img src="https://cdn.hackclub.com/01a2b49a-3f93-7546-967d-bb7bddc88cbc/badlosecret.jpg" alt="Badlo's secret chat Image" width="700px" />
 
 ### Step 9: Find the passcode in the chat
 
@@ -161,7 +161,7 @@ The highlighted part of the chat says:
 
 Type the passcode. Do not copy and paste it. A copied passcode can include a space you cannot see.
 
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/passcode.jpg" alt="passcode entering image" width="700px" />
+<img src="https://cdn.hackclub.com/01a2b49a-4638-7424-a137-13c58b7fd49a/passcode.jpg" alt="passcode entering image" width="700px" />
 
 **You should see:** the passcode field filled in with `badlo-is-great`.
 
@@ -208,7 +208,7 @@ The database treats each tuple value as data, so quotes or SQL keywords in a use
 
 For more background, read this guide to [preventing SQL injection attacks](https://www.ptsecurity.com/ww-en/analytics/knowledge-base/how-to-prevent-sql-injection-attacks/).
 
-<img src="https://raw.githubusercontent.com/bajpai244/indiablogfilehosting/main/files/img/hackerman.jpg" alt="hacker man image" width="500px" />
+<img src="https://cdn.hackclub.com/01a2b49a-4fa9-70b3-870d-01f9119dcb3d/hackerman.jpg" alt="hacker man image" width="500px" />
 
 ## When you have superpowers, use them for good!
 

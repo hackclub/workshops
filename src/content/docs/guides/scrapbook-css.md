@@ -14,7 +14,7 @@ time: "45 minutes"
 imported: true
 ---
 
-![Jaw dropping GIF](https://media2.giphy.com/media/MuTenSRsJ7TQQ/200.gif)
+![Jaw dropping GIF](https://cdn.hackclub.com/01a2b495-2959-7c04-9f43-80426b2e0292/200.gif)
 
 _^ what's going to happen when people see your Scrapbook_
 

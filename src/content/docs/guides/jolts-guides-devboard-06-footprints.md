@@ -20,7 +20,7 @@ your component needs in order to be solder able on a PCB.
 - Tap on the **assign footprints** tab in the top toolbar to open up the
   footprints tab:
 
-  ![Assign footprints button](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928211235.png)
+  ![Assign footprints button](https://cdn.hackclub.com/01a2b49c-80dd-78b1-adea-f2b4328136d6/Pasted-20image-2020250928211235.png)
 
 ## SMD vs THT
 
@@ -50,7 +50,7 @@ For SMD footprints, you'll want to understand what the imperial sizes are:
   will be 0603, so just filter in the search bar for 0402/0603, and choose
   the resistor/capacitor footprint for the relative component:
 
-  ![Passive footprints assigned](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928211327.png)
+  ![Passive footprints assigned](https://cdn.hackclub.com/01a2b49c-8a93-7d8a-8f82-76c5adb7ac19/Pasted-20image-2020250928211327.png)
 
 ## The rest of the parts
 
@@ -60,7 +60,7 @@ decently experienced and know what footprints to use already, so you can
 just copy what ones I'm using or [find your own](https://jlcpcb.com/parts)
 if you want and add them in:
 
-![Non-passive footprints assigned](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928211526.png)
+![Non-passive footprints assigned](https://cdn.hackclub.com/01a2b49c-93b0-7a00-9fb1-26aacd8ffed0/Pasted-20image-2020250928211526.png)
 
 These are my thought process behind the other components, JLCPCB has
 what's called basic and extended parts, and extended parts cost $3 each to
@@ -94,7 +94,7 @@ this will be important here:
   different, so we actually need 33pF caps. You can just search up the
   math if you want to learn how to do this:
 
-  ![Load caps changed to 33pF](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928023842.png)
+  ![Load caps changed to 33pF](https://cdn.hackclub.com/01a2b49c-9c7c-7d9b-9d68-3b2a5e8af4d8/Pasted-20image-2020250928023842.png)
 
 And just like that, our schematic and footprint selection is finished, so
 we can actually get to the real fun stuff.. the PCB!

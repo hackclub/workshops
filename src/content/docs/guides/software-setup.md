@@ -53,7 +53,7 @@ Go to [desktop.github.com](https://desktop.github.com) and download the app. Ins
 
 A repository (or "repo") is just a project folder that Git tracks. In GitHub Desktop, click **File -> New Repository**. Give it a name (your project name works fine), pick where to save it on your computer, and check "Initialize this repository with a README." Click **Create Repository**.
 
-![GitHub Desktop create repository dialog](https://macondo.hackclub.com/images/docs/lets-get-started.webp)
+![GitHub Desktop create repository dialog](https://cdn.hackclub.com/01a2b495-532b-74f3-8131-ec1a93c526f1/lets-get-started.webp)
 
 ---
 
@@ -61,7 +61,7 @@ A repository (or "repo") is just a project folder that Git tracks. In GitHub Des
 
 After creating your repo, you'll see the main GitHub Desktop interface. The left side shows your changes, the middle shows file diffs, and the top bar lets you switch between repositories and branches.
 
-![GitHub Desktop main interface](https://macondo.hackclub.com/images/docs/explore-github-desktop.webp)
+![GitHub Desktop main interface](https://cdn.hackclub.com/01a2b495-5e22-7ced-89fe-cc4d314100c7/explore-github-desktop.webp)
 
 ---
 
@@ -79,7 +79,7 @@ Go to [code.visualstudio.com](https://code.visualstudio.com) and click the big d
 
 Back in GitHub Desktop, click **Repository -> Open in Visual Studio Code** (or the "Open in Visual Studio Code" button). This opens the folder you just created directly in VS Code.
 
-![GitHub Desktop open in editor button](https://macondo.hackclub.com/images/docs/open-in-editor.webp)
+![GitHub Desktop open in editor button](https://cdn.hackclub.com/01a2b495-6e18-7702-892e-fc3f84dff2e8/open-in-editor.webp)
 
 ---
 
@@ -105,11 +105,11 @@ Now that both are installed, here's the loop you'll repeat as you build: write c
 
 After you've made some changes to your code in VS Code, switch back to GitHub Desktop. You'll see a list of files that changed on the left side. The right side shows exactly what changed in each file, with green lines for additions and red for deletions.
 
-![GitHub Desktop showing file changes](https://macondo.hackclub.com/images/docs/viewing-changes.webp)
+![GitHub Desktop showing file changes](https://cdn.hackclub.com/01a2b495-772c-78ab-b224-2c14b10083cf/viewing-changes.webp)
 
 At the bottom left, there's a "Summary" text field. Type a short description of what you changed (like "add homepage layout" or "fix button color") and click **Commit to main**. That saves a snapshot of your code.
 
-![GitHub Desktop commit message field and commit button](https://macondo.hackclub.com/images/docs/commit-message.webp)
+![GitHub Desktop commit message field and commit button](https://cdn.hackclub.com/01a2b495-83d0-741f-ab34-ac15b6cbacff/commit-message.webp)
 
 ---
 
@@ -117,7 +117,7 @@ At the bottom left, there's a "Summary" text field. Type a short description of 
 
 After committing, click **Push origin** at the top. This uploads your code to GitHub so it's saved online and reviewers can see it. If it's your first time pushing, it'll ask you to publish the repository first, just click the button and it'll handle everything.
 
-![GitHub Desktop push origin button](https://macondo.hackclub.com/images/docs/push-to-origin.webp)
+![GitHub Desktop push origin button](https://cdn.hackclub.com/01a2b495-91e5-7bcb-ad83-18313b3a301c/push-to-origin.webp)
 
 > **The workflow is:** write code in VS Code -\> switch to GitHub Desktop -\> write a short commit message -\> click Commit -\> click Push. Do this regularly as you work so your progress is always saved.
 

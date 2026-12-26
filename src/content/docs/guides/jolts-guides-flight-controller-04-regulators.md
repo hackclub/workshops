@@ -17,19 +17,19 @@ Apply the same methodology as wiring up the battery charger: look up the
 datasheet, go to the `Application and Implementation` section, and look
 at the schematic. In this case, there are 2 schematics:
 
-![TPS63070 adjustable](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/tps63070_adjustable.png)
+![TPS63070 adjustable](https://cdn.hackclub.com/01a2b49f-2dc3-73fb-98bf-8275942a0389/tps63070_adjustable.png)
 *A typical application that can be adjusted depending on your needs.*
 
 And if you scroll down a bit more:
 
-![TPS63070 fixed](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/tps63070_fixed.png)
+![TPS63070 fixed](https://cdn.hackclub.com/01a2b49f-33a9-7f66-b6e7-a87c9623990d/tps63070_fixed.png)
 *Another typical application, but this time it outputs a fixed voltage.*
 
 Really, the only difference is that for the adjustable version, there's a
 `voltage divider`—a pair of resistors that can be used to create a
 voltage less than or equal to the input voltage:
 
-![Voltage divider](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/voltage_divider_circuit.png)
+![Voltage divider](https://cdn.hackclub.com/01a2b49f-3b6d-7f93-bbf8-c6547fb6cc3f/voltage_divider_circuit.png)
 
 In the fixed version, we don't use a voltage divider so it stays at 5V
 (it's predetermined in the chip).
@@ -42,7 +42,7 @@ When wiring things based on schematics, make sure to use the recommended
 size capacitor/inductor values (if mentioned) and set it in KiCad like so
 when you are going to place the part:
 
-![Component value in KiCad](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_component_value.png)
+![Component value in KiCad](https://cdn.hackclub.com/01a2b49f-43a5-70a0-8bd4-4fc49d2bd802/kicad_component_value.png)
 :::
 
 ### Wire the TPS63070 in KiCad
@@ -51,7 +51,7 @@ when you are going to place the part:
   footprint sizes), wire it up in KiCad. You should get something like
   this:
 
-  ![TPS63070 wired](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/tps63070_schematic_complete.png)
+  ![TPS63070 wired](https://cdn.hackclub.com/01a2b49f-4cf4-73f1-8381-09ef21420537/tps63070_schematic_complete.png)
 
 - With VIN connecting to VSYS (battery or USB voltage) and VOUT
   connecting to +5V. Separate grounds are not needed here, so they are
@@ -70,7 +70,7 @@ order to regulate voltage. This can be measured by the
 `switching frequency` of the chip. In this case, we have 2 tables under
 the schematic.
 
-![LMR51430 tables](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/lmr51430_switching_tables.png)
+![LMR51430 tables](https://cdn.hackclub.com/01a2b49f-54d3-7305-8a13-f7748f0cb4aa/lmr51430_switching_tables.png)
 
 One for a switching frequency of 500 kHz and another one for 1.1 MHz
 (1100 kHz). With a higher switching frequency, it is less efficient and
@@ -84,14 +84,14 @@ up based on the higher frequency, then feel free to do so. Just take
 into account the pros and cons of each one. (All of this information is
 from the datasheet, by the way.)
 
-![Adjustable vs fixed](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/lmr51430_adjustable_vs_fixed.png)
+![Adjustable vs fixed](https://cdn.hackclub.com/01a2b49f-5bb6-7b0b-a231-1a80c8876e76/lmr51430_adjustable_vs_fixed.png)
 
 ### Wire the LMR51430
 
 - After routing it, you should get something like this (for a 500 kHz
   switching frequency at 3.3V):
 
-  ![LMR51430 wired](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/lmr51430_schematic.png)
+  ![LMR51430 wired](https://cdn.hackclub.com/01a2b49f-659d-7481-8046-811ef7ed1546/lmr51430_schematic.png)
 
 - Like the 5V regulator, VIN = VSYS, but VOUT = +3.3V as this chip is
   giving us 3.3V output.

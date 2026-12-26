@@ -21,14 +21,14 @@ The humble LED is the simplest "display" to start with. Use it for status lights
 
 An LED (light-emitting diode) is a tiny chip that glows when current flows through it. The classic part is a 5 mm round LED with two legs. They use very little power and last for years.
 
-![Labelled drawing of a 5 mm LED showing the long anode leg, the short cathode leg and the flat spot on the rim](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/leds-1.png)
+![Labelled drawing of a 5 mm LED showing the long anode leg, the short cathode leg and the flat spot on the rim](https://cdn.hackclub.com/01a2b4a4-44de-7b42-87db-6f2387699eac/leds-1.png)
 *Drawing: Inductiveload, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED,_5mm,_green_(en).svg)*
 
 LEDs only work one way round. The anode (+) is the longer leg, and the cathode (-) is the shorter leg, next to the flat spot on the rim. Wired backwards, an LED stays dark, so double-check which way round each LED goes in your schematic.
 
 An RGB LED packs a red, a green and a blue chip into one 5 mm body, with 4 legs. The longest leg is the shared ("common") one. On a common cathode RGB LED it goes to GND; on a common anode one it goes to + instead.
 
-![Close-up of a clear 5 mm RGB LED with four legs and three tiny coloured chips inside](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/leds-2.jpg)
+![Close-up of a clear 5 mm RGB LED with four legs and three tiny coloured chips inside](https://cdn.hackclub.com/01a2b4a4-4d5d-7cad-bf8d-1b754ec7128f/leds-2.jpg)
 *Photo: Mister rf, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_5mm_RGB.jpg)*
 
 ## How it works
@@ -62,7 +62,7 @@ There are four standard ways round this:
 - **Multiplexing:** arrange LEDs in rows and columns and light one row at a time, fast enough that they all look lit. A 4-digit display then needs 12 pins instead of 32.
 - **Charlieplexing:** N pins drive N × (N - 1) LEDs, so 3 pins give 6 and 4 pins give 12.
 
-![Schematic of 3-pin charlieplexing: six LEDs between pins X1, X2 and X3, one resistor per pin](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/leds-4.png)
+![Schematic of 3-pin charlieplexing: six LEDs between pins X1, X2 and X3, one resistor per pin](https://cdn.hackclub.com/01a2b4a4-53b5-7c82-9323-c000f1801705/leds-4.png)
 *Diagram: Matthiaspaul, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3-pin_Charlieplexing_with_common_resistors.svg)*
 
 Current always passes through two resistors, so use half the normal resistor value on each pin.

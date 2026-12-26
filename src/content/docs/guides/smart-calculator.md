@@ -235,7 +235,7 @@ while True:
 
 ## Voila! You did it!
 
-![Mission Accomplished](https://media.giphy.com/media/MAzunB1Ru6zAYlYgPD/giphy.gif)
+![Mission Accomplished](https://cdn.hackclub.com/01a2b495-9ddf-7ffe-bf59-2e14ec62aed5/giphy.gif)
 
 That's it! You did it! Click the green "Run" button at the top of the page to see the result. The program should ask you for an input, and if you enter something with a valid operation word and two numbers, it should calculate that for you!
 

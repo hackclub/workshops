@@ -47,7 +47,7 @@ import turtle
 We will be drawing to the screen using the turtle library! Turtle allows us to draw to the screen like a whiteboard. We're going to use it to draw text to the screen. More information [here](https://www.geeksforgeeks.org/turtle-programming-python/). The [time library](https://docs.python.org/3/library/time.html) will be used for time! We want this so we can track the time for both of the games.
 
 ## Initial Statements
-<img src="https://media2.giphy.com/media/H4iFSugbzV4cIobri3/200.gif" width="380" alt="Start Gif">
+<img src="https://cdn.hackclub.com/01a2b495-7655-7724-8f73-bfbf56599efd/200.gif" width="380" alt="Start Gif">
 Initial statements are needed. Don't forget them! Put them right under the import statements.
 
 ```python
@@ -83,7 +83,7 @@ timerGeneration = 0
 These booleans are initialized. They will be used later on when the user starts playing a game.
 
 ## Left Arrow Press Function
-<img src="https://media1.tenor.com/images/b1742ad02258b00eeda5afd92407e2f2/tenor.gif?itemid=5145967" width="380" alt="Left Gif">
+<img src="https://cdn.hackclub.com/01a2b495-79a1-7d25-9fda-0daa1ab01e55/tenor.gif" width="380" alt="Left Gif">
 To the left now.
 
 Game 1 is the game where we will be pressing the space bar as fast as possible for 100 times. This function will be at the bottom of the program.
@@ -117,7 +117,7 @@ def left():
 The turtle clears the screen, goes to a specified location, and tells the user the directions for Game 1.
 
 ## Right Arrow Press Function
-<img src="https://media3.giphy.com/media/fAJSjAn1auJ1HjxKh0/giphy.gif" width="380" alt="Right Gif">
+<img src="https://cdn.hackclub.com/01a2b495-8646-7ea5-9013-287414d6de51/giphy.gif" width="380" alt="Right Gif">
 To the right now.
 
 Game 2 is the game where we will be pressing the space bar as much as possible in 5 seconds. This function goes right under the `left` function.
@@ -190,7 +190,7 @@ def updateTimer(generation):
 The first update displays 5, then schedules the next one a second later. When the countdown reaches zero, the callback displays the score and stops Game 2. Because it never calls `time.sleep()`, space-bar events continue to be handled during the countdown. The generation number makes callbacks from a previous game stop when the player switches modes or starts a new round.
 
 ## Space Bar
-<img src="https://media0.giphy.com/media/3o6nV0O3Df8yh9oGpq/giphy.gif" width="380" alt="Space Bar Gif">
+<img src="https://cdn.hackclub.com/01a2b495-8c56-79a9-8fe2-dd8953e3ed49/giphy.gif" width="380" alt="Space Bar Gif">
 
 The user's going to be pressing space so let's handle that. This is also where it will check what game is currently being played and have code for both games. This function goes at the bottom of the program.
 
@@ -206,7 +206,7 @@ def space():
 Create a new function and add these global statements so we can use these booleans. The `spacePressAmt` integer is created and set to 100 because the user will have to press the space bar 100 times in Game 1.
 
 ### Game 1
-<img src="https://media1.giphy.com/media/ToMjGpC87kZY6cihIju/giphy.gif" width="380" alt="Game 1 Gif">
+<img src="https://cdn.hackclub.com/01a2b495-90b0-762e-8ebb-36c0eaa8f0bb/giphy.gif" width="380" alt="Game 1 Gif">
 Onto the first game!
 
 Add this code within our `space` function and right after what we just wrote.
@@ -247,7 +247,7 @@ def space():
 If spacePress is greater than or equal to spacePressAmt, then we are updating the end time, writing how long it took the user to complete by subtracting the start from the end, and setting game1Playing to false.
 
 ### Game 2
-<img src="https://media3.giphy.com/media/3oEjHYlwvUK5p9AIbm/giphy.gif" width="380" alt="Game 2 Gif">
+<img src="https://cdn.hackclub.com/01a2b495-9870-7862-b85f-a460a1a72ace/giphy.gif" width="380" alt="Game 2 Gif">
 Onto the second game!
 
 This code goes within the `space` function and right under the if statement.
@@ -283,7 +283,7 @@ turtle.mainloop()
 These listeners listen for the space bar, left arrow key, and right arrow keys. They then call the respective functions.
 
 ## Final Code
-<img src="https://cdn.pixilart.com/photos/orginal/3147e5b7f0ee4c7.gif" width="380" alt="Kermit Happy Gif">
+<img src="https://cdn.hackclub.com/01a2b495-9a90-7476-963c-df2af25b14b1/3147e5b7f0ee4c7.gif" width="380" alt="Kermit Happy Gif">
 You're done! Let's celebrate!
 
 Happy Hacking!

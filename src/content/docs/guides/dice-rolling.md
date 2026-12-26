@@ -68,7 +68,7 @@ We are calling a function called `reroll()`, which we will create in a moment. T
 
 ## Reroll
 
-<img src="https://media3.giphy.com/media/3orieXuSY8GJj1xtaU/source.gif" width="380" alt="Dog Gif">
+<img src="https://cdn.hackclub.com/01a2b487-df04-7cf2-afa2-8be7ca5e1ac5/source.gif" width="380" alt="Dog Gif">
 
 Let's write the `reroll()` function.
 
@@ -403,7 +403,7 @@ The `drawBox()` and `rolls()` functions are called with their respective paramet
 
 Yay! You're done! Now, if you click the green "Run" button at the top, you can see your dice in action.
 
-<img src="https://images.squarespace-cdn.com/content/v1/562516c0e4b095e786b37604/1569883250050-HNCMTRS3DEIHY4CPB87S/ke17ZwdGBToddI8pDm48kOM0wi0zWgY49OChaGdbQod7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1UfAtPlxizjcWvBNqgWc_KYFyyq31ajrfWMcmXEH6sz4g7zs2yPjc1ECvpa5Zm_kMqw/yay.gif" width="380" alt="Yay Gif">
+<img src="https://cdn.hackclub.com/01a2b487-e3fe-7415-9bec-be528878ce94/yay.gif" width="380" alt="Yay Gif">
 
 <details>
 

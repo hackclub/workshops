@@ -34,7 +34,7 @@ It is recommended to have a basic understanding of:
 - HTML
 - JavaScript
 
-![Difference between HTML CSS and JS](https://media.giphy.com/media/fuJPZBIIqzbt1kAYVc/giphy.gif)
+![Difference between HTML CSS and JS](https://cdn.hackclub.com/01a2b496-1a56-7f37-af22-e51cdb5d9e95/giphy.gif)
 
 ## Part 2: Getting started
 
@@ -48,7 +48,7 @@ In order to keep it tight, we're not going to be writing any CSS for this worksh
 
 Once your repl spins, up, you're ready to get going!
 
-![Coding cat](https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif)
+![Coding cat](https://cdn.hackclub.com/01a2b496-313e-7a98-936f-e3f4d4c47118/giphy.gif)
 
 ### 1) `index.html`
 
@@ -322,7 +322,7 @@ Yay!!! You did it! Check out your final project by pressing the *'Run'* button o
 
 If you want to open the website in a new tab, you can do so by clicking the icon that looks like an arrow coming out of a square at the top right.
 
-![Man celebrating](https://media.giphy.com/media/6nuiJjOOQBBn2/giphy.gif)
+![Man celebrating](https://cdn.hackclub.com/01a2b496-3a89-72bc-9fd5-be7b528db781/giphy.gif)
 
 Here are some of the mockups I made with this tool.
 
@@ -334,7 +334,7 @@ What mockups can you make? Share a few with the rest of your club.
 
 ## Hacking 🚀
 
-![Thinking man meme](https://media.giphy.com/media/d3mlE7uhX8KFgEmY/giphy.gif)
+![Thinking man meme](https://cdn.hackclub.com/01a2b496-45dc-7482-8656-5b635e3ffe38/giphy.gif)
 
 Now it's your turn to play around and make this project your own! Here are a few ways I took this project further:
 

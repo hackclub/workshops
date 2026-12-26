@@ -20,7 +20,7 @@ pins so that we don't have to read the datasheet and get stuff wrong.
 - After installing it and opening it, you should be presented with this
   screen:
 
-  ![CubeMX startup](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_startup.png)
+  ![CubeMX startup](https://cdn.hackclub.com/01a2b49f-b040-7c2a-808b-4759020a2dc0/stm32cubemx_startup.png)
 
 ### Pick the STM32F722RET6
 
@@ -29,20 +29,20 @@ pins so that we don't have to read the datasheet and get stuff wrong.
   `STM32F722RET`.
 - After searching for the MCU, you should see this screen:
 
-  ![MCU selector](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_mcu_selector.png)
+  ![MCU selector](https://cdn.hackclub.com/01a2b49f-b879-7a7e-8288-d57417d3f6b4/stm32cubemx_mcu_selector.png)
 
 - Here, it shows different variations of that version for the STM32, but
   we are going to select the `STM32F722RET6` version as it is the one
   that has the most in stock on LCSC.
 
-  ![STM32F722RET6 selected](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_mcu_selected.png)
+  ![STM32F722RET6 selected](https://cdn.hackclub.com/01a2b49f-c110-72ad-a485-7b2a920a1bdf/stm32cubemx_mcu_selected.png)
 
 - After that, hit "Start Project" at the top. If any windows pop up, say
   yes.
 - After loading/downloading the firmware, you should be greeted with this
   window:
 
-  ![Pinout config](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_pinout_config.png)
+  ![Pinout config](https://cdn.hackclub.com/01a2b49f-c958-740b-afa7-49e749249f01/stm32cubemx_pinout_config.png)
 
 This is where you will be configuring the pinout for the STM32. On the
 left, you can see the different sections that are able to be configured.
@@ -61,14 +61,14 @@ different peripherals through `I2C`, `SPI`, `UART`, `SDMMC`,
   channel. This will be for the battery charger and pressure sensor. It
   should look like this:
 
-  ![I2C enabled](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_i2c_enabled.png)
+  ![I2C enabled](https://cdn.hackclub.com/01a2b49f-d2d9-7430-a77f-d81ed57421d9/stm32cubemx_i2c_enabled.png)
 
 - Also, be sure to select pins on either side for the battery charger
   interrupt and chip enable pins. The BQ_INT pin should be set as a
   GPIO_EXTIx (x is any number) pin as this lets the STM32 know that this
   pin is going to be an interrupt pin.
 
-  ![BQ_INT GPIO](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_bq_int_gpio.png)
+  ![BQ_INT GPIO](https://cdn.hackclub.com/01a2b49f-d96d-700e-bc9d-87ab83e77df6/stm32cubemx_bq_int_gpio.png)
 
 - For BQ_CE, make sure that there's a pin set to GPIO_Output. According
   to the datasheet, when the pin is low, charging is on, and when it's
@@ -76,7 +76,7 @@ different peripherals through `I2C`, `SPI`, `UART`, `SDMMC`,
   for further customization in case you don't want the battery charge
   controller running during flight.
 
-  ![BQ_CE GPIO](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_bq_ce_gpio.png)
+  ![BQ_CE GPIO](https://cdn.hackclub.com/01a2b49f-e092-7f67-9678-2d41cfc25daa/stm32cubemx_bq_ce_gpio.png)
 
 :::caution[Don't forget the BMP580 interrupt]
 **MAKE SURE TO ADD THE INTERRUPT PIN FOR THE BMP580.**
@@ -84,7 +84,7 @@ different peripherals through `I2C`, `SPI`, `UART`, `SDMMC`,
 When selecting an interrupt, if it deletes another interrupt, choose
 another pin as some interrupts use multiple pins.
 
-![BMP580 interrupt](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_bmp_interrupt.png)
+![BMP580 interrupt](https://cdn.hackclub.com/01a2b49f-e773-7302-b1fd-fe4951372bb2/stm32cubemx_bmp_interrupt.png)
 :::
 
 ### Enable SPI for the IMU
@@ -102,12 +102,12 @@ another pin as some interrupts use multiple pins.
   selecting SPI, it should look like this (it can be different if you
   want to use a different pin for the Chip Select):
 
-  ![SPI configured](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_spi_configured.png)
+  ![SPI configured](https://cdn.hackclub.com/01a2b49f-eeeb-7cf3-92af-9787e30d9c7b/stm32cubemx_spi_configured.png)
 
 - Also, don't forget to add the 2 interrupt pins on the IMU as GPIO_EXTIx
   (x is any number):
 
-  ![IMU interrupts](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_imu_interrupts.png)
+  ![IMU interrupts](https://cdn.hackclub.com/01a2b49f-f958-7eaa-810f-395aa5c55a37/stm32cubemx_imu_interrupts.png)
 
 ### Enable USB_OTG_FS
 
@@ -120,7 +120,7 @@ another pin as some interrupts use multiple pins.
   your needs). For now, I will leave it as host, and it shows where the
   USB pins are on the chip.
 
-  ![USB OTG](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_usb_otg.png)
+  ![USB OTG](https://cdn.hackclub.com/01a2b4a0-027f-7e40-9ff3-672b1c8d57f5/stm32cubemx_usb_otg.png)
 
 ### Enable SDMMC (4-bit)
 
@@ -128,12 +128,12 @@ another pin as some interrupts use multiple pins.
   be using to write/read to our microSD. This should be enabled and set
   to a 4-bit bus.
 
-  ![SDMMC enabled](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_sdmmc_enabled.png)
+  ![SDMMC enabled](https://cdn.hackclub.com/01a2b4a0-0a3f-7bbb-a65b-5cd60d4bb059/stm32cubemx_sdmmc_enabled.png)
 
 - Also, remember to add an extra pin next to it for the card detect pin
   and make it a GPIO_Input:
 
-  ![SDMMC card detect](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_sdmmc_card_detect.png)
+  ![SDMMC card detect](https://cdn.hackclub.com/01a2b4a0-1283-79e3-90a6-b043bb88f84c/stm32cubemx_sdmmc_card_detect.png)
 
 ## System core and timers
 
@@ -149,7 +149,7 @@ and configuring the servos.
   clocks that it can use to achieve faster/stable clock timing throughout
   the entire chip. We will edit this in KiCad later along with the pins.
 
-  ![RCC config](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_rcc_config.png)
+  ![RCC config](https://cdn.hackclub.com/01a2b4a0-1ad3-7402-ac5c-2162e145bf7d/stm32cubemx_rcc_config.png)
 
 ### Set up PWM for the servos
 
@@ -161,21 +161,21 @@ and configuring the servos.
   needed for the PWM generation as it needs a clock to time the signals
   correctly.
 
-  ![PWM config](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_pwm_config.png)
+  ![PWM config](https://cdn.hackclub.com/01a2b4a0-2286-7569-a237-6065e7662ae3/stm32cubemx_pwm_config.png)
 
 :::caution[Save before you go]
 **MAKE SURE TO SAVE USING CTRL+S AND CREATE A NEW FOLDER IN THE ROOT OF
 YOUR GITHUB REPOSITORY CALLED `software` OR `firmware`.**
 
-![Save location](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_save_location.png)
+![Save location](https://cdn.hackclub.com/01a2b4a0-2b77-78ed-81d3-95137d24131d/stm32cubemx_save_location.png)
 :::
 
 :::tip[Checkpoint]
 This is how my STM32 looks after selecting all of the pins:
 
-![Final pinout 1](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_final_pinout1.png)
-![Final pinout 2](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_final_pinout2.png)
-![Final pinout 3](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_final_pinout3.png)
+![Final pinout 1](https://cdn.hackclub.com/01a2b4a0-33f1-7e7d-86f1-baec55f708b2/stm32cubemx_final_pinout1.png)
+![Final pinout 2](https://cdn.hackclub.com/01a2b4a0-3b96-7cb4-8b8f-fa93c1f09aca/stm32cubemx_final_pinout2.png)
+![Final pinout 3](https://cdn.hackclub.com/01a2b4a0-44e6-7288-8b04-53014c29ac4d/stm32cubemx_final_pinout3.png)
 
 Keep this open while we configure the rest of the microcontroller in
 KiCad.

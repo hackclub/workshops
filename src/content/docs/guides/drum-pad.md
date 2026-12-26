@@ -24,7 +24,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Ever wondered how you can play sounds with code? In this workshop, we will be creating a drum pad that plays actual sounds.
 
-![Am ready GIF](https://media.giphy.com/media/CjmvTCZf2U3p09Cn0h/giphy.gif)
+![Am ready GIF](https://cdn.hackclub.com/01a2b488-1973-7cab-bdbc-09941f8732cd/giphy.gif)
 
 # Overview
 
@@ -265,7 +265,7 @@ Navigate back to the `index.html` file, and modify your divs to include these `o
 
 If you run your code now, you should see a working drum pad!
 
-![We did it GIF](https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif)
+![We did it GIF](https://cdn.hackclub.com/01a2b488-3040-739b-b302-44b3dd2bb5eb/giphy.gif)
 
 ## Hacking
 

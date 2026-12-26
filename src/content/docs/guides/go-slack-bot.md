@@ -16,7 +16,7 @@ imported: true
 
 # Making a Slack bot using slack-go/slack
 
-<img src="https://raw.githubusercontent.com/hackclub/go-ship/main/public/guides/assets/slack.png" alt="Slack Logo" width="250">
+<img src="https://cdn.hackclub.com/01a2b499-b7d9-799f-8de9-c277385e7cc8/slack.png" alt="Slack Logo" width="250">
 
 [slack-go/slack](https://github.com/slack-go/slack) is a Go library for interacting with Slack's API. It lets us send messages, receive events, respond to slash commands, and more.
 

@@ -65,7 +65,7 @@ this.
 - For art, select the top or bottom silkscreen layer and run your image
   through the KiCad image converter:
 
-  ![KiCad image converter](https://kicad-info.s3.dualstack.us-west-2.amazonaws.com/original/3X/a/3/a3b5fba9b9455697b0d861d48a028c571ec44403.png)
+  ![KiCad image converter](https://cdn.hackclub.com/01a2b487-5c42-71d9-bc88-896b38e0c026/a3b5fba9b9455697b0d861d48a028c571ec44403.png)
 
 - Your board is now beautiful.
 

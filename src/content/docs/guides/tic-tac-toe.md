@@ -170,7 +170,7 @@ This is the most exciting part of the game, we are gonna find out which player w
 There are a few possible ways we could check for a win. One on of the most common trick is having an array of possible winning combinations, which as you can probably already guess, would be a long list of array with 8 combinations. Then cross checking it with our board to find a match. While it does work, it's neither efficient nor fun. 
 What we are going to use is a [Magic Square](https://en.wikipedia.org/wiki/Magic_square) ✨. It's a square grid of numbers that when added up in rows or columns or diagonally, always sums up to a magic number. Which in our case is going to be 15. This photo from Wikipedia illustrates it nicely:
 
-![https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Magicsquareexample.svg/1280px-Magicsquareexample.svg.png](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Magicsquareexample.svg/1280px-Magicsquareexample.svg.png)
+![https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Magicsquareexample.svg/1280px-Magicsquareexample.svg.png](https://cdn.hackclub.com/01a2b495-c325-7226-b341-4d62cbabd83c/1280px-Magicsquareexample.svg.png)
 
 We can put all the integers in the square sequentially into an array, and sum up the values of cross and naughts in `board` to see if it sums up to 15. Whoever gets 15 first is the winner. 
 

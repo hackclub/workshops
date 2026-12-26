@@ -388,7 +388,7 @@ We will get the output of our file logged on the terminal.
 
 Congratulations! Now you are an npm ninja. You have created and published your first npm package!
 
-![crazy image](https://workshops.hackclub.com/content/workshops/hackide/img/awesome.gif)
+![crazy image](https://cdn.hackclub.com/01a2b488-7ec9-7f39-b9ef-b2065bc2d3f4/awesome.gif)
 
 You will still encounter more challenges in your journey as a package-manager and would be required to learn the best practices while publishing packages, but because you have crossed the first hurdle, I am sure you will easily get through the others.
 

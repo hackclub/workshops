@@ -121,7 +121,7 @@ Printhead lights, while totally optional, can help illuminate your prints, wheth
 
 ### Gantry and Kinematics
 Keep in mind that the gantry can be very different across printers. The Voron 2.4, for example, uses a gantry with an open front, and an intriguing belt path. The way you route your belts is totally up to you! This BOM goes over the parts I used in mine, which follows this diagram more or less.  
-![diagram](https://reprap.org/forum/thumbcache/8ae/885/da4/f6b/336/1c4/d2c/8c7/34d/c71/d5_800x400.png)
+![diagram](https://cdn.hackclub.com/01a2b495-c05c-745a-a66e-717aaae6e237/d5_800x400.png)
 
 | **Part**               | **Cost**      | **Notes**                                             |
 |------------------------|---------------|-------------------------------------------------------|

@@ -289,7 +289,7 @@ And now, the time has come! We will compare both the arrays and whenever `keys =
 
 But wait a minute...
 
-![Image](https://media.giphy.com/media/RkKMFRHh71RvhCYUx6/giphy.gif)
+![Image](https://cdn.hackclub.com/01a2b48f-cc9a-77ca-a6d6-ec07f31360a1/giphy.gif)
 
 Unfortunately, we can't simply write `keys === secretCode` and get away with it :( The reason for this is as arrays are objects in JavaScript, the triple equals operator `(===)` only returns true if the arrays are the same reference.
 
@@ -423,7 +423,7 @@ And we have built our own Easter Egg for our website!
 
 Try to type the Konami Code which you have specified on the website and see the magic!
 
-![Image](https://media.giphy.com/media/TdfyKrN7HGTIY/giphy.gif)
+![Image](https://cdn.hackclub.com/01a2b48f-dc36-72ca-92b9-4c2fc7342573/giphy.gif)
 
 ## Part 4: The End
 

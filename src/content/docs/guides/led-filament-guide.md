@@ -21,7 +21,7 @@ LED filaments are thin glowing rods and noodles that look like the wire in an ol
 
 An LED filament is a strip of tiny LED chips packed so close together that they glow as one continuous line. You've probably seen them inside "Edison-style" bulbs, where four or more stand up inside clear glass.
 
-![A clear Philips E27 LED filament bulb with four orange filaments standing inside the glass](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/filament-1.jpg)
+![A clear Philips E27 LED filament bulb with four orange filaments standing inside the glass](https://cdn.hackclub.com/01a2b4a4-113b-7854-90a5-74a52191540f/filament-1.jpg)
 *Photo: W.carter, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_clear_Philips,_E27,_4.3W,_LED_filament_light_bulb,_upright.jpg)*
 
 There are three kinds you'll come across:
@@ -36,7 +36,7 @@ Each filament has two metal tabs. **The tab with a tiny hole is the anode (+).**
 
 Under the silicone is a row of blue LED chips on a thin metal or ceramic strip. A yellow phosphor coating turns the blue light into warm white, red, pink and so on. In the close-up below, the filament is running at only 0.5 mA, so you can see its 28 separate chips through the phosphor.
 
-![A 38 mm rigid LED filament glowing dimly, showing 28 separate LED chips under yellow phosphor](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/filament-2.jpg)
+![A 38 mm rigid LED filament glowing dimly, showing 28 separate LED chips under yellow phosphor](https://cdn.hackclub.com/01a2b4a4-19b7-74a5-b54a-c96476117c71/filament-2.jpg)
 *Photo: wdwd, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_Filament_CloseUp_at_5_%25_power.JPG)*
 
 In a 3 V filament the chips are wired in parallel, so the whole thing behaves like one big LED with a forward voltage (Vf) of about 2.4-3 V. 12 V filaments have chips in series groups, so they need about 12 V to light.
@@ -86,7 +86,7 @@ To dim a filament, the microcontroller flicks the transistor on and off hundreds
 
 The resistor sets the *maximum* current, so any PWM value is safe. Filaments have more capacitance than normal LEDs (about 4-8 nF), but Kevin's tests showed PWM at about 2 kHz still switches cleanly.
 
-![A lit LED filament bulb close up, showing rows of glowing chips on each filament](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/filament-3.jpg)
+![A lit LED filament bulb close up, showing rows of glowing chips on each filament](https://cdn.hackclub.com/01a2b4a4-21fe-773f-90a6-bfb0e8b41d93/filament-3.jpg)
 *Photo: Emce wola, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Modu%C5%82y_led_filament_podczas_dzia%C5%82ania.jpg)*
 
 ## Using it in a project

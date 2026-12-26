@@ -24,7 +24,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Have you ever had a dream where you used Python's turtle library to draw snowmen to your computer screen that you can control with your keyboard? Probably not (it would be really weird if you did) but who cares because that's what we're going to make today! It's cool I swear. Let's create your own scalable snowmen to move around the screen!
 
-<img src="https://i.pinimg.com/originals/69/3c/5e/693c5ec302f67ef040ad65f21bb25684.gif" width="380" alt="Snoopy Winter Gif">
+<img src="https://cdn.hackclub.com/01a2b495-2181-7f18-bcc6-745015c9728b/693c5ec302f67ef040ad65f21bb25684.gif" width="380" alt="Snoopy Winter Gif">
 
 Final Demo and Code
 
@@ -38,7 +38,7 @@ Create a new Python project in your editor.
 
 Let's Begin! Here are some initial statements that we want to add for our program.
 
-<img src="https://media4.giphy.com/media/l4JzhRSnaIsShvsxW/giphy.gif" width="380" alt="Frosty the Snowman Gif">
+<img src="https://cdn.hackclub.com/01a2b495-222c-793f-be8e-07dae8f0358f/giphy.gif" width="380" alt="Frosty the Snowman Gif">
 
 *Note: all the following code should be added in the `main.py` file.*
 
@@ -67,7 +67,7 @@ turtle.bgcolor("black")
 
 ## Snowman Function
 
-<img src="https://media3.giphy.com/media/odRLFiZRTm3vi/giphy.gif" width="380" alt="Snowman Gif">
+<img src="https://cdn.hackclub.com/01a2b495-22e2-7b78-98e8-73cf002d6806/giphy.gif" width="380" alt="Snowman Gif">
 
 ### Initial Statements
 We will be writing the initial statements for our snowman drawing function.
@@ -459,7 +459,7 @@ Finally, `mainloop()` tells the window to wait for the user to do something.
 
 ## Final Code
 
-<img src="https://media1.tenor.com/images/cb8ccb4cb181cd2ddefa8c6e604938db/tenor.gif?itemid=7915750" width="380" alt="Snoopy Gif">
+<img src="https://cdn.hackclub.com/01a2b495-284a-71ab-acd6-837df560fe37/tenor.gif" width="380" alt="Snoopy Gif">
 
 You are done. Congrats! Now you're an expert at creating snowmen, and you are fully equipped to create an army of snowmen.
 

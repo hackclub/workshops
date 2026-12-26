@@ -76,7 +76,7 @@ I copied the bottom plate drawing from Fusion 360 onto a sheet of plywood and cu
 
 The cut doesn't have to be exactly round since we will next use a bolt and nut to connect it to a drill, in order to sand it down to a nice and round shape.
 
-![Sanding the wood down to a round shape](https://media.giphy.com/media/jn8v1c2KOHFb3l72Tp/giphy.gif)
+![Sanding the wood down to a round shape](https://cdn.hackclub.com/01a2b492-b2e5-7a1d-bacf-c600aae3414c/giphy.gif)
 
 Then I cut out the top plate with the exact same diameter as the bottom one. For now it doesn't need any cutouts or holes.
 These plates will be held together later on using bolts and nuts. So I taped the two plates together and made 4 holes for M5 bolts to pass through later on. You _should do it in this step_ because drilling the holes later will make it hard to align the two plates and you will end up with an ugly looking robot.
@@ -112,7 +112,7 @@ You can just use jumper wires to connect the digital circuitries. For wiring the
 
 ## Part 2: How it works
 
-![GIF of the robot following a line](https://media.giphy.com/media/W30lCe5ryOMOqJrnS2/giphy.gif)
+![GIF of the robot following a line](https://cdn.hackclub.com/01a2b494-ad87-7f4a-a1a5-cb79f04fccf9/giphy.gif)
 The way this robot works is actually pretty simple. It is based on a PID controller, which is a mathematical equation in the code that takes an input value and spits out an output value. It then has a feedback which basically tells it how much the input value is off from what we set it to be, it's called the _error_. The PID controller will do whatever it can with the output to make sure the error stays at, or as close as possible, to 0.
 
 If we look at our robot, the input is coming from the 8 line sensors underneath the robot. The sensors gives us a value between 0 and 7000, 0 meaning the line is all way to the left of the robot and 7000 meaning it's on the right of the robot. The PID controllers work is to keep the value at 3500 while the robot is moving, which would mean the line is right in the middle of the robot. If it's not, the PID controllers output changes, which then changes the speed of the motors, turning the robot and bringing the line back to the middle of the robot.

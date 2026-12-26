@@ -68,7 +68,7 @@ You will make mistakes. Footprints that are off, wiring that need to be redone. 
 #### ❌ BAD:
 
 > I added a buck converter and wired it up. I did CAD and added a case. I soldered everything together and it worked\!
-> ![Bad journal example image](https://fallout.hackclub.com/docs-assets/requirements/good-journaling/bad-journal-image.webp)
+> ![Bad journal example image](https://cdn.hackclub.com/01a2b495-f72c-7385-a2f0-d3cdd835450e/bad-journal-image.webp)
 
 - Why did you do this?
 - What is the buck converter and case for?
@@ -90,7 +90,7 @@ This is a retro game console Alex is building that runs on a Raspberry Pi Zero 2
 I based the wiring off of the [pi-tin](https://github.com/jackw01/pi-tin) project originally, but they used an ili9341 display instead of the st7735r I was reusing from sprig. That meant that I had to figure out not only how they got it to display originally, but also how to modify that to use the ST7735R drivers instead
 
 > <br>
-![Good journal example image 1](https://fallout.hackclub.com/docs-assets/requirements/good-journaling/good-journal-image-1.webp)
+![Good journal example image 1](https://cdn.hackclub.com/01a2b496-06a4-7a6c-802f-01cdbde420c1/good-journal-image-1.webp)
 
 > <br>
 Fortunately for us, the pi-tin project actually documented how the software was set up! They actually cross-reference an adafruit script, which is a derivative of one from pimoroni.
@@ -123,7 +123,7 @@ Here's how I figured that out:
 Anyhow, digging into the existing dtoverlays eventually led me to an st7735r generic overlay in the raspberrypi/linux repo! Using ChatGPT to then convert that to a dtparam, I eventually got video output:
 
 > <br>
-![Good journal example image 2](https://fallout.hackclub.com/docs-assets/requirements/good-journaling/good-journal-image-2.webp)
+![Good journal example image 2](https://cdn.hackclub.com/01a2b496-11b1-7d3a-adbe-bb5f908f6b21/good-journal-image-2.webp)
 
 > _The tl;dr_ is that raspberry pi provides the dtoverlay files for the ST7735R built in, so it's a matter of installing a framebuffer and redirecting that to the display in the /boot/config.txt file
 

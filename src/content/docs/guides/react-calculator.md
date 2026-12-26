@@ -205,7 +205,7 @@ export default Button;
 
 You've done great so far! And I recommend you to relax and take a 5 minutes break!
 
-![A cute frog relaxing just like I told you to](https://media.giphy.com/media/9u1J84ZtCSl9K/giphy.gif)
+![A cute frog relaxing just like I told you to](https://cdn.hackclub.com/01a2b495-405e-7f60-9be0-f9a561c7ba06/giphy.gif)
 
 ### 3) Creating the `App` component.
 
@@ -303,7 +303,7 @@ Now your preview window should look something like this!
 
 You might have understood that we have finally completed our calculator's UI! Now all that remains is to make appropriate functions for our calculator to work as well as pass appropriate `props` to the `Buttons`!
 
-![Woohoo you did a great job!](https://media.giphy.com/media/3NtY188QaxDdC/giphy.gif)
+![Woohoo you did a great job!](https://cdn.hackclub.com/01a2b495-4c81-7640-b28c-b0007944e7dc/giphy.gif)
 
 ### 4) Creating The Functions For Our Calculator.
 
@@ -368,7 +368,7 @@ If all the conditions turn out to be false, finally it will update the `input` s
 
 Woah that was a pretty big brain! I hope you understood what and why we wrote this code.
 
-![WOAH!!!](https://media.giphy.com/media/3o6ZtmGkSCwGWQNTOg/giphy.gif)
+![WOAH!!!](https://cdn.hackclub.com/01a2b487-56a3-7bde-a980-43740c23fac0/giphy.gif)
 
 
 Now, we'll make use of the library `mathjs` which, if you look in the project dependencies, it is already installed for you. We only need to import it in our project and the functions in it will be ready to use.
@@ -477,7 +477,7 @@ With this, we finish building our calculator! It also works as we expected it to
 
 You should be proud of yourself that you built this wonderful calculator!
 
-![yay](https://media.giphy.com/media/xUPGcMzwkOY01nj6hi/giphy.gif)
+![yay](https://cdn.hackclub.com/01a2b487-60e3-7f10-805c-03600b6aa45b/giphy.gif)
 
 Make sure you create an account on CodeSandbox to save this wonderful piece of creation or you'll loose it 😧.
 

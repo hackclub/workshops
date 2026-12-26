@@ -38,7 +38,7 @@ We're going to use Replit, a free, online coding editor, to create the project. 
 
 Once your repl spins up, let's do this!
 
-<img src="https://media2.giphy.com/media/62PP2yEIAZF6g/giphy.gif" width="380" alt="Cool Gif">
+<img src="https://cdn.hackclub.com/01a2b488-0f07-77e8-b9e8-696ef1c9a373/giphy.gif" width="380" alt="Cool Gif">
 
 ### Importing Libraries
 
@@ -87,7 +87,7 @@ The variable `colorNum` is the index we are starting at with the array of "color
 
 Next, let's initialize the turtle.
 
-<img src="https://media.tenor.com/images/3dda08893f64e5e4437dc3ba93cad5b9/tenor.gif" width="380" alt="Turtle Gif">
+<img src="https://cdn.hackclub.com/01a2b488-0392-7742-b6b5-221f325e06e6/tenor.gif" width="380" alt="Turtle Gif">
 
 After everything you wrote, at the bottom of the file, add:
 
@@ -212,7 +212,7 @@ Just like how we drew the square, we're drawing the 3 sides of the triangle.
 
 ## Finishing Up the Shapes
 
-<img src="https://media1.tenor.com/images/46422729dc9ecd6898203ef13b3d9985/tenor.gif?itemid=15700153" width="380" alt="Almost There Gif">
+<img src="https://cdn.hackclub.com/01a2b488-04d1-7bc2-b506-b3f910bbfdb8/tenor.gif" width="380" alt="Almost There Gif">
 
 We are done making the shapes, but that's useless if we can't switch between them! Let's add that.
 
@@ -296,7 +296,7 @@ def switchColor(x, y):
 
 ## Clicking On Screen
 
-<img src="https://media3.giphy.com/media/hCfESQ8r1eBOg/giphy.gif" width="380" alt="Clicking Screen Gif">
+<img src="https://cdn.hackclub.com/01a2b488-0ff9-7cab-b412-733b8ec973d1/giphy.gif" width="380" alt="Clicking Screen Gif">
 
 We're almost done! Now, we want to add some code that will handle the user clicking on the screen to draw something. At the bottom of the file, after every function, add:
 
@@ -351,7 +351,7 @@ These two lines make our turtle program run.
 
 You are done! Congrats!
 
-<img src="https://media2.giphy.com/media/26u4lOMA8JKSnL9Uk/giphy.gif" width="380" alt="Done Gif">
+<img src="https://cdn.hackclub.com/01a2b488-1823-755c-a454-6de71714d970/giphy.gif" width="380" alt="Done Gif">
 
 <details>
 

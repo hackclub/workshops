@@ -40,11 +40,11 @@ First of all, what *is* Git, and why do we need it? To start, Git and Github are
 3.  If you don't know what the "Add .gitignore" option is, then just leave it set to "None".
 4.  And lastly, you can optionally set a license. You can use any license you want, or none at all, but do know that if you don't set a license, then nobody is allowed to use and improve upon your code in their own projects. I personally like to use an open source license, such as the [MIT License](https://choosealicense.com/licenses/mit/), which allows others to use my code in their projects if they wish.
 
-![Image showing the create repository page](https://github.com/bunnybunnybun/Python-GTK4-Tutorial/blob/main/images/create-repository.png?raw=true)
+![Image showing the create repository page](https://cdn.hackclub.com/01a2b495-a06a-7f5b-9cd5-9791f107a2fd/create-repository.png)
 
 -   Now copy the URL of your repository, you will need this soon!
 
-![Image showing where to copy repository URL.](https://github.com/bunnybunnybun/Python-GTK4-Tutorial/blob/main/images/copy-repostiory-url.png?raw=true)
+![Image showing where to copy repository URL.](https://cdn.hackclub.com/01a2b495-a82b-7a64-bdf9-0e2136b1f883/copy-repostiory-url.png)
 
 So you have a repository on Github, but you also need to have Git installed on your computer. To install it, follow the instructions for your operating system:
 

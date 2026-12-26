@@ -17,7 +17,7 @@ All the source files for this tutorial can be
 [found here](https://github.com/KaiPereira/build-a-devboard), so if you need
 any help, feel free to resort to the repository!
 
-![Finished RP2040 devboard](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250930162537.png)
+![Finished RP2040 devboard](https://cdn.hackclub.com/01a2b49e-486a-78d9-8348-ec5139a0b44b/Pasted-20image-2020250930162537.png)
 
 Now let's start off with the basic question, what's an SoC! An SoC or system
 on chip, basically has all the basic components like SRAM, processors, USB
@@ -41,8 +41,8 @@ everything for when you get it actually manufactured.
 
 *This is how our schematic will look when done the tutorial:*
 
-![Finished schematic](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250930162101.png)
+![Finished schematic](https://cdn.hackclub.com/01a2b49e-513a-71ad-bee5-9ab3b135b5b2/Pasted-20image-2020250930162101.png)
 
 *And this is the PCB editor:*
 
-![PCB editor](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250930162139.png)
+![PCB editor](https://cdn.hackclub.com/01a2b49e-58da-7743-a498-3cc862e95916/Pasted-20image-2020250930162139.png)

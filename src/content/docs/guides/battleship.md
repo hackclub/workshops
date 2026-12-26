@@ -27,7 +27,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 In this workshop, we're going to make a fully-functional implementation of the popular game Battleship, in C#! Ready to get started?
 
-<img src="https://media.tenor.com/images/b9fa70678047d351c42397a375b222e9/tenor.gif" width="400" alt="Battleship Gif">
+<img src="https://cdn.hackclub.com/01a2b487-4abe-7fdd-8d8e-4dca13ae7aca/tenor.gif" width="400" alt="Battleship Gif">
 
 Final Demo and Code
 
@@ -41,7 +41,7 @@ Don't worry if you've never written C# before. As long as you've written code in
 
 ## Initializing the Board
 
-<img src="https://media4.giphy.com/media/oF5oUYTOhvFnO/200.gif" width="400" alt="Spongebob Gif">
+<img src="https://cdn.hackclub.com/01a2b487-4d4f-7bda-b859-516d1983ab5c/200.gif" width="400" alt="Spongebob Gif">
 
 When your repl spins up, you should see this code already added in the `main.cs` file:
 
@@ -99,7 +99,7 @@ Random is a library built in to C# that lets us easily generate random values. S
 
 ## Ship Placement
 
-<img src="https://media1.giphy.com/media/jUwpNzg9IcyrK/giphy.gif" width="400" alt="Homer Simpson Gif">
+<img src="https://cdn.hackclub.com/01a2b487-4e58-7230-a99c-d2a2c153f7d0/giphy.gif" width="400" alt="Homer Simpson Gif">
 
 Time to place the ship on the board. But where is the ship going to be placed? Well, this is where the `Random` object we created earlier comes in handy. Under all of the code you just wrote, but still in the `Main` function, add:
 
@@ -192,7 +192,7 @@ Here, we're creating 3 integer variables to track the ship pieces, the ship hits
 
 ## Guessing
 
-<img src="https://media4.giphy.com/media/26tjZRQ4mAgj4L3TW/source.gif" width="400" alt="Simpsons Guessing Gif">
+<img src="https://cdn.hackclub.com/01a2b487-5501-79fd-86a7-07597d910f46/source.gif" width="400" alt="Simpsons Guessing Gif">
 
 Guessing is the main part of this game. So, let's add that functionality!
 
@@ -387,7 +387,7 @@ The program won't break out of the loop until the user wins the game, so we know
 
 ## Drawing the Board
 
-<img src="https://media0.giphy.com/media/fX8mSey5xMn3Q5x4E9/giphy.gif" width="400" alt="Drawing Gif">
+<img src="https://cdn.hackclub.com/01a2b487-4f59-7fed-961b-a93180122f19/giphy.gif" width="400" alt="Drawing Gif">
 
 Now, let's write the long-awaited `drawBoard()` method!
 
@@ -479,7 +479,7 @@ Here, we:
 
 ## You're done!
 
-<img src="https://hips.hearstapps.com/digitalspyuk.cdnds.net/16/45/1478516949-testify.gif" width="400" alt="Bart Simpson Gif">
+<img src="https://cdn.hackclub.com/01a2b487-5066-7de6-99d4-fde64ed30c83/1478516949-testify.gif" width="400" alt="Bart Simpson Gif">
 
 I sunk your battleship! Wait, wrong line. I mean you've finished the workshop! That sounds better.
 

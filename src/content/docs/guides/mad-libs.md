@@ -27,7 +27,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Mad Libs is a fun game to play with friends (KEEP THE RESPONSES PG!), so let's create our own. Don't worry, I'll walk you through it, so you can become the world's second funniest person (I'm the first).
 
-<img src="https://media.tenor.com/images/2801410c4dff2f169ebedddacb55dc70/tenor.gif" width="400" alt="Kirby Gif">
+<img src="https://cdn.hackclub.com/01a2b487-c435-71e3-829a-f656a9411655/tenor.gif" width="400" alt="Kirby Gif">
 
 Check out the demo and final code!
 
@@ -76,7 +76,7 @@ class Program
 
 Let's read the text file. We gotta get the prompt out of there! This will be within our main function right after welcoming the user.
 
-<img src="https://media1.tenor.com/images/dd8ffb18e3d4ac5f5b20ab19141e8fcd/tenor.gif?itemid=15407882" width="600" alt="Homer Reading Gif">
+<img src="https://cdn.hackclub.com/01a2b494-e5b2-7824-abba-6d9efd7f769d/tenor.gif" width="600" alt="Homer Reading Gif">
 
 ```csharp
 while(true)
@@ -99,7 +99,7 @@ while(true)
 
 Next, let's create a for loop to go through the `prompt` string. This better be a good prompt!
 
-<img src="https://media3.giphy.com/media/Qz6KmDIRiQTfy/source.gif" width="600" alt="Snoopy Happy Gif">
+<img src="https://cdn.hackclub.com/01a2b494-e5fb-77af-80ab-1621a6738916/source.gif" width="600" alt="Snoopy Happy Gif">
 
 ### For Loop
 
@@ -182,7 +182,7 @@ while(true)
 
 We have some final statements for this section.
 
-<img src="https://media1.giphy.com/media/VEzlrMWk3F7uuFuRSq/giphy.gif" width="600" alt="Kermit Gif">
+<img src="https://cdn.hackclub.com/01a2b494-e654-7167-a607-db25cc06a838/giphy.gif" width="600" alt="Kermit Gif">
 
 This code is right after the while loop we just wrote.
 
@@ -238,7 +238,7 @@ We are just printing lines to seperate the prompt for organization and then prin
 
 Another one. Another one. Another one. Maybe another one. Alright final one. Maybe.
 
-<img src="https://media3.giphy.com/media/xThuWcZzGnonnG3ayQ/source.gif" width="600" alt="Another One Gif">
+<img src="https://cdn.hackclub.com/01a2b494-ef97-74cc-b3bd-f02486c94015/source.gif" width="600" alt="Another One Gif">
 
 ### Asking the User to Play Again
 

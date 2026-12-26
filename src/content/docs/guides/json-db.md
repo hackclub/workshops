@@ -53,7 +53,7 @@ npm init --yes
 npm [i/install] express cors
 ```
 
-![Initialize npm and install dependencies](https://web.archive.org/web/20240628000854im_/https://cloud-2m3vf7nmm.vercel.app/1npm-install-deps.png)
+![Initialize npm and install dependencies](https://cdn.hackclub.com/01a2b489-3d3b-7443-844c-60199ca042aa/1npm-install-deps.png)
 
 You can safely ignore the warnings, they're not important to our project!
 
@@ -84,7 +84,7 @@ app.listen(PORT, () => {
 
 Now, let's run this! Hit the big green run button on the top of your editor to do so:
 
-![Run program](https://web.archive.org/web/20240628000853im_/https://cloud-2m3vf7nmm.vercel.app/5run.png)
+![Run program](https://cdn.hackclub.com/01a2b489-51ac-78ed-912a-8d863a883475/5run.png)
 
 Awesome! We'll head over to [hoppscotch](https://hoppscotch.io/) to finish up this basic server. Hoppscotch is an awesome website to send HTTP requests to a remote server! Let's sent a GET request the root (`/`) of our server.
 
@@ -92,7 +92,7 @@ Copy the URL of your repl (in the format: `https://PROJECTNAME.YOURUSERNAME.repl
 
 In the screenshot below, I've copied in the URL of my REPL (in the format: `https://<PROJECT_NAME>.<USERNAME>.repl.co`) and set the request type to GET.
 
-![Request](https://web.archive.org/web/20240628000916im_/https://cloud-2m3vf7nmm.vercel.app/3request.png)
+![Request](https://cdn.hackclub.com/01a2b489-6f5f-7a5e-885c-b4d36db4f121/3request.png)
 
  Finally, hit `Send`! You should get a plain response like so:
 

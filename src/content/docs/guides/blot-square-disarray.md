@@ -21,7 +21,7 @@ imported: true
 
 Let's something like draw this:
 
-<img alt="square disarray" src="https://cloud-qogbw3upi-hack-club-bot.vercel.app/0260524306-bcaf04e7-a00e-4f98-aaed-01eeebf2c79c.webp" width="50%"/>
+<img alt="square disarray" src="https://cdn.hackclub.com/01a2b487-b7d7-7ba7-a81c-cedbba1f0b49/0260524306-bcaf04e7-a00e-4f98-aaed-01eeebf2c79c.webp" width="50%"/>
 
 # Setting Up Workarea
 

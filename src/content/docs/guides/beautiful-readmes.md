@@ -53,7 +53,7 @@ Pictures also lighten up an area that might otherwise be dominated by text. Nobo
 
 If you really want to lighten stuff up, add a gif! GitHub Flavored Markdown supports it.
 
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjJ6bXJ0emVheXoxdGw5b2Y5Mm8xNWFka3kxemc3Zjk3NHo4MHpuaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3o7aCPLAT9ZbS4VBHa/giphy.gif" width="25%" alt="Yes... maybe... yes... yes... yes... yes... NO!!"/>
+<img src="https://cdn.hackclub.com/01a2b487-526c-7168-8902-34873042cf62/giphy.gif" width="25%" alt="Yes... maybe... yes... yes... yes... yes... NO!!"/>
 
 ### 2. How to Use Headers (like this one!)
 

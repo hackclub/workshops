@@ -15,10 +15,10 @@ imported: true
 
 ## Set up
 
-1. Go to [editor.p5js.org](https://editor.p5js.org/). ![The p5.js web editor, with an arrow pointing at Sign up in the top-right corner](https://ghostship.hackclub.com/media/accountmake.png) Click **Sign up** in the top-right corner to make an account.
-2. Fill in a user name, email, and password, or log in with GitHub or Google. ![The p5.js Sign Up form](https://ghostship.hackclub.com/media/account.png) It only asks for the minimum (a user name, an email, and a password), and only your user name shows up next to your sketches, so a nickname is fine.
-3. Click the pencil next to the made-up sketch name at the top and type your own. ![The p5.js editor, with an arrow pointing at the sketch name and its pencil icon](https://ghostship.hackclub.com/media/name.png) Name your project!
-4. Here's how the editor works: ![The p5.js editor with five numbered parts](https://ghostship.hackclub.com/media/1234.png)
+1. Go to [editor.p5js.org](https://editor.p5js.org/). ![The p5.js web editor, with an arrow pointing at Sign up in the top-right corner](https://cdn.hackclub.com/01a2b494-f2e3-7e61-a28d-3d7aab585c6d/accountmake.png) Click **Sign up** in the top-right corner to make an account.
+2. Fill in a user name, email, and password, or log in with GitHub or Google. ![The p5.js Sign Up form](https://cdn.hackclub.com/01a2b494-fc36-7708-bc89-8cba82a6a87a/account.png) It only asks for the minimum (a user name, an email, and a password), and only your user name shows up next to your sketches, so a nickname is fine.
+3. Click the pencil next to the made-up sketch name at the top and type your own. ![The p5.js editor, with an arrow pointing at the sketch name and its pencil icon](https://cdn.hackclub.com/01a2b495-07bd-747f-9873-26d78576739d/name.png) Name your project!
+4. Here's how the editor works: ![The p5.js editor with five numbered parts](https://cdn.hackclub.com/01a2b495-13da-7eac-a7f4-3bac06de90f8/1234.png)
    1. **Run:** runs your code.
    2. **Stop:** stops it.
    3. **Code:** where you write your sketch.

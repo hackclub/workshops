@@ -34,7 +34,7 @@ That totals to 30 pins.
 
 Lets take a look at the raspberry pi pico.
 
-![pico](https://raw.githubusercontent.com/hackclub/highway/main/app/assets/images/pico-pinout.svg)
+![pico](https://cdn.hackclub.com/01a2b496-27fd-7ae0-b73e-9bdd3235fa2d/pico-pinout.svg)
 
 Wait a minute, the Pico only has 26 General Purpose Input Output(GPIO) pins!
 
@@ -65,29 +65,29 @@ First of all, you are not trying to make a perfect square, you are trying to get
 
 First let me show you this 16x4 matrix(pretend its an actual schematic, im not bothered to show yall how to do it in kicad)
 
-![amongus](https://raw.githubusercontent.com/hackclub/highway/main/app/assets/images/drm.png)
+![amongus](https://cdn.hackclub.com/01a2b496-306e-75b4-8097-768594ea3cf1/drm.png)
 
 Then we take every other column and move it down
 
-![koji](https://raw.githubusercontent.com/hackclub/highway/main/app/assets/images/drm1.png)
+![koji](https://cdn.hackclub.com/01a2b496-380f-78b3-bf83-f8951609c0fc/drm1.png)
 
 now squish it into a cube
 
-![anicetus](https://raw.githubusercontent.com/hackclub/highway/main/app/assets/images/drm2.png)
+![anicetus](https://cdn.hackclub.com/01a2b496-41c9-75e8-b15e-c6542e8f8303/drm2.png)
 
 hey look its a cube now. Lets draw our rows and columns
 
-![funny](https://raw.githubusercontent.com/hackclub/highway/main/app/assets/images/drm3.png)
+![funny](https://cdn.hackclub.com/01a2b496-4a87-7dcc-b924-5ad86f48dbab/drm3.png)
 
 Okay so i made the bottom 4 rows a diff colour because now we are going to go into the slightly more confusing part and having a diff colour should hopefully make it a bit easier for you to visualise this
 
 Okay so now we are going to split our columns back up to how they were before, but make sure the columns all stay connected
 
-![/darren](https://raw.githubusercontent.com/hackclub/highway/main/app/assets/images/drm4.png)
+![/darren](https://cdn.hackclub.com/01a2b496-52fa-7ce6-9140-f47058ca1114/drm4.png)
 
 Now push the columns back up. Dont worry if you can't learn this. My head hurts too from looking at it
 
-![/darren](https://raw.githubusercontent.com/hackclub/highway/main/app/assets/images/drm5.png)
+![/darren](https://cdn.hackclub.com/01a2b496-5a79-73f3-b2a5-9645469f13bc/drm5.png)
 
 Boom. Every other physical column uses the second set of rows so it can be put on the same matrix column.
 

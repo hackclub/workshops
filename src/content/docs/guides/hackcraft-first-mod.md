@@ -47,7 +47,7 @@ Now, lets launch the game for the first time! You can find the launch profiles i
 
 There should be a client and server profile, click on the green play button next to the label that reads "Minecraft Client".
 
-![Run Minecraft](https://hackcraft.hackclub.com/images/run-mc.webp)
+![Run Minecraft](https://cdn.hackclub.com/01a2b488-96e1-7a78-85a0-b35dbef8c1fe/run-mc.webp)
 
 Your game should now launch! Remember that everytime you make changes in your code and want to test it, you must relaunch Minecraft.
 

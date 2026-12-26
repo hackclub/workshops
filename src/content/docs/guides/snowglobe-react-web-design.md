@@ -16,7 +16,7 @@ imported: true
 
 In this guide, you'll build a personal website in React that actually looks like someone made it, not like every other template on the internet. You'll learn the React basics (components, props, and state) while making real design choices: your colors, your sizes, your fonts, the story your site tells, and how it moves and sounds. By the end (about 3-4 hours), you'll have a site that is very much yours, live on the internet, with a README that's ready to ship.
 
-![four example color palettes from the website design guide](https://snowglobe.hackclub.com/imgs/react-web-design.jpg)
+![four example color palettes from the website design guide](https://cdn.hackclub.com/01a2b495-49f3-7ba4-a81d-eebea5139e87/react-web-design.jpg)
 
 Keep these open in another tab, you'll be flipping back to them a lot:
 

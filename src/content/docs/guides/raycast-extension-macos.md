@@ -36,8 +36,8 @@ Raycast has a few built in tools that make it super easy to make an extension.
 
 Run the "Create Extension" command to get started. In the popup that shows, enter some details about your extension. I'm creating an extension to check the weather, so I'll do that. I'll use the "Show Detail" template:
 
-![create an extension, pt. 1](https://raw.githubusercontent.com/hackclub/cmd-k/main/static/guide/mac/create-1.png)
-![create an extension, pt. 1](https://raw.githubusercontent.com/hackclub/cmd-k/main/static/guide/mac/create-2.png)
+![create an extension, pt. 1](https://cdn.hackclub.com/01a2b4aa-c190-7b7f-986a-ebb04c1d60e3/create-1.png)
+![create an extension, pt. 1](https://cdn.hackclub.com/01a2b4aa-c929-71f8-ba37-69fe364ca53e/create-2.png)
 
 No worries if it isn't perfect, You can edit these in `package.json` after.
 
@@ -71,8 +71,8 @@ You can actually stop this script with `control + c`, and the extension will sti
 
 Let's go back to Raycast, if you search up run your command, it should appear and say "Hello World"!
 
-![your command in Raycast](https://raw.githubusercontent.com/hackclub/cmd-k/main/static/guide/mac/command.png)
-![your command running](https://raw.githubusercontent.com/hackclub/cmd-k/main/static/guide/mac/hello-world.png)
+![your command in Raycast](https://cdn.hackclub.com/01a2b4aa-d195-71fe-a2e6-c0aec9c50aa3/command.png)
+![your command running](https://cdn.hackclub.com/01a2b4aa-db36-7818-97e2-893bf45167c1/hello-world.png)
 The green drive icon means that `npm run dev` is active.
 
 ## Write the code
@@ -138,7 +138,7 @@ The rest is pretty standard JavaScript, we're just using `fetch` to get data fro
 
 Finally, we use Raycast's `<Detail>` component to show stuff to the screen.
 
-![the weather extension showing up in Raycast](https://raw.githubusercontent.com/hackclub/cmd-k/main/static/guide/mac/weather.png)
+![the weather extension showing up in Raycast](https://cdn.hackclub.com/01a2b4aa-e20d-7291-b91e-8f578411e432/weather.png)
 
 ## Check out the Raycast examples and documentation
 

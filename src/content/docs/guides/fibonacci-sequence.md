@@ -245,7 +245,7 @@ wn.exitonclick()
 
 ## Voila!
 
-![You did it](https://media.giphy.com/media/d2Z9QYzA2aidiWn6/giphy.gif)
+![You did it](https://cdn.hackclub.com/01a2b488-7c78-7ec7-8c57-88a48a568ad4/giphy.gif)
 
 You did it! You just created history's most amazing graph generation application for mathematics, in only around 80 lines of code!
 

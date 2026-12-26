@@ -19,10 +19,10 @@ First, define what type of flight controller you want: for a rocket or a drone? 
 
 To start, create a new repository on GitHub and add two folders: `hardware` and `software`. These folders will hold most of the project files. Then, create a new KiCad project inside the `hardware` folder.
 
-![Folder Structure](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/2937dfbe0936703899cece511669a0edc54c7efd_folder-structure.webp)
+![Folder Structure](https://cdn.hackclub.com/01a2b496-6fde-797a-8570-0c32d4c75834/2937dfbe0936703899cece511669a0edc54c7efd_folder-structure.webp)
 (Folder structure)
 
-![KiCad Project Files](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/02816d068a1a60959bb0e6365f396a702800f679_kicad-project-files.webp)
+![KiCad Project Files](https://cdn.hackclub.com/01a2b496-7816-7272-bedf-93185345aa21/02816d068a1a60959bb0e6365f396a702800f679_kicad-project-files.webp)
 (KiCad project files)
 
 ## Feature Definition
@@ -57,11 +57,11 @@ Now, after checking off one of the features, we need to tackle the three others.
 
 After choosing servos, we need to know how to control them. Most hobby servos use `PWM (Pulse Width Modulation)`—a method of control where the microcontroller sends rapid on/off pulses, and the pulse width (duration) determines the servo's position.
 
-![Servo PWM Signal](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/fbba5610e535e0bd7dd9061bdb1bca6f9520b912_servo-pwm-50hz.webp)
+![Servo PWM Signal](https://cdn.hackclub.com/01a2b496-8234-7a77-8ca1-968be0b11bb8/fbba5610e535e0bd7dd9061bdb1bca6f9520b912_servo-pwm-50hz.webp)
 
 The `duty cycle` is the percentage of the period that the signal is high (on).
 
-![PWM Duty Cycle](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/dfa58b42380f88635d4898510995f8d17621203a_pwm-duty-cycle.webp)
+![PWM Duty Cycle](https://cdn.hackclub.com/01a2b496-8c56-77b8-9ba3-5420c4f21b56/dfa58b42380f88635d4898510995f8d17621203a_pwm-duty-cycle.webp)
 
 ## What about the sensors and microcontroller?
 
@@ -105,13 +105,13 @@ Now that we've specified what functionality we need, we need to select the chips
 
 Go to their website (https://www.ti.com/), select "Products", then "Battery Management ICs", and finally "Battery Charging ICs". Here you can find all sorts of battery charging chips to fit your requirements for future projects.
 
-![TI Battery Charger Page](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/d6432723b54aa82475fc61680db8eb9416ea0036_ti-battery-charger-page.webp)
+![TI Battery Charger Page](https://cdn.hackclub.com/01a2b496-9688-781a-96c0-0d9f49b199f3/d6432723b54aa82475fc61680db8eb9416ea0036_ti-battery-charger-page.webp)
 
 After looking around a bit, I found the `BQ25883`. It's a 2-cell Li-Ion/LiPo charger (which meets our requirement). You could add a more complicated battery charger if you want more cells/power, but they take up more space and are more complex to route.
 
 For the regulators, go back to the TI main page, then navigate to "Power Management," then "DC/DC Power Modules." Here you can find all the regulators you would ever need, complete with excellent datasheets.
 
-![TI DC/DC Power Modules](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/5485b44bfcbdf47c671d59768d9c9ed748152a25_ti-dcdc-power-modules.webp)
+![TI DC/DC Power Modules](https://cdn.hackclub.com/01a2b496-9ee7-7705-a378-d255846209b3/5485b44bfcbdf47c671d59768d9c9ed748152a25_ti-dcdc-power-modules.webp)
 
 Here is where we can choose the right regulators for our needs. For this tutorial, we are going to use the `TPS63070`, which supports 2–16V input and can output a steady 5V with high current for the servos.
 
@@ -218,50 +218,50 @@ Now after creating both of those files, in your favorite IDE, edit `lcsc.txt` wi
 
 For example, let's say I want to add a USB-C port from LCSC. Go to [`www.lcsc.com`](www.lcsc.com) and search for USB-C.
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/6d46cca468d8ed4fca37d81d019dec3b15a68818_lcsc.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-a8d8-7b1c-be8e-bac9b2b3c323/6d46cca468d8ed4fca37d81d019dec3b15a68818_lcsc.webp)
 
 After searching, I found a good part with large stock (important!), so I then copy the part number (always starts with C followed by numbers, and it's under the name) into `lcsc.txt`.
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/ec20447082d2df2c068cad1a7c7b04b4d912da83_lcsc_usbc.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-b1e4-78d0-9058-6e76a4c64d92/ec20447082d2df2c068cad1a7c7b04b4d912da83_lcsc_usbc.webp)
 
 It should look like this:
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/03e6a4678418f95bffe676e614429fed3ac59192_lcsc_txt.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-b8ef-7369-8c6f-81e5c1c8d6ac/03e6a4678418f95bffe676e614429fed3ac59192_lcsc_txt.webp)
 
 Then run the Python script to convert that part number into a KiCad library. **IMPORTANT: YOU NEED TO RUN THE SCRIPT EVERY TIME YOU UPDATE `lcsc.txt`.** If you get an error that you can't find `lcsc.txt`, make sure to run the file from the root of your project or add arguments to specify the path of the library/lcsc txt file.
 
 If you have done everything correctly, you should have something that looks like this:
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/eb221640fbec7f23837dc4350dbde769145734ef_lcsc_script.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-c16e-7a22-9169-1dd648e4b491/eb221640fbec7f23837dc4350dbde769145734ef_lcsc_script.webp)
 
 If in the future you get an error that the script couldn't find/parse a 3D model, those errors are safe to ignore as you can add the 3D model later. However, if the script can't find/parse a footprint for a specific part, then you should probably find another one on LCSC.
 
 After running the script for the first time, add the library to your KiCad project and also the footprint library (the folder that ends with .pretty). It should look like this when you are done.
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/6ff011c0b1db3493e8e85328a2df286e34758770_kicad_symbol.webp)
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/dd6687dfd4dd4d8d7b79465750410fc3791abf5e_kicad_footprint.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-c912-7173-a50e-566222db71f2/6ff011c0b1db3493e8e85328a2df286e34758770_kicad_symbol.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-d045-7909-8878-78192e1ed7b5/dd6687dfd4dd4d8d7b79465750410fc3791abf5e_kicad_footprint.webp)
 
 Then after that's done, go into your schematic and search for "lcsc". You should find the library with the USB-C connector (or whatever other part you imported).
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/365f855c838d8320b564685aa93b370a484c82bc_kicad_usbc.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-d9b0-7e67-b87d-0a7e67c90dda/365f855c838d8320b564685aa93b370a484c82bc_kicad_usbc.webp)
 
 Keep in mind that there are some parts that KiCad already has, such as `STM32F722RETx`, but there are others like the IMU that you will have to import.
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/393b4eb069231176b8eb76e7b6d6661feb93cd74_kicad_pre.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-e17f-7573-9124-0cc189bb9fdd/393b4eb069231176b8eb76e7b6d6661feb93cd74_kicad_pre.webp)
 
 After finding the components on LCSC, my `lcsc.txt` looks like this:
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/64678d6f38b1e93c7c600222c4fe9a170c59b229_lcsc_done.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-e89a-709b-9581-9209f70053dd/64678d6f38b1e93c7c600222c4fe9a170c59b229_lcsc_done.webp)
 
 Now run the script again. Once it's done, go back to KiCad and add in all of the components (you may have to reopen the choose parts screen for the LCSC library to update).
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/5aa0d43b29d3966bb755930400ec9a955a36033b_kicad_start.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-f017-7c48-8402-50bcc72e5359/5aa0d43b29d3966bb755930400ec9a955a36033b_kicad_start.webp)
 
 ## USB-C and Power
 
 Now let's start wiring up the power components and USB-C. It's always good practice to start wiring the components that would be used first. In this case, it would be USB-C as it is going to receive voltage, then the battery connector as that voltage from USB-C is going to directly charge the battery. If there is no USB-C, then the battery will provide voltage, followed by the 2 regulators. Again, you can wire each component up in whatever order. I just do it like this to be a bit more organized.
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/3cef224c168e7de4e92507c1ede446f3412a80ef_usbc.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b496-f91e-75cd-9eb8-544c32ae5530/3cef224c168e7de4e92507c1ede446f3412a80ef_usbc.webp)
 
 This is the USB-C connector. As you can see, it has a lot of pins, but don't worry if you don't know what all of those mean. Here's a quick explanation:
 
@@ -274,7 +274,7 @@ This is the USB-C connector. As you can see, it has a lot of pins, but don't wor
 
 Now with that information in mind, when you finish wiring up the USB-C connector, it should look like this:
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/159720619db037c2cf9504c755cb985c189212e3_usbc_done.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b497-0296-7470-ba54-ca9503fc3604/159720619db037c2cf9504c755cb985c189212e3_usbc_done.webp)
 
 I used net labels to organize it better so that we don't have spaghetti cables all over the schematic.
 
@@ -286,15 +286,15 @@ To access the datasheet for any component in KiCad, simply click on the componen
 
 Opening the datasheet for the battery charger, we are greeted with this:
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/4c28f281f13aebe8a9dbdd0ca940b8e641243f0b_datasheet_bat.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b497-0b65-7b11-8076-6e01c8f4cc80/4c28f281f13aebe8a9dbdd0ca940b8e641243f0b_datasheet_bat.webp)
 
 This may look intimidating as there are 86 pages of letters, numbers, formulas, and graphs. However, there is one section that is valuable to us called `Application and Implementation`. This section basically gives us a reference schematic on how to use said chip. We can use the sidebar or table of contents to locate that section. You should see this:
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/e349d5af31c995f344ab90e6e34ae9a9a47b714c_datasheet_sch.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b497-153a-76c4-9909-cbc7813eedf0/e349d5af31c995f344ab90e6e34ae9a9a47b714c_datasheet_sch.webp)
 
 This is the schematic for a specific implementation, and we can see below that there is a table that describes it:
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/5228fe7ee112b60df9369d919467b205e6f17e1b_datasheet_table.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b497-1fd7-7faa-8d98-c47caf39f262/5228fe7ee112b60df9369d919467b205e6f17e1b_datasheet_table.webp)
 
 Here we can see the different parameters that influence the design of the schematic above. It is important to understand what each of these values means to determine if the schematic works for your specific needs.
 
@@ -308,7 +308,7 @@ Here we can see the different parameters that influence the design of the schema
 
 These parameters determine the specific resistor and capacitor values needed in the schematic. If we scroll down further in the datasheet, we can see the calculations needed to determine the inductor and capacitor values:
 
-![LCSC Search](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/9ea846f444e104f74bf68ad5cce77f6c93758de5_datasheet_calc.webp)
+![LCSC Search](https://cdn.hackclub.com/01a2b497-298c-7b5e-8b30-297da9a0ca8b/9ea846f444e104f74bf68ad5cce77f6c93758de5_datasheet_calc.webp)
 
 If you need a chip that has a reference schematic that doesn't fit your needs, then you need to do some calculations in order to get the right component values. However, usually you don't have to do that.
 
@@ -316,7 +316,7 @@ If you need a chip that has a reference schematic that doesn't fit your needs, t
 
 If you haven't noticed already, the chip can be connected to a host through some pins called SDA, SCL, INT, CE, and PG. If you don't know what they do or want to know what they mean, there's a section in the datasheet called `Pin Configuration and Functions` that goes into detail about what each pin does.
 
-![Datasheet Pin Configuration](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/f011cba7b3ac4e3753242034df4e72215f2feb0a_datasheet_pin_config.webp)
+![Datasheet Pin Configuration](https://cdn.hackclub.com/01a2b497-3301-7be3-8f53-0871de8c54b5/f011cba7b3ac4e3753242034df4e72215f2feb0a_datasheet_pin_config.webp)
 
 Here we can see that for those pins there are descriptions like `active low`, `open drain`, and `I2C`. Let's break down what these terms mean:
 
@@ -414,17 +414,17 @@ We will not be connecting the USB to the battery charging chip as we need to con
 
 Now that we know that the schematic suits our needs, we can start copying it in KiCad. When copying a schematic from a datasheet, any pins that can be connected externally should use `Net Labels` like so (obviously with the pull-up resistors added later):
 
-![Net Labels Example](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/98a8cd4ec01d8601acdc01184249e973e61c6861_net_labels_example.webp)
+![Net Labels Example](https://cdn.hackclub.com/01a2b497-3c1f-78d6-9dc2-30a310b2c2cb/98a8cd4ec01d8601acdc01184249e973e61c6861_net_labels_example.webp)
 
 Also, because we are dealing with power, we have to use `separate grounds` such as `power ground` and `digital ground`. Usually, for most chips, we will use the digital ground. However, sometimes we have to work with power components and need to have a cleaner ground reference. In the datasheet, you can see that there are different symbols for ground.
 
 **Digital ground** is used for all the digital components like microcontrollers, sensors, and logic chips. Digital circuits switch on and off rapidly, creating noise on the ground plane. This is fine for digital circuits since they only care about HIGH (1) or LOW (0), not the exact voltage.
 
-![Digital Ground Symbol](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/e749ca5629229308a49ba2be4295e5ca1dde2fc0_digital_ground_symbol.webp)
+![Digital Ground Symbol](https://cdn.hackclub.com/01a2b497-46cf-7173-80e1-39f195abc290/e749ca5629229308a49ba2be4295e5ca1dde2fc0_digital_ground_symbol.webp)
 
 **Power ground** is used for high-current circuits like motor drivers, charging circuits, and voltage regulators. These circuits can draw lots of current, creating voltage drops and noise in the ground connections. Keeping them separate prevents this noise from affecting sensitive circuits.
 
-![Power Ground Symbol](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/1f9b90df2a7fc0b422e6369a6ce3972f6bde3b4d_power_ground_symbol.webp)
+![Power Ground Symbol](https://cdn.hackclub.com/01a2b497-5179-7503-8075-bd7a6df9c1af/1f9b90df2a7fc0b422e6369a6ce3972f6bde3b4d_power_ground_symbol.webp)
 
 #### Why Separate Them?
 
@@ -434,7 +434,7 @@ The trick is to keep these grounds separate on the PCB traces but connect them t
 
 Now wire up the rest of the schematic, and you should end up with something similar to this:
 
-![Battery Charger Schematic Complete](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/58ba37abb0a047fa5eea159c5f8ca476629c82ac_battery_charger_complete.webp)
+![Battery Charger Schematic Complete](https://cdn.hackclub.com/01a2b497-5a8b-7813-abf2-6c07cb1b02c2/58ba37abb0a047fa5eea159c5f8ca476629c82ac_battery_charger_complete.webp)
 
 Note the mess, but I have different ground names for PGND and GND, although I used the same symbol. I added a battery screw terminal and also connected the battery ground to PGND, and I also shorted PGND and GND. I plan on connecting PGND and GND on the bottom of the thermal pad (this is actually the EP/Pin 25, but in the end I removed PGND and used only GND for simplicity).
 
@@ -444,17 +444,17 @@ Now after finishing the battery charger, I am going to start wiring up the regul
 
 Apply the same methodology as wiring up the battery charger: look up the datasheet, go to the `Application and Implementation` section, and look at the schematic. In this case, there are 2 schematics:
 
-![TPS63070 Adjustable Application](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/d563f4ddeff3b72f081a77601c4f33f277bc570f_tps63070_adjustable.webp)
+![TPS63070 Adjustable Application](https://cdn.hackclub.com/01a2b497-631d-7ee7-adea-fd5910974b44/d563f4ddeff3b72f081a77601c4f33f277bc570f_tps63070_adjustable.webp)
 A typical application that can be adjusted depending on your needs.
 
 And if you scroll down a bit more:
-![TPS63070 Fixed Voltage Application](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/586f44f95da873cbd7a0c3eaba996dda57b91af7_tps63070_fixed.webp)
+![TPS63070 Fixed Voltage Application](https://cdn.hackclub.com/01a2b497-6d2e-7842-a099-6e27e5722a42/586f44f95da873cbd7a0c3eaba996dda57b91af7_tps63070_fixed.webp)
 
 Another typical application, but this time it outputs a fixed voltage.
 
 Really, the only difference is that for the adjustable version, there's a `voltage divider`—a pair of resistors that can be used to create a voltage less than or equal to the input voltage:
 
-![Voltage Divider Circuit](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/4e405900e8a68972df11b37104da2234747800e2_voltage_divider_circuit.webp)
+![Voltage Divider Circuit](https://cdn.hackclub.com/01a2b497-762f-7350-bf17-2a8a653a34cf/4e405900e8a68972df11b37104da2234747800e2_voltage_divider_circuit.webp)
 
 In the fixed version, we don't use a voltage divider so it stays at 5V (it's predetermined in the chip).
 
@@ -463,13 +463,13 @@ In our case, we are going to use the fixed version as it uses fewer components a
 ## TIP
 
 When wiring things based on schematics, make sure to use the recommended size capacitor/inductor values (if mentioned) and set it in KiCad like so when you are going to place the part:
-![KiCad Component Value Setting](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/d5db01401c162ba714abde5df30725a0562ba98d_kicad_component_value.webp)
+![KiCad Component Value Setting](https://cdn.hackclub.com/01a2b497-7e65-7476-a6f6-d57f91138fee/d5db01401c162ba714abde5df30725a0562ba98d_kicad_component_value.webp)
 
 ---
 
 Using the fixed schematic (and taking into account the correct footprint sizes), wire it up in KiCad. You should get something like this:
 
-![TPS63070 Schematic Complete](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/579d30360238a3af6c4b2500296c6f77f0df82a5_tps63070_schematic_complete.webp)
+![TPS63070 Schematic Complete](https://cdn.hackclub.com/01a2b497-86b1-73aa-8c9a-1a53c84b2e35/579d30360238a3af6c4b2500296c6f77f0df82a5_tps63070_schematic_complete.webp)
 
 With VIN connecting to VSYS (battery or USB voltage) and VOUT connecting to +5V. Separate grounds are not needed here, so they are GND.
 
@@ -479,15 +479,15 @@ Now moving on to the final power part, the `LMR51430`.
 
 Repeat the same as the other 2 parts: open the datasheet and look for the `Application and Implementation` section. Switching regulators (like the name implies) switch MOSFETs (tiny gates) open and close very fast in order to regulate voltage. This can be measured by the `switching frequency` of the chip. In this case, we have 2 tables under the schematic.
 
-![LMR51430 Switching Frequency Tables](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/c2c003c8f0c2a754d10da8c861b01c4c79a9cf2e_lmr51430_switching_tables.webp)
+![LMR51430 Switching Frequency Tables](https://cdn.hackclub.com/01a2b497-9008-7227-b004-132f14282ae2/c2c003c8f0c2a754d10da8c861b01c4c79a9cf2e_lmr51430_switching_tables.webp)
 
 One for a switching frequency of 500 kHz and another one for 1.1 MHz (1100 kHz). With a higher switching frequency, it is less efficient and also can produce more heat. However, overall, the space it takes up is less than with the lower frequency. On the other hand, a lower switching frequency is more stable/efficient and doesn't heat up as fast. It also produces a lot less noise (which is what we need). So in this case, we will go with the lower switching frequency at 3.3V. If you want to wire it up based on the higher frequency, then feel free to do so. Just take into account the pros and cons of each one. (All of this information is from the datasheet, by the way.)
 
-![LMR51430 Adjustable vs Fixed Schematic](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/25e145f3104c174ecfafce4c491454cf103f6156_lmr51430_adjustable_vs_fixed.webp)
+![LMR51430 Adjustable vs Fixed Schematic](https://cdn.hackclub.com/01a2b497-9898-73ec-bbce-45242f2aaf61/25e145f3104c174ecfafce4c491454cf103f6156_lmr51430_adjustable_vs_fixed.webp)
 
 After routing it, you should get something like this (for a 500 kHz switching frequency at 3.3V):
 
-![LMR51430 Schematic Complete](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/65dcea2001e0add1_image.webp)
+![LMR51430 Schematic Complete](https://cdn.hackclub.com/01a2b497-a21d-7f04-a23c-9287e9a4bd08/65dcea2001e0add1_image.webp)
 
 Like the 5V regulator, VIN = VSYS, but VOUT = +3.3V as this chip is giving us 3.3V output.
 
@@ -503,17 +503,17 @@ Starting with the BMP580, when I try to open the datasheet, it says that no data
 
 Looking around the table of contents, there is no `Application and Implementation` section, but there is a `Pinout and Connection Diagrams` which is close enough:
 
-![BMP580 Pinout Diagram](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/fd3b0ecb0ef175d694bc3bcb97560aad700a3879_bmp580_pinout.webp)
+![BMP580 Pinout Diagram](https://cdn.hackclub.com/01a2b497-aab3-7c7b-a46b-73d0742d331a/fd3b0ecb0ef175d694bc3bcb97560aad700a3879_bmp580_pinout.webp)
 
 Taking a look at the different schematics, there are different ways of connecting the chip through `SPI`, `I2C`, and `I3C`. Above in the **Communication Protocols** section, I explained what each of these mean. For this chip, I plan on using `I2C` as it's the default mode of communication for this chip. (This is personal preference; feel free to use whichever mode of communication you wish.)
 
 When implementing `I2C`, you need to have pull-up resistors on each line. However, if you recall, the battery charging circuit uses I2C as well, and we already put pull-up resistors there, so it isn't necessary to add them here.
 
-![BMP580 I2C Schematic](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/cf7bc0cf2019990da40c8508102c893f75a1472d_bmp580_i2c_schematic.webp)
+![BMP580 I2C Schematic](https://cdn.hackclub.com/01a2b497-b29e-7272-99a8-88a77af077af/cf7bc0cf2019990da40c8508102c893f75a1472d_bmp580_i2c_schematic.webp)
 
 Following this schematic, after wiring it up in KiCad, you should get this:
 
-![BMP580 KiCad Wired](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/d61a0d62bf40d2104ece87a58e6fff91399f384a_bmp580_kicad_wired.webp)
+![BMP580 KiCad Wired](https://cdn.hackclub.com/01a2b497-bca3-7bc0-8718-b18b1c95d04b/d61a0d62bf40d2104ece87a58e6fff91399f384a_bmp580_kicad_wired.webp)
 
 I wired both VDD and VDDIO to 3.3V as that is the voltage that all of the other chips are running at (microcontroller and sensors).
 
@@ -521,7 +521,7 @@ I wired both VDD and VDDIO to 3.3V as that is the voltage that all of the other 
 
 Looking at the `ICM-45686` [datasheet](https://invensense.tdk.com/wp-content/uploads/documentation/DS-000577_ICM-45686.pdf), it has different modes of operation like the BMP580. However, the one that interests us is this one:
 
-![ICM-45686 SPI Schematic](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/91093a6afa2aab3180f57331f15e3a4953b419dc_icm45686_spi_schematic.webp)
+![ICM-45686 SPI Schematic](https://cdn.hackclub.com/01a2b497-c424-7e29-b094-86283eda98e8/91093a6afa2aab3180f57331f15e3a4953b419dc_icm45686_spi_schematic.webp)
 
 Changing things up a bit, we are going to connect the sensors to the microcontroller through SPI. This gives us the advantage of faster data and also allows us to learn how to implement it later on in code.
 
@@ -529,7 +529,7 @@ Also, in the schematic, looking at pin 14, it serves the dual purpose of being a
 
 You should end up with something like this after:
 
-![ICM-45686 KiCad Wired](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/17a5cc24631657793a6482987753cc03799cbf35_icm45686_kicad_wired.webp)
+![ICM-45686 KiCad Wired](https://cdn.hackclub.com/01a2b497-cd57-7925-bd12-e373002eafd7/17a5cc24631657793a6482987753cc03799cbf35_icm45686_kicad_wired.webp)
 
 ### MicroSD Card
 
@@ -537,17 +537,17 @@ MicroSD works on the same principle as SPI but can have more channels for faster
 
 Here is an example schematic of how the SD card should be wired, but we are going to modify it a bit to fit our needs. There are 8 pins on the microSD, and here's a table showing their meaning:
 
-![MicroSD Pinout Table](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/1368ecdbe4c0da0ba65fa7630b56cef150c9a34b_microsd_pinout.webp)
+![MicroSD Pinout Table](https://cdn.hackclub.com/01a2b497-d4fa-703c-a0a1-ebc7221db5ad/1368ecdbe4c0da0ba65fa7630b56cef150c9a34b_microsd_pinout.webp)
 
 In SDIO (SDMMC) mode, DAT0-3 are used for data transfer, CLK for clock, and CMD for sending/receiving commands between the microcontroller and microSD card. DAT3 can also be considered a CD (Card Detect) pin, but usually, there is a 9th pin on most symbols that uses the case directly to detect if there is an SD card or not.
 
 Another thing to keep in mind when wiring up the microSD card: **10K PULL-UPS ARE REQUIRED FOR EVERY PIN ON THE MICROSD CARD** (excluding the 9th pin/GND/VCC).
 
-![MicroSD Pullup Requirements](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/70d9b5177979f4ed131b8acf6d75e27911024cf6_microsd_pullup_requirements.webp)
+![MicroSD Pullup Requirements](https://cdn.hackclub.com/01a2b497-df90-7413-ac30-a914d2f77611/70d9b5177979f4ed131b8acf6d75e27911024cf6_microsd_pullup_requirements.webp)
 
 After wiring it up, you should get something like this:
 
-![MicroSD KiCad Wired](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/5affaf2d791825d5efef5c7ab7c298da871b5dca_microsd_kicad_wired.webp)
+![MicroSD KiCad Wired](https://cdn.hackclub.com/01a2b497-e8f5-7397-902d-67a4b7b26f67/5affaf2d791825d5efef5c7ab7c298da871b5dca_microsd_kicad_wired.webp)
 
 Now all that's left is to connect everything to the microcontroller!
 
@@ -559,23 +559,23 @@ To start, [download it here](https://www.st.com/en/development-tools/stm32cubemx
 
 After installing it and opening it, you should be presented with this screen:
 
-![STM32CubeMX Startup Screen](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/1798957db12ac9a10935d0f4d33f8a253c594d5b_stm32cubemx_startup.webp)
+![STM32CubeMX Startup Screen](https://cdn.hackclub.com/01a2b497-f175-702b-a3fa-6941622a92b1/1798957db12ac9a10935d0f4d33f8a253c594d5b_stm32cubemx_startup.webp)
 
 Click on `ACCESS TO MCU SELECTOR` as we are going to create a new project based on the MCU that we are using: in this case, `STM32F722RET`.
 
 After searching for the MCU, you should see this screen:
 
-![STM32CubeMX MCU Selector](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/b284f0aa7617463dc5a9b27c5cd6c68eb9e33c57_stm32cubemx_mcu_selector.webp)
+![STM32CubeMX MCU Selector](https://cdn.hackclub.com/01a2b497-fb4e-77e2-89bc-2d9adf3f3df6/b284f0aa7617463dc5a9b27c5cd6c68eb9e33c57_stm32cubemx_mcu_selector.webp)
 
 Here, it shows different variations of that version for the STM32, but we are going to select the `STM32F722RET6` version as it is the one that has the most in stock on LCSC.
 
-![STM32F722RET6 Selected](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/b3576e122a84ad794536c05e436f77b257198536_stm32cubemx_mcu_selected.webp)
+![STM32F722RET6 Selected](https://cdn.hackclub.com/01a2b498-0604-773c-abac-dd40bb02d0e5/b3576e122a84ad794536c05e436f77b257198536_stm32cubemx_mcu_selected.webp)
 
 After that, hit "Start Project" at the top. If any windows pop up, say yes.
 
 After loading/downloading the firmware, you should be greeted with this window:
 
-![STM32CubeMX Pinout Configuration](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/73a1a83a53f8ecfc333b3b7571cd8ef6dead97d7_stm32cubemx_pinout_config.webp)
+![STM32CubeMX Pinout Configuration](https://cdn.hackclub.com/01a2b498-1007-7e4c-bc9c-cbf9f85f10ee/73a1a83a53f8ecfc333b3b7571cd8ef6dead97d7_stm32cubemx_pinout_config.webp)
 
 This is where you will be configuring the pinout for the STM32. On the left, you can see the different sections that are able to be configured. However, the only ones that concern us for now are the `System Core`, `Timers`, and `Connectivity` sections.
 
@@ -583,61 +583,61 @@ This is where you will be configuring the pinout for the STM32. On the left, you
 
 Here, we can see the different ways that we can connect the STM32 to different peripherals through `I2C`, `SPI`, `UART`, `SDMMC`, `USB_OTG_FS`, and more. For now, enable the first I2C channel. This will be for the battery charger and pressure sensor. It should look like this:
 
-![STM32CubeMX I2C Enabled](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/27049091e21ed6f794ba0f727f537191e58ba7ef_stm32cubemx_i2c_enabled.webp)
+![STM32CubeMX I2C Enabled](https://cdn.hackclub.com/01a2b498-1915-7e07-bf4c-ae7bdf14fe19/27049091e21ed6f794ba0f727f537191e58ba7ef_stm32cubemx_i2c_enabled.webp)
 
 Also, be sure to select pins on either side for the battery charger interrupt and chip enable pins. The BQ_INT pin should be set as a GPIO_EXTIx (x is any number) pin as this lets the STM32 know that this pin is going to be an interrupt pin.
 
-![STM32CubeMX BQ_INT GPIO Configuration](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/2e11bb87c76fd8fa537fe8948019e0184a22e424_stm32cubemx_bq_int_gpio.webp)
+![STM32CubeMX BQ_INT GPIO Configuration](https://cdn.hackclub.com/01a2b498-21f9-75a0-8788-6c451fa98c78/2e11bb87c76fd8fa537fe8948019e0184a22e424_stm32cubemx_bq_int_gpio.webp)
 
 For BQ_CE, make sure that there's a pin set to GPIO_Output. According to the datasheet, when the pin is low, charging is on, and when it's high, the battery doesn't charge. We can change this later in the code for further customization in case you don't want the battery charge controller running during flight.
 
-![STM32CubeMX BQ_CE GPIO Configuration](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/4d9b3b29b10020c5d9728779270ece69d9c57b01_stm32cubemx_bq_ce_gpio.webp)
+![STM32CubeMX BQ_CE GPIO Configuration](https://cdn.hackclub.com/01a2b498-2c10-7d02-84e2-fb5ada138d1c/4d9b3b29b10020c5d9728779270ece69d9c57b01_stm32cubemx_bq_ce_gpio.webp)
 
 **MAKE SURE TO ADD THE INTERRUPT PIN FOR THE BMP580.**
 
 When selecting an interrupt, if it deletes another interrupt, choose another pin as some interrupts use multiple pins.
 
-![STM32CubeMX BMP580 Interrupt Configuration](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/80c2a59bd8b85ac4a2672beabcb5ef21191ced7e_stm32cubemx_bmp_interrupt.webp)
+![STM32CubeMX BMP580 Interrupt Configuration](https://cdn.hackclub.com/01a2b498-35c9-7709-903c-965d18e01bdf/80c2a59bd8b85ac4a2672beabcb5ef21191ced7e_stm32cubemx_bmp_interrupt.webp)
 
 Then enable an SPI channel for the IMU. You are free to use whichever channel you wish, but I am going to select the first one. Select `Full Duplex Master` as the STM32 will be the master and the IMU the slave, and full duplex because we are using both MOSI and MISO and not just one channel for input/output (half duplex/SDIO). There is also an option under the selection to activate a `Hardware NSS Signal`. This is used if we have just one device under the SPI bus and makes it so that the STM32 manages the `Chip Select` pin instead of us having to select a GPIO for it. I enabled it as `Hardware NSS Signal Output` as the IMU will be the input. After selecting SPI, it should look like this (it can be different if you want to use a different pin for the Chip Select):
 
-![STM32CubeMX SPI Configured](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/c500c296dc42ffa3157cd5c80eef336e9e1f6361_stm32cubemx_spi_configured.webp)
+![STM32CubeMX SPI Configured](https://cdn.hackclub.com/01a2b498-3f22-7efb-99b2-bc5c949cd799/c500c296dc42ffa3157cd5c80eef336e9e1f6361_stm32cubemx_spi_configured.webp)
 
 Also, don't forget to add the 2 interrupt pins on the IMU as GPIO_EXTIx (x is any number):
 
-![STM32CubeMX IMU Interrupts](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/684938f807fe0e3b58a65fbcbad5c28a4464435a_stm32cubemx_imu_interrupts.webp)
+![STM32CubeMX IMU Interrupts](https://cdn.hackclub.com/01a2b498-47d0-7bcf-9f57-bccd05580288/684938f807fe0e3b58a65fbcbad5c28a4464435a_stm32cubemx_imu_interrupts.webp)
 
 After you've done that, it's time to select `USB_OTG_FS`. This means USB On-The-Go Full Speed, and it differs from `USB_OTG_HS` (USB On-The-Go High Speed) as it is slower and doesn't need any extra pins to configure. It's sufficient for our needs of flashing and sending serial data. Set it to host or device (you'll be changing this later depending on your needs). For now, I will leave it as host, and it shows where the USB pins are on the chip.
 
-![STM32CubeMX USB OTG Configuration](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/644566c8defed3a1ce9f27c15f2d44ed007c04cd_stm32cubemx_usb_otg.webp)
+![STM32CubeMX USB OTG Configuration](https://cdn.hackclub.com/01a2b498-4fec-7f32-9110-bc39b0129cf6/644566c8defed3a1ce9f27c15f2d44ed007c04cd_stm32cubemx_usb_otg.webp)
 
 Now enable `SDMMC` as this is the communication protocol that we will be using to write/read to our microSD. This should be enabled and set to a 4-bit bus.
 
-![STM32CubeMX SDMMC Enabled](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/751aeac27931452c3b6f08421b021755527600a6_stm32cubemx_sdmmc_enabled.webp)
+![STM32CubeMX SDMMC Enabled](https://cdn.hackclub.com/01a2b498-59fc-7ae9-a059-c531e2be4712/751aeac27931452c3b6f08421b021755527600a6_stm32cubemx_sdmmc_enabled.webp)
 
 Also, remember to add an extra pin next to it for the card detect pin and make it a GPIO_Input:
 
-![STM32CubeMX SDMMC Card Detect](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/70d2111b1516cdcd5ae22a58df15035460e64029_stm32cubemx_sdmmc_card_detect.webp)
+![STM32CubeMX SDMMC Card Detect](https://cdn.hackclub.com/01a2b498-6314-7512-9e64-3f725e424a55/70d2111b1516cdcd5ae22a58df15035460e64029_stm32cubemx_sdmmc_card_detect.webp)
 
 Now that we are done with our peripherals/sensors, we are going to configure some other stuff that would be important in starting the STM32 and configuring the servos.
 
 Go to the `System Core` tab, then click on `RCC`, and set both the high-speed clock and low-speed clock as a crystal/ceramic resonator. By doing this, we are telling the STM32 that we will have some external clocks that it can use to achieve faster/stable clock timing throughout the entire chip. We will edit this in KiCad later along with the pins.
 
-![STM32CubeMX RCC Configuration](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/59a3a6b88e05ad56d7d0353c2fa1e40ff0ba5706_stm32cubemx_rcc_config.webp)
+![STM32CubeMX RCC Configuration](https://cdn.hackclub.com/01a2b498-6d27-7016-97bb-901d0a937a75/59a3a6b88e05ad56d7d0353c2fa1e40ff0ba5706_stm32cubemx_rcc_config.webp)
 
 Now go to the `Timers` section. Here is where we can edit the PWM pins for the servos. Select any timer that has channels that support PWM and select 2 `PWM Generation CH` channels. We will be able to edit the **duty cycle** later in the firmware. Also edit the `Clock Source` and set it to the internal clock. This is needed for the PWM generation as it needs a clock to time the signals correctly.
 
-![STM32CubeMX PWM Configuration](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/07ea5869e3b6401972ea540180a778eb1b73d048_stm32cubemx_pwm_config.webp)
+![STM32CubeMX PWM Configuration](https://cdn.hackclub.com/01a2b498-775a-7af4-827f-0f64c2051ffe/07ea5869e3b6401972ea540180a778eb1b73d048_stm32cubemx_pwm_config.webp)
 
 **MAKE SURE TO SAVE USING CTRL+S AND CREATE A NEW FOLDER IN THE ROOT OF YOUR GITHUB REPOSITORY CALLED `firmware` OR `firmware`.**
 
-![STM32CubeMX Save Location](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/be24ef3122d8cea1d6630ebd394fa894baaf686f_stm32cubemx_save_location.webp)
+![STM32CubeMX Save Location](https://cdn.hackclub.com/01a2b498-7de8-72e5-8ede-e90e61ebed90/be24ef3122d8cea1d6630ebd394fa894baaf686f_stm32cubemx_save_location.webp)
 
 This is how my STM32 looks after selecting all of the pins:
 
-![STM32CubeMX Final Pinout 1](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/fb798901d2d129b6317aeca9bc488ef36c2892ef_stm32cubemx_final_pinout1.webp)
-![STM32CubeMX Final Pinout 2](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/c87bf3996bea0834a1723249462dadae88036b17_stm32cubemx_final_pinout2.webp)
-![STM32CubeMX Final Pinout 3](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/a5ad9b0d1c095d89720d6ca1e5f5e00776448e0e_stm32cubemx_final_pinout3.webp)
+![STM32CubeMX Final Pinout 1](https://cdn.hackclub.com/01a2b498-860e-73bc-82b2-c5c74ba1a095/fb798901d2d129b6317aeca9bc488ef36c2892ef_stm32cubemx_final_pinout1.webp)
+![STM32CubeMX Final Pinout 2](https://cdn.hackclub.com/01a2b498-8fd1-7383-8114-7ef84e459272/c87bf3996bea0834a1723249462dadae88036b17_stm32cubemx_final_pinout2.webp)
+![STM32CubeMX Final Pinout 3](https://cdn.hackclub.com/01a2b498-9957-75a9-8f93-4df25813c6fd/a5ad9b0d1c095d89720d6ca1e5f5e00776448e0e_stm32cubemx_final_pinout3.webp)
 
 Keep this open while we configure the rest of the microcontroller in KiCad.
 
@@ -647,7 +647,7 @@ Now after adding all of the pins and peripherals and knowing which pins you are 
 
 Going to the section named `Reference Design`, we are greeted with this:
 
-![STM32 Reference Schematic](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/08dc401cc68c607831e88961c57e243e08141771_stm32_reference_schematic.webp)
+![STM32 Reference Schematic](https://cdn.hackclub.com/01a2b498-a0db-7a63-a6b3-a13e128e1caf/08dc401cc68c607831e88961c57e243e08141771_stm32_reference_schematic.webp)
 
 ## Wiring up Power
 
@@ -659,7 +659,7 @@ It is also needed to place a 2.2 µF capacitor in series with VCAP and GND.
 
 Based on this information (and the schematic), try to wire up your STM32's VDD/VSS pins (VSS is GND, by the way). You should get something like this:
 
-![STM32 VDD/VSS Wiring](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/e6095b36411c3e643774f58b9b3c081092aafb22_stm32_vdd_vss_wiring.webp)
+![STM32 VDD/VSS Wiring](https://cdn.hackclub.com/01a2b498-a996-7c92-a4f1-fa4e1f817e11/e6095b36411c3e643774f58b9b3c081092aafb22_stm32_vdd_vss_wiring.webp)
 
 I placed the capacitors off to the side to make it look cleaner, but it's the same as if you were to connect them directly. Just make sure that when you are placing/routing them on the PCB, they are **AS CLOSE AS POSSIBLE TO THE PIN THAT THEY ARE DECOUPLING OR IT DEFEATS THE PURPOSE.**
 
@@ -678,36 +678,36 @@ I am going to import all of these parts from LCSC using the script that we used 
 
 After running the script, import all of the parts in. I replaced the ferrite bead with the part from LCSC:
 
-![KiCad Crystal Imports](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/91691ac20c4f8df67c7ba200e6293171f460e566_kicad_crystal_imports.webp)
+![KiCad Crystal Imports](https://cdn.hackclub.com/01a2b498-b0af-75bd-950a-8d654053b24f/91691ac20c4f8df67c7ba200e6293171f460e566_kicad_crystal_imports.webp)
 
 Now it's time to place the crystals. These crystal oscillators use a `piezoelectric` (ability of certain materials to generate an electric charge when subjected to mechanical stress, and conversely, to deform when an electric field is applied to them) `crystal` to generate a stable and accurate frequency reference signal. When using these crystals, you need to place `load capacitors`:
 
-![Crystal Load Capacitors Concept](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/d3ba23499675e6512070856d276471b67ec2a60d_crystal_load_capacitors_concept.webp)
+![Crystal Load Capacitors Concept](https://cdn.hackclub.com/01a2b498-ba77-72b5-83af-a262274e2118/d3ba23499675e6512070856d276471b67ec2a60d_crystal_load_capacitors_concept.webp)
 
 Think of the crystal like a kid on a swing. It is going back and forth at a certain oscillation. The `load capacitors` would be weights that you add onto the swing to speed it up or slow it down to get the exact frequency. The same applies to the crystal oscillators. The capacitors are used to fine-tune the oscillations (clock speed) of the crystal.
 
 Each crystal has a datasheet that specifies the load capacitance that it needs, and I have already looked them up for the crystals mentioned above. **REMEMBER THAT EACH CRYSTAL IS DIFFERENT EVEN IF THEY MIGHT HAVE THE SAME FREQUENCY.**
 
 The capacitors for the 25 MHz crystal should be 20 pF and for the 32 kHz should be 6.8 pF. After you're done adding them, it should look like this:
-![KiCad Crystals Wired](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/7d531353b45a287cc72cf03fa251d3f715399aaa_kicad_crystals_wired.webp)
+![KiCad Crystals Wired](https://cdn.hackclub.com/01a2b498-c416-74d4-82c2-74e7ac772719/7d531353b45a287cc72cf03fa251d3f715399aaa_kicad_crystals_wired.webp)
 
 ## Buttons
 
 Now for the reset and boot buttons. These are super important for flashing or working with your STM32 in general. Taking a look at the reference design above, we need to connect the reset pin to a button parallel with a capacitor to ground. For the boot pin, we need to create a button that will set the boot pin to 3.3V when we press it. (Look at the datasheet to learn more.) This allows us to change the boot configuration depending on whether the boot pin is a 1 or a 0. In the end, it should look something like this:
 
-![KiCad Reset and Boot Buttons](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/30fb452fc658a7f7d414cae4a78d54add0af4619_kicad_reset_boot_buttons.webp)
+![KiCad Reset and Boot Buttons](https://cdn.hackclub.com/01a2b498-cc3b-7548-b141-c93308292a63/30fb452fc658a7f7d414cae4a78d54add0af4619_kicad_reset_boot_buttons.webp)
 
 ## Servo Headers
 
 Almost done, just need to add in some 3-pin headers to control the servos. They typically have a pinout of 5V - PWM - GND so it's good to keep the pinout in that same order. Mine looks like this in the end:
 
-![KiCad Servo Headers](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/7d3ab72b1f8376df7fe260b52a718d59f6b87dbb_kicad_servo_headers.webp)
+![KiCad Servo Headers](https://cdn.hackclub.com/01a2b498-d45f-7b45-95c4-8033667eaddb/7d3ab72b1f8376df7fe260b52a718d59f6b87dbb_kicad_servo_headers.webp)
 
 # Finish Schematic
 
 Now all that's left to do is to finish the schematic by adding net labels on all of the pins that we have used in STM32CubeMX. Your layout might look different from my layout if you're using a different chip or sensors, but here's how my STM32 looks after adding all of the net labels:
 
-![KiCad Net Labels Schematic](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/34c585b194b51e08bafcf92fd029c35b274fff5f_kicad_net_labels_schematic.webp)
+![KiCad Net Labels Schematic](https://cdn.hackclub.com/01a2b498-de05-70b9-a99c-7b5d258108db/34c585b194b51e08bafcf92fd029c35b274fff5f_kicad_net_labels_schematic.webp)
 
 For the USB lines, DM = DN, and DP = DP.
 
@@ -715,8 +715,8 @@ For the ICM SPI lines, SDI = MOSI. (For the ICM, it's an input, so it would be M
 
 Note that for the I2C lines, I changed the names to be able to connect to each of the devices like so:
 
-![KiCad I2C Connections 1](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/e1a99f924c403e5ca44982fa1326b2f6ba094205_kicad_i2c_connections.webp)
-![KiCad I2C Connections 2](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/4615f7bec5f04cd21c69819354efb5a45eadc97e_kicad_i2c_connections2.webp)
+![KiCad I2C Connections 1](https://cdn.hackclub.com/01a2b498-e6c5-70ca-a59c-9b3649d420e2/e1a99f924c403e5ca44982fa1326b2f6ba094205_kicad_i2c_connections.webp)
+![KiCad I2C Connections 2](https://cdn.hackclub.com/01a2b498-ee6e-76d1-8c95-d44a0d129c6d/4615f7bec5f04cd21c69819354efb5a45eadc97e_kicad_i2c_connections2.webp)
 
 You may have a different pinout than me, but as long as you know which pins you are using and for what, then you'll be fine.
 
@@ -724,11 +724,11 @@ You may have a different pinout than me, but as long as you know which pins you 
 
 Now that you're done with your schematic, organize everything so that it looks nice. You might have to change the page settings via `File > Page Settings` in order to change the size of it:
 
-![KiCad Page Settings](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/8154fb8f6a1c8275191cf1bbe07fdc3c391211ce_kicad_page_settings.webp)
+![KiCad Page Settings](https://cdn.hackclub.com/01a2b498-f5b9-7315-b6b6-d6628120a0ef/8154fb8f6a1c8275191cf1bbe07fdc3c391211ce_kicad_page_settings.webp)
 
 Now after organizing it a bit, your schematic should look like this:
 
-![KiCad Final Schematic](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/86c7c8cc2b5632d2e4cbdc7bbabcc95df82542e4_kicad_final_schematic.webp)
+![KiCad Final Schematic](https://cdn.hackclub.com/01a2b498-ff45-7c2d-80bb-46d4c4581af4/86c7c8cc2b5632d2e4cbdc7bbabcc95df82542e4_kicad_final_schematic.webp)
 
 I placed text to name each block and added a title at the bottom right.
 
@@ -740,11 +740,11 @@ Before continuing on to the PCB, we have to `Assign Footprints` which basically 
 
 Click on this button to open the footprint selection screen:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/47bd7fde766bb2c548baa32176a3533c3103db33_footprint_assignment_button.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-07e8-7df9-9774-e900468e2f1d/47bd7fde766bb2c548baa32176a3533c3103db33_footprint_assignment_button.webp)
 
 The lines in yellow are components whose footprints we have to assign:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/1cb8be2bf72a5f041a41b00fd790e0ffd0edd4ce_footprint_assignment_list.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-1109-73fd-8413-26c3e3ec9b8c/1cb8be2bf72a5f041a41b00fd790e0ffd0edd4ce_footprint_assignment_list.webp)
 
 But since it's mainly resistors and capacitors, that makes it a lot easier.
 Since we're designing a flight controller, this has to be as small as possible, so I am going to be choosing the smallest footprints I can (while staying within good practices). The smaller the footprint, the more it can heat up and the less it can tolerate (for resistors and capacitors). A rule of thumb that I go by is any resistors under 80K I assign a 0201 footprint, over that and it's 0402. For capacitors, any `bulk capacitors` (capacitors that have high values like 4.7 µF or 10 µF) I usually assign 0402. Any bigger than 10 µF and I assign 0805, but it depends on the datasheet of the component. Under the application and implementation section there is usually a table that specifies which footprints/components to use. 
@@ -752,22 +752,22 @@ Since we're designing a flight controller, this has to be as small as possible, 
 
 Now all that's left is to finish adding the footprints for these symbols:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/42be801f6fc4d7af4b65337780ca1afb4b01a196_footprint_remaining_symbols.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-1ad7-7a42-b1e8-55acabd5dd99/42be801f6fc4d7af4b65337780ca1afb4b01a196_footprint_remaining_symbols.webp)
 
 For the LED, I am going to have it in a 0402 package. And for the headers, I am going to use these footprints (basically the standard headers for jumper cables):
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/f8246043724ffe459aa341c245cff08d1e198467_header_footprints.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-24e8-775f-9472-4fd1cc7fa3b1/f8246043724ffe459aa341c245cff08d1e198467_header_footprints.webp)
 
 The inductors are a bit trickier. For this, you're gonna have to go into the datasheet and see where it says the size:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/d8449e733e2ae102ba2db187f6254531169b35b5_inductor_datasheet_size.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-2ebc-757e-a66d-6373ad80d7ab/d8449e733e2ae102ba2db187f6254531169b35b5_inductor_datasheet_size.webp)
 
 For that `5.6uH` inductor, I am going to be using `C18236327` (LCSC Part Number).
 
 
 For the 5V buck-boost, I am going to be using `C3033018`. I also noticed that I had the inductor value wrong from the datasheet. **THIS IS WHY DOUBLE CHECKING IS IMPORTANT:**
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/f5c011b94dcb8880132b1bfbf4c25f4e2ada8786_inductor_value_correction.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-38ae-7da8-8ddb-02e9f1fa3bc7/f5c011b94dcb8880132b1bfbf4c25f4e2ada8786_inductor_value_correction.webp)
 
 For the final inductor in the battery charging IC, I am going to use `C435392`.
 
@@ -780,15 +780,15 @@ Now go to the PCB section in KiCad. There's a button at the top of the schematic
 
 Then to import all of our components from the schematic, we hit this button:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/5c74ad43a8d12b6293d3d5c8a165571429b15d21_pcb_import_button.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-40b6-7df4-b95f-4ce7f7053387/5c74ad43a8d12b6293d3d5c8a165571429b15d21_pcb_import_button.webp)
 
 A screen should pop up:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/38d7e9aa0d1f121cdd315f49eea2970d624b423c_pcb_update_from_schematic.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-48a7-709c-9104-c7b345504f09/38d7e9aa0d1f121cdd315f49eea2970d624b423c_pcb_update_from_schematic.webp)
 
 There should be no errors or warnings. Then press Update PCB to import everything from the schematic.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/acc124764d7af00c01c48aab5526f883f428efbc_pcb_components_imported.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-4f35-7307-91e7-ec0c0cc3e3b3/acc124764d7af00c01c48aab5526f883f428efbc_pcb_components_imported.webp)
 
 Now comes the fun part, part placement!
 
@@ -798,7 +798,7 @@ A `PCB` (Printed Circuit Board) is a board used to mechanically support and elec
 
 In KiCad, if you look to the right, it shows the different layers:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/5e8975a52959dff20a3e83a73cd1b9c36cede118_pcb_layers_panel.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-57c3-7c87-b0ec-f7a3a910a8ae/5e8975a52959dff20a3e83a73cd1b9c36cede118_pcb_layers_panel.webp)
 
 `F.Cu` and `B.Cu` (Front Copper and Back Copper) are our copper layers (denoted by the `.Cu`). The only other layers that are important to us are `F/B.Silkscreen` and `Edge.Cuts`. The silkscreen layers allow us to put text/images and is usually that white text that you find on any PCB. `Edge.Cuts` is the layer for the edges of the board (e.g., where JLCPCB will cut to make the outline). For now we will focus on the copper layers and routing. We can add more copper layers later in the board settings.
 
@@ -810,65 +810,65 @@ I personally have always relied on this one trick to route my PCBs and it has al
 
 Starting with USB-C, go to the schematic and select the USB-C section:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/a84b22f03308e15d2e999dd0c2f0c62e3386d37d_schematic_usbc_selection.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-601c-7c69-ba62-7515ed3781df/a84b22f03308e15d2e999dd0c2f0c62e3386d37d_schematic_usbc_selection.webp)
 
 Then going back to the PCB editor, you should see that the connector and its parts are selected. Then drag them off to one side.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/bf96d2f4b657f7c458e53cf5cad485d0d5afd551_pcb_usbc_components_placed.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-68c1-7e44-9335-91a82dfd6fc2/bf96d2f4b657f7c458e53cf5cad485d0d5afd551_pcb_usbc_components_placed.webp)
 
 Do the same for each of the sections and after you've done that you should get something like this: 
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/51cd3927e5619231b3af5cd9604d8cd486de681a_pcb_all_groups_separated.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-7211-79d7-a287-6cb9477bcbc3/51cd3927e5619231b3af5cd9604d8cd486de681a_pcb_all_groups_separated.webp)
 
 Now go section by section and place the components close to where they're supposed to be connected. Make sure to place decoupling capacitors close to the pins that they need to decouple or they won't work.
 
 Example of the USB-C connector:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/3b629c240ec77ab266a3a0afa108f11405ccf7c3_pcb_usbc_layout_example.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-7b40-7c63-a01a-cc09853aa9be/3b629c240ec77ab266a3a0afa108f11405ccf7c3_pcb_usbc_layout_example.webp)
 
 I placed the resistors close to the pins that they need to decouple and in a good orientation so that I can connect that ground pin easily.
 
 For the 3.3V Buck converter I routed it like this:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/6b75e5537f105b5c5353c57aed6bc4d04d905716_pcb_3v3_buck_initial.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-84e4-7ade-9287-482094d3478b/6b75e5537f105b5c5353c57aed6bc4d04d905716_pcb_3v3_buck_initial.webp)
 
 But now I'm realizing that the components I chose are too small so I am going to make the capacitors and resistors a bit bigger:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/ec4820e3eabc124f44d0fae69a5be5e72f6fb5d0_pcb_3v3_buck_adjusted.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-8ea9-7ad0-93f5-ad3b7cc77be4/ec4820e3eabc124f44d0fae69a5be5e72f6fb5d0_pcb_3v3_buck_adjusted.webp)
 
 Ignore the silkscreen for now (the yellow) we are going to come back to that later.
 
 Continue on for each of the chips. For example, here is how I placed the 5V buck-boost converter:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/803dc0894d23718ebdefc5765b7360d2ded21e1b_pcb_5v_buck_boost_layout.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-9952-70f8-b867-05a9c0bf408c/803dc0894d23718ebdefc5765b7360d2ded21e1b_pcb_5v_buck_boost_layout.webp)
 
 As you can see, the capacitors are close to the pin and to each other, and all of the components I have placed in a way where I can create easy connections like so:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/188b44883ac680256966226baef217e27d79acf7_pcb_5v_buck_boost_routed.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-a2fa-720f-a9e2-ebb294680dc9/188b44883ac680256966226baef217e27d79acf7_pcb_5v_buck_boost_routed.webp)
 
 Moving on to the battery charger:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/c50c289127f6626e398e1dd93f156aa9239ca0dc_pcb_battery_charger_layout.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-aa53-70c6-be19-437575183a38/c50c289127f6626e398e1dd93f156aa9239ca0dc_pcb_battery_charger_layout.webp)
 
 Crystals:
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/76f227974fe3d2b921e392e30138a33b9446e04f_pcb_crystals_layout.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-b23e-7d2d-ad44-e5463c51028e/76f227974fe3d2b921e392e30138a33b9446e04f_pcb_crystals_layout.webp)
 
 microSD Card:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/41d6114e338889ba5d63748b70cfa9f866ba72e4_pcb_microsd_layout.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-b9a3-7b9f-b6cc-6cc6fd5b7c68/41d6114e338889ba5d63748b70cfa9f866ba72e4_pcb_microsd_layout.webp)
 
 For the STM32/microcontroller, it's a personal preference of mine to rotate it 45 degrees so that it's "easier" (subjectively) to route later. You can change this by editing the `orientation` property:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/8c1f0de5244fd0ec0d7717ce06b3c9b516a39b67_pcb_stm32_orientation.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-c2b6-7c29-a6e7-dc2b396a801a/8c1f0de5244fd0ec0d7717ce06b3c9b516a39b67_pcb_stm32_orientation.webp)
 
 Also for these decoupling caps:
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/76502c959ad4635ccd32438fe04be6963847d750_pcb_bulk_decoupling_caps.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-cd07-7ff7-aef2-690885e29a4f/76502c959ad4635ccd32438fe04be6963847d750_pcb_bulk_decoupling_caps.webp)
 
 I changed the sizes to be 0402 as they are bulk decoupling capacitors and should always be a bit bigger than the normal ones.
 
 After laying out the decoupling capacitors for the STM32, it looks like this:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/5dfeaa33d4b381d5c84d2e703e40e1cc59e76e8a_pcb_stm32_decoupling_layout.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-d5eb-7c19-9ded-f9179636504b/5dfeaa33d4b381d5c84d2e703e40e1cc59e76e8a_pcb_stm32_decoupling_layout.webp)
 
 That one capacitor that is by itself on the right is the big 10 µF capacitor that I plan on laying out later depending on where the 3.3V is coming from.
 
@@ -876,17 +876,17 @@ That one capacitor that is by itself on the right is the big 10 µF capacitor th
 
 After you're done laying out all of the `passive components` (resistors, inductors, capacitors, etc.) and their respective ICs, it's time to layout each of those groups on the board.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/dc1f136a2df1a4ca28bcb8c33d55769bf3cb4857_pcb_initial_board_layout.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-e0d3-7ebf-a129-4f069f867351/dc1f136a2df1a4ca28bcb8c33d55769bf3cb4857_pcb_initial_board_layout.webp)
 
 Here's what my "board" layout is and I'm going to play around with the placement of each of the groups before routing to make it more compact.
 
 **TIP**
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/92272445077cc29c87fd74e989962ff542e9123c_pcb_group_components_tip.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-eb37-7223-80cb-4771619b3fbe/92272445077cc29c87fd74e989962ff542e9123c_pcb_group_components_tip.webp)
 It may be helpful to literally group them in KiCad to move them around easier.
 
 After a bit of laying out and thinking I came up with this:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/3ef2a6374abc23e6a60bff482baacbaf339947b9_pcb_final_layout_organized.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-f485-7191-922c-3564471ba5fa/3ef2a6374abc23e6a60bff482baacbaf339947b9_pcb_final_layout_organized.webp)
 
 The battery charger is close to VBUS and then VSYS has an easy path through to the 3.3V buck converter and 5V buck-boost. The battery connector is also on that side. On the top is the microSD card with a connection to the STM32 directly under it. On the top left are the buttons for boot and reset and also the 2 clocks. On the bottom left is the IMU that is kept separated from the rest to reduce noise (happened by accident lol) and the STM32 in the middle whose USB DP and DN pins are inline with the USB-C port.
 
@@ -894,37 +894,37 @@ You don't have to use this exact layout but try to have one that's "organized".
 
 Now after defining the layout, go to the `Edge.Cuts` layer and create a rectangle with the tool on the side:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/2f8a0dea520b2ac94f1f2f45f5c41641d1f7ba56_pcb_edge_cuts_tool.webp)
+![alt text](https://cdn.hackclub.com/01a2b499-fcb3-7e79-a1ed-3e8f625bfd33/2f8a0dea520b2ac94f1f2f45f5c41641d1f7ba56_pcb_edge_cuts_tool.webp)
 
 This will be the PCB outline.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/448816c6d568b80d56df0a55174900900238a363_pcb_board_outline_drawn.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-05c9-7837-8e0d-c66dd5609289/448816c6d568b80d56df0a55174900900238a363_pcb_board_outline_drawn.webp)
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/a0be299721829a198f4767003db2bde317e1fe49_pcb_board_dimensions.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-0f96-79b6-8507-90540256613e/a0be299721829a198f4767003db2bde317e1fe49_pcb_board_dimensions.webp)
 When I originally created the board size to cover all of the parts, it had a size of 42.7mm x 47.8 mm so I decided to round it to 40mm x 46mm (optional). After creating the board outline, you may need to shuffle some stuff around for it to fit. It's good practice to put the USB-C connector hanging out a bit so that you have space to plug in the cable like so:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/a8d0756383184e8dfe1608b29c6214f451bf6638_pcb_usbc_overhang.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-190a-784f-a86c-d001ac58b954/a8d0756383184e8dfe1608b29c6214f451bf6638_pcb_usbc_overhang.webp)
 
 After organizing it, look at the board in the 3D viewer to get a good feel for how the components are going to look. Don't worry if the silkscreen/3D models look terrible for now, we will fix that at the end.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/5d9e172b022b401c32c22f828ad2da025c2590c1_pcb_3d_view_top.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-2082-7a2e-b61b-e43a263d4440/5d9e172b022b401c32c22f828ad2da025c2590c1_pcb_3d_view_top.webp)
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/fd2612614f050ddaf3424b4a6970b447ff157a89_pcb_3d_view_side.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-28c4-7264-9509-bbfcd6805929/fd2612614f050ddaf3424b4a6970b447ff157a89_pcb_3d_view_side.webp)
 
 ## Routing
 
 Before we start routing, let's configure the `Design Rules`. These are rules that KiCad has to impose certain restrictions like spacing between components and track width and via size, among other things. It is also where we can add default sizes for `vias` (holes that connect tracks between layers) and `tracks` (copper lines that connect components).
 
 Go to the `Pre-defined Sizes` section:
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/8d91bc46653535a8416d3165bc3cff5bef3da659_pcb_predefined_sizes.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-3170-7acd-9db5-00ab6b6399e5/8d91bc46653535a8416d3165bc3cff5bef3da659_pcb_predefined_sizes.webp)
 
 I am going to add `0.6mm`, `0.4mm` and `0.2mm` track widths. For vias, I usually go with vias that have `0.6mm Diameter / 0.3mm Hole` and `0.4 Diameter / 0.2mm Hole`.
 
 Now after that we have to edit the `constraints` of the board so that KiCad doesn't throw an error when we try to place them. Go to the `Board Setup` and then `Constraints`.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/1aadb0c0da8763f5512198ce4104451067d8ac24_pcb_board_setup_constraints.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-3abd-75bc-8ab6-63fa4d8b4a87/1aadb0c0da8763f5512198ce4104451067d8ac24_pcb_board_setup_constraints.webp)
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/151af206137f6852dc0e64675b698ed13e723c66_pcb_constraints_settings.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-4327-7e92-a061-ba2ec0a5a10c/151af206137f6852dc0e64675b698ed13e723c66_pcb_constraints_settings.webp)
 
 Here we are going to change a couple of settings due to the size of our board. We need to be able to place smaller vias and traces, so change the `Minimum via diameter` to `0.4mm` and the `Minimum through hole` to `0.2mm`. After that's done, click OK and you can start routing!
 
@@ -936,124 +936,124 @@ Basically connect each of the pads to their connections and try to use as few vi
 
 Starting with the USB-C data lines, these are what's known as a `differential pair`, so they have to be the same length as they carry a signal that needs to be in sync with the other and the only way for that to happen is if they're the same length. Start connecting them like so:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/5007b05f91d2c46e7748ab71fafc4dd2392e53ae_pcb_usb_differential_start.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-4dc0-7fca-9037-10afc68f4443/5007b05f91d2c46e7748ab71fafc4dd2392e53ae_pcb_usb_differential_start.webp)
 
 Then go to `Route > Route Differential Pair` 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/e3044760e0daa41c1c2f93a840b88a1a24e39881_pcb_route_differential_pair_menu.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-574c-71d3-816d-262e374900a6/e3044760e0daa41c1c2f93a840b88a1a24e39881_pcb_route_differential_pair_menu.webp)
 and then click on the USB_DP to the far right:
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/f9bda1da977a8f5bbd12305a27a8ade3f0bda3a8_pcb_usb_differential_routing.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-5f2e-744c-aaad-f10724d264b3/f9bda1da977a8f5bbd12305a27a8ade3f0bda3a8_pcb_usb_differential_routing.webp)
 Then route it to the STM32. That's basically the only component that needs differential routing.
 
 Moving on, just some general tips. I personally like to use `0.6mm` or `0.4mm` width for power stuff, mainly anything that runs either 5V (0.6mm) or 3.3V (0.4mm), and you can change the track width or via size from these drop downs at the top.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/17ab1fcc961849b7c96f3142f1cb00eadc32fe91_pcb_track_width_dropdown.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-6863-70e8-9df5-ed52e3354740/17ab1fcc961849b7c96f3142f1cb00eadc32fe91_pcb_track_width_dropdown.webp)
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/531b3f680cbc585654d518cdafe03b0a691225dd_pcb_via_size_dropdown.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-7099-7033-a543-24f81fd46d1a/531b3f680cbc585654d518cdafe03b0a691225dd_pcb_via_size_dropdown.webp)
 
 I also like to do the same as in the layout where I route all of the passive components to their respective ICs before then routing those groups together. For example, routing the decoupling capacitors to the IMU before connecting it to the STM32:
 
-![IMU Decoupling Capacitors Routed](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/db81f7f25a949b3e66bfc40fad4fe114817212ae_pcb_imu_decoupling_routed.webp)
+![IMU Decoupling Capacitors Routed](https://cdn.hackclub.com/01a2b49a-7975-7342-af98-0bc88f13da1a/db81f7f25a949b3e66bfc40fad4fe114817212ae_pcb_imu_decoupling_routed.webp)
 
 You might have to rotate components as well to get a good placement. For vias, I aim to use a maximum of 2 per line like so:
 
-![Via Placement Example](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/333c89c3eacdae130001e62cf12007d0a4beb12a_pcb_via_placement_example.webp)
+![Via Placement Example](https://cdn.hackclub.com/01a2b49a-8495-70ef-9c35-801dbfdde579/333c89c3eacdae130001e62cf12007d0a4beb12a_pcb_via_placement_example.webp)
 
 Don't worry about connecting the GNDs for now, as we are going to use what's called a `ground plane` (a copper area of GND that can connect to pins/pads).
 
 Sometimes for VBUS on USB-C or any other component, you might have vias that can't pass through, so I added a `0.3mm` track width in the board settings and it works:
 
-![VBUS Routing Issue](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/c6fab4f979d8a0060f953e24ba58aa6cda776e7f_pcb_vbus_routing_issue.webp)
+![VBUS Routing Issue](https://cdn.hackclub.com/01a2b49a-8ea4-7172-b9b2-aacb14d41523/c6fab4f979d8a0060f953e24ba58aa6cda776e7f_pcb_vbus_routing_issue.webp)
 
-![VBUS Routing Fixed](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/ac63949260b423cb9e3545a33ce7e68caa42ae54_pcb_vbus_routing_fixed.webp)
+![VBUS Routing Fixed](https://cdn.hackclub.com/01a2b49a-9813-7167-b62a-acb267203ed7/ac63949260b423cb9e3545a33ce7e68caa42ae54_pcb_vbus_routing_fixed.webp)
 
 If KiCad doesn't let you place a via on a pad for whatever reason, you can edit the clearance in `Board Setup > Net Classes`. I set it to 0.15, but try not to set it any lower as the minimum for JLCPCB is `0.1mm`: 
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/ce45b43a0986bfd9f7c09d50e6264f37e2999a2f_pcb_net_classes_clearance.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-a094-794a-a4a6-31f432b00cf4/ce45b43a0986bfd9f7c09d50e6264f37e2999a2f_pcb_net_classes_clearance.webp)
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/907eb54dbe539772ada718d0a0494d23abd6ada0_pcb_via_on_pad_placed.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-a904-7ec1-81aa-17892c900825/907eb54dbe539772ada718d0a0494d23abd6ada0_pcb_via_on_pad_placed.webp)
 
 
 This is how I routed the Battery charger:
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/f01878d60b3499c1f3119d121367adc095038a66_pcb_battery_charger_routed.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-b374-7123-81f6-59ce6ba03104/f01878d60b3499c1f3119d121367adc095038a66_pcb_battery_charger_routed.webp)
 
 See how I used wider traces for power lines and thinner traces for the other pins. I plan on wiring the I2C lines and INT pins connecting to the BMP580 like so:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/c03529ba4eee753126b6da05aa60ca9f3615b498_pcb_bmp580_i2c_routing.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-bc08-792b-8b07-1e6276abbf12/c03529ba4eee753126b6da05aa60ca9f3615b498_pcb_bmp580_i2c_routing.webp)
 
 I connected them to the STM32 through the underside to save space (very useful sometimes). Also, I hid the silkscreen layer so that I can route easier.
 
 Then routed the microSD card:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/2f7a053291e85d75db06de364503279d2fb4ecee_pcb_microsd_routed.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-c53c-7795-9ca5-e2a9dc122f92/2f7a053291e85d75db06de364503279d2fb4ecee_pcb_microsd_routed.webp)
 
 Then finally I routed the 3.3V line, using 0.6mm tracks and then branching off into smaller 0.3mm tracks to connect to the different ICs.
 
 **REMEMBER THAT THE 3.3V MUST GO THROUGH THE DECOUPLING CAPACITORS FIRST BEFORE REACHING THE PIN LIKE SO:**
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/3b489d22eedc68b7b8af7e759accc98384f6952d_pcb_3v3_through_decoupling_caps.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-cfcd-7882-a5ad-13906f898cd2/3b489d22eedc68b7b8af7e759accc98384f6952d_pcb_3v3_through_decoupling_caps.webp)
 
 After routing your board should look something like this:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/6123dcda724abdbe564862cfd59c388e0b517837_pcb_all_routed_complete.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-d8e0-73c0-86e9-132e84b752a4/6123dcda724abdbe564862cfd59c388e0b517837_pcb_all_routed_complete.webp)
 
 Now we are going to add the ground pours. This is so that we don't have to manually connect all of the ground pads and it also helps with interference and noise across the board.
 
 Go to the right and click on `Draw filled zones` and click on one corner and a window should pop up:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/c3f4c371c8fd4741834a16bd88776552bde60f16_pcb_ground_pour_settings.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-e2c1-7386-96f6-299d27f0a802/c3f4c371c8fd4741834a16bd88776552bde60f16_pcb_ground_pour_settings.webp)
 
 Here you need to select both layers of copper and select the GND net. Then you need to change the clearance and minimum width to both 0.2mm and also change the `Pad connection` to `Solid` or `Thermal reliefs`. Solid allows the ground plane to connect to the pads better but Thermal reliefs is good if you need to solder/fix the board as the solid ground plane makes it difficult to heat up specific components. For this tutorial I am going to use `Solid` but feel free to use `Thermal reliefs` if you want to be able to solder it later. Press OK and start creating the zone like so:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/cc3274a0944f55f82864c3bea41ba4661f439a0e_pcb_ground_pour_outline.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-ebf3-70ee-a11b-ebc0d579e44f/cc3274a0944f55f82864c3bea41ba4661f439a0e_pcb_ground_pour_outline.webp)
 
 You want it to look something like this:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/cc3274a0944f55f82864c3bea41ba4661f439a0e_pcb_ground_pour_outline.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-ebf3-70ee-a11b-ebc0d579e44f/cc3274a0944f55f82864c3bea41ba4661f439a0e_pcb_ground_pour_outline.webp)
 
 Then press `b` on your keyboard and it should fill the zone automatically (`Ctrl-b` to clear them).
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/e859b4408e82c40d7110b84e302d63c6321d0211_pcb_ground_pour_complete.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-f51e-7bf4-b674-eba799999899/e859b4408e82c40d7110b84e302d63c6321d0211_pcb_ground_pour_complete.webp)
 
 Now you should check if you have any `ratlines` (blue lines that signal unconnected pins) and fix them. In my case, I forgot to connect the servos so I will do that now.
 
 Now you need to check if there are any holes that don't have any ground plane and add a `stitching via` (via that connects ground/power planes to cover everything) like so:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/7f4ea2670025d1c5407cfa5b9f8970bd26e693bd_pcb_stitching_via_location.webp)
+![alt text](https://cdn.hackclub.com/01a2b49a-ff39-71e5-a764-eb88faf89dd4/7f4ea2670025d1c5407cfa5b9f8970bd26e693bd_pcb_stitching_via_location.webp)
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/0489a1ccd8b17372d37ac83946b4439ebb4ba2c3_pcb_stitching_via_placed.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-0895-793c-8a87-c158673c7b6f/0489a1ccd8b17372d37ac83946b4439ebb4ba2c3_pcb_stitching_via_placed.webp)
 
 You also might see a ratline connecting a piece of the ground plane. This usually means that you need a stitching via in that area.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/703ebc948aacf286334890e817b472366d6ff5b0_pcb_ground_plane_disconnected.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-1201-788d-92f6-d599f65caff4/703ebc948aacf286334890e817b472366d6ff5b0_pcb_ground_plane_disconnected.webp)
 
 As you can see, the ground plane connecting to Pin 18 isn't connected to the rest of the ground plane, so we need to add a stitching via there like so:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/ec259459e9e0e4c3d3ec97dab4e053765ff8d524_pcb_ground_plane_connected.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-1999-7164-9aa9-bee68ae081c9/ec259459e9e0e4c3d3ec97dab4e053765ff8d524_pcb_ground_plane_connected.webp)
 
 **SUPER IMPORTANT: FOR ANY COMPONENTS THAT HAVE A THERMAL PAD, CONNECT IT TO GND WITH A STITCHING VIA (depends on the chip but check the datasheet to be sure):**
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/70c2572d368bbde4d8af647dafe78bf1b493eb01_pcb_thermal_pad_via.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-21c1-7dd2-bb7f-c617bfc611fb/70c2572d368bbde4d8af647dafe78bf1b493eb01_pcb_thermal_pad_via.webp)
 (You can edit the properties by right clicking the pad and editing the `Net name`.)
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/3fe26fcb5a9cae8992bb10b34b497173445ac4bc_pcb_thermal_pad_net_edit.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-2a92-78ea-a19d-78652cefc2df/3fe26fcb5a9cae8992bb10b34b497173445ac4bc_pcb_thermal_pad_net_edit.webp)
 
 Also Notice how I didn't connect the grounds together and connected both PGND and GND, that was made automatically by KiCad when I connected the EP Pin of the battery charger:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/36dd873c5b6c3f7f9e4329ad3f084c63c892d65b_pcb_pgnd_gnd_connection.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-3327-77ac-ab63-f7c8a0dad099/36dd873c5b6c3f7f9e4329ad3f084c63c892d65b_pcb_pgnd_gnd_connection.webp)
 
 After connecting everything we are going to run `Check DRC` which basically checks the design rules and makes sure our board is ready for production.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/f6a6cf323c7105e70c08637bea442c94347b4722_pcb_drc_check_button.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-3c47-758d-a67c-30c3832a8caf/f6a6cf323c7105e70c08637bea442c94347b4722_pcb_drc_check_button.webp)
 
 
 Then click on `Run DRC`:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/550bd5b3051d387fda135777b466598f695b90e5_pcb_drc_run_button.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-4642-7198-9e6f-35633f1b99f1/550bd5b3051d387fda135777b466598f695b90e5_pcb_drc_run_button.webp)
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/9a99952db4d7dcb741463d6788c673ab0329500f_pcb_drc_results.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-4f1f-7ec2-a8b4-828ad63229a8/9a99952db4d7dcb741463d6788c673ab0329500f_pcb_drc_results.webp)
 
 Unselect the warnings and look at the errors. If there are any errors about unconnected pads then you should probably go back and make sure that everything is connected. There are some errors but those are from the parts that we imported like the USB-C and microSD card that KiCad is complaining about the holes:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/ca24efa42d21abb21263b99ff999a1f61d7e940e_pcb_drc_errors_from_imports.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-587f-7ab8-b016-3b5dc525d3d7/ca24efa42d21abb21263b99ff999a1f61d7e940e_pcb_drc_errors_from_imports.webp)
 
 Those errors are safe to ignore but any others you should probably fix.
 
@@ -1065,99 +1065,99 @@ Now all that's left is to add silkscreen and make it look pretty and then get th
 
 Now I'm going to fix the silkscreen component names so that they look better (and a bit smaller). Go to `Edit > Text & Graphics Properties`
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/ac3b345f193c7bde36330edcabd45c878d050897_pcb_text_graphics_menu.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-60e2-7424-9e91-f7afec0929b8/ac3b345f193c7bde36330edcabd45c878d050897_pcb_text_graphics_menu.webp)
 
 This window should show up:
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/0f1bc20f8f294ffea47f49206060fb12132170de_pcb_reference_designators_window.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-6a6b-7544-bc88-e182d811ee59/0f1bc20f8f294ffea47f49206060fb12132170de_pcb_reference_designators_window.webp)
 
 Here you're going to select `Reference designators` as this will select all of the designators (R1, C1, etc...) on the board so we can edit their properties. Then in the action I am going to change the font and the size:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/85edc6cf9f0421dd70af49c57c3ac9f0de3c0f29_pcb_silkscreen_font_settings.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-72aa-78d6-bb2d-0de43cb8a770/85edc6cf9f0421dd70af49c57c3ac9f0de3c0f29_pcb_silkscreen_font_settings.webp)
 
 You can set these values to whatever you want but I am going to go with this. Then click `Apply` to test it out and `Apply and Close` when you are done.
 
 Now all I'm going to do is organize the references like this:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/712a95b8bd5dc06f155910859b92d2b0cb91bd29_pcb_silkscreen_before.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-7cce-7275-b62a-c24e9dd52ca9/712a95b8bd5dc06f155910859b92d2b0cb91bd29_pcb_silkscreen_before.webp)
 (before)
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/b84fb7526df22229a5b75049c35bd29c2c9b61e0_pcb_silkscreen_after.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-8614-739a-8d78-675bb369afa0/b84fb7526df22229a5b75049c35bd29c2c9b61e0_pcb_silkscreen_after.webp)
 (after)
 
 This is completely optional but look at how neat it looks now with all the designators/references properly sized and placed:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/6aa086f11b5db28d64eb4f1e5a0f1e14b202d60f_pcb_silkscreen_organized.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-8e1d-720a-8a3a-7c367ebb99c8/6aa086f11b5db28d64eb4f1e5a0f1e14b202d60f_pcb_silkscreen_organized.webp)
 
 I even added text to the battery connector to show which side is + and -.
 
 If you want to add the 3D models to render, then just go to properties and find a 3D model that works for you:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/6e9d9f24a82f3ddf2646ef9358a2859d422eb5e9_pcb_3d_model_properties.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-96a8-7fed-b50a-3c0a2fa40223/6e9d9f24a82f3ddf2646ef9358a2859d422eb5e9_pcb_3d_model_properties.webp)
 
 (You may have to click on the folder icon next to the path/show button to change the 3D model from a `.wrl` to the `.step` in the same folder for imported LCSC parts for it to show. Just changing the name will not update it.)
 
-![3D Model Before](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/2358fcf199d98f621b7d24eb48761363034edb07_pcb_3d_model_before.webp)
+![3D Model Before](https://cdn.hackclub.com/01a2b49b-9e9c-7348-a416-a0048bc627a1/2358fcf199d98f621b7d24eb48761363034edb07_pcb_3d_model_before.webp)
 (Before)
 
-![3D Model After](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/b7dd0f50ab2463ee9a4802534349867b1ffbac7d_pcb_3d_model_after.webp)
+![3D Model After](https://cdn.hackclub.com/01a2b49b-a8fe-7a5d-8de6-4ab7454af152/b7dd0f50ab2463ee9a4802534349867b1ffbac7d_pcb_3d_model_after.webp)
 (After)
 
 And you're done!
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/50d7618ce15309279a6206f3cdfa7024a8a57cb3_pcb_final_complete.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-b2c2-7297-8d22-167ee484e5be/50d7618ce15309279a6206f3cdfa7024a8a57cb3_pcb_final_complete.webp)
 
 # Exporting Production Files
 
 To get your project ready for submission, we need to export the production files (gerbers, etc.). These files tell JLCPCB or whatever board manufacturer how to make the board and which components to place.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/a0641970cc3d80902ed1c175e30f17c2872ea231_jlcpcb_plugin_icon.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-bba1-7204-a0d5-8059bf0917b7/a0641970cc3d80902ed1c175e30f17c2872ea231_jlcpcb_plugin_icon.webp)
 
 Thankfully, there's a plugin that KiCad has to make this export easy. Go to the `Plugin and Content Manager` in KiCad and search for `jlc`.
 
 You should see this plugin show up:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/cbf1490de31b0932d2dcdc4515af6478308481e1_jlcpcb_plugin_install.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-c4f5-73d5-9242-bad18be34236/cbf1490de31b0932d2dcdc4515af6478308481e1_jlcpcb_plugin_install.webp)
 
 Press the install button and then `Apply Pending Changes` to install it. Finally, go back to your PCB screen and you should see this icon:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/912cf846c397933d69b474862440ff35b3b6f185_jlcpcb_fabrication_icon.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-ce9b-7c9c-a0b8-1b8a9aa7ceec/912cf846c397933d69b474862440ff35b3b6f185_jlcpcb_fabrication_icon.webp)
 
 A window should open and click `Generate`:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/cd613f813c276c666a4f8dac1c326394d9614d5d_jlcpcb_generate_window.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-d5fc-713f-a169-ee148839be22/cd613f813c276c666a4f8dac1c326394d9614d5d_jlcpcb_generate_window.webp)
 
 It should create this directory in the `hardware` folder:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/69d6c2eb3eb07c8b5d1597a030fc1bf6048a6483_jlcpcb_production_folder.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-dfe8-7ca5-84a8-cacdad0cd9d1/69d6c2eb3eb07c8b5d1597a030fc1bf6048a6483_jlcpcb_production_folder.webp)
 
 But I'm going to copy it out of that folder and move it to the root so that reviewing is much easier.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/8352ad45cd7ccff9c36babb4455258598c247a99_production_folder_moved.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-e991-7a64-9ad6-9d352d4828a6/8352ad45cd7ccff9c36babb4455258598c247a99_production_folder_moved.webp)
 
 Now open [JLCPCB](https://jlcpcb.com/) and upload the gerbers (ZIP file that has the name of the KiCad project) in the `production` folder to see how much it costs.
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/7e39144c9db40181e599d0ca5d7801a4b46a2949_jlcpcb_upload_gerbers.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-f18f-738d-ac73-bccf493a5e06/7e39144c9db40181e599d0ca5d7801a4b46a2949_jlcpcb_upload_gerbers.webp)
 
 Select `PCBA` and make sure that it is only one side and that you order 2 and not 5 boards assembled to minimize cost:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/89c577fe501c0d75c65cffc5779a8c087aaf1398_jlcpcb_pcba_settings.webp)
+![alt text](https://cdn.hackclub.com/01a2b49b-fb68-7478-bc29-33bfa09ed0ab/89c577fe501c0d75c65cffc5779a8c087aaf1398_jlcpcb_pcba_settings.webp)
 
 Continue and upload the `BOM and CPL` (BOM = bom.csv, basically the components and their ID; CPL = positions.csv, where exactly the components are placed):
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/5d416a7f80f2a1edde04c7cddce06ae755dbeabe_jlcpcb_bom_cpl_upload.webp)
+![alt text](https://cdn.hackclub.com/01a2b49c-0514-7982-846c-17a31132ca7b/5d416a7f80f2a1edde04c7cddce06ae755dbeabe_jlcpcb_bom_cpl_upload.webp)
 
 Depending on the sensors you use, you may have to use standard PCBA:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/fae08bdf789daec4ad92938e3bb98aa2ccf00408_jlcpcb_standard_pcba.webp)
+![alt text](https://cdn.hackclub.com/01a2b49c-0e69-7f09-af37-ee046982ef87/fae08bdf789daec4ad92938e3bb98aa2ccf00408_jlcpcb_standard_pcba.webp)
 
 If there are any components that have shortfall, then you need to order them separately and add them to your library before ordering:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/c228a66275da19d1c764edca0fd4b57594c1ec2d_jlcpcb_component_shortfall.webp)
+![alt text](https://cdn.hackclub.com/01a2b49c-174b-789e-bb96-09e55949a3da/c228a66275da19d1c764edca0fd4b57594c1ec2d_jlcpcb_component_shortfall.webp)
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/309859e47ab12113c2301b697d507e5930f1ad82_jlcpcb_parts_list.webp)
+![alt text](https://cdn.hackclub.com/01a2b49c-1ee3-72d1-8cf9-7f24f3173551/309859e47ab12113c2301b697d507e5930f1ad82_jlcpcb_parts_list.webp)
 
 Continue without placing the parts for now to get the general cost of the board:
 
-![alt text](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/d0959ff7ab616e8d3d994604bad7e69b68ada6ad_jlcpcb_final_cost.webp)
+![alt text](https://cdn.hackclub.com/01a2b49c-2847-7095-9810-4abc77248722/d0959ff7ab616e8d3d994604bad7e69b68ada6ad_jlcpcb_final_cost.webp)
 
 **CONGRATS! YOU'VE MADE YOUR FIRST FLIGHT CONTROLLER!**
 
@@ -1171,20 +1171,20 @@ Now you can either write your firmware through STM32CubeMX/VSCode or use [STM32d
 
 After you have received your board, you need to write the firmware to communicate with the STM32. From STM32CubeMX, go to the `Project Manager` section, then click on `Toolchain / IDE` and select `Makefile`. This allows you to use `VSCode` or any other code editor to edit the files much more easily without having to use ST's software.
 
-![STM32CubeMX Toolchain Makefile](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/40d409ff6b572200bf5ab31adcf420c17a31d84c_stm32cubemx_toolchain_makefile.webp)
+![STM32CubeMX Toolchain Makefile](https://cdn.hackclub.com/01a2b49c-3013-776b-aef0-52fef1979e53/40d409ff6b572200bf5ab31adcf420c17a31d84c_stm32cubemx_toolchain_makefile.webp)
 
 Now click the `Generate Code` button at the top and download/install any packages that are required.
 
 After that's done, open `VSCode` and open the `software` directory. You're also going to want to install this extension to make building the software much easier:
 
-![VSCode STM32 Extension](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/d346cc47c7e62ee781fbfc7e4bb14bc64d8d0b6c_vscode_stm32_extension.webp)
+![VSCode STM32 Extension](https://cdn.hackclub.com/01a2b49c-37d8-7d88-b05b-e159a255b589/d346cc47c7e62ee781fbfc7e4bb14bc64d8d0b6c_vscode_stm32_extension.webp)
 
 Then you should see this button on the side:
-![VSCode STM32 Sidebar Button](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/184dc2fabc0d05636d18ecac6742d3b23ef22e47_vscode_stm32_sidebar_button.webp)
+![VSCode STM32 Sidebar Button](https://cdn.hackclub.com/01a2b49c-3fec-7168-8d3e-bcfebf05b7ac/184dc2fabc0d05636d18ecac6742d3b23ef22e47_vscode_stm32_sidebar_button.webp)
 
 This will allow you to build and flash your flight controller all from VSCode!
 
-![VSCode STM32 Build and Flash](https://twisted.hackclub-assets.com/docs/Hardware/Starter-Projects/flightcontroller/e30b0ede9b8baeb1f998cc37b3211cf05f45cd24_vscode_stm32_build_flash.webp)
+![VSCode STM32 Build and Flash](https://cdn.hackclub.com/01a2b49c-4768-70bf-aabc-f974f19bdd64/e30b0ede9b8baeb1f998cc37b3211cf05f45cd24_vscode_stm32_build_flash.webp)
 
 If you need to edit the pinout or functions of any pin, remember to generate the code again from STM32CubeMX.
 

@@ -30,7 +30,7 @@ By the end of today's session, we'll be making our first project in Sprig: a [So
 
 ### 1. What's Sprig?
 
-![](https://sprig.hackclub.com/stories-tiny/sprig-front.jpeg)
+![](https://cdn.hackclub.com/01a2b495-c11b-700d-add4-34d036c16bc9/sprig-front.jpeg)
 
 Sprig is a game editor, game engine and handheld gaming console all built by Hack Club. To learn more about how these were made, take a look at [Sprig's GitHub](https://github.com/hackclub/sprig)!
 

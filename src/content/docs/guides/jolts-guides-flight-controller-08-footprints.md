@@ -16,11 +16,11 @@ connections look in real life to be able to solder it.
 
 - Click on this button to open the footprint selection screen:
 
-  ![Footprint assignment button](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/footprint_assignment_button.png)
+  ![Footprint assignment button](https://cdn.hackclub.com/01a2b4a0-aad4-7fba-973d-795fe38a0a1a/footprint_assignment_button.png)
 
 - The lines in yellow are components whose footprints we have to assign:
 
-  ![Footprint assignment list](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/footprint_assignment_list.png)
+  ![Footprint assignment list](https://cdn.hackclub.com/01a2b4a0-b21b-78fe-9a3a-e6d6bdbc7de5/footprint_assignment_list.png)
 
 - But since it's mainly resistors and capacitors, that makes it a lot
   easier.
@@ -39,20 +39,20 @@ footprints/components to use.
 
 Now all that's left is to finish adding the footprints for these symbols:
 
-![Remaining symbols](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/footprint_remaining_symbols.png)
+![Remaining symbols](https://cdn.hackclub.com/01a2b4a0-ba7b-7793-8df8-bc11e3f1cec9/footprint_remaining_symbols.png)
 
 For the LED, I am going to have it in a 0402 package. And for the
 headers, I am going to use these footprints (basically the standard
 headers for jumper cables):
 
-![Header footprints](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/header_footprints.png)
+![Header footprints](https://cdn.hackclub.com/01a2b4a0-c314-7ace-a8d1-edae7902f9bb/header_footprints.png)
 
 ## Inductors
 
 The inductors are a bit trickier. For this, you're gonna have to go into
 the datasheet and see where it says the size:
 
-![Inductor datasheet size](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/inductor_datasheet_size.png)
+![Inductor datasheet size](https://cdn.hackclub.com/01a2b4a0-cb4c-72ea-b06c-3f6eb8f61069/inductor_datasheet_size.png)
 
 For that `5.6uH` inductor, I am going to be using `C18236327` (LCSC Part
 Number).
@@ -61,7 +61,7 @@ For the 5V buck-boost, I am going to be using `C3033018`. I also noticed
 that I had the inductor value wrong from the datasheet. **THIS IS WHY
 DOUBLE CHECKING IS IMPORTANT:**
 
-![Inductor value correction](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/inductor_value_correction.png)
+![Inductor value correction](https://cdn.hackclub.com/01a2b4a0-d3a1-76a8-8f53-a71e739b1642/inductor_value_correction.png)
 
 For the final inductor in the battery charging IC, I am going to use
 `C435392`.

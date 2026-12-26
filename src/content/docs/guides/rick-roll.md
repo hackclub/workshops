@@ -20,7 +20,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 _This workshop requires advance preparation by a club leader. If you are a club leader, [click here](https://workshops.hackclub.com/preview/main/rick_roll_leader) to view the preparation steps._
 
-[![Person with an open mouth, singing](https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[![Person with an open mouth, singing](https://cdn.hackclub.com/01a2b495-1874-72bc-b229-07d7df97e3f6/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 Rickrolling has been around since the early days of the Internet. But have you ever wanted to take rickrolling to the next level, into the realm of phones? That’s what you’re going to do today. In this workshop, you’re going to build a Node.js web app that calls your phone and rickrolls you.
 

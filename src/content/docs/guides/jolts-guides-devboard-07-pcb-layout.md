@@ -21,7 +21,7 @@ we'll actually place down the components on our PCB, and route everything.
   components into your PCB, and just put them all in the top left corner
   of your PCB:
 
-  ![PCB components imported](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928211730.png)
+  ![PCB components imported](https://cdn.hackclub.com/01a2b49c-a3b9-798b-9712-2a92cdba921d/Pasted-20image-2020250928211730.png)
 
 - You might get some warnings which can be ignored usually (I just got
   some pin warnings which are fine), but there shouldn't be any errors.
@@ -36,7 +36,7 @@ our PCB outline, holes, etc. So using the datasheet as a reference, we'll
 place down everything accordingly. Start with the board outline, and then
 do holes and stuff.
 
-![Datasheet dimensions](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928214035.png)
+![Datasheet dimensions](https://cdn.hackclub.com/01a2b49c-aa51-77c0-aa78-2382bc61aa0e/Pasted-20image-2020250928214035.png)
 
 ### Draw the board outline
 
@@ -47,7 +47,7 @@ do holes and stuff.
   21x51mm, so tap on the rectangle, then tap **"e"** and use the **By
   Center and Size** tab to do this:
 
-  ![Board outline sized](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928214259.png)
+  ![Board outline sized](https://cdn.hackclub.com/01a2b49c-b1ad-7fae-94f0-feb30f8831d3/Pasted-20image-2020250928214259.png)
 
 ### Align the top header pins
 
@@ -58,7 +58,7 @@ do holes and stuff.
 - Using the datasheet, align the X to **1.61/-1.61** based off of the
   side, and the Y to **1.37**:
 
-  ![Top headers positioned](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928225148.png)
+  ![Top headers positioned](https://cdn.hackclub.com/01a2b49c-ba14-7f74-ad85-7ada064b89f6/Pasted-20image-2020250928225148.png)
 
 - *(I actually swapped my pin headers here which I fix later, but just put
   J2 as the first header, and J3 as the second one, so it's easier to
@@ -71,7 +71,7 @@ do holes and stuff.
   spacing), and use the bottom left/right as reference (make sure it's
   flipped horizontally when aligning):
 
-  ![Bottom header positioned](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928225551.png)
+  ![Bottom header positioned](https://cdn.hackclub.com/01a2b49c-c0b0-776a-b66f-cf467b3ef92c/Pasted-20image-2020250928225551.png)
 
 ### Center the RP2040
 
@@ -80,20 +80,20 @@ do holes and stuff.
   so I want a bit more space for signals, I'm going to put it down an
   extra 4mm, but you can do how much you want.
 
-  ![RP2040 centered](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928230231.png)
+  ![RP2040 centered](https://cdn.hackclub.com/01a2b49c-c8c8-7974-ac44-8827aaed27c6/Pasted-20image-2020250928230231.png)
 
 ### Center the USB-C
 
 - Center the USB-C, down a bit to the top of the devboard:
 
-  ![USB-C at the top](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928230453.png)
+  ![USB-C at the top](https://cdn.hackclub.com/01a2b49c-d259-75d8-8268-61435f809789/Pasted-20image-2020250928230453.png)
 
 ## Smaller footprints for LDO & flash
 
 Now looking at the flash memory and LDO IC, they're really big, so let's
 use different components for them:
 
-![Bulky LDO and flash](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250928231949.png)
+![Bulky LDO and flash](https://cdn.hackclub.com/01a2b49c-d9bb-7f29-968b-23e4e21e8b83/Pasted-20image-2020250928231949.png)
 
 ### Swap the LDO to MCP1700
 
@@ -102,7 +102,7 @@ use different components for them:
   might want to just keep the current LDO. So just replace the NCP1700
   with the **MCP1700x-330xxTT**, which is the 3.3V MCP1700:
 
-  ![MCP1700 in place](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929111310.png)
+  ![MCP1700 in place](https://cdn.hackclub.com/01a2b49c-e263-7152-8f35-da8676a079f1/Pasted-20image-2020250929111310.png)
 
 ### Swap the flash to the Pi Pico one
 
@@ -111,11 +111,11 @@ use different components for them:
   **Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm** footprint,
   so switch the footprint to that new one!
 
-  ![Smaller flash footprint](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929112550.png)
+  ![Smaller flash footprint](https://cdn.hackclub.com/01a2b49c-ea3f-7d84-b366-9d9ea55348fc/Pasted-20image-2020250929112550.png)
 
 - Now your footprints should be much better:
 
-  ![Cleaner footprints](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929112732.png)
+  ![Cleaner footprints](https://cdn.hackclub.com/01a2b49c-f1a1-737d-a8f4-a03e9146a58f/Pasted-20image-2020250929112732.png)
 
 ## Placing components
 
@@ -126,7 +126,7 @@ use different components for them:
   close to the USB-C VBUS, and the flash storage will go close to the
   RP2040's QSPI pins, just so we have an efficient layout:
 
-  ![Parts grouped](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929113626.png)
+  ![Parts grouped](https://cdn.hackclub.com/01a2b49c-f8e5-7ca8-bf5e-40e6dc7f6775/Pasted-20image-2020250929113626.png)
 
 - I use exact positioning when doing things like this, but you can just
   place them on if you want, I just like everything to be nicely
@@ -140,7 +140,7 @@ use different components for them:
   get messed up. You can then just put the resistor right by the XOUT pin
   of the RP2040 to have a nice and efficient layout:
 
-  ![Crystal placed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929114427.png)
+  ![Crystal placed](https://cdn.hackclub.com/01a2b49d-0028-70f7-b5a8-b7f4862d6e01/Pasted-20image-2020250929114427.png)
 
 ### Place the decoupling caps
 
@@ -155,14 +155,14 @@ use different components for them:
   either start with the SoC caps, or components caps, I'm going to start
   with the components caps:
 
-  ![Component caps placed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929120135.png)
+  ![Component caps placed](https://cdn.hackclub.com/01a2b49d-071a-7847-90ef-031c6e69310d/Pasted-20image-2020250929120135.png)
 
 - **Remember, caps go close to whatever they're decoupling**. Now all the
   RP2040 caps are grouped together, and this is because it's just a
   general rule to have one cap per VDD pin, and then the larger cap/bulk
   cap near the largest group of them:
 
-  ![SoC caps grouped](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929121131.png)
+  ![SoC caps grouped](https://cdn.hackclub.com/01a2b49d-0e5e-7964-b2d5-65785fcdda61/Pasted-20image-2020250929121131.png)
 
 This is the layout I decided on, some of my thought process for this
 layout was:
@@ -206,7 +206,7 @@ traces are going to go.
   on later. So tap on the **route single track** in the right hand
   toolbar, and then route all the signals like so:
 
-  ![Flash routed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929134312.png)
+  ![Flash routed](https://cdn.hackclub.com/01a2b49d-15f3-7fa7-abfb-fca1bac17f51/Pasted-20image-2020250929134312.png)
 
 - I usually start my route from the RP2040, and then put it into the
   component just because I find it's easier. I always start with routing
@@ -224,13 +224,13 @@ traces are going to go.
   perfectly evenly apart, centered on the pins so it's easy to route our
   differential pairs:
 
-  ![Termination resistors placed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929134841.png)
+  ![Termination resistors placed](https://cdn.hackclub.com/01a2b49d-1dfc-7bc0-9115-253a848b324c/Pasted-20image-2020250929134841.png)
 
 ### Route the USB differential pair
 
 - First wire the USB D+'s/D-'s together:
 
-  ![D+/D- pairs joined](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929163018.png)
+  ![D+/D- pairs joined](https://cdn.hackclub.com/01a2b49d-268f-769b-9381-91f2c3df14ff/Pasted-20image-2020250929163018.png)
 
 - Then, **hold the route tracks button**, and go over to the symbol with
   2 traces on it, or just **tap 6**. Then, go over to your USB-C, and tap
@@ -244,7 +244,7 @@ traces are going to go.
   could technically do this as a differential pair if you change your
   schematic slightly, but it's fine if you just position properly):
 
-  ![Diff pair routed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929163304.png)
+  ![Diff pair routed](https://cdn.hackclub.com/01a2b49d-2efe-7c3d-893e-2168b7368802/Pasted-20image-2020250929163304.png)
 
 - I added left a space inside of the USB traces for the decoupling
   capacitors to go.
@@ -256,7 +256,7 @@ traces are going to go.
   on the right toolbar, they should be the same length if you did it
   right:
 
-  ![Length tuning](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929155154.png)
+  ![Length tuning](https://cdn.hackclub.com/01a2b49d-3582-706b-9365-dff3c0ef1d80/Pasted-20image-2020250929155154.png)
 
 - Your USB-C lines, are probably not the same length, so we need to fix
   that. You can do that by going to **route → Tune skew of a differential
@@ -264,7 +264,7 @@ traces are going to go.
   skew, and just tapping it, and then tapping **ok**, and then just drag
   to make it slightly longer:
 
-  ![Skew tuning](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929163336.png)
+  ![Skew tuning](https://cdn.hackclub.com/01a2b49d-3cb5-7ffb-a721-eba520249beb/Pasted-20image-2020250929163336.png)
 
 - This makes all of our traces the exact same size, so that we have
   proper data flow!
@@ -281,7 +281,7 @@ to go through via's, so we can put in our decoupling caps now:
 Leave all of the ground pins for last, I'll explain this soon.
 :::
 
-![Decoupling placed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929161759.png)
+![Decoupling placed](https://cdn.hackclub.com/01a2b49d-43ed-73a3-a470-95da8cd38c80/Pasted-20image-2020250929161759.png)
 
 Now my routing of course isn't perfect, but I did manage to get it pretty
 nice and tight. You'll notice some blue on the PCB, and that's me routing
@@ -298,7 +298,7 @@ have any space!
   I'm going to leave the button/button resistor for very last because
   there's no specific spot that needs to be:
 
-  ![Crystal and pulls routed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929163631.png)
+  ![Crystal and pulls routed](https://cdn.hackclub.com/01a2b49d-4b10-7c5f-bdda-a71a251ac7ad/Pasted-20image-2020250929163631.png)
 
 ### Route power to the VDD cluster
 
@@ -307,7 +307,7 @@ have any space!
   going to route it to the other pins, just so power is even about my
   board:
 
-  ![Power routed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929164321.png)
+  ![Power routed](https://cdn.hackclub.com/01a2b49d-53e7-7d06-b479-532f43c576e3/Pasted-20image-2020250929164321.png)
 
 ### Route every header pin
 
@@ -315,9 +315,9 @@ have any space!
   doing this, and save via's/the other layer for when you have like
   absolutely no space left:
 
-  ![Headers routed (top view)](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929165330.png)
+  ![Headers routed (top view)](https://cdn.hackclub.com/01a2b49d-5b66-7f75-b4fa-a7d95fcf0f93/Pasted-20image-2020250929165330.png)
 
-  ![Headers routed (bottom view)](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929170407.png)
+  ![Headers routed (bottom view)](https://cdn.hackclub.com/01a2b49d-6431-7778-be5d-b778f7ac3677/Pasted-20image-2020250929170407.png)
 
 ## Ground fill
 
@@ -340,12 +340,12 @@ regulation!
   because the fill dissipates heat, so doing thermal reliefs puts like
   less ground area to the hole so it's easier to solder stuff on!
 
-  ![Filled zone settings](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929171108.png)
+  ![Filled zone settings](https://cdn.hackclub.com/01a2b49d-6b0c-77b6-ac55-dd8a1eead3cc/Pasted-20image-2020250929171108.png)
 
 - Select the entire PCB with your ground fill, and then **tap "B"** to
   fill it:
 
-  ![Ground fill applied](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929171800.png)
+  ![Ground fill applied](https://cdn.hackclub.com/01a2b49d-71bb-7681-b146-7ea1028fefb3/Pasted-20image-2020250929171800.png)
 
 Now you'll notice that all your ground ratlines disappear. Their might be
 a couple that are still there though, this is because the pads are
@@ -357,7 +357,7 @@ I'd also suggest adding via's to all the isolated islands of ground for
 signal integrity, but this is just good practice, and also putting extra
 near the SoC and stuff that get's hot like the LDO:
 
-![Ground vias added](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929172715.png)
+![Ground vias added](https://cdn.hackclub.com/01a2b49d-7a79-724f-8019-ca8ea4781870/Pasted-20image-2020250929172715.png)
 
 ### Place the BOOTSEL button
 
@@ -365,12 +365,12 @@ near the SoC and stuff that get's hot like the LDO:
   spot on your PCB for it, I'm going to put mine near the flash memory
   though because it's got some space and it's a close connection:
 
-  ![Button placed near flash](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929203934.png)
+  ![Button placed near flash](https://cdn.hackclub.com/01a2b49d-83b4-747d-8a9d-8a3586f13bec/Pasted-20image-2020250929203934.png)
 
 And then, if you just have any ratlines still on the PCB, just connect
 them up, and you'll be on the final step of designing our PCB:
 
-![Ratlines cleaned up](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929204855.png)
+![Ratlines cleaned up](https://cdn.hackclub.com/01a2b49d-8a2c-7a05-9442-a1b5c1dbb127/Pasted-20image-2020250929204855.png)
 
 ## DRC
 
@@ -382,7 +382,7 @@ thing is running DRC to make sure there's no problems with our PCB.
 
 - Go to the top toolbar, and run DRC:
 
-  ![DRC results](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929205046.png)
+  ![DRC results](https://cdn.hackclub.com/01a2b49d-92de-7674-9043-5c7021406c11/Pasted-20image-2020250929205046.png)
 
 - My PCB has 16 errors, yours might have more, but all of these need to
   be properly resolved. The first things I'm going to look at is my
@@ -397,7 +397,7 @@ thing is running DRC to make sure there's no problems with our PCB.
   the thermal relief gap and clearance to 0.3mm instead of 0.5mm which
   just makes it so the traces and pads can be closer to the fill:
 
-  ![Thermal relief tightened](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929205810.png)
+  ![Thermal relief tightened](https://cdn.hackclub.com/01a2b49d-9ac5-720b-85d2-2efa3af1b0dc/Pasted-20image-2020250929205810.png)
 
 You'll probably also have a bunch of thermal relief errors. These require
 some finesse to fix, but essentially you just need to have like a thick
@@ -410,7 +410,7 @@ them are even too crucial, but I'd suggest fixing them all.
 The rest of the DRC errors you'll have to figure out, but here's how mine
 looks with no errors left:
 
-![Zero DRC errors](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929210949.png)
+![Zero DRC errors](https://cdn.hackclub.com/01a2b49d-a257-707d-b2ae-b9a81ce5ca16/Pasted-20image-2020250929210949.png)
 :::
 
 ## Congrats on finishing your devboard 🥳
@@ -419,7 +419,7 @@ Now you've finished making your actual PCB, if you want to get an idea of
 how it'll look when manufactured, you can tap the **3D Viewer** in the top
 toolbar:
 
-![3D preview](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929211118.png)
+![3D preview](https://cdn.hackclub.com/01a2b49d-aa07-7be0-9e65-9bb32788049e/Pasted-20image-2020250929211118.png)
 
 The headers will be facing the other way and you can't see the USB-C
 because it doesn't have a 3D model, but this is how your PCB will look.

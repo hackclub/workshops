@@ -70,14 +70,14 @@ const renderTurtles = drawTurtles;
 
 Through extremely simple rules, complex patterns can be created.
 
-<img alt="elementary cellular automata" src="https://cloud-i7potzeq3-hack-club-bot.vercel.app/00image-2-2.webp" width="512"/>
-<img alt="elementary cellular automata" src="https://cloud-4du3fnctv-hack-club-bot.vercel.app/00image-3.webp" width="512"/>
+<img alt="elementary cellular automata" src="https://cdn.hackclub.com/01a2b487-6fe4-79da-86a7-a370353b5e20/00image-2-2.webp" width="512"/>
+<img alt="elementary cellular automata" src="https://cdn.hackclub.com/01a2b487-7476-7526-8d74-ae27e0566902/00image-3.webp" width="512"/>
 
 The rules behind Elementary Cellular Automata, or ECA, are very simple.
 
 First, set up a strip of cells, with each one having a state of either one or zero. This is the first generation. Then, start iterating through the next generation. Depending on the 3 cells above, we either set this new cell as alive or dead. This is best explained in the gif below:
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/One-d-cellular-automate-rule-30.gif" width="512"/>
+<img src="https://cdn.hackclub.com/01a2b487-75b1-7cc4-9470-4ed341bce8f7/One-d-cellular-automate-rule-30.gif" width="512"/>
 
 The rules for when to set the new cell as a one or a zero are specified by a rule code. For example, here's how to interpret rule 30:
 
@@ -175,7 +175,7 @@ By using the following rendering method, we can get some visually interesting re
 - For each pixel rendered, check the 3 pixels above
 - Draw a line to any above pixel if it's filled
 
-<img src="https://cloud-r14rh28dk-hack-club-bot.vercel.app/0image.png" width="512"/>
+<img src="https://cdn.hackclub.com/01a2b487-780f-7bad-8613-0dfbe5a3b271/0image.png" width="512"/>
 
 Here's that in code:
 
@@ -232,6 +232,6 @@ drawTurtles([ t ])
 
 Great job! There are plenty of variations on ECAs that you can explore. Here's a few more drawings done with the code, by setting only the center pixel as a one:
 
-<img src="https://cloud-alkz1n9h6-hack-club-bot.vercel.app/0image.png" width="512"/>
-<img src="https://cloud-1w9qj075i-hack-club-bot.vercel.app/0image.png" width="512"/>
-<img src="https://cloud-ioqpd12zd-hack-club-bot.vercel.app/0image.png" width="512"/>
+<img src="https://cdn.hackclub.com/01a2b487-7901-7a02-8664-1338f2dd2d3a/0image.png" width="512"/>
+<img src="https://cdn.hackclub.com/01a2b487-7a79-747b-a8e9-b6bc395c0381/0image.png" width="512"/>
+<img src="https://cdn.hackclub.com/01a2b487-7ba4-77ca-a8f4-4e45114a52aa/0image.png" width="512"/>

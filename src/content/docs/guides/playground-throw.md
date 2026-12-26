@@ -21,7 +21,7 @@ imported: true
 
 Pets are more fun when you can fling them! There’s no node for this, it’s just a little maths with where the mouse was a moment ago.
 
-![A pet on a Windows desktop. The cursor picks it up, flicks it across the screen and lets go, and "whoosh!" shows above it as it slides away and slows to a stop.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/throw/images/result.gif)
+![A pet on a Windows desktop. The cursor picks it up, flicks it across the screen and lets go, and "whoosh!" shows above it as it slides away and slows to a stop.](https://cdn.hackclub.com/01a2b4a9-ea3c-72cf-95a8-ac6826a33d4b/result.gif)
 
 I made mine slide away and slowly stop when you let go, but how far your pet flies, and what it does when it lands, is up to you.
 

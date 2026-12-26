@@ -28,19 +28,19 @@ See it [here](https://lcsc.com/datasheet/lcsc_datasheet_2410121553_HanElectricit
 ## Step 2: Create the symbol
 
 To create the symbol, you can use the KiCad Symbol Editor. Open it like this: \
-<img src="https://files.catbox.moe/hwi0si.png" width="400" />
+<img src="https://cdn.hackclub.com/01a2b488-de96-7208-9c45-3b345a9e9462/hwi0si.png" width="400" />
 
 Then, create a new library where you'll store that custom symbol. You can do this by clicking on the "File" menu and selecting "New Library". \
-<img src="https://files.catbox.moe/epe6d2.png" width="200" />
+<img src="https://cdn.hackclub.com/01a2b488-ec14-71a1-945e-468e3244dbbc/epe6d2.png" width="200" />
 
 Select project and continue \
-<img src="https://files.catbox.moe/82rkvj.png" width="400" />
+<img src="https://cdn.hackclub.com/01a2b489-1045-7c3f-a4ae-8b15a5a9dba6/82rkvj.png" width="400" />
 
 Name it however you want and save it in the project folder
 
 Now you're ready to start creating the symbol! Click on the "Create Symbol" button in the "File" menu or use the shortcut Ctrl+N. \
 Then just change the name to whatever you want, in this case, "button" (please name yours better sob) and click "OK". (don't touch at the other values it should be fine for now) \
-<img src="https://files.catbox.moe/hjk0le.png" width="400" />
+<img src="https://cdn.hackclub.com/01a2b489-2c09-71fb-bcb8-fb72a553e84d/hjk0le.png" width="400" />
 
 Now go look at your datasheet and add the number of pins you need! (If you can, try to match the actual layout, but it doesn't matter.) \
 (_Ps, the pin tool is here ->_) \

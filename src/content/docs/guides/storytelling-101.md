@@ -15,7 +15,7 @@ imported: true
 finish: false
 ---
 
-![Storyboard: 101 to Storytelling](https://storyboard.hackclub.com/docs-images/opening.png)
+![Storyboard: 101 to Storytelling](https://cdn.hackclub.com/01a2b496-3584-74ba-8234-d775eaf37c57/opening.png)
 
 ## Part One: Brainstorming
 The first step to write a good story is to come up w **vague** idea of the story you want to tell.
@@ -80,7 +80,7 @@ Most stories follow the same or similar **narrative patterns and structures**. T
 
 | Three Act Structure | Save the Cat | Hero's Journey |
 | ----- | ----- | ----- |
-| ![Three Act Structure](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvQkf7XxeWyyU21eaVod6QFHm_ybFq9NbH8yWzcttTUw&s=10) | ![Save the Cat! Beat Sheet](https://newbietonovelist.com/wp-content/uploads/2020/09/pubcvdktacnbprdb0ooq_save_the_cat_beat_sheet_example.png?w=1024)| ![Hero's Journey](https://viterbigradadmission.usc.edu/wp-content/uploads/2017/07/Avinish-10.png) |
+| ![Three Act Structure](https://cdn.hackclub.com/01a2b495-ad1c-729a-9c20-e66d38150aec/images) | ![Save the Cat! Beat Sheet](https://cdn.hackclub.com/01a2b495-ba3d-7e9b-abe9-a8fbaef83455/pubcvdktacnbprdb0ooq_save_the_cat_beat_sheet_example.png)| ![Hero's Journey](https://cdn.hackclub.com/01a2b495-bc23-7d7a-9285-1135a4d2cf49/Avinish-10.png) |
 | The most commony followed! | A template for 15 plot points that make a great story, follows the three act structure. | Most character focused structure! |
 
 Disclaimer! **You do NOT have to follow any story structures**. 
@@ -101,7 +101,7 @@ One way you can make your story more interesting... **add a twist**!
 
 Some of the best stories are incredible because they are unpredictable. Something happens that the audience **does not expect**. A grand reveal is made that goes against everything the audience once believed to be true. 
 
-![No, I am your father! twist](https://storyboard.hackclub.com/docs-images/starwarsmeme.png)
+![No, I am your father! twist](https://cdn.hackclub.com/01a2b496-3daa-7a37-a740-3f7fcee074ab/starwarsmeme.png)
 
 Some techniques / features you can add:
 1. **Red herrings**: Information or clues that are purposefully distracting or misleading, often used in mysteries. 

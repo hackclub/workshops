@@ -20,7 +20,7 @@ Mountains are fun! Here, check out this mountain on Google Maps:
 
 The reason I'm showing you this is because you're going to make your own mountain with Python! 🐍🚀
 
-![amaze g.i.f](https://media.giphy.com/media/5p2wQFyu8GsFO/giphy.gif)
+![amaze g.i.f](https://cdn.hackclub.com/01a2b487-4833-705c-9d87-8d48d12ec689/giphy.gif)
 
 [Final demo and code](https://repl.it/@ShiveshSingh/Mtbrunoplot)
 
@@ -201,7 +201,7 @@ Congrats!!! You've completed the workshop! Pretty simple, right?
 
 ## Hacking
 
-![congratulations g.i.f](https://web.archive.org/web/20250921043638im_/https://cloud-1th3ydnib.vercel.app/2workshop_happy.gif)
+![congratulations g.i.f](https://cdn.hackclub.com/01a2b487-581d-7a4d-b97b-70623ca0bf9c/2workshop_happy.gif)
 
 Now that you've explored how to make a basic 3D mountain, the possibilities are endless. Real data scientists use Python, along with the tools you used in this workshop, to make complex data visualizations. Here are a few examples I came up with that you can try—but try finding some interesting things you can do in addition to these!
 

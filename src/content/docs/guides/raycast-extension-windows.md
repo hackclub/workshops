@@ -31,7 +31,7 @@ First off, create a repository with the template:
 
 [https://github.com/samdev-7/raycast-hello-world](https://github.com/samdev-7/raycast-hello-world)
 
-![fork from template](https://raw.githubusercontent.com/hackclub/cmd-k/main/static/guide/windows/fork.png)
+![fork from template](https://cdn.hackclub.com/01a2b4aa-e972-77a5-b461-8eb63519abd8/fork.png)
 
 In your favorite editor, edit the package.json file to your liking. I'm making a weather extension, so I'll update mine accordingly. 
 
@@ -106,8 +106,8 @@ You can actually stop this script with `control + c`, and the extension will sti
 
 Let's go back to Raycast, if you search up run your command, it should appear and say "Hello World"!
 
-![your command in Raycast](https://raw.githubusercontent.com/hackclub/cmd-k/main/static/guide/windows/command.png)
-![your command running](https://raw.githubusercontent.com/hackclub/cmd-k/main/static/guide/windows/hello-world.png)
+![your command in Raycast](https://cdn.hackclub.com/01a2b4aa-f2af-7508-9119-d312cf9a715e/command.png)
+![your command running](https://cdn.hackclub.com/01a2b4aa-fc03-77ad-8f5b-3bd39de12b7d/hello-world.png)
 The green drive icon means that `npm run dev` is active.
 
 ## Write the code
@@ -173,7 +173,7 @@ The rest is pretty standard JavaScript, we're just using `fetch` to get data fro
 
 Finally, we use Raycast's `<Detail>` component to show stuff to the screen.
 
-![the weather extension showing up in Raycast](https://raw.githubusercontent.com/hackclub/cmd-k/main/static/guide/windows/weather.png)
+![the weather extension showing up in Raycast](https://cdn.hackclub.com/01a2b4ab-039e-7add-a5b6-df86b069dc6f/weather.png)
 
 ## Check out the Raycast examples and documentation
 

@@ -23,7 +23,7 @@ communicate with the STM32.
   `VSCode` or any other code editor to edit the files much more easily
   without having to use ST's software.
 
-  ![Toolchain makefile](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32cubemx_toolchain_makefile.png)
+  ![Toolchain makefile](https://cdn.hackclub.com/01a2b4a3-73cf-7d96-af9b-37ed1b51ee79/stm32cubemx_toolchain_makefile.png)
 
 - Now click the `Generate Code` button at the top and download/install
   any packages that are required.
@@ -34,16 +34,16 @@ communicate with the STM32.
   You're also going to want to install this extension to make building
   the software much easier:
 
-  ![VSCode STM32 extension](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/vscode_stm32_extension.png)
+  ![VSCode STM32 extension](https://cdn.hackclub.com/01a2b4a3-7c05-7e71-b8be-1ddf0f193534/vscode_stm32_extension.png)
 
 - Then you should see this button on the side:
 
-  ![VSCode STM32 sidebar](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/vscode_stm32_sidebar_button.png)
+  ![VSCode STM32 sidebar](https://cdn.hackclub.com/01a2b4a3-847d-72f6-a484-09901b942e22/vscode_stm32_sidebar_button.png)
 
 - This will allow you to build and flash your flight controller all
   from VSCode!
 
-  ![VSCode build and flash](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/vscode_stm32_build_flash.png)
+  ![VSCode build and flash](https://cdn.hackclub.com/01a2b4a3-8c91-7bb7-b4ad-377863128444/vscode_stm32_build_flash.png)
 
 :::caution[Keep user code inside the guarded blocks]
 If you need to edit the pinout or functions of any pin, remember to

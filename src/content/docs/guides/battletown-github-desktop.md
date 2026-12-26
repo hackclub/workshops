@@ -28,13 +28,13 @@ A repository is your project's folder, with its whole history. In the menu, choo
 
 GitHub Desktop says the folder is not a Git repository yet. Click "create a repository", then press "Create Repository".
 
-![Adding a local repository in GitHub Desktop](https://raw.githubusercontent.com/hackclub/battletown/main/app/assets/images/docs/github-desktop-add.webp)
+![Adding a local repository in GitHub Desktop](https://cdn.hackclub.com/01a2b487-98ae-7b12-ba57-c79b9c1860f8/github-desktop-add.webp)
 
 ## Commit about once an hour
 
 A commit saves a snapshot of your code. The files you changed show up in the Changes list. Type a few words that say what you did, and press the blue Commit button.
 
-![The Changes list and Commit button](https://raw.githubusercontent.com/hackclub/battletown/main/app/assets/images/docs/github-desktop-changes.webp)
+![The Changes list and Commit button](https://cdn.hackclub.com/01a2b487-a2ce-78b0-82ad-44327dfc591b/github-desktop-changes.webp)
 
 Commit as you work. Small, messy commits are fine.
 
@@ -42,8 +42,8 @@ Commit as you work. Small, messy commits are fine.
 
 Press "Publish repository" at the top of the window. Untick "Keep this code private".
 
-![The Publish repository window](https://raw.githubusercontent.com/hackclub/battletown/main/app/assets/images/docs/github-desktop-publish.webp)
+![The Publish repository window](https://cdn.hackclub.com/01a2b487-aab9-7ae8-a144-c9e8da7657c5/github-desktop-publish.webp)
 
 After that, the same button reads "Push origin". Press it after each commit to send the commit to GitHub.
 
-![The Push origin button](https://raw.githubusercontent.com/hackclub/battletown/main/app/assets/images/docs/github-desktop-push.webp)
+![The Push origin button](https://cdn.hackclub.com/01a2b487-b30b-7740-82c1-c4dbab98df3f/github-desktop-push.webp)

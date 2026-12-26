@@ -300,7 +300,7 @@ Annnd we can see the tooltip on hover! Yippee!
 
 ![Tooltip popup image](https://cdn.hackclub.com/01a28fee-9e76-7c74-a454-d4ec673b9693/0image.png)
 
-![WOOOOOWWW](https://media.giphy.com/media/M33UV4NDvkTHa/giphy.gif)
+![WOOOOOWWW](https://cdn.hackclub.com/01a2b495-3583-7d26-92bd-acab62d44393/giphy.gif)
 
 We are pretty much done! But before winding up, we need to make some finishing changes to our workshop.
 
@@ -535,7 +535,7 @@ export default function App() {
 
 Annd we just learnt React Leaflet and built this wonderful map!
 
-![yay](https://media.giphy.com/media/xUPGcMzwkOY01nj6hi/giphy.gif)
+![yay](https://cdn.hackclub.com/01a2b487-60e3-7f10-805c-03600b6aa45b/giphy.gif)
 
 Make sure you create an account on CodeSandbox to save this wonderful piece of creation or you'll loose it 😧.
 

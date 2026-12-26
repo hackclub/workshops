@@ -21,7 +21,7 @@ imported: true
 
 Pets are more fun when they shower you with love! In Godot, little bursts like that are made by a `CPUParticles2D` node.
 
-![A pet on a Windows desktop. The cursor picks it up and drops it, and a burst of red hearts floats up from it each time it lands.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/particles/images/result.gif)
+![A pet on a Windows desktop. The cursor picks it up and drops it, and a burst of red hearts floats up from it each time it lands.](https://cdn.hackclub.com/01a2b4a9-9bfa-73be-bc13-aa63700a36de/result.gif)
 
 I made mine burst into hearts every time you drop it, but what your pet gives off, and when, is up to you.
 
@@ -33,7 +33,7 @@ In the Scene panel (top left), click + to add a new node.
 
 type CPUParticles2D into the search bar, select it, and click Create.
 
-![The Create New Node window, with CPUParticles2D typed in the search box and CPUParticles2D picked in the list.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/particles/images/2-add-the-node.png)
+![The Create New Node window, with CPUParticles2D typed in the search box and CPUParticles2D picked in the list.](https://cdn.hackclub.com/01a2b4a9-a255-7b81-87fe-06a6aec2e36e/2-add-the-node.png)
 
 particles come out of the node’s position, so move it to where you want them to start.
 
@@ -43,7 +43,7 @@ By default the particles are plain little squares, so let’s give them a pictur
 
 import an image into your project’s FileSystem, you can do this by just dragging it in, the same way you did your sprites.
 
-![The FileSystem panel, with heart.png in res:// and highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/particles/images/1-add-the-heart.png)
+![The FileSystem panel, with heart.png in res:// and highlighted.](https://cdn.hackclub.com/01a2b4a9-aac3-755c-be27-052742da186f/1-add-the-heart.png)
 
 then select your CPUParticles2D, and drag the image onto Texture in the inspector on the right.
 
@@ -59,7 +59,7 @@ turn One Shot on (it’s under Time), so you get one burst instead of a never en
 
 Emitting is on by default, so you’ll see your particles the moment the game starts. I turned it off so mine waits for the drop.
 
-![The Inspector for CPUParticles2D, with Emitting, Amount and Texture highlighted, and One Shot highlighted under Time.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/particles/images/3-the-settings.png)
+![The Inspector for CPUParticles2D, with Emitting, Amount and Texture highlighted, and One Shot highlighted under Time.](https://cdn.hackclub.com/01a2b4a9-b333-76be-97c6-d0ff2a58ea5d/3-the-settings.png)
 
 Your pet’s window is only 200 by 200, so anything that flies outside it gets cut off! Mine stay close to the pet.
 

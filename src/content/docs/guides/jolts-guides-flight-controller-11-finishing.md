@@ -15,18 +15,18 @@ better (and a bit smaller).
 
 - Go to `Edit > Text & Graphics Properties`
 
-  ![Text & graphics menu](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_text_graphics_menu.png)
+  ![Text & graphics menu](https://cdn.hackclub.com/01a2b4a2-c2f1-77b5-9b16-bceb880a3bc6/pcb_text_graphics_menu.png)
 
 - This window should show up:
 
-  ![Reference designators window](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_reference_designators_window.png)
+  ![Reference designators window](https://cdn.hackclub.com/01a2b4a2-ca35-715f-9373-8c701a4e4589/pcb_reference_designators_window.png)
 
 - Here you're going to select `Reference designators` as this will
   select all of the designators (R1, C1, etc...) on the board so we can
   edit their properties. Then in the action I am going to change the
   font and the size:
 
-  ![Silkscreen font settings](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_silkscreen_font_settings.png)
+  ![Silkscreen font settings](https://cdn.hackclub.com/01a2b4a2-d115-7f7b-80ff-3e5b2d9e02df/pcb_silkscreen_font_settings.png)
 
 - You can set these values to whatever you want but I am going to go
   with this. Then click `Apply` to test it out and `Apply and Close`
@@ -36,16 +36,16 @@ better (and a bit smaller).
 
 - Now all I'm going to do is organize the references like this:
 
-  ![Silkscreen before](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_silkscreen_before.png)
+  ![Silkscreen before](https://cdn.hackclub.com/01a2b4a2-d818-7e56-afa4-a32e8e89c7dd/pcb_silkscreen_before.png)
   *(before)*
 
-  ![Silkscreen after](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_silkscreen_after.png)
+  ![Silkscreen after](https://cdn.hackclub.com/01a2b4a2-e0dc-7930-ab7c-a87900aab43b/pcb_silkscreen_after.png)
   *(after)*
 
 - This is completely optional but look at how neat it looks now with all
   the designators/references properly sized and placed:
 
-  ![Silkscreen organized](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_silkscreen_organized.png)
+  ![Silkscreen organized](https://cdn.hackclub.com/01a2b4a2-e8dd-7886-9e8f-f7b1626b1ee7/pcb_silkscreen_organized.png)
 
 - I even added text to the battery connector to show which side is + and
   -.
@@ -55,21 +55,21 @@ better (and a bit smaller).
 - If you want to add the 3D models to render, then just go to properties
   and find a 3D model that works for you:
 
-  ![3D model properties](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_3d_model_properties.png)
+  ![3D model properties](https://cdn.hackclub.com/01a2b4a2-f12a-7a61-926f-9eb44f30b462/pcb_3d_model_properties.png)
 
 - (You may have to click on the folder icon next to the path/show button
   to change the 3D model from a `.wrl` to the `.step` in the same
   folder for imported LCSC parts for it to show. Just changing the name
   will not update it.)
 
-  ![3D model before](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_3d_model_before.png)
+  ![3D model before](https://cdn.hackclub.com/01a2b4a2-f8f6-79d9-bd37-f0f6463b694d/pcb_3d_model_before.png)
   *(Before)*
 
-  ![3D model after](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_3d_model_after.png)
+  ![3D model after](https://cdn.hackclub.com/01a2b4a2-ff98-7f5a-895e-28d9be625ad6/pcb_3d_model_after.png)
   *(After)*
 
 :::tip[Checkpoint]
 And you're done!
 
-![Final complete](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_final_complete.png)
+![Final complete](https://cdn.hackclub.com/01a2b4a3-083e-7cc3-a924-7c662da0d12d/pcb_final_complete.png)
 :::

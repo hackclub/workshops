@@ -85,7 +85,7 @@ public class Choice
 }
 ```
 
-<img src="https://media3.giphy.com/media/3og0Iwmv38WmJBrYvS/200.gif" width="380" alt="Cookie Monster Gif">
+<img src="https://cdn.hackclub.com/01a2b487-cb68-7714-8133-4a4e0e93501c/200.gif" width="380" alt="Cookie Monster Gif">
 
 Now, let's start writing code inside the `Choice` class. Add the following code:
 
@@ -194,7 +194,7 @@ If there is no connection between the choices, a connection is created by adding
 
 Let's fully create our dialogue tree in the main function before working further. This can be changed later, added to, and expanded upon, but let's set some blueprints down now.
 
-<img src="https://i.makeagif.com/media/5-07-2014/7hQjSl.gif" width="380" alt="Patrick Gif">
+<img src="https://cdn.hackclub.com/01a2b487-cd3e-747a-8184-e91894913131/7hQjSl.gif" width="380" alt="Patrick Gif">
 
 ```csharp
 static void Main(string[] args)
@@ -325,7 +325,7 @@ Create a [for loop](https://docs.microsoft.com/en-us/dotnet/csharp/language-refe
 
 ## User Input
 
-<img src="https://i.pinimg.com/originals/2c/dd/d1/2cddd1796354e90f4aab7fb1e48eafb4.gif" width="380" alt="Computer Gif">
+<img src="https://cdn.hackclub.com/01a2b487-ce7b-7612-9dbe-0f681a34e809/2cddd1796354e90f4aab7fb1e48eafb4.gif" width="380" alt="Computer Gif">
 
 The user has to be able to choose what option they want! Without it, what's the point of the dialogue tree?
 
@@ -380,7 +380,7 @@ In the `catch` block, we are letting the user know that they inputted an invalid
 
 You are done! Now go and customize the tree with your own options and expand upon it!
 
-<img src="https://24.media.tumblr.com/tumblr_m72q5gpfZ91rps25mo1_500.gif" width="380" alt="Snoopy Gif">
+<img src="https://cdn.hackclub.com/01a2b487-d389-7df5-8bed-59648532ee8e/tumblr_m72q5gpfZ91rps25mo1_500.gif" width="380" alt="Snoopy Gif">
 
 <details>
 

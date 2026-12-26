@@ -244,7 +244,7 @@ First, we make a variable called `counter` set to 1. We then make a `while` loop
 
 Quick tip, you can rewrite `counter = counter + 1` as `counter += 1`. They are equivalent.
 
-![Counter output](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/26-counter-output.png)
+![Counter output](https://cdn.hackclub.com/01a2b496-6394-7501-a556-e15960e5ef2b/26-counter-output.png)
 
 Another quick tip, when you're developing with `while` loops, it's easy to accidentally make an infinite loop. You can press `Ctrl + C` or `Cmd + C` to exit out of the running program.
 

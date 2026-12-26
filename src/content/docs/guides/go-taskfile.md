@@ -18,7 +18,7 @@ imported: true
 
 # Taskfile
 
-<img src="https://raw.githubusercontent.com/hackclub/go-ship/main/public/guides/assets/Task.svg" alt="Taskfile Logo" width="250">
+<img src="https://cdn.hackclub.com/01a2b499-be76-750c-99f6-86c4df41372c/Task.svg" alt="Taskfile Logo" width="250">
 
 Taskfile is a modern build tool/Make alternative, written in Go, which lets you write build scripts in YAML and execute them via `task`.
 

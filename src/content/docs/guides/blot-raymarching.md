@@ -68,7 +68,7 @@ The goal of this guide will be to simulate 3D environments, with realistic light
 
 <img 
   alt="Raymarching in Blot"
-  src="https://cloud-79ah2o72z-hack-club-bot.vercel.app/00image.webp"
+  src="https://cdn.hackclub.com/01a2b487-989d-7b03-b229-c33cd8b65cae/00image.webp"
   width="512"
 />
 
@@ -80,7 +80,7 @@ Let's start by thinking about how vision works in real life. Light rays come fro
 
 <img
   alt="wikipedia image"
-  src="https://upload.wikimedia.org/wikipedia/commons/8/83/Ray_trace_diagram.svg"
+  src="https://cdn.hackclub.com/01a2b487-9a56-784e-ae5e-c787f3a9653b/Ray_trace_diagram.svg"
   width="512"
 />
 
@@ -94,7 +94,7 @@ Luckily, an alternative exists. In ray marching, there's no need to have an inte
 
 <img
   alt="wikipedia image"
-  src="https://upload.wikimedia.org/wikipedia/commons/7/72/Visualization_of_SDF_ray_marching_algorithm.png"
+  src="https://cdn.hackclub.com/01a2b487-a47e-7599-ad8f-2fd2764212c5/Visualization_of_SDF_ray_marching_algorithm.png"
   width="512"
 />
 
@@ -187,7 +187,7 @@ class Sphere {
 Visually, in 2D, the Signed Distance Field looks like this:
 
 <img
-  src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fshaderfun.files.wordpress.com%2F2018%2F03%2Fcirclewithdistances.png%3Fw%3D636&f=1&nofb=1&ipt=d185737f54167c01ed257f47d0f229de70340ec2cc42b040b107f0f6c668de1b&ipo=images"
+  src="https://cdn.hackclub.com/01a2b487-9d12-7b53-87db-2c89fd7aa02f/iu"
   width="512"
 />
 
@@ -386,7 +386,7 @@ The ray marches along, returning false if it collides with something other than 
 To shade objects later, we're going to need a way to find their [normal vectors](<https://en.wikipedia.org/wiki/Normal_(geometry)>). A normal is a vector pointing directly away from some surface.
 
 <img
-  src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Surface_normals.svg/1920px-Surface_normals.svg.png"
+  src="https://cdn.hackclub.com/01a2b496-24dd-7433-af8f-a4cd0fe7ce95/1920px-Surface_normals.svg.png"
   width="512"
 />
 
@@ -395,7 +395,7 @@ Because we already know the SDF of a given object, this is actually quite easy. 
 To imagine this, take the diagram below, and reverse the direction of the arrows. Each arrow points in the direction of the SDF gradient. Each arrow is effectively the normal vector to that point in 3D space, relative to the SDF.
 
 <img
-  src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Gradient2.svg"
+  src="https://cdn.hackclub.com/01a2b487-bd5f-7766-8c1f-5efbdb6f6394/Gradient2.svg"
   width="512"
 />
 To find these arrows, we'll just need to determine the local "slope" of the SDF -
@@ -437,7 +437,7 @@ Conceptually, you can think of it like this:
 - For a given pixel, match it to a point in 3D space. The x and y of the pixel in the screen will correspond to a physical x and y point on a plane in front of the camera. We then cast the ray in that direction, and render it to the screen depending on what it hits:
 
 <img
-  src="https://upload.wikimedia.org/wikipedia/commons/b/b2/RaysViewportSchema.png"
+  src="https://cdn.hackclub.com/01a2b487-c770-7b4f-ab2d-d7688a4ad0f1/RaysViewportSchema.png"
   width="512"
 />
 
@@ -478,7 +478,7 @@ And that's the camera object!
 This whole time, we haven't done much Haxidraw-specific code at all. To actually draw the output, we'll need a way of representing a pixel as a turtle path. To do this, we can use a process called [dithering.](https://en.wikipedia.org/wiki/Dither) Let's take a closer look at the original image, to see how this is used:
 
 <img
-  src="https://cloud-5v54vbcnl-hack-club-bot.vercel.app/0image.png"
+  src="https://cdn.hackclub.com/01a2b487-9ee6-7cd6-932a-99c7b95399e1/0image.png"
   width="512"
 />
 
@@ -487,7 +487,7 @@ Each "_pixel_" is just a set of lines. Darker pixels have 2 lines, and white pix
 Because we only have 3 possible discrete brightness levels, we have to use some randomness to give the illusion of a wider range of colors from farther away. For example, although there appear to be various shades of grey in the below image, each pixel is actually only black or white. The value is determined probabilistically, where pixels that should be shaded darker have a higher probability of being black.
 
 <img
-  src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fgraphicsacademy.com%2Fi1_davidrandom.png&f=1&nofb=1&ipt=a8b0442647a81cc1726e4b948d9004fadeb10fdd0a9e9eb7de79befd8b83da28&ipo=images"
+  src="https://cdn.hackclub.com/01a2b487-a709-7aa4-8680-92b13ea9db7c/iu"
   width="512"
 />
 
@@ -557,7 +557,7 @@ If there was a shadow, we can leave the brightness at zero - no light is hitting
 If the vector from the light to the hit point and the normal of the surface are parallel, then the hit point is very directly illuminated. On the other hand, if the two vectors are perpendicular, then we shouldn't shade the point very brightly. We can use the dot product to determine exactly how parallel or perpendicular these vectors actually are.
 
 <img
-  src="https://cloud-prkn4o0zj-hack-club-bot.vercel.app/0untitled_1_.png"
+  src="https://cdn.hackclub.com/01a2b487-9fbb-7403-a46c-d4ccb28fb353/0untitled_1_.png"
   width="512"
 />
 
@@ -622,18 +622,18 @@ drawTurtles(t)
 Great job! If all went well, you should have a working 3D renderer for the Haxidraw. It's capable of rendering any shape with a defined SDF, so there are plenty of possibilities to explore. Here are a few scenes I've created with the engine:
 
 <img
-  src="https://cloud-8vr3j0wiq-hack-club-bot.vercel.app/0image.png"
+  src="https://cdn.hackclub.com/01a2b487-a14d-7f29-8d3a-65bf8f4e8ac2/0image.png"
   width="512"
 />
 <img
-  src="https://cloud-5ewdcrd1t-hack-club-bot.vercel.app/0image.png"
+  src="https://cdn.hackclub.com/01a2b487-a285-7fd4-b0f7-b71190cdd008/0image.png"
   width="512"
 />
 
 The result of an interesting graphical glitch:
 
 <img
-  src="https://cloud-hx649z5vl-hack-club-bot.vercel.app/0image.png"
+  src="https://cdn.hackclub.com/01a2b487-a86a-7489-9b6a-a02799f4e5c3/0image.png"
   width="512"
 />
 

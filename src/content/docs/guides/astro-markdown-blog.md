@@ -25,7 +25,7 @@ The example project for this workshop can be found here: [https://haxmas-day-11.
 
 Have fun!
 
-![workshop banner](https://raw.githubusercontent.com/ImShyMike/haxmas-day-11/refs/heads/main/assets/workshop-banner.png)
+![workshop banner](https://cdn.hackclub.com/01a2b487-4c90-70b5-8267-865b868a9ac6/workshop-banner.png)
 
 ---
 
@@ -70,7 +70,7 @@ bun dev
 
 You should now be able to head over to `http://localhost:4321` and see your new Astro project running!
 
-![astro dev server](https://raw.githubusercontent.com/ImShyMike/haxmas-day-11/refs/heads/main/assets/setup.png)
+![astro dev server](https://cdn.hackclub.com/01a2b487-543a-7217-b43e-3f56f073c233/setup.png)
 
 ## 2) Installing dependencies
 
@@ -191,7 +191,7 @@ import '../styles/global.css';
 </html>
 ```
 
-![homepage](https://raw.githubusercontent.com/ImShyMike/haxmas-day-11/refs/heads/main/assets/homepage.png)
+![homepage](https://cdn.hackclub.com/01a2b487-5da2-7745-9387-f36776863aa1/homepage.png)
 
 ## 7) Displaying blog posts
 
@@ -302,7 +302,7 @@ You can now head over to `http://localhost:4321/posts/hello-world` (or whatever 
 
 _(if you see an error about missing content or incorrect types, stop the dev server and start it again with `bun dev`)_
 
-![blog post](https://raw.githubusercontent.com/ImShyMike/haxmas-day-11/refs/heads/main/assets/post.png)
+![blog post](https://cdn.hackclub.com/01a2b487-68d3-70b8-af19-51d545588cde/post.png)
 
 ### The styling is currently very basic and you need to tweak it and make it your own!
 
@@ -356,7 +356,7 @@ const posts = (await getCollection('blog')).sort(
 
 You can now head over to `http://localhost:4321/posts` to see all your blog posts!
 
-![blog posts list](https://raw.githubusercontent.com/ImShyMike/haxmas-day-11/refs/heads/main/assets/posts.png)
+![blog posts list](https://cdn.hackclub.com/01a2b487-742b-7ce4-bb20-eee9f2cc89da/posts.png)
 
 ## 10) Styling
 
@@ -378,7 +378,7 @@ To deploy your very amazing blog to Cloudflare Pages:
 
 - Click on `Create Application`, then click the small text on the bottom saying `Looking to deploy Pages? Get started`.
 
-![cloudflare pages create](https://raw.githubusercontent.com/ImShyMike/haxmas-day-11/refs/heads/main/assets/cf-pages.png)
+![cloudflare pages create](https://cdn.hackclub.com/01a2b487-7ba3-7a0d-8e01-cf72ca6d8209/cf-pages.png)
 
 - After that, select `Import an existing Git repository` and add your GitHub account.
 
@@ -389,10 +389,10 @@ To deploy your very amazing blog to Cloudflare Pages:
   - **Framework preset**: `Astro`
   - **Build command**: `bun run build`
 
-![cloudflare pages deployment](https://raw.githubusercontent.com/ImShyMike/haxmas-day-11/refs/heads/main/assets/create-deployment.png)
+![cloudflare pages deployment](https://cdn.hackclub.com/01a2b487-8864-7851-981e-6de8c9edda23/create-deployment.png)
 
 - Click `Save and Deploy`.
 
 You're done! After a few seconds, your blog should be live on Cloudflare Pages!
 
-![cloudflare pages deployed](https://raw.githubusercontent.com/ImShyMike/haxmas-day-11/refs/heads/main/assets/success.png)
+![cloudflare pages deployed](https://cdn.hackclub.com/01a2b487-8fa2-711c-bf8c-07499e3d3f14/success.png)

@@ -18,7 +18,7 @@ source: "https://github.com/purestellenium/phantom"
 - Download [VSCode](https://code.visualstudio.com/download)
 - Install [Hackatime](https://hackatime.hackclub.com)
 
-[![wakatime](https://user-cdn.hackclub-assets.com/019d39a1-fb8a-7280-945d-a2e394a1801a/image%20(4).png)](link_url)
+[![wakatime](https://cdn.hackclub.com/01a2b487-48f0-7cce-adc8-62de7fb608d0/image-20(4).png)](link_url)
 
 - Configure [Hackatime](https://hackatime.hackclub.com/my/wakatime_setup)
 
@@ -39,9 +39,9 @@ source: "https://github.com/purestellenium/phantom"
 
 2. Connect your GitHub repo with your local project
 
-[![code](https://user-cdn.hackclub-assets.com/019d39a6-6844-7c5f-8a30-27a6680ad623/image%20(7).png)](link_url)
+[![code](https://cdn.hackclub.com/01a2b487-5182-78f5-a2a2-8bfb322144f5/image-20(7).png)](link_url)
 
-[![copy](https://user-cdn.hackclub-assets.com/019d39a6-4883-7ac3-993a-fd22725decf7/image%20(6).png)](link_url)
+[![copy](https://cdn.hackclub.com/01a2b487-5c3a-7289-a27b-8d006f1eb8a2/image-20(6).png)](link_url)
 3. Open your terminal
 For example, if your projects folder is in Documents/Projects, type ```cd Documents/Projects```
 
@@ -54,9 +54,9 @@ But before you make any major features, keep reading.
 Saves all your current code Like a snapshot in time (you can go back to see previous versions) Good practice to commit often (1 per hour is recommended) **1 commit = 1 feature, or change**
 
 
-[![copy](https://user-cdn.hackclub-assets.com/019d39ad-1e6c-7ac6-9d85-5784e8ec4c8b/image%20(8).png)](link_url)
+[![copy](https://cdn.hackclub.com/01a2b487-6424-71f8-b078-61d6c3105758/image-20(8).png)](link_url)
 
-[![commit msg](https://user-cdn.hackclub-assets.com/019d39b0-db82-73cf-afb8-060e6fe5c701/image.png)](link_url)
+[![commit msg](https://cdn.hackclub.com/01a2b487-6f45-7d33-9d9f-c2c6df947a9e/image.png)](link_url)
 
 ## Commit Best Practices
 

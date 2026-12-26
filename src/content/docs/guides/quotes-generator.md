@@ -250,7 +250,7 @@ This is what the finished project looks like:
 
 Yay! You built a simple random quotes generator and learned how to handle an API in React.
 
-![Yaaaay](https://media.giphy.com/media/TdfyKrN7HGTIY/giphy.gif)
+![Yaaaay](https://cdn.hackclub.com/01a2b48f-dc36-72ca-92b9-4c2fc7342573/giphy.gif)
 
 ## Step 7: Try these challenges
 

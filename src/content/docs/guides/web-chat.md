@@ -53,15 +53,15 @@ Follow these steps:
 - Open https://repl.it/
 - Click "Sign up"
 
-![Arrow to sign up button on top right](https://web.archive.org/web/20250921043638im_/https://cloud-pq5lbfiab.vercel.app/9signup-step1.png)
+![Arrow to sign up button on top right](https://cdn.hackclub.com/01a2b495-41b3-7389-88ba-54849d766989/9signup-step1.png)
 
 - Fill in some details
 
-![Arrow to "Username", "Email" and "Password" fields in center of screen](https://web.archive.org/web/20250921043638im_/https://cloud-91xu3gqm8.vercel.app/0signup-step2.png)
+![Arrow to "Username", "Email" and "Password" fields in center of screen](https://cdn.hackclub.com/01a2b495-5383-71c1-905e-dacefc6e187d/0signup-step2.png)
 
 - You now have a Repl.it account! Next, click "New repl"
 
-![Arrow to New repl button on the top left](https://web.archive.org/web/20250921043638im_/https://cloud-pq5lbfiab.vercel.app/6new-step1.png)
+![Arrow to New repl button on the top left](https://cdn.hackclub.com/01a2b495-6e49-79e2-bf6a-f8d8f119b229/6new-step1.png)
 
 - Search for "Deno" in the search box, click "Deno" and click "Create repl".
 
@@ -274,7 +274,7 @@ Explanation:
 
 Congratulations on making it so far!
 
-![Hermione, Ron and Seamus cheering](https://web.archive.org/web/20250729205326im_/https://cloud-pq5lbfiab.vercel.app/1cheer2.gif)
+![Hermione, Ron and Seamus cheering](https://cdn.hackclub.com/01a2b496-a79e-7635-9494-28261ce55df7/1cheer2.gif)
 
 ## Programming the server (and frontend Javascript)
 
@@ -696,7 +696,7 @@ CONGRATULATIONS ON MAKING IT! YOU'VE SUCCESSFULLY MADE A WEB CHAT.
 
 Except... Let's actually test the application. Send the URL from above to some friends and then PARTY!
  
-![Dumbledore and Snape partying](https://web.archive.org/web/20250729205326im_/https://cloud-pq5lbfiab.vercel.app/3dumbledoreparty.gif)
+![Dumbledore and Snape partying](https://cdn.hackclub.com/01a2b496-8fcc-7928-b0af-bfd5692ddf2d/3dumbledoreparty.gif)
 
 ## What's next?
 

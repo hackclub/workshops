@@ -40,7 +40,7 @@ This is GLSL - the **OpenGL Shading Language**. This is the language we will be 
 
 In fragment shaders, we usually also have access to at least one **texture**. Here's an example of a silly kitty being passed as our texture. We multiply all pixel values by 2x, making it twice as bright!
 
-![Texture used by this example](https://raw.githubusercontent.com/hackclub/lumen/main/public/img/kitty.jpg)
+![Texture used by this example](https://cdn.hackclub.com/01a2b4a6-55f5-7df8-bd96-97cd80e73e1f/kitty.jpg)
 
 ```glsl
 void mainImage(out vec4 fragColor, in vec2 fragCoord) {
@@ -77,7 +77,7 @@ void mainVertex(inout vec3 position, inout vec3 normal) {
 
 Among other things, we can use vertex shaders to, for example, simulate waving leaves and grass.
 
-![Texture used by this example](https://raw.githubusercontent.com/hackclub/lumen/main/public/img/leaves-512.png)
+![Texture used by this example](https://cdn.hackclub.com/01a2b4a6-5d5a-74bb-804a-6a39600eaab4/leaves-512.png)
 
 ```glsl
 void mainVertex(inout vec3 position, inout vec3 normal) {

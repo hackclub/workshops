@@ -407,7 +407,7 @@ Apart from the comments in the code itself, there are a few important details to
 
 Congrats! You've just written your first game in Rust. 🎉
 
-![GIF of a movie character saying "Welcome to the club!" inside of a club, from the movie "Scott Pilgrim vs. The World"](https://hack.af/welcome)
+![GIF of a movie character saying "Welcome to the club!" inside of a club, from the movie "Scott Pilgrim vs. The World"](https://cdn.hackclub.com/01a2b495-1e79-7809-880f-5721618f1224/welcome)
 
 ### Part 5: Ideas! 💡
 

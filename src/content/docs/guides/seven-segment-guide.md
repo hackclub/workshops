@@ -21,7 +21,7 @@ imported: true
 
 A 7-segment display is seven LED bars arranged in a figure 8, plus a little decimal point (DP). Light the right bars and you get any digit from 0 to 9, and a few rough letters too. The bars are always named **a** to **g**, starting at the top and going clockwise, with **g** in the middle.
 
-![A red single-digit 7-segment display showing the number 4 on a breadboard](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/segments-1.jpg)
+![A red single-digit 7-segment display showing the number 4 on a breadboard](https://cdn.hackclub.com/01a2b4ab-933e-7a74-b9f8-0c9d653916af/segments-1.jpg)
 *Photo: RetroEditor, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LED_7_Segment_Display.jpg)*
 
 They come as single digits or in packs of 2, 4 or 8. Clock-style 4-digit displays add a colon. The most common digit height is 0.56 in (about 14 mm).
@@ -30,14 +30,14 @@ They come as single digits or in packs of 2, 4 or 8. Clock-style 4-digit display
 
 For real letters, a 14-segment display adds diagonal and split bars, so it can spell A-Z. That's a lot of pins, so use a driver chip like the HT16K33. Adafruit's quad alphanumeric backpack is the easy option.
 
-![A 4-digit 14-segment LED display, model HDSP-A42C, with a colon between the middle digits](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/segments-4.jpg)
+![A 4-digit 14-segment LED display, model HDSP-A42C, with a colon between the middle digits](https://cdn.hackclub.com/01a2b4ab-9b7b-7070-88c1-565a1462d801/segments-4.jpg)
 *Photo: Hejaled, CC0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:14segment_LED_Display.jpg)*
 
 ## How it works
 
 Every segment is an LED. A red LED drops about 2 V (its forward voltage), while blue and white ones drop about 3 V. Like any LED, **always put a resistor in series with every segment**, or you'll cook it (or your microcontroller pin).
 
-![A 7-segment display cut in half, showing the tiny LED chips at the bottom of white plastic light pipes](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/segments-2.jpg)
+![A 7-segment display cut in half, showing the tiny LED chips at the bottom of white plastic light pipes](https://cdn.hackclub.com/01a2b4ab-a40e-76dc-bb9a-f09ea77397af/segments-2.jpg)
 *Photo: TubeTimeUS, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:7-Segment_LED_Display_Cross_Section.jpg)*
 
 In that cross-section, a tiny LED chip sits under each segment, and a white plastic light pipe spreads its glow into a bar.
@@ -67,7 +67,7 @@ Something has to keep refreshing the whole time. If your code pauses on a `delay
 
 **For your first project, design around a TM1637 module.** It needs 4 wires, costs little and works on 3.3 V and 5 V boards. You can move to a bare display later.
 
-![Three 74HC595 shift register chips soldered on a green circuit board](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/segments-3.jpg)
+![Three 74HC595 shift register chips soldered on a green circuit board](https://cdn.hackclub.com/01a2b4ab-ad46-7a45-8270-840ca4eae5f0/segments-3.jpg)
 *Photo: Towel401 at English Wikipedia, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:74HC595.jpg)*
 
 ## Using it in a project

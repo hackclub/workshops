@@ -104,13 +104,13 @@ Okay, sometimes we need to do some calculations on each item of an Array and nee
 
 We generally use loops for doing it. But, remember in functional programming we don’t use loops.
 
-<img src="https://media.giphy.com/media/Okh1vMtMT1HG4MhC2h/giphy.gif" alt="did you forget meme" width="" />
+<img src="https://cdn.hackclub.com/01a2b489-5d62-770a-a221-f255ffb00184/giphy.gif" alt="did you forget meme" width="" />
 
 We have a function _map_ in Ramda, it’s first parameter is a **function that receives each item of the array which is passed as the second parameter to the map function.**
 
 Map returns a new Array ( because in functional programming data is immutable ), the value of each item in the returned Array is **the value returned by the function in the map parameter for the corresponding index item in the original Array (passed as second Argument to map).**
 
-<img src="https://media.giphy.com/media/ZNnQvIYzIBmZAbrBR7/giphy.gif" alt="confusing meme" width="" />
+<img src="https://cdn.hackclub.com/01a2b489-6cb2-792f-b5ac-945e7ddd66af/giphy.gif" alt="confusing meme" width="" />
 
 I know it sounds confusing! Let's take a practical example to understand it better.
 
@@ -235,7 +235,7 @@ The accumulator is a value **that is passed to the function along with the Array
 This cycle keeps on going until unless the iteration is done.
 The last value returned by the function is the total accumulated value during the whole iteration **and is the value that our reduce function will return.**
 
-<img src="https://media.giphy.com/media/l2Je8VO5hSPEsLdMA/giphy.gif" alt="accumalator gif" width="" />
+<img src="https://cdn.hackclub.com/01a2b489-7535-7e65-8d1e-036b4176e851/giphy.gif" alt="accumalator gif" width="" />
 
 The first argument of the function is the accumulator and the second argument is the Array item.
 
@@ -271,7 +271,7 @@ This way by the end of the iteration the value it returns comes out to be the su
 
 Sometimes, we need to have the index of the Array item with which we are dealing with. Don’t worry we have **addIndex** for it in Ramda.
 
-<img src="https://media.giphy.com/media/3oEjHOezvV1v2GN07S/giphy.gif" alt="Where GIF" width="300px" />
+<img src="https://cdn.hackclub.com/01a2b48f-689a-7848-85c6-eb9cbf06b010/giphy.gif" alt="Where GIF" width="300px" />
 
 addIndex will take any of your iteration functions like map,forEach,reduce, etc, and will convert it into a new indexed Array iteration function.
 
@@ -312,6 +312,6 @@ This was my small introduction to Arrays with Ramda for you, If you want to plun
 
 Thanks, for taking out the time to go through this workshop of mine, It makes me really happy when I can teach people something new and interesting. Thanks once again!
 
-<img src="https://media.giphy.com/media/3oEdva9BUHPIs2SkGk/giphy.gif" alt="Thanks Image" width="" />
+<img src="https://cdn.hackclub.com/01a2b489-52e0-71f3-acad-6bfe1c07f8a2/giphy.gif" alt="Thanks Image" width="" />
 
 If you have any doubts or queries regarding this workshop then reach out to me on Hack Club's Slack, My username is Harsh Bajpai!

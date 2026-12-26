@@ -328,7 +328,7 @@ export default CalendarUI;
 
 We have successfully built a basic UI using React. Now let's learn how to manipulate states in React. If you saw the demo at the beginning of the workshop, we were able to navigate back and forth dates. This was done using state manipulation. If the state gets changed, the components are re-rendered and thereby show the new state. Let's start implementing this.
 
-![Yesss](https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif)
+![Yesss](https://cdn.hackclub.com/01a2b495-56cf-79e3-9c87-7fbf43935412/giphy.gif)
 
 #### 3) ChangeDate Component
 

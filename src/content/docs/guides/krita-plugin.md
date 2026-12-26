@@ -44,7 +44,7 @@ There are a couple interesting functions in the `Krita` class: I'll take a look 
 
 `Krita.createDocument()` has 7 parameters (input values): 1 for the name of the document, and 6 of which match the options you can select when creating a new document in the GUI itself.
 
-![Screenshot of Krita's option menu when creating a new document](https://wrangler.hackclub.com/img/docs/krita/newDocument.png)
+![Screenshot of Krita's option menu when creating a new document](https://cdn.hackclub.com/01a2b489-57c0-765a-9781-697538417a3d/newDocument.png)
 
 For more information on what arguments to pass to the `Krita.newDocument()` function, go to `krita`'s [class](https://api.kde.org/legacy/krita/html/classKrita.html) documentation and navigate to Public Slots 🡲 `createDocument()`. Go ahead and create a document with whichever arguments you'd like:
 

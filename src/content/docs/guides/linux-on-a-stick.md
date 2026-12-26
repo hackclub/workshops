@@ -83,7 +83,7 @@ To make sure you did everything correctly, make a file somewhere, and then reboo
 
 If it is still there: awesome!
 
-![awesome](https://media.giphy.com/media/14sy6VGAd4BdKM/giphy.gif)
+![awesome](https://cdn.hackclub.com/01a2b494-bf18-7fb7-8481-ffbf00acc0a9/giphy.gif)
 
 # But wait there's more:
 

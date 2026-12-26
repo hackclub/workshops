@@ -68,7 +68,7 @@ const renderTurtles = drawTurtles;
 
 ---
 
-<img alt="triangle mesh" src="https://cloud-mgfukhxlr-hack-club-bot.vercel.app/00image__1_.webp" width="512"/>
+<img alt="triangle mesh" src="https://cdn.hackclub.com/01a2b487-b536-7ba4-927e-8fdf95da87ea/00image__1_.webp" width="512"/>
 
 We'll build the above mesh like this:
 
