@@ -29,7 +29,7 @@ If you wonder why a merged change isn't on the site yet, look at the Actions tab
 
 ## On another host
 
-The site also runs as an ordinary Next.js app: `npm ci`, `npm run build`, then `npm start`. A host such as Vercel does that by itself. Then the server does three things that plain files can't. It sends old addresses on with a real redirect, it adds the headers for `/api/`, and it makes smaller copies of the pictures on our CDN. With plain files, `scripts/build-static.mjs` writes a small page for each old address instead, Nest's own settings add the headers, and pictures load at full size.
+The site also runs as an ordinary Next.js app: `npm ci`, `npm run build`, then `npm start`. A host such as Vercel does that by itself. Then the server does three things that plain files can't. It sends old addresses on with a real redirect, it adds the headers for `/api/`, and it makes smaller copies of the pictures on our CDN. With plain files, `scripts/build-static.mjs` writes a small page for each old address instead, Nest's own settings have to add the headers, and pictures load at full size.
 
 The dates under each guide come from git, so the host needs the whole history. A shallow clone shows the day of the last commit on every page. On Vercel, setting `VERCEL_DEEP_CLONE` to `true` asks for all of it.
 
@@ -37,7 +37,7 @@ The dates under each guide come from git, so the host needs the whole history. A
 
 `cdn-images.yml` moves guide pictures to the Hack Club CDN. It runs after a push to `main` that touches `src/content/`, every day at 04:23 UTC, and by hand. It needs a secret called `CDN_API_KEY`. It runs after the merge, not on the pull request, because GitHub doesn't give secrets to pull requests from forks.
 
-It uploads the pictures that sit next to guides, rewrites the links in the guides to the CDN addresses, and commits that with the message "Move guide images to cdn.hackclub.com [skip ci]". Then it starts the Build by hand, because a push made with GitHub's own token doesn't start other workflows, so the new links would otherwise wait for the next change.
+It uploads the pictures that sit next to guides, downloads the ones dragged into a pull request, and has the CDN copy every picture that still loads from another site, like `raw.githubusercontent.com` or a program's own page. It rewrites the links in the guides to the CDN addresses, and commits that with the message "Move guide images to cdn.hackclub.com [skip ci]". Then it starts the Build by hand, because a push made with GitHub's own token doesn't start other workflows, so the new links would otherwise wait for the next change.
 
 Some source sites rate-limit the CDN's downloads. The script queues those pictures and tries again later, and the daily run picks up whatever was left. If some don't make it, the job still commits the ones that did, so they aren't uploaded twice, and then it fails so someone sees it.
 
