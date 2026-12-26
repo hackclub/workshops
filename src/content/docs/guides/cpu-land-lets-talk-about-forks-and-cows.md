@@ -108,7 +108,7 @@ $ sudo kill 1
 
 The init process is responsible for spawning all of the programs and services that make up your operating system. Many of those, in turn, spawn their own services and programs.
 
-![A tree of processes. The root node is labeled "init." All child nodes are unlabeled but implied to be spawned by the init process.](https://raw.githubusercontent.com/hackclub/putting-the-you-in-cpu/main/public/images/init-process-tree.png)
+![A tree of processes. The root node is labeled "init." All child nodes are unlabeled but implied to be spawned by the init process.](https://cdn.hackclub.com/01a2b48f-d1aa-749d-83c4-247056f3aacc/init-process-tree.png)
 
 Killing the init process kills all of its children and all of their children, shutting down your OS environment.
 
@@ -291,7 +291,7 @@ I will send you off by emphasizing once more that all the knowledge you just gai
 
 If you have any questions (or corrections) about anything contained in this article, you should email me at [lexi@hackclub.com](mailto:lexi@hackclub.com) or submit an issue or PR [on GitHub](https://github.com/hackclub/putting-the-you-in-cpu/).
 
-![The end.](https://raw.githubusercontent.com/hackclub/putting-the-you-in-cpu/main/public/images/the-end.png)
+![The end.](https://cdn.hackclub.com/01a2b491-caa3-7981-87f4-b2749c512077/the-end.png)
 
 ... but wait, there's more!
 
@@ -313,7 +313,7 @@ I couldn't find anywhere coherent to put these, but found them amusing, so here 
 
 An alternate visualization of hardware interrupts:
 
-![A 4-panel meme comic depicting a small bird on a branch, with speech bubbles containing assembly instructions. In the second panel, another speech bubble appears from out of frame, shouting "hello it&apos;s me the keyboard!" In the third panel, the source of the shouting is visible as a large crow in frame, now shouting "I have an important message!" In the final frame, a close up on the small bird looking unamused. Another speech bubble from the crow out of frame bears simply the letter E.](https://raw.githubusercontent.com/hackclub/putting-the-you-in-cpu/main/public/images/hardware-interrupt-meme.png)
+![A 4-panel meme comic depicting a small bird on a branch, with speech bubbles containing assembly instructions. In the second panel, another speech bubble appears from out of frame, shouting "hello it&apos;s me the keyboard!" In the third panel, the source of the shouting is visible as a large crow in frame, now shouting "I have an important message!" In the final frame, a close up on the small bird looking unamused. Another speech bubble from the crow out of frame bears simply the letter E.](https://cdn.hackclub.com/01a2b491-d797-754a-8f17-d2e9b78b79a6/hardware-interrupt-meme.png)
 
 A note that some system calls use a technique called vDSOs instead of jumping into kernel space. I didn't have time to talk about this, but it's quite interesting and I recommend [reading](https://en.wikipedia.org/wiki/VDSO) [into](https://man7.org/linux/man-pages/man7/vdso.7.html) [it](https://0xax.gitbooks.io/linux-insides/content/SysCall/linux-syscall-3.html).
 
@@ -329,4 +329,4 @@ If you are a teenager and you like computers and you are not already in the [Hac
 
 All of the mediocre art in this article was drawn in [Figma](https://figma.com/). I used [Obsidian](https://obsidian.md/) for editing, and sometimes [Vale](https://vale.sh/) for linting. The Markdown source for this article is [available on GitHub](https://github.com/hackclub/putting-the-you-in-cpu/) and open to future nitpicks, and all art is published on a [Figma community page](https://www.figma.com/community/file/1260699047973407903).
 
-![A CPU with an adorable pleading face.](https://raw.githubusercontent.com/hackclub/putting-the-you-in-cpu/main/public/images/cpu-pleading-face.png)
+![A CPU with an adorable pleading face.](https://cdn.hackclub.com/01a2b491-e64d-7dfc-8a09-984432807cee/cpu-pleading-face.png)

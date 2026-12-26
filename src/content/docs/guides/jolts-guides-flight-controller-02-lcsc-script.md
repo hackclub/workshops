@@ -113,17 +113,17 @@ Now after creating both of those files, in your favorite IDE, edit
 - For example, let's say I want to add a USB-C port from LCSC. Go to
   [www.lcsc.com](https://www.lcsc.com) and search for USB-C.
 
-  ![LCSC search](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/lcsc.png)
+  ![LCSC search](https://cdn.hackclub.com/01a2b49e-82b5-7910-a9a9-73f3e643bacf/lcsc.png)
 
 - After searching, I found a good part with large stock (important!), so
   I then copy the part number (always starts with C followed by numbers,
   and it's under the name) into `lcsc.txt`.
 
-  ![Part with stock](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/lcsc_usbc.png)
+  ![Part with stock](https://cdn.hackclub.com/01a2b49e-8a5f-7bb2-b72f-535681f02741/lcsc_usbc.png)
 
 - It should look like this:
 
-  ![lcsc.txt with one entry](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/lcsc_txt.png)
+  ![lcsc.txt with one entry](https://cdn.hackclub.com/01a2b49e-93cb-77c4-846e-695f19c66fd2/lcsc_txt.png)
 
 :::caution[Re-run after every edit]
 Run the Python script to convert that part number into a KiCad library.
@@ -137,7 +137,7 @@ of the library/lcsc txt file.
 If you have done everything correctly, you should have something that
 looks like this:
 
-![Script running](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/lcsc_script.png)
+![Script running](https://cdn.hackclub.com/01a2b49e-9d79-7a9c-8567-9ad5c0c2bc03/lcsc_script.png)
 
 If in the future you get an error that the script couldn't find/parse a
 3D model, those errors are safe to ignore as you can add the 3D model
@@ -153,30 +153,30 @@ part, then you should probably find another one on LCSC.
   KiCad project and also the footprint library (the folder that ends with
   .pretty). It should look like this when you are done.
 
-  ![Symbol library added](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_symbol.png)
-  ![Footprint library added](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_footprint.png)
+  ![Symbol library added](https://cdn.hackclub.com/01a2b49e-a42f-7b84-af92-cb62ec35e107/kicad_symbol.png)
+  ![Footprint library added](https://cdn.hackclub.com/01a2b49e-ac5d-7943-bf2b-34173a3f49d0/kicad_footprint.png)
 
 - Then after that's done, go into your schematic and search for "lcsc".
   You should find the library with the USB-C connector (or whatever other
   part you imported).
 
-  ![USB-C in KiCad picker](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_usbc.png)
+  ![USB-C in KiCad picker](https://cdn.hackclub.com/01a2b49e-b3da-746f-b40e-4db4e3533d9b/kicad_usbc.png)
 
 Keep in mind that there are some parts that KiCad already has, such as
 `STM32F722RETx`, but there are others like the IMU that you will have to
 import.
 
-![Already available STM32](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_pre.png)
+![Already available STM32](https://cdn.hackclub.com/01a2b49e-bd08-704c-abf5-a36157aba78d/kicad_pre.png)
 
 ### Add every remaining part to lcsc.txt
 
 - After finding the components on LCSC, my `lcsc.txt` looks like this:
 
-  ![Full lcsc.txt](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/lcsc_done.png)
+  ![Full lcsc.txt](https://cdn.hackclub.com/01a2b49e-c561-7d1a-9961-e4ebe2e4fafb/lcsc_done.png)
 
 - Now run the script again. Once it's done, go back to KiCad and add in
   all of the components (you may have to reopen the choose parts screen
   for the LCSC library to update).
 
-  ![Components imported](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_start.png)
+  ![Components imported](https://cdn.hackclub.com/01a2b49e-cc41-710c-9418-dea4ac74dadf/kicad_start.png)
 

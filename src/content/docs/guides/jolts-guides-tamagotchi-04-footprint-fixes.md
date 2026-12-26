@@ -77,7 +77,7 @@ reflect that. Confirm with the
 
 - Same idea for the XIAO:
 
-  ![Xiao](https://files.catbox.moe/5e2aze.png)
+  ![Xiao](https://cdn.hackclub.com/01a2b488-cf8f-7256-8d64-1dbbc3c73bb8/5e2aze.png)
 
 - Double-click each BAT pad, set it to **through-hole (THT)**, and give
   it a drill diameter of **0.889mm** - that's what lets you solder the
@@ -89,7 +89,7 @@ reflect that. Confirm with the
   them to match. The footprint is mirrored, so temporarily move it to the
   back layer to orient it the same way as the diagram:
 
-  ![Footprints](https://files.seeedstudio.com/wiki/XIAO_WiFi/back-label-6.png)
+  ![Footprints](https://cdn.hackclub.com/01a2b488-588b-7d61-afae-b6e23ddd3474/back-label-6.png)
 
 - Useful diagrams:
 

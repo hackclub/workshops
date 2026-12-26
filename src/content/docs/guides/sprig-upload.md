@@ -46,7 +46,7 @@ cp -X ~/Downloads/pico-os.uf2 /Volumes/RPI-RP2
 
 ## Okay but how do I upload MY game?
 
-![drop!](https://doggo.ninja/lRotxY.png)
+![drop!](https://cdn.hackclub.com/01a2b495-9ee8-76d3-80cb-9714ca70790f/lRotxY.png)
 
 Open up your game in the editor, click the "Run on Device" button in the top right, and select the Sprig from the menu (again, like a USB device.)
 

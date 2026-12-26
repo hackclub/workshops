@@ -41,7 +41,7 @@ The exact parts and pin assignments in the pictures come from the original guide
 
 Start the schematic with the microcontroller's power and ground symbols. The example ties its ground and analog ground to the ground net and labels its 3.3 V rail. Check the documentation for your board and any audio module before joining grounds or powering peripherals; modules differ.
 
-![Example schematic showing power, ground, analog ground, and 3.3 V connections for the Pico-compatible board](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/picognd.png)
+![Example schematic showing power, ground, analog ground, and 3.3 V connections for the Pico-compatible board](https://cdn.hackclub.com/01a2b4a5-8e9e-7da7-a81e-c1cc7dc942d3/picognd.png)
 
 ## Scan keys with a matrix
 
@@ -49,9 +49,9 @@ A matrix arranges switches into rows and columns. The microcontroller activates 
 
 When several keys are pressed at once, current can take unintended paths through the matrix and make phantom presses appear. A diode in series with each switch helps prevent that ghosting. The example uses 1N4148 diodes and a row-to-column orientation. Pick one direction, keep it consistent, and make the matching firmware setting agree with the schematic.
 
-![Example row-to-column switch matrix with a diode at each key](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/switchmatrix.png)
+![Example row-to-column switch matrix with a diode at each key](https://cdn.hackclub.com/01a2b4a5-9630-7893-a754-f10120c77d47/switchmatrix.png)
 
-![Example matrix rows and columns connected to the microcontroller](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/switchmatrixmcu.png)
+![Example matrix rows and columns connected to the microcontroller](https://cdn.hackclub.com/01a2b4a5-9e8e-7f06-921a-fef5675650b2/switchmatrixmcu.png)
 
 ## Connect rotary encoders
 
@@ -59,11 +59,11 @@ The example uses EC11 encoders. Their A and B pins go to two GPIO inputs; the mi
 
 Check the encoder's datasheet and the exact symbol pin names before wiring a different model. Mechanical mounting pins may be separate from electrical pins.
 
-![EC11 rotary encoder symbol used in the example](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/encodersymbol.png)
+![EC11 rotary encoder symbol used in the example](https://cdn.hackclub.com/01a2b4a5-a81b-7626-b154-e5ac10c67931/encodersymbol.png)
 
-![Example A and B encoder signals connected to GPIO pins](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/encoderpins.png)
+![Example A and B encoder signals connected to GPIO pins](https://cdn.hackclub.com/01a2b4a5-ae6a-77df-a639-baf44e2ad157/encoderpins.png)
 
-![Example encoder push switches added to the key matrix](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/encoderbuttons.png)
+![Example encoder push switches added to the key matrix](https://cdn.hackclub.com/01a2b4a5-b5f8-76c2-a2f5-645b659917b3/encoderbuttons.png)
 
 ## Add an SPI display
 
@@ -71,31 +71,31 @@ The example display is an ST7735R TFT module. The connector in the source design
 
 Give the display its own GPIO for data/command, reset, and chip select. If another device such as an SD card shares the SPI bus, clock and data lines can be shared while each device gets a separate chip-select line.
 
-![ST7735R display connector in the example schematic](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/st7735rheader.png)
+![ST7735R display connector in the example schematic](https://cdn.hackclub.com/01a2b4a5-be25-7c24-b2a9-c14ef468cfe6/st7735rheader.png)
 
-![Example SPI clock and data connections for the display](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/spimcu1.png)
+![Example SPI clock and data connections for the display](https://cdn.hackclub.com/01a2b4a5-c479-74d2-97f8-e6dfc46adc18/spimcu1.png)
 
-![Example display control and chip-select connections to the microcontroller](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/spimcu2.png)
+![Example display control and chip-select connections to the microcontroller](https://cdn.hackclub.com/01a2b4a5-ccc1-75a7-acf7-22b6a2d82129/spimcu2.png)
 
 ## Add an I²S audio DAC
 
 The example uses a PCM5100 DAC. Its I²S signals are bit clock (BCK), word select (LRCK or WS), and serial data (DATA). These connect to the microcontroller's supported I²S pins. Follow the datasheet or breakout-board documentation for supply, ground, analog output, and any configuration pins; the diagram shows one wiring example.
 
-![Example PCM5100 I²S signals connected to the microcontroller](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/dacmcu.png)
+![Example PCM5100 I²S signals connected to the microcontroller](https://cdn.hackclub.com/01a2b4a5-d3ff-70cf-a83c-b7b36342178b/dacmcu.png)
 
 ## Make the schematic readable
 
 A schematic is a communication tool as well as a wiring plan. Group related parts in boxes, use net labels instead of long crossing wires, and add notes where a connection or jumper needs explanation. Add unconnected mounting-hole symbols if the board will be screwed into an enclosure.
 
-![Example schematic areas grouped with bounding boxes](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/boundingboxes.png)
+![Example schematic areas grouped with bounding boxes](https://cdn.hackclub.com/01a2b4a5-dc2b-79bc-8678-3fa55e161d40/boundingboxes.png)
 
-![Net labels used instead of long wires](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/labels.png)
+![Net labels used instead of long wires](https://cdn.hackclub.com/01a2b4a5-e3da-77b8-b90b-7b817f71c357/labels.png)
 
-![Explanatory text added to a schematic](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/helpfultext.png)
+![Explanatory text added to a schematic](https://cdn.hackclub.com/01a2b4a5-ec2c-7329-aca6-fe925591e4e7/helpfultext.png)
 
-![Example connector labels changed to describe the attached modules](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/renamedjumpers.png)
+![Example connector labels changed to describe the attached modules](https://cdn.hackclub.com/01a2b4a5-f490-74c8-aa0f-91822bb36fb1/renamedjumpers.png)
 
-![Mounting-hole symbols placed in the example schematic](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/mountingholes.png)
+![Mounting-hole symbols placed in the example schematic](https://cdn.hackclub.com/01a2b4a5-fbf6-722d-93ea-e2c8fa65e141/mountingholes.png)
 
 ## Assign footprints
 
@@ -109,17 +109,17 @@ A schematic symbol describes an electrical part; a footprint describes the pads 
 
 Footprint names and availability vary between KiCad library versions. Confirm pad numbering, pitch, and mechanical clearances before assigning one.
 
-![KiCad footprint assignment tool](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/assignfootprints.png)
+![KiCad footprint assignment tool](https://cdn.hackclub.com/01a2b4a6-05a3-7534-9beb-c95bb2043c29/assignfootprints.png)
 
-![Example Pico-compatible board footprint](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/orphpicofootprint.png)
+![Example Pico-compatible board footprint](https://cdn.hackclub.com/01a2b4a6-0d48-7f62-890e-95055e62e4e1/orphpicofootprint.png)
 
-![Example encoder footprint](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/encoderfootprint.png)
+![Example encoder footprint](https://cdn.hackclub.com/01a2b4a6-16b9-7673-b9f1-f38e7f922b43/encoderfootprint.png)
 
-![Example connector footprint](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/jumperfootprint.png)
+![Example connector footprint](https://cdn.hackclub.com/01a2b4a6-1e0a-7b22-bb5f-3cb36110045c/jumperfootprint.png)
 
-![Example keyboard switch footprint](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/keyswitchfootprint.png)
+![Example keyboard switch footprint](https://cdn.hackclub.com/01a2b4a6-2760-719a-99b2-f2048048e371/keyswitchfootprint.png)
 
-![Example mounting-hole footprints](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/mountingholefootprints.png)
+![Example mounting-hole footprints](https://cdn.hackclub.com/01a2b4a6-30e7-7e92-a1b2-36127bc96c3e/mountingholefootprints.png)
 
 ## Lay out the PCB
 
@@ -127,15 +127,15 @@ Once the schematic and footprints are ready, update the PCB from the schematic a
 
 Draw the board outline on the Edge.Cuts layer. Route the signals, using vias where needed, and keep the layout readable enough to inspect. Set trace widths and clearances for the board house and the current each trace must carry. Run the electrical-rule and design-rule checks, inspect the 3D view, and compare the final footprints and board edge against the case before ordering.
 
-![KiCad command to update the PCB from its schematic](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/updatepcbfromsch.png)
+![KiCad command to update the PCB from its schematic](https://cdn.hackclub.com/01a2b4a6-3a2f-7365-9165-8493589822a2/updatepcbfromsch.png)
 
-![Component placement from the example MIDI controller board](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/componentplacement.png)
+![Component placement from the example MIDI controller board](https://cdn.hackclub.com/01a2b4a6-416c-7e23-8c6c-2fdcd6b0efb3/componentplacement.png)
 
-![Example PCB traces routed between components](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/routing.png)
+![Example PCB traces routed between components](https://cdn.hackclub.com/01a2b4a6-480d-7243-bef8-b460cced083b/routing.png)
 
 The silkscreen is useful for pin labels, connector names, and orientation marks. It can also carry decoration, as long as that does not make important labels hard to read.
 
-![KiCad image conversion tool used to add artwork to a silkscreen](https://raw.githubusercontent.com/hackclub/mini-midi-magic/main/assets/guide/imageconverter.png)
+![KiCad image conversion tool used to add artwork to a silkscreen](https://cdn.hackclub.com/01a2b4a6-4e6f-7881-afaa-2d61afe0eaa8/imageconverter.png)
 
 ## Try the controls in CircuitPython
 

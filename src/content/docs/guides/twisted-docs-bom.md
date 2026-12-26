@@ -24,7 +24,7 @@ A BOM, or Bill of Materials, is the comprehensive list of ==**all**== required p
 
 In industrial BOMs, you will generally include information such as part numbers, part names, descriptions, manufacturer/manufacturing method, etc. If you are interested, check out [this BOM writing guide](https://durolabs.co/blog/bill-of-materials-example/)
 
-![Manufactoring BOM Example!](https://twisted.hackclub-assets.com/docs/Hardware/Resources/bom/fbea41efef552a6cc8830f589c44f6f3f2b8e236_pasted_image_20251017223635.webp)
+![Manufactoring BOM Example!](https://cdn.hackclub.com/01a2b496-4323-7a92-96f5-3d1ea376eb18/fbea41efef552a6cc8830f589c44f6f3f2b8e236_pasted_image_20251017223635.webp)
 > This is is what industry BOMs look like. Thankfully, you won't have to deal with that for Twisted! This format is pretty widespread, with robotics teams listing parts similarly as well. 
 
 However, for Twisted, your BOMs will look vastly different and is much less complex.  Here are the bare minimums for what you need for your Twisted BOM:
@@ -69,7 +69,7 @@ Here is an example using Google Sheets. I will use formulas to make the Total Pr
 
 1. Total Price Formula. This is equivalent to the Unit Price times the quantity. 
 
-![Step_1](https://twisted.hackclub-assets.com/docs/Hardware/Resources/bom/19deaef50d30d1524066970c1b76a219ad170939_pasted_image_20251017234942.webp)
+![Step_1](https://cdn.hackclub.com/01a2b496-4b3a-71b3-a214-5c5bf66b8ecc/19deaef50d30d1524066970c1b76a219ad170939_pasted_image_20251017234942.webp)
 
 You should then drag the blue circle on the bottom right corner to copy the formulas for the below cells. For more information on formatting with Google Sheets, check out this [basic Google Sheets formula guide!](https://www.youtube.com/watch?v=llkP9DxRAPI) 
 
@@ -86,10 +86,10 @@ This calculation represents the cumulative total of purchases including sales ta
 - **Rounding:** Applied to nearest cent using `ROUND` function
 - **First Item:** `=ROUND(Total Price × 1.06625, 2)`
   - **Example:** `=ROUND(D2*1.06625,2)`
-  - ![roundingexample.0](https://twisted.hackclub-assets.com/docs/Hardware/Resources/bom/85f4db06f3ed14e960764b7143931e6875eed6f3_pasted_image_20251018003730.webp)
+  - ![roundingexample.0](https://cdn.hackclub.com/01a2b496-52f9-7102-a295-8cc1ee5f9938/85f4db06f3ed14e960764b7143931e6875eed6f3_pasted_image_20251018003730.webp)
 - **Subsequent Items:** `=ROUND(Total Price × 1.06625, 2) + Previous Running Total`
   - **Example:** `=ROUND(D3*1.06625,2)+G2`
-  - ![roundingexample.1](https://twisted.hackclub-assets.com/docs/Hardware/Resources/bom/2905b4cb99a86be967c7144cf6372dd936f00b04_pasted_image_20251018003712.webp)
+  - ![roundingexample.1](https://cdn.hackclub.com/01a2b496-5a7d-7ca2-9dd6-83f9633c1a70/2905b4cb99a86be967c7144cf6372dd936f00b04_pasted_image_20251018003712.webp)
 
 --- 
 
@@ -99,4 +99,4 @@ This calculation represents the cumulative total of purchases including sales ta
 2. Select **Download**
 3. Choose **Comma separated values (.csv)**
 
-![BOM](https://twisted.hackclub-assets.com/docs/Hardware/Resources/bom/3479c9e12046945013728171f0a0e4d705464fd1_image.webp)
+![BOM](https://cdn.hackclub.com/01a2b496-653e-7f99-9725-1f3ecd083fed/3479c9e12046945013728171f0a0e4d705464fd1_image.webp)

@@ -21,7 +21,7 @@ to use with our STM32.
 
 Going to the section named `Reference Design`, we are greeted with this:
 
-![STM32 reference schematic](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32_reference_schematic.png)
+![STM32 reference schematic](https://cdn.hackclub.com/01a2b4a0-4d97-7a28-a199-f74ddcdf5113/stm32_reference_schematic.png)
 
 ## Wiring up power
 
@@ -52,7 +52,7 @@ THE STM32 OR IT WON'T BOOT UP.** (From experience)
   STM32's VDD/VSS pins (VSS is GND, by the way). You should get something
   like this:
 
-  ![STM32 VDD/VSS](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/stm32_vdd_vss_wiring.png)
+  ![STM32 VDD/VSS](https://cdn.hackclub.com/01a2b4a0-568f-72c7-b6d0-414ec02d5600/stm32_vdd_vss_wiring.png)
 
 - I placed the capacitors off to the side to make it look cleaner, but
   it's the same as if you were to connect them directly. Just make sure
@@ -83,7 +83,7 @@ that requires timing that you may want to add.
 - After running the script, import all of the parts in. I replaced the
   ferrite bead with the part from LCSC:
 
-  ![Crystal imports](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_crystal_imports.png)
+  ![Crystal imports](https://cdn.hackclub.com/01a2b4a0-5df9-7bea-9722-309524828ed8/kicad_crystal_imports.png)
 
 Now it's time to place the crystals. These crystal oscillators use a
 `piezoelectric` (ability of certain materials to generate an electric
@@ -92,7 +92,7 @@ when an electric field is applied to them) `crystal` to generate a stable
 and accurate frequency reference signal. When using these crystals, you
 need to place `load capacitors`:
 
-![Crystal + load caps concept](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/crystal_load_capacitors_concept.png)
+![Crystal + load caps concept](https://cdn.hackclub.com/01a2b4a0-668f-77d7-8bc0-9a310f9ac3ef/crystal_load_capacitors_concept.png)
 
 Think of the crystal like a kid on a swing. It is going back and forth at
 a certain oscillation. The `load capacitors` would be weights that you
@@ -111,7 +111,7 @@ THE SAME FREQUENCY.**
   kHz should be 6.8 pF. After you're done adding them, it should look
   like this:
 
-  ![Crystals wired](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_crystals_wired.png)
+  ![Crystals wired](https://cdn.hackclub.com/01a2b4a0-6d28-72b2-940b-39a83a593c56/kicad_crystals_wired.png)
 
 ## Buttons
 
@@ -127,7 +127,7 @@ configuration depending on whether the boot pin is a 1 or a 0.
 
 - In the end, it should look something like this:
 
-  ![Reset + boot buttons](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_reset_boot_buttons.png)
+  ![Reset + boot buttons](https://cdn.hackclub.com/01a2b4a0-74c0-7e67-ac4e-8db14932b09b/kicad_reset_boot_buttons.png)
 
 ## Servo headers
 
@@ -139,7 +139,7 @@ keep the pinout in that same order.
 
 - Mine looks like this in the end:
 
-  ![Servo headers](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_servo_headers.png)
+  ![Servo headers](https://cdn.hackclub.com/01a2b4a0-7c27-7461-bc85-a8689a983f77/kicad_servo_headers.png)
 
 ## Finish the schematic
 
@@ -149,7 +149,7 @@ look different from my layout if you're using a different chip or
 sensors, but here's how my STM32 looks after adding all of the net
 labels:
 
-![Net labels schematic](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_net_labels_schematic.png)
+![Net labels schematic](https://cdn.hackclub.com/01a2b4a0-8378-7761-a9db-bf12460fde36/kicad_net_labels_schematic.png)
 
 For the USB lines, DM = DN, and DP = DP.
 
@@ -160,8 +160,8 @@ would be MOSI (Master Out Slave In) for the STM32.) By that logic, SDO
 Note that for the I2C lines, I changed the names to be able to connect
 to each of the devices like so:
 
-![I2C connections 1](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_i2c_connections.png)
-![I2C connections 2](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_i2c_connections2.png)
+![I2C connections 1](https://cdn.hackclub.com/01a2b4a0-8bf3-7d75-b4f7-c8c204a4d07a/kicad_i2c_connections.png)
+![I2C connections 2](https://cdn.hackclub.com/01a2b4a0-9286-7db1-b306-0a9b6c7ea0d8/kicad_i2c_connections2.png)
 
 You may have a different pinout than me, but as long as you know which
 pins you are using and for what, then you'll be fine.
@@ -176,12 +176,12 @@ pins you are using and for what, then you'll be fine.
   it looks nice. You might have to change the page settings via
   `File > Page Settings` in order to change the size of it:
 
-  ![Page settings](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_page_settings.png)
+  ![Page settings](https://cdn.hackclub.com/01a2b4a0-994e-77c1-bde9-7db5a66493e3/kicad_page_settings.png)
 
 :::tip[Checkpoint]
 Now after organizing it a bit, your schematic should look like this:
 
-![Final schematic](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/kicad_final_schematic.png)
+![Final schematic](https://cdn.hackclub.com/01a2b4a0-a1c2-764b-b343-4b8683f0f616/kicad_final_schematic.png)
 
 I placed text to name each block and added a title at the bottom right.
 

@@ -26,7 +26,7 @@ For EasyEDA, simply go to your PCB view (not the schematic view) and click
 
 It will prompt you to check DRC which you should ALWAYS do
 
-![](https://twisted.hackclub-assets.com/docs/Hardware/Resources/jlc-ordering/0c7636de3e8bfdc9d81aa68422c288ad41d1bf29_image.webp)
+![](https://cdn.hackclub.com/01a2b49c-4eef-7d12-a902-569e76a5c943/0c7636de3e8bfdc9d81aa68422c288ad41d1bf29_image.webp)
 
 If you are doing PCBA (A PCB board with the parts assembled at the factory), you will also need the Bill of Materials(BOM), and a Pick and Place File. You can get them by doing:
 
@@ -44,7 +44,7 @@ PCB fabs have **a lot** of settings for board manufacturing, and JLCPCB is no ex
 
 ### Base Options
 
-![Base options](https://twisted.hackclub-assets.com/docs/Hardware/Resources/jlc-ordering/a2f0257d86f0aeb3abca08284b392246b3ff49cf_image.webp)
+![Base options](https://cdn.hackclub.com/01a2b49c-5776-7b0d-abb8-29aa470644c2/a2f0257d86f0aeb3abca08284b392246b3ff49cf_image.webp)
 
 Base options (These are all the default options so you likely don’t need to change anything)
 
@@ -57,7 +57,7 @@ Base options (These are all the default options so you likely don’t need to ch
 
 ### PCB Specifications
 
-![PCB specs](https://twisted.hackclub-assets.com/docs/Hardware/Resources/jlc-ordering/3c5dd479c7629b6b231ef8e899ab16d455d9db8c_image.webp)
+![PCB specs](https://cdn.hackclub.com/01a2b49c-602b-7495-b87f-def7920e4b37/3c5dd479c7629b6b231ef8e899ab16d455d9db8c_image.webp)
 
 PCB specs
 
@@ -75,7 +75,7 @@ High-spec options
 
 Try and always keep the high-spec options on the default. Changing them is quite expensive.
 
-![](https://twisted.hackclub-assets.com/docs/Hardware/Resources/jlc-ordering/5206e96557b4b3956db3fd0cfb81edbc627e9483_image.webp)
+![](https://cdn.hackclub.com/01a2b49c-6a0f-78bf-afbc-4f2c8cfd446c/5206e96557b4b3956db3fd0cfb81edbc627e9483_image.webp)
 
 ## 3. PCB Assembly
 
@@ -89,7 +89,7 @@ Choose one of two assembly options for your PCB. **Assembly by JLCPCB** is the q
 
 ### Assembly by JLCPCB
 
-![Assembly options](https://twisted.hackclub-assets.com/docs/Hardware/Resources/jlc-ordering/a6fe8bd721b5c5fb98e09f8cdc78c75afb591e4b_assembly.webp)
+![Assembly options](https://cdn.hackclub.com/01a2b49c-71f4-793c-adf0-22c9c5fce395/a6fe8bd721b5c5fb98e09f8cdc78c75afb591e4b_assembly.webp)
 
 Assembly options
 
@@ -104,13 +104,13 @@ Assembly options
 
 Click **NEXT**, then upload your `bom.csv` and `positions.csv` (KiCad) or `BOM_PCB.csv` and `PickAndPlace.csv` (EasyEDA).
 
-![BOM Upload](https://twisted.hackclub-assets.com/docs/Hardware/Resources/jlc-ordering/712ec605dca59fa99ae56a22f0a1125befd9a068_bom.webp)
+![BOM Upload](https://cdn.hackclub.com/01a2b49c-7bb3-7cae-966b-9ffc689c60ab/712ec605dca59fa99ae56a22f0a1125befd9a068_bom.webp)
 
 BOM Upload
 
 If parts like the NFC antenna are unselected, click _“Do Not Place”_.
 
-![Orientation](https://twisted.hackclub-assets.com/docs/Hardware/Resources/jlc-ordering/9cdf44ed3edd19917da5a82fa9920a7c4790a1d0_orientation.webp)
+![Orientation](https://cdn.hackclub.com/01a2b49c-84b5-7a28-88f8-8e10b8b27b32/9cdf44ed3edd19917da5a82fa9920a7c4790a1d0_orientation.webp)
 
 Orientation
 
@@ -122,7 +122,7 @@ Don’t want to pay extra for assembly? DIY is a great, hands-on learning option
 
 You’ll need a soldering iron, solder paste, and a heat gun or reflow tool.
 
-![Stencil](https://twisted.hackclub-assets.com/docs/Hardware/Resources/jlc-ordering/38e294ff4d70aef27b91a2680c90539b8bc8345f_stencil.webp)
+![Stencil](https://cdn.hackclub.com/01a2b49c-8d49-7ad5-8922-11c2d16821af/38e294ff4d70aef27b91a2680c90539b8bc8345f_stencil.webp)
 
 Stencil
 
@@ -137,7 +137,7 @@ Click **checkout** and fill out your information.
 
 Then choose “Pay after Review” or “Pay Directly”, and click **Submit Order**.
 
-![Submit order](https://twisted.hackclub-assets.com/docs/Hardware/Resources/jlc-ordering/7faa4f457bb8e28b9a1e4bb43b1b94da9987df7b_submit-order.webp)
+![Submit order](https://cdn.hackclub.com/01a2b49c-9743-71e6-a7f9-df1be2ca3230/7faa4f457bb8e28b9a1e4bb43b1b94da9987df7b_submit-order.webp)
 
 Submit order
 
@@ -147,7 +147,7 @@ Once asked for payment info, you can just close the tab.
 
 Go to [My Orders](https://jlcpcb.com/user-center/orders/) and take a screenshot like below:
 
-![Cart screenshot](https://twisted.hackclub-assets.com/docs/Hardware/Resources/jlc-ordering/51761af33c599ad46040b56176a516b543293c64_cart.webp)
+![Cart screenshot](https://cdn.hackclub.com/01a2b49c-a151-79d0-9a52-9da5c1f5e1bb/51761af33c599ad46040b56176a516b543293c64_cart.webp)
 
 <aside>
 

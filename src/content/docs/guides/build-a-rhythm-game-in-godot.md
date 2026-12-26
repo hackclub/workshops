@@ -18,7 +18,7 @@ Let's make a rhythm game with Godot!
 
 By the end of this guide, you'll have made a multi-lane rhythm game where notes fall from the top of the screen. In other words, a standard rhythm game. At the end, our game will look something like this:
 
-![Complete game](https://shredder.hackclub.com/guide-images/godot-conductor/complete.webp)
+![Complete game](https://cdn.hackclub.com/01a2b487-b5da-71fc-8815-f358f3e56f6b/complete.webp)
 
 ## Setup
 
@@ -26,17 +26,17 @@ First, download and install Godot from [the official website](https://godotengin
 
 When you open Godot, you should see a screen like this.
 
-![Godot editor home screen](https://shredder.hackclub.com/guide-images/godot-conductor/0.webp)
+![Godot editor home screen](https://cdn.hackclub.com/01a2b487-c0b9-7ae8-a710-baee1343e139/0.webp)
 
 Click "Create" on the top left corner. Give your project a name (e.g., "My Rhythm Game"), choose the "Compatibility" platform, then click "Create".
 
-![Create project screen](https://shredder.hackclub.com/guide-images/godot-conductor/1.webp)
+![Create project screen](https://cdn.hackclub.com/01a2b487-cbd7-7cc9-8c72-f5b1f9372f3c/1.webp)
 
 ## Godot overview
 
 You should now be greeted with the screen below
 
-![Godot main editor screen](https://shredder.hackclub.com/guide-images/godot-conductor/2.webp)
+![Godot main editor screen](https://cdn.hackclub.com/01a2b487-d818-7cb4-9334-68951217fb9a/2.webp)
 
 The Godot editor is split into a few regions:
 
@@ -53,25 +53,25 @@ Now it's time to make our game! It's going to have **lanes** , the individual ve
 
 First things first: let's do some configuration. Open "Project > Project Settings..." on the top toolbar, and under the "General" tab, search for "viewport". Change the value of "Viewport Width" to `1280` and "Viewport Height" to `720`. (This is so we know for sure what the size of the window is.)
 
-![Viewport settings](https://shredder.hackclub.com/guide-images/godot-conductor/3.webp)
+![Viewport settings](https://cdn.hackclub.com/01a2b487-e33b-7df3-bf2a-cabe8569762c/3.webp)
 
 Then, search for "stretch". Change the value of "Stretch > Mode" to "canvas_items". (This is so resizing the window of our game scales it automatically, instead of making the viewport bigger.)
 
-![Stretch setting](https://shredder.hackclub.com/guide-images/godot-conductor/4.webp)
+![Stretch setting](https://cdn.hackclub.com/01a2b487-ec5b-7b24-a72c-18f60d259571/4.webp)
 
 While we're here, let's also define the keys that the player will be pressing! Switch to the "Input Map" tab. This is where you will define the actions that pressing each key corresponds to.
 
 We'll add four actions for each of the four lanes in our game; for simplicity, we'll call these actions "1", "2", "3", and "4". To add an action, type its name in the "Add New Action" box near the top of the window, and press "\+ Add" (or press Enter).
 
-![Adding actions to Input Map](https://shredder.hackclub.com/guide-images/godot-conductor/5.webp)
+![Adding actions to Input Map](https://cdn.hackclub.com/01a2b487-fc17-7b5d-9d0b-7700b62347bd/5.webp)
 
 Next, we'll assign keyboard keys to each of these actions. I'll assign the 1 to 4 number keys, but you can choose any keys you'd like! To do this, press the "+" icon next to each of the actions we just added (it's on the far right). Then, press the key you want to associate this action to. (Just press the key, don't type its name out!) Then, click "OK" to save.
 
-![Adding keys to the actions](https://shredder.hackclub.com/guide-images/godot-conductor/6.webp)
+![Adding keys to the actions](https://cdn.hackclub.com/01a2b488-07d6-7800-8b2d-efca788e51d8/6.webp)
 
 After the configuration, the Input Map tab should look something like this.
 
-![Completed input map configuration](https://shredder.hackclub.com/guide-images/godot-conductor/7.webp)
+![Completed input map configuration](https://cdn.hackclub.com/01a2b488-138d-766a-8821-8888e62782c4/7.webp)
 
 Now you can close the Project Settings window. And it's finally time to...
 
@@ -81,37 +81,37 @@ Now you can close the Project Settings window. And it's finally time to...
 
 First things first: we won't be making a 3D rhythm game (though it might be a fun idea). On the top of your editor, switch to the "2D" tab. Next, you should see a purple-ish rectangle on the canvas. This is the size of your viewport; things outside this rectangle won't be shown. Pan the editor canvas with your middle mouse button and zoom with the scroll wheel until the viewport is center and large on your screen.
 
-![2D editor canvas](https://shredder.hackclub.com/guide-images/godot-conductor/8.webp)
+![2D editor canvas](https://cdn.hackclub.com/01a2b488-1ee3-7ca7-a566-bee0cdc12dde/8.webp)
 
 With that out of the way, we can create our main scene! It will be 2D, so select "2D Scene" in the scene tree section of the editor (the top left). Now, save it with Cmd/Ctrl+S, and name your scene "main.tscn".
 
-![Main scene setup](https://shredder.hackclub.com/guide-images/godot-conductor/9.webp)
+![Main scene setup](https://cdn.hackclub.com/01a2b488-2aad-7c52-9c1f-ce6013dcea93/9.webp)
 
 What's a rhythm game without music? We need a music player to play the track for us and to track the beat of the song. In my rhythm games, I call this component the "conductor". On the scene tree, select the "+" button on the very top-left corner (or press its shortcut, Cmd/Ctrl+A), and search for "AudioStreamPlayer". Add it to your scene. (Make sure you don't select "AudioStreamPlayer2D" instead! It contains proximity features we don't need for our project.)
 
-![Adding an AudioStreamPlayer](https://shredder.hackclub.com/guide-images/godot-conductor/10.webp)
+![Adding an AudioStreamPlayer](https://cdn.hackclub.com/01a2b488-35e5-7aae-b755-64ea69beef0a/10.webp)
 
 Next up, we'll configure our music player. Double click on your newly created AudioStreamPlayer in the scene tree and rename it to "Conductor". Then, in the inspector to the right of the window, check the "Autoplay" option so our music starts playing immediately.
 
 But hey, how do we add music? It's easy! First, drag a song to the filesystem to the bottom left of the window. Then, drag the imported song to the "Stream" slot in the inspector (where it says "&lt;empty>" now). I'll be using [this song](https://github.com/jollyroger182/rhythm-tutorial-godot/blob/main/16-Bit%20Beat%20Em%20All%20_Clement%20Panchout.wav); you can use the same one to follow along, or you can use your own (but you'll need to figure out the BPM yourself)!
 
-![Dragging a file to the Godot filesystem](https://shredder.hackclub.com/guide-images/godot-conductor/11.webp)
+![Dragging a file to the Godot filesystem](https://cdn.hackclub.com/01a2b488-4139-7a88-93cb-180bfec04146/11.webp)
 
-![Adding the imported music to the AudioStreamPlayer](https://shredder.hackclub.com/guide-images/godot-conductor/12.webp)
+![Adding the imported music to the AudioStreamPlayer](https://cdn.hackclub.com/01a2b488-4e0b-7ac4-873f-2195ba4c1c8c/12.webp)
 
 Your finished configuration should look like this.
 
-![Complete AudioStreamPlayer configuration](https://shredder.hackclub.com/guide-images/godot-conductor/13.webp)
+![Complete AudioStreamPlayer configuration](https://cdn.hackclub.com/01a2b488-5b07-7e45-b03f-e79118a67766/13.webp)
 
 Now, we need to teach the conductor how to count beats. To do this, we need to attach a **script** to the conductor. Godot uses GDScript as its scripting language, which is easy to learn and quite similar to Python.
 
 To attach a script, select the conductor in the scene tree, and press the icon that looks like a scroll with a plus sign. In the popup window, leave everything as default and select "Create".
 
-![Creating a script](https://shredder.hackclub.com/guide-images/godot-conductor/14.webp)
+![Creating a script](https://cdn.hackclub.com/01a2b488-666d-73de-81e4-674386d2285f/14.webp)
 
 You should be greeted with this screen:
 
-![Created script editor](https://shredder.hackclub.com/guide-images/godot-conductor/15.webp)
+![Created script editor](https://cdn.hackclub.com/01a2b488-746d-7724-be4d-e04cdace02d2/15.webp)
 
 Here, `func` defines a **function**. `_ready` is a special function that will be called "when the node enters the scene tree for the first time"; in other words, when the scene is initialized. `_delta` is a special function that will be called on every single frame of your game. Lines that start with a `#` are comments and are ignored by Godot.
 
@@ -123,7 +123,7 @@ Remember, we need the conductor to track the current beat so all the other parts
 
 This creates a **variable** called `bpm` that you can set in the inspector. After you save the script with Cmd/Ctrl+S, you should be able to see the newly created variable on the right hand side! Set this to the BPM of the song you chose. If you used the song I did, the BPM is 162.
 
-![BPM configuration](https://shredder.hackclub.com/guide-images/godot-conductor/16.webp)
+![BPM configuration](https://cdn.hackclub.com/01a2b488-8048-7b08-9008-5e698889ed70/16.webp)
 
 Now, we need the conductor to actually calculate the beat on every frame. We'll use the formula `beat = song position (in seconds) x BPM / 60`. In the `_process` function, remove the `pass` statement (which literally means "do nothing" just like in Python) and add the following:
 ```
@@ -186,7 +186,7 @@ Let's draw them one by one!
 
 First, attach a script to the root node of your scene, which is probably called something like "Node2D".
 
-![Added a script to the root node](https://shredder.hackclub.com/guide-images/godot-conductor/17.webp)
+![Added a script to the root node](https://cdn.hackclub.com/01a2b488-8c90-7633-9544-6e76319c190f/17.webp)
 
 Now, add a function called `_draw`. This is where we'll be drawing our game interface. (You can add this function anywhere; I'll put it below `_ready` and `_process`.)
 ```
@@ -299,7 +299,7 @@ Breaking down this code:
 
 Now let's try our game! Click the "Play" button on the top right corner. (If it asks you to select a main scene, choose "Select Current".) If everything goes well, you should hear the music playing, and the notes... wait, why aren't they moving?
 
-![The game](https://shredder.hackclub.com/guide-images/godot-conductor/18.webp)
+![The game](https://cdn.hackclub.com/01a2b488-9a10-7560-90bb-eab6a388036a/18.webp)
 
 This is because, by default, Godot only calls the `_draw` function once at the start of the scene. To have it update the screen every frame, we need to call the `queue_redraw` function in `_process`. Let's do that by changing the definition of `_process` to:
 ```
@@ -337,7 +337,7 @@ The code should be relatively straightforward, but take note! The parameter pass
 
 Now if you play your game and press the keys you defined, you should see the notes disappearing!
 
-![The game works with inputs](https://shredder.hackclub.com/guide-images/godot-conductor/19.webp)
+![The game works with inputs](https://cdn.hackclub.com/01a2b488-a37d-7edd-9c21-a78d55fd1400/19.webp)
 
 However, there's a bit of a problem... it's not very rhythmical right now. I can literally just spam the keys to hit all of the notes. As you can see from the screenshot, I tapped the 1 key twice and both of the notes on lane 1 got cleared, even though the second one is way far ahead. We need to check if the notes are close enough to hit before removing them! In `_handle_lane_press`, remove `lane_notes.pop_front()` and add the following lines:
 ```
@@ -466,7 +466,7 @@ draw_string(ThemeDB.fallback_font, Vector2(60, 60), "Score: " + str(score))
 
 This draws the score with the default font at (60, 60). Running our game now, you should see the score counter!
 
-![Game with score counter](https://shredder.hackclub.com/guide-images/godot-conductor/20.webp)
+![Game with score counter](https://cdn.hackclub.com/01a2b488-aff7-750c-b9e5-cb4d5ffa0200/20.webp)
 
 ## Conclusion
 

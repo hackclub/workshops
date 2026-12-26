@@ -377,7 +377,7 @@ Now if you `RUN` the code, you'll see that everything works perfectly as we expe
 
 And now its finally time to turn this into an extension!
 
-![Mind is blown, boom boom boom](https://media.giphy.com/media/3o6ZtmGkSCwGWQNTOg/giphy.gif)
+![Mind is blown, boom boom boom](https://cdn.hackclub.com/01a2b487-56a3-7bde-a980-43740c23fac0/giphy.gif)
 
 ### 6) Adding your extension to Chrome
 
@@ -405,7 +405,7 @@ And there we go! We successfully installed our extension into our chrome browser
 
 Yay! We successfully built a wonderful chrome extension which tracks Bitcoin prices!
 
-![yay](https://media.giphy.com/media/xUPGcMzwkOY01nj6hi/giphy.gif)
+![yay](https://cdn.hackclub.com/01a2b487-60e3-7f10-805c-03600b6aa45b/giphy.gif)
 
 If you have a developer account, feel free to publish it on the chrome web store! Here's [how](https://developer.chrome.com/docs/webstore/publish/).
 
@@ -443,4 +443,4 @@ You probably know the best ways to get in touch with your friends and family, bu
 
 PS. I'm `@fayd` on slack.
 
-![Byeeee!](https://media.giphy.com/media/l396M3jF14DXr9mog/giphy.gif)
+![Byeeee!](https://cdn.hackclub.com/01a2b487-69d1-7e83-b683-670bf903c032/giphy.gif)

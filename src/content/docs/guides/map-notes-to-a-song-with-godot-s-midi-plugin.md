@@ -68,13 +68,13 @@ By the end of this guide you'll have a 4-lane rhythm game: notes fall toward a h
 
 
 
-![addons folder](https://shredder.hackclub.com/guide-images/godot-midi-plugin/addons.png)
+![addons folder](https://cdn.hackclub.com/01a2b494-ef03-733a-b1c2-eacd01a09c1b/addons.png)
 
   4. Open **Project → Project Settings → Plugins** and tick **Enabled** next to Godot MIDI.
 
 
 
-![plugin menu](https://shredder.hackclub.com/guide-images/godot-midi-plugin/plugin.png)
+![plugin menu](https://cdn.hackclub.com/01a2b494-f9ff-70d6-bda1-285345b68415/plugin.png)
 
   5. Restart Godot if the MidiPlayer node doesn't show up in the Add Node dialog.
   6. Make a `res://songs/` folder and drag in `song.ogg` and `song.mid`. Godot imports the `.mid` automatically through the addon.
@@ -89,7 +89,7 @@ First, make a `scenes` folder in the FileSystem panel (right-click `res://` → 
 
 Create a new scene, save it as `res://scenes/main.tscn`, and add the following nodes:
 
-![Scene tree: main with MidiPlayer, AudioStreamPlayer, hitzones and UI as children](https://shredder.hackclub.com/guide-images/godot-midi-plugin/maintree.png)
+![Scene tree: main with MidiPlayer, AudioStreamPlayer, hitzones and UI as children](https://cdn.hackclub.com/01a2b495-02ce-798e-b087-0ae5f0a25754/maintree.png)
 
   * `main`: a `Node2D`
   * `MidiPlayer`: comes from the Godot MIDI plugin
@@ -102,7 +102,7 @@ Create a new scene, save it as `res://scenes/main.tscn`, and add the following n
 
 Set `main.tscn` as the main scene in **Project Settings → General → Application → Run → Main Scene = res://scenes/main.tscn **.
 
-![Set main.tscn as main scene](https://shredder.hackclub.com/guide-images/godot-midi-plugin/mainscene.png)
+![Set main.tscn as main scene](https://cdn.hackclub.com/01a2b495-1086-79a0-b031-e11b0efe9980/mainscene.png)
 
 ### Load your song
 
@@ -118,11 +118,11 @@ Now hook up the song files you added to `res://songs/`:
 
 Inside `hitzones`, add an `Area2D` node and name it `hitzone_0`. Inside that node, make a `CollisionShape2D`. That's the area where your game is going to detect if the note falls in place. Set the Shape to a **RectangleShape2D** and double click to open another menu to set the dimesnsions. Make it **80 × 120**. The height is your timing window: a taller zone is easier to hit.
 
-![Setting Dimensions](https://shredder.hackclub.com/guide-images/godot-midi-plugin/collisionshape.png)
+![Setting Dimensions](https://cdn.hackclub.com/01a2b495-1bbd-7c85-9300-e55d4d06a829/collisionshape.png)
 
 Now make 3 more by CTRL + C and CTRL + V, it should rename them automatically to 1, 2, 3!
 
-![hitzones with hitzone_0 to hitzone_3](https://shredder.hackclub.com/guide-images/godot-midi-plugin/hitzones.png)
+![hitzones with hitzone_0 to hitzone_3](https://cdn.hackclub.com/01a2b495-25d3-7423-83a3-401930a0c822/hitzones.png)
 
 Make sure they're in order (`hitzone_0` at the top, `hitzone_3` at the bottom). The script picks a hit zone by its position in the list, so a hit zone out of order will listen to the wrong key.
 
@@ -137,13 +137,13 @@ Since these are separate lanes, we need to put them in different places! Assumin
 
 You can do this in the Inspector on the right of each hitzone under the **Transform** section. Leave `hitzones` itself at (0, 0), or everything inside it moves too.
 
-![Transform section in the Inspector](https://shredder.hackclub.com/guide-images/godot-midi-plugin/transform.png)
+![Transform section in the Inspector](https://cdn.hackclub.com/01a2b495-33a7-75fa-9b8a-44f619e4dbc9/transform.png)
 
 Of course you can put them wherever you like, but for simplicity let's have them here. If you move them, update `LANE_X` and `HIT_Y` in the script to match.
 
 If you want to add a visual indicator to show when your player needs to hit, put a sprite or shape on the exact same coordinate of your hitzone. I put a `ColorRect`. You can also make a hit line across the screen at y = 560.
 
-![progress](https://shredder.hackclub.com/guide-images/godot-midi-plugin/check-in.png)
+![progress](https://cdn.hackclub.com/01a2b495-3fb1-7a34-a434-81437899460d/check-in.png)
 
 This is what I have right now!
 
@@ -151,7 +151,7 @@ This is what I have right now!
 
 This shows the player's score while the rhythm game is running. Inside `UI`, add three `Label` nodes named exactly `Score`, `Combo` and `Judge`. You can place the labels wherever you like. I recommend the side so they don't collide with the falling notes.
 
-![UI with Score, Combo and Judge labels](https://shredder.hackclub.com/guide-images/godot-midi-plugin/labels.png)
+![UI with Score, Combo and Judge labels](https://cdn.hackclub.com/01a2b495-4a90-7658-ad37-dd4f03e6e8a7/labels.png)
 
 ### Make the note scene
 
@@ -165,7 +165,7 @@ Create a new scene with this tree and save it as `res://scenes/note.tscn`:
 
 This is what your note will actually look like! I just made mine a white square.
 
-![Note scene: note Area2D with ColorRect and CollisionShape2D](https://shredder.hackclub.com/guide-images/godot-midi-plugin/note.png)
+![Note scene: note Area2D with ColorRect and CollisionShape2D](https://cdn.hackclub.com/01a2b495-5773-70ee-84d4-c19a9ee5abf2/note.png)
 
 **Tip:** don't leave a copy of the note in `main.tscn`. The script spawns all the notes itself.
 
@@ -181,13 +181,13 @@ To add an input, type into the "Add New Action" box, name your new input, and cl
 
 Name your four actions **exactly** `lane_0`, `lane_1`, `lane_2` and `lane_3`. For me it made sense to use 1, 2, 3, 4, but you can choose whatever keys you'd like.
 
-![input map](https://shredder.hackclub.com/guide-images/godot-midi-plugin/inputmap.png)
+![input map](https://cdn.hackclub.com/01a2b495-6423-7201-afd9-dfbda875c677/inputmap.png)
 
 ### Making the notes fall
 
 We need to make a script to our notes actually fall! Click the 'add script icon' and save it to `res://scenes/note.gd`
 
-![note script](https://shredder.hackclub.com/guide-images/godot-midi-plugin/notescript.png)
+![note script](https://cdn.hackclub.com/01a2b495-7336-7d3e-8a15-f94b901013d0/notescript.png)
 
   * `extends Area2D` makes the note an area that can overlap with other areas. That's how the hit zones will "see" it later.
   * `signal missed` is a message the note sends out when nobody hits it in time.

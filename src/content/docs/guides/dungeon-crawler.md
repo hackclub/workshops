@@ -27,7 +27,7 @@ Dungeon crawlers are cool, so let's make our own. You can even make your own cus
 
 <img src="https://cdn.hackclub.com/01a28fea-5e31-7169-8a5f-412b4e0bb5a0/0screenshot__1430_.png" width="900" alt="Dungeon Crawler Example">
 
-<img src="https://media2.giphy.com/media/QYECbEHYafe9O/200.gif" width="380" alt="Knight Dancing Gif">
+<img src="https://cdn.hackclub.com/01a2b488-2124-7d24-aba3-8139a37d1d3f/200.gif" width="380" alt="Knight Dancing Gif">
 
 Final demo and code
 
@@ -35,7 +35,7 @@ Final demo and code
 
 Let's begin!
 
-<img src="https://media.tenor.com/images/5cdca354a391fe57bd449ae1acb45c2e/tenor.gif" width="380" alt="Bart Simpson Dancing Gif">
+<img src="https://cdn.hackclub.com/01a2b488-1b83-7176-a154-c1003ae38259/tenor.gif" width="380" alt="Bart Simpson Dancing Gif">
 
 We're going to use Replit, a free, online code editor, to create the project. Get started by going to Replit.
 
@@ -64,7 +64,7 @@ turtle.hideturtle()
 
 ## Reading Text File
 
-<img src="https://media3.giphy.com/media/WoWm8YzFQJg5i/giphy.gif" width="380" alt="Spongebob Reading Gif">
+<img src="https://cdn.hackclub.com/01a2b488-1dab-73bb-86f4-3bea93463f97/giphy.gif" width="380" alt="Spongebob Reading Gif">
 
 We're going to do something a little weird and write code that reads from a text file we haven't created yet. This may seem like a weird order of doing things, but I think the text file itself will make a little more sense if we worry about it later and write the code to deal with it now.
 
@@ -258,7 +258,7 @@ This will show the user the original map before any movement.
 
 Cool, now let's write some code for allowing the player to move!
 
-<img src="https://media1.tenor.com/images/eaaee9a9d645b72a7dfb6b867659a8e4/tenor.gif?itemid=13599207" width="380" alt="Spongebob Brings It Around Town Gif">
+<img src="https://cdn.hackclub.com/01a2b488-1f1f-7665-8291-315a3e06a880/tenor.gif" width="380" alt="Spongebob Brings It Around Town Gif">
 
 ### `up()`
 
@@ -363,7 +363,7 @@ def right():
 
 ## Listening for Player Input
 
-<img src="https://media0.giphy.com/media/tqfS3mgQU28ko/giphy.gif" width="380" alt="Spongebob Music Gif">
+<img src="https://cdn.hackclub.com/01a2b488-259d-742f-b791-dc7693dc8af8/giphy.gif" width="380" alt="Spongebob Music Gif">
 
 Believe it or not, we're almost done! Now, let's write some code to allow our program to accept user input. At the bottom of the `main.py` file, add:
 
@@ -410,7 +410,7 @@ Once you create the text file, you've finished!
 
 ## You're done!
 
-<img src="https://media1.giphy.com/media/IoMkSXKHQIDVm/200.gif" width="380" alt="Spongebob Happy Gif">
+<img src="https://cdn.hackclub.com/01a2b488-3109-7567-ad87-81b36eadf81e/200.gif" width="380" alt="Spongebob Happy Gif">
 
 Woohoo!!! You've reached the end of this workshop!
 

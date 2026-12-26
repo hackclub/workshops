@@ -35,7 +35,7 @@ You can shift a whole scale up by a certain amount and it stays the same scale, 
 
 The basic scales the piano is built around are **C major** and **A minor**. Both are made of the white keys on the piano.
 
-![A piano keyboard: C major and A minor use all the white keys, between the black ones](https://shredder.hackclub.com/guide-images/music/white-keys.png)
+![A piano keyboard: C major and A minor use all the white keys, between the black ones](https://cdn.hackclub.com/01a2b487-4c42-7f9e-8cd1-32a1439fddd1/white-keys.png)
 
 So what's the difference between the two? The answer is the **root note**.
 
@@ -62,7 +62,7 @@ The chords in **A minor** , in order:
 
 > Am - B dim - CM - Dm - Em - FM - GM
 
-![The chords on a piano, with each chord's notes highlighted: C major, D minor, E minor, F major, G major, A minor, B dim and C major](https://shredder.hackclub.com/guide-images/music/chords.webp)
+![The chords on a piano, with each chord's notes highlighted: C major, D minor, E minor, F major, G major, A minor, B dim and C major](https://cdn.hackclub.com/01a2b487-566f-7667-ac30-65939f7ffdbe/chords.webp)
 
 (M means major and m means minor. If you want to learn what a "dim" chord is, look it up; it isn't important for this guide.)
 
@@ -114,7 +114,7 @@ Melodies don't have many rules, but here are two things that help:
 
 **The pentatonic scale is a great guide for melodies.** The C major pentatonic scale is the notes C, D, E, G, A and C. They're great for making melodies, and the rest of the examples in this section use them.
 
-![The C major pentatonic scale on a piano keyboard: C, D, E, G and A highlighted](https://shredder.hackclub.com/guide-images/music/pentatonic.png)
+![The C major pentatonic scale on a piano keyboard: C, D, E, G and A highlighted](https://cdn.hackclub.com/01a2b487-62b9-7844-9945-f723d1eebb84/pentatonic.png)
 
 **Repetition with a little variation sounds good.** There are many exceptions, but it's a great thing to keep in mind for simple melodies. Here's a melody that follows this idea and one that doesn't follow it at all:
 

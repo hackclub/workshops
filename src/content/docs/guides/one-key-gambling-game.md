@@ -29,7 +29,7 @@ If you're already familiar with how to make a GitHub repository and get it onto 
 First, if you don't already have GitHub Desktop, download it here: https://desktop.github.com/download/
 
 Proceed with logging into the app with your GitHub account and following the instructions until you get to this screen:  
-![Image|520](https://docs.github.com/assets/cb-143755/mw-1440/images/help/desktop/lets-get-started.webp)  
+![Image|520](https://cdn.hackclub.com/01a2b494-ed6d-7327-a532-15fd1e133764/lets-get-started.webp)  
 Click "Create a New Repository on your Hard Drive..." and a few fields should appear:  
 
 - **Name**: Pick a nice name for your project (and repo folder) - if you don't have one yet, "onekey-rng" should be fine!

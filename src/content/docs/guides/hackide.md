@@ -26,7 +26,7 @@ In this workshop we will be making a small web based IDE. This is going to be a 
 
 This is what it will lool like:
 
-![Demo GIF](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/demogif.gif)
+![Demo GIF](https://cdn.hackclub.com/01a2b499-c76b-7be2-8783-19ebdc96daa3/demogif.gif)
 
 To see a live of demo of what you will be making visit this [link](https://hackideworkshopdemo.vercel.app/) and click on the RUN button to see the magic!
 
@@ -49,13 +49,13 @@ We will be using Replit in this workshop. It is an online coding tool and is rea
 We will be using HTML,Javascript and CSS in this workshop. To get started go to Replit. This will spin up a coding environment for you!
 <br/>
 
-![Setup Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/setup.png)
+![Setup Image](https://cdn.hackclub.com/01a2b499-cf94-78c3-bc8b-5a04a842cc12/setup.png)
 
 ## Layout
 
 This is what the layout of the IDE is going to look like:
 
-![IDE layout](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/layout.png)
+![IDE layout](https://cdn.hackclub.com/01a2b499-d814-7044-9e18-2ab779b37cd2/layout.png)
 
 We will be using Flexbox to implement this layout. This is an awesome [resource](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) to get started with Flexbox.
 
@@ -65,7 +65,7 @@ Now we will start by making the header for our application. We will define its s
 
 Remember HTML is for defining the structure of your website while CSS is for styling it.
 
-![Header Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/header.png)
+![Header Image](https://cdn.hackclub.com/01a2b499-de9b-7f86-a08f-2334b4855723/header.png)
 
 ## Working with index.html
 
@@ -75,7 +75,7 @@ Your index.html file already has some HTML code written in it make the following
 
 The &lt;title\> tag has name _repl.it_, this is the name which will show up on the tab of your browser when you open your website ( for our project it will be seen when we will open it in a new tab )
 
-![Title Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/title.png)
+![Title Image](https://cdn.hackclub.com/01a2b499-e5a1-70f4-bae0-526a8095a237/title.png)
 
 Change it to **Hack IDE** from **repl.it**.
 
@@ -105,7 +105,7 @@ Add the following HTML between your **&lt;body\>** tag before the already existi
 
 After Adding it your code it will look like this:
 
-![Header Insert Code View](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/headerinsert.png)
+![Header Insert Code View](https://cdn.hackclub.com/01a2b499-eed9-717c-a6fa-34ffbdb824ba/headerinsert.png)
 
 The explanation of the above code is as follows:
 
@@ -195,11 +195,11 @@ button {
 
 Now click the run button to run your website.
 
-![click run button image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/run.png)
+![click run button image](https://cdn.hackclub.com/01a2b499-f7e8-7cc8-acc3-7a14f6a2b3ae/run.png)
 
 After running this you will see a header section like this 👇 on the top of your page.
 
-![header Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/header.png)
+![header Image](https://cdn.hackclub.com/01a2b499-de9b-7f86-a08f-2334b4855723/header.png)
 
 ## Creating The Editor
 
@@ -233,7 +233,7 @@ Here we have done the following:
 
 after adding the code your &lt;body\> tag will look like this:-
 
-![body tag after adding main tag image ](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/body1.png)
+![body tag after adding main tag image ](https://cdn.hackclub.com/01a2b499-ff6e-7368-a407-f38d5b607199/body1.png)
 
 ## Styling the Editor
 
@@ -293,7 +293,7 @@ editor.getSession().setMode('ace/mode/html')
 
 Now run your html file to see what you have made!
 
-![Image after creating editor](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/editorcreated.png)
+![Image after creating editor](https://cdn.hackclub.com/01a2b49a-068a-71cf-ac63-8288d3f90875/editorcreated.png)
 
 Try typing some HTML &lt;tags\> and you will notice that the editor now supports the autoclosing of tags!
 
@@ -382,7 +382,7 @@ Congratulations you have completed this workshop. Now run the code and do the fo
 1. Type some HTML in your editor section.
 2. Click the RUN button.
 
-![Awesome GIF](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/awesome.gif)
+![Awesome GIF](https://cdn.hackclub.com/01a2b49a-0e99-7ca9-a59d-ace6e7c4d3c0/awesome.gif)
 
 See whatever HTML you create you can see it parallelly in your iframe.
 
@@ -396,7 +396,7 @@ Here is a project which I made ( using this trick ):
 
 KodKarate is an open source IDE powered by Judge Api with support for 21 programming languages and the editor can be used in 17 themes.
 
-![Kodkarate Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/hackide/img/kodkarate.gif)
+![Kodkarate Image](https://cdn.hackclub.com/01a2b49a-1599-7cdd-8118-e77cacfee3a3/kodkarate.gif)
 
 Visit: https://www.kodkarate.in/
 

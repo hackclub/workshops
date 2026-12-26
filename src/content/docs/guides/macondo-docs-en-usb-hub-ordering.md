@@ -55,11 +55,11 @@ With the DRC clean, you're ready to send the board off. To place your order, cli
 
 There are a lot of settings here, which can be a bit overwhelming, but the only ones you really need to worry about are PCB Color and Surface Finish.
 
-![img](https://raw.githubusercontent.com/Outdatedcandy92/USB-Hub-Guide/main/attachmentscompressed/Pasted%20image%2020260218163322.webp)
+![img](https://cdn.hackclub.com/01a2b4a4-8994-706f-9229-3c165cfc6dcd/Pasted-20image-2020260218163322.webp)
 
 PCB Color is pretty straightforward. It decides the color of your board. The default is green, which already looks great, but you can pick any color you like. In my opinion, green, black, and white look the coolest.
 
-![img](https://raw.githubusercontent.com/Outdatedcandy92/USB-Hub-Guide/main/attachmentscompressed/Pasted%20image%2020260218163850.webp)
+![img](https://cdn.hackclub.com/01a2b4a4-90da-7c5e-a3da-e6bd98de7aba/Pasted-20image-2020260218163850.webp)
 
 Surface Finish refers to how the exposed pads on your PCB are coated. HASL is the default and gives a silver finish. HASL Lead Free is the same but without lead, and ENIG gives a gold finish. For this project, I recommend using HASL, though you can choose the Lead Free option if you prefer.
 
@@ -77,6 +77,6 @@ Now click Next, and then Next again. You'll reach the BOM page. Make sure all th
 
 You'll reach the quote and order page. Here you just need to enter a product description. It doesn't really matter what you put, so I chose DIY. Then click Save to Cart, and you're done.
 
-![img](https://raw.githubusercontent.com/Outdatedcandy92/USB-Hub-Guide/main/attachmentscompressed/Pasted%20image%2020260218164615.webp)
+![img](https://cdn.hackclub.com/01a2b4a4-9a46-7214-8a14-96cfdfd382be/Pasted-20image-2020260218164615.webp)
 
 Now you can go ahead and order your very own custom USB Hub!

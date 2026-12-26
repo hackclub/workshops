@@ -34,7 +34,7 @@ You need:
 
 *Note: unlike most workshops, this workshop will require you to download things and use a local development environment. Make sure you have access to a computer that allows you to do these things (most school-issued computers don't, sadly). This workshop is not recommended for beginners.*
 
-![End of list.](https://media.giphy.com/media/j529ybb5ZxD9rLFi8a/giphy.gif)
+![End of list.](https://cdn.hackclub.com/01a2b495-5fb9-7898-a932-881854b0d36f/giphy.gif)
 
 ## Setup
 
@@ -363,7 +363,7 @@ You can see that when these are appended, the "elem2" element is completely gone
 
 **As if it was never there**
 
-![Neveeerrrrrrr](https://media.giphy.com/media/xEpTspH9hGwHS/giphy.gif)
+![Neveeerrrrrrr](https://cdn.hackclub.com/01a2b495-69f6-7eb3-b8d9-bdc4fd4cf320/giphy.gif)
 
 For more info on reslicing (and just slices in general), check out this nice hands-on site: [gobyexample.com/slices](https://gobyexample.com/slices)
 
@@ -904,7 +904,7 @@ The command then does our work for us and sets the computer's clipboard to the s
 
 The command is like:
 
-![I'm doing my part](https://media.giphy.com/media/YYfEjWVqZ6NDG/giphy.gif)
+![I'm doing my part](https://cdn.hackclub.com/01a2b495-7319-71d2-8a0d-70689f2116ba/giphy.gif)
 
 ## The End
 

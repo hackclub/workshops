@@ -162,12 +162,12 @@ There's a few different options for storing your code. One example is GitHub, wh
   * Sign up for GitHub [here](https://github.com/signup).
   * Download GitHub Desktop [here](https://desktop.github.com/download). Open it and log in with the GitHub account you just made!
   * Make a new repository using the GitHub Desktop UI, by pressing File > New Repository. Call it something like "my-website" - make your repository **public** and initialise it with a README.md. This will make a new folder on your device, typically in the **Documents/GitHub** folder.
-![](https://user-cdn.hackclub-assets.com/019d310d-5bc9-7691-8cdd-29dab43f20f8/image.png)
+![](https://cdn.hackclub.com/01a2b495-f65d-7a89-a311-c597bc14083d/image.png)
   * Install [Visual Studio Code](https://code.visualstudio.com/download), and set up [Hackatime](https://hackatime.hackclub.com/). (You might have this set up already, which is great!)
   * Open VS Code and open the folder that GitHub Desktop made for you (in the Documents folder!) using File > Open Folder, or press Ctrl/Cmd + O.
   * While in VS Code, make a new file called `index.html` in that folder.
   * Install the [VS Code Live Server extension](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer). This will let you see your website in the browser! At any point in development, click the 'Go Live' button to start serving your website.
-![](https://user-cdn.hackclub-assets.com/019d3110-57fa-7021-8403-6bc0647b091b/image.png)
+![](https://cdn.hackclub.com/01a2b496-0340-7557-a1fb-b4eb6a5b545a/image.png)
   * Now, if you start writing your HTML in `index.html`, you'll be able to see your work live.
 
 
@@ -267,9 +267,9 @@ Here's where GitHub saves the day again! GitHub is both a website that you can u
 
   * First, let's make your code public. Open GitHub Desktop again - you should see a summary of your project changes.
   * On the left hand side, you'll see an option to 'commit your file'. This just means save your changes! Give it a descriptive commit message, such as 'add initial files', then press 'Commit to main'.
-![](https://user-cdn.hackclub-assets.com/019d3116-b084-74b5-8743-1dd37dca0e30/image.png)
+![](https://cdn.hackclub.com/01a2b496-0d3a-7645-95c0-7ac06d2c8384/image.png)
   * After that - let's make your changes appear on GitHub itself! Press the 'push origin' button to push your changes to your GitHub repository.
-![](https://user-cdn.hackclub-assets.com/019d3118-4d2e-74f5-9887-e08322300f18/image.png)
+![](https://cdn.hackclub.com/01a2b496-17a8-787f-ae1f-ffdcb3642791/image.png)
   * Go to GitHub.com and find your repository! Follow these steps to publish your website permanently online. You'll be given a link in the format `YOURUSERNAME.github.io/nameofyourrepository`. Send this link to anyone who you want to show off your project too!
 ![Publishing a static website on GitHub pages.](https://cdn.hackclub.com/019d30f3-566d-7995-b59d-b2a3e2197078/file2.gif) 
 

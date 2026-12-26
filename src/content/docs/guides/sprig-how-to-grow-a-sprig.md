@@ -27,12 +27,12 @@ This is a write up on what goes into making a Sprig. It doesn't cover every deta
 
 When you design a Printed Circuit Board (PCB) the first step is to create a schematic.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1662571780776_Screen+Shot+2022-09-07+at+1.12.57+PM.png)
+![](https://cdn.hackclub.com/01a2b495-9d8a-77d1-9aa2-7e54c0edae56/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1662571780776_Screen+Shot+2022-09-07+at+1.12.57+PM.png)
 
 
 The schematic basically tells you how things are logically connected but it’s just an abstract representation of the board. In order to turn this into a circuit board you can hold you have to create a wiring diagram. 
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1662572071397_Screen+Shot+2022-09-07+at+1.34.21+PM.png)
+![](https://cdn.hackclub.com/01a2b495-a629-7859-9217-e822b2c66899/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1662572071397_Screen+Shot+2022-09-07+at+1.34.21+PM.png)
 
 
 The wiring diagram shows us how things are physically laid out and wired together. Here you’ll find the footprints, or the real life shapes, of the components we picked out in the schematic. 
@@ -83,93 +83,93 @@ Boards are normally designed in Electronic Design Automation (EDA) programs. We 
 First create a new project and save that project in a folder.
 
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549279449_Screen+Shot+2022-09-30+at+10.47.37+AM.png)
+![](https://cdn.hackclub.com/01a2b495-b103-70b2-b92b-7ae3a1a55203/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549279449_Screen+Shot+2022-09-30+at+10.47.37+AM.png)
 
 
 After that you’ll see project files like those below:
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549333596_Screen+Shot+2022-09-30+at+10.48.44+AM.png)
+![](https://cdn.hackclub.com/01a2b495-b8d7-7dcf-bb1e-ce830cec688c/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549333596_Screen+Shot+2022-09-30+at+10.48.44+AM.png)
 
 The "\_pcb" file is the layout and the "\_sch" is the schematic. 
 
 Let’s import some symbols and footprints we can use in our design. In our project folder we can add some components which we will then reference in our symbol and footprint libraries. I often use components from an inventory for a digital fabrication class called how to make (almost) anything.
 
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549607489_Screen+Shot+2022-09-30+at+10.52.34+AM.png)
+![](https://cdn.hackclub.com/01a2b495-c2ab-7be2-8aae-5bf7e8e39463/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549607489_Screen+Shot+2022-09-30+at+10.52.34+AM.png)
 
 
 Next let’s go to preference and “Manage Symbol Libraries”.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549684429_Screen+Shot+2022-09-30+at+10.54.35+AM.png)
+![](https://cdn.hackclub.com/01a2b495-cc2e-7ced-ba47-8c449a173560/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549684429_Screen+Shot+2022-09-30+at+10.54.35+AM.png)
 
 
 You’ll be presented with this menu:
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549842790_Screen+Shot+2022-09-30+at+10.55.55+AM.png)
+![](https://cdn.hackclub.com/01a2b495-d5f7-735e-92c3-6fe4cd567a9c/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549842790_Screen+Shot+2022-09-30+at+10.55.55+AM.png)
 
 
 In the above shot I’ve already got the sprig library. If you don’t you can add it by clicking the “+” button. Then filling out the new entry.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549927831_Screen+Shot+2022-09-30+at+10.56.58+AM.png)
+![](https://cdn.hackclub.com/01a2b495-e700-7d85-a02d-c3029fb37f6c/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549927831_Screen+Shot+2022-09-30+at+10.56.58+AM.png)
 
 
 You can link the symbols by clicking the directory when you edit the line
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549961219_Screen+Shot+2022-09-30+at+10.57.06+AM.png)
+![](https://cdn.hackclub.com/01a2b495-f450-77cb-9de4-9baa046c6c72/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549961219_Screen+Shot+2022-09-30+at+10.57.06+AM.png)
 
 
 And then navigating to the “fab.kicad_sym” file in the fab directory.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549976289_Screen+Shot+2022-09-30+at+10.56.34+AM.png)
+![](https://cdn.hackclub.com/01a2b495-ff5b-7887-ab05-8bc816b1b042/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664549976289_Screen+Shot+2022-09-30+at+10.56.34+AM.png)
 
 
 Next let’s do the same for footprints.
 
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553115869_Screen+Shot+2022-09-30+at+11.03.19+AM.png)
+![](https://cdn.hackclub.com/01a2b496-0c22-7b6c-8faa-fb1e7356419e/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553115869_Screen+Shot+2022-09-30+at+11.03.19+AM.png)
 
 
 In this case we will select the “fab.pretty” folder.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553171206_Screen+Shot+2022-09-30+at+11.52.13+AM.png)
+![](https://cdn.hackclub.com/01a2b496-168f-73f1-b6c2-3a01249b1c27/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553171206_Screen+Shot+2022-09-30+at+11.52.13+AM.png)
 
 
 Seen here
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553163146_Screen+Shot+2022-09-30+at+11.52.27+AM.png)
+![](https://cdn.hackclub.com/01a2b496-20be-76af-99c3-9b81ab43f109/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553163146_Screen+Shot+2022-09-30+at+11.52.27+AM.png)
 
 
 Do the same with the sprig library to get a few more components specific to our use case. Now let’s make our schematic!
 
 Go back to the project and select “Schematic”
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553223864_Screen+Shot+2022-09-30+at+11.53.26+AM.png)
+![](https://cdn.hackclub.com/01a2b496-2c4f-7fa8-8cff-55eba4174549/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553223864_Screen+Shot+2022-09-30+at+11.53.26+AM.png)
 
 
 We’ll be presented with a window like this
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553248310_Screen+Shot+2022-09-30+at+11.53.57+AM.png)
+![](https://cdn.hackclub.com/01a2b496-36d4-73d2-a506-8744f56f45db/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553248310_Screen+Shot+2022-09-30+at+11.53.57+AM.png)
 
 
 We can add components with the tool that looks like a triangle with some symbols written on it (it’s an op-amp). It’s the top symbol in the image below.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553334081_Screen+Shot+2022-09-30+at+11.55.26+AM.png)
+![](https://cdn.hackclub.com/01a2b496-401c-7f3e-b47c-b318e5c13c10/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664553334081_Screen+Shot+2022-09-30+at+11.55.26+AM.png)
 
 
 Next we have to choose the component we want to add.
 
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665078779506_Screen+Shot+2022-10-06+at+1.52.48+PM.png)
+![](https://cdn.hackclub.com/01a2b496-48c8-704e-80bb-4c1bd1263ee5/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665078779506_Screen+Shot+2022-10-06+at+1.52.48+PM.png)
 
 
 Search for a pico, this is a wonderful microcontroller made by Raspberry Pi and its the heart of our device. Here is the symbolic representation once we’ve placed it.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665078912600_Screen+Shot+2022-10-06+at+1.54.21+PM.png)
+![](https://cdn.hackclub.com/01a2b496-5175-71e6-a628-a23f270e70c1/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665078912600_Screen+Shot+2022-10-06+at+1.54.21+PM.png)
 
 
 Next let’s get our button and our LED, we’ll also need a resistor for our LED. When placing components you can press “r” to rotate them. All together the symbols look like this:
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665079069027_Screen+Shot+2022-10-06+at+1.57.32+PM.png)
+![](https://cdn.hackclub.com/01a2b496-595d-7c04-a559-013051022972/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665079069027_Screen+Shot+2022-10-06+at+1.57.32+PM.png)
 
 
 The 1206 in “LED_1206” means it’s a surface mount device (SMD) of a certain size.
@@ -179,75 +179,75 @@ Now that we have our components we need to wire them together logically. We can 
 We can drag our components to overlap connection points.
 
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081126721_Screen+Shot+2022-10-06+at+2.31.52+PM.png)
+![](https://cdn.hackclub.com/01a2b496-635f-74a7-8719-a43925da6578/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081126721_Screen+Shot+2022-10-06+at+2.31.52+PM.png)
 
 
 We can draw wires.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081155892_Screen+Shot+2022-10-06+at+2.32.27+PM.png)
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664554034825_Screen+Shot+2022-09-30+at+12.06.55+PM.png)
+![](https://cdn.hackclub.com/01a2b496-6e7b-7033-a7e3-f5d6c179c2a4/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081155892_Screen+Shot+2022-10-06+at+2.32.27+PM.png)
+![](https://cdn.hackclub.com/01a2b496-77d5-749b-af03-12f99810f737/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664554034825_Screen+Shot+2022-09-30+at+12.06.55+PM.png)
 
 
 Or we can add labels.
 
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081189396_Screen+Shot+2022-10-06+at+2.33.00+PM.png)
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664554164649_Screen+Shot+2022-09-30+at+12.09.03+PM.png)
+![](https://cdn.hackclub.com/01a2b496-8018-70af-9320-bce822d085f1/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081189396_Screen+Shot+2022-10-06+at+2.33.00+PM.png)
+![](https://cdn.hackclub.com/01a2b496-878c-7fd9-9a78-7f8e07339786/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1664554164649_Screen+Shot+2022-09-30+at+12.09.03+PM.png)
 
 
 Let’s see the whole board wired together.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665082300542_Screen+Shot+2022-10-06+at+2.51.28+PM.png)
+![](https://cdn.hackclub.com/01a2b496-8fb6-767f-99e2-68013c5d7349/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665082300542_Screen+Shot+2022-10-06+at+2.51.28+PM.png)
 
 
 Now that we have a complete schematic let’s do the layout.
 
 Go back to the project menu and select “PCB Editor”
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081627948_Screen+Shot+2022-10-06+at+2.40.18+PM.png)
+![](https://cdn.hackclub.com/01a2b496-9714-7b7c-8ccd-31e14bf458c4/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081627948_Screen+Shot+2022-10-06+at+2.40.18+PM.png)
 
 
 That will open up this screen.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081693738_Screen+Shot+2022-10-06+at+2.41.24+PM.png)
+![](https://cdn.hackclub.com/01a2b496-a08f-7cca-8042-2c317094e781/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081693738_Screen+Shot+2022-10-06+at+2.41.24+PM.png)
 
 
 To bring in footprints from the schematic press the button you see below.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081930986_Screen+Shot+2022-10-06+at+2.45.05+PM.png)
+![](https://cdn.hackclub.com/01a2b496-a809-79bf-be1f-a1c98974b2aa/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081930986_Screen+Shot+2022-10-06+at+2.45.05+PM.png)
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081936069_Screen+Shot+2022-10-06+at+2.45.16+PM.png)
+![](https://cdn.hackclub.com/01a2b496-b0b1-79ce-aee4-71740b421c54/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081936069_Screen+Shot+2022-10-06+at+2.45.16+PM.png)
 
 
  You will now have the components but they’ll be un-routed (not wired).
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081992937_Screen+Shot+2022-10-06+at+2.46.24+PM.png)
+![](https://cdn.hackclub.com/01a2b496-bab9-7299-97ce-6ba3f2484848/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665081992937_Screen+Shot+2022-10-06+at+2.46.24+PM.png)
 
 
 To start routing click the “Route Tracks” button.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665082159490_Screen+Shot+2022-10-06+at+2.48.54+PM.png)
+![](https://cdn.hackclub.com/01a2b496-c3b7-7e49-9422-8b404faf96cb/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665082159490_Screen+Shot+2022-10-06+at+2.48.54+PM.png)
 
 
 After routing our board it looks like this.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665082400721_Screen+Shot+2022-10-06+at+2.52.55+PM.png)
+![](https://cdn.hackclub.com/01a2b496-cd10-739b-82bb-2e0de279afd9/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665082400721_Screen+Shot+2022-10-06+at+2.52.55+PM.png)
 
 
 We need to add some edge cuts to define the outline of our board. Let’s use the rectangle tool.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665082947050_Screen+Shot+2022-10-06+at+3.01.56+PM.png)
+![](https://cdn.hackclub.com/01a2b496-d4eb-7bd0-9ef3-ca23eb7fb4c2/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665082947050_Screen+Shot+2022-10-06+at+3.01.56+PM.png)
 
 
 Then select the rectangle and move it to the “Edge.Cuts” layer. 
 
 First right click, select “Properties”.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665083108087_Screen+Shot+2022-10-06+at+3.04.44+PM.png)
+![](https://cdn.hackclub.com/01a2b496-de15-76e1-b464-caa40efbc838/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665083108087_Screen+Shot+2022-10-06+at+3.04.44+PM.png)
 
 Then select the right layer in the menu and hit okay.
 
-![](https://paper-attachments.dropbox.com/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665083148114_Screen+Shot+2022-10-06+at+3.04.20+PM.png)
+![](https://cdn.hackclub.com/01a2b496-e4da-7bb1-a565-befa5be75fb5/s_0511BA4B191598753ECBC49567C0623B4E6F1551BAE3832CD8B8B2EDAF26FAB6_1665083148114_Screen+Shot+2022-10-06+at+3.04.20+PM.png)
 
 You can see the final result below.
 

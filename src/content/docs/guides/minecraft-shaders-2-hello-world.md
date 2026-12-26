@@ -16,23 +16,23 @@ finish: false
 imported: true
 ---
 
-Let's get set up with our Minecraft equivalent to a *"Hello, World!"*. First, head over to <a href="https://github.com/ascpixi/minecraft-shader-template" target="_blank">`ascpixi/minecraft-shader-template`</a>. Create a new repository from this template by clicking ![Use this template](https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/02/use-this-template.png), and then `Create a new repository`.
+Let's get set up with our Minecraft equivalent to a *"Hello, World!"*. First, head over to <a href="https://github.com/ascpixi/minecraft-shader-template" target="_blank">`ascpixi/minecraft-shader-template`</a>. Create a new repository from this template by clicking ![Use this template](https://cdn.hackclub.com/01a2b4a6-651f-7e8e-abb3-0fd617006211/use-this-template.png), and then `Create a new repository`.
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/02/template-create.png" width="65%" />
+<img src="https://cdn.hackclub.com/01a2b4a6-743a-719b-b1c4-257ffc0d97ea/template-create.png" width="65%" />
 
 This will automatically get you set up with Git, which is super helpful for tracking progress! You can also choose to download the ZIP directly [here](https://github.com/ascpixi/minecraft-shader-template/archive/refs/heads/master.zip).
 
-Clone your new repository (by doing `git clone <URL>` in your terminal *or* by clicking on ![Code](https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/02/code-button.png), then `Open with GitHub Desktop`), and open it in your code editor of choice. We **strongly** recommend <a href="https://code.visualstudio.com" target="_blank">VS Code</a>, as you'll get syntax highlighting and error reporting in this case.
+Clone your new repository (by doing `git clone <URL>` in your terminal *or* by clicking on ![Code](https://cdn.hackclub.com/01a2b4a6-6d99-790a-90ea-6051055f652d/code-button.png), then `Open with GitHub Desktop`), and open it in your code editor of choice. We **strongly** recommend <a href="https://code.visualstudio.com" target="_blank">VS Code</a>, as you'll get syntax highlighting and error reporting in this case.
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/02/vscode.png" width="100%" />
+<img src="https://cdn.hackclub.com/01a2b4a6-7c97-7003-bb6b-b8aa9aef954b/vscode.png" width="100%" />
 
 Now, let's go run what we have now! Open up your terminal, and run `gradlew runShaderClient`. This will take a while, so feel free to make yourself a nice cup of tea - this will download Minecraft, Iris, Sodium, and all that jazz.
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/02/minecraft.png" width="65%" />
+<img src="https://cdn.hackclub.com/01a2b4a6-8633-7029-b64c-690cf416d315/minecraft.png" width="65%" />
 
 A Minecraft window should pop up. Success! Your shaderpack is already locked and loaded - let's go create a Singleplayer world.
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/02/minecraft-world.png" width="65%" />
+<img src="https://cdn.hackclub.com/01a2b4a6-8f13-77df-86ae-ee4aaa5a7efb/minecraft-world.png" width="65%" />
 
 You'll notice that the visuals we have are... quite ordinary. That's because the template doesn't change the visuals in any way - it's your canvas! Let's try inverting all colors. Let's go to `shaders/composite.fsh`.
 
@@ -54,7 +54,7 @@ void main() {
 
 Press `R` to reload your shader, and... woah, that's cool!
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/02/minecraft-inverted.png" width="65%" />
+<img src="https://cdn.hackclub.com/01a2b4a6-95d4-7107-91b8-664b5a3f8696/minecraft-inverted.png" width="65%" />
 
 Mess around with it - here's a few fancy tricks you can try:
 

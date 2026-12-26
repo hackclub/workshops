@@ -35,7 +35,7 @@ to upgrade a specific WSL distro to WSL2.
 
 You need to have either Windows 11 or Windows 10 version 2004 and higher (Build 19041 and higher). You can verify that by pressing `Windows+R`, then typing `winver`, then enter. You'll see the build number in the window that opens up, like here:
 
-![winver window](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/winver.png)
+![winver window](https://cdn.hackclub.com/01a2b495-2c77-7924-8fdc-c89931911c15/winver.png)
 
 You don't even need it to be an activated copy of Windows! Both ARM64 and x64 (Intel/AMD) CPUs are supported. If you're running Windows in a VM (in which case, honestly, why are you bothering to install WSL?), you must make sure that nested virtualization is enabled.
 
@@ -49,7 +49,7 @@ I'll guide you through this!
 
 First, open a Windows CMD window as Administrator:
 
-![Open CMD as Administrator](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/cmd-admin.png)
+![Open CMD as Administrator](https://cdn.hackclub.com/01a2b495-398e-7c61-8eaa-a5bdffc5fea3/cmd-admin.png)
 
 In the command prompt that opens up, type the following command to verify if WSL isn't installed already:
 ```
@@ -59,11 +59,11 @@ wsl.exe --list --verbose
 
 If you get a message like the one in the screenshot below, that means that WSL isn't yet installed on your system, so you can safely press `CTRL+C`.
 
-![WSL is not installed](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/WSL-not-installed.png)
+![WSL is not installed](https://cdn.hackclub.com/01a2b495-4345-78c4-8121-3eb104cf71c1/WSL-not-installed.png)
 
 If you obtain a different message, like the one below, then that means that WSL is already installed. You can skip to step 3.
 
-![WSL installed but no distros](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/WSL-installed-no-distro.png)
+![WSL installed but no distros](https://cdn.hackclub.com/01a2b495-4ee9-75a8-8c42-5baf66fa9f73/WSL-installed-no-distro.png)
 
 If you see a table with a distribution you want to use, skip to the first launch section.
 
@@ -93,7 +93,7 @@ wsl --list --verbose
 
 You should get a message telling you that no distribution is currently installed, like shown below:
 
-![WSL installed but showing no distributions](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/WSL-installed-no-distro.png)
+![WSL installed but showing no distributions](https://cdn.hackclub.com/01a2b495-4ee9-75a8-8c42-5baf66fa9f73/WSL-installed-no-distro.png)
 
 As the message suggests, we can run:
 ```
@@ -103,7 +103,7 @@ wsl --list --online
 
 to list distributions that are available for download. It gives quite a long list:
 
-![distro list](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/distro-list.png)
+![distro list](https://cdn.hackclub.com/01a2b495-589d-7190-9420-08f2b972097e/distro-list.png)
 
 I won't cover what each distribution is, but here's a quick breakdown of the important ones (if you don't know which to pick, a safe choice would be Ubuntu):
 
@@ -125,14 +125,14 @@ wsl --install <distribution name>
 
 to install your chosen distro. Here I'm installing Ubuntu:
 
-![Ubuntu installing](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/ubuntu-install.png)
+![Ubuntu installing](https://cdn.hackclub.com/01a2b495-68ad-7410-888d-7d9d567a549f/ubuntu-install.png)
 
 (You may get, like me, a message saying that nested virtualization isn't available. For some reasons it appears but if the installation continues then you're fine).  
 When this is done you'll get a prompt saying `Create a default Unix user account:`. Type the username that you wish to use inside of this WSL instance, then press `Enter`, then choose a password and confirm it.
 
 Opt out of the analytics by typing `n` then `Enter` and... we're in!
 
-![Ubuntu prompt](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/ubuntu-prompt.png)
+![Ubuntu prompt](https://cdn.hackclub.com/01a2b495-736a-74b4-9f05-a33f34feace5/ubuntu-prompt.png)
 
 ### Step 4: Updating
 
@@ -163,13 +163,13 @@ You can also alternatively add `--user <User Name>` to launch with a specific **
 
 You can search the name of your installed WSL distro from the Start Menu and launch it like you'd launch an app:
 
-![Ubuntu in start menu](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/ubuntu-start-menu.png)
+![Ubuntu in start menu](https://cdn.hackclub.com/01a2b495-8047-71d7-a7d9-5954c88fa9b4/ubuntu-start-menu.png)
 
 #### From Windows Terminal
 
 If you have the [Windows Terminal](https://apps.microsoft.com/detail/9n0dx20hk701), you'll see a new option with the name of your distribution in the dropdown menu in Terminal:
 
-![Ubuntu appear in Terminal dropdown](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/ubuntu-from-terminal.png)
+![Ubuntu appear in Terminal dropdown](https://cdn.hackclub.com/01a2b495-8bb9-739a-90fa-d574a14bf351/ubuntu-from-terminal.png)
 
 ## How does it integrate with Windows?
 
@@ -185,11 +185,11 @@ sudo apt install gimp -y
 
 After it's done installing, you can launch it from the WSL terminal with `gimp`:
 
-![gimp opens](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/gimp-open.png)
+![gimp opens](https://cdn.hackclub.com/01a2b495-9a41-7abb-a4be-2fd8110f3653/gimp-open.png)
 
 It opens! What's even cooler is that it's now also available from the Windows Start menu :
 
-![gimp in start menu](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/gimp-start-menu.png)
+![gimp in start menu](https://cdn.hackclub.com/01a2b495-a630-7977-aafd-33079042e51a/gimp-start-menu.png)
 
 (Do note that launching a WSL app from the menu may be slightly slow if your WSL Linux isn't already running as it will have to be started before the app will launch)
 
@@ -227,11 +227,11 @@ You may want to access your Linux files from Windows. There's multiple ways of d
 
 You can open Windows' File Explorer. You'll see a new "Linux" option on the left bar. By clicking on it, you'll see the different drives for your installed WSL distros:
 
-![Linux in Explorer](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/wsl-linux-explorer.png)
+![Linux in Explorer](https://cdn.hackclub.com/01a2b495-b0e7-720f-b1ea-916b53783ea5/wsl-linux-explorer.png)
 
 You'll be able to access all of it's subdirectories too, by clicking inside of that folder, but in so cases you may get a "Permission Denied" prompt, like shown here:
 
-![Permission denied](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/wsl-no-admin.png)
+![Permission denied](https://cdn.hackclub.com/01a2b495-bb1e-7642-9a2d-9adb2307a4eb/wsl-no-admin.png)
 
 #### From PowerShell/CMD
 
@@ -257,13 +257,13 @@ explorer.exe .
     
 ```
 
-![explorer.exe opening WSL directory](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/explorer-exe.png)
+![explorer.exe opening WSL directory](https://cdn.hackclub.com/01a2b495-c650-7ca1-a9b5-c2e744a16dc4/explorer-exe.png)
 
 ### Running Linux commands in Windows
 
 You can do the opposite and run Linux commands on Windows! You just prefix the command you want to run with `wsl`, so for example here, running `ls` in CMD from WSL:
 
-![ls in CMD](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/wsl-ls.png)
+![ls in CMD](https://cdn.hackclub.com/01a2b495-d662-7429-9b2a-f4b025365c9d/wsl-ls.png)
 
 Do note that as for launching GUI apps from the Start Menu, if your WSL system is not running yet it can take some time before the commands run, even if it's a simple one.
 
@@ -287,7 +287,7 @@ file <path to the file>
 inside of your WSL environment (or prefix it with `wsl` if you're inside of PowerShell, as mentioned in the above section).  
 If you see something like this:
 
-![File with CRLF ending](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/crlf-ending.png)
+![File with CRLF ending](https://cdn.hackclub.com/01a2b495-e428-7afd-8569-acb3ffdcfd77/crlf-ending.png)
 
 then that means that you first need to convert it to LF.
 
@@ -303,11 +303,11 @@ dos2unix <path to the file to convert>
     
 ```
 
-![converting to LF](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/converting-to-unix.png)
+![converting to LF](https://cdn.hackclub.com/01a2b495-f2af-741a-9e23-43beed359c4b/converting-to-unix.png)
 
 You can verify again with the `file` command afterward:
 
-![LF fixed](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/fixed-lf.png)
+![LF fixed](https://cdn.hackclub.com/01a2b495-fca7-7673-a2cd-728cc5460bfe/fixed-lf.png)
 
 Do note that at least from my testing, reopening the file with Notepad keeps the correct line ending, so you do not need to reconvert it each time.
 
@@ -323,13 +323,13 @@ wsl wslpath -ua "'C:\Users\Hash-AK\Desktop\helloworld.sh'"
     
 ```
 
-![wslpath convert Windows to Linux](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/wslpath-ua-w2l.png)
+![wslpath convert Windows to Linux](https://cdn.hackclub.com/01a2b496-069c-7313-b606-5474fede7d6c/wslpath-ua-w2l.png)
 
 The quotes are needed so that neither PowerShell nor WSL strips the backslashes from the Windows path. `-ua` means "convert to Linux absolute path".
 
 To output Windows path from a Linux path, use `-w`:
 
-![Linux to Windows path conversion using wslpath](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/wslpath-wa-l2w.png)
+![Linux to Windows path conversion using wslpath](https://cdn.hackclub.com/01a2b496-122c-78fa-ac94-e09036ffd716/wslpath-wa-l2w.png)
 
 ## Your first script: path-convert
 
@@ -366,7 +366,7 @@ Save the file, but make sure to choose "Save as type: All Files" and instead of 
 
 Then, using `dos2unix`, convert it to an LF ending file.
 
-![Converting to LF](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/creating-script.png)
+![Converting to LF](https://cdn.hackclub.com/01a2b496-1e3f-73a3-b35a-1bd5b95f91a0/creating-script.png)
 
 Finally, to be able to call it from any directory in WSL, you need to add it to the `PATH` variable. You can do so by putting it in `/home/<your user>/.local/bin` (create the directory if it doesn't exist yet):
 ```
@@ -377,13 +377,13 @@ mv <path to the file on your desktop> ~/.local/bin/<name of the command without 
 
 Run the above commands from WSL. They move your script in `~/.local/bin`, then add the `x` permission bit, which let you execute it. Use `cp` instead of `mv` if you want to keep a copy of the script on your desktop.
 
-![Add to PATH](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/add-path.png)
+![Add to PATH](https://cdn.hackclub.com/01a2b496-2a1c-72c7-96a6-159e3d841adc/add-path.png)
 
 Close your session then reopen it before trying to use your command
 
 Now you can use your newly-created command by running: `<name you gave your script> <a path to convert>`
 
-![It's working!](https://bashed.hackclub.com/_ipx/_/guide-assets/windows/its-working.png)
+![It's working!](https://cdn.hackclub.com/01a2b496-34aa-7577-a392-7c0283d4b5f9/its-working.png)
 
 As you can see though, you need to quote Windows paths or else backslashes will get stripped.
 

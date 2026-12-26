@@ -1336,7 +1336,7 @@ Note: Want to also name your app Hacker Notes? Ha, no you cannot because you're 
 
 I took a photo of a friend's notebook *(note from Thomas's "friend", Sahiti: "WHY MY NOTEBOOK?!")* to use as the icon for the app. 
 
-![notebook image](https://iili.io/HPLAlyP.md.png)
+![notebook image](https://cdn.hackclub.com/01a2b496-1a4b-71f7-b171-36bb2bb6a0d1/HPLAlyP.md.png)
 
 Take your own image that fits your app and send it to your computer using email or AirDrop and then drag it into the Codespaces file explorer (just as we did for the background). Make sure the file format is .png or .jpg (otherwise find an online file converter).
 

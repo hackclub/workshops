@@ -18,7 +18,7 @@ imported: true
 
 A capacitive touch sensor allows you to sense the presence of fingers near a large copper area in the PCB.
 
-![A capacitive touch sensor in use](https://cloud-i6dtyyfxm-hack-club-bot.vercel.app/01375.gif)
+![A capacitive touch sensor in use](https://cdn.hackclub.com/01a2b487-b86a-7140-9795-23b0bd5953e8/01375.gif)
 
 Some microcontrollers (like the ESP32 series) have capacitive touch sensors built in, or you can add a capacitive touch integrated circuit.
 
@@ -28,7 +28,7 @@ Some microcontrollers (like the ESP32 series) have capacitive touch sensors buil
 
 ## Example Circuit
 
-![](https://cloud-q3gbbbgp4-hack-club-bot.vercel.app/0screenshot_2024-03-04_at_17.09.03.png)
+![](https://cdn.hackclub.com/01a2b487-b87b-74a3-8631-18fa330b76b5/0screenshot_2024-03-04_at_17.09.03.png)
 
 _Note: This circuit connects the TOG pin to GND, so it's only on while you're touching it. If you want it to toggle between on and off when you touch it, connect the TOG pin to VCC. AHLB is connected to VCC here, so Q goes low when you touch the pad._
 

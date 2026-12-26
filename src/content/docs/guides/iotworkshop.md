@@ -26,7 +26,7 @@ The final version of the code is available at the **master branch** of this [rep
 
 To see what you will make, click [here](https://www.youtube.com/watch?v=PcS9evUyXaE&feature=youtu.be) or click on the image below, it will take you to Youtube where the demo is available.
 
-<a href="https://www.youtube.com/watch?v=PcS9evUyXaE&feature=youtu.be" target="blank" >![final demo image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/finaldemo.png)</a>
+<a href="https://www.youtube.com/watch?v=PcS9evUyXaE&feature=youtu.be" target="blank" >![final demo image](https://cdn.hackclub.com/01a2b49a-8d64-7f2b-85aa-55879ea574ee/finaldemo.png)</a>
 
 You will notice that on entering an angle on the website and clicking submit the servo motor will rotate to the specified angle.
 
@@ -48,15 +48,15 @@ You will require the following things to complete this workshop:
 
 2. Arduino Uno
 
-![Nano Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/uno.jpg)
+![Nano Image](https://cdn.hackclub.com/01a2b49a-962a-7787-a80d-e90cc46755c1/uno.jpg)
 
 3. Servo Motor ( SG-90 )
 
-   ![Servo Motor Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/motor.png)
+   ![Servo Motor Image](https://cdn.hackclub.com/01a2b49a-9e95-7bb8-9354-a62591ae3775/motor.png)
 
 4. Jumper Wires ( male-to-male )
 
-   ![Wires Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/wire.png)
+   ![Wires Image](https://cdn.hackclub.com/01a2b49a-a6ea-735d-a5d1-c325c6258d83/wire.png)
 
 5. Node.js ( it is free to download , download it from [here](https://nodejs.org/en/download/) )
 
@@ -68,7 +68,7 @@ I have made a template so that setting up this workshop becomes really easy for 
 
 Go to: [https://github.com/bajpai244/iotworkshop](https://github.com/bajpai244/iotworkshop) and either [clone the repository](https://docs.github.com/en/enterprise/2.13/user/articles/cloning-a-repository) or if you don't have git then download it in zip format and then extract it.
 
-![github repo clone Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/gitclone.png)
+![github repo clone Image](https://cdn.hackclub.com/01a2b49a-af7a-7791-ab48-b13db16810d8/gitclone.png)
 
 ## Step 2
 
@@ -78,7 +78,7 @@ Now open the cloned folder or extracted folder inside a terminal ( you can use a
 
 Now simply type **npm install and hit Enter.** This will install all the required packages for you.
 
-![Setup Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/setup.png)
+![Setup Image](https://cdn.hackclub.com/01a2b49a-b62c-7e33-b764-b6a9c828bff0/setup.png)
 
 ## Step 3
 
@@ -86,7 +86,7 @@ Now simply type **npm install and hit Enter.** This will install all the require
 
 Make your circuit by following the below circuit diagram:
 
-![Circuit Diagram](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/circuit.png)
+![Circuit Diagram](https://cdn.hackclub.com/01a2b49a-bd9c-7925-9fab-28977f093db8/circuit.png)
 
 **Wire Configuration:**
 
@@ -102,7 +102,7 @@ Make your circuit by following the below circuit diagram:
 
 Now open the index.js file of the folder ( inside a code editor ). It will be completely empty.
 
-![ opening index.js ](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/openingindex.png)
+![ opening index.js ](https://cdn.hackclub.com/01a2b49a-c41e-7089-9510-1f64b188898f/openingindex.png)
 
 Now add the following code inside it:-
 
@@ -247,7 +247,7 @@ Now we will be configuring our Arduino.
 
 Make sure Arduino Uno is selected as the board in your IDE.
 
-![right board select image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/boardselect.png)
+![right board select image](https://cdn.hackclub.com/01a2b49a-cac1-7871-9021-f4d0208c3761/boardselect.png)
 
 Open your Arduino IDE and plug your Arduino into the system ( via its USB cable ).
 Now do the following:
@@ -257,7 +257,7 @@ Now do the following:
 3. Select **Firmata**.
 4. Select **StandardFirmata**
 
-![Standard Firmata](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/configure.png)
+![Standard Firmata](https://cdn.hackclub.com/01a2b49a-d23a-7b3f-9bc8-7025e7fb9aa4/configure.png)
 
 After doing this some code will be shown on your IDE, leave it as it is.
 
@@ -265,11 +265,11 @@ After doing this some code will be shown on your IDE, leave it as it is.
 
 Now upload the code to your Arduino board.
 
-![Upload Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/upload.png)
+![Upload Image](https://cdn.hackclub.com/01a2b49a-db1b-7acc-85d8-bdc78d6fb5d0/upload.png)
 
 To confirm upload is done look at the bottom-left part of your screen if **Done uploading** is written there then you can close the IDE.
 
-![Done Uploading Image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/uploadingdone.png)
+![Done Uploading Image](https://cdn.hackclub.com/01a2b49a-e18d-77e7-8bf6-b60e93a6eca0/uploadingdone.png)
 
 This ends up the Arduino configuration part.
 
@@ -285,7 +285,7 @@ script.js is the js file of our fronted and styles.css is the stylesheet and all
 
 Now open script.js file ( js file for our website ). It is inside the public folder.
 
-![script js file image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/scriptjs.png)
+![script js file image](https://cdn.hackclub.com/01a2b49a-ea1d-790c-8af7-f83514369f91/scriptjs.png)
 
 - I have already added some code there, the first if-else conditional will check whether your browser supports WebSocket or not, and if it supports WebSocket then it will create a WebSocket client **ws**.
 
@@ -328,20 +328,20 @@ It is time to run our code!
 1. Make sure Arduino is connected to the system.
 2. Open the terminal inside your project folder and type **node index** and hit enter.
 
-   ![node index command image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/nodecommand.png)
+   ![node index command image](https://cdn.hackclub.com/01a2b49a-f399-7bf2-975d-49464aad12d6/nodecommand.png)
 
 3. wait for the console to show the message _'### Board ready!'_.
 
-   ![confirmation image](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/confirm.png)
+   ![confirmation image](https://cdn.hackclub.com/01a2b49a-fb0d-7612-a3c6-17f2b22aaeba/confirm.png)
 
 4. Open the browser and type localhost:8000 in your browser.
 
-   ![websiteimage](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/localhost.png)
+   ![websiteimage](https://cdn.hackclub.com/01a2b49b-01ab-7502-a179-2f4e6f658e8f/localhost.png)
 
 5. Now enter any angle (numerical value) and click the submit button to see the magic.
-   ![websiteimage](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/submit.png)
+   ![websiteimage](https://cdn.hackclub.com/01a2b49b-0b89-74a2-bd95-8e4296e882b5/submit.png)
 
-![naiiled it GIF](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/iotworkshop/img/nailedit.gif)
+![naiiled it GIF](https://cdn.hackclub.com/01a2b49b-149d-75cc-9527-4945ba7b6e52/nailedit.gif)
 
 ## Next Steps!
 

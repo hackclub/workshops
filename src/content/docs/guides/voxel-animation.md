@@ -662,7 +662,7 @@ TIPS
 If you would like to learn how to add more shapes to use in your lofi animation, check out the workshop's geometry notes [here](https://cdn.hackclub.com/rescue?url=https://cloud-bt4376wp7-hack-club-bot.vercel.app/0three.js_ultimate_geometry_guide.pdf)
 
 Farewell traveler!
-<img src="https://media1.giphy.com/media/6VriQO3GFRwwBVPbi4/giphy.gif?cid=ecf05e474dx0omnat02vthuv0n1komd3yefmcqhqljwguudnandep=v1_gifs_searchandrid=giphy.gif" width="25%"/>
+<img src="https://cdn.hackclub.com/01a2b496-1842-7465-854b-59edff4be622/giphy.gif" width="25%"/>
 
 **But** before I leave here are some useful materials.
 

@@ -54,7 +54,7 @@ It's called SK6812MINI-**E**, _NOT_ SK6812MINI (make sure your symbol and both f
 
 **IMPORTANT**: Make sure your pinout matches the following screenshot _exactly:_
 
-![screenshot of SK6812MINI E](https://raw.githubusercontent.com/hackclub/hackpad/main/website/public/docs/v3/sk6812minie.png)
+![screenshot of SK6812MINI E](https://cdn.hackclub.com/01a2b49a-1cc7-776d-bef9-b86251f1b7bc/sk6812minie.png)
 
 Notice the small notch/cut on the bottom right corner - your LEDs _will_ not work if it's in a different orientation!
 
@@ -68,7 +68,7 @@ For footprint, you can actually just use a 4 pin header! This is because the mod
 
 The most important thing to note is to make sure that you make sure the pin order is correct. Some pictures you'll see online will feature the 4 pins in different orientations, make sure it is GND-VCC-SCL-SDA.
 
-![picture of oled](https://raw.githubusercontent.com/hackclub/hackpad/main/website/public/docs/v3/oled.png)
+![picture of oled](https://cdn.hackclub.com/01a2b49a-23d1-749d-b8fb-98ac57e8a222/oled.png)
 
 Additionally, pull-up resistors are _not_ necessary! The microcontroller we're using is based on the [Raspberry Pi RP2040](https://www.raspberrypi.com/products/rp2040/), which has built-in pullup resistors on every pin - this means you don't need to manually add resistors.
 

@@ -54,7 +54,7 @@ Also import the downloaded Orpheus image into your repl.
 Here's how:  
 ![importing orpheus image into the repl](https://cdn.hackclub.com/01a28fed-59ed-769c-9a31-97623e5f1b3b/02.gif)
 
-![let's begin!](https://media.giphy.com/media/5zf2M4HgjjWszLd4a5/giphy.gif)
+![let's begin!](https://cdn.hackclub.com/01a2b494-ee1d-703a-8538-fb82949150ef/giphy.gif)
 
 ## Part 3: Building the project
 
@@ -468,7 +468,7 @@ Now, the `character` is already 20px away from the left and `character`'s width 
 
 We also check if the `character`'s top position is greater that 60px or not. Because, if it isn't greater than 60px, then the `character` is jumping and its top position somewhat less than 60px.
 
-![woahhh!](https://media.giphy.com/media/QCJtpCu4urlehQEZvg/giphy.gif)
+![woahhh!](https://cdn.hackclub.com/01a2b494-f87f-7cb6-82f5-e0038191b0a9/giphy.gif)
 
 **IMPORTANT NOTE:** If you happen to change the width/height of the character or the obstacle, make sure you also make changes to these conditions accordingly.
 
@@ -557,7 +557,7 @@ function checkDead() {
 
 Epic! This was really fun, right? Now it is up to you to do crazy things with this project!
 
-![yay](https://media.giphy.com/media/xUPGcMzwkOY01nj6hi/giphy.gif)
+![yay](https://cdn.hackclub.com/01a2b487-60e3-7f10-805c-03600b6aa45b/giphy.gif)
 
 Make sure you create an account on Replit to save this wonderful piece of creation or you'll loose it 😧.
 

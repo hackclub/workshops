@@ -72,12 +72,12 @@ void main() {
 
 We just made a **lightmap!** On the left, we have the lightmap, and on the right, we have how the world looks normally.
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/04/lightmap.png" />
+<img src="https://cdn.hackclub.com/01a2b4a6-d194-70a6-b3a4-ce719e1348ed/lightmap.png" />
 
 ## Normal vectors
 A normal is a vector that's perpendicular to a plane. Let's take a look at this block:
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/04/normals.png" />
+<img src="https://cdn.hackclub.com/01a2b4a6-d85e-79a8-854d-ff96fce60214/normals.png" />
 
 The arrows are the normal vectors for each face! So - basically, a normal is the vector that determines the "direction" of a face. Normals are extremely handy for approximating realistic lighting.
 
@@ -165,7 +165,7 @@ void main() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/04/normals-displayed.png" />
+<img src="https://cdn.hackclub.com/01a2b4a6-deab-7202-8e3b-7fd0062930ae/normals-displayed.png" />
 
 That looks about right! Green is `(0, 1, 0)` - which means Y = 1, so facing up - and all of our surfaces that face up are green. Similar story to blue `(0, 0, 1)` and red `(1, 0, 0)`.
 
@@ -253,12 +253,12 @@ void main() {
 
 You should get a result that looks a bit like this (make sure to turn on Smooth Lighting in your settings!):
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/04/initial-shading.png" />
+<img src="https://cdn.hackclub.com/01a2b4a6-e744-7364-9efc-003f0dfe5fd2/initial-shading.png" />
 
 ## Sunlight
 This is where we diverge from the Minecraft's built-in shading model. If something is facing directly towards the sun, we want it to be fully sunlit - and vice versa. So - we need a function that returns `1.0` if two vectors are facing in the same direction, and `0.0` if they are facing away from each other. If only there was such a function...
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/04/dotproduct.png" alt="introducing: the dot product!" />
+<img src="https://cdn.hackclub.com/01a2b4a6-edaf-7c16-9d7c-0c6726c8e3fa/dotproduct.png" alt="introducing: the dot product!" />
 
 We can use a **dot product!** It fits right in with what we need. Now, to get the position of the sun or the moon, we can use the `shadowLightPosition` uniform. We need to *normalize* this position in order to get a vector pointing toward said position. This will maintain the general position of the vector, but make the magnitude 1!
 
@@ -355,7 +355,7 @@ void main() {
 ```
 
 After all of this, we should get something like this:
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/04/dotproduct-shading.png" />
+<img src="https://cdn.hackclub.com/01a2b4a6-f53c-7b6a-ae00-95cced18a2dd/dotproduct-shading.png" />
 
 ...this is a bit too dark, though! We need to do some gamma correction.
 
@@ -490,7 +490,7 @@ void main() {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/04/facelighting.png" />
+<img src="https://cdn.hackclub.com/01a2b4a6-fcae-72d9-8a56-498b4f80c09a/facelighting.png" />
 
 That looks quite nice already! In the next chapter, we'll add **shadows**.
 

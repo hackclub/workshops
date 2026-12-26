@@ -25,7 +25,7 @@ The ones you'll see everywhere are monochrome (white, blue, or yellow-and-blue) 
 
 The module is a small PCB with the glass panel stuck on top. The panel's thin ribbon (the FPC) is attached to the board, and 4 header pins come out the top edge.
 
-![A 0.96 inch OLED module with GND, VCC, SCL and SDA pins, showing a file list, wired to an Arduino Nano](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/oled-1.jpg)
+![A 0.96 inch OLED module with GND, VCC, SCL and SDA pins, showing a file list, wired to an Arduino Nano](https://cdn.hackclub.com/01a2b4a7-857a-79ce-b94d-15c15e3faa5b/oled-1.jpg)
 *Photo: Turbospok, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MicroSD_card_connected_to_Arduino_nano_with_OLED_display.jpg)*
 
 ## How it works
@@ -57,7 +57,7 @@ One Arduino forum user saw serious burn-in after 4 months of a static dashboard.
 
 This is a close-up of an old OLED panel. Each white dash is one pixel, and the patchy ones have worn unevenly.
 
-![Microscope close-up of an ageing OLED display showing rows of pixels with uneven brightness](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/oled-2.jpg)
+![Microscope close-up of an ageing OLED display showing rows of pixels with uneven brightness](https://cdn.hackclub.com/01a2b4a7-8cc5-7182-92c7-cc1cd4e58d0d/oled-2.jpg)
 *Photo: Badpeon, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oled_display_alterung.jpg)*
 
 ## Using it in a project
@@ -130,7 +130,7 @@ A pin socket lets you swap a broken screen in seconds. Check its position agains
 
 **5. Check your board.** Run **Inspect → Design Rules Checker** and fix every "unconnected" error. Open the 3D viewer (**Alt+3**) to check nothing collides with the screen. Then check the header's pin order against your module's listing one last time. This catches the GND/VCC swap before it costs you a board.
 
-![A custom PCB with an SSD1306 OLED module fitted with headers, showing the Meshtastic logo](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/oled-4.jpg)
+![A custom PCB with an SSD1306 OLED module fitted with headers, showing the Meshtastic logo](https://cdn.hackclub.com/01a2b4a7-942a-7307-9a87-df3d62bbb8e2/oled-4.jpg)
 *Photo: -stk, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Meshtastic_FakeTec_node_with_display_P1089966.jpg)*
 
 **Going further: a bare panel.** You can put just the glass panel's FPC on your board for a slimmer design. This is advanced, and you take over the module's job:

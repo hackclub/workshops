@@ -372,7 +372,7 @@ A few suggestions:
 2. Try adding some more additions into this code, like, maybe a few giftboxes on the bottom of the tree. For this you could use the same rectangle function. 
 You could also try adding a few more decorative stuff into the tree or the back ground
 3. Try making an entirely different design. Maybe a pet animal or a house or literally anything you wish. The picture given below is a 'Flower Carpet'. A friend of mine coded this flower carpet design using turtle. It is a bit complicated, but super fun.
-![alt flower_carpet_turtle](https://github.com/FossMec/Code-a-pookalam/blob/master/Nikita%20Menon/FinalPookalam.png)
+![alt flower_carpet_turtle](https://cdn.hackclub.com/01a2b495-0db6-7cff-990b-8ede2d0b18dd/FinalPookalam.png)
 [Code for the flower carpet made using turtle](https://github.com/FossMec/Code-a-pookalam/tree/master/Nikita%20Menon)
 4. Now, I would suggest to try out some other turtle functions that you may find interesting.    
    [This link](https://runestone.academy/runestone/books/published/StudentCSP/CSPTurtleDecisions/turtleFP.html) provides details of most functions available in turtle.

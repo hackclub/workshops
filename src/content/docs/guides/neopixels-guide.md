@@ -23,7 +23,7 @@ A NeoPixel is a tiny RGB LED with its own driver chip built in. "NeoPixel" is Ad
 
 Each pixel can show any of about 16.7 million colours (256 levels each of red, green and blue). Some versions (RGBW) add a fourth, white LED. You can chain hundreds together and still only use one pin on your microcontroller.
 
-![An addressable strip showing a rainbow (top) next to a normal strip that can only show one colour at a time (bottom)](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/neopixels-1.jpg)
+![An addressable strip showing a rainbow (top) next to a normal strip that can only show one colour at a time (bottom)](https://cdn.hackclub.com/01a2b4a7-65dc-7609-ab3d-958db5231f27/neopixels-1.jpg)
 *Photo: DoyleTheCat, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Addressable_LEDs.jpg)*
 
 ## How it works
@@ -34,7 +34,7 @@ So the colours ripple down the chain like a bucket brigade. When the data line g
 
 The timing is very strict, so you never toggle the pin yourself. A library does it for you. Strips have an arrow printed on them: it points from DIN to DOUT, the way the data flows.
 
-![One pixel cut from a WS2812B strip, with +5V, Din and GND pads on the left, an arrow showing data direction, and a small capacitor beside the LED](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/neopixels-2.jpg)
+![One pixel cut from a WS2812B strip, with +5V, Din and GND pads on the left, an arrow showing data direction, and a small capacitor beside the LED](https://cdn.hackclub.com/01a2b4a7-6e2b-74ea-923e-b7e9c58f9759/neopixels-2.jpg)
 *Photo: John McMaster, CC BY 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pack1_-_BTF-WS2812B_-_John_McMaster.jpg)*
 
 Power needs the most planning. Each pixel has three LEDs that draw up to about 20 mA each, so that's up to **60 mA per pixel at full white**.
@@ -56,7 +56,7 @@ The formula is pixels × mA ÷ 1000 = amps. Always pick a supply with headroom. 
 
 These are the parts that go in your schematic and BOM.
 
-![A 16-pixel NeoPixel ring, with 5050-size WS2812 LEDs around a circular board](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/neopixels-3.jpg)
+![A 16-pixel NeoPixel ring, with 5050-size WS2812 LEDs around a circular board](https://cdn.hackclub.com/01a2b4a7-7690-7232-9ee8-ab28e9935fb9/neopixels-3.jpg)
 *Photo: SparkFun Electronics, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:12664-01a.jpg)*
 
 | Part | What it's for | Driver chip | Notes |
@@ -122,7 +122,7 @@ Open Assign Footprints. The LED symbols already fill in KiCad's matching footpri
 
 **3. Placement and routing**
 
-![Close-up of 5050 WS2812 pixels on a NeoPixel stick, each with a tiny capacitor placed right beside it](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/neopixels-4.jpg)
+![Close-up of 5050 WS2812 pixels on a NeoPixel stick, each with a tiny capacitor placed right beside it](https://cdn.hackclub.com/01a2b4a7-7cfe-7d59-af4e-b8f62821f0ee/neopixels-4.jpg)
 *Photo: Daniele Napolitano, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:WS2812Closeup1.jpg)*
 
 - Put each 100 nF cap right next to its pixel's VDD pin, like the stick above.

@@ -49,7 +49,7 @@ You'll also want to have a couple other key components:
 
 This is what my setup looks like with all of these things:
 
-![Soldering setup](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020251026153701.png)
+![Soldering setup](https://cdn.hackclub.com/01a2b49e-34b2-77a2-a8a4-2820f23b747f/Pasted-20image-2020251026153701.png)
 
 *Pretty sweet right :D*
 
@@ -106,7 +106,7 @@ components!
 
 Here's my very first passive soldered onto my board:
 
-![First passive soldered](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020251026155232.png)
+![First passive soldered](https://cdn.hackclub.com/01a2b49e-3f15-7751-a072-c778c8c6dec9/Pasted-20image-2020251026155232.png)
 
 Yes, it's SMALL, and takes lots of time. If you're currently working on
 this, shoot me a DM on slack **@KaiPereira**, I'd love to see how you're

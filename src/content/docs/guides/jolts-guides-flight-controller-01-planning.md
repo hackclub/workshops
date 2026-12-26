@@ -63,12 +63,12 @@ servos use `PWM (Pulse Width Modulation)`—a method of control where the
 microcontroller sends rapid on/off pulses, and the pulse width (duration)
 determines the servo's position.
 
-![Servo PWM signal](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/servo-pwm-50hz.png)
+![Servo PWM signal](https://cdn.hackclub.com/01a2b49e-6108-764e-b41b-6ef7336db7c2/servo-pwm-50hz.png)
 
 The `duty cycle` is the percentage of the period that the signal is high
 (on).
 
-![PWM duty cycle](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pwm-duty-cycle.png)
+![PWM duty cycle](https://cdn.hackclub.com/01a2b49e-6887-7afa-9a00-0fd78dddc8d1/pwm-duty-cycle.png)
 
 ## What about the sensors and microcontroller?
 
@@ -142,7 +142,7 @@ chips for everything related to USB.
   can find all sorts of battery charging chips to fit your requirements
   for future projects.
 
-  ![TI battery charger page](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/ti-battery-charger-page.png)
+  ![TI battery charger page](https://cdn.hackclub.com/01a2b49e-7183-7f59-a5e4-21abbfa445e1/ti-battery-charger-page.png)
 
 - After looking around a bit, I found the `BQ25883`. It's a 2-cell
   Li-Ion/LiPo charger (which meets our requirement). You could add a more
@@ -155,7 +155,7 @@ chips for everything related to USB.
   "DC/DC Power Modules." Here you can find all the regulators you would
   ever need, complete with excellent datasheets.
 
-  ![TI DC/DC power modules](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/ti-dcdc-power-modules.png)
+  ![TI DC/DC power modules](https://cdn.hackclub.com/01a2b49e-7a0f-7e0a-9e6d-c8ca231491df/ti-dcdc-power-modules.png)
 
 - Here is where we can choose the right regulators for our needs. For
   this tutorial, we are going to use the `TPS63070`, which supports 2-16V

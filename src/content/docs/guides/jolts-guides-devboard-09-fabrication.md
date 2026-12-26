@@ -16,7 +16,7 @@ Now that we've finished our PCB, let's get it fabricated.
   export every single thing there, if you want my gerber settings, here
   they are:
 
-  ![Gerber settings](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929220810.png)
+  ![Gerber settings](https://cdn.hackclub.com/01a2b49d-d6db-7337-9711-0bf190e9b1e7/Pasted-20image-2020250929220810.png)
 
 - **Now you can also use the KiCad [fabrication toolkit](https://github.com/bennymeg/Fabrication-Toolkit)
   to do this all for you if you're having problems, but I like to teach
@@ -38,14 +38,14 @@ Now that we've finished our PCB, let's get it fabricated.
   - Rot → **Rotation**
   - Side → **Layer**
 
-  ![Renamed CPL headers](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929223401.png)
+  ![Renamed CPL headers](https://cdn.hackclub.com/01a2b49d-de12-79be-a339-5603ba72be51/Pasted-20image-2020250929223401.png)
 
 ### Rename the BOM header
 
 - Next, you need to replace the headers on your BOM file, this is just
   changing **Designation → Comment**
 
-  ![Renamed BOM header](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250930151428.png)
+  ![Renamed BOM header](https://cdn.hackclub.com/01a2b49d-e6ea-70b1-9ffc-f2eea863b2c1/Pasted-20image-2020250930151428.png)
 
 ### Zip everything up
 
@@ -54,12 +54,12 @@ Now that we've finished our PCB, let's get it fabricated.
   files you exported, and compress them into a zip folder, called
   "PRODUCTION" or whatever you want really:
 
-  ![Files zipped](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929223554.png)
+  ![Files zipped](https://cdn.hackclub.com/01a2b49d-f098-71ce-ab0d-76977a0835d1/Pasted-20image-2020250929223554.png)
 
 - And now I usually make another folder called production in my root, and
   put this zip file inside of there:
 
-  ![Production folder](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929223622.png)
+  ![Production folder](https://cdn.hackclub.com/01a2b49d-f712-78cd-9d03-adf191361f9d/Pasted-20image-2020250929223622.png)
 
 ## Ordering from JLCPCB
 
@@ -76,9 +76,9 @@ Now that we've finished our PCB, let's get it fabricated.
   the tools to assemble SMD, but I'm going to include an SMD soldering
   part to this tutorial too if you want to do that*
 
-  ![Quote page](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929221835.png)
+  ![Quote page](https://cdn.hackclub.com/01a2b49d-fd67-7724-9984-c5c7f49292c4/Pasted-20image-2020250929221835.png)
 
-  ![PCBA enabled](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250929221852.png)
+  ![PCBA enabled](https://cdn.hackclub.com/01a2b49e-0636-7914-b61f-ab569df5399c/Pasted-20image-2020250929221852.png)
 
 ### Upload the BOM and CPL
 
@@ -89,7 +89,7 @@ Now that we've finished our PCB, let's get it fabricated.
 - If you did everything properly though, you should be presented with the
   JLCPCB BOM page:
 
-  ![BOM page on JLCPCB](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250930151803.png)
+  ![BOM page on JLCPCB](https://cdn.hackclub.com/01a2b49e-0d43-7689-81d9-706fbdb2a82e/Pasted-20image-2020250930151803.png)
 
 ### Assign missing parts
 
@@ -112,14 +112,14 @@ parts aren't available as basic.
 This is what my final BOM looks like, feel free to copy mine (it'll be in
 my GitHub repository under /PRODUCTION/files too):
 
-![Final BOM](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250930192047.png)
+![Final BOM](https://cdn.hackclub.com/01a2b49e-13c1-7cef-8ad4-dec8c1e0f768/Pasted-20image-2020250930192047.png)
 
 ### Preview the assembled board
 
 - Continue on, and don't place the header pins (it'll prompt you), and
   then you'll see your assembled board show up:
 
-  ![Assembled preview](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250930155306.png)
+  ![Assembled preview](https://cdn.hackclub.com/01a2b49e-1c7c-7db1-bd01-5073206fa9dc/Pasted-20image-2020250930155306.png)
 
 ### Nudge misplaced parts
 
@@ -132,11 +132,11 @@ my GitHub repository under /PRODUCTION/files too):
 - And then everything else you should just double check, but it should be
   fine:
 
-  ![Placements fixed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250930161046.png)
+  ![Placements fixed](https://cdn.hackclub.com/01a2b49e-2355-7e13-93d4-d18be1a96a02/Pasted-20image-2020250930161046.png)
 
 Now, tap next, and **congratulations, you're done your PCB!!!!**
 
-![Order placed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250930161129.png)
+![Order placed](https://cdn.hackclub.com/01a2b49e-2bc0-701c-bcc6-ec7f18a46b2f/Pasted-20image-2020250930161129.png)
 
 Congratulations on making your first PCB!! I know that this seemed pretty
 hard and complicated, but it gets so much easier with practice, so keep on

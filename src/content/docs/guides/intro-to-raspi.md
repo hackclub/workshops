@@ -15,7 +15,7 @@ time: "1.5 hours"
 imported: true
 ---
 
-![Raspberry Pi](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/intro_to_raspi/img/pi.png)
+![Raspberry Pi](https://cdn.hackclub.com/01a2b49a-578c-716e-ba64-bd979071a659/pi.png)
 
 ## What is Raspberry Pi?
 
@@ -37,7 +37,7 @@ The Raspberry Pi came alive when the Raspberry Pi foundation based in UK thought
 
 The Raspberry Pi foundation has sold more than 11 million Pi’s. Even the International Space Station have two Raspberry Pi's :)
 
-![Astro Pi](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/intro_to_raspi/img/astro_pi.png)
+![Astro Pi](https://cdn.hackclub.com/01a2b49a-602b-710f-bae7-63b5b32ea742/astro_pi.png)
 
 # Specification and other details
 
@@ -49,7 +49,7 @@ There are different versions of the Raspberry Pi available. Some of the are:
 4. Raspberry Pi Model A+
 5. Raspberry Pi Model B+
 
-![Pi Family](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/intro_to_raspi/img/pi_family.png)
+![Pi Family](https://cdn.hackclub.com/01a2b49a-68f3-7b64-a859-f67e744b9c3e/pi_family.png)
 
 ## Raspberry Pi 3 specs
 
@@ -63,7 +63,7 @@ There are different versions of the Raspberry Pi available. Some of the are:
 
 **Weight:** 45 g
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/intro_to_raspi/img/pi_3_model_b.png)
+![](https://cdn.hackclub.com/01a2b49a-7263-7bcf-b5cb-2933f7cedb98/pi_3_model_b.png)
 
 ## Pi Zero W specs:
 
@@ -79,7 +79,7 @@ There are different versions of the Raspberry Pi available. Some of the are:
 
 **Weight:** 9 g
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/intro_to_raspi/img/pi_closeup.png)
+![](https://cdn.hackclub.com/01a2b49a-7b22-7d68-93bf-b555f86d900c/pi_closeup.png)
 
 # Choosing a Pi model
 
@@ -172,7 +172,7 @@ That’s it! You have set up your Raspberry Pi. Try out the different software a
 
 ## Raspberry Pi GPIO pinout
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/intro_to_raspi/img/raspberry_pi_pinout.png)
+![](https://cdn.hackclub.com/01a2b49a-8414-7969-b248-ab1f239a32d3/raspberry_pi_pinout.png)
 
 > Credits: [https://pinout.xyz](https://pinout.xyz)
 

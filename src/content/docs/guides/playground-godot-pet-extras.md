@@ -22,7 +22,7 @@ Each section adds one feature to the pet from the [main Godot pet guide](/guides
 
 Pets are more fun when you can tell them what to do! In Godot, a key press is given a name in the Input Map, and your code asks if that name was pressed.
 
-![A pet on a Windows desktop. Space is pressed three times, and the pet does a flip each time, with "flip!" above it.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/keyboard-shortcut/images/result.gif)
+![A pet on a Windows desktop. Space is pressed three times, and the pet does a flip each time, with "flip!" above it.](https://cdn.hackclub.com/01a2b4a7-9bbd-768f-88b5-d25defbd8ae9/result.gif)
 
 I made mine do a flip every time you press Space, but what your pet does, and which key does it, is up to you.
 
@@ -32,17 +32,17 @@ An action is just a name for something you can do, like "flip". Click Project > 
 
 type your action’s name into the Add New Action box, then click Add.
 
-![The Input Map tab of Project Settings, with flip typed into the Add New Action box and the Add button highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/keyboard-shortcut/images/1-add-an-action.png)
+![The Input Map tab of Project Settings, with flip typed into the Add New Action box and the Add button highlighted.](https://cdn.hackclub.com/01a2b4a7-a383-7f71-a1fc-96245b7aee9d/1-add-an-action.png)
 
 ### Give it a key
 
 your new action shows up in the list, click the + at the end of its row.
 
-![The Input Map list with the action flip in it, and the + at the end of its row highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/keyboard-shortcut/images/2-the-new-action.png)
+![The Input Map list with the action flip in it, and the + at the end of its row highlighted.](https://cdn.hackclub.com/01a2b4a7-abec-73ba-8ccf-adc7f63e91ab/2-the-new-action.png)
 
 a window will pop up that says Listening for Input, now just press the key you want, like Space. Then click OK.
 
-![The Event Configuration window, with the Listening for Input box highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/keyboard-shortcut/images/3-pick-a-key.png)
+![The Event Configuration window, with the Listening for Input box highlighted.](https://cdn.hackclub.com/01a2b4a7-b262-7933-9d30-09f8ae8b9bda/3-pick-a-key.png)
 
 One thing to know: your key only works while your pet’s window has focus, so click your pet first when you try it. Godot can’t hear keys while another app is in front.
 
@@ -69,7 +69,7 @@ You can add more than one key to an action, use the mouse or a gamepad, check if
 
 Pets are more fun when you can tell them what to do! In Godot, a menu is a `PopupMenu` node.
 
-![A pet on a Windows desktop. The cursor right-clicks it, a menu with Sit and Quit opens, and the cursor picks Sit. The pet sits down.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/right-click-menu/images/result.gif)
+![A pet on a Windows desktop. The cursor right-clicks it, a menu with Sit and Quit opens, and the cursor picks Sit. The pet sits down.](https://cdn.hackclub.com/01a2b4a7-b9ed-7b8f-a84b-69175e423238/result.gif)
 
 I made mine have Sit and Quit, but what your pet’s menu has, and what each item does, is up to you.
 
@@ -79,7 +79,7 @@ In the Scene panel (top left), click + to add a new node.
 
 type PopupMenu into the search bar, select it, and click Create.
 
-![The Create New Node window, with PopupMenu typed in the search box and PopupMenu picked in the list.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/right-click-menu/images/1-add-the-node.png)
+![The Create New Node window, with PopupMenu typed in the search box and PopupMenu picked in the list.](https://cdn.hackclub.com/01a2b4a7-c147-7471-bf51-cafee81ea116/1-add-the-node.png)
 
 ### Give it some items
 
@@ -129,7 +129,7 @@ You can add separators and checkboxes, make submenus, turn items off, and a lot 
 
 Pets are more fun when they can change how they look! In Godot, a `ShaderMaterial` runs a tiny program called a shader on every pixel of a node, so you can tint it, flash it, wobble it and more.
 
-![A pet on a Windows desktop. The cursor clicks it three times, and each time it flashes white and fades back, with "flash!" shown above it.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/shader/images/result.gif)
+![A pet on a Windows desktop. The cursor clicks it three times, and each time it flashes white and fades back, with "flash!" shown above it.](https://cdn.hackclub.com/01a2b4a7-c9c3-7865-bb8e-e9556c085355/result.gif)
 
 I made mine flash white every time you click it, but what your pet does to its pixels, and when, is up to you.
 
@@ -137,17 +137,17 @@ I made mine flash white every time you click it, but what your pet does to its p
 
 A material isn’t a node, it’s a property of one. Select your AnimatedSprite2D, and scroll down in the inspector on the right until you find Material.
 
-![The Inspector for AnimatedSprite2D, with the Material box highlighted. It says empty.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/shader/images/1-add-the-material.png)
+![The Inspector for AnimatedSprite2D, with the Material box highlighted. It says empty.](https://cdn.hackclub.com/01a2b4a7-d27b-7279-9314-c6796a6d4fa4/1-add-the-material.png)
 
 click the box, and pick ShaderMaterial from the list.
 
-![The Material list, with ShaderMaterial highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/shader/images/2-new-shader-material.png)
+![The Material list, with ShaderMaterial highlighted.](https://cdn.hackclub.com/01a2b4a7-daf4-765b-ace5-2ace9b552b73/2-new-shader-material.png)
 
 ### Give it a shader
 
 click your new ShaderMaterial to open it, then click the Shader box, pick New Shader…, and click Create.
 
-![The Inspector for ShaderMaterial, with the Shader box highlighted. It says empty.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/shader/images/3-add-the-shader.png)
+![The Inspector for ShaderMaterial, with the Shader box highlighted. It says empty.](https://cdn.hackclub.com/01a2b4a7-e163-754f-8915-ea2235b5b1a1/3-add-the-shader.png)
 
 the Shader Editor opens at the bottom. Delete what’s in there and paste this in
 
@@ -187,7 +187,7 @@ You can change colours, make the pet wobble, draw an outline, fade it out, and a
 
 Pets are more fun when they don’t do the same thing every time! In Godot, you can get a random number or a random pick with a few built-in functions.
 
-![A pet on a Windows desktop. The cursor picks it up and drops it three times, and each drop shows a line picked from a list under it, like "yay!" or "boop!".](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/random/images/result.gif)
+![A pet on a Windows desktop. The cursor picks it up and drops it three times, and each drop shows a line picked from a list under it, like "yay!" or "boop!".](https://cdn.hackclub.com/01a2b4a7-e8b1-7c4b-95e6-ca26d879ab57/result.gif)
 
 I made mine say a random line from a list every time you drop it, but what your pet does at random, and when, is up to you.
 
@@ -240,7 +240,7 @@ You can seed the random numbers, shuffle an array, pick by weight, and a lot mor
 
 Pets are more fun when they notice how you click them! In Godot, every mouse click arrives as an `InputEventMouseButton`, and it knows whether it was a double click.
 
-![A pet on a Windows desktop. The cursor clicks it once and nothing happens. Then the cursor double-clicks it, and it spins with "double click!" shown above it.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/double-click/images/result.gif)
+![A pet on a Windows desktop. The cursor clicks it once and nothing happens. Then the cursor double-clicks it, and it spins with "double click!" shown above it.](https://cdn.hackclub.com/01a2b4a7-f16c-787c-8f3a-09e1901aad74/result.gif)
 
 I made mine spin when you double-click it, but what your pet does, and whether it cares, is up to you.
 
@@ -271,7 +271,7 @@ You can tell which button was clicked, where, and whether keys like Shift were h
 
 Pets are more fun when they can talk! In Godot, text is shown by a `Label` node.
 
-![A pet on a Windows desktop. The cursor picks it up and drops it, and "hi!" shows above it for a moment each time it lands.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/speech-bubble/images/result.gif)
+![A pet on a Windows desktop. The cursor picks it up and drops it, and "hi!" shows above it for a moment each time it lands.](https://cdn.hackclub.com/01a2b4a7-f80c-7f1a-b87a-4fb290f5c472/result.gif)
 
 I made mine say hi every time you drop it, but what your pet says, and when, is up to you.
 
@@ -281,13 +281,13 @@ In the Scene panel (top left), click + to add a new node.
 
 type Label into the search bar, select it, and click Create.
 
-![The Create New Node window, with Label typed in the search box and Label picked in the list.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/speech-bubble/images/1-add-the-node.png)
+![The Create New Node window, with Label typed in the search box and Label picked in the list.](https://cdn.hackclub.com/01a2b4a8-00a5-7ca5-91d7-76790f081563/1-add-the-node.png)
 
 ### Give it some text
 
 select your Label, and type what you want it to say into Text in the inspector on the right.
 
-![The Inspector for Label, with the Text box highlighted and "hi!" typed in it.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/speech-bubble/images/2-set-the-text.png)
+![The Inspector for Label, with the Text box highlighted and "hi!" typed in it.](https://cdn.hackclub.com/01a2b4a8-0905-7c23-ace9-5ff7547cfd8f/2-set-the-text.png)
 
 then drag the Label in the 2D view to sit above your pet. Our window is only 200 pixels wide, so anything past its edge gets cut off.
 
@@ -303,7 +303,7 @@ $Label.text = "hi!"
 
 a Label can be hidden, the eye next to it in the Scene panel (top left) does that while you’re building.
 
-![The Scene panel, with the eye next to Label highlighted. It is closed, so the Label is hidden.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/speech-bubble/images/3-show-and-hide.png)
+![The Scene panel, with the eye next to Label highlighted. It is closed, so the Label is hidden.](https://cdn.hackclub.com/01a2b4a8-117a-7df9-88ca-546c372b1f5c/3-show-and-hide.png)
 
 to show it from code, run
 
@@ -325,7 +325,7 @@ You can change the font and its size, change the colour, wrap long text onto mor
 
 Pets are more fun when they do different things at different times! In Godot, we can keep track of what our pet is doing with an `enum` and a `match`. These are part of GDScript, so there is no node to add this time.
 
-![A pet on a Windows desktop. It walks with "walking!" above it. The cursor clicks it, it stops and "zzz..." shows above it, then another click wakes it up and it walks again.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/states/images/result.gif)
+![A pet on a Windows desktop. It walks with "walking!" above it. The cursor clicks it, it stops and "zzz..." shows above it, then another click wakes it up and it walks again.](https://cdn.hackclub.com/01a2b4a8-19d9-7d05-9aa8-12305f12de3d/result.gif)
 
 I made mine walk and sleep, and a click switches between the two, but which states your pet has, and what flips them, is up to you.
 
@@ -370,7 +370,7 @@ You can add as many states as you like, and `match` can do a lot more than names
 
 Our pet’s window is a 200 by 200 square, even though the pet only fills the middle of it. The empty parts still catch clicks, so they get in the way of whatever is behind them. In Godot, `DisplayServer.window_set_mouse_passthrough()` lets clicks fall through to the desktop.
 
-![A pet on a Windows desktop, dropped on a button in another window. The cursor clicks the button right next to the pet, in the empty part of the pet’s window, and the button reacts. Then the cursor picks the pet up and drags it away.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/click-through/images/result.gif)
+![A pet on a Windows desktop, dropped on a button in another window. The cursor clicks the button right next to the pet, in the empty part of the pet’s window, and the button reacts. Then the cursor picks the pet up and drags it away.](https://cdn.hackclub.com/01a2b4a8-226c-729e-8d55-ddccc806603b/result.gif)
 
 I made mine let clicks through everywhere except on the pet itself, so I can still pick it up, but what your pet lets through is up to you.
 
@@ -405,7 +405,7 @@ You can use any shape, not just a square, and set it on other windows too. It wo
 
 Pets feel alive when they look at things! In Godot, an `AnimatedSprite2D` can flip itself, so you only have to draw your pet facing one way.
 
-![A pet on a Windows desktop. The cursor moves from the left of the screen to the right and back, and the pet turns to face it each time, with "left!" and "right!" shown above it.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/face-direction/images/result.gif)
+![A pet on a Windows desktop. The cursor moves from the left of the screen to the right and back, and the pet turns to face it each time, with "left!" and "right!" shown above it.](https://cdn.hackclub.com/01a2b4a8-2a02-7192-8b8d-b0d8a732b2c4/result.gif)
 
 I made mine turn to face the cursor as it moves from one side to the other, but what your pet looks at, and when, is up to you.
 
@@ -415,7 +415,7 @@ you already have an AnimatedSprite2D in your scene, from when we made the pet.
 
 select it in the Scene panel (top left), then look for Flip H in the inspector on the right. It’s under Offset, so click Offset to open it if you can’t see it.
 
-![The Inspector for AnimatedSprite2D, with Flip H and Flip V highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/face-direction/images/1-flip-it.png)
+![The Inspector for AnimatedSprite2D, with Flip H and Flip V highlighted.](https://cdn.hackclub.com/01a2b4a8-333e-7c1e-b00e-f56a099c68af/1-flip-it.png)
 
 tick Flip H and your pet turns to face the other way. Flip V does the same, but upside down.
 
@@ -451,7 +451,7 @@ You can flip it up and down with `flip_v`, move it with Offset, and a lot more. 
 
 Pets are more fun when they know where the desktop ends! In Godot, you can ask the screen where the usable part stops with `DisplayServer.screen_get_usable_rect()`.
 
-![A pet on a Windows desktop. The cursor picks it up and drops it, and "whee!" shows above it as it falls and lands on top of the taskbar.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/fall-to-the-taskbar/images/result.gif)
+![A pet on a Windows desktop. The cursor picks it up and drops it, and "whee!" shows above it as it falls and lands on top of the taskbar.](https://cdn.hackclub.com/01a2b4a8-3b68-7643-9b03-d2ea16a6f6e4/result.gif)
 
 I made mine fall when you drop it, and land on top of the taskbar, but what your pet does with the edge of the screen is up to you.
 
@@ -484,7 +484,7 @@ If the taskbar is on the side or the top of the screen, `usable.position` and `u
 
 Your pet can know where the mouse is anywhere on the screen, not just when it’s over the pet. In Godot, the `DisplayServer` tells us.
 
-![A pet on a Windows desktop. The cursor moves to a new spot four times, and each time "this way!" shows above the pet as it walks over to the cursor and rests there.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/follow-the-mouse/images/result.gif)
+![A pet on a Windows desktop. The cursor moves to a new spot four times, and each time "this way!" shows above the pet as it walks over to the cursor and rests there.](https://cdn.hackclub.com/01a2b4a8-43ee-7e26-913e-a1cbee1d16cf/result.gif)
 
 I made mine walk toward the cursor, but what your pet does with the mouse is up to you.
 
@@ -535,7 +535,7 @@ You can move the mouse, find the size of the screen, and a lot more. It’s all 
 
 Pets are more fun when they react to you! In Godot, an `Area2D` tells you when the mouse moves over it, and when it leaves.
 
-![A pet on a Windows desktop. The cursor moves over it and it grows a little, then the cursor leaves and it shrinks back. This happens twice.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/hover/images/result.gif)
+![A pet on a Windows desktop. The cursor moves over it and it grows a little, then the cursor leaves and it shrinks back. This happens twice.](https://cdn.hackclub.com/01a2b4a8-4b75-7c1e-9b04-b096a6777d66/result.gif)
 
 I made mine grow a little while the cursor is over it, but what your pet does when it notices the mouse is up to you.
 
@@ -547,7 +547,7 @@ select your Area2D, then click the Signals tab next to the Inspector (top right)
 
 you’ll see a list of signals, these are things the node can tell you about. The two we want are `mouse_entered()` and `mouse_exited()`.
 
-![The Signals panel for Area2D, with mouse_entered() and mouse_exited() highlighted in the Signals list.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/hover/images/1-find-the-signals.png)
+![The Signals panel for Area2D, with mouse_entered() and mouse_exited() highlighted in the Signals list.](https://cdn.hackclub.com/01a2b4a8-5321-7059-be46-63c871b09fe7/1-find-the-signals.png)
 
 ### Connect them
 
@@ -572,7 +572,7 @@ You can also tell when the mouse moves from one shape to another, and a lot more
 
 Pets are more fun when they move around when you poke them! In Godot, a `Tween` changes a property a little each frame, so it slides from one value to another.
 
-![A pet on a Windows desktop. The cursor clicks it twice, and each time it hops and squashes with "click!" shown above it. Then the cursor drags it, and it doesn’t hop.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/click-the-pet/images/result.gif)
+![A pet on a Windows desktop. The cursor clicks it twice, and each time it hops and squashes with "click!" shown above it. Then the cursor drags it, and it doesn’t hop.](https://cdn.hackclub.com/01a2b4a8-5bb8-7897-9c4e-a393ca10f172/result.gif)
 
 I made mine hop when you click it, but not when you drag it, and what your pet does when it’s clicked is up to you.
 
@@ -608,7 +608,7 @@ A Tween can change almost any property, make it speed up or slow down smoothly, 
 
 Pets are more fun when they can talk out loud! In Godot, your computer’s own voice is used through `DisplayServer.tts_speak()`, there’s no node to add.
 
-![A pet on a Windows desktop. The cursor picks it up and drops it, and "hello!" shows above it each time it lands. The GIF has no sound, so the caption shows what the pet says.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/text-to-speech/images/result.gif)
+![A pet on a Windows desktop. The cursor picks it up and drops it, and "hello!" shows above it each time it lands. The GIF has no sound, so the caption shows what the pet says.](https://cdn.hackclub.com/01a2b4a8-6338-7b57-afdd-e9a491381fbe/result.gif)
 
 I made mine say hello every time you drop it (a GIF can’t play sound, so the "hello!" is there to show what it said), but what your pet says, and when, is up to you.
 
@@ -620,7 +620,7 @@ Click Project > Project Settings… (top left), then switch on Advanced Settings
 
 then click Audio > General on the left, and tick Text to Speech.
 
-![Project Settings, with Advanced Settings switched on, Audio > General picked on the left, and Text to Speech ticked.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/text-to-speech/images/1-turn-it-on.png)
+![Project Settings, with Advanced Settings switched on, Audio > General picked on the left, and Text to Speech ticked.](https://cdn.hackclub.com/01a2b4a8-6d0f-79fe-8355-92899d5e9be0/1-turn-it-on.png)
 
 ### Pick a voice
 
@@ -652,7 +652,7 @@ You can change the volume, the pitch and the speed, stop it, find out when it’
 
 Pets are more fun when they know what time it is! In Godot, the `Time` class asks your computer’s clock, so there’s no node to add.
 
-![A pet on a Windows desktop. The cursor picks it up and drops it, and a greeting with the time shows above it for a moment each time it lands.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/clock/images/result.gif)
+![A pet on a Windows desktop. The cursor picks it up and drops it, and a greeting with the time shows above it for a moment each time it lands.](https://cdn.hackclub.com/01a2b4a8-74a4-75bc-8815-62581eb1283d/result.gif)
 
 I made mine say good morning, good afternoon or good evening, plus the time, every time you drop it, but what your pet says, and when, is up to you.
 
@@ -707,7 +707,7 @@ You can get the date, the time in UTC, a timestamp, and a lot more. It’s all i
 
 Your pet can open a website too! In Godot, there is no node for this, it’s one line of code: `OS.shell_open()`.
 
-![A pet on a Windows desktop. The cursor clicks it, "opening!" shows above it, and then the browser opens hackclub.com.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/open-website/images/result.gif)
+![A pet on a Windows desktop. The cursor clicks it, "opening!" shows above it, and then the browser opens hackclub.com.](https://cdn.hackclub.com/01a2b4a8-7d04-7c5d-85fc-65a668a2789d/result.gif)
 
 I made mine open [hackclub.com](https://hackclub.com) when you click it, but which website, and when it opens, is up to you.
 
@@ -737,7 +737,7 @@ It’s a good one to use carefully, a pet that opens a website every few seconds
 
 Pets are more fun when they make sounds! In Godot, sounds are played by an `AudioStreamPlayer` node.
 
-![A pet on a Windows desktop. The cursor picks it up and drops it, and "boop!" shows above it each time it lands.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/sound-effect/images/result.gif)
+![A pet on a Windows desktop. The cursor picks it up and drops it, and "boop!" shows above it each time it lands.](https://cdn.hackclub.com/01a2b4a8-8474-78de-82bb-1d41fb2c7159/result.gif)
 
 I made mine go boop every time you drop it ([listen here](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/sound-effect/images/result.mp4)), but what your pet plays, and when, is up to you.
 
@@ -747,17 +747,17 @@ In the Scene panel (top left), click + to add a new node.
 
 type AudioStreamPlayer into the search bar, select it, and click Create.
 
-![The Create New Node window, with AudioStreamPlayer typed in the search box and AudioStreamPlayer picked in the list.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/sound-effect/images/2-add-the-node.png)
+![The Create New Node window, with AudioStreamPlayer typed in the search box and AudioStreamPlayer picked in the list.](https://cdn.hackclub.com/01a2b4a8-8e29-7541-97c1-c9832532b12e/2-add-the-node.png)
 
 ### Give it a sound
 
 import your sound into your project’s FileSystem, you can do this by just dragging it in, the same way you did your sprites. `.wav`, `.ogg` and `.mp3` all work.
 
-![The FileSystem panel, with boop.wav in res:// and highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/sound-effect/images/1-add-the-sound.png)
+![The FileSystem panel, with boop.wav in res:// and highlighted.](https://cdn.hackclub.com/01a2b4a8-9586-7362-8b94-24c66f6cadc6/1-add-the-sound.png)
 
 then select your AudioStreamPlayer, and drag your sound onto Stream in the inspector on the right.
 
-![The Inspector for AudioStreamPlayer, with Stream, Volume dB, Pitch Scale, Playing and Autoplay highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/sound-effect/images/properties.png)
+![The Inspector for AudioStreamPlayer, with Stream, Volume dB, Pitch Scale, Playing and Autoplay highlighted.](https://cdn.hackclub.com/01a2b4a8-9dc9-73ee-9525-628b5db163c7/properties.png)
 
 Don’t have a sound? You can make retro ones at [sfxr.me](https://sfxr.me), record your own, or find some on [kenney.nl](https://kenney.nl/assets) or [freesound.org](https://freesound.org) as long as the license allows for it.
 
@@ -781,7 +781,7 @@ You can change the volume, change the pitch, loop it, stop it, and a lot more. I
 
 Pets are more fun when you can poke at them in more ways than one! In Godot, the scroll wheel is a mouse button, so it arrives as an `InputEventMouseButton`.
 
-![A pet on a Windows desktop. The cursor sits on it and scrolls up, so it grows bigger, then scrolls down, so it shrinks again.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/scroll-wheel/images/result.gif)
+![A pet on a Windows desktop. The cursor sits on it and scrolls up, so it grows bigger, then scrolls down, so it shrinks again.](https://cdn.hackclub.com/01a2b4a8-a626-7ec2-9c53-27eb8a354e92/result.gif)
 
 I made mine grow when you scroll up over it and shrink when you scroll down, but what your pet does with the wheel is up to you.
 
@@ -818,7 +818,7 @@ You can read how far a scroll went, listen for sideways scrolling, and a lot mor
 
 Pets are more fun when they notice what you’re up to! In Godot, the clipboard (whatever you last copied) is handled by `DisplayServer`, the same thing your pet already uses to move its window.
 
-![A pet on a Windows desktop. The cursor picks it up and drops it, and "hello, world!" shows above it for a moment. After the next drop it shows "copied again!".](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/clipboard/images/result.gif)
+![A pet on a Windows desktop. The cursor picks it up and drops it, and "hello, world!" shows above it for a moment. After the next drop it shows "copied again!".](https://cdn.hackclub.com/01a2b4a8-aeb9-7026-9afe-0e1b71fa6de4/result.gif)
 
 I made mine read out whatever you copied every time you drop it, but what your pet does with it, and when, is up to you.
 
@@ -854,7 +854,7 @@ You can check whether anything is on the clipboard, read an image from it, and a
 
 Pets are better when they remember you! In Godot, values are saved to a file, and loaded back, with a `ConfigFile`.
 
-![A pet on a Windows desktop. The cursor drags it to the top left and drops it, and "saved" shows above it. The app closes and opens again, and the pet comes back at the same spot.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/save-and-load/images/result.gif)
+![A pet on a Windows desktop. The cursor drags it to the top left and drops it, and "saved" shows above it. The app closes and opens again, and the pet comes back at the same spot.](https://cdn.hackclub.com/01a2b4a8-b85c-75e4-ab2d-0c21402344ec/result.gif)
 
 I made mine remember where you left it, so it comes back at the same spot every time you open it, but what your pet remembers is up to you.
 
@@ -904,7 +904,7 @@ You can save positions, numbers, lists, and a lot more, and even remove values o
 
 Pets are more fun when they act without being poked! In Godot, waiting is done by a `Timer` node.
 
-![A pet on a Windows desktop, walking with nobody touching it. Every few seconds a word like "hi!" shows above it for a moment.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/timer/images/result.gif)
+![A pet on a Windows desktop, walking with nobody touching it. Every few seconds a word like "hi!" shows above it for a moment.](https://cdn.hackclub.com/01a2b4a8-c1e8-7458-9de2-b511daea2abc/result.gif)
 
 I made mine say something every 3 seconds, but what your pet does, and how often, is up to you.
 
@@ -914,7 +914,7 @@ In the Scene panel (top left), click + to add a new node.
 
 type Timer into the search bar, select it, and click Create.
 
-![The Create New Node window, with Timer typed in the search box and Timer picked in the list.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/timer/images/1-add-the-node.png)
+![The Create New Node window, with Timer typed in the search box and Timer picked in the list.](https://cdn.hackclub.com/01a2b4a8-ca63-7d38-8505-ec9b363e0c60/1-add-the-node.png)
 
 ### Set how long it waits
 
@@ -922,7 +922,7 @@ select your Timer, and set Wait Time in the inspector on the right, it’s in se
 
 then turn on Autostart so it starts counting as soon as your pet appears. Leave One Shot off and it will count again and again, turn it on and it only goes off once.
 
-![The Inspector for Timer, with Wait Time, One Shot and Autostart highlighted. Wait Time is 3 seconds and Autostart is on.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/blocks/timer/images/2-set-the-timer.png)
+![The Inspector for Timer, with Wait Time, One Shot and Autostart highlighted. Wait Time is 3 seconds and Autostart is on.](https://cdn.hackclub.com/01a2b4a8-d2ad-7731-8a49-11fa39205e97/2-set-the-timer.png)
 
 ### Do something when it goes off
 

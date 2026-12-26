@@ -118,11 +118,11 @@ Note that we are writing "HTML" code.
 > ![](https://cdn.hackclub.com/01a28fee-ea61-7930-8272-5c90d5e5519a/7right.png)
 
 <!-- This is a link to the original image in case any changes
-     want to be made in the future: ![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/portfolio/img/original.png) -->
+     want to be made in the future: ![](https://cdn.hackclub.com/01a2b4a9-f1ca-7c95-988a-c55291e9135a/original.png) -->
 
 Let's look at the final website to figure out what we need to do next:
 
-> ![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/portfolio/img/final_1_highlight_description.png)
+> ![](https://cdn.hackclub.com/01a2b4a9-f945-7ad0-bd37-5e4bc21a87c0/final_1_highlight_description.png)
 
 Ah, we also need to add a description! Let's add it!
 
@@ -367,7 +367,7 @@ Let's change the units from a percentage to pixels.
 This will now set the width of the image to always be `200px` or 200 pixels
 no matter the size of the page.
 
-> ![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/portfolio/img/pixels.gif)
+> ![](https://cdn.hackclub.com/01a2b4aa-02b4-7479-ba1c-bd6f86805b90/pixels.gif)
 
 And if we try to resize the page:
 

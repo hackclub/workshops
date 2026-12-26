@@ -24,7 +24,7 @@ You'll be making a **desktop GUI application** using [egui](https://www.egui.rs)
 
 Unlike the first guide, this one is a checklist rather than a step-by-step tutorial. You'll need to read docs, explore examples and figure things out yourself. That's the point!
 
-![Image of Rerun](https://cdn.mahadk.com/s/v3/a1ddf3058341e134_image.png)
+![Image of Rerun](https://cdn.hackclub.com/01a2b495-1e41-769f-abae-7ed71d15cfe2/a1ddf3058341e134_image.png)
 
 ## What is egui?
 

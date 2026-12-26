@@ -35,7 +35,7 @@ why. Everything you draw here becomes the PCB in the next page.
 
 - Connect GND to GND, 5V to +5V, +3V3 to 3V3, and BAT to +BATT:
 
-  ![Power connections](https://files.catbox.moe/kgmyi6.png)
+  ![Power connections](https://cdn.hackclub.com/01a2b488-48a7-73c7-98ea-106d39549ec6/kgmyi6.png)
 
 - Ground is the **reference point** for the entire circuit - the zero
   level everything else is measured against. Current flows from power,
@@ -50,7 +50,7 @@ why. Everything you draw here becomes the PCB in the next page.
 
 **Why not connect the top pads?**
 
-![](https://files.catbox.moe/ozimcj.png)
+![](https://cdn.hackclub.com/01a2b488-5710-7d16-97b8-111bf76f4735/ozimcj.png)
 
 Those are JTAG debug pads - a special cable connects them to your computer
 so you can pause your program mid-run and inspect the chip line by line.
@@ -71,7 +71,7 @@ printing can't catch, or if you run out of GPIO pins.
 - The [datasheet](https://www.lcsc.com/datasheet/C5248080.pdf) on the LCSC
   page says VCC wants 3V3, so:
 
-  ![](https://files.catbox.moe/34nu2g.png)
+  ![](https://cdn.hackclub.com/01a2b488-628e-7fe0-ab2c-08679777140f/34nu2g.png)
 
 ### Add the buttons
 
@@ -79,7 +79,7 @@ printing can't catch, or if you run out of GPIO pins.
   to **GND**, the other to a **GPIO pin** with the XIAO's internal
   pull-up enabled.
 
-  ![](https://files.catbox.moe/bclgxg.png)
+  ![](https://cdn.hackclub.com/01a2b488-7bbd-72ce-94c8-bf91081231ad/bclgxg.png)
 
 - "Active-low" means pressed = LOW (0V): idle, the pull-up holds the pin
   HIGH at 3.3V; pressing connects it to ground. It's the most common
@@ -92,7 +92,7 @@ printing can't catch, or if you run out of GPIO pins.
 - Add a buzzer ([this one](https://www.lcsc.com/product-detail/C49246964.html)) - one pin to a GPIO output, the other to GND, so the GPIO can drive it
   with a square-wave tone.
 
-  ![](https://files.catbox.moe/4ksaud.png)
+  ![](https://cdn.hackclub.com/01a2b488-8fb7-752d-aad3-4083028461f8/4ksaud.png)
 
 ### Power & battery
 
@@ -103,12 +103,12 @@ printing can't catch, or if you run out of GPIO pins.
   separate from the 3.3V rail. GND is shared across everything; every
   component needs the common reference.
 
-  ![](https://files.catbox.moe/wbgbys.png)
+  ![](https://cdn.hackclub.com/01a2b488-9f94-7c31-8588-7dd70e8795ec/wbgbys.png)
 
 - Place no-connect flags on every unused pin: press **Q**, then click the
   pin.
 
-  ![](https://files.catbox.moe/3dtovm.png)
+  ![](https://cdn.hackclub.com/01a2b488-ab8c-7780-881c-1e2a2ad80f59/3dtovm.png)
 
 :::caution[Schematic hygiene]
 Inputs generally go on the left, outputs on the right - signal flows like
@@ -136,7 +136,7 @@ no-connect flags!
   directly.
 - **OLED:** the EasyEDA import from earlier.
 
-  ![Footprint assignment](https://files.catbox.moe/mfchm6.png)
+  ![Footprint assignment](https://cdn.hackclub.com/01a2b488-b527-7859-ad3d-fb73f57a8553/mfchm6.png)
 
 :::tip[Checkpoint]
 Every symbol has a footprint assigned, power and ground reach every

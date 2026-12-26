@@ -33,21 +33,21 @@ Note _where_ you place your parts in the schematic doesn't convey IRL positionin
 
 Click here to open the schematic editor:
 
-![](https://solder.hackclub.com/tutorial/easyeda-make-project.png)
+![](https://cdn.hackclub.com/01a2b488-3f95-7fb1-86d5-3d506e6be6a7/easyeda-make-project.png)
 
 For making three button controlled LEDs, we need to add our parts in! In EasyEDA, go open the Common Library on the left side, find a resistor, and click on the triangle on it's bottom right. Select "R-Axial-0.6" and place two of them!
 
-![](https://solder.hackclub.com/tutorial/easyeda-add-resistor.png)
+![](https://cdn.hackclub.com/01a2b488-4f97-79c3-a6b3-c20907b0656f/easyeda-add-resistor.png)
 
 Repeat this for adding a two LEDs, this time selecting "LED-TH-5mm". Press R to rotate items. If you want to add buttons, select "K4-6×6_TH" in the switch/key part. And for the transistors, find the transistor symbol and select one of the TO92 options from the drop down menu.
 
 Now we need to add our battery holder: Click on the Library button on the left hand side, select LCSC and then search for C964834. Now click place.
 
-![](https://solder.hackclub.com/tutorial/easyeda-add-bat.png)
+![](https://cdn.hackclub.com/01a2b488-5dd1-7a2b-a32e-55882c82a872/easyeda-add-bat.png)
 
 Your schematic should look something like this when you're done!
 
-![](https://solder.hackclub.com/tutorial/easyeda-sch.png)
+![](https://cdn.hackclub.com/01a2b488-6d25-7343-9261-541bf396ed96/easyeda-sch.png)
 
 We're using CR2032s as batteries, which are 3V! So, on the + side of the terminal (Side with 1 written on it), it will be 3V, and on the opposite side, it will be ground.
 
@@ -57,7 +57,7 @@ Time to add wires! Wires are basically paths that electricity will flow through.
 
 To do this, hover your mouse over one end of a symbol, press W and click on it to start wiring. Drag the wire around and wire your parts together. You should have something like this:
 
-![](https://solder.hackclub.com/tutorial/easyeda-sch1.png)
+![](https://cdn.hackclub.com/01a2b488-781a-79ef-abe6-570327018977/easyeda-sch1.png)
 
 Save the schematic - you're done with it! Now, onto the PCB!
 
@@ -65,13 +65,13 @@ Save the schematic - you're done with it! Now, onto the PCB!
 
 Now and press this button to convert your schematic to a PCB:
 
-![](https://solder.hackclub.com/tutorial/easyeda-sch-to-pcb.png)
+![](https://cdn.hackclub.com/01a2b488-86a5-7572-83e3-1ff342115f9f/easyeda-sch-to-pcb.png)
 
 This PCB is a design of your IRL circuit board, so this time the placement of components will matter - where you place them is where they turn out on the final product, so think carefully where they should go!
 
 Click on a component and you can drag them around, you can also press R to rotate. If you want to place a component on the back side, you can change it's layer on the top right. Here is the placement I'm going with:
 
-![](https://solder.hackclub.com/tutorial/easyeda-pcb1.png)
+![](https://cdn.hackclub.com/01a2b488-904c-7207-aa3b-777145419650/easyeda-pcb1.png)
 
 Remember to not block where the battery slides in with parts!
 
@@ -81,11 +81,11 @@ Now, go on the floating layers and objects menu, and select "BoardOutLine". This
 
 I highly recommend drawing a more detailed SVG (ie: Figma), export it as DXF then import it in by File > Import > Graphics and select mm as units, then "BoardOutLine" as the layer.
 
-![](https://solder.hackclub.com/tutorial/easyeda-pcb2.png)
+![](https://cdn.hackclub.com/01a2b488-9ca6-7d41-b048-50a36a2bdc0c/easyeda-pcb2.png)
 
 Great job! The only thing left is wiring the board. Switch back to the TopLayer on the layers and objects menu, click W to enter wireing mode, then click on any component pad. It and show you which direction you need to go with a thin white line:
 
-![](https://solder.hackclub.com/tutorial/easyeda-pcb3.png)
+![](https://cdn.hackclub.com/01a2b488-a773-7c73-b84c-feeee207855b/easyeda-pcb3.png)
 
 **Attention**! Wires and pads of different colors (except gray) can't be connected together directly! You must via to the other side by pressing V and adding a via.
 
@@ -93,23 +93,23 @@ If you want to start routing from the back side, select "BottomLayer" on the lay
 
 Continue until there are no thin white lines (called ratlines) on the screen! Because my design is simple, I only need to wire on one side. The final product should look something like this:
 
-![](https://solder.hackclub.com/tutorial/easyeda-pcb4.png)
+![](https://cdn.hackclub.com/01a2b488-b2b1-7d9e-85f0-4dff2206e2d1/easyeda-pcb4.png)
 
 Good work! You're almost done with the PCB. Let's run the DRC to make sure the PCB works. Press the DRC button on the top right to run it and the results will be on the left side. Make sure there are no more errors!
 
-![](https://solder.hackclub.com/tutorial/easyeda-drc.png)
+![](https://cdn.hackclub.com/01a2b488-bb09-74db-bf06-1eb106fbe865/easyeda-drc.png)
 
 If there are, please resolve them! Otherwise, it's time to pretty up the PCB! With the _Text_ button (Or press S) on the pcb tools menu you can add some text to the PCB:
 
-![](https://solder.hackclub.com/tutorial/easyeda-text.png)
+![](https://cdn.hackclub.com/01a2b488-cc40-771a-acaf-82c273ed6c7e/easyeda-text.png)
 
 Be sure to select the layer "TopSilkScreen" beforhand! After that, it's time for some graphics. Grab a picture on google or draw one yourself, then open up File > Import > Image. Load a source image, and drag the sliders tweak the output.
 
-![](https://solder.hackclub.com/tutorial/easyeda-art.png)
+![](https://cdn.hackclub.com/01a2b488-d6f0-7e38-817e-3a75ec38df62/easyeda-art.png)
 
 When your satisfied, click insert image to PCB. Now look at the beatiful drawing you have on your PCB!
 
-![](https://solder.hackclub.com/tutorial/easyeda-silkscreen.png)
+![](https://cdn.hackclub.com/01a2b488-e22c-778b-915d-cf10c1f02778/easyeda-silkscreen.png)
 
 If it's too big or too little, press M and use the ruler tool to measure the desired size. Now go back to the converter window, then change the output size to the measured size in the importer.
 

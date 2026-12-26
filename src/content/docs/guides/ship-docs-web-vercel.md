@@ -28,7 +28,7 @@ Vercel is a cloud platform that makes it easy to deploy full-stack web applicati
 
 Go to [vercel.com/signup](https://vercel.com/signup). First, you'll be asked to pick a plan type. Select **"I'm working on personal projects" (Hobby)**.
 
-![Select the Hobby plan](https://raw.githubusercontent.com/hackclub/ship/main/public/docs/web/images/vercel-signup.png)
+![Select the Hobby plan](https://cdn.hackclub.com/01a2b4ab-b4ce-795c-8d59-9ce8e0a09e3e/vercel-signup.png)
 
 :::caution[Don't pick Pro!]
 The Pro plan is for commercial projects and will cost money after free trial! The **Hobby** plan is free and works perfectly for personal projects.
@@ -38,13 +38,13 @@ The Pro plan is for commercial projects and will cost money after free trial! Th
 
 Enter your name and click **Continue**.
 
-![Enter your name and continue](https://raw.githubusercontent.com/hackclub/ship/main/public/docs/web/images/vercel-signup-2.png)
+![Enter your name and continue](https://cdn.hackclub.com/01a2b4ab-be30-77be-a2a6-a9063ef6488c/vercel-signup-2.png)
 
 ### Connect with GitHub
 
 You'll be asked how to create your account. Select **Continue with GitHub**.
 
-![Continue with GitHub to create your account](https://raw.githubusercontent.com/hackclub/ship/main/public/docs/web/images/vercel-signup-3.png)
+![Continue with GitHub to create your account](https://cdn.hackclub.com/01a2b4ab-c6a5-7707-9d05-64bc951cca05/vercel-signup-3.png)
 
 :::note[Why GitHub?]
 Signing up with GitHub directly connects your repos to Vercel, so it can automatically detect and deploy your projects. If you sign up with another method, you'll need to manually connect your GitHub account in settings later anyway.
@@ -54,13 +54,13 @@ Signing up with GitHub directly connects your repos to Vercel, so it can automat
 
 From your Vercel dashboard, click **Add New -> Project**.
 
-![Add new project button on Vercel dashboard](https://raw.githubusercontent.com/hackclub/ship/main/public/docs/web/images/vercel-new-project.png)
+![Add new project button on Vercel dashboard](https://cdn.hackclub.com/01a2b4ab-ccde-78e1-9c51-7e82d17e0dba/vercel-new-project.png)
 
 ### Import your repository
 
 You'll see a list of your GitHub repos. Find your project and click **Import**.
 
-![Import Git repository screen](https://raw.githubusercontent.com/hackclub/ship/main/public/docs/web/images/vercel-import-repo.png)
+![Import Git repository screen](https://cdn.hackclub.com/01a2b4ab-d460-7e86-8b4a-afa8f023a97d/vercel-import-repo.png)
 
 ### Configure build settings
 
@@ -68,7 +68,7 @@ You'll see a list of your GitHub repos. Find your project and click **Import**.
 For most frameworks, you won't need to change anything - Vercel handles it automatically.
 :::
 
-![Configure project build settings](https://raw.githubusercontent.com/hackclub/ship/main/public/docs/web/images/vercel-build-settings.png)
+![Configure project build settings](https://cdn.hackclub.com/01a2b4ab-dabf-7bd5-a85d-08ae247b49f5/vercel-build-settings.png)
 
 ### Add environment variables (if needed)
 
@@ -78,7 +78,7 @@ If your app uses environment variables (API keys, database URLs, etc.), expand t
 Never put API keys or database credentials directly in your code. Use environment variables in Vercel and access them via `process.env.YOUR_VARIABLE`.
 :::
 
-![Environment variables configuration](https://raw.githubusercontent.com/hackclub/ship/main/public/docs/web/images/vercel-env-vars.png)
+![Environment variables configuration](https://cdn.hackclub.com/01a2b4ab-e13c-7e56-94de-df5530cd8695/vercel-env-vars.png)
 
 ### Deploy
 

@@ -23,19 +23,19 @@ The classic part is an 8x8 matrix: 64 LEDs in one plastic block, 32 mm square. O
 
 You'll see two flavours of MAX7219 module. The single module is one 8x8 matrix plus one chip. The "4-in-1" module is four of them already chained into a 32x8 strip, which suits scrolling messages.
 
-![An 8x8 LED matrix block with two of its pins visible underneath](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/matrices-1.jpg)
+![An 8x8 LED matrix block with two of its pins visible underneath](https://cdn.hackclub.com/01a2b4a4-2b86-71da-a9de-3d2fb07ee20a/matrices-1.jpg)
 *Photo: oomlout, CC BY-SA 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:8x8_Bicolour_LED_Matrix.jpg)*
 
 There are other kinds too. HT16K33 backpacks drive an 8x8 over I2C, using two wires. NeoPixel matrices give every dot its own full colour. HUB75 panels are the large full-colour panels used in shop signs. We'll focus on the MAX7219 and cover the rest briefly.
 
-![The back of a HUB75 RGB panel, covered in driver chips, with a ribbon cable and power leads to an adapter board](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/matrices-3.jpg)
+![The back of a HUB75 RGB panel, covered in driver chips, with a ribbon cable and power leads to an adapter board](https://cdn.hackclub.com/01a2b4a4-3301-791b-87b3-2b6cc1db0857/matrices-3.jpg)
 *Photo: SimonWaldherr, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hub75_LED_Matrix_with_Raspberry_Pi.jpg)*
 
 ## How it works
 
 Inside, the LEDs are wired in a grid. Every LED in a row shares one wire, and every LED in a column shares another. To light the LED at row 3, column 5, you power row 3 and ground column 5.
 
-![Circuit diagram of a 3x3 LED matrix: each LED sits where a row wire crosses a column wire](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/matrices-2.png)
+![Circuit diagram of a 3x3 LED matrix: each LED sits where a row wire crosses a column wire](https://cdn.hackclub.com/01a2b4a4-3b9c-7daa-b7a4-61a010125846/matrices-2.png)
 *Diagram: Jimmykraemer, CC BY-SA 4.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DotMatrixCircuitDiagram.png)*
 
 But if you power two rows and two columns at once, you light four LEDs instead of two. So drivers use multiplexing. They light one row at a time, then the next, and so on, very fast. Your eye blends it into a steady picture.

@@ -86,7 +86,7 @@ If you need to access a super class you can extend it in your mixin (Make sure i
 
 Here is an example of what Mixin does under the hood:
 
-![Mixin example](https://hackcraft.hackclub.com/images/mixin-example.webp)
+![Mixin example](https://cdn.hackclub.com/01a2b487-bc37-7fe2-b75e-44c34272c2b0/mixin-example.webp)
 
 Add `-Dmixin.debug.export=true` to your VM options and check `run/.mixin.out` to see your own generated code.
 

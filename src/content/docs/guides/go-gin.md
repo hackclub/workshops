@@ -17,7 +17,7 @@ last_checked: 2026-12-19
 
 # Gin Web Framework
 
-<img src="https://raw.githubusercontent.com/hackclub/go-ship/main/public/guides/assets/gin.webp" alt="Gin Logo" width="250">
+<img src="https://cdn.hackclub.com/01a2b499-a265-71bb-a870-bd38d7ae20e3/gin.webp" alt="Gin Logo" width="250">
 
 Gin is a web framework made for websites/APIs in Go. It's designed to be fast, simple, and easy to use. A few great
 features it offers are middleware support, crash recovery, routing+grouping, and more.
@@ -73,7 +73,7 @@ func main() {
 
 You can now run this server with `go run main.go` and visit <http://localhost:8080> to see the "Hello, World!" message.
 
-![Hello World](https://raw.githubusercontent.com/hackclub/go-ship/main/public/guides/assets/gin-hello.webp)
+![Hello World](https://cdn.hackclub.com/01a2b499-98e4-7a51-85b8-bdb10a90d465/gin-hello.webp)
 
 You might get warnings about debug mode and trusted proxies, but you can ignore those while developing locally. You can read more about those in the documentation:
 
@@ -138,7 +138,7 @@ func main() {
 
 Now, when you run the server and visit <http://localhost:8080>, you should see "Go Public Board" displayed on the page, rendered from the template.
 
-<img src="https://raw.githubusercontent.com/hackclub/go-ship/main/public/guides/assets/gin-title.webp" alt="Gin Template" width="400">
+<img src="https://cdn.hackclub.com/01a2b499-a96e-7510-b55f-5592bd013757/gin-title.webp" alt="Gin Template" width="400">
 
 ---
 
@@ -372,7 +372,7 @@ Now, when you submit a post, it will be saved to the database and displayed on t
 
 Cool thing about templates, is that they prevent XSS by default, so if you try to submit a post with HTML or JavaScript, it will be escaped and displayed as text instead of being executed! (As long as you don't use unsafe template options.)
 
-<img src="https://raw.githubusercontent.com/hackclub/go-ship/main/public/guides/assets/gin-form.webp" alt="Gin Board" width="400">
+<img src="https://cdn.hackclub.com/01a2b499-afc8-715a-bac3-7c7b9396bac3/gin-form.webp" alt="Gin Board" width="400">
 
 ---
 

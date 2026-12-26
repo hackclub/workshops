@@ -267,7 +267,7 @@ This initializes a square grid of 25x25 tiles. Once you finish this workshop, th
 
 #### Specifying the colors in color palette
 
-![A variety of colors](https://media.giphy.com/media/8Ry7iAVwKBQpG/giphy.gif)
+![A variety of colors](https://cdn.hackclub.com/01a2b495-1bf5-718b-b0ed-8fce2ac05c38/giphy.gif)
 
 Let's add the color options we'll want to use for the pixel art pad. I'll give you 9 colors to start with, but I recommend choosing your own colors! Google "rgb color picker" and you'll find a tool that lets you pick a color and get its RGB value.
 
@@ -569,7 +569,7 @@ So now that it's running, what's the deal with those big code blocks that are di
 
 Congrats! You've built your own pixel art pad in the web using Java! Crazy, right?
 
-![Minnions celebrating](https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif)
+![Minnions celebrating](https://cdn.hackclub.com/01a2b488-3040-739b-b302-44b3dd2bb5eb/giphy.gif)
 
 Take a few minutes to play around and make your own pixel art. Then share it with the rest of your club. Here are a few things I made:
 
@@ -583,7 +583,7 @@ Take a few minutes to play around and make your own pixel art. Then share it wit
 
 ## What's next? 🚀
 
-![Artist with a canvas](https://media.giphy.com/media/lp0nBuaRjcj13j3nMH/giphy.gif)
+![Artist with a canvas](https://cdn.hackclub.com/01a2b495-2582-701a-ae40-f8eebe7677d1/giphy.gif)
 
 Now that you've finished, make it your own! Here are a few things you could work on to expand this project:
 

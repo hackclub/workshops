@@ -782,7 +782,7 @@ Go to the **FileSystem** and select `themed_timer.tscn`. You want to drag it int
 
 Now you’re done setting your scene up. Time to program!!!!
 
-![](https://media1.tenor.com/m/gFuIqmSvNRcAAAAd/rahhh.gif)
+![](https://cdn.hackclub.com/01a2b495-a69e-745c-a3c3-74e6d85e1c09/rahhh.gif)
 
 ## Programming the Clicker Minigame
 
@@ -840,7 +840,7 @@ Now, you can duplicate your Buttons all over your scene. Be sure to keep them in
 
 > CHALLENGE: This is your responsibility to make, and use what you’ve learned already to create a unique and personal one for your game. This will be judged by reviewers for originality.
 
-![](https://media1.tenor.com/m/R1U76Ds4-kUAAAAC/peppa-pig-meme-peppa-pig.gif)
+![](https://cdn.hackclub.com/01a2b495-aed7-7f8d-ae49-abed77f6abcf/peppa-pig-meme-peppa-pig.gif)
 
 ## Expanding the Game
 
@@ -911,4 +911,4 @@ Make sure to:
 > Test your game on itch.io. Does it work? If something appears broken, go back through this section and see if you missed something.
 
 Congrats on finishing your game! You’re now like a Godot pro.  
-![](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbHh2ZjdwdmVwY2k3NmYyaXc1eXRhd2kwb2g2YjBhNjdjMGg2MDIzeCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PgiMeF1tVKGVILW16h/giphy.gif)
+![](https://cdn.hackclub.com/01a2b495-a7e6-70d9-b4e7-3b09922e614c/giphy.gif)

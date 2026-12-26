@@ -135,7 +135,7 @@ mail.login(address, password)
 
 So far, this is what your code should look like:
 
-![beforecontacts](https://mplurren.sirv.com/Images/Screenshot%20from%202020-10-09%2016-50-17.png)
+![beforecontacts](https://cdn.hackclub.com/01a2b495-1afa-755f-8981-163700ad9a98/Screenshot-20from-202020-10-09-2016-50-17.png)
 
 ### Getting Contacts
 
@@ -185,7 +185,7 @@ Explanation of the second line:
 
 Here's what the code should look like so far:
 
-![Screenshot of Python file so far](https://mplurren.sirv.com/Images/Screenshot%20from%202020-10-09%2017-18-26.png)
+![Screenshot of Python file so far](https://cdn.hackclub.com/01a2b495-2962-7652-b28a-5891439ebacc/Screenshot-20from-202020-10-09-2017-18-26.png)
 
 ### Reading the Message
 

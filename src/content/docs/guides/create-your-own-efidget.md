@@ -22,7 +22,7 @@ make a custom PCB controller board and efidget
 
 (maybe learn hardware skills along the way)
 
-![](https://pathfinder.hackclub.com/public/render.png)
+![](https://cdn.hackclub.com/01a2b487-c618-704f-a030-9445ea95e440/render.png)
 
 Made by Meghana [meghana.co](https://meghana.co/)
 
@@ -48,17 +48,17 @@ Check out the GitHub repo for this project [here](https://github.com/MeghanaM4/p
 
 Alright, to design your PCB we're going to use a software called KiCAD. Download KiCAD at [kicad.org/download](https://www.kicad.org/download/). You'll see something like this: 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step1.1.png)
+![](https://cdn.hackclub.com/01a2b487-cea0-786a-88ec-a37f0854e4e1/step1.1.png)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step1.2.png)
+![](https://cdn.hackclub.com/01a2b487-de29-766e-9ff3-76754239a984/step1.2.png)
 
 Once you've selected your operating system, click "GitHub" from the list of download options and the download should automatically start. Once the download is complete, click it (in your file explorer) and follow its instructions to install it.
 
 Okay, cool! You've got KiCAD installed. Open it up real quick just to make sure everything's good. It should look like this. 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step1.3.png)
+![](https://cdn.hackclub.com/01a2b487-e902-7905-a1bc-8aa91048d1a4/step1.3.png)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step1.4.png)
+![](https://cdn.hackclub.com/01a2b487-f6e7-7cef-83bf-5100398ac8e1/step1.4.png)
 
 To properly track your time spent on Pathfinder, download Cyao's [ KiCAD Wakatime](https://github.com/hackclub/kicad-wakatime/releases/tag/0.3.0)! Each time you open KiCAD, make sure to open KiCAD wakatime so that it tracks. If you don't open it every time you work on your PCB, it won't track your time. 
 
@@ -71,9 +71,9 @@ When you create a new project, go to KiCAD Wakatime's settings and set the filep
 
 So, now that we've installed KiCAD, let's start on our PCB. Create a new project by going to "File" in the top navigation bar and clicking "New Project". Go to the projects folder and create a new project. I called mine pathfinder (since it's the original), but you should call yours something different. 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.1.gif)
+![](https://cdn.hackclub.com/01a2b488-001c-7a89-ab5a-27225c6be385/step2.1.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.2.gif)
+![](https://cdn.hackclub.com/01a2b488-0dba-781b-9b13-70e06658d431/step2.2.gif)
 
 Now, open the project's schematic by double-clicking the Schematic Editor. 
 
@@ -93,15 +93,15 @@ A microcontroller is a PCB too! It's got a bunch of components, one of which is 
 
 ![](https://www.newark.com/productimages/large/en_US/55AK3428-40.jpg)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.3.gif)
+![](https://cdn.hackclub.com/01a2b488-163c-72ec-8030-a56a4a4d291b/step2.3.gif)
 
 You can press "A" on your keyboard and open KiCAD's default symbol library, which has thousands of symbols for parts. But the XIAO RP2040 isn't one of those default symbols, so we have to import it ourselves. 
 
 Some wonderful person has created and uploaded a KiCAD symbol for the XIAO RP2040 [here](https://github.com/Seeed-Studio/OPL_Kicad_Library/blob/master/Seeed%20Studio%20XIAO%20Series%20Library/Seeed_Studio_XIAO_Series.kicad_sym). Download the raw file and we're ready to import it. 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.4.gif)
+![](https://cdn.hackclub.com/01a2b488-1fec-7fd0-91c4-fba2236dad3d/step2.4.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.5.gif)
+![](https://cdn.hackclub.com/01a2b488-2bd3-7ccd-a099-43f527504755/step2.5.gif)
 
 Go back to the main KiCAD window (it should still be open), and go to "Preferences" in the top navigation bar. Click "Manage Symbol Libraries" and find the file icon at the bottom of the pop-window that appears. 
 
@@ -127,9 +127,9 @@ You may be wondering, "what's a symbol?". Well if a schematic is a visual repese
 
 When you place the XIAO, you'll see a bunch of lines sticking out the sides. Those represent "pins", or connection points of that component. (The gold pads you see on the edges of the XIAO are pins) 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.6.gif)
+![](https://cdn.hackclub.com/01a2b488-3410-7af3-b026-dc666031f0a9/step2.6.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.7.gif)
+![](https://cdn.hackclub.com/01a2b488-3dd5-7498-8be3-602cdaaaf0ef/step2.7.gif)
 
 The next piece of the puzzle we'll add is the buttons. They're easy because their symbol is default. Go to place a symbol (press "A" on your keyboard) and type in "SW PUSH", and it's the first one that shows up. 
 
@@ -160,9 +160,9 @@ Follow the same steps as before to import the symbol (Preferences -> Manage Symb
 
 Search for "L08R5000Q1" (rolls of the tongue, doesn't it?), and donezo. 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.8.gif)
+![](https://cdn.hackclub.com/01a2b488-49f2-757e-a476-82eaa757a5a8/step2.8.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.9.gif)
+![](https://cdn.hackclub.com/01a2b488-5367-7313-aa6f-bfd67b4fc2e9/step2.9.gif)
 
 One last component to add: a resistor. We don't want to give 5V straight volts to the LED or else it'll short and be ruined forever. 
 
@@ -193,9 +193,9 @@ What you just did was exactly the same as connecting those 2 pins with a wire, b
 
 Having these tags takes up a lot less space, and I'm sure you can imagine how much easier this makes your schematic to read. 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.10.gif)
+![](https://cdn.hackclub.com/01a2b488-5d58-7973-b9cc-ec1f75e53c15/step2.10.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.11.png)
+![](https://cdn.hackclub.com/01a2b488-6c00-7ffe-ba0e-7746b3b60bf8/step2.11.png)
 
 Place unique labels for each component and connect each one to a different pin on the XIAO's symbol. 
 
@@ -221,9 +221,9 @@ You can place GND symbols ("A" on your keyboard) and it acts like a global label
 
 You also have to connect a GND symbol to the GND pin on the XIAO (remember, they're all connected) 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.12.gif)
+![](https://cdn.hackclub.com/01a2b488-76f9-7f6c-a657-19d09721a2a0/step2.12.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step2.13.png)
+![](https://cdn.hackclub.com/01a2b488-8580-7c86-96a8-4622529bd976/step2.13.png)
 
 When all's said and done, your schematic should look like this. 
 
@@ -231,7 +231,7 @@ Congrats! You've officially made a PCB schematic!
 
 # Step 3: Design your PCB
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step3.1.png)
+![](https://cdn.hackclub.com/01a2b488-8f2e-7691-a3b3-e278849f2c28/step3.1.png)
 
 Since the XIAO we're using isn't one of KiCAD's default parts, we have to download the XIAO's footprint and import it. The same wonderful person has uploaded the footprint to GitHub. Follow [ this](https://github.com/Seeed-Studio/OPL_Kicad_Library/blob/master/Seeed%20Studio%20XIAO%20Series%20Library/XIAO-RP2040-DIP.kicad_mod) link and download the raw file. Find the KiCAD folder on your computer and go to the "footprints" subfolder. Move the file there. 
 
@@ -247,9 +247,9 @@ Next, we have to import the footprint just like we imported the symbol. Go to th
 
 Now, select the FOLDER where the XIAO's footprint is. You should've moved the XIAO's footprint file to the footprint folder that KiCAD has, so select that one. Every footprint in your "Footprints" folder will be included in your footprint libraries. 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step3.2.gif)
+![](https://cdn.hackclub.com/01a2b488-9c4c-7466-87e6-19602c0968d1/step3.2.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step3.3.png)
+![](https://cdn.hackclub.com/01a2b488-a62e-76d4-9e35-34ecc7222642/step3.3.png)
 
 We also have to add the footprint of the LED (which you already downloaded [here](https://pathfinder.hackclub.com/public/stepimgs/L08R5000Q1.zip)) Move the footprint you extracted into KiCAD's "Footprints" folder too. 
 
@@ -269,7 +269,7 @@ This video'll teach you all about PCB routing and how you can polish off your PC
 
 stay till the end for a super sick outro
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step3.4.gif)
+![](https://cdn.hackclub.com/01a2b488-b124-7697-b335-5393f4ac40f0/step3.4.gif)
 
 Download these four 3D models so we can put them in our PCB 3D viewer. I got these from [GrabCAD](https://grabcad.com/library), you can totally find different ones (or even make your own) if you want. 
 
@@ -291,9 +291,9 @@ Go to your PCB editor and select a footprint. Hit "E" on your keyboard (or right
 
 Select the CAD model for that component and you should see it show up in the preview. You'll probably have to do some rotating and offsets to make sure everything lines up properly. 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step3.5.gif)
+![](https://cdn.hackclub.com/01a2b488-b78d-7248-acc0-1e173d8c0607/step3.5.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step3.6.gif)
+![](https://cdn.hackclub.com/01a2b488-c130-7374-b98a-f79567cb990a/step3.6.gif)
 
 For your switches (buttons), you'll add the model of the switch AND the model of the keycap. You can add one at a time (file icon -> select file x2). 
 
@@ -525,7 +525,7 @@ IMPORTANT: I'm showing you how to buy off of JLCPCB. If the order comes out to b
 
 If you need help finding a good PCB distributor, ask in the #electronics channel on the Slack or DM me (@Meghana). 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step6.1.gif)
+![](https://cdn.hackclub.com/01a2b488-cacd-7c2c-b568-8819aac90c1f/step6.1.gif)
 
 First, we need to get the files for our PCB so it can be printed and cut. We can't just upload our KiCAD project files because they aren't standard and don't have the right information that a PCB distributor needs. 
 
@@ -541,9 +541,9 @@ Then, click "Plot". This should make a ton of .gbr files and one .gbrjob file sh
 
 Go to your project folder and make a folder called "prod" (short for production). Move all the gerber files to this folder 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step6.2.gif)
+![](https://cdn.hackclub.com/01a2b488-d5e9-7325-88b1-559c6b112adf/step6.2.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step6.3.gif)
+![](https://cdn.hackclub.com/01a2b488-e09a-7afb-b523-a6c38cc849dd/step6.3.gif)
 
 Now we need the .dril files (dril files show where holes are in the PCB. Drill. Get it?). Go back to your PCB Editor, go to File -> Export -> Fabrication Outputs -> Drill Files (.dril) and click the file icon on the window that pops up to select the "prod" folder you just made. 
 
@@ -559,9 +559,9 @@ Go to your File Explorer and select your prod folder. Now, find the option to ZI
 
 Some PCB distributors only take zip files (cause they're smaller). 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step6.4.gif)
+![](https://cdn.hackclub.com/01a2b488-e89e-78be-a853-0671d6db9d63/step6.4.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step6.5.gif)
+![](https://cdn.hackclub.com/01a2b488-f3f5-70fc-9382-664719120aa1/step6.5.gif)
 
 Now, go to [JLCPCB.com](https://jlcpcb.com/) (you should make an account) and click "Order now" in the top right. 
 
@@ -577,9 +577,9 @@ After it's done uploading, you should see a preview of your PCB. (If you don't, 
 
 If you scroll down, you're going to see a lot of options. We don't care about most of them. The minimum number of PCBs you can order on JLCPCB is 5, so you'll actually receive 5 PCBs even though you only have the parts to build one Pathfinder. 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step6.6.gif)
+![](https://cdn.hackclub.com/01a2b488-fe38-71e1-a3ff-be174aca1381/step6.6.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step6.7.gif)
+![](https://cdn.hackclub.com/01a2b489-08b8-731f-9dfa-7fe6e05446b6/step6.7.gif)
 
 Change your PCB Thickness to 0.8mm, this makes the PCB cheaper and doesn't compromise the strength of it. 
 
@@ -610,9 +610,9 @@ For Shipping Method, the cheapest option is Global Standard Direct Line (you can
 
 Click Pay Directly and then submit your order. 
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step6.8.gif)
+![](https://cdn.hackclub.com/01a2b489-1087-7ed9-9039-f5c310c6e4e7/step6.8.gif)
 
-![](https://pathfinder.hackclub.com/public/stepimgs/step6.9.png)
+![](https://cdn.hackclub.com/01a2b489-1b57-7d29-9579-390f32dc04fb/step6.9.png)
 
 Fill out your HCB card's payment information and make sure to find coupons that get your price down (I found a $6 one that made my whole order $4.41) 
 

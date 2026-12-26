@@ -36,9 +36,9 @@ Close your eyes for a few seconds. Don't open them until I tell you.
 
 Okay, open them. While your eyes were closed, I transported you to a parallel universe where gambling is legal. Oh and also you're now in a Vegas casino. Oh and also in this universe, Jeff Goldbum is the President of the United States, but nobody knows why. Yay!!! Now it's time to gamble with totally real money! And in this workshop, you're going to build a program that will allow you to do just that. (Minus the real money.)
 
-<img src="https://www.pinnacle.com/Cms_Data/Contents/Guest/Media/betting-articles/casino/Craps/in-article-how-to-play-craps-2.jpg" width="400" alt="Craps Tutorial">
+<img src="https://cdn.hackclub.com/01a2b496-bbce-724d-a685-301305c8c1cc/in-article-how-to-play-craps-2.jpg" width="400" alt="Craps Tutorial">
 
-<img src="https://media4.giphy.com/media/l2Je4BuL5OnZaMrKM/200.gif" width="400" alt="Homer Simpson Betting Gif">
+<img src="https://cdn.hackclub.com/01a2b487-c124-7053-b564-c27b558f0c2a/200.gif" width="400" alt="Homer Simpson Betting Gif">
 
 Final Code
 
@@ -54,7 +54,7 @@ That's right, we're going to code this project in C#! Don't worry if you've neve
 
 ## Setting up the project
 
-<img src="https://media0.giphy.com/media/5zf2M4HgjjWszLd4a5/giphy.gif" width="400" alt="Let Us Begin Gif">
+<img src="https://cdn.hackclub.com/01a2b487-c23b-7dab-97d0-ea749d6b62a7/giphy.gif" width="400" alt="Let Us Begin Gif">
 
 Let the coding begin! Let's start by setting up the project.
 
@@ -111,7 +111,7 @@ Add this while loop. If you've written Python before, you may recognize `while (
 
 ## Starting the game
 
-<img src="https://media4.giphy.com/media/GV3aYiEP8qbao/200.gif" width="400" alt="Another One Gif">
+<img src="https://cdn.hackclub.com/01a2b487-ca92-714a-9c83-2727d8ad5144/200.gif" width="400" alt="Another One Gif">
 
 Because all of this code is in a `while (true)` loop, it will repeat infinitely after every game. So, although it may feel weird now, we're going to act as if the player is "playing again". To start, add the following code:
 
@@ -245,7 +245,7 @@ Outside of the inner while loop, if the `playAgain` boolean is false, then we br
 
 ## Money Down
 
-<img src="https://media0.giphy.com/media/Tex4wVhhs4iwKoV7YT/200_d.gif" width="400" alt="Money Gif">
+<img src="https://cdn.hackclub.com/01a2b487-cc34-78ce-b699-4de7f0585137/200_d.gif" width="400" alt="Money Gif">
 
 Have the user put down the amount of money they want. 10 dollars, 100 dollars, 1 million dollars? As long as they have the money they can put it down.
 
@@ -316,7 +316,7 @@ catch
 
 ## Rolling the Dice
 
-<img src="https://i.pinimg.com/originals/3a/34/6b/3a346b536b6a6f5de274bbbff7908ec0.gif" width="400" alt="Rolling Dice Gif">
+<img src="https://cdn.hackclub.com/01a2b487-c315-7b39-a162-561962a6f715/3a346b536b6a6f5de274bbbff7908ec0.gif" width="400" alt="Rolling Dice Gif">
 
 Here's the best part: rolling the dice (virtually).
 
@@ -402,7 +402,7 @@ Else, establish the point as the total in the first roll. Let the user know the 
 
 ### Subsequent Rolls
 
-<img src="https://media0.giphy.com/media/QBGYWFjnggIZ8fMjdt/200.gif" width="400" alt="Captain America Gif">
+<img src="https://cdn.hackclub.com/01a2b487-d916-7b50-8950-6bfcff26902b/200.gif" width="400" alt="Captain America Gif">
 
 ```csharp
 else
@@ -466,7 +466,7 @@ If the user's total equals the point, they win. If they win, we let them know, a
 
 ## Final Code
 
-<img src="https://media.tenor.com/images/2801410c4dff2f169ebedddacb55dc70/tenor.gif" width="400" alt="Kirby Gif">
+<img src="https://cdn.hackclub.com/01a2b487-c435-71e3-829a-f656a9411655/tenor.gif" width="400" alt="Kirby Gif">
 
 You are done! Congrats! Have fun virtually gambling!
 

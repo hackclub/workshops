@@ -31,23 +31,23 @@ Follow these steps:
 - Open https://repl.it/
 - Click "Sign up"
 
-![Arrow to sign up button on top right](https://web.archive.org/web/20250921043638im_/https://cloud-pq5lbfiab.vercel.app/9signup-step1.png)
+![Arrow to sign up button on top right](https://cdn.hackclub.com/01a2b495-41b3-7389-88ba-54849d766989/9signup-step1.png)
 
 - Fill in some details
 
-![Arrow to "Username", "Email" and "Password" fields in center of screen](https://web.archive.org/web/20250921043638im_/https://cloud-91xu3gqm8.vercel.app/0signup-step2.png)
+![Arrow to "Username", "Email" and "Password" fields in center of screen](https://cdn.hackclub.com/01a2b495-5383-71c1-905e-dacefc6e187d/0signup-step2.png)
 
 - You now have a Repl.it account! Next, click "New repl"
 
-![Arrow to New repl button on the top left](https://web.archive.org/web/20250921043638im_/https://cloud-pq5lbfiab.vercel.app/6new-step1.png)
+![Arrow to New repl button on the top left](https://cdn.hackclub.com/01a2b495-6e49-79e2-bf6a-f8d8f119b229/6new-step1.png)
 
 - Search for "Node.js" in the search box, click "Node.js" and click "Create repl".
 
-![Find node.js in the search box](https://web.archive.org/web/20250921043638im_/https://cloud-9vsssxvna.vercel.app/0screenshot_2020-11-16_at_1.29.29_pm.png)
+![Find node.js in the search box](https://cdn.hackclub.com/01a2b495-91df-720a-b99b-2b818ef4ad69/0screenshot_2020-11-16_at_1.29.29_pm.png)
 
 - You now have a Node.js repl setup successfully
 
-![Arrow pointing to preview URL on top right of repl.it](https://web.archive.org/web/20250921043638im_/https://cloud-ccj49d17x.vercel.app/3copyurlfromreplit.png)
+![Arrow pointing to preview URL on top right of repl.it](https://cdn.hackclub.com/01a2b495-a273-7d42-bd4f-94769c07dff0/3copyurlfromreplit.png)
 
 #### Repl.it basics
 
@@ -66,22 +66,22 @@ Follow these steps:
 
 - Next, go to https://api.slack.com/apps and create a new app.
 
-![Arrow pointing to "Create New App"](https://web.archive.org/web/20250921043638im_/https://cloud-ccj49d17x.vercel.app/1createnewapp.png)
+![Arrow pointing to "Create New App"](https://cdn.hackclub.com/01a2b495-bafd-776c-bf57-02774bb54c9f/1createnewapp.png)
 
 - Give your app a name, select your workspace, and click "Create App".
 
-![Arrow pointing to "Create App"](https://web.archive.org/web/20250921043638im_/https://cloud-ccj49d17x.vercel.app/0createslackappdetails.png)
+![Arrow pointing to "Create App"](https://cdn.hackclub.com/01a2b495-dac7-7219-8b15-d9a9c8f17e20/0createslackappdetails.png)
 
 - Inside Basic Information, go to "Add features and functionality" and click "Slash Commands"
 
-![Arrows pointing to various places: 1. "Basic Information" on left sidebar, 2. "Add features and functionality" and 3. "Slash commands" in the dropdown](https://web.archive.org/web/20250921043638im_/https://cloud-ccj49d17x.vercel.app/2basicinfo-features-slashcommands.png)
+![Arrows pointing to various places: 1. "Basic Information" on left sidebar, 2. "Add features and functionality" and 3. "Slash commands" in the dropdown](https://cdn.hackclub.com/01a2b495-ef51-79f7-a4af-c5347007b0c7/2basicinfo-features-slashcommands.png)
 
 - Click "Create new command" and fill in the details for your command:
     - Command: /todolist (Note: If you're using the hackclub workspace, you'll need to use a different name for your command, such as /yournametodolist)
     - Request URL: https://yourappname.yourusername.repl.co/slack/events where `yourappname` is your repl's name and `yourusername` is your repl.it username. For e.x., my repl's name is TodoSlackApp and my repl.it username is KhushrajRathod, so my request URL is https://TodoSlackApp.KhushrajRathod.repl.co/slack/events
     - Short Description: Show your todo list
 
-![Filled in details](https://web.archive.org/web/20250921043638im_/https://cloud-ccj49d17x.vercel.app/4createnewcommand.png)
+![Filled in details](https://cdn.hackclub.com/01a2b495-fcf2-7d0d-89e7-546aa368f1cb/4createnewcommand.png)
 
 - Click save.
 
@@ -93,7 +93,7 @@ Create two more commands, /todolistadd and /todolistremove. Use the same request
 
 - This is how your Slack API page should look now
 
-![Three commands shown, /todolist, /todolistadd and /todolistremove](https://web.archive.org/web/20250921043639im_/https://cloud-ccj49d17x.vercel.app/5finalslashcommands.png)
+![Three commands shown, /todolist, /todolistadd and /todolistremove](https://cdn.hackclub.com/01a2b496-0960-7f81-b7ad-953d158c4aa7/5finalslashcommands.png)
 
 - Now, go to "OAuth & Permissions" in the sidebar, scroll down to "Scopes" and add chat:write and chat:write.public as Bot Token Scopes
 
@@ -270,15 +270,15 @@ At the moment, your bot will go offline after an hour due to your repl going to 
 
 - Go to https://uptimerobot.com and click "Register for FREE"
 
-![Arrow pointing to "Register for FREE" on top right](https://web.archive.org/web/20250921043639im_/https://cloud-qbitd29kl.vercel.app/4register.png)
+![Arrow pointing to "Register for FREE" on top right](https://cdn.hackclub.com/01a2b496-357e-77aa-b06d-133cedd12d8f/4register.png)
 
 - Enter your name, email and create a password
 
-![Arrows pointing to various fields on register page](https://web.archive.org/web/20250921043639im_/https://cloud-qbitd29kl.vercel.app/3details.png)
+![Arrows pointing to various fields on register page](https://cdn.hackclub.com/01a2b496-5449-7b66-9d3d-172750133ef1/3details.png)
 
 - Click "Add New Monitor"
 
-![Arrow pointing to "Add New Monitor" on top left](https://web.archive.org/web/20250921043639im_/https://cloud-qbitd29kl.vercel.app/2addnewmonitor.png)
+![Arrow pointing to "Add New Monitor" on top left](https://cdn.hackclub.com/01a2b496-63d2-7bfb-8af9-9325fa9faf14/2addnewmonitor.png)
 
 - Click the dropdown next to monitor type, and click "HTTP(s)"
 
@@ -290,7 +290,7 @@ At the moment, your bot will go offline after an hour due to your repl going to 
 
 - Click "Create Monitor", and you're done!
 
-![Dumbledore and Snape partying](https://web.archive.org/web/20250729205326im_/https://cloud-pq5lbfiab.vercel.app/3dumbledoreparty.gif)
+![Dumbledore and Snape partying](https://cdn.hackclub.com/01a2b496-8fcc-7928-b0af-bfd5692ddf2d/3dumbledoreparty.gif)
 
 ## What's next?
 

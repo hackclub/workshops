@@ -11,7 +11,7 @@ ysws: forge
 topics: ["PCB", "Hardware"]
 category: "Boards to build"
 order: 1
-thumbnail: "https://blueprint.hackclub.com/old-cdn/766c5aee15a8c57b1bd57467f3382fc68c0a627c_unnamed.gif"
+thumbnail: "https://cdn.hackclub.com/01a2b487-5cf7-7520-98d6-20c974ee024e/766c5aee15a8c57b1bd57467f3382fc68c0a627c_unnamed.gif"
 tags: ["555 timer"]
 difficulty: beginner
 time: "2 hours"
@@ -29,11 +29,11 @@ Rather use EasyEDA? The same board is in [Blinky Board: design it in EasyEDA](/g
 
 We will all build this LED chaser which blinks 10 LEDs in a variable speed sequence.
 
-![Ten LEDs on a Blinky Board lighting up one after another](https://blueprint.hackclub.com/old-cdn/766c5aee15a8c57b1bd57467f3382fc68c0a627c_unnamed.gif)
+![Ten LEDs on a Blinky Board lighting up one after another](https://cdn.hackclub.com/01a2b487-5cf7-7520-98d6-20c974ee024e/766c5aee15a8c57b1bd57467f3382fc68c0a627c_unnamed.gif)
 
 Here’s the schematic:
 
-![Photograph of the finished Blinky Board PCB with its LEDs, 555 timer, and CD4017 counter](https://files.catbox.moe/t02j8o.png)
+![Photograph of the finished Blinky Board PCB with its LEDs, 555 timer, and CD4017 counter](https://cdn.hackclub.com/01a2b487-5afa-7f19-b44c-e56c6134fade/t02j8o.png)
 
 ## What We’ll Be Doing
 
@@ -54,7 +54,7 @@ If you haven’t already, you should download [KiCad](https://www.kicad.org/) an
 
 Create a repository on [Github.com](http://Github.com). (you may need to create an account)
 
-![](https://blueprint.hackclub.com/old-cdn/8c2a28ed6838101ae8c5def10c9115042637a201_image.webp)
+![](https://cdn.hackclub.com/01a2b487-7739-74ad-97d9-c8bd35b386c3/8c2a28ed6838101ae8c5def10c9115042637a201_image.webp)
 
 You need to
 
@@ -63,7 +63,7 @@ You need to
 - **Make it public**
 - **Enable  a README** so others can see what you made
 
-![](https://blueprint.hackclub.com/old-cdn/86cd75d246e16ce3a172caa472c49f2648ee92eb_image.webp)
+![](https://cdn.hackclub.com/01a2b487-848a-771b-970f-79410ce2e40a/86cd75d246e16ce3a172caa472c49f2648ee92eb_image.webp)
 
 Now copy the URL for your repo. You will need it for your next step.
 
@@ -73,13 +73,13 @@ Now, you just need to create your project on Blueprint. Blueprint not only allow
 
 First, create your Blueprint account on [https://blueprint.hackclub.com/](https://blueprint.hackclub.com/) (⇒ Sign in). In the future, you will be able to log into your account anywhere, anytime to make your project.
 
-![](https://blueprint.hackclub.com/old-cdn/b7cf34ff897d78ad13372226165e67814934dae3_image.webp)
+![](https://cdn.hackclub.com/01a2b487-900a-7149-96ae-746e7adec811/b7cf34ff897d78ad13372226165e67814934dae3_image.webp)
 
 Your screen should look something like this.
 
 Click the “+ Start a Project” button at the bottom of your screen. You need to fill out the form (you can just copy the name and description from your GitHub repo). Don’t worry about the banner for now. You can put that in later.
 
-![](https://blueprint.hackclub.com/old-cdn/84fa13d1537256ffdb6f5fd9939f96f4f0603bd3_image.webp)
+![](https://cdn.hackclub.com/01a2b487-9c64-7f1c-86ee-5aabfe446a48/84fa13d1537256ffdb6f5fd9939f96f4f0603bd3_image.webp)
 
 IMPORTANT:
 Make sure you select the LED Chaser as your guide. Doing this will bypass the need for a journal in order to ship. For your future Blueprint projects, you will need to make an updated guide with what you are making.
@@ -88,11 +88,11 @@ Also, make sure you click “I need funding”
 
 Now click “Create Project”
 
-![](https://blueprint.hackclub.com/old-cdn/283a56a17d26ee6e3d42a9d20975cbaa25b04964_image.webp)
+![](https://cdn.hackclub.com/01a2b487-a5c8-7b5a-a271-b96319e80a4b/283a56a17d26ee6e3d42a9d20975cbaa25b04964_image.webp)
 
 Once your project is created, click into it on the project screen.
 
-![](https://blueprint.hackclub.com/old-cdn/a73a0deeb8dbf8e604f0ebfda1f95f6f6ccd6daa_image.webp)
+![](https://cdn.hackclub.com/01a2b487-b138-7b5a-a2f5-7c5f0f20b928/a73a0deeb8dbf8e604f0ebfda1f95f6f6ccd6daa_image.webp)
 
 ## Create Your Project on KiCad
 
@@ -107,19 +107,19 @@ The schematic is basically a wiring diagram, that shows how everything will conn
 
 You should see something like the image below. That is the schematic editor where you will be making your circuit diagram.
 
-![](https://blueprint.hackclub.com/old-cdn/425d3c50977a13ebf74772212c11d5481555b481_image.webp)
+![](https://cdn.hackclub.com/01a2b48f-26d4-7ac7-bb46-84d841b6b0da/425d3c50977a13ebf74772212c11d5481555b481_image.webp)
 
 Here are the components we will be using: (IC stands for Integrated Circuit)
 
-![](https://blueprint.hackclub.com/old-cdn/d91b426a709588e2ab5803427c3624a753450f45__771DD54A-39E4-4922-9E2C-BAE6DBCC179B_.webp)
+![](https://cdn.hackclub.com/01a2b487-dc5a-7909-bc65-8d6ca7e8e212/d91b426a709588e2ab5803427c3624a753450f45__771DD54A-39E4-4922-9E2C-BAE6DBCC179B_.webp)
 
 In schematic, things are represented as symbols. Here are the symbols for the components above:
 
-![](https://blueprint.hackclub.com/old-cdn/c75477351563114ae06c0dc00b2fa508cf611273_image.webp)
+![](https://cdn.hackclub.com/01a2b48f-2f92-74eb-86ff-3c1c11f9dade/c75477351563114ae06c0dc00b2fa508cf611273_image.webp)
 
 In order to place components (aka symbols), you need to press `a` and search for a component  such as “NE555P”.
 
-![](https://blueprint.hackclub.com/old-cdn/3e3b36d04734d421554efa639702cfa84b241388_image.webp)
+![](https://cdn.hackclub.com/01a2b48f-722d-7230-bb2e-a5bdf616b578/3e3b36d04734d421554efa639702cfa84b241388_image.webp)
 
 You will now need to go through and find all of your components. Luckily, we already compiled a list of everything you need to place:
 
@@ -154,7 +154,7 @@ First, we know that the battery pads connect to +5v ([5 volts of power](https://
 
 Therefore, I click `W` (for wire) and connect the mounting holes as such:
 
-![](https://files.catbox.moe/doppuk.png)
+![](https://cdn.hackclub.com/01a2b487-672d-7041-aa9b-018cfbffd75b/doppuk.png)
 
 **Now, let's take a look at the [555 timer](https://www.instructables.com/555-Timer/#step6).** There are three different modes:
 
@@ -170,7 +170,7 @@ This is the general schematic for Astable Mode:
 
 At the end, this is what it should look like:
 
-![Astable Diagram](https://blueprint.hackclub.com/old-cdn/f4258af8a265de6744357ac62db79e3c35fcb055_image.webp)
+![Astable Diagram](https://cdn.hackclub.com/01a2b48f-c0ce-7451-8bf0-8e832bcf6192/f4258af8a265de6744357ac62db79e3c35fcb055_image.webp)
 
 Next, lets take a look at the 4017 IO expander. Due to the lack of GPIO on the 555 timer, we need a way to connect more LEDs. Thats where we use these IO expanders! We will connect as follows:
 - VDD to +5v
@@ -193,7 +193,7 @@ Power‑limiting resistors prevent excessive current that could damage the LED o
 
 At the end, it should look something like this:
 
-![4017](https://blueprint.hackclub.com/old-cdn/939f70e5de76b8bb28e6daf54a036b9cbc0bb3bd_image.webp)
+![4017](https://cdn.hackclub.com/01a2b48f-d07e-7951-818b-d9285fef5592/939f70e5de76b8bb28e6daf54a036b9cbc0bb3bd_image.webp)
 
 # Assigning Footprints in KiCad
 
@@ -225,7 +225,7 @@ Unfortunately, the **CD4017** footprint is not included in KiCad by default. Let
 
 Your footprints should look something like this:
 
-![](https://files.catbox.moe/b4llal.png)
+![](https://cdn.hackclub.com/01a2b487-722d-78b7-b3bd-dadb2165ffc4/b4llal.png)
 
 ---
 
@@ -257,7 +257,7 @@ To do this, I:
 
 At the end, it may look something like this:
 
-![](https://blueprint.hackclub.com/old-cdn/06ae2032f870f668a088dafecf0d36b64cacef1e_image.webp)
+![](https://cdn.hackclub.com/01a2b491-c974-7352-8111-94014482a02e/06ae2032f870f668a088dafecf0d36b64cacef1e_image.webp)
 
 **Make sure to always keep your board below 100x100mm!**
 
@@ -275,7 +275,7 @@ Substrate: The actual plastic (usually green) which makes up your board
 
 Via: the tunnels which connect the top and bottom copper layers
 
-![](https://blueprint.hackclub.com/old-cdn/c2ec73f247fdb1f466903fc86d345fe0f4b47b6f_image.webp)
+![](https://cdn.hackclub.com/01a2b488-523b-7f44-88e1-717d44b95178/c2ec73f247fdb1f466903fc86d345fe0f4b47b6f_image.webp)
 
 Place all of your components inside the Board Outline. Move components to shorten ratlines, which are are the straight blue lines.
 
@@ -284,11 +284,11 @@ Place all of your components inside the Board Outline. Move components to shorte
 
 Now it's time to route the PCB! Hit X on your keyboard and hit anything with a thin blue line poking out of it. It should dim the entire screen, show you which direction you need to go with a thin blue line and highlight the destination:
 
-![example here](https://blueprint.hackclub.com/old-cdn/e56026795ef53593ec7e75e329f0bc7c9c9d71b6_image.webp)
+![example here](https://cdn.hackclub.com/01a2b491-d668-7148-ad25-123e563b295a/e56026795ef53593ec7e75e329f0bc7c9c9d71b6_image.webp)
 
 Join the highlighted points together. If there isn't enough space on the front side, or there is a trace already present that is blocking you, you can route on the back side by clicking B.Cu on the right toolbar. At the same time, if you want to change sides during routing, press V and a via shall be added, which will transfer your trace to the other side of the board. **Wires and pads of different colors (except golden) can't be connected together directly! You must via to the other side.**
 
-![](https://blueprint.hackclub.com/old-cdn/94a3f8fd9531b47e0f5322ea7bf1c76724ad1c82_image.webp)
+![](https://cdn.hackclub.com/01a2b491-e556-7ebe-b37d-f97d7c84702d/94a3f8fd9531b47e0f5322ea7bf1c76724ad1c82_image.webp)
 
 Your routing is complete!
 
@@ -296,27 +296,27 @@ Your routing is complete!
 
 > Tip 2: Use a [ground plane](https://www.kicadtips.com/how-to/make-a-ground-plane) to help with routing and to reduce noise. Thats what the red and blue layers are for! Its not necessary, but looks nice and is easy to set up!
 
-![](https://files.catbox.moe/cvtxud.png)
+![](https://cdn.hackclub.com/01a2b487-7a82-7ee6-ad5f-2825cddb59a9/cvtxud.png)
 
 ## Customization
 
 You may have already added some text and art to customize your board. if not, you can click “F.Silkscreen” and use the text tool.
 
-![sample text](https://blueprint.hackclub.com/old-cdn/40af4f6bb85a2aadc2e3791e28f2e6e84ed8eb56_image.webp)
+![sample text](https://cdn.hackclub.com/01a2b492-af10-7bce-9b26-8447737fe6bc/40af4f6bb85a2aadc2e3791e28f2e6e84ed8eb56_image.webp)
 
 To add art, just select the “Top Silkscreen Layer” or “Bottom Silkscreen Layer” in the sidebars. Then you use the kicad image converter to add custom art.
 
-![](https://kicad-info.s3.dualstack.us-west-2.amazonaws.com/original/3X/a/3/a3b5fba9b9455697b0d861d48a028c571ec44403.png)
+![](https://cdn.hackclub.com/01a2b487-5c42-71d9-bc88-896b38e0c026/a3b5fba9b9455697b0d861d48a028c571ec44403.png)
 
 Your board is now beautiful
 
-![](https://files.catbox.moe/hycsid.png)
+![](https://cdn.hackclub.com/01a2b487-8824-7363-8ebf-c7060cb334c6/hycsid.png)
 
 ## Run Design Rules Check
 
 **DRC** stands for Design Rules Check. This runs a script which makes sure that your board has no interference errors, no components are off the board, and no wires are intersecting. It does not however confirm that your board works.
 
-![](https://blueprint.hackclub.com/old-cdn/27ae0765082623ea2988bbe01ce8cb8a4012b0b8_image.webp)
+![](https://cdn.hackclub.com/01a2b494-a6b2-799b-9e84-16e14ef6610a/27ae0765082623ea2988bbe01ce8cb8a4012b0b8_image.webp)
 
 Using the output, correct any errors. This can be confusing, so remember: you can always ask for help!
 
@@ -334,7 +334,7 @@ Once your PCB passes the DRC, it is finished!
 
 In PCB editor click View > 3D Viewer to see your finished work!
 
-![](https://files.catbox.moe/8a6auv.png)
+![](https://cdn.hackclub.com/01a2b487-93de-736b-976c-1728a69738a2/8a6auv.png)
 
 ## Add Your Files to Your GitHub Repo
 
@@ -361,7 +361,7 @@ Go back to the GitHub repo you created at the start.
 
 Click Add File → Upload files
 
-![](https://blueprint.hackclub.com/old-cdn/470145098fd2379b9385c1f49ddf795fbadfa1a3_image.webp)
+![](https://cdn.hackclub.com/01a2b488-f194-75a7-8c05-f4b47b18a4fc/470145098fd2379b9385c1f49ddf795fbadfa1a3_image.webp)
 
 Drag in your:
 
@@ -374,12 +374,12 @@ Drag in your:
 
 (you should have downloaded all of these before)
 
-![](https://blueprint.hackclub.com/old-cdn/8116375daf649aa342be5d409e010a5769f5ed81_image.webp)
+![](https://cdn.hackclub.com/01a2b488-fd1e-7874-9cd6-36fdcd3e94d4/8116375daf649aa342be5d409e010a5769f5ed81_image.webp)
 
 You can then click to commit your changes.
 
 Finally, edit your ReadME
-![](https://blueprint.hackclub.com/old-cdn/383215c7b9b871788025c40fd95b2cab387938d2_image.webp)
+![](https://cdn.hackclub.com/01a2b489-07bb-7cad-9738-aab48559e337/383215c7b9b871788025c40fd95b2cab387938d2_image.webp)
 
 NOTE: ALL projects you make for Blueprint must have a project photo in your ReadME.
 
@@ -387,21 +387,21 @@ NOTE: ALL projects you make for Blueprint must have a project photo in your Read
 
 Go to [https://jlcpcb.com/](https://jlcpcb.com/) and make an account. Then, add your Gerber file for the instant quote.
 
-![](https://blueprint.hackclub.com/old-cdn/baaa0ca887d51110c30cba9d862968acbef618f8_image.webp)
+![](https://cdn.hackclub.com/01a2b489-1f41-7842-a9d4-6b1ad9f8a26f/baaa0ca887d51110c30cba9d862968acbef618f8_image.webp)
 
 Settings:
 
 You should keep the default settings for everything. The only thing you should/can change is the PCB Color. I did black as seen below:
 
-![](https://blueprint.hackclub.com/old-cdn/2b2ea8e606d05ddff382fdcc7934da4bff70615c_image.webp)
+![](https://cdn.hackclub.com/01a2b489-29a5-7b30-8843-dda197d7f10c/2b2ea8e606d05ddff382fdcc7934da4bff70615c_image.webp)
 
 For high-spec options, also keep the default. Do not click PCB assembly as we will give you a kit to hand-solder your board.
 
-![](https://blueprint.hackclub.com/old-cdn/053061912ca84c66c46323ccef5b12cb71c7d721_image.webp)
+![](https://cdn.hackclub.com/01a2b489-3590-738d-aa0a-98cdd2235a69/053061912ca84c66c46323ccef5b12cb71c7d721_image.webp)
 
 Once you have successfully *Not* changed any of the settings (except the board color), on the right, change the shipping method to Global Standard Direct (or Air Registered Mail if it is cheaper), and take a screenshot (this is very important).
 
-![](https://blueprint.hackclub.com/old-cdn/6f538d5f301eae997544c43c1d6ce6daca01331d_image.webp)
+![](https://cdn.hackclub.com/01a2b489-40f7-7b80-9d59-b7c492571bb7/6f538d5f301eae997544c43c1d6ce6daca01331d_image.webp)
 
 ## Submitting Your Blueprint Project to Get Funding
 
@@ -414,27 +414,27 @@ You are almost done! At this stage you should have:
 
 Go back to your Blueprint project screen from before. You should edit the project so the banner is your 3D render.
 
-![](https://blueprint.hackclub.com/old-cdn/a73a0deeb8dbf8e604f0ebfda1f95f6f6ccd6daa_image.webp)
+![](https://cdn.hackclub.com/01a2b487-b138-7b5a-a2f5-7c5f0f20b928/a73a0deeb8dbf8e604f0ebfda1f95f6f6ccd6daa_image.webp)
 
 Now, click “Ship It”
 
-![](https://blueprint.hackclub.com/old-cdn/6d1688e2383ca416db27b57942698e7f24a88da9_image.webp)
+![](https://cdn.hackclub.com/01a2b489-512a-73b1-bf54-23a89bcb7ce7/6d1688e2383ca416db27b57942698e7f24a88da9_image.webp)
 
 Blueprint will run some checks. If any are red, you need to fix them. (you may need to upload your project banner)
 
-![](https://blueprint.hackclub.com/old-cdn/0e646bc3c854746bfd51172fa68cdba8a9df1625_image.webp)
+![](https://cdn.hackclub.com/01a2b489-5b76-77e5-9e3f-8e9e217533b7/0e646bc3c854746bfd51172fa68cdba8a9df1625_image.webp)
 
 Enter the dollar amount which you previously screenshotted on JPCLCB (don’t worry, we will give you extra for any fluctuations).
 
-![](https://blueprint.hackclub.com/old-cdn/22dfe9ac0998e14b4f9418b118f37eeee29a5561_image.webp)
+![](https://cdn.hackclub.com/01a2b489-66d3-747a-9f8e-894739d49561/22dfe9ac0998e14b4f9418b118f37eeee29a5561_image.webp)
 
 Click “No” for 3d print
 
-![](https://blueprint.hackclub.com/old-cdn/cd0755158d34ae939d044a3d350e0ca6c4cb6ea7_image.webp)
+![](https://cdn.hackclub.com/01a2b489-725b-7f26-a66f-1ba96d20a945/cd0755158d34ae939d044a3d350e0ca6c4cb6ea7_image.webp)
 
 Upload your JLCPCB screenshot from earlier
 
-![](https://blueprint.hackclub.com/old-cdn/0aaa8f8f94dab1567dfdaff06ca5ac755b07f131_image.webp)
+![](https://cdn.hackclub.com/01a2b48b-652e-7d8f-92d1-aa6db82c2faa/0aaa8f8f94dab1567dfdaff06ca5ac755b07f131_image.webp)
 
 Check your project…. and ship!
 

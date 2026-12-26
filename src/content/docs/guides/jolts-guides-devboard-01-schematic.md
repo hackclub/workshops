@@ -20,8 +20,8 @@ start working on your PCB.
 - Search for the RP2040, and just place it down in the center of your
   schematic.
 
-  ![Symbol picker](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925070320.png)
-  ![RP2040 placed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925070335.png)
+  ![Symbol picker](https://cdn.hackclub.com/01a2b49b-635c-7474-af0a-674e22155818/Pasted-20image-2020250925070320.png)
+  ![RP2040 placed](https://cdn.hackclub.com/01a2b49b-6d17-72e0-a340-e2596a269247/Pasted-20image-2020250925070335.png)
 
 - You'll notice the symbol and actual component are 2 different things if
   you look at the first screenshot. The symbol just tells you all the pins
@@ -37,7 +37,7 @@ and I'm kind of just here to explain exactly how it all works too.
 
 So first let's talk about power and some schematic good practices!
 
-![Decoupling caps around the RP2040](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925071047.png)
+![Decoupling caps around the RP2040](https://cdn.hackclub.com/01a2b49b-7436-7a22-b5d5-b66fd9e12530/Pasted-20image-2020250925071047.png)
 
 You'll notice that the RP2040 has capacitors, these are called decoupling
 capacitors. These capacitors are used for 2 main things, filtering out power
@@ -65,7 +65,7 @@ and have a smooth functioning PCB.
   then separately connect the IO_VDD, USB_VDD, ADC_AVDD and VREG_IN,
   because these pins have different voltages.
 
-  ![Power pins wired](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925072335.png)
+  ![Power pins wired](https://cdn.hackclub.com/01a2b49b-7a1e-7c9a-a95f-92b314fcd5c8/Pasted-20image-2020250925072335.png)
 
 :::caution[Power up, ground down]
 All power labels face UPWARDS, and all ground labels face DOWNWARDS. This
@@ -80,7 +80,7 @@ that you should always follow.
 - Search for **"1V1"** and **"3V3"** and place the 1.1V on the VREG_VOUT
   and DVDD, and 3.3V on the IOVDD and those other pins.
 
-  ![Power symbols placed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925072502.png)
+  ![Power symbols placed](https://cdn.hackclub.com/01a2b49b-8179-7550-86a0-b4416c0601a1/Pasted-20image-2020250925072502.png)
 
 :::caution[Breathing room]
 Schematic good practices is to always put at least a small wire between
@@ -105,7 +105,7 @@ the same pins, so they just merge like all the same VDD pins into one.
   sure to double tap the capacitors to add a value, and make eight of them
   0.1uF, and one of them 1uF.
 
-  ![3.3V decoupling in place](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925102628.png)
+  ![3.3V decoupling in place](https://cdn.hackclub.com/01a2b49b-8986-759c-9527-d14c1e7367fb/Pasted-20image-2020250925102628.png)
 
 ### Add the 1.1V decoupling caps
 
@@ -113,7 +113,7 @@ the same pins, so they just merge like all the same VDD pins into one.
   the caps for the 1.1V line. There's 2 VDD pins, so two, 0.1uF caps, and
   we need one for the line too, so a 1uF cap aswell:
 
-  ![1.1V decoupling in place](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925103109.png)
+  ![1.1V decoupling in place](https://cdn.hackclub.com/01a2b49b-91ad-717c-bee0-02a63cf3d7c6/Pasted-20image-2020250925103109.png)
 
 ### Ground the SoC
 
@@ -121,5 +121,5 @@ the same pins, so they just merge like all the same VDD pins into one.
   the SoC, this is pretty self-explanatory, but it allows power to
   actually flow properly in our PCB.
 
-  ![GND wired to the RP2040](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250925103224.png)
+  ![GND wired to the RP2040](https://cdn.hackclub.com/01a2b49b-9ad8-797e-93cb-8592124aa054/Pasted-20image-2020250925103224.png)
 

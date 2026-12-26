@@ -24,7 +24,7 @@ Written by Kibb.
 
 BeepBox looks something like this:
 
-![The BeepBox editor: the note grid on the left, the settings on the right and the pattern boxes along the bottom](https://shredder.hackclub.com/guide-images/music/beepbox-editor.png)
+![The BeepBox editor: the note grid on the left, the settings on the right and the pattern boxes along the bottom](https://cdn.hackclub.com/01a2b495-7ec5-7edc-ba65-a3840c97408f/beepbox-editor.png)
 
 ## Set it up
 
@@ -48,13 +48,13 @@ To keep things simple, ignore the key and rhythm settings for now.
 
 BeepBox stores notes in **patterns**: the boxes at the bottom. Each row is an instrument and each column holds one pattern. To change which pattern is in a box, type a number or use the arrows that show up when you hover over it. To edit a pattern, click a box that has it and start adding notes.
 
-![The pattern boxes: each row is an instrument, the numbers say which pattern plays, and the purple bar below sets the loop](https://shredder.hackclub.com/guide-images/music/beepbox-patterns.png)
+![The pattern boxes: each row is an instrument, the numbers say which pattern plays, and the purple bar below sets the loop](https://cdn.hackclub.com/01a2b495-8953-701a-a03d-7e92901af14b/beepbox-patterns.png)
 
 - The **purple bar** at the bottom sets which part of the song loops. Drag either end to change it.
 - To change the **song length**, go to **Edit > Change Song Length** in the top right.
 - New notes are short. Drag the end of a note to make it longer or shorter. Drag the end up or down to make a **slide** note.
 
-  ![A slide note that holds on A, then slides down to C](https://shredder.hackclub.com/guide-images/music/beepbox-slide-note.png)
+  ![A slide note that holds on A, then slides down to C](https://cdn.hackclub.com/01a2b495-95d2-7e92-96db-3602b4efffe5/beepbox-slide-note.png)
 
 - The bar between the note editor and the settings on the right is the **octave bar**. It sets how high or low new notes are. Try moving it up and down to hear the difference!
 

@@ -54,5 +54,5 @@ see are M3 mounting holes - press **A** to add your own.
   of the board, and **Ctrl+S** saves - do that often.
 - Here's the result:
 
-  ![](https://files.catbox.moe/hww8o3.png)
+  ![](https://cdn.hackclub.com/01a2b488-c020-71f3-8ab1-669f9260f934/hww8o3.png)
 

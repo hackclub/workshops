@@ -18,7 +18,7 @@ up in whatever order. I just do it like this to be a bit more organized.
 
 ## USB-C
 
-![USB-C symbol](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/usbc.png)
+![USB-C symbol](https://cdn.hackclub.com/01a2b49e-d52f-79f6-a743-29b5744a03a8/usbc.png)
 
 This is the USB-C connector. As you can see, it has a lot of pins, but
 don't worry if you don't know what all of those mean. Here's a quick
@@ -48,7 +48,7 @@ pulling *down* to GND to negotiate a 5V rail.
 - Now with that information in mind, when you finish wiring up the USB-C
   connector, it should look like this:
 
-  ![USB-C wired](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/usbc_done.png)
+  ![USB-C wired](https://cdn.hackclub.com/01a2b49e-dd0e-7da1-995e-6bfad34130ee/usbc_done.png)
 
 - I used net labels to organize it better so that we don't have spaghetti
   cables all over the schematic.
@@ -67,7 +67,7 @@ component and press D. If there isn't one, just search on Google
 
 Opening the datasheet for the battery charger, we are greeted with this:
 
-![BQ25883 datasheet](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/datasheet_bat.png)
+![BQ25883 datasheet](https://cdn.hackclub.com/01a2b49e-e696-7cb5-bcb1-755f2dac95d2/datasheet_bat.png)
 
 This may look intimidating as there are 86 pages of letters, numbers,
 formulas, and graphs. However, there is one section that is valuable to
@@ -75,12 +75,12 @@ us called `Application and Implementation`. This section basically gives
 us a reference schematic on how to use said chip. We can use the sidebar
 or table of contents to locate that section. You should see this:
 
-![Reference schematic](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/datasheet_sch.png)
+![Reference schematic](https://cdn.hackclub.com/01a2b49e-efd0-7889-b76e-cbddbf114b5b/datasheet_sch.png)
 
 This is the schematic for a specific implementation, and we can see below
 that there is a table that describes it:
 
-![Design parameters table](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/datasheet_table.png)
+![Design parameters table](https://cdn.hackclub.com/01a2b49e-f744-7218-95ce-79ef78980455/datasheet_table.png)
 
 Here we can see the different parameters that influence the design of the
 schematic above. It is important to understand what each of these values
@@ -106,7 +106,7 @@ needed in the schematic. If we scroll down further in the datasheet, we
 can see the calculations needed to determine the inductor and capacitor
 values:
 
-![Calculation table](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/datasheet_calc.png)
+![Calculation table](https://cdn.hackclub.com/01a2b49e-fdcd-7dce-8afc-e926a6592801/datasheet_calc.png)
 
 If you need a chip that has a reference schematic that doesn't fit your
 needs, then you need to do some calculations in order to get the right
@@ -120,7 +120,7 @@ what they do or want to know what they mean, there's a section in the
 datasheet called `Pin Configuration and Functions` that goes into detail
 about what each pin does.
 
-![Pin descriptions](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/datasheet_pin_config.png)
+![Pin descriptions](https://cdn.hackclub.com/01a2b49f-056b-7272-ac5f-c0a9a2634a55/datasheet_pin_config.png)
 
 Here we can see that for those pins there are descriptions like
 `active low`, `open drain`, and `I2C`. Let's break down what these terms
@@ -248,7 +248,7 @@ interface that the IC has, so we can change that later with the STM32.
   pins that can be connected externally should use `Net Labels` like so
   (obviously with the pull-up resistors added later):
 
-  ![Net labels example](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/net_labels_example.png)
+  ![Net labels example](https://cdn.hackclub.com/01a2b49f-0e36-793f-91e5-1a2fc000db34/net_labels_example.png)
 
 ## Separate grounds
 
@@ -264,7 +264,7 @@ and off rapidly, creating noise on the ground plane. This is fine for
 digital circuits since they only care about HIGH (1) or LOW (0), not the
 exact voltage.
 
-![Digital ground symbol](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/digital_ground_symbol.png)
+![Digital ground symbol](https://cdn.hackclub.com/01a2b49f-153c-70ce-995f-3065585e5b1c/digital_ground_symbol.png)
 
 **Power ground** is used for high-current circuits like motor drivers,
 charging circuits, and voltage regulators. These circuits can draw lots
@@ -272,7 +272,7 @@ of current, creating voltage drops and noise in the ground connections.
 Keeping them separate prevents this noise from affecting sensitive
 circuits.
 
-![Power ground symbol](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/power_ground_symbol.png)
+![Power ground symbol](https://cdn.hackclub.com/01a2b49f-1d7c-7451-928c-1577b194de53/power_ground_symbol.png)
 
 ### Why separate them?
 
@@ -289,7 +289,7 @@ reference while still maintaining a common ground for the entire board.
 Now wire up the rest of the schematic, and you should end up with
 something similar to this:
 
-![Battery charger complete](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/battery_charger_complete.png)
+![Battery charger complete](https://cdn.hackclub.com/01a2b49f-25c4-71e5-8f63-31dbfdecebf3/battery_charger_complete.png)
 
 Note the mess, but I have different ground names for PGND and GND,
 although I used the same symbol. I added a battery screw terminal and

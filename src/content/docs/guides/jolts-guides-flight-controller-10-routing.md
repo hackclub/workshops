@@ -18,7 +18,7 @@ between layers) and `tracks` (copper lines that connect components).
 
 - Go to the `Pre-defined Sizes` section:
 
-  ![Pre-defined sizes](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_predefined_sizes.png)
+  ![Pre-defined sizes](https://cdn.hackclub.com/01a2b4a1-b43b-7fc4-88c1-2db4b2153314/pcb_predefined_sizes.png)
 
 - I am going to add `0.6mm`, `0.4mm` and `0.2mm` track widths. For vias,
   I usually go with vias that have `0.6mm Diameter / 0.3mm Hole` and
@@ -30,9 +30,9 @@ between layers) and `tracks` (copper lines that connect components).
   KiCad doesn't throw an error when we try to place them. Go to the
   `Board Setup` and then `Constraints`.
 
-  ![Board setup constraints](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_board_setup_constraints.png)
+  ![Board setup constraints](https://cdn.hackclub.com/01a2b4a1-bbc6-7851-b8d5-9c8f50ec01e6/pcb_board_setup_constraints.png)
 
-  ![Constraints settings](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_constraints_settings.png)
+  ![Constraints settings](https://cdn.hackclub.com/01a2b4a1-c322-7693-b4f6-ec76891444fe/pcb_constraints_settings.png)
 
 - Here we are going to change a couple of settings due to the size of
   our board. We need to be able to place smaller vias and traces, so
@@ -56,15 +56,15 @@ sensors, microSD, crystals, etc.) first and then the power.
   that to happen is if they're the same length. Start connecting them
   like so:
 
-  ![USB differential start](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_usb_differential_start.png)
+  ![USB differential start](https://cdn.hackclub.com/01a2b4a1-cb75-76b5-88db-2900871287c3/pcb_usb_differential_start.png)
 
 - Then go to `Route > Route Differential Pair`
 
-  ![Route diff pair menu](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_route_differential_pair_menu.png)
+  ![Route diff pair menu](https://cdn.hackclub.com/01a2b4a1-d314-72b4-ba35-13c3c00c9506/pcb_route_differential_pair_menu.png)
 
 - and then click on the USB_DP to the far right:
 
-  ![USB diff routing](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_usb_differential_routing.png)
+  ![USB diff routing](https://cdn.hackclub.com/01a2b4a1-dbc6-7ba0-a983-3130a6199a52/pcb_usb_differential_routing.png)
 
 - Then route it to the STM32. That's basically the only component that
   needs differential routing.
@@ -75,21 +75,21 @@ Moving on, just some general tips. I personally like to use `0.6mm` or
 you can change the track width or via size from these drop downs at the
 top.
 
-![Track width dropdown](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_track_width_dropdown.png)
+![Track width dropdown](https://cdn.hackclub.com/01a2b4a1-e4b2-787d-8cf8-1cb3d8225e44/pcb_track_width_dropdown.png)
 
-![Via size dropdown](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_via_size_dropdown.png)
+![Via size dropdown](https://cdn.hackclub.com/01a2b4a1-ec92-71dc-b3c1-1a8966de8439/pcb_via_size_dropdown.png)
 
 I also like to do the same as in the layout where I route all of the
 passive components to their respective ICs before then routing those
 groups together. For example, routing the decoupling capacitors to the
 IMU before connecting it to the STM32:
 
-![IMU decoupling routed](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_imu_decoupling_routed.png)
+![IMU decoupling routed](https://cdn.hackclub.com/01a2b4a1-f36f-7e57-93d4-e1211bf4cf9e/pcb_imu_decoupling_routed.png)
 
 You might have to rotate components as well to get a good placement.
 For vias, I aim to use a maximum of 2 per line like so:
 
-![Via placement example](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_via_placement_example.png)
+![Via placement example](https://cdn.hackclub.com/01a2b4a1-fade-7104-9fae-87820ddbc783/pcb_via_placement_example.png)
 
 Don't worry about connecting the GNDs for now, as we are going to use
 what's called a `ground plane` (a copper area of GND that can connect to
@@ -101,37 +101,37 @@ pins/pads).
   vias that can't pass through, so I added a `0.3mm` track width in the
   board settings and it works:
 
-  ![VBUS routing issue](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_vbus_routing_issue.png)
+  ![VBUS routing issue](https://cdn.hackclub.com/01a2b4a2-0364-7040-987e-9016d1017a45/pcb_vbus_routing_issue.png)
 
-  ![VBUS routing fixed](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_vbus_routing_fixed.png)
+  ![VBUS routing fixed](https://cdn.hackclub.com/01a2b4a2-0ce7-7732-ae77-9fc0054f37c8/pcb_vbus_routing_fixed.png)
 
 - If KiCad doesn't let you place a via on a pad for whatever reason, you
   can edit the clearance in `Board Setup > Net Classes`. I set it to
   0.15, but try not to set it any lower as the minimum for JLCPCB is
   `0.1mm`:
 
-  ![Net classes clearance](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_net_classes_clearance.png)
+  ![Net classes clearance](https://cdn.hackclub.com/01a2b4a2-160c-7370-b08a-77b46bb02351/pcb_net_classes_clearance.png)
 
-  ![Via on pad placed](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_via_on_pad_placed.png)
+  ![Via on pad placed](https://cdn.hackclub.com/01a2b4a2-1f3e-7a3f-9447-6aa65a64890a/pcb_via_on_pad_placed.png)
 
 ### Route the charger, sensors, and microSD
 
 - This is how I routed the Battery charger:
 
-  ![Battery charger routed](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_battery_charger_routed.png)
+  ![Battery charger routed](https://cdn.hackclub.com/01a2b4a2-2809-71a5-9369-53a4603c82ef/pcb_battery_charger_routed.png)
 
 - See how I used wider traces for power lines and thinner traces for the
   other pins. I plan on wiring the I2C lines and INT pins connecting to
   the BMP580 like so:
 
-  ![BMP580 I2C routing](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_bmp580_i2c_routing.png)
+  ![BMP580 I2C routing](https://cdn.hackclub.com/01a2b4a2-2f07-7458-92c5-1869dc1430d7/pcb_bmp580_i2c_routing.png)
 
 - I connected them to the STM32 through the underside to save space
   (very useful sometimes). Also, I hid the silkscreen layer so that I
   can route easier.
 - Then routed the microSD card:
 
-  ![microSD routed](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_microsd_routed.png)
+  ![microSD routed](https://cdn.hackclub.com/01a2b4a2-37b7-7aea-b588-b4c1e4bd44a4/pcb_microsd_routed.png)
 
 ### Route the 3.3V rail
 
@@ -143,12 +143,12 @@ pins/pads).
 **REMEMBER THAT THE 3.3V MUST GO THROUGH THE DECOUPLING CAPACITORS FIRST
 BEFORE REACHING THE PIN LIKE SO:**
 
-![3.3V through decoupling](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_3v3_through_decoupling_caps.png)
+![3.3V through decoupling](https://cdn.hackclub.com/01a2b4a2-402a-728b-a4a0-bcdb001623ab/pcb_3v3_through_decoupling_caps.png)
 :::
 
 After routing your board should look something like this:
 
-![All routed](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_all_routed_complete.png)
+![All routed](https://cdn.hackclub.com/01a2b4a2-4888-7271-ad30-23c1198f1939/pcb_all_routed_complete.png)
 
 ## Ground pours
 
@@ -161,7 +161,7 @@ interference and noise across the board.
 - Go to the right and click on `Draw filled zones` and click on one
   corner and a window should pop up:
 
-  ![Ground pour settings](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_ground_pour_settings.png)
+  ![Ground pour settings](https://cdn.hackclub.com/01a2b4a2-4fc7-7d23-9c5e-fc45feb07931/pcb_ground_pour_settings.png)
 
 - Here you need to select both layers of copper and select the GND net.
   Then you need to change the clearance and minimum width to both 0.2mm
@@ -173,16 +173,16 @@ interference and noise across the board.
   `Thermal reliefs` if you want to be able to solder it later. Press OK
   and start creating the zone like so:
 
-  ![Ground pour outline](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_ground_pour_outline.png)
+  ![Ground pour outline](https://cdn.hackclub.com/01a2b4a2-5713-78d7-826c-f2a0eb78efea/pcb_ground_pour_outline.png)
 
 - You want it to look something like this:
 
-  ![Ground pour outline again](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_ground_pour_outline.png)
+  ![Ground pour outline again](https://cdn.hackclub.com/01a2b4a2-5713-78d7-826c-f2a0eb78efea/pcb_ground_pour_outline.png)
 
 - Then press `b` on your keyboard and it should fill the zone
   automatically (`Ctrl-b` to clear them).
 
-  ![Ground pour complete](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_ground_pour_complete.png)
+  ![Ground pour complete](https://cdn.hackclub.com/01a2b4a2-5e81-7c12-a900-cd8ed8849f8a/pcb_ground_pour_complete.png)
 
 Now you should check if you have any `ratlines` (blue lines that signal
 unconnected pins) and fix them. In my case, I forgot to connect the
@@ -194,39 +194,39 @@ servos so I will do that now.
   ground plane and add a `stitching via` (via that connects
   ground/power planes to cover everything) like so:
 
-  ![Stitching via location](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_stitching_via_location.png)
+  ![Stitching via location](https://cdn.hackclub.com/01a2b4a2-6724-7910-b107-1b068bfa2259/pcb_stitching_via_location.png)
 
-  ![Stitching via placed](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_stitching_via_placed.png)
+  ![Stitching via placed](https://cdn.hackclub.com/01a2b4a2-6efa-7b68-9ad9-e6038415ebd9/pcb_stitching_via_placed.png)
 
 - You also might see a ratline connecting a piece of the ground plane.
   This usually means that you need a stitching via in that area.
 
-  ![Ground plane disconnected](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_ground_plane_disconnected.png)
+  ![Ground plane disconnected](https://cdn.hackclub.com/01a2b4a2-77ca-7d2b-ae3d-517d0a4c1b62/pcb_ground_plane_disconnected.png)
 
 - As you can see, the ground plane connecting to Pin 18 isn't connected
   to the rest of the ground plane, so we need to add a stitching via
   there like so:
 
-  ![Ground plane connected](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_ground_plane_connected.png)
+  ![Ground plane connected](https://cdn.hackclub.com/01a2b4a2-7f41-77d7-a26e-2736927eb452/pcb_ground_plane_connected.png)
 
 :::caution[Thermal pad → GND]
 **SUPER IMPORTANT: FOR ANY COMPONENTS THAT HAVE A THERMAL PAD, CONNECT
 IT TO GND WITH A STITCHING VIA (depends on the chip but check the
 datasheet to be sure):**
 
-![Thermal pad via](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_thermal_pad_via.png)
+![Thermal pad via](https://cdn.hackclub.com/01a2b4a2-87f8-77a5-b85b-77d30d1dcb54/pcb_thermal_pad_via.png)
 
 (You can edit the properties by right clicking the pad and editing the
 `Net name`.)
 
-![Thermal pad net edit](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_thermal_pad_net_edit.png)
+![Thermal pad net edit](https://cdn.hackclub.com/01a2b4a2-9125-7afb-913f-f2058d6d047a/pcb_thermal_pad_net_edit.png)
 :::
 
 Also Notice how I didn't connect the grounds together and connected both
 PGND and GND, that was made automatically by KiCad when I connected the
 EP Pin of the battery charger:
 
-![PGND/GND connection](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_pgnd_gnd_connection.png)
+![PGND/GND connection](https://cdn.hackclub.com/01a2b4a2-9952-7662-b62d-321894fecb36/pcb_pgnd_gnd_connection.png)
 
 ## DRC
 
@@ -236,13 +236,13 @@ EP Pin of the battery charger:
   basically checks the design rules and makes sure our board is ready
   for production.
 
-  ![DRC check button](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_drc_check_button.png)
+  ![DRC check button](https://cdn.hackclub.com/01a2b4a2-a267-70d5-b801-0b9fd1baeafc/pcb_drc_check_button.png)
 
 - Then click on `Run DRC`:
 
-  ![DRC run](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_drc_run_button.png)
+  ![DRC run](https://cdn.hackclub.com/01a2b4a2-a8e4-7af6-91ee-db40df0991b9/pcb_drc_run_button.png)
 
-  ![DRC results](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_drc_results.png)
+  ![DRC results](https://cdn.hackclub.com/01a2b4a2-b253-7513-a7c4-1cd5140a6081/pcb_drc_results.png)
 
 - Unselect the warnings and look at the errors. If there are any errors
   about unconnected pads then you should probably go back and make sure
@@ -250,7 +250,7 @@ EP Pin of the battery charger:
   from the parts that we imported like the USB-C and microSD card that
   KiCad is complaining about the holes:
 
-  ![DRC import errors](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/pcb_drc_errors_from_imports.png)
+  ![DRC import errors](https://cdn.hackclub.com/01a2b4a2-b961-7908-abbb-77371cb2b728/pcb_drc_errors_from_imports.png)
 
 - Those errors are safe to ignore but any others you should probably fix.
 

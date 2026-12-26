@@ -23,17 +23,17 @@ This guide uses Replit, and we are looking for people who would like to redo it 
 It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/Mandlebrot.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b498-6231-705f-9f79-9763743f8b37/Mandlebrot.png" width="500"/>
 
 You may have seen or heard of fractals. Even if you haven't, you've probably seen an hour long video of someone zooming into a picture, revealing more and more detail the farther they go.
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/Zoom.gif"/>
+<img src="https://cdn.hackclub.com/01a2b498-6a55-7db7-9a9b-676b17989677/Zoom.gif"/>
 
 Well this particular geometrical shape shown in the GIF is part of a large family of *infinitely* detailed, *infinitely* precise object, called **fractals**. Today, we are going to write a computer program that will allow us to create the same fractal you see in the images above, namely, the ***Mandelbrot set***.
 
 The Mandelbrot set is actually very interesting mathematically, and you can learn a lot by implementing a renderer for it. Thats what were going to do today, and you'll find out that theres so much more that you can do with fractals than just zooming in...
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/capture.gif"/>
+<img src="https://cdn.hackclub.com/01a2b498-74a0-7af3-83c0-eb733203b911/capture.gif"/>
 
 Link to [example completed project](https://www.shadertoy.com/view/mlsczN)
 
@@ -53,7 +53,7 @@ So how does this have anything to do with the Mandelbrot set, or fractals in gen
 ## The Complex Plane
 The complex plane is a way to map any complex number to a point on a graph. To understand how it works, first look at this is an ordinary plane, with an ordinary point (point A) located at (4,6)
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/real_graph.jpeg" width="400"/>
+<img src="https://cdn.hackclub.com/01a2b498-7dec-7ede-a0c5-ce6fa356b05f/real_graph.jpeg" width="400"/>
 
 The Complex Plane might sound complex but its just a way of translating any complex number into a point on a graph, and vice versa.
 
@@ -65,7 +65,7 @@ Again let me emphasize the form of complex numbers. **In `a + bi`, A is the *rea
 
 Another way to visualize the complex plane is to rename the axes from the image above.
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/complexPlane.jpeg" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b498-86d0-7cd6-9616-780a2fb672ac/complexPlane.jpeg" width="500"/>
 
 Now you can see how the point `(4,6)` on the plane translates to the complex number `4 + 6i`
 
@@ -73,7 +73,7 @@ So now we have this method of converting any complex number to a point on the co
 
 Well this is where the actual formula for the Mandelbrot set comes in.
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/MandelbrotEquation.jpeg" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b498-9025-7cb1-a87f-e767b0530081/MandelbrotEquation.jpeg" width="500"/>
 
 This might look pretty scary at first, but I promise it will make sense soon. First of all, what even is this? Essentially, this equation is a formula that we *recursively* apply to a complex number(like `2 + 3i`  or  `5 + 2i`). 
 
@@ -83,7 +83,7 @@ Let me walk you through the steps of the equation. This equation essentially jus
 
 Now this formula needs an input. That input is a complex number. As you can recall we can take any point on the plane and use it as a complex number. So lets choose the point `(1,2)`, which corresponds to the complex number `1 + 2i`. Let's call this point `C`
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/pointC.jpeg" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b498-987e-773c-97be-26baefe13341/pointC.jpeg" width="300"/>
 
 Now to find the next number in the sequence, the formula states we
 1. Take the **last** number in the sequence and **Square it**
@@ -93,7 +93,7 @@ So lets do that;
 
 Currently our sequence is just `[0]` so in this case, `0` is the last number in the sequence, and for the complex number, ours is `1 + 2i`. So our equation for the next number in the sequence is
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/index2.jpeg" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b498-a105-77df-bb22-2d96fe781fa8/index2.jpeg" width="300"/>
 
 The zero can be discarded and we are left with `(1 + 2i)`
 
@@ -101,7 +101,7 @@ The zero can be discarded and we are left with `(1 + 2i)`
 
 Now lets repeat that. Now to find the third number in the sequence, we take the square of the last number(which is what we just found), and add our complex number C to it.
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/index3.jpeg" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b498-aa93-7d14-9d61-6e5aface922e/index3.jpeg" width="500"/>
 
 Wow! That's a lot longer than then the previous iteration, but thats only because we are squaring a complex number now. As you can see, we basically treat `i` as any normal algebriac variable, except for one special case.
 
@@ -112,7 +112,7 @@ This just means that we need to convert `i^2` to `-1` whenever we see it in our 
 
 (don't worry the computer will take care of all of this once we code it ;)
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/index3squared.jpeg" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b498-b1aa-7fcf-9a06-e772442a49e9/index3squared.jpeg" width="300"/>
 
 Now our sequence looks like this
 
@@ -120,24 +120,24 @@ Now our sequence looks like this
 
 We can also plot this new point on the complex plane (as well as our starting point of `0`)
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/graphIndex3.jpeg" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b498-ba4e-7c5a-80a8-40d77a1ea74c/graphIndex3.jpeg" width="300"/>
 
 Very soon we'll see some emergent behavior from this system, but first lets quickly do one more iteration
 
 (Only look at this next equation if you really care)
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/index4.jpeg" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b498-c1ff-7930-b7ab-c21b964be79f/index4.jpeg" width="500"/>
 
 `Our sequence => 0, 1 + 2i, -2 + 6i, -31 - 22i`
 
 Now our graph looks like this:
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/graphIndex4.jpeg" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b498-ca45-7d26-b5e5-7afde24930a5/graphIndex4.jpeg" width="500"/>
 
 Well there goes our point... At this point its obvious that if we continue this sequence it will eventually spiral out to infinity. So we can classify this point as... Drumroll please..... Not in the Mandelbrot set!!!!
 
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/whatjusthappened.gif" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b498-d21d-7581-a38a-32c15c96c9cf/whatjusthappened.gif" width="300"/>
 
 
 
@@ -150,7 +150,7 @@ So back to what I was saying about this point not being in the Mandelbrot set. *
 
 To see what I mean, lets try a different point. This time I'll leave out all of the equations behind the scenes and just show you the end graph.
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/secondPointPath.jpeg" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b498-d8ac-7894-a915-8d07218fa436/secondPointPath.jpeg" width="500"/>
 
 You can see that instead of escaping out into infinity, this point seems to do the opposite, and sort of falls in towards the center and floats around. This type of point, one that does not explode out into infinity, *is* in the Mandelbrot set.
 
@@ -164,11 +164,11 @@ Go to `shadertoy.com` and sign up for an account. You can complete this Jam with
 
 Once you are logged in, click the `New` button in the top right.
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/newbutton.png" width="400"/>
+<img src="https://cdn.hackclub.com/01a2b498-e21c-7621-9732-5c913dc7286e/newbutton.png" width="400"/>
 
 After you click that, you'll land on a page that looks like this
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/newshader.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b498-ebc8-7711-95a4-70251699caf1/newshader.png" width="500"/>
 
 I've gone ahead and filled out the Title and Description for this Jam. Now lets get into GLSL!
 
@@ -242,7 +242,7 @@ This line just normalizes our coordinates. If we just use the input to the funct
 
 Heres a simple diagram to show what uv coordinates are
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/textureUV.jpeg" width="700"/>
+<img src="https://cdn.hackclub.com/01a2b498-f4e3-77c2-b2f4-0f4050745f6e/textureUV.jpeg" width="700"/>
 
 ***By default we are given the texture coordinate for the pixel, so in this line we just calculate the corresponding UV coordinate.***
 
@@ -283,7 +283,7 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 ```
 
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/outputRedBlack.png" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b498-fbc0-7900-8689-f05aeab521b7/outputRedBlack.png" width="300"/>
 
 Remember that the normalized UV coordinates mean that the halfway line is at x position 0.5, so by coloring pixels who's x UV position is greater than 0.5 red, we get this simple pattern. Try changing 0.5 in the code and seeing what happens.
 
@@ -300,7 +300,7 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 }
 ```
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/outputRed.png" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b499-0436-7601-95cf-e604ebbaab26/outputRed.png" width="300"/>
 
 Then you could even set the blue value equal to the pixel UV y coordinate
 
@@ -308,7 +308,7 @@ Then you could even set the blue value equal to the pixel UV y coordinate
 fragColor = vec4(0.0, 0.0, uv.y, 1.0);
 ```
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/outputBlue.png" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b499-0b66-7868-b4d3-f1e6d56e78d2/outputBlue.png" width="300"/>
 
 Then combine them into one statement that sets the Red value to the X position and the blue value to the Y position
 
@@ -316,7 +316,7 @@ Then combine them into one statement that sets the Red value to the X position a
 fragColor = vec4(uv.x, 0.0, uv.y, 1.0);
 ```
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/outputPurple.png" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b499-1380-7443-a6ab-339669f50a67/outputPurple.png" width="300"/>
 
 ## Coding the Mandelbrot set
 
@@ -444,17 +444,17 @@ fragColor = vec4(0.0, 0.0, 0.0, 1.0);
 
 And then we get this image:
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/mvpImage.png" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b499-1a05-72cf-bc92-a7198e43987e/mvpImage.png" width="300"/>
 
 ...
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/notGood.gif" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b499-2375-748b-9fc8-19334997cb18/notGood.gif" width="300"/>
 
 ## Fixing visual bugs
 
 Well hey, at least we're making progress! If we compare our image with another render of the set-
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/Mandlebrot.png" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b498-6231-705f-9f79-9763743f8b37/Mandlebrot.png" width="300"/>
 
 We can see several issues
 
@@ -464,7 +464,7 @@ We can see several issues
 
 First up, lets fix the stretching. Remember when I talked about converting texture to UV coordinates, here lets look at the picture again real quick
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/textureUV.jpeg" width="400"/>
+<img src="https://cdn.hackclub.com/01a2b498-f4e3-77c2-b2f4-0f4050745f6e/textureUV.jpeg" width="400"/>
 
 Well the problem is that in our original texture coordinates, the Y axis(height) is 720 pixels, which is 560 pixels shorter than the X axis(width). This is a size difference of 43.75%, while in the UV Coordinates, both the X and Y axis are forced to be the same length, which effectively stretches the Y axis and shrinks the X axis. Not good for our Mandelbrot image.
 
@@ -484,7 +484,7 @@ Instead we can just choose one axis to use to stretch both axis equally. In this
 vec2 c = fragCoord/iResolution.x;
 ```
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/unStretched.png" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b499-2a32-7484-9fa0-cdcf1eda7d1f/unStretched.png" width="300"/>
 
 More progress!
 
@@ -500,7 +500,7 @@ float scale = 4.0;
 c *= scale;
 ```
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/scaled.png" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b499-3105-7345-971d-92847d508752/scaled.png" width="300"/>
 
 And this makes sense when you think about it. Now, our plane is **4 times bigger**, so all points are now **4 time farther apart**. The smaller this number is(or more accurately, the closer it approaches to zero) the farther we will zoom into the set.
 
@@ -519,7 +519,7 @@ c *= scale;
 c += vec2(-2.7,-1.1);
 ```
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/transformed.png" width="300"/>
+<img src="https://cdn.hackclub.com/01a2b499-3891-7e1e-a1fb-85ac9bd9a087/transformed.png" width="300"/>
 
 I came up with these transformation with trail and error by the way, which is the way that you do a LOT of stuff in GLSL. Unlike more languages, GLSL has zero output other than the end shader result. There is no way to debug a variable, or even `console.log()` or `print()`
 
@@ -565,7 +565,7 @@ if(dot(Z, Z) > 4.0) {
     break;
 ```
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/bw.png" width="700"/>
+<img src="https://cdn.hackclub.com/01a2b499-41c8-7b1c-a0bb-ea4220ee25ea/bw.png" width="700"/>
 CONGRATULATIONS, you just successfully rendered the Mandelbrot set! We still have a few more additions, like color, and camera movements.
 
 ## Color weights
@@ -612,14 +612,14 @@ Right now, we have the same multiplier for all the value. Lets try making the se
 vec3 weights = vec3(1.0,1.0,2.0);
 ```
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/blueset.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b499-4a4b-7672-8344-66ed57df81a2/blueset.png" width="500"/>
 
 Cool! Now try out some more combinations of weights to color the set.
 
 	Tip: try bigger numbers (>10.0)
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/greenset.png" width="500"/>
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/yellowset.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b499-5314-7e1e-9d73-f47818ca0577/greenset.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b499-5bba-7fb3-8135-7800e843abbe/yellowset.png" width="500"/>
 
 Choose a color that you love, and then we can move onto smooth (log) coloring
 
@@ -631,7 +631,7 @@ First replace the brightness variable declaration as so
 float brightness = (float(i) - log2(log2(dot(Z,Z))) + 4.0) / float(maxIterations);
 ```
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/almostBanding.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b499-643b-7433-8efc-d18a4f5f1ad0/almostBanding.png" width="500"/>
 
 This doesn't completely fix the problem, because we change the the brightness formula, we need to increase the escape radius as well from `4` to `20`.
 
@@ -639,7 +639,7 @@ This doesn't completely fix the problem, because we change the the brightness fo
 if(dot(Z, Z) > 20.0) {
 ```
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/bandingFixed.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b499-6d40-7c2e-9d4d-57de6f1046fa/bandingFixed.png" width="500"/>
 
 !!! BEAUTIFUL !!! Now for my favorite part of the jam
 ## Make it your own
@@ -703,7 +703,7 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 
 Now if you click on the `shader inputs` drop down directly above the code box...
 
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/shaderInputs.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b499-7605-757b-9be3-50335ce76ff5/shaderInputs.png" width="500"/>
 
 You can see a list of **built in variables**. These variables provide access to some important information about the current state of our shader.
 
@@ -733,19 +733,19 @@ Change it to anything. I mean it!! Try messing around with the function, like mu
 vec2 oldZ = Z;
 Z = cSquare(oldZ + c) + c + cSquare(c * sin(iTime));
 ```
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/mandelPerm1.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b499-7db8-7601-831e-d8630e6a786e/mandelPerm1.png" width="500"/>
 
 ```c
 vec2 oldZ = Z;
 Z = cSquare(c) + c + cSquare(oldZ - sin(iTime));
 ```
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/mandelPerm2.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b499-85b4-78c3-b0dd-c519c743e919/mandelPerm2.png" width="500"/>
 
 ```c
 vec2 oldZ = Z;
 Z = cSquare(cSquare(oldZ) + c);
 ```
-<img src="https://raw.githubusercontent.com/NalinPlad/GLSLFractals/main/mandelPerm3.png" width="500"/>
+<img src="https://cdn.hackclub.com/01a2b499-8ead-7b9e-b2ca-20c0d11d5fad/mandelPerm3.png" width="500"/>
 
 ## Final Thoughts! + Source Code
 

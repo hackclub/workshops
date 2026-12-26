@@ -31,7 +31,7 @@ This build uses a Seeed XIAO ESP32-C3. To make the design your own, you can chan
 
 ### Here's my Tamagotchi:
 
-<img src="https://camo.githubusercontent.com/8bc08d16bafb1ddac8f49efd29bb958e17729674e467e2b1ef44bbfed6007355/68747470733a2f2f63646e2e6861636b636c75622e636f6d2f30313963356661632d646466322d373735372d383030372d3530303661626664336564332f696d6167652e706e67" />
+<img src="https://cdn.hackclub.com/01a2b488-430d-707b-9d03-63a8fc88c124/68747470733a2f2f63646e2e6861636b636c75622e636f6d2f30313963356661632d646466322d373735372d383030372d3530303661626664336564332f696d6167652e706e67" />
 
 > Your Tamagotchi should not look exactly like mine. Change the shape, add silkscreen art, rearrange components, etc. **Make it yours!**
 

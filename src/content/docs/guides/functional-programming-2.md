@@ -84,13 +84,13 @@ The same goes here, we are leveraging the pre-built functions from Ramda to boos
 
 Lol! Don’t focus much on the Yummy-Yummy-Yum-Yum part, if after reading the section you find it funny, then it was written by purpose and if not then It was just a typo!
 
-<img src="https://media.giphy.com/media/l0K4cAq6pn1jdbboI/giphy.gif" alt="funny GIF" width="400px" />
+<img src="https://cdn.hackclub.com/01a2b488-f27d-7628-9475-33f4e02242c0/giphy.gif" alt="funny GIF" width="400px" />
 
 So, what is Currying in Functional Programming, Is it related to cooking? Let me answer that for you!
 
 Currying is a core part of writing code via the functional paradigm. It helps us transform a function of form f(a,b,c) to f(a)(b)(c). Sounds confusing right?
 
-<img src="https://media.giphy.com/media/3o7btPCcdNniyf0ArS/giphy.gif" alt="Confused GIF" width="" />
+<img src="https://cdn.hackclub.com/01a2b488-ff29-7cd5-9974-fd6287f9b26d/giphy.gif" alt="Confused GIF" width="" />
 
 Let me explain this with a simple example! This example will give you a practical insight into what currying is for.
 
@@ -133,7 +133,7 @@ console.log('1 increased 3 times is',inc_3(1)) // Output: 1 increased 3 times is
 
 You see the problem here inc_1, inc_2, and inc_3 all three of them are doing the same thing, i.e all of them are basically the addition of a number with different values, but we already have a function sum(a,b) for that remember.
 
-<img src="https://media.giphy.com/media/3oKIPl97G9KsnxS3XG/giphy.gif" alt="hmmmmmmm gif" width="" />
+<img src="https://cdn.hackclub.com/01a2b489-09c1-77ab-85ee-541a2b59695c/giphy.gif" alt="hmmmmmmm gif" width="" />
 
 So, If somehow we could use this function sum(a,b) to create all three of these functions then how awesome it could be. The problem is that sum(a,b) expects two values as its parameters.
 
@@ -145,7 +145,7 @@ What we need is a way so that we could transform our sum(a,b) function into a fu
 
 Hmm, still confusing? Okay, let me simplify!
 
-<img src="https://media.giphy.com/media/TPl5N4Ci49ZQY/giphy.gif" alt="cofusing gif" width="400px" />
+<img src="https://cdn.hackclub.com/01a2b489-1201-7637-bee7-43003da79cb6/giphy.gif" alt="cofusing gif" width="400px" />
 
 In short, we need something like this:
 
@@ -165,7 +165,7 @@ But, the question is how do we get a function like this? This is where currying 
 
 Okay, so we have a function **curry** in Ramda, which lets us do exactly this. Okay, just be with me here and go through the below example, after that things will be more clear,  which finally will help us to understand the concept of currying! ( I don’t want to rush to the theoretical explanation without going through a practical scenario ).
 
-<img src="https://media.giphy.com/media/oHcw12Elv2BBS/giphy.gif" alt="superman on batman gif" width="" />
+<img src="https://cdn.hackclub.com/01a2b489-2009-7b8e-8d13-ee14712d0963/giphy.gif" alt="superman on batman gif" width="" />
 
 The same inc_1,inc_2, and inc_3 can be obtained via this way in functional programming:
 
@@ -192,7 +192,7 @@ console.log('1 increase 3 times is',inc_3(1)) // Output: 1 increase 1 times is 4
 
 Okay, so what happened is that when we passed sum to _.curry as a parameter in the function call, it created a new function, which we stored in curried_sum ( See, Ramda respected immutability here ).
 
-<img src="https://media.giphy.com/media/6rCk8D1VZwm52/giphy.gif" alt="spidey image" width="" />
+<img src="https://cdn.hackclub.com/01a2b489-2831-77ae-a5c9-db974723beca/giphy.gif" alt="spidey image" width="" />
 
 Now, this curried_ sum is a function which does the same thing our function sum(a,b) used to do, i.e it also adds two numbers, but it can take one argument at a time!
 
@@ -230,7 +230,7 @@ Therefore, when we call `curried_sum(5, 5)`, we get the result 10. A curried fun
 
 `curried_sum(5)` returns a function. Calling `curried_sum(5)(5)` immediately calls that returned function, giving the same result as `inc_5(5)` without storing it in a variable.
 
-<img src="https://media.giphy.com/media/26BRBKqUiq586bRVm/giphy.gif" alt="brilliant GIF" width="" />
+<img src="https://cdn.hackclub.com/01a2b489-31d1-7a55-854c-31a687a696ff/giphy.gif" alt="brilliant GIF" width="" />
 
 This is a direct call of a function returned by another function. It is not an immediately invoked function expression (IIFE), which calls a function expression as soon as it is defined.
 
@@ -238,7 +238,7 @@ This is a direct call of a function returned by another function. It is not an i
 
 I think now you know what I meant when I said currying transforms a function f(a,b,c) to f(a)(b)(c).
 
-<img src="https://media.giphy.com/media/IbUUbU4xUDJWcgGMGP/giphy.gif" alt="I know gif" width="" />
+<img src="https://cdn.hackclub.com/01a2b489-4112-7b15-a5fc-6e64956efac9/giphy.gif" alt="I know gif" width="" />
 
  When we curried function sum(a,b) then we transformed it to accept one argument at a time ( although it can take all of them at the same time too). Immediately Invoking the functions returned from curried functions made the sum(a)(b) pattern possible!
 
@@ -283,6 +283,6 @@ This was my small introduction to Currying for you, If you want to plunge deep i
 
 Thanks, for taking out the time to go through this workshop of mine, It makes me really happy when I can teach people something new and interesting. Thanks once again!
 
-<img src="https://media.giphy.com/media/3oEdva9BUHPIs2SkGk/giphy.gif" alt="Thanks Image" width="" />
+<img src="https://cdn.hackclub.com/01a2b489-52e0-71f3-acad-6bfe1c07f8a2/giphy.gif" alt="Thanks Image" width="" />
 
 If you have any doubts or queries regarding this workshop then reach out to me on Hack Club's Slack, My username is Harsh Bajpai!

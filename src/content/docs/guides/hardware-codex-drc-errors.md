@@ -27,7 +27,7 @@ I will include a quick explanation and summary of what you need to do to fix it 
 ## Run DRC/ERC
 
 You can run DRC or ERC by clicking this button with a list icon in the top bar of the PCB or schematic editor respectively.
-![DRC button](https://hwdocs.hackclub.dev/user-contrib-guides-media/drc-errors/drc-button.png)
+![DRC button](https://cdn.hackclub.com/01a2b488-a340-71be-a961-8c2c530f52fe/drc-button.png)
 Then click `Run DRC`/`Run ERC`. It will give you a list of issues that it finds. You can click on an issue to have KiCad center your screen on its location. When you are done you can get rid of all of the arrows by clicking `Delete All Markers`.
 
 ## Errors vs Warnings
@@ -111,7 +111,7 @@ _You can look at [these manufacturing capabilities](https://jlcpcb.com/capabilit
 #### Board has malformed outline
 
 **The outline of the PCB (the Edge.Cuts) has a gap, part that sticks out with an unconnected end, or otherwise ambiguous outline. The outline must be one continuous loop.**
-![Edge.Cuts example issues](https://hwdocs.hackclub.dev/user-contrib-guides-media/drc-errors/edge-cuts-errors.png)
+![Edge.Cuts example issues](https://cdn.hackclub.com/01a2b488-b98f-7917-8d46-64faa05f679a/edge-cuts-errors.png)
 
 #### Solder mask aperture bridges items with different nets
 
@@ -160,7 +160,7 @@ _All of these warnings pertain to the silkscreen, which although helpful, is pur
 #### Non-Mirrored text on back layer
 
 **Some text may be backwards. If so, select it, `Right click->Properties...`->click the mirror button on the right.**
-![Mirror button](https://hwdocs.hackclub.dev/user-contrib-guides-media/drc-errors/mirror-button.png)
+![Mirror button](https://cdn.hackclub.com/01a2b488-daac-71c2-9f98-25182412100a/mirror-button.png)
 
 ### **Miscellaneous**
 
@@ -177,7 +177,7 @@ _All of these warnings pertain to the silkscreen, which although helpful, is pur
 #### Footprint doesn't match copy in library
 
 **If you edited the footprint this can happen. Select the footprint, then `Right click->Update Footprint...` then click `Update`.**
-![Update PCB button](https://hwdocs.hackclub.dev/user-contrib-guides-media/drc-errors/update-pcb-button.png)
+![Update PCB button](https://cdn.hackclub.com/01a2b488-e6a9-7a6b-bd55-4bf33afd69a9/update-pcb-button.png)
 
 ## These Words Mean Stuff
 

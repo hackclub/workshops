@@ -67,7 +67,7 @@ For a deeper explanation of how matrices work, see
 - The other leg of the diode connects to the row line. The other switch
   pin connects to the column line.
 
-  ![Switch + diode unit](https://blueprint.hackclub.com/old-cdn/33681c7410a242de5ab273f34b54981f62390f1e_image.webp)
+  ![Switch + diode unit](https://cdn.hackclub.com/01a2b49f-1c7b-739b-ac29-88455b2076c3/33681c7410a242de5ab273f34b54981f62390f1e_image.webp)
 
 ### Replicate for every key
 

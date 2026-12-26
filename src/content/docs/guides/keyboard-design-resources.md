@@ -53,7 +53,7 @@ It has an OLED, a rotary encoder, 4 switches in a matrix, 2 addressable LEDs, an
 - Use a 0.2mm gap between 3D printed parts
 - There's 19.05mm gap between the center of each switch
 - This image shows general height measurements
-![switch and case height measurements](https://fabricate.hackclub.com/content/Images/hackpad/24-switch-case-diagram.webp)
+![switch and case height measurements](https://cdn.hackclub.com/01a2b495-103c-7640-8086-84732d6e42c5/24-switch-case-diagram.webp)
 
 ## 3D models
 - [Cherry MX Keycaps](https://github.com/hineybush/CherryMX)

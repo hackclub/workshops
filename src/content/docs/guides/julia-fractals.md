@@ -19,7 +19,7 @@ It was written for repl.it (now Replit), which has changed a lot since. The step
 
 Fractals. You've seen them. They're beautiful:
 
-![File:Mandelbrot sequence new.gif](https://upload.wikimedia.org/wikipedia/commons/a/a4/Mandelbrot_sequence_new.gif)
+![File:Mandelbrot sequence new.gif](https://cdn.hackclub.com/01a2b489-47ed-7bd3-908e-672cc0116b4e/Mandelbrot_sequence_new.gif)
 
 What kind of crazy black magic lets computers draw these things?? It must be like… really complicated.
 
@@ -81,7 +81,7 @@ Fractals arise from basic arithmetic with **complex numbers**. Despite their nam
 
 Complex numbers are usually written `x+y*i`. So `2+4i` is at the point (2, 4).
 
-![Mousing around the Complex Plane](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/complex_plane_mouse.gif)
+![Mousing around the Complex Plane](https://cdn.hackclub.com/01a2b4a3-92c1-7a58-b310-88730c0166f6/complex_plane_mouse.gif)
 
 `i` is the square root of -1 (so `i*i=-1`). We can't find a value for `i` on the "real" number line, because `x*x` is _never_ negative.
 
@@ -174,7 +174,7 @@ This just looks a little neater. `constant.re` is the "real" part of the number�
 
 Now if you run the page and mouse over the canvas, you should see `constant` updating in the header!
 
-![Selecting points on the complex plane](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_constant.gif)
+![Selecting points on the complex plane](https://cdn.hackclub.com/01a2b4a3-999b-749f-a235-c68cc93c3a6f/julia_fractal_constant.gif)
 
 Your whole script should look like this:
 
@@ -303,7 +303,7 @@ function update() {
 
 Now if you run the page, you should see little colored pixels show up as you mouse over the plane:
 
-![Drawing in pixels on the complex plane](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_pixels.gif)
+![Drawing in pixels on the complex plane](https://cdn.hackclub.com/01a2b4a3-a166-74db-ab13-8660d1dd91a1/julia_fractal_pixels.gif)
 
 Your script should now look like this:
 
@@ -423,7 +423,7 @@ This new `draw` function is actually pretty simple. It uses two loops—one for 
 
 If you run the page, you should see the same field of red/green pixels—only now they are all filled in!
 
-![Drawing in pixels on the complex plane](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_pixels_filled.png)
+![Drawing in pixels on the complex plane](https://cdn.hackclub.com/01a2b4a3-a9cf-747d-9169-b9d554930a34/julia_fractal_pixels_filled.png)
 
 The only problem is that the page waits for the mouse to move before drawing the canvas. Let's fix that with a call to `update` at the end of our script, just after we add the event listener:
 
@@ -464,17 +464,17 @@ What does it mean to add/subtract a complex number? Well, it's pretty much the s
 
 However, there is a better, more _geometric_ way to think about this: we are using one point to _move_ another point _around the plane_:
 
-![Adding points on the Complex Plane](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/complex_plane_add.gif)
+![Adding points on the Complex Plane](https://cdn.hackclub.com/01a2b4a3-b17f-7eff-b913-05496e939725/complex_plane_add.gif)
 
 And if you run the page, this is exactly what you should see—when we _subtract_ the mouse position from each point before turning it into a color, the entire plane will move with the mouse:
 
-![Moving the complex plane with the mouse](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_add.gif)
+![Moving the complex plane with the mouse](https://cdn.hackclub.com/01a2b4a3-ba43-7eb9-940a-79b1dfb591d1/julia_fractal_add.gif)
 
 What a convenient geometric representation!
 
 As it turns out, you can _multiply_ complex numbers too. Amazingly, this also has a simple geometric interpretation: _rotation_ and _scaling_:
 
-![Multiplying points on the Complex Plane](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/complex_plane_multiply.gif)
+![Multiplying points on the Complex Plane](https://cdn.hackclub.com/01a2b4a3-c305-7087-991e-bd6855447f70/complex_plane_multiply.gif)
 
 Try changing this line:
 
@@ -486,7 +486,7 @@ to this:
 
 This will _divide_ each point on the plane by `constant` before turning it into a color. And if you run the page, you should see the plane rotate and scale with the mouse:
 
-![Rotating and scaling the complex plane](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_multiply.gif)
+![Rotating and scaling the complex plane](https://cdn.hackclub.com/01a2b4a3-caec-7144-a6cb-54bbda5279cb/julia_fractal_multiply.gif)
 
 This way of thinking about complex numbers—where add/subtract moves a point, and multiply/divide rotates and scales it—is _incredibly_ powerful.
 
@@ -513,7 +513,7 @@ function pointToColor(point) {
 
 Now we have a `blue` value for our color, which shows `math.abs(point)`. If you run the page, it should look like this:
 
-![Moving colors on the complex plane](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_abs.gif)
+![Moving colors on the complex plane](https://cdn.hackclub.com/01a2b4a3-d3a2-7a4e-9ab6-b999bbc29eff/julia_fractal_abs.gif)
 
 Think about the colors you see—why _these_ colors? Why is the blue in a circle? Why is one corner white?
 
@@ -623,7 +623,7 @@ Now for the main event—rendering a fractal.
 
 We're going to render the Julia Set. This fractal is defined by a very simple function:
 
-![The equation that defines the Julia Set](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_equation.png)
+![The equation that defines the Julia Set](https://cdn.hackclub.com/01a2b4a3-dc2b-7871-8ef8-90897db74774/julia_fractal_equation.png)
 
 We need to use this equation to generate a color for each point on the complex plane. However, this function doesn't give you a color directly—it defines a _process_ that you can apply to each point:
 
@@ -700,7 +700,7 @@ function pointToColor(point) {
 
 Now if your run your page, you should see a grayscale Julia fractal that morphs as your move the mouse:
 
-![A grayscale render of the Julia Set](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_gray.gif)
+![A grayscale render of the Julia Set](https://cdn.hackclub.com/01a2b4a3-e4b2-71d8-a529-78a0060fddd8/julia_fractal_gray.gif)
 
 Your whole script should now look like this:
 
@@ -942,7 +942,7 @@ function pixelToPoint(x, y) {
 
 Now if you run the page, you should be able to set the `constant` value and pan around the image by clicking!
 
-![Panning around the rendered fractal](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_pan.gif)
+![Panning around the rendered fractal](https://cdn.hackclub.com/01a2b4a3-ec38-7068-989e-25d95f1d610b/julia_fractal_pan.gif)
 
 Your full script should look like this:
 
@@ -1192,7 +1192,7 @@ function update() {
 
 Now if you run the page, you should be able to zoom in on the image with every click!
 
-![Zooming in on the Julia Set](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/julia_fractal_zoom.gif)
+![Zooming in on the Julia Set](https://cdn.hackclub.com/01a2b4a3-f2c8-79a4-ab2d-993aeebe9368/julia_fractal_zoom.gif)
 
 Your final script should look like this:
 
@@ -1369,15 +1369,15 @@ There are all kinds of fractals.
 
 You can make fractal trees:
 
-![An animated fractal tree](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/fractal_tree.gif)
+![An animated fractal tree](https://cdn.hackclub.com/01a2b4a3-f96c-73bd-8311-8933034ed3cc/fractal_tree.gif)
 
 Or how about some [3D fractals](http://www.mandelbulb.com/):
 
-![The Mandelbulb 3D fractal](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/mandelbulb.jpg)
+![The Mandelbulb 3D fractal](https://cdn.hackclub.com/01a2b4a4-011b-71ea-9ecd-4a4c20d772c1/mandelbulb.jpg)
 
 You can even grow [broccoli with fractals](https://en.wikipedia.org/wiki/Romanesco_broccoli) (yes this is real broccoli that you can buy at some supermarkets):
 
-![An image of romanesco broccoli](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/julia_fractals/img/fractal_broccoli.jpg)
+![An image of romanesco broccoli](https://cdn.hackclub.com/01a2b4a4-0aaa-7ecd-aa4b-ea957e5c8ae9/fractal_broccoli.jpg)
 
 But fractals are just the beginning of what you can do with complex numbers. Complex numbers are _essential_ to everything from quantum physics to guitar amplifiers.
 

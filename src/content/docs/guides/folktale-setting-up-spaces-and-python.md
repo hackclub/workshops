@@ -24,7 +24,7 @@ Code is just text with a bunch of fancy rules telling a computer what to do. Sin
 
 Click the big "Get Started" button on the homepage of [spaces.hackclub.com](https://spaces.hackclub.com). Choose the "Continue with Hack Club" signup option, which will prompt you to sign in and authorize with the Hack Club Auth account that you just created.
 
-![Hack Club Spaces login](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/7-space-login.png)
+![Hack Club Spaces login](https://cdn.hackclub.com/01a2b496-6d1d-7a5f-b54a-4551769e82a8/7-space-login.png)
 
 Now, you should be in the Spaces dashboard. It's time to make our coding environment!
 
@@ -34,13 +34,13 @@ Click the "+ Create New Space" button. Set the three fields there like this:
 - **Password**: Pick a password that you can remember
 - **Home Directory**: Setting this will let you pick the name of your project. This field should be set to `/config/PROJECTNAME`, but swap out PROJECTNAME here with whatever you'll want to call your project.
 
-![Create a new Space](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/11-create-space.png)
+![Create a new Space](https://cdn.hackclub.com/01a2b496-753b-7358-a690-14530c47ed37/11-create-space.png)
 
 If your identity is successfully verified in Hack Club Auth, Spaces should let you click the big "Create Space" button!
 
-![Verify your identity](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/6-idv.png)
+![Verify your identity](https://cdn.hackclub.com/01a2b496-7c56-7c2f-86ac-1e71319628eb/6-idv.png)
 
-![Open the new Space](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/13-open-space.png)
+![Open the new Space](https://cdn.hackclub.com/01a2b496-8548-751c-82e7-3e4b6bf2f1c3/13-open-space.png)
 
 If all goes well, you should see a card with a blue "Open" button. Click it!
 
@@ -50,16 +50,16 @@ First, close out a bit of the clutter. I would X out of the notification at the 
 
 Look in the bottom left corner. You might see a "Restricted Mode" card there. If you click it, it'll open up a window where you can trust the folder. You'll need to do this to access needed features.
 
-![Trust the folder](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/14-trust-folder.png)
+![Trust the folder](https://cdn.hackclub.com/01a2b496-8d54-7085-bfb4-91a4611da9aa/14-trust-folder.png)
 
 If you don't like light theme, you can switch to dark. First open the Command Palette (this lets you run special editor commands) by either pressing F1 or clicking the three-lines (☰) and going to View > Command Palette. Search "Toggle theme" and select the option that reads "Preferences: Toggle between Light/Dark Themes".
 
-![Open the Command Palette](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/17-open-cmd.png)
-![Change the theme](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/18-change-theme.png)
+![Open the Command Palette](https://cdn.hackclub.com/01a2b496-9440-736d-bccf-0a1cd3fea563/17-open-cmd.png)
+![Change the theme](https://cdn.hackclub.com/01a2b496-9cc4-7beb-816e-1f15e808c68a/18-change-theme.png)
 
 At some point, you might get some reconnection errors with the instance popping up on your screen. Go back to the Hack Club Spaces dashboard, click "Start", and then click "Open".
 
-![Start the Space again](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/12-start-space.png)
+![Start the Space again](https://cdn.hackclub.com/01a2b496-a592-7daa-9798-6fcffc3bf72b/12-start-space.png)
 
 Now, think back to earlier in this section when we were learning about the special software that turns our rules-based text into something that a computer can understand. We'll actually set that up now. I'm going to throw a few definitions at you:
 
@@ -71,15 +71,15 @@ Thankfully, the Visual Studio Code instance you're looking at right now in Hack 
 
 1. Go to the Extensions tab by clicking the button in the sidebar with four squares but one is rotated, or doing Ctrl + Shift + X.
 
-   ![Open the Extensions tab](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/19-extensions-tab.png)
+   ![Open the Extensions tab](https://cdn.hackclub.com/01a2b496-aed0-7602-9c46-a1ace58ad2d0/19-extensions-tab.png)
 
 2. Search "python" and install the Python extension by ms-python.
 
-   ![Install the Python extension](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/20-install-python.png)
+   ![Install the Python extension](https://cdn.hackclub.com/01a2b496-b76f-7633-b4a4-51ab7a00a81c/20-install-python.png)
 
 3. Click back to the Explorer tab that you started on by clicking the two pieces of paper icon in the sidebar.
 
-   ![Return to Explorer](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/21-back-to-explorer.png)
+   ![Return to Explorer](https://cdn.hackclub.com/01a2b496-be14-7250-954c-e1cdd9440d04/21-back-to-explorer.png)
 
 4. All done! You might see a yellow warning in the bottom right corner saying something like `Select Interpreter`. You might be able to ignore this. If not, the path you should enter is `/bin/python3`.
 
@@ -89,11 +89,11 @@ For some people, step 4 has not been working and Python has not be available. If
 
 We've now set up the Python interpreter. Let's test it out!
 
-![Create a new file](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/22-new-file.png)
+![Create a new file](https://cdn.hackclub.com/01a2b496-c742-75e9-9a1d-1ab90e4763f6/22-new-file.png)
 
 Hover over your project's name in the Explorer tab. There should be a few buttons that pop up. The one furthest on the left lets you create a new file, click it. Name your file `game.py`.
 
-![Name the file](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/23-rename-file.png)
+![Name the file](https://cdn.hackclub.com/01a2b496-d07a-75a1-b8e0-03e7491e06ef/23-rename-file.png)
 
 Let's put some code in there. This will follow Python's rules and correspond to a specific instruction the computer will handle. We'll look at this in more detail in the next chapter, so for now, just type out this code to make sure everything's working:
 
@@ -103,8 +103,8 @@ print("Hello, world!")
 
 For all code snippets in this guide, I would encourage you to type them out yourself rather than copy-pasting. This will help you retain the Python code better.
 
-![Run the Python file](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/24-run-file.png)
+![Run the Python file](https://cdn.hackclub.com/01a2b496-d776-7763-8a2e-932eec2c23d7/24-run-file.png)
 
 Visual Studio Code also makes it pretty easy to run the Python interpreter on this bit of code. Click the triangular play button in the top right corner, and you should see the words "Hello, world!" be printed out in the window that popped up at the bottom of your screen. There will be some other scary looking text, this is the command that the play button ran. Just focus on the "Hello World" bit, that's the important one.
 
-![Hello world output](https://raw.githubusercontent.com/hackclub/folktale/main/guide/images/25-helloworld-output.png)
+![Hello world output](https://cdn.hackclub.com/01a2b496-e076-7862-b828-5b55b1967dfd/25-helloworld-output.png)

@@ -16,7 +16,7 @@ imported: true
 
 In this guide, you will write your own text adventure using Ren'Py, a free tool made for exactly this. You do not need any coding experience or any art skills to start. By the end (about 2-3 hours), you will have a real, playable story with choices that change what happens, saved safely on GitHub the whole way through.
 
-![a Ren'Py visual novel being played](https://snowglobe.hackclub.com/imgs/screenshot.jpg)
+![a Ren'Py visual novel being played](https://cdn.hackclub.com/01a2b495-5e6c-73aa-b201-e24c7d6b1962/screenshot.jpg)
 
 A few things worth having open in another tab as you go:
 

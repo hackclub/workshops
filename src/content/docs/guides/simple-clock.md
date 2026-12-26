@@ -48,7 +48,7 @@ You should see something like the following:
 
 ## Part 3: Inspecting The Default Files
 
-![Image](https://media.giphy.com/media/3o7bufkPz3LRof205G/giphy.gif)
+![Image](https://cdn.hackclub.com/01a2b495-7faa-7728-a4dc-d6fdddec8393/giphy.gif)
 
 ### 1) The HTML file
 
@@ -288,7 +288,7 @@ Here's what we have so far:
 - We built the display of the clock with CSS.
 - Now with JavaScript, we will build the functionality of the clock.
 
-![Image](https://media.giphy.com/media/oymRJRRiiPaVzDnIF1/giphy.gif)
+![Image](https://cdn.hackclub.com/01a2b495-8b5b-7b40-9f8c-74b8a00ee83a/giphy.gif)
 
 ## 3) JavaScript
 
@@ -335,7 +335,7 @@ const seconds = currentTime.getSeconds()
 
 Now, if we want the hands to rotate, we can't simply feed the current time to it. We'll need to convert the current values into degrees and then do the transition. Time to do some maths!
 
-![Image](https://media.giphy.com/media/26gR0YFZxWbnUPtMA/giphy.gif)
+![Image](https://cdn.hackclub.com/01a2b495-948f-74b9-9e71-cc949ace622e/giphy.gif)
 
 Code:
 
@@ -526,7 +526,7 @@ setDate()
 
 **And congratulations! You just built a clock using nearly 30 lines of JavaScript!**
 
-![Image](https://media.giphy.com/media/TdfyKrN7HGTIY/giphy.gif)
+![Image](https://cdn.hackclub.com/01a2b48f-dc36-72ca-92b9-4c2fc7342573/giphy.gif)
 
 ## Part 5: The End
 

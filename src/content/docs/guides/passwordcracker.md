@@ -48,7 +48,7 @@ You can use the final source code to cross-check your source code!
 
 The questions that would be arising in your mind would be that will this thing be a universal solution to cracking passwords? How the heck would it even be working?
 
-![i take your questions gif](https://media.giphy.com/media/xT5LMB2WiOdjpB7K4o/giphy.gif)
+![i take your questions gif](https://cdn.hackclub.com/01a2b495-05a4-7381-b57a-f92066bef9f4/giphy.gif)
 
 Okay, so before I answer thess questions, I want to introduce you to some concepts. After going through these concepts you yourself would be able to answer all your questions.
 
@@ -60,7 +60,7 @@ Brute Force technique is a technique in which we check all the possible solution
 
 In short, think that we have a list of passwords that we think can be someone’s password, then we try all of these passwords until unless we find the right one. Bizzare right? I know it sounds really inefficient but this solution is being used already with some efficiency improvements to it ( check [Appendix](#Appendix)  )  also thanks to Moore's Law that with increasing computing power the solution is becoming more and more efficient.
 
-![I see GIF](https://media.giphy.com/media/RGRkDWsTGvdUaQTO0z/giphy.gif)
+![I see GIF](https://cdn.hackclub.com/01a2b488-a7bc-7c2c-8edf-8e2a2ed92c69/giphy.gif)
 
 So, to conclude we will loop through a list of guess passwords ( but some other steps are also involved )  till any guess password matches the one we are looking for! In the later section of the workshop, I will share methods to make this guessing yield more accurate results.
 
@@ -122,7 +122,7 @@ I believe giving people real-life scenarios while doing Hacking workshops make t
 
 - Now, you are really smart and you know you can Bruteforce the database via a wordlist that you have! Now the Hack begins!
 
-<img src="https://media.giphy.com/media/F1ZR9NJoNMmLWynn2M/giphy.gif" alt="get started gif" />
+<img src="https://cdn.hackclub.com/01a2b495-137f-7e45-85a4-43d768e04812/giphy.gif" alt="get started gif" />
 <br/>
 <br/>
 
@@ -258,7 +258,7 @@ Here  the following is happening:
 Congratulations! You have successfully completed the journey of making this password cracker. I am checking the cracker to crack for hash of **“henry”** as a password but you can make it whatever you want.  
 
 
-![crazy image](https://workshops.hackclub.com/content/workshops/hackide/img/awesome.gif)
+![crazy image](https://cdn.hackclub.com/01a2b488-7ec9-7f39-b9ef-b2065bc2d3f4/awesome.gif)
 
 Now, this password cracker will be able to crack almost all dumb passwords that you can think of. These are passwords that people who are in a hurry to create an account or who don’t take security seriously keep ( I am definitely sure you know such people ).
 

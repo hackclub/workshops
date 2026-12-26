@@ -46,7 +46,7 @@ Now click the "Bot" tab on the right side of your screen.
 Click "Add Bot" to generate a bot token. This identifies the bot. Give it to nobody!
 <img src="https://cdn.hackclub.com/01a28fea-19bc-7566-b480-bceea5eafcde/0screenshot__1382_.png" width="900" alt="Bot Token">
 
-<img src="https://media4.giphy.com/media/pvl3qUsgblNOo/200.gif" width="380" alt="Zelda Gif">
+<img src="https://cdn.hackclub.com/01a2b487-ed23-78b3-ab2c-cd0a35ce9857/200.gif" width="380" alt="Zelda Gif">
 
 ## Repl.it Setup
 
@@ -64,7 +64,7 @@ Make sure to set it to private. You'll be adding sensitive information to this p
 
 Let's start coding!
 
-<img src="https://media1.tenor.com/images/d17514e2c03ec6b0e67ba7f18439a011/tenor.gif" width="380" alt="Shawn Sheep Gif">
+<img src="https://cdn.hackclub.com/01a2b487-fa68-7f43-8b73-263c2975a10f/tenor.gif" width="380" alt="Shawn Sheep Gif">
 
 You should see a file called `index.js`. This is where you'll write the code for the bot.
 
@@ -127,7 +127,7 @@ This code lets you know the bot is on when you run it.
 
 Yay! We've successfully completed our initial setup!
 
-<img src="https://i.pinimg.com/originals/ca/38/b8/ca38b8f7e096956f258d406a7820c7ba.gif" width="380" alt="Snoopy Gif">
+<img src="https://cdn.hackclub.com/01a2b487-fc95-755d-9a91-29c65b4ba1f3/ca38b8f7e096956f258d406a7820c7ba.gif" width="380" alt="Snoopy Gif">
 
 Now let's start with a command that allows you to add your own custom messages. The user will provide a key that the message will be saved to and the message itself.
 
@@ -226,7 +226,7 @@ Yay! The `!write` command is done!
 
 ## Get Command
 
-<img src="https://media2.giphy.com/media/xT9DPiHFM8Iy3hiC3e/giphy.gif" width="380" alt="Spongebob Gif">
+<img src="https://cdn.hackclub.com/01a2b487-fd12-7c4b-8795-cc96fce0736c/giphy.gif" width="380" alt="Spongebob Gif">
 
 Now let's do the `!get` command. This allows you to get the message you saved!
 
@@ -250,7 +250,7 @@ client.on('message', (message) => {
 
 ## Delete Command
 
-<img src="https://media3.giphy.com/media/26xBIUj4Y6K2LcIz6/source.gif" width="380" alt="Delete Gif">
+<img src="https://cdn.hackclub.com/01a2b488-00c9-7e70-83c2-7302df3c69ae/source.gif" width="380" alt="Delete Gif">
 
 Now, let's write a command to delete a message.
 
@@ -277,7 +277,7 @@ client.on('message', (message) => {
 
 ## List Command
 
-<img src="https://media1.giphy.com/media/j2wpZyLy2s70ul4TKo/giphy-downsized-medium.gif" width="380" alt="List Gif">
+<img src="https://cdn.hackclub.com/01a2b488-027d-7108-8af8-2a51105f0757/giphy-downsized-medium.gif" width="380" alt="List Gif">
 
 Now let's allow the user to get the list of all their saved messages.
 
@@ -306,7 +306,7 @@ client.on('message', (message) => {
 
 ## Help Command
 
-![Help Gif](https://media1.tenor.com/images/361687b43fe908864be1cffd6beda642/tenor.gif?itemid=16034496)
+![Help Gif](https://cdn.hackclub.com/01a2b487-ec14-708a-aa33-c2f009b08eaf/tenor.gif)
 
 Finally, let's create a help command that allows the user to see all the available commands.
 

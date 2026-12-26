@@ -11,7 +11,7 @@ category: "Websites and CSS"
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://files.slack.com/files-pri/T0266FRGM-F01C8MC9L14/image_from_ios.jpg?pub_secret=b727cbb188"
+thumbnail: "https://cdn.hackclub.com/01a2b494-fc81-749f-8513-93013577881c/image_from_ios.jpg"
 imported: true
 ---
 

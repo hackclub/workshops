@@ -66,7 +66,7 @@ const renderTurtles = drawTurtles;
 
 **_Georg Nees_** was a pioneer of digital art, responsible for interesting works like Cubic Disarray.
 
-<img alt="cubic disarray" src="https://cloud-r9jbhouts-hack-club-bot.vercel.app/0im.webp" width="512"/>
+<img alt="cubic disarray" src="https://cdn.hackclub.com/01a2b487-7d5b-7576-a8b8-6de06348b084/0im.webp" width="512"/>
 
 Let's try to recreate this in the Blot editor. A good first step to reverse engineering any artwork is to break it down into the obvious components. There's a grid of squares, and the squares closer to the bottom seem to be rotated more and more.
 
@@ -133,4 +133,4 @@ for (let x = 0; x < size; x++) {
 
 And, you're done! The final result should look something like this in the editor:
 
-<img src="https://cloud-ot8pxbd0h-hack-club-bot.vercel.app/0image.png" width="512"/>
+<img src="https://cdn.hackclub.com/01a2b487-7e19-7085-8e48-17b9c7375f35/0image.png" width="512"/>

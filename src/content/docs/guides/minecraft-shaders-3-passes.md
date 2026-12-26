@@ -22,7 +22,7 @@ All of them are rendered by different **programs**, known as **geometry buffers*
 
 Let's take this unassuming sheep, for example.
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/03/sheep-normal.png" width="65%" />
+<img src="https://cdn.hackclub.com/01a2b4a6-9e60-76fc-89a0-48117e2107a9/sheep-normal.png" width="65%" />
 
 Let's go to the **entities g-buffer**. This g-buffer renders - you've guessed it, entities! It's contained in `gbuffers_entities.fsh` and `gbuffers_entities.vsh`.
 
@@ -57,7 +57,7 @@ void main() {
 
 We're telling the shader to **always** set the red value of the sheep to be 100% (`1.0`). And, lo and behold...
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/03/sheep-red.png" width="65%" />
+<img src="https://cdn.hackclub.com/01a2b4a6-a7c9-79fc-a16b-6819f0e7a534/sheep-red.png" width="65%" />
 
 Our sheep is indeed red! Let's go over the vertex shader as well.
 
@@ -79,7 +79,7 @@ void main() {
 
 We're dividing the position of each vertex by half, making them go closer to the entity's origin.
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/03/sheep-small.png" width="65%" />
+<img src="https://cdn.hackclub.com/01a2b4a6-b11e-7e7f-9322-9210bca43dcd/sheep-small.png" width="65%" />
 
 ...thus making the sheep small! And thus - each `.fsh` and `.vsh` file (or **program**) determines how a given layer is rendered. Usually, these programs are executed in this sequence:
 
@@ -106,7 +106,7 @@ Using uniforms, we can get information from the game world from the GPU. There a
 ## Texture atlases
 Minecraft is smart about textures - instead of swapping out textures for thousands of different blocks in the world, it uses *just one*. This one big texture is called an **atlas** - basically, a couple of smaller textures in a trench coat! Go take a look:
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/03/textureatlas.webp" />
+<img src="https://cdn.hackclub.com/01a2b4a6-b8f4-7525-9a57-bbe6c4a2ba5f/textureatlas.webp" />
 
 So, when Minecraft wants to change the type of a block, it just needs to shift the coordinate *in* the texture. It's hella fast!
 
@@ -141,7 +141,7 @@ This is pretty darn important, as light levels are encoded in the **vertices**. 
 
 ## Light levels
 Take a look at this torch:
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/03/torch.png" />
+<img src="https://cdn.hackclub.com/01a2b4a6-c087-7c31-842b-2ef866c5289f/torch.png" />
 
 Notice how the light levels decrease the further we go from the torch. Minecraft stores the light levels in the *vertices themselves!* In our template, we already are fetching light levels from the vertices to the `lmcoord` output. Let's open up `gbuffers_terrain.fsh` to take a look:
 
@@ -172,7 +172,7 @@ void main() {
 
 ...reload, and take a look:
 
-<img src="https://raw.githubusercontent.com/hackclub/lumen/main/public/img/guide/03/lmcoord.png" />
+<img src="https://cdn.hackclub.com/01a2b4a6-ca27-7e58-b605-588b0cd04855/lmcoord.png" />
 
 So - `lmcoord` is a vector that gives us the light levels. We have the light level emitted by blocks (torches, furnaces, etc...) in X, and the sky light level (decreases when we are e.g. in a cave) in Y.
 

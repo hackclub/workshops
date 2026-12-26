@@ -37,7 +37,7 @@ Open the Asset Store tab, search for Wakatime, and install “Godot Super Wakati
 
 Then enable the plugin. Go to **Project > Project Settings > Plugins**, find “Godot Super Wakatime” in the list, and tick its Enabled checkbox.
 
-![Godot's Project Settings window on the Plugins tab, with Godot Super-Wakatime listed and its Enabled checkbox ticked.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/plugins-tab-enabled.webp)
+![Godot's Project Settings window on the Plugins tab, with Godot Super-Wakatime listed and its Enabled checkbox ticked.](https://cdn.hackclub.com/01a2b4a8-db15-75fd-897e-b9b9fdf2b11a/plugins-tab-enabled.webp)
 
 If needed, set up Hackatime by following [its quick start](https://hackatime.hackclub.com/docs/getting-started/quick-start)
 
@@ -55,17 +55,17 @@ open [https://github.com/new](https://github.com/new) to create a new repository
 
 open your project folder in the terminal, you can do that by navigating to your project folder in Finder, and right clicking on it in the path bar and selecting ‘Open in terminal’
 
-![Finder's View menu, with Show Path Bar highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/finder-show-path-bar.webp)
+![Finder's View menu, with Show Path Bar highlighted.](https://cdn.hackclub.com/01a2b4a8-e1b3-7311-ac1f-9eeaf24138ad/finder-show-path-bar.webp)
 
  
 
-![A Finder window of the my-very-cool-pet folder. The folder is right-clicked in the path bar at the bottom, and Open in Terminal is highlighted in the menu.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/finder-open-in-terminal.webp)
+![A Finder window of the my-very-cool-pet folder. The folder is right-clicked in the path bar at the bottom, and Open in Terminal is highlighted in the menu.](https://cdn.hackclub.com/01a2b4a8-ea15-7b6e-a2fe-9a6719352e83/finder-open-in-terminal.webp)
 
 #### Windows
 
 open your project folder in the terminal, you can do that by navigating to your project folder in the file explorer, holding down Shift, and then right clicking to open a context menu, and then click open in Terminal.
 
-![File Explorer in an empty folder, with its right-click menu open and Open in Terminal in the list.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/explorer-open-in-terminal.webp)
+![File Explorer in an empty folder, with its right-click menu open and Open in Terminal in the list.](https://cdn.hackclub.com/01a2b4a8-f267-7c41-b426-299ac3a806c8/explorer-open-in-terminal.webp)
 
 #### Linux
 
@@ -134,7 +134,7 @@ Drag the CollisionShape2D node onto the Area2D node so the CollisionShape2D node
 
 Once you’ve done that your scene tree should look like this.
 
-![The scene tree: Node2D, with AnimatedSprite2D and Area2D under it, and CollisionShape2D under Area2D.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/scene-tree.webp)
+![The scene tree: Node2D, with AnimatedSprite2D and Area2D under it, and CollisionShape2D under Area2D.](https://cdn.hackclub.com/01a2b4a8-f9b5-763e-a633-df93031628f8/scene-tree.webp)
 
 ### Let's make the scene transparent!
 
@@ -144,7 +144,7 @@ to do this we need to adjust the project’s settings.
 
 Click Project > Project Settings…
 
-![Godot's Project menu, with Project Settings… at the top.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/project-settings-menu.webp)
+![Godot's Project menu, with Project Settings… at the top.](https://cdn.hackclub.com/01a2b4a9-032e-7271-8784-0a35f6a1f5f9/project-settings-menu.webp)
 
 make sure the **Advanced Settings** toggle in the top right of Project Settings is on, or some of the settings below won’t show up.
 
@@ -160,19 +160,19 @@ make sure
 
 are on
 
-![Project Settings at Display, Window: Viewport Width and Viewport Height are 200, and Borderless, Always on Top, and Transparent are on.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/window-settings.webp)
+![Project Settings at Display, Window: Viewport Width and Viewport Height are 200, and Borderless, Always on Top, and Transparent are on.](https://cdn.hackclub.com/01a2b4a9-09a3-70b4-9a35-7767de1b01f6/window-settings.webp)
 
 Then search for **Per Pixel**, select Window and enable Per Pixel Transparency
 
-![Project Settings searched for per Pixel, with Window selected and Per Pixel Transparency, Allowed, on.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/per-pixel-transparency.webp)
+![Project Settings searched for per Pixel, with Window selected and Per Pixel Transparency, Allowed, on.](https://cdn.hackclub.com/01a2b4a9-12ee-776d-95d6-a7df105453a9/per-pixel-transparency.webp)
 
 once you’ve done that search for **Rendering** in the top bar, select Viewport and enable Transparent Background
 
-![Project Settings searched for Rendering, with Viewport selected and Transparent Background on.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/transparent-background.webp)
+![Project Settings searched for Rendering, with Viewport selected and Transparent Background on.](https://cdn.hackclub.com/01a2b4a9-1924-7016-a1e3-15007b3d3657/transparent-background.webp)
 
 You’ll see a pop up at the bottom prompting to save & restart. Click the button and wait for Godot to restart
 
-![The bar at the bottom of Project Settings: Changed settings will be applied to the editor after restarting, and a Save & Restart button.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/save-and-restart.webp)
+![The bar at the bottom of Project Settings: Changed settings will be applied to the editor after restarting, and a Save & Restart button.](https://cdn.hackclub.com/01a2b4a9-2156-7db8-8cb9-7df970186eae/save-and-restart.webp)
 
 ## Art and script
 
@@ -188,7 +188,7 @@ import your pet’s assets into your project’s FileSystem, you can do this by 
 
 To add animations, select AnimatedSprite2D in the Scene tree in the top left,
 
-![The Scene tree with AnimatedSprite2D selected.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/animated-sprite-selected.webp)
+![The Scene tree with AnimatedSprite2D selected.](https://cdn.hackclub.com/01a2b4a9-2b21-792e-ae5a-032991681e05/animated-sprite-selected.webp)
 
 Add a new SpriteFrames resource to the AnimatedSprite2D on the right in the inspector
 
@@ -202,7 +202,7 @@ Slice your Sprite Sheet, and rename the animation.
 
 Add more animations for each state your pet has, I’m going to make Walk, and Idle
 
-![The Animations list with one animation, Walk, under the Add Animation button.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/walk-animation.webp)
+![The Animations list with one animation, Walk, under the Add Animation button.](https://cdn.hackclub.com/01a2b4a9-345e-7cc7-83fc-d00e6a9eb538/walk-animation.webp)
 
 Click play to see your animation!
 
@@ -255,13 +255,13 @@ func _physics_process(delta: float) -> void:
 
 Press <kbd>Cmd B</kbd> on macOS or <kbd>F5</kbd> on Windows and Linux to test it out!
 
-![The Godot editor with the script open and the game running in a small window inside the editor, the crow on a checkerboard, and the Output panel printing (5.0, 0.0) over and over.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/embedded-game.webp)
+![The Godot editor with the script open and the game running in a small window inside the editor, the crow on a checkerboard, and the Output panel printing (5.0, 0.0) over and over.](https://cdn.hackclub.com/01a2b4a9-3ab0-779f-959a-34687b5de888/embedded-game.webp)
 
 and you will see it do…. nothing
 
 This is because Godot embeds your project by default, and the DisplayServer doesn’t work when it’s embedded.
 
-![The embedded game's three dot menu, with Embed Game on Next Play turned off.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/embed-game-off.webp)
+![The embedded game's three dot menu, with Embed Game on Next Play turned off.](https://cdn.hackclub.com/01a2b4a9-43e4-7bfe-956a-c0a9e627368a/embed-game-off.webp)
 
 under the 3 dot menu on the right of the embedded player, disable ‘Embed Game on Next Play’
 
@@ -504,7 +504,7 @@ To publish your pet, we need to export your project as a downloadable app and pu
 
 The first step is to install Godot's export templates. Open **Editor > Manage Export Templates…**
 
-![Godot's Editor menu, open, with Manage Export Templates… highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/export-templates.webp)
+![Godot's Editor menu, open, with Manage Export Templates… highlighted.](https://cdn.hackclub.com/01a2b4a9-4d6e-7430-9dbd-10d7406834af/export-templates.webp)
 
 We're exporting for desktop, so select Desktop. When you have the platform you want to publish to selected, click **Install Selected Templates**.
 
@@ -512,27 +512,27 @@ We're exporting for desktop, so select Desktop. When you have the platform you w
 
 They should then install and show up under the Installed Templates menu.
 
-![Godot's Installed Templates list, with the Windows and Linux templates in it.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/installed-templates.webp)
+![Godot's Installed Templates list, with the Windows and Linux templates in it.](https://cdn.hackclub.com/01a2b4a9-55b3-7b2c-a03b-9e7eea99fef7/installed-templates.webp)
 
 You can now export your project! Open the export menu under **Project > Export…**
 
-![Godot's Project menu, open, with Export… highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/export-button.webp)
+![Godot's Project menu, open, with Export… highlighted.](https://cdn.hackclub.com/01a2b4a9-5eff-74dc-bba1-5848bd9df8ac/export-button.webp)
 
 To export for Windows, in the Export window click **Add… > Windows Desktop**.
 
-![The Add… list in Godot's Export window: Android, iOS, Linux, macOS, visionOS, Web, and Windows Desktop, which is highlighted.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/add-windows.webp)
+![The Add… list in Godot's Export window: Android, iOS, Linux, macOS, visionOS, Web, and Windows Desktop, which is highlighted.](https://cdn.hackclub.com/01a2b4a9-6552-75d0-9da5-194d6cb6e2d3/add-windows.webp)
 
 Turn on **Embed PCK** so the project is only one file.
 
-![The Windows Desktop preset in Godot's Export window, with Embed PCK turned on under Binary Format.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/embed-pck.webp)
+![The Windows Desktop preset in Godot's Export window, with Embed PCK turned on under Binary Format.](https://cdn.hackclub.com/01a2b4a9-6da0-71cb-a74d-4f65cbfecd45/embed-pck.webp)
 
 And then click **Export Project…**
 
-![The Export Project… button at the bottom of Godot's Export window.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/export-project-1.webp)
+![The Export Project… button at the bottom of Godot's Export window.](https://cdn.hackclub.com/01a2b4a9-73e1-721c-aff3-ece446337496/export-project-1.webp)
 
  
 
-![Godot's save window for the export, with Export With Debug off, and Cancel and Save buttons.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/export-project-2.webp)
+![Godot's save window for the export, with Export With Debug off, and Cancel and Save buttons.](https://cdn.hackclub.com/01a2b4a9-7a42-762f-adc8-becc035386ff/export-project-2.webp)
 
 Export to your Downloads, or somewhere else temporary, because you don't want this in your project folder.
 
@@ -542,11 +542,11 @@ Export to your Downloads, or somewhere else temporary, because you don't want th
 2.  Open the creator dashboard at [itch.io/dashboard](https://itch.io/dashboard)
 3.  And create a new project.
 
-![The Create new project button on itch.io's creator dashboard.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/itch-new-project.webp)
+![The Create new project button on itch.io's creator dashboard.](https://cdn.hackclub.com/01a2b4a9-82b3-7316-9caf-5f581f8bf3ee/itch-new-project.webp)
 
 Fill it out!!!! Add a cover image, a tagline, a name and screenshots for the world to see.
 
-![itch.io's new project page, filled out with the title Crow pet, a tagline, a cover image of a crow over a green hill, and an Add screenshots button.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/itch-fill-out.webp)
+![itch.io's new project page, filled out with the title Crow pet, a tagline, a cover image of a crow over a green hill, and an Add screenshots button.](https://cdn.hackclub.com/01a2b4a9-8afd-77ac-9449-392f18605eca/itch-fill-out.webp)
 
 Scroll down and upload the playable files.
 
@@ -554,4 +554,4 @@ Scroll down and upload the playable files.
 
 And then set the visibility to public.
 
-![itch.io's Visibility and access setting, with Public selected.](https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/itch-visibility.webp)
+![itch.io's Visibility and access setting, with Public selected.](https://cdn.hackclub.com/01a2b4a9-9346-769c-b33e-a95e4ed2a4e7/itch-visibility.webp)

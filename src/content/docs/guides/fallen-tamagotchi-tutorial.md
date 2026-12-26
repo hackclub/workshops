@@ -143,7 +143,7 @@ Most symbols won't label every pin with its function (SDA, SCL, MOSI, etc.); the
 
 I then connect GND to GND, 5V to +5V, +3V3 to 3V3, and BAT to +BATT as shown below:
 
-![Power connections](https://files.catbox.moe/kgmyi6.png)
+![Power connections](https://cdn.hackclub.com/01a2b488-48a7-73c7-98ea-106d39549ec6/kgmyi6.png)
 
 <h2 id="what-is-5v-what-is-gnd-what-is-3v3">What is 5V? What is GND? What is 3V3?</h2>
 
@@ -188,7 +188,7 @@ I then connect GND to GND, 5V to +5V, +3V3 to 3V3, and BAT to +BATT as shown bel
 
 **Why didn't I connect the top pads?**
 
-![](https://files.catbox.moe/ozimcj.png)
+![](https://cdn.hackclub.com/01a2b488-5710-7d16-97b8-111bf76f4735/ozimcj.png)
 
 I didn't connect them because I don't need JTAG debugging for this project. A JTAG debug cable is a special cable that connects your computer to these pads, letting you pause your program mid-run and inspect exactly what's happening inside the chip line by line. USB-C handles everything we need here.
 
@@ -218,7 +218,7 @@ I checked the [datasheet](https://www.lcsc.com/datasheet/C5248080.pdf) attached 
 
 So I connected it like this:
 
-![](https://files.catbox.moe/34nu2g.png)
+![](https://cdn.hackclub.com/01a2b488-628e-7fe0-ab2c-08679777140f/34nu2g.png)
 
 <h3 id="adding-buttons">Adding Buttons</h3>
 
@@ -232,7 +232,7 @@ What does "active-low" mean?
 
 Each button connects one side to **GND** and the other to a **GPIO pin** with the XIAO's **internal pull‑up** enabled. This makes the pin read **HIGH** when the button is idle, and **LOW** when the button is pressed.
 
-![](https://files.catbox.moe/bclgxg.png)
+![](https://cdn.hackclub.com/01a2b488-7bbd-72ce-94c8-bf91081231ad/bclgxg.png)
 
 What is a GPIO pin?
 
@@ -244,7 +244,7 @@ I also added a buzzer from [here](https://www.lcsc.com/product-detail/C49246964.
 
 The buzzer is wired with one pin to a GPIO output and the other to GND, letting the GPIO drive it with a square‑wave tone.
 
-![](https://files.catbox.moe/4ksaud.png)
+![](https://cdn.hackclub.com/01a2b488-8fb7-752d-aad3-4083028461f8/4ksaud.png)
 
 <h3 id="power--battery-setup">Power &amp; Battery Setup</h3>
 
@@ -254,13 +254,13 @@ The XIAO ESP32C3 has built-in battery charging, so all you need to do is connect
 
 BAT is connected only to the battery because it is a dedicated charging pin, separate from the main 3.3V power rail. GND however is shared across everything on the board, since all components need a common ground reference to work correctly.
 
-![](https://files.catbox.moe/wbgbys.png)
+![](https://cdn.hackclub.com/01a2b488-9f94-7c31-8588-7dd70e8795ec/wbgbys.png)
 
 > **Don't forget to place no-connect flags where there aren't connections!**
 
 Press `Q` → click the pin to place the no-connect flag
 
-![](https://files.catbox.moe/3dtovm.png)
+![](https://cdn.hackclub.com/01a2b488-ab8c-7780-881c-1e2a2ad80f59/3dtovm.png)
 
 > **Note:** In schematics, inputs are generally placed on the left and outputs on the right. This is a common convention that makes your schematic easier to read, since signal flow goes left to right just like reading a book. You don't have to follow this strictly, but it is good practice to keep things consistent!
 
@@ -278,7 +278,7 @@ Then assign the corresponding EasyEDA / OPL parts! For the buttons, import from 
 4. **XIAO:** I use the combined SMD and DIP footprint from the [footprint library](https://files.seeedstudio.com/wiki/XIAO-KiCad-Library/New_XIAO_Series_Footprints.zip) linked earlier. I will later modify the footprint so the SMD pads are through-hole, allowing me to solder the XIAO directly by melting solder into the pads. The name of this footprint is `XIAO-ESP32-C3-DIP-SMD`.
 5. **OLED:** Imported from EasyEDA using the link from earlier.
 
-![Footprint assignment](https://files.catbox.moe/mfchm6.png)
+![Footprint assignment](https://cdn.hackclub.com/01a2b488-b527-7859-ad3d-fb73f57a8553/mfchm6.png)
 
 Now, press this and open the PCB viewer:
 
@@ -343,7 +343,7 @@ What are ratlines?
 
 Here's what I ended up with!
 
-![](https://files.catbox.moe/hww8o3.png)
+![](https://cdn.hackclub.com/01a2b488-c020-71f3-8ab1-669f9260f934/hww8o3.png)
 
 ---
 
@@ -419,7 +419,7 @@ The footprint will refresh with the corrected pad numbering: one net on Side A, 
 
 We do something similar to the XIAO footprint.
 
-![Xiao](https://files.catbox.moe/5e2aze.png)
+![Xiao](https://cdn.hackclub.com/01a2b488-cf8f-7256-8d64-1dbbc3c73bb8/5e2aze.png)
 
 Double click each BAT pad, set it to through-hole (THT), and give it a drill diameter of 0.889mm.
 
@@ -427,7 +427,7 @@ Double click each BAT pad, set it to through-hole (THT), and give it a drill dia
 
 You may also notice that similar to the buttons, the pin numbers are wrong according to the official Seeed diagram:
 
-![Footprints](https://files.seeedstudio.com/wiki/XIAO_WiFi/back-label-6.png)
+![Footprints](https://cdn.hackclub.com/01a2b488-588b-7d61-afae-b6e23ddd3474/back-label-6.png)
 
 Fix the pin numbers to match. Keep in mind that the footprint is mirrored, so if it helps, temporarily move it to the back layer so it is oriented the same way as the diagram.
 
@@ -439,7 +439,7 @@ Here are some useful diagrams!
 
 Here is the final result:
 
-![Final result](https://user-cdn.hackclub-assets.com/019dae24-0e74-7c16-9f29-a181bbd5ce82/image.png)
+![Final result](https://cdn.hackclub.com/01a2b488-5fac-7a3b-8cf4-8d4fb16c5380/image.png)
 
 Save and update your PCB from schematic when done!
 
@@ -505,7 +505,7 @@ You may have already added some text and art to customize your board like me. If
 
 To add art, select the **Top Silkscreen Layer** or **Bottom Silkscreen Layer** in the sidebars, then use the KiCad image converter to add custom art.
 
-![KiCad image converter](https://kicad-info.s3.dualstack.us-west-2.amazonaws.com/original/3X/a/3/a3b5fba9b9455697b0d861d48a028c571ec44403.png)
+![KiCad image converter](https://cdn.hackclub.com/01a2b487-5c42-71d9-bc88-896b38e0c026/a3b5fba9b9455697b0d861d48a028c571ec44403.png)
 
 Your board is now beautiful!
 

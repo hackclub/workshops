@@ -898,7 +898,7 @@ That's the end of the `render_message` function!
 
 Give yourself a pat on the back, we're halfway done!!
 
-![Halfway done GIF](https://media.giphy.com/media/l0HlRey3XbrNJGRzi/giphy.gif)
+![Halfway done GIF](https://cdn.hackclub.com/01a2b487-ea57-7559-aca0-09ead1add75e/giphy.gif)
 
 If you want to, feel free to run your program now and try out the `poll` command (prefix is `~`). It won't work yet but the message should be printed.
 
@@ -1338,7 +1338,7 @@ And for `reaction_remove_all`, we just iterate through each vote count and set i
 
 Let's go ahead and try out all of this new stuff by hitting the run button. You should be able to add and remove reactions, having the message update as you do so. Additionally, if you try removing all reactions, it should update properly as well.
 
-![You did it! Congratulations! GIF](https://media.giphy.com/media/J5Xr9k7qK5KGRi45vp/giphy.gif)
+![You did it! Congratulations! GIF](https://cdn.hackclub.com/01a2b487-f7f1-7995-8c4c-22ff93254ba5/giphy.gif)
 
 The full code is in the [Demo](#demo) section.
 

@@ -560,7 +560,7 @@ Hello, world!
 
 Oh smokes. Our programming language is working! 🎉 🎉 🎉
 
-![](https://github.com/hackclub/dinosaurs/raw/main/party_orpheus.png)
+![](https://cdn.hackclub.com/01a2b488-32dc-7903-b514-fac60239a6cf/party_orpheus.png)
 
 Can we run that program that was at the beginning of this journey? Let's add a few more features to our standard library first and try again:
 

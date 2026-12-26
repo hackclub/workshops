@@ -17,7 +17,7 @@ imported: true
 
 For your first game, you're going to build **Coin Chase** in [LÖVE](https://love2d.org/). You play as a pink square dodging bouncing slimes and grabbing spinning coins in a walled room. Along the way you'll learn how drawing, movement, collisions, animated sprites, sound, and saving all fit together.
 
-![Coin Chase mid-game: the pink player sprite on the left, a gold coin in the center, three green slimes, dark purple walls, "Coins: 8" on the top left, and two hearts on the top right](https://raw.githubusercontent.com/hackclub/cupid/main/web/guides/first-game/images/finished.png)
+![Coin Chase mid-game: the pink player sprite on the left, a gold coin in the center, three green slimes, dark purple walls, "Coins: 8" on the top left, and two hearts on the top right](https://cdn.hackclub.com/01a2b495-2c8b-7fff-8e5b-b9d127932f50/finished.png)
 
 ## Before you start
 
@@ -65,7 +65,7 @@ end
 
 Press [[F5]] (or click **Run**) to see it in action! LÖVE calls `love.draw` 60 times a second to redraw the screen. Here, `clear` fills the background purple and `rectangle` draws a pink square in the center.
 
-![A flat pink square centered on a purple screen](https://raw.githubusercontent.com/hackclub/cupid/main/web/guides/first-game/images/step-01.png)
+![A flat pink square centered on a purple screen](https://cdn.hackclub.com/01a2b495-34d9-7b52-afe3-ca10fa65290a/step-01.png)
 
 In `love.graphics.rectangle("fill", 384, 284, 32, 32)`, the four numbers are `x`, `y` (the top-left corner), width, and height in pixels. LÖVE coordinates start at `(0, 0)` in the **top-left**, with `x` increasing right and `y` increasing *down*, so `(384, 284)` centers a 32×32 square in an 800×600 window.
 
@@ -179,7 +179,7 @@ end
 
 Run the game with [[F5]] and your sprite should appear in the center of the purple screen, ready to move around!
 
-![The pixel-art player sprite centered on the purple floor](https://raw.githubusercontent.com/hackclub/cupid/main/web/guides/first-game/images/step-03.png)
+![The pixel-art player sprite centered on the purple floor](https://cdn.hackclub.com/01a2b495-3f93-799f-91ab-33b05ac75361/step-03.png)
 
 > **Why?** `setColor` tints images too. Setting it to white (`1, 1, 1`) draws your sprite in its original colors. Try changing it to pink for a second to see the tint effect.
 
@@ -238,7 +238,7 @@ end
 
 In Lua, `ipairs(walls)` loops through an array table in order and gives you the index and the value. Using `_` ignores the index. Without resetting `setColor(1, 1, 1)` after drawing the dark purple walls, your player sprite would get tinted dark purple too.
 
-![The purple room surrounded by dark border walls, with six interior walls and the player sprite in the middle](https://raw.githubusercontent.com/hackclub/cupid/main/web/guides/first-game/images/step-04.png)
+![The purple room surrounded by dark border walls, with six interior walls and the player sprite in the middle](https://cdn.hackclub.com/01a2b495-47da-7c1f-8560-534301121053/step-04.png)
 
 Run the game and walk into a wall. You'll pass right through, since drawing a box doesn't make it solid. Let's add collision next.
 
@@ -460,7 +460,7 @@ end
 
 Run the game and chase the coin around the room. Every pickup bumps your score and drops a new coin somewhere else.
 
-![The walled room with "Coins: 2" on the top wall, the player sprite near the right, and a gold coin in the bottom-left corner](https://raw.githubusercontent.com/hackclub/cupid/main/web/guides/first-game/images/step-07.png)
+![The walled room with "Coins: 2" on the top wall, the player sprite near the right, and a gold coin in the bottom-left corner](https://cdn.hackclub.com/01a2b495-523d-77d9-8ece-c96d4937dc59/step-07.png)
 
 > **Try it:** Make each coin worth `10` points instead of `1`.
 
@@ -717,7 +717,7 @@ end
 
 While `hurtTime > 0`, `math.floor(hurtTime * 10) % 2 == 0` blinks the player every tenth of a second. In Lua, `for i = 1, hearts do` is an inclusive numeric loop.
 
-![Two green slimes bouncing in the room, a spinning coin on the left, "Coins: 4", and two hearts left](https://raw.githubusercontent.com/hackclub/cupid/main/web/guides/first-game/images/step-09.png)
+![Two green slimes bouncing in the room, a spinning coin on the left, "Coins: 4", and two hearts left](https://cdn.hackclub.com/01a2b495-59e2-78d9-afe5-3e6732f68b47/step-09.png)
 
 Try running the game and dodging the slimes while grabbing coins. If you lose all three hearts, though, nothing actually stops you yet. Let's add a title screen and a game over screen next.
 
@@ -894,7 +894,7 @@ function love.draw()
 end
 ```
 
-![The Coin Chase title screen box drawn over the room, showing the controls and a gold coin on the right](https://raw.githubusercontent.com/hackclub/cupid/main/web/guides/first-game/images/step-10.png)
+![The Coin Chase title screen box drawn over the room, showing the controls and a gold coin on the right](https://cdn.hackclub.com/01a2b495-6753-7f87-8c98-ca1dcce415b5/step-10.png)
 
 Hit [[F5]], click the game, and press [[Space]] to play through a full round! You have a complete playable game now, and the last two steps add audio and a saved high score.
 

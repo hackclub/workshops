@@ -12,7 +12,7 @@ time: "60 minutes"
 imported: true
 ---
 
-![](https://i.ibb.co/p0LHv5g/Slide-16-9-1.png)
+![](https://cdn.hackclub.com/01a2b495-c620-71f7-a0b1-8dd821a4d5f7/Slide-16-9-1.png)
 
 ## Setup
 Open the [starter code in StackBlitz](https://stackblitz.com/github/fazin-ahamed/hackclub-guides/tree/main/examples/tier-list/starter) and press **Fork** to make your own copy. It runs in your browser, so there's nothing to install.
@@ -32,7 +32,7 @@ We are going to be using [hello-pangea/dnd](https://github.com/hello-pangea/dnd)
 ## Part 1: Creating a Draggable
 We want to create our key components. The `DataCard` represents each object within the tier-list.
 
-![](https://i.ibb.co/PtVn0NT/image.png)
+![](https://cdn.hackclub.com/01a2b495-d006-7061-bc5a-2cf2cfc8b411/image.png)
 First, navigate to **components/DataCard.tsx**.
 We want to import `Draggable` from `@hello-pangea/dnd` and then define the arguments our component will take.
 ```tsx
@@ -89,7 +89,7 @@ export default function DataCard({ id, index, imageUrl }: DataCardProps) {
 
 ## Part 2: Create a Droppable
 Each tier has a droppable area where items can be moved around!
-![](https://i.ibb.co/dbMNn4D/image.png)
+![](https://cdn.hackclub.com/01a2b495-edbe-70a3-963d-7854bc46e988/image.png)
 
 In this section, we are creating a droppable container! Within that container, we are also showing the tier's items.
 First, navigate to **components/Tier.tsx**.

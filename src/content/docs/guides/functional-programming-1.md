@@ -40,7 +40,7 @@ Okay, so you have been coding for a pretty long time and you have been hearing p
 
 Do you wonder what it is? let me provide a simple and clear definition of functional programming for you.
 
-<img src="https://media.giphy.com/media/apvx5lPCPsjN6/giphy.gif"  alt="what is it GIF"/>
+<img src="https://cdn.hackclub.com/01a2b488-9226-7a8d-b0e0-113fd1a350be/giphy.gif"  alt="what is it GIF"/>
 
 Functional programming is a way of writing your programs ( a paradigm ) so that your code is:
 
@@ -53,13 +53,13 @@ Functional programming is a way of writing your programs ( a paradigm ) so that 
 
 To start with something, we deep down need a reason to get ourselves going. So, let me tell you why you need to learn functional programming.
 
-<img src="https://media.giphy.com/media/1jajMAVf2vN9KxoFfw/giphy.gif" alt="tell me why gif" width="" />
+<img src="https://cdn.hackclub.com/01a2b488-9e79-75db-986f-7def7e666b25/giphy.gif" alt="tell me why gif" width="" />
 
 We all write code and often find ourselves in messy situations. Like, we don’t understand what the flow of the program is, how is it even working, debugging almost kills most of our time.
 
 The reason why these things happen is that we lack a paradigm for our programming style. A paradigm brings order to our programming, making our programming style more predictable, easy to debug, and easy to share.
 
-<img src="https://media.giphy.com/media/RGRkDWsTGvdUaQTO0z/giphy.gif" alt="I get if GIF" width="" />
+<img src="https://cdn.hackclub.com/01a2b488-a7bc-7c2c-8edf-8e2a2ed92c69/giphy.gif" alt="I get if GIF" width="" />
 
 There are many programming paradigms like Imperative programming, Object-Oriented Programming, Functional Programming, etc.
 
@@ -71,7 +71,7 @@ People advocate their love for different programming paradigm and so do I. Funct
 
 Now, you finally know why you need to learn this programming paradigm so let’s take a deep plunge into the realm of functional programming!
 
-<img src="https://media.giphy.com/media/5zkZRNNb7WW8B9iN3Q/giphy.gif" alt="plunge gif" width="" />
+<img src="https://cdn.hackclub.com/01a2b488-b41f-740d-8aff-6ca77cf4926e/giphy.gif" alt="plunge gif" width="" />
 <br/><br/>
 
 ## Functional programming is based on Lambda Calculus (λ)
@@ -98,7 +98,7 @@ JavaScript supports higher-order functions, so you can use functional programmin
 
 Functional programming does not prohibit loops. A functional style often favors transforming data with functions such as `map`, `filter`, and `reduce`, or using recursion, instead of changing loop variables and state directly.
 
-<img src="https://media.giphy.com/media/ylMF2SwbAotLa/giphy.gif" alt="What do I do then GIF" width="" />
+<img src="https://cdn.hackclub.com/01a2b488-bbd9-7c4e-a990-6fbfe1409300/giphy.gif" alt="What do I do then GIF" width="" />
 <br/><br/>
 
 ### So, what do I use instead of loops then?
@@ -182,7 +182,7 @@ Functional style tries to keep side effects explicit and limited, rather than cl
 
 Yes, this was your introduction to the most atomic concepts of functional programming. We are ending this part here so that we don’t throw up a huge chunk of knowledge to you that you can’t digest. We want to go slow and steady so that the knowledge we provide is sustainable for a longer duration.
 
-<img src="https://media.giphy.com/media/3oz8xAFtqoOUUrsh7W/giphy.gif" alt="you did it" width="350px" />
+<img src="https://cdn.hackclub.com/01a2b488-d808-7566-9e8c-bbac5d2e0c72/giphy.gif" alt="you did it" width="350px" />
 
 The next part of this series will start with the programming part, there you will learn many new concepts ( and also the already discussed one ), and will learn how to implement them in Javascript.
 
@@ -190,4 +190,4 @@ The next part of this series will start with the programming part, there you wil
 
 Now, the introduction is complete and I would strongly suggest moving to the next part of this series. If, it is not available yet then wait for a day or two and it will be there. Thanks for taking the first step towards becoming a functional style programmer!
 
-<img src="https://media.giphy.com/media/Utb0UgaFiCnpFB7Sm4/giphy.gif" alt="here I come GIF" width="" />
+<img src="https://cdn.hackclub.com/01a2b488-e31e-7d50-8b3d-36f400b6ddf3/giphy.gif" alt="here I come GIF" width="" />

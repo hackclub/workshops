@@ -16,7 +16,7 @@ imported: true
 
 Welcome to the p5.js tutorial page! In this guide, you'll learn the basics of p5.js and make a snowman who's scared of the dark.
 
-![A snowman with a pink party hat and bowtie sitting on a blue sky with a grassy field, smiling but frowning when the sky turns dark](https://keyframe.hackclub.com/public/img/docs/p5js/final.gif)
+![A snowman with a pink party hat and bowtie sitting on a blue sky with a grassy field, smiling but frowning when the sky turns dark](https://cdn.hackclub.com/01a2b494-f9f5-7966-a3c2-77ec32b917df/final.gif)
 
 ## What is p5.js?
 
@@ -83,7 +83,7 @@ function draw() {
   );
 }
 ```
-![A blue sky with a grassy field](https://keyframe.hackclub.com/public/img/docs/p5js/grass.png)
+![A blue sky with a grassy field](https://cdn.hackclub.com/01a2b495-0408-7e31-8670-a093c77975fd/grass.png)
 
 ### Documentation
 
@@ -118,7 +118,7 @@ triangle(
 
 Finally, add a smiley face using the [arc()](https://p5js.org/reference/p5/arc/) function!
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)I need help with the arc() function!
+![Solution icon](https://cdn.hackclub.com/01a2b495-0f24-7043-aec8-e9f50759e568/solution.png)I need help with the arc() function!
 
 The `arc()` function has 6 input values (parameters):
 
@@ -132,8 +132,8 @@ The `arc()` function has 6 input values (parameters):
 Here's an example of an `arc()` function:
 
 `arc(20, 30, 80, 50, PI, 2PI);`
-![Visual explainer on how to use the arc() function in p5.js](https://keyframe.hackclub.com/public/img/docs/p5js/arc.png)
-![Unit circle marked with radians](https://keyframe.hackclub.com/public/img/docs/p5js/unitcircle.png)
+![Visual explainer on how to use the arc() function in p5.js](https://cdn.hackclub.com/01a2b495-16df-73b9-9eed-c7db423d84eb/arc.png)
+![Unit circle marked with radians](https://cdn.hackclub.com/01a2b495-1ec9-7cbe-829f-a3c64a564cce/unitcircle.png)
 
 **Solution:**
 ```js
@@ -141,7 +141,7 @@ Here's an example of an `arc()` function:
 fill(255);
 arc(200, 225, 50, 25, 0, PI);
 ```
-![A white snowman with a nose and mouth sitting on a blue sky with a grassy field](https://keyframe.hackclub.com/public/img/docs/p5js/base.png)
+![A white snowman with a nose and mouth sitting on a blue sky with a grassy field](https://cdn.hackclub.com/01a2b495-28dc-7c17-bc8f-f43d16f1e968/base.png)
 
 ### Getting mouse input
 
@@ -184,7 +184,7 @@ Try making the closed eyes follow the mouse position the same way!
 line(168+mouseX/40, 180+mouseY/40, 176+mouseX/40, 180+mouseY/40);
 line(208+mouseX/40, 180+mouseY/40, 216+mouseX/40, 180+mouseY/40);
 ```
-![A white snowman looking around sitting on a blue sky with a grassy field](https://keyframe.hackclub.com/public/img/docs/p5js/eyes.gif)
+![A white snowman looking around sitting on a blue sky with a grassy field](https://cdn.hackclub.com/01a2b495-33a8-7ae7-8dc4-c4201e25fa00/eyes.gif)
 
 To check if the mouse is clicked, we need to use an *if statement*. An *if statement* executes different lines of code depending if a statement is `true` or `false`. Here's what an if statement looks like:
 
@@ -216,7 +216,7 @@ if (mouseButton.left) {
 
 You now have a blinking snowman! Great job!
 
-![A white snowman blinking and looking around sitting on a blue sky with a grassy field](https://keyframe.hackclub.com/public/img/docs/p5js/blink.gif)
+![A white snowman blinking and looking around sitting on a blue sky with a grassy field](https://cdn.hackclub.com/01a2b495-3e4c-7185-a30a-749b8af27e50/blink.gif)
 
 ### Loading images
 
@@ -226,11 +226,11 @@ If you're not in the mood to draw, download the example [hat.png](https://keyfra
 
 To upload your hat and bowtie pictures in the p5.js web editor, click the arrow under the play button to expand the left menu. Then click the plus button next to 'Sketch Files' and click 'Upload File'.
 
-![Uploading an image into p5.js's web editor](https://keyframe.hackclub.com/public/img/docs/p5js/image.gif)
+![Uploading an image into p5.js's web editor](https://cdn.hackclub.com/01a2b495-4a1f-78f1-9af1-74c19b91e4e1/image.gif)
 
 On Visual Studio Code, open the Explorer panel, then right-click on the empty space and click "Open Containing Folder". Upload your images into the folder and re-open VS Code.
 
-![Right-click menu next to the VS Code explorer panel](https://keyframe.hackclub.com/public/img/docs/p5js/vsc.png)
+![Right-click menu next to the VS Code explorer panel](https://cdn.hackclub.com/01a2b495-55da-7dda-b756-a68fd30edc59/vsc.png)
 
 ---
 
@@ -245,7 +245,7 @@ async function setup() {
 }
 ```
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)What's async and await?
+![Solution icon](https://cdn.hackclub.com/01a2b495-0f24-7043-aec8-e9f50759e568/solution.png)What's async and await?
 
 Javascript runs its code one line at a time, so if one line of code takes a long time to execute, then the entire website has to wait for that line of code to run. *Asynchronous* functions run in the background so that Javascript can run multiple lines of code at once.
 
@@ -270,13 +270,13 @@ Add the bow using another [image()](https://p5js.org/reference/p5/image/) functi
 
 Your snowman now has a fire fit!
 
-![A snowman with a pink party hat and bowtie sitting on a blue sky with a grassy field](https://keyframe.hackclub.com/public/img/docs/p5js/accessories.png)
+![A snowman with a pink party hat and bowtie sitting on a blue sky with a grassy field](https://cdn.hackclub.com/01a2b495-5f99-7686-b580-6ea6b8e36836/accessories.png)
 
 ### Getting keyboard input
 
 We'll have the space key turn the background to night and make the snowman sad. Check if the space key is pressed by passing "Space" in the [keyIsDown()](https://p5js.org/reference/p5/keyIsDown/) function.
 
-![Solution icon](https://keyframe.hackclub.com/public/img/docs/solution.png)I need more help!
+![Solution icon](https://cdn.hackclub.com/01a2b495-0f24-7043-aec8-e9f50759e568/solution.png)I need more help!
 
 Make an [if statement](#ifstatement) that checks if `keyIsDown("Space")` is true. If the space key is pressed, [color the background](#background) black. Otherwise, color it blue.
 
@@ -302,10 +302,10 @@ if (keyIsDown("Space")) {
   arc(200,225,50,25,0,PI);
 }
 ```
-![A snowman with a pink party hat and bowtie sitting on a blue sky with a grassy field, smiling but frowning when the sky turns dark](https://keyframe.hackclub.com/public/img/docs/p5js/final.gif)
+![A snowman with a pink party hat and bowtie sitting on a blue sky with a grassy field, smiling but frowning when the sky turns dark](https://cdn.hackclub.com/01a2b494-f9f5-7966-a3c2-77ec32b917df/final.gif)
 
 You've finished the tutorial! Congrats on making it this far! Now it's time to make your own animation.
 
 If you need inspiration, check out [OpenProcessing](https://openprocessing.org/discover/) for lots of great examples. Good luck and have fun!
 
-![White rabbit with a bowtie and bucket hat grins in front of the camera, saying 'Thanks for following the tutorial!'. Bottom text contains a signature.](https://keyframe.hackclub.com/public/img/docs/p5js/thanks.png)
+![White rabbit with a bowtie and bucket hat grins in front of the camera, saying 'Thanks for following the tutorial!'. Bottom text contains a signature.](https://cdn.hackclub.com/01a2b495-6a62-78dd-b88c-3181c24e873a/thanks.png)

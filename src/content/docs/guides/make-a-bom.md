@@ -30,7 +30,7 @@ A BOM, or Bill of Materials, is the comprehensive list of ==**all**== required p
 
 In industrial BOMs, you will generally include information such as part numbers, part names, descriptions, manufacturer/manufacturing method, etc. If you are interested, check out [this BOM writing guide](https://durolabs.co/blog/bill-of-materials-example/)
 
-![Example of a detailed manufacturing bill of materials](https://blueprint.hackclub.com/old-cdn/fbea41efef552a6cc8830f589c44f6f3f2b8e236_pasted_image_20251017223635.webp)
+![Example of a detailed manufacturing bill of materials](https://cdn.hackclub.com/01a2b4a0-96cd-7438-b45c-4de23a5df93f/fbea41efef552a6cc8830f589c44f6f3f2b8e236_pasted_image_20251017223635.webp)
 This example shows a detailed manufacturing BOM. A small project can use a simpler table, but the same details make parts easier to identify and order.
 
 For a small hardware project, start with these columns:
@@ -75,7 +75,7 @@ Here is an example using Google Sheets. I will use formulas to make the Total Pr
 
 1. Total Price Formula. This is equivalent to the Unit Price times the quantity. 
 
-![Step_1](https://blueprint.hackclub.com/old-cdn/19deaef50d30d1524066970c1b76a219ad170939_pasted_image_20251017234942.webp)
+![Step_1](https://cdn.hackclub.com/01a2b4a0-a191-763c-88db-c74c1c7185d0/19deaef50d30d1524066970c1b76a219ad170939_pasted_image_20251017234942.webp)
 
 You should then drag the blue circle on the bottom right corner to copy the formulas for the below cells. For more information on formatting with Google Sheets, check out this [basic Google Sheets formula guide!](https://www.youtube.com/watch?v=llkP9DxRAPI) 
 
@@ -92,10 +92,10 @@ This calculation represents the cumulative total of purchases including sales ta
 - **Rounding:** Applied to nearest cent using `ROUND` function
 - **First Item:** `=ROUND(Total Price × 1.06625, 2)`
   - **Example:** `=ROUND(E2*1.06625,2)`
-  - ![roundingexample.0](https://blueprint.hackclub.com/old-cdn/85f4db06f3ed14e960764b7143931e6875eed6f3_pasted_image_20251018003730.webp)
+  - ![roundingexample.0](https://cdn.hackclub.com/01a2b4a0-ab7e-7d93-a2c2-686ed94d368b/85f4db06f3ed14e960764b7143931e6875eed6f3_pasted_image_20251018003730.webp)
 - **Subsequent Items:** `=ROUND(Total Price × 1.06625, 2) + Previous Running Total`
   - **Example:** `=ROUND(E3*1.06625,2)+G2`
-  - ![roundingexample.1](https://blueprint.hackclub.com/old-cdn/2905b4cb99a86be967c7144cf6372dd936f00b04_pasted_image_20251018003712.webp)
+  - ![roundingexample.1](https://cdn.hackclub.com/01a2b4a0-b628-7905-bff9-bc63b005b7d7/2905b4cb99a86be967c7144cf6372dd936f00b04_pasted_image_20251018003712.webp)
 
 --- 
 
@@ -105,6 +105,6 @@ This calculation represents the cumulative total of purchases including sales ta
 2. Select **Download**
 3. Choose **Comma separated values (.csv)**
 
-![Example BOM exported as a CSV file](https://blueprint.hackclub.com/old-cdn/3479c9e12046945013728171f0a0e4d705464fd1_image.webp)
+![Example BOM exported as a CSV file](https://cdn.hackclub.com/01a2b4a0-c01f-7dde-98de-a69fca165e5a/3479c9e12046945013728171f0a0e4d705464fd1_image.webp)
 
 For the next step, see the [ordering guide](/guides/ordering-your-pcb/) and the [JLCPCB cost guide](/guides/jlcpcb-cost-optimizing/).

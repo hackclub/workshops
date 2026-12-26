@@ -21,7 +21,7 @@ Looking around the table of contents, there is no
 `Application and Implementation` section, but there is a
 `Pinout and Connection Diagrams` which is close enough:
 
-![BMP580 pinout](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/bmp580_pinout.png)
+![BMP580 pinout](https://cdn.hackclub.com/01a2b49f-6daf-775d-970f-fcecc266d7d4/bmp580_pinout.png)
 
 Taking a look at the different schematics, there are different ways of
 connecting the chip through `SPI`, `I2C`, and `I3C`. Above in the
@@ -37,14 +37,14 @@ and we already put pull-up resistors there, so it isn't necessary to add
 them here. (See pull up resistors if you want the
 full why.)
 
-![BMP580 I2C schematic](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/bmp580_i2c_schematic.png)
+![BMP580 I2C schematic](https://cdn.hackclub.com/01a2b49f-751d-73ed-97b1-8b6288ecf8f3/bmp580_i2c_schematic.png)
 
 ### Wire the BMP580
 
 - Following this schematic, after wiring it up in KiCad, you should get
   this:
 
-  ![BMP580 wired](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/bmp580_kicad_wired.png)
+  ![BMP580 wired](https://cdn.hackclub.com/01a2b49f-7d67-71ec-83a5-86a017763199/bmp580_kicad_wired.png)
 
 - I wired both VDD and VDDIO to 3.3V as that is the voltage that all of
   the other chips are running at (microcontroller and sensors).
@@ -56,7 +56,7 @@ Looking at the `ICM-45686`
 it has different modes of operation like the BMP580. However, the one
 that interests us is this one:
 
-![ICM-45686 SPI](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/icm45686_spi_schematic.png)
+![ICM-45686 SPI](https://cdn.hackclub.com/01a2b49f-8526-775d-be21-40576eb666e4/icm45686_spi_schematic.png)
 
 Changing things up a bit, we are going to connect the sensors to the
 microcontroller through SPI. This gives us the advantage of faster data
@@ -70,7 +70,7 @@ use the full capacity of SPI.
 
 - You should end up with something like this after:
 
-  ![ICM-45686 wired](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/icm45686_kicad_wired.png)
+  ![ICM-45686 wired](https://cdn.hackclub.com/01a2b49f-8bd5-7b6f-b261-0c75880f765c/icm45686_kicad_wired.png)
 
 ## MicroSD card
 
@@ -83,7 +83,7 @@ Here is an example schematic of how the SD card should be wired, but we
 are going to modify it a bit to fit our needs. There are 8 pins on the
 microSD, and here's a table showing their meaning:
 
-![microSD pinout table](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/microsd_pinout.png)
+![microSD pinout table](https://cdn.hackclub.com/01a2b49f-94ec-7173-9947-2abbaee11764/microsd_pinout.png)
 
 In SDIO (SDMMC) mode, DAT0-3 are used for data transfer, CLK for clock,
 and CMD for sending/receiving commands between the microcontroller and
@@ -96,13 +96,13 @@ Another thing to keep in mind when wiring up the microSD card: **10K
 PULL-UPS ARE REQUIRED FOR EVERY PIN ON THE MICROSD CARD** (excluding the
 9th pin/GND/VCC). See pull up resistors for why.
 
-![Pull-up requirement](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/microsd_pullup_requirements.png)
+![Pull-up requirement](https://cdn.hackclub.com/01a2b49f-9ea2-7c5f-a3f6-10f0a9705cfc/microsd_pullup_requirements.png)
 :::
 
 ### Wire the microSD slot
 
 - After wiring it up, you should get something like this:
 
-  ![microSD wired](https://raw.githubusercontent.com/notaroomba/simpleflightcontroller/main/assets/microsd_kicad_wired.png)
+  ![microSD wired](https://cdn.hackclub.com/01a2b49f-a743-7bd3-ad42-14a724af4ba6/microsd_kicad_wired.png)
 
 Now all that's left is to connect everything to the microcontroller!

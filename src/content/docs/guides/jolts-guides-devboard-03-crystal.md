@@ -29,7 +29,7 @@ signals.
   MCU, and XIN is an output from the MCU to help the crystal oscillate
   properly:
 
-  ![XIN and XOUT labelled](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250926064501.png)
+  ![XIN and XOUT labelled](https://cdn.hackclub.com/01a2b49b-eeb8-7ffa-9350-97c259f2ed21/Pasted-20image-2020250926064501.png)
 
 - Remember to accurately represent your global label direction, but just
   keep in mind it doesn't actually change your schematic, it's only for
@@ -41,7 +41,7 @@ signals.
   with two, 15pF (I switch these later to 33pF because we use a different
   crystal than the Pi Pico) decoupling capacitors.
 
-  ![Crystal symbol placed](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250926063705.png)
+  ![Crystal symbol placed](https://cdn.hackclub.com/01a2b49b-f5bf-7a61-85e0-a32a0cd0c4c9/Pasted-20image-2020250926063705.png)
 
 :::caution[Right footprint, right pins]
 Make sure to use the crystal footprint with 4 pins and 1 and 3, as the
@@ -55,7 +55,7 @@ input/output pins so pay attention to the symbol I use.
   resistor and it prevents the crystal from being damaged and ensures
   good signal integrity:
 
-  ![Crystal fully wired](https://raw.githubusercontent.com/KaiPereira/build-a-devboard/master/journal/Pasted%20image%2020250926064920.png)
+  ![Crystal fully wired](https://cdn.hackclub.com/01a2b49b-fc88-7ae1-b20d-21ab98ccca7c/Pasted-20image-2020250926064920.png)
 
 - Remember all your schematic good practices and make sure everything
   looks clean.

@@ -11,7 +11,7 @@ category: "Programs to build"
 languages: ["Python"]
 difficulty: beginner
 time: "45 minutes"
-thumbnail: "https://images.unsplash.com/photo-1605979257913-1704eb7b6246?ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mnx8cG9rZW1vbnxlbnwwfHwwfHw%3D&ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+thumbnail: "https://cdn.hackclub.com/01a2b495-17e4-7746-b782-c47202862429/photo-1605979257913-1704eb7b6246"
 imported: true
 last_checked: "2026-12-19"
 ---
