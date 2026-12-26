@@ -34,7 +34,7 @@ The older feeds, `/api/guides.json`, `/api/programs.json` and `/api/topics.json`
 
 ## Headers
 
-`next.config.ts` sets three headers for every address under `/api/`: `Access-Control-Allow-Origin: *`, `Access-Control-Allow-Methods: GET, HEAD` and `Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`. So a page on any other site can read the API. `apiJson()` in `api.ts` sets the same ones on each answer, along with `Content-Type`. The live site is made of plain files, which carry no headers, so Caddy on Nest adds the same three there:
+`next.config.ts` sets three headers for every address under `/api/`: `Access-Control-Allow-Origin: *`, `Access-Control-Allow-Methods: GET, HEAD` and `Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`. So a page on any other site can read the API. `apiJson()` in `api.ts` sets the same ones on each answer, along with `Content-Type`. The live site is made of plain files, which carry no headers, so the server on Nest has to add the same three. Its settings aren't in this repository, but in Caddy they look like this:
 
 ```caddy
 @api path /api/*
