@@ -35,6 +35,8 @@ It uploads the pictures that sit next to guides, rewrites the links in the guide
 
 Some source sites rate-limit the CDN's downloads. The script queues those pictures and tries again later, and the daily run picks up whatever was left. If some don't make it, the job still commits the ones that did, so they aren't uploaded twice, and then it fails so someone sees it.
 
+A picture whose own site won't hand it over (it answers 403, say, or the site is gone) isn't a failure. The guide keeps the old link, the run lists the picture under "Refused by the source", and the script asks for it again after 30 days.
+
 ## Program statuses
 
 `sync-program-status.yml` runs on Mondays at 12:00 UTC and opens a pull request when a program's status doesn't match Hack Club's events API. [Programs](/docs/website/programs/#the-weekly-status-check) has the details.
