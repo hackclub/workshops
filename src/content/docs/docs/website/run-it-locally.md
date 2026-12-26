@@ -73,4 +73,4 @@ A new or updated tutorial follows the [Write a guide](/docs/write/) steps instea
 
 ## What this doesn't cover
 
-It doesn't say how to deploy. [Deploys and checks](/docs/website/deploys-and-checks/) says what a host needs.
+It doesn't say how to deploy. You don't, because merging to `main` does it. [Deploys and checks](/docs/website/deploys-and-checks/) tells you what happens after you merge.

@@ -34,7 +34,18 @@ The older feeds, `/api/guides.json`, `/api/programs.json` and `/api/topics.json`
 
 ## Headers
 
-`next.config.ts` sets three headers for every address under `/api/`: `Access-Control-Allow-Origin: *`, `Access-Control-Allow-Methods: GET, HEAD` and `Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`. So a page on any other site can read the API. `apiJson()` in `api.ts` sets the same ones on each answer, along with `Content-Type`. If you change them in one place, change them in the other. A request for `/api/v1/stats.json` with an `Origin` header shows what the live site sends.
+`next.config.ts` sets three headers for every address under `/api/`: `Access-Control-Allow-Origin: *`, `Access-Control-Allow-Methods: GET, HEAD` and `Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`. So a page on any other site can read the API. `apiJson()` in `api.ts` sets the same ones on each answer, along with `Content-Type`. The live site is made of plain files, which carry no headers, so Caddy on Nest adds the same three there:
+
+```caddy
+@api path /api/*
+header @api {
+	Access-Control-Allow-Origin "*"
+	Access-Control-Allow-Methods "GET, HEAD"
+	Cache-Control "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
+}
+```
+
+If you change them in one place, change them in all three. A request for `/api/v1/stats.json` with an `Origin` header shows what the live site sends.
 
 ## Add an endpoint
 

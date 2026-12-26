@@ -1,6 +1,6 @@
 ---
 title: Deploys and checks
-description: What GitHub runs on a pull request and after a merge, what a host needs, and what to do when a check turns red.
+description: What GitHub runs on a pull request and after a merge, how the site goes live, and what to do when a check turns red.
 ---
 
 You open a pull request and a check starts. A few minutes later it's red, or green, and you'd like to know what it actually looked at. Three workflows in `.github/workflows/` do all of it, and none of them is long.
@@ -17,13 +17,21 @@ Imagine you push and the build turns red. Open the log and scroll to the last st
 
 A green tick means the site builds and its own links work. It doesn't mean the writing is right, the code samples work or a page looks good. A reviewer reads for those.
 
-## What a host needs
+## After a merge
 
-`build.yml` checks the site but doesn't put it anywhere. The site is a Next.js app, so its host builds it: `npm ci`, `npm run build`, then `npm start`. Vercel does that by itself for every merge once the repository is connected.
+When the pull request is merged, `build.yml` runs again on `main`. This time it runs `npm run build:static`, which makes the whole site as plain files in `dist/`, and keeps that folder as an artifact for a day. Then a second job, Deploy, takes the artifact and publishes it.
 
-Every page and API file is made during the build, so the server has little to do. It sends old addresses on to new ones, adds the headers for `/api/`, and makes smaller copies of the pictures on our CDN. That last part, the redirects and the headers are why a plain file host isn't enough.
+Publishing means making a commit that holds only the built files and force-pushing it to a branch called `nest`. The step is named "Publish static files for Nest", and `guides.dino.icu` runs on Hack Club Nest, so that branch is what the live site serves. Nest's side of it isn't in this repository, and we can't see it from here.
 
-The dates under each guide come from git, so the host needs the whole history. On Vercel, set `VERCEL_DEEP_CLONE` to `true`, or every page shows the day of the last commit.
+Two details keep it safe. The job stops without doing anything if `main` has moved on since the build started, so an older build never replaces a newer one. A newer merge has its own run. And a `concurrency` setting means only one deploy runs at a time.
+
+If you wonder why a merged change isn't on the site yet, look at the Actions tab. The most likely answer is that the build or the deploy is still running.
+
+## On another host
+
+The site also runs as an ordinary Next.js app: `npm ci`, `npm run build`, then `npm start`. A host such as Vercel does that by itself. Then the server does three things that plain files can't. It sends old addresses on with a real redirect, it adds the headers for `/api/`, and it makes smaller copies of the pictures on our CDN. With plain files, `scripts/build-static.mjs` writes a small page for each old address instead, Nest's own settings add the headers, and pictures load at full size.
+
+The dates under each guide come from git, so the host needs the whole history. A shallow clone shows the day of the last commit on every page. On Vercel, setting `VERCEL_DEEP_CLONE` to `true` asks for all of it.
 
 ## Pictures and the CDN
 
