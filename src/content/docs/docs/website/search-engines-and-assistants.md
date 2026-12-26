@@ -7,7 +7,7 @@ Somebody types "hack club arduino blink" into a search box. Or they ask an assis
 
 ## For search engines
 
-Every page already has a title, a description, a canonical link and a share picture. On top of that, `src/route-data.ts` adds structured data to each page, as JSON-LD in the head.
+Every page already has a title, a description, a canonical link and a share picture. On top of that, `src/lib/head.ts` makes structured data for each page, as JSON-LD.
 
 - A **guide** is marked as learning material, with its level, how long it takes, who wrote it, its topics and languages, its licence and the date someone last checked it.
 - Each guide also has a breadcrumb: the site, then its main topic, then the guide.
@@ -16,7 +16,7 @@ Every page already has a title, a description, a canonical link and a share pict
 
 A page also gets a `keywords` meta tag that includes "Hack Club", so people who spell it `hackclub` still land here. Most search engines ignore that tag, but it costs nothing.
 
-The sitemap is made by Starlight at build time, and `/robots.txt` points to it. Link guides, the ones that only open another site, don't get structured data, since the page isn't the content.
+`src/app/sitemap.ts` makes the sitemap at build time, and `/robots.txt` points to it. Link guides, the ones that only open another site, don't get structured data, since the page isn't the content.
 
 ## For programs and assistants
 
@@ -25,7 +25,7 @@ The sitemap is made by Starlight at build time, and `/robots.txt` points to it. 
 - Every guide, program and docs page has a Markdown copy at its own address plus `.md`, like `/guides/blink.md`. It leaves out the menus and the page around it, which is what most tools want.
 - A page links to its Markdown copy in the head with `rel="alternate"`, and a guide also links to its JSON from the [API](/docs/api/).
 
-The Markdown copies come from `src/pages/[...slug].md.ts`, `llms.txt` from `src/pages/llms.txt.ts`, and the rest from `src/pages/robots.txt.ts` and `src/pages/llms-full.txt.ts`. They read the same content as the site, so nothing here goes stale.
+The Markdown copies come from `src/app/md/`, and `llms.txt`, `llms-full.txt` and `robots.txt` from the files with those names in `src/app/`. They read the same content as the site, so nothing here goes stale.
 
 ## What this doesn't do
 

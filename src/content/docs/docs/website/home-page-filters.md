@@ -5,7 +5,7 @@ description: How the home page's tabs and filters work, what goes in the address
 
 Someone sends you a link to `/?topic=Hardware&section=PCB%20design&level=beginner`, and the home page opens already filtered. How does that work, and where would you change it? Every choice on the home page goes into the address, and the page reads the address when it loads. That's the whole trick.
 
-The code is `src/components/GuideLibrary.svelte`, a Svelte component that `Library.astro` fills with every guide at build time.
+The code is `src/components/library/GuideLibrary.tsx`. The page itself arrives with the first 24 guides, so it shows right away, and the browser fetches the rest from `/library.json` when a filter or the search needs them.
 
 ## The tabs and the bar
 

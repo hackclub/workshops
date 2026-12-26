@@ -13,7 +13,7 @@ Three files do all of it.
 
 `src/lib/embeds.ts` runs at build time. It takes the HTML of a page and returns new HTML. The comment at the top of the file lists every link it understands, so read that first.
 
-`src/overrides/MarkdownContent.astro` calls it. It renders the guide body, hands the HTML to `embed()`, and puts the result on the page. The same file calls `embedFor()` on a guide's `slides` field, which is why a host that works in the body works for `slides` in the front matter too.
+`src/components/Article.tsx` calls it. It turns the guide's Markdown into HTML with `src/lib/markdown.ts`, hands that to `embed()`, and gives the page the result. A guide's page also calls `embedFor()` on a guide's `slides` field, which is why a host that works in the body works for `slides` in the front matter too.
 
 `src/scripts/media.ts` runs in the browser. The markup from `embeds.ts` is mostly static, and this file brings it to life: it swaps a play button for the real player, draws PDF pages, turns 3D models and opens the picture viewer. The heavy parts load only when that kind of embed scrolls near the screen.
 
@@ -39,7 +39,7 @@ Say a service gives out share links and you want them to play inside guides. Ope
 5. **Add behavior, if needed.** Only if the embed needs script, add it to `media.ts`, and make it wait until the element is near the screen, as the others do.
 6. **Say so.** Update the list in the comment at the top of `embeds.ts` and the [media page](/docs/write/media/), or writers won't know it exists.
 
-Then test it. Paste the link alone on a line in a guide, run `npm run dev` and look. Also try it inside a sentence, and as a `slides` or `video` front matter value if it applies.
+Then test it. Paste the link alone on a line in a guide, run `npm run dev` and look. A frame from a new site also needs nothing in `next.config.ts`. Also try it inside a sentence, and as a `slides` or `video` front matter value if it applies.
 
 ## Rules to keep
 
