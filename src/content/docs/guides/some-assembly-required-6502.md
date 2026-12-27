@@ -53,7 +53,7 @@ So, if we want to store anything above 8 bits in a register or in memory, we nee
 
 <p align="center">
   <br />
-  <img height="300" src="https://cdn.hackclub.com/019c2064-ae9b-752e-a082-c2a67caa966a/image.png">
+  <img alt="A drawing of RAM as a table of addresses and data, next to the registers A, X, Y and PC" height="300" src="https://cdn.hackclub.com/019c2064-ae9b-752e-a082-c2a67caa966a/image.png">
 </p>
 <br />
 
@@ -383,7 +383,7 @@ Now, we need to download the git repository template here: https://github.com/Es
 
 <p align="center">
   <br />
-  <img width="460" height="300" src="https://cdn.hackclub.com/019c2067-bc31-7c02-852c-c5de7e60e370/image.png">
+  <img alt="GitHub's Code menu for the template with an arrow to Download ZIP" width="460" height="300" src="https://cdn.hackclub.com/019c2067-bc31-7c02-852c-c5de7e60e370/image.png">
   <br />
   <span>
     <em>
@@ -448,7 +448,7 @@ When you're done, to assemble the code, _Press SHIFT + COMMAND + B (On Windows, 
 
 <p align="center">
   <br />
-  <img width="460" height="300" src="https://cdn.hackclub.com/01a29d45-c162-7d17-b2af-9a637c8b6075/50896184-972b4500-1408-11e9-9782-196184d6cd45.jpg">
+  <img alt="The VICE emulator with the Commodore 64 start screen" width="460" height="300" src="https://cdn.hackclub.com/01a29d45-c162-7d17-b2af-9a637c8b6075/50896184-972b4500-1408-11e9-9782-196184d6cd45.jpg">
   <br />
   <span>
     <em>

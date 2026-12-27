@@ -22,7 +22,7 @@ why. Everything you draw here becomes the PCB in the next page.
   [SeeedStudio Wiki](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/) - there's also an [excellent video tutorial](https://www.youtube.com/watch?v=lnCvyGIQong)
   on using the board.
 
-  ![](https://cdn.hackclub.com/019d848c-2e6a-7afd-ab8b-fc6f28d32ac7/image.png)
+  ![The PCB Design Libraries section of the Seeed wiki with a link to the XIAO footprints](https://cdn.hackclub.com/019d848c-2e6a-7afd-ab8b-fc6f28d32ac7/image.png)
 
 - Press **A** (Add Symbol), search for the part, and place it:
 
@@ -50,7 +50,7 @@ why. Everything you draw here becomes the PCB in the next page.
 
 **Why not connect the top pads?**
 
-![](https://cdn.hackclub.com/01a2b488-5710-7d16-97b8-111bf76f4735/ozimcj.png)
+![The top pads of the XIAO ESP32-C3 symbol, left unconnected](https://cdn.hackclub.com/01a2b488-5710-7d16-97b8-111bf76f4735/ozimcj.png)
 
 Those are JTAG debug pads - a special cable connects them to your computer
 so you can pause your program mid-run and inspect the chip line by line.
@@ -71,7 +71,7 @@ printing can't catch, or if you run out of GPIO pins.
 - The [datasheet](https://www.lcsc.com/datasheet/C5248080.pdf) on the LCSC
   page says VCC wants 3V3, so:
 
-  ![](https://cdn.hackclub.com/01a2b488-628e-7fe0-ab2c-08679777140f/34nu2g.png)
+  ![The OLED screen wired to the XIAO's SDA and SCL pins, 3.3V and ground](https://cdn.hackclub.com/01a2b488-628e-7fe0-ab2c-08679777140f/34nu2g.png)
 
 ### Add the buttons
 
@@ -79,7 +79,7 @@ printing can't catch, or if you run out of GPIO pins.
   to **GND**, the other to a **GPIO pin** with the XIAO's internal
   pull-up enabled.
 
-  ![](https://cdn.hackclub.com/01a2b488-7bbd-72ce-94c8-bf91081231ad/bclgxg.png)
+  ![Three buttons wired between GPIO pins and ground](https://cdn.hackclub.com/01a2b488-7bbd-72ce-94c8-bf91081231ad/bclgxg.png)
 
 - "Active-low" means pressed = LOW (0V): idle, the pull-up holds the pin
   HIGH at 3.3V; pressing connects it to ground. It's the most common
@@ -92,7 +92,7 @@ printing can't catch, or if you run out of GPIO pins.
 - Add a buzzer ([this one](https://www.lcsc.com/product-detail/C49246964.html)) - one pin to a GPIO output, the other to GND, so the GPIO can drive it
   with a square-wave tone.
 
-  ![](https://cdn.hackclub.com/01a2b488-8fb7-752d-aad3-4083028461f8/4ksaud.png)
+  ![The schematic with a buzzer added on one of the GPIO pins](https://cdn.hackclub.com/01a2b488-8fb7-752d-aad3-4083028461f8/4ksaud.png)
 
 ### Power & battery
 
@@ -103,12 +103,12 @@ printing can't catch, or if you run out of GPIO pins.
   separate from the 3.3V rail. GND is shared across everything; every
   component needs the common reference.
 
-  ![](https://cdn.hackclub.com/01a2b488-9f94-7c31-8588-7dd70e8795ec/wbgbys.png)
+  ![The battery connected to the XIAO's battery pads](https://cdn.hackclub.com/01a2b488-9f94-7c31-8588-7dd70e8795ec/wbgbys.png)
 
 - Place no-connect flags on every unused pin: press **Q**, then click the
   pin.
 
-  ![](https://cdn.hackclub.com/01a2b488-ab8c-7780-881c-1e2a2ad80f59/3dtovm.png)
+  ![The finished schematic with no-connect flags on the unused pins](https://cdn.hackclub.com/01a2b488-ab8c-7780-881c-1e2a2ad80f59/3dtovm.png)
 
 :::caution[Schematic hygiene]
 Inputs generally go on the left, outputs on the right - signal flows like
@@ -122,7 +122,7 @@ no-connect flags!
 - The schematic is done - now every symbol needs a physical footprint.
   Click this:
 
-  ![](https://cdn.hackclub.com/01a294f2-7849-76ce-8398-d6c7611f5c39/7fdab501-5c92-4df0-b032-ab40fdc7018a.png)
+  ![The Assign Footprints button in KiCad's toolbar](https://cdn.hackclub.com/01a294f2-7849-76ce-8398-d6c7611f5c39/7fdab501-5c92-4df0-b032-ab40fdc7018a.png)
 
 - **Battery connector:** 2.54mm male headers - the standard pin spacing
   on most hobby electronics.

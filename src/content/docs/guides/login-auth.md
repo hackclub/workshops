@@ -12,6 +12,7 @@ difficulty: intermediate
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/019e0761-f957-7667-a508-5e6bb5af0f27/unknown-2__1___1_.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 In this workshop, you'll build a secure web login page using [Firebase](https://firebase.google.com/).
 

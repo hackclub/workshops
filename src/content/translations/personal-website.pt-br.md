@@ -13,7 +13,7 @@ Profeta Orfeu, [nossa mascote](https://hackclub.com/workshops/orpheus), está aq
 
 Ele ficará parecido com este site:
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/personal_website/img/dino_site.png)
+![O site final: uma página simples sobre dinossauros](https://cdn.hackclub.com/01a28fee-0027-7581-97e2-34fbed5f1763/2dino_site.png)
 
 Este workshop deve levar cerca de 45 minutos.
 
@@ -134,7 +134,7 @@ Vá em frente e adicione isso ao seu `index.html` agora. Coloquei minha foto ant
 </html>
 ```
 
-![dinossauro lendo um livro](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/personal_website/img/no_css.PNG)
+![dinossauro lendo um livro](https://cdn.hackclub.com/01a28fee-1b93-76cc-8e9d-82d0219ede7e/2no_css.png)
 
 Lembre-se, você precisa atualizar a página toda vez que quiser ver seu website atualizado.
 
@@ -226,13 +226,13 @@ Agora certifique-se de atualizar a página para obter a versão mais recente de 
 
 Ah, é realmente bonito de se ver.
 
-![Harry Potter, uma criança, comemorando](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/personal_website/img/celebrate_harry_potter.gif)
+![Harry Potter, uma criança, comemorando](https://cdn.hackclub.com/01a28fee-1dd4-7cb1-8408-0c581e1e5c49/0celebrate_harry_potter.gif)
 
 ## Parte IV: Publicação
 
 Seu site está pronto para todos verem. [Coloque sua página online](/guides/place-to-code/#put-your-page-online) (em inglês) e compartilhe o link com seus amigos. É grátis!
 
-![Duas pessoas cantando e se movendo de um lado para o outro dentro de um carro](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/personal_website/img/celebrate_rush_hour.gif)
+![Duas pessoas cantando e se movendo de um lado para o outro dentro de um carro](https://cdn.hackclub.com/01a28fee-2c45-7271-9e01-ca6322ed0242/1celebrate_rush_hour.gif)
 
 ## Parte V: Hackeando
 

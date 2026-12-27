@@ -27,12 +27,12 @@ This quickstart by @lilyn walks through setting up Ren'Py and GitHub, writing a 
 
 | Tip just in case!: “I use OneDrive” |
 | :---- |
-| If you use OneDrive, STOP AND DON’T SAVE YOUR PROJECT THERE. Instead, go to “This PC” and then to “OS”. (Yeah yeah I know it’s in spanish) ![Screenshot](https://cdn.hackclub.com/01a2b495-aab5-7663-8557-66a71c85cb37/image1.png) Go to where all the folders are and create a new one called something like “My Ren’Py projects” or however you want. create your project THERE.  **X: Hey but why are you saying this to us?**  JUST DO IT!!!! It will save you time when you are about to distribute, because if you use OneDrive, it will say “denied access to this project” or something like that so you won’t be able to distribute/export your project. So keep that in mind!!!! |
+| If you use OneDrive, STOP AND DON’T SAVE YOUR PROJECT THERE. Instead, go to “This PC” and then to “OS”. (Yeah yeah I know it’s in spanish) ![This PC and OS (C:) in Windows Explorer, in Spanish](https://cdn.hackclub.com/01a2b495-aab5-7663-8557-66a71c85cb37/image1.png) Go to where all the folders are and create a new one called something like “My Ren’Py projects” or however you want. create your project THERE.  **X: Hey but why are you saying this to us?**  JUST DO IT!!!! It will save you time when you are about to distribute, because if you use OneDrive, it will say “denied access to this project” or something like that so you won’t be able to distribute/export your project. So keep that in mind!!!! |
 
    
 
 3) Now create a repository in **GitHub Desktop**! (If you don’t know what a repository on GitHub is, it is basically like a folder in which you will soon update everything you do! Take it as a Google Drive for programming :\] ) go to **File** and then click on **New Repository.** Name it with something cool! And don’t worry if you don’t have the name yet! Just type in whatever and later you can edit it. Now, the IMPORTANT PART, to choose the local path. DO NOT lose track of that local path PLEASE I BEG you that’s where Ren’Py will create all files. Oop, I almost forgot:   
-   ![Screenshot](https://cdn.hackclub.com/01a2b495-b591-7bb6-8751-cbcd03799df7/image2.png)  
+   ![GitHub Desktop's Create a new repository window](https://cdn.hackclub.com/01a2b495-b591-7bb6-8751-cbcd03799df7/image2.png)  
    This is how it should look! I chose a local path as an example, named the repository and left everything as it is. You can add a description if you like! Something like “\[your game name\] game files”. **Now you can click on Create Repository**!  
 4) You have to publish it on GitHub too! just go to the Publish Repository button on Github Desktop, near the top yeah you will find a button that says that, set the repository to public, but if you’d like, you can set it as private but for now, but keep in mind that when the time of submission comes, make sure to set it as public so out staff can see it! 
 
@@ -40,7 +40,7 @@ This quickstart by @lilyn walks through setting up Ren'Py and GitHub, writing a 
 
 1) Download Ren'Py for your operating system from [the official Ren'Py site](https://www.renpy.org/). Unzip the download, then open the Ren'Py launcher.
 2) Now open the Ren’Py launcher! It should look something like this:   
-   ![Screenshot](https://cdn.hackclub.com/01a2b495-bd65-7b43-bba3-11ad66af91b3/image3.png)  
+   ![The Ren'Py launcher with a list of projects](https://cdn.hackclub.com/01a2b495-bd65-7b43-bba3-11ad66af91b3/image3.png)  
      
   
 
@@ -73,7 +73,7 @@ This quickstart by @lilyn walks through setting up Ren'Py and GitHub, writing a 
 Yes, you heard me right. You will use VS Code. It’s a good manager for all the files you will have on your project (and even has fancy colors!). 
 
 1) Download Visual Studio Code (the blue one) on this page!: [https://code.visualstudio.com/](https://code.visualstudio.com/). Wait until it downloads, open it, and select “Open Folder” on the “File” page on the top side:   
-   ![Screenshot](https://cdn.hackclub.com/01a2b495-cc09-7a41-8834-786e155595d9/image4.png)  
+   ![VS Code's File menu with Open Folder](https://cdn.hackclub.com/01a2b495-cc09-7a41-8834-786e155595d9/image4.png)  
    Look for the one GitHub Desktop and Ren’Py are tracking, and select it. Wait a bit and hooray! The files will appear on the sidebar on the left! Yayyy!!!!
 
 ### **4. You have everything set up! Now commit!** 
@@ -82,11 +82,11 @@ In case you don’t know how to commit, here’s the step by step guide:
 
 1) Go to Github Desktop, now, because you have set up Ren’Py, you will see a lot of files on the left sidebar of Github Desktop. This is basically the fresh project, without anything done!   
 2) Look at the bottom of the left sidebar, you will see something like this:   
-   ![Screenshot](https://cdn.hackclub.com/01a2b495-d70b-78ff-a61b-fddc28dc0e15/image5.png)  
+   ![The commit box in GitHub Desktop with a summary and a description](https://cdn.hackclub.com/01a2b495-d70b-78ff-a61b-fddc28dc0e15/image5.png)  
    Write the summary, which is basically the name of the commit. You can add a description too but it’s not mandatory.   
 3) Click on the blue button that says “Commit \[number\] files to main”   
 4) Then look at the top! It will say something like “Push origin” (in mine it says pull because I was working on a different project lol):  
-   ![Screenshot](https://cdn.hackclub.com/01a2b495-e7d2-7797-85ec-4b9691f92049/image6.png)  
+   ![GitHub Desktop's top bar with the Pull origin button](https://cdn.hackclub.com/01a2b495-e7d2-7797-85ec-4b9691f92049/image6.png)  
    Click it, and it will refresh your repository. You can go to the GitHub website and see that it is actually committed.   
 5) Repeat this process EVERY TIME you update your project. You want to keep your project safe don’t you?   
    
@@ -139,7 +139,7 @@ show eileen happy
 - **show**: Puts the sprite of the character on screen.   
 - (Here comes the tags I told you about!) Writing the **“e” tag** in front of a dialogue line means that the character we defined earlier, in this case, Eilleen, is going to say it.  
 - **What happens if there’s no tag?** Well, that would be the narrator. Narration will look something like this:   
-  ![Screenshot](https://cdn.hackclub.com/01a2b495-f45f-715c-9b80-1757c8e2c1e3/image7.png)  
+  ![A line of narration in a text box over a picture of fire](https://cdn.hackclub.com/01a2b495-f45f-715c-9b80-1757c8e2c1e3/image7.png)  
     
   No name on top of the textbox!   
     
@@ -159,7 +159,7 @@ show eileen happy
   Ok so moving on to what you guys asked, in order to change her sprite, you just write in “hide \[sprite name\]”! This will make the sprite disappear quickly and show another one, this is why the hide needs to be followed by a show again. Like this: 
 
 
-  ![Screenshot](https://cdn.hackclub.com/01a2b495-ff5c-78dc-baf5-05f8959bc8db/image8.png)
+  ![Ren'Py code that shows Eileen happy, hides her, and shows her sad](https://cdn.hackclub.com/01a2b495-ff5c-78dc-baf5-05f8959bc8db/image8.png)
 
 
   You get the point? Show and Hide, yes. 
@@ -290,7 +290,7 @@ You can check out this video on Youtube!:[Awesome video explaining how to code e
 
 Ok so…if you finished your project completely and want to show it to the world already, or you just want to export it to this point, you call this “build distributions”. 
 
-![Screenshot](https://cdn.hackclub.com/01a2b496-0bfe-7668-9052-c5be375145ba/image9.png)
+![The Ren'Py launcher's actions with Build Distributions](https://cdn.hackclub.com/01a2b496-0bfe-7668-9052-c5be375145ba/image9.png)
 
 AGAIN, IF YOU USE ONEDRIVE, READ THE BEGINNING OF THE QUICKSTART GUIDE!!! 
 
@@ -310,7 +310,7 @@ AGAIN, IF YOU USE ONEDRIVE, READ THE BEGINNING OF THE QUICKSTART GUIDE!!!
 3) It’s preferable if you have a web playable game, so go to “kind of project” and select “HTML”, so you can have both downloadable files and the playable on browser.   
 4) Upload your files! After it finishes uploading a window will appear down the upload, for you to tick on a box saying something like this: 
 
-	![Screenshot](https://cdn.hackclub.com/01a2b496-173e-73cb-afe2-cd23bc6d2951/image10.png)
+	![The itch.io file settings with Windows and Linux ticked](https://cdn.hackclub.com/01a2b496-173e-73cb-afe2-cd23bc6d2951/image10.png)
 
 Tick on the boxes depending on the distribution type, like if it says PC tick on Windows and Linux, if it says Mac, click the Mac one. 
 
@@ -319,13 +319,13 @@ For the one that says “web” tick the box that says “This file will be play
 5) Now edit the options and everything from down the uploads! **I would recommend using a viewport dimension of 960x540**, so the game doesn’t look tiny. Edit the details by adding the real description of your game (if you want), edit the genre, and add the tags!   
 6) At first it will be a draft, so click on “View page” to see how it looks, if you want it to have a background or banner, you can edit it (or if you missed something to add! Like sidebar screenshots, etc).   
      
-   ![Screenshot](https://cdn.hackclub.com/01a2b496-2140-7515-87d4-d184b1f9096d/image11.png)
+   ![The itch.io bar with the Edit game and Edit theme buttons](https://cdn.hackclub.com/01a2b496-2140-7515-87d4-d184b1f9096d/image11.png)
 
 In case you want to add background and a banner, use the “Edit theme” button. 
 
 Ok ok, is it done? Are you satisfied with what you are about to publish?? Then go to the edit page again and set it to public!!!! 
 
-![Screenshot](https://cdn.hackclub.com/01a2b496-2e59-7dc8-9eb1-67e60aa19f27/image12.png)
+![The itch.io visibility setting on Public](https://cdn.hackclub.com/01a2b496-2e59-7dc8-9eb1-67e60aa19f27/image12.png)
 
 Click this button and then save! 
 

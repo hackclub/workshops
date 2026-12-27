@@ -138,7 +138,7 @@ After adding one, simply select it and copy-paste it to make another one. You ca
 
 These resistors currently don't have any value attached to them, you can change this by double clicking on `R` or by clicking on the body of the resistor and pressing `E` and changing the `Value` field. Change one of the resistor's value your project's MD0 and the other to to MD1 (you can get these values from the project page of the website)
 
-![](https://cdn.hackclub.com/019fc75d-be00-7cf2-bbad-9941d079b570/image.png)
+![The module symbol with resistors of 1.5k and 1.6k beside it](https://cdn.hackclub.com/019fc75d-be00-7cf2-bbad-9941d079b570/image.png)
 
 Now you need to connect the bottom pin of the resistor with the value of `MD0` to the `MD0` pin on the `Module_Male` symbol, and the resistor with the value of `MD1` to the `MD1` pin on the symbol. You can simply click on the little circle on the bottom of the resistor and connect the wire to the symbol.
 
@@ -146,7 +146,7 @@ The top pin of the resistors should be connected to the `3V3` pin on the module 
 
 Here is how your schematic should be looking like:
 
-![](https://cdn.hackclub.com/019fc75c-e397-73e3-9e86-f0022c9a62d2/image.png)
+![Both resistors wired from 3.3V to the MD0 and MD1 pins](https://cdn.hackclub.com/019fc75c-e397-73e3-9e86-f0022c9a62d2/image.png)
 
 Now you got a module that can be detected by the console but doesn't do anything 🎉
 
@@ -254,7 +254,7 @@ Next you need lay out all of your pars, you can move them with `M` and rotate th
 
 Here is the layout I went with, but you could do anything:
 
-![](https://cdn.hackclub.com/019fc7ca-17b9-787d-9bfb-bfda81039568/image.png)
+![A button, two resistors and the connector placed on the module's board](https://cdn.hackclub.com/019fc7ca-17b9-787d-9bfb-bfda81039568/image.png)
 
 #### Connecting components
 
@@ -267,7 +267,7 @@ Here are some helpful shortcuts:
 
 Here is mine:
 
-![](https://cdn.hackclub.com/019fc7d7-4417-7eca-a5c1-99dbf7bb4f8a/image.png)
+![The module's board with its traces routed](https://cdn.hackclub.com/019fc7d7-4417-7eca-a5c1-99dbf7bb4f8a/image.png)
 
 #### Adding a ground fill
 
@@ -275,19 +275,19 @@ You may have noticed that most of your PCB is empty, there's not a lot of copper
 
 Add a Ground Fill by pressing the Draw Filled Zone button on the right sidebar, then click somewhere outside of your PCB.
 
-![](https://cdn.hackclub.com/019fc7d7-c962-78d7-99ea-4b757f6e1b87/image.png)
+![The Draw Filled Zones button in KiCad](https://cdn.hackclub.com/019fc7d7-c962-78d7-99ea-4b757f6e1b87/image.png)
 
 Now select both copper layers, add a name, and select the `GND` net then press OK
 
-![](https://cdn.hackclub.com/019fc7d8-6e6d-7fea-a3b6-8d76df661efe/image.png)
+![The Copper Zone Properties window with both layers and the GND net selected](https://cdn.hackclub.com/019fc7d8-6e6d-7fea-a3b6-8d76df661efe/image.png)
 
 Now draw a rectangle around your PCB:
 
-![](https://cdn.hackclub.com/019fc7d9-dd11-7c56-b977-31ad51e8a9a7/image.png)
+![The outline of a ground zone around the board](https://cdn.hackclub.com/019fc7d9-dd11-7c56-b977-31ad51e8a9a7/image.png)
 
 Then press `B` to fill:
 
-![](https://cdn.hackclub.com/019fc7da-6843-7ede-90f9-21e4de4476a0/image.png)
+![The board after the ground fill](https://cdn.hackclub.com/019fc7da-6843-7ede-90f9-21e4de4476a0/image.png)
 
 #### Adding stitching VIAs
 
@@ -297,11 +297,11 @@ You need VIAs to connect the ground pours on both of the layers, otherwise your 
 
 Click on the `Place VIA` button on the right sidebar
 
-![](https://cdn.hackclub.com/019fc7da-6a4e-7b31-8477-356edb666cdd/image.png)
+![The Place Vias button in KiCad](https://cdn.hackclub.com/019fc7da-6a4e-7b31-8477-356edb666cdd/image.png)
 
 Then sprinkle some on your PCB then press `B` to fill again
 
-![](https://cdn.hackclub.com/019fc7da-6c7a-7464-8744-3666a2020209/image.png)
+![The board with ground vias spread over it](https://cdn.hackclub.com/019fc7da-6c7a-7464-8744-3666a2020209/image.png)
 
 #### Adding mounting holes
 
@@ -311,7 +311,7 @@ Press `A` to add a new footprint, search for `m2` and select the M2 mounting hol
 
 Add two of this, and position them at two edges of the board, then press `B` to refill
 
-![](https://cdn.hackclub.com/019fc859-0688-7d82-ad9a-67a01ca44ade/image.png)
+![The board with two M2 mounting holes](https://cdn.hackclub.com/019fc859-0688-7d82-ad9a-67a01ca44ade/image.png)
 
 You could also add mounting hole symbols in you schematic, assign footprints to them, and then you don't have to add them in the PCB editor, this is actually the recommended way.
 
@@ -319,7 +319,7 @@ You could also add mounting hole symbols in you schematic, assign footprints to 
 
 Click the `3D Viewer` button in the top bar
 
-![](https://cdn.hackclub.com/019fc85a-b378-74b5-9e43-5eca4da1faa5/image.png)
+![The 3D Viewer button in KiCad's toolbar](https://cdn.hackclub.com/019fc85a-b378-74b5-9e43-5eca4da1faa5/image.png)
 
 Here you can view your PCB in 3D.
 
@@ -327,11 +327,11 @@ You need to export it as a `.step` file, this is a file format that all CAD prog
 
 Go back to the PCB editor window, go to `File -> Export -> STEP/GLB/BREP`
 
-![](https://cdn.hackclub.com/019fc860-4329-7b8f-909f-b7b3b02beca5/image.png)
+![KiCad's File menu with Export and STEP selected](https://cdn.hackclub.com/019fc860-4329-7b8f-909f-b7b3b02beca5/image.png)
 
 Use these settings:
 
-![](https://cdn.hackclub.com/019fc861-2197-7d87-8d6c-d728c11f3fb1/image.png)
+![The Export 3D Model window with its settings](https://cdn.hackclub.com/019fc861-2197-7d87-8d6c-d728c11f3fb1/image.png)
 
 And press export!
 
@@ -341,7 +341,7 @@ On simple PCBs like this, you can do all of you routing on a single copper layer
 
 When you entered routing mode by pressing `X` you can switch layers by pressing `V`, this will prompt you to place a VIA and got the the other layer
 
-![](https://cdn.hackclub.com/019fc865-911b-7eb2-97d1-20ebdb8ece0e/image.png)
+![A red trace that turns into a blue one at a via](https://cdn.hackclub.com/019fc865-911b-7eb2-97d1-20ebdb8ece0e/image.png)
 
 ## Creating your case
 

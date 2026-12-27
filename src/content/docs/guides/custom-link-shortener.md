@@ -12,6 +12,7 @@ difficulty: intermediate
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a29d47-d01d-7fa5-a7a5-0b7392b6a3ea/0image.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 In this workshop, you will learn how to use:
 

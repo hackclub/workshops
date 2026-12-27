@@ -226,7 +226,7 @@ Test it out! You should receive a prompt to login. <small>[Need help?](https://f
 
 ## Creating a post
 
-![Alt text](https://cdn.hackclub.com/01a28fe8-4a7f-7007-a1a6-d4e7a88dd994/3image-7.png)
+![A humpback whale jumping out of the sea](https://cdn.hackclub.com/01a28fe8-4a7f-7007-a1a6-d4e7a88dd994/3image-7.png)
 
 <details>
 <summary>Whale Fact!</summary>
@@ -311,14 +311,14 @@ if (!currentUser) {
 `auth.currentUser` lets us access the current user. If there is no current user, the variable will be `null`, so we can alert the user and not add anything. `return` will stop the function from executing any more code.
 
 Then, create a collection in Firestore. A collection holds all your documents. It's like a bucket for all your data.
-![Alt text](https://cdn.hackclub.com/01a28fe8-4d74-7d27-97d2-00b2158b17b1/4image-8.png)
-![Alt text](https://cdn.hackclub.com/01a28fe8-4fb9-736b-a3b4-68b1c102dc45/5image-9.png)
+![A blue bucket between two banana-shaped wet floor signs](https://cdn.hackclub.com/01a28fe8-4d74-7d27-97d2-00b2158b17b1/4image-8.png)
+![The Cloud Firestore page in Firebase with Start collection outlined in red](https://cdn.hackclub.com/01a28fe8-4fb9-736b-a3b4-68b1c102dc45/5image-9.png)
 
 > Choose a collection name that makes sense for your app! It doesn't have to be posts if that doesn't make sense. Maybe something like `recipes` or `clubs` would make more sense for your idea
 
 When you're prompted to create the first document, add sample data for the fields you've already created above. You can just click auto-ID for the document ID.
 _For example, in my case I'll add `name` and `description`._
-![Alt text](https://cdn.hackclub.com/01a28fe8-52dd-7191-a395-8e95a2aa1ff2/6image-10.png)
+![Firestore's Start a collection window with a name field and a description field](https://cdn.hackclub.com/01a28fe8-52dd-7191-a395-8e95a2aa1ff2/6image-10.png)
 
 Now, we can access the values of each input and add them to the database. We'll use `addDoc` to add a document to the database. `addDoc` takes in 2 parameters: the reference to the collection and the data to add. We'll use `collection` to reference the collection we want to add to, `name.value` to get the value of the first input, and `description.value` to get the value of the second input. We can also use `currentUser.displayName` to grab the name of the author to display.
 

@@ -12,7 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28ff1-f3ab-7ce7-a366-51de53aada8c/0demo-6.png"
 imported: true
-last_checked: 2026-12-19
+last_checked: "2026-12-27"
 ---
 
 Let's make a synth pad, using simple HTML and a fun JavaScript package called Tone.js.

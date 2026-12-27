@@ -15,6 +15,7 @@ slides: "https://www.figma.com/proto/ImHTihOiCSxpcpS2AC7zYy/Voxel-Animation---Sl
 slides_source: "https://www.figma.com/file/ImHTihOiCSxpcpS2AC7zYy/Voxel-Animation---Slides"
 slides_pdf: "https://cdn.hackclub.com/019c5a69-aa64-716e-807c-367574479c6c/voxel_animation_-_slides__1_.pdf"
 notes: "https://cdn.hackclub.com/019c5905-3df5-7fad-9bed-c8e89f42ef09/three.js_ultimate_geometry_guide__1_.pdf"
+last_checked: "2026-12-27"
 ---
 
 ~60+ Minutes, Basic javascript and html knowledge needed
@@ -243,7 +244,7 @@ This section will cover the basics of three.js, so you can start with the render
 
 Yes, it's time! This is where we import THREE.JS for rendering. :D
 If you had previous experience with Javascript you may already know how to import things but for those who don't, here is an explanatory Image.
-![image](https://cdn.hackclub.com/01a29d4d-ecda-7b6d-a845-fcd9db22095a/0image.png)
+![A box that says I want things, with import statements here above it](https://cdn.hackclub.com/01a29d4d-ecda-7b6d-a845-fcd9db22095a/0image.png)
 For those who have figured it out by the image congrats!
 Imports are just requests to another javascript file saying that we want to load something from them.
 
@@ -275,7 +276,7 @@ document.body.appendChild(renderer.domElement);
 In the first line we initialize the THREE WebGL renderer, it will handle the rendering job.
 In the second line we set the rendering size, and we pass the window width and height.
 In the third line we append the renderer, so we can actually see.
-<img src="https://cdn.hackclub.com/01a29d4d-ff34-754d-af00-bfd82285455d/1meme_magic.jpg" width="40%"/>
+<img alt="SpongeBob under a rainbow with the text Isn't it like magic?" src="https://cdn.hackclub.com/01a29d4d-ff34-754d-af00-bfd82285455d/1meme_magic.jpg" width="40%"/>
 
 ### The coordinate system
 
@@ -660,7 +661,7 @@ TIPS
 If you would like to learn how to add more shapes to use in your lofi animation, check out the workshop's geometry notes [here](https://cdn.hackclub.com/019c5a65-1510-7186-9914-9764967bb047/three.js_ultimate_geometry_guide.pdf)
 
 Farewell traveler!
-<img src="https://cdn.hackclub.com/01a2b496-1842-7465-854b-59edff4be622/giphy.gif" width="25%"/>
+<img alt="The words You got this, with hearts and stars around them" src="https://cdn.hackclub.com/01a2b496-1842-7465-854b-59edff4be622/giphy.gif" width="25%"/>
 
 **But** before I leave here are some useful materials.
 

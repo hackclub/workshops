@@ -131,7 +131,7 @@ Figma relies on a layered system of groups. Think about it like you're stacking 
 
 The foundational element for your designs is called a "frame"! It acts like a top-level container for your content. We normally set these to the dimensions of a target device to see what our design might look like on it.
 
-![](https://cdn.hackclub.com/01a28fec-f2ee-7d57-9b22-6d491b18c761/0frame.gif)
+![A frame in Figma with the design of a charm store's home page](https://cdn.hackclub.com/01a28fec-f2ee-7d57-9b22-6d491b18c761/0frame.gif)
 
 ### Group
 
@@ -139,7 +139,7 @@ A group combines related objects together. This is a temporary union that helps 
 
 You can group a selection of layers together with `Ctrl + G`!
 
-![](https://cdn.hackclub.com/01a28fec-f853-7b4f-ba9d-dd1c2f2aa695/0group.gif)
+![A button group: buttons that belong together in one layer](https://cdn.hackclub.com/01a28fec-f853-7b4f-ba9d-dd1c2f2aa695/0group.gif)
 
 ### Layers
 

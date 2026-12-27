@@ -10,7 +10,7 @@ authors:
 
 A visualização de som é uma das coisas mais legais que as ferramentas modernas de desenvolvimento da web tornaram acessível. Há algo surreal e indescritivelmente satisfatório ao _visualizar_ os sons ao seu redor na tela e de alguma forma entender o que você está vendo.
 
-![](https://cdn.hackclub.com/01a2b5ca-7acd-7250-9b83-6492aab2e328/final-demo.GIF)
+![Partículas coloridas que caem sobre um fundo preto](https://cdn.hackclub.com/01a2b5ca-7acd-7250-9b83-6492aab2e328/final-demo.GIF)
 
 Neste workshop, você vai criar uma galáxia a partir de partículas cintilantes que se expandem e se movem com base na entrada do microfone, em menos de 50 linhas de código.
 
@@ -215,7 +215,7 @@ function draw() {
 
 Se você executar seu projeto agora, deverá ver isto:
 
-![](https://cdn.hackclub.com/01a2b5ca-ca15-77fb-bbf1-87f0b28c623b/draw.png)
+![Pontos coloridos espalhados sobre um fundo branco](https://cdn.hackclub.com/01a2b5ca-ca15-77fb-bbf1-87f0b28c623b/draw.png)
 
 Massa! Acabamos de dar vida às nossas partículas! Se quiser fazer com que sua tela se pareça mais com o espaço-sideral, você pode adicionar:
 

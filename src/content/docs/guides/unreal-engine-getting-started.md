@@ -47,7 +47,7 @@ This is the open world map, this is simply too complex to work with, so to get s
 
 Then click on basic and create
 
-![alt text](https://cdn.hackclub.com/01a2b5bd-fc52-7a7e-87f0-94b61d951fb7/CreateNewLevel.png)
+![Unreal Engine's New Level window with Basic selected](https://cdn.hackclub.com/01a2b5bd-fc52-7a7e-87f0-94b61d951fb7/CreateNewLevel.png)
 
 Then click on save or simply **CTRL + S**, save it in contents
 

@@ -11,6 +11,8 @@ Say you want to change the label on a filter, and you open the repository for th
 | --- | --- |
 | Written guides and link guides | `src/content/docs/guides/` |
 | YSWS program pages | `src/content/docs/ysws/` |
+| Guides in other languages, as `<guide>.<locale>.md` | `src/content/translations/` |
+| Policies and newsletters from the old sites, at their old addresses | `src/content/pages/` |
 | These docs | `src/content/docs/docs/` |
 | Guide fields and the rules the build enforces | `src/lib/content.ts`, `src/lib/guides.ts` |
 | The pages: home, guides, programs, docs, the 404 | `src/app/` |
@@ -21,7 +23,8 @@ Say you want to change the label on a filter, and you open the repository for th
 | The header search | `src/components/Search.tsx`, `src/lib/library.ts` |
 | Markdown to HTML: callouts, headings, code blocks | `src/lib/markdown.ts`, `src/lib/code-blocks.mjs` |
 | Links that turn into videos, slides, PDFs and 3D models | `src/lib/embeds.ts`, `src/scripts/media.ts` |
-| Smaller copies of pictures on our CDN | `src/lib/images.ts` |
+| The player for a workshop's slides, PDF and video | `src/components/Presenter.tsx` |
+| Smaller copies of pictures on our CDN, and how big each picture is | `src/lib/images.ts`, `src/content/picture-sizes.json` |
 | Tickable checklists | `src/scripts/checklist.ts` |
 | Header, page title and theme switch | `src/components/Shell.tsx`, `PageHead.tsx` and `ThemeMenu.tsx` beside it |
 | Redirects, headers and picture settings | `next.config.ts` |
@@ -38,7 +41,7 @@ Say you want to change the label on a filter, and you open the repository for th
 | Checks and automatic jobs | `.github/workflows/`, `scripts/`, `tests/` |
 | Finished examples that guides link to as live demos | `examples/`, built into `public/demos/` |
 
-`src/lib/content.ts` reads everything under `src/content/docs/`, and it's the only file that knows the text lives there. Guides, programs and these docs all come out of it, and the first part of a page's ID says which kind it is: `guides/`, `ysws/` or `docs/`.
+`src/lib/content.ts` reads everything under `src/content/docs/`, and it's the only file that knows the text lives there. (`src/lib/pages.ts` does the same for translations, policies and newsletters.) Guides, programs and these docs all come out of it, and the first part of a page's ID says which kind it is: `guides/`, `ysws/` or `docs/`.
 
 ## How a guide gets onto the site
 

@@ -113,7 +113,7 @@ two things you should keep in mind:
 -   no spaces around the `=`
 
 also, create `.env.example` (this one you do push to GitHub so others know what variables are needed):  
-![](https://cdn.hackclub.com/019e7aa2-dff0-7a71-bdd0-5ef31695984b/.env.example.png)
+![The .env.example file with VITE_NASA_API_KEY=enter_your_api_key_here](https://cdn.hackclub.com/019e7aa2-dff0-7a71-bdd0-5ef31695984b/.env.example.png)
 
 **after creating `.env`, always restart the vite server.** it only reads `.env` at startup, not on hot reload. press `Ctrl+C` in terminal then `npm run dev` again.
 
@@ -275,7 +275,7 @@ git push
 github will automatically rebuild and redeploy your site. you don’t have to touch the workflow again. it just runs in the background every time. think of it as your personal deployment robot that wakes up every time you push code.
 
 that was all the setup you needed before writing any code. make sure your folder looks something like this before moving on:  
-![](https://cdn.hackclub.com/019e7aa4-ac21-75bf-8e15-d0d1675417ce/filestructure.png)
+![The project folder with the .env, .env.example and index.html files](https://cdn.hackclub.com/019e7aa4-ac21-75bf-8e15-d0d1675417ce/filestructure.png)
 
 **now the fun part! let’s write some code :D**
 
@@ -371,7 +371,7 @@ open `src/main.js` and try to display the text “hello world” inside the `#ap
 document.querySelector("#app").innerHTML = "<p>loading...</p>";
 ```
 
-![](https://cdn.hackclub.com/019e7aa6-2d2d-7c14-84f5-a557af1faa07/2026-05-25%20(5).png)
+![The code that shows loading on the page](https://cdn.hackclub.com/019e7aa6-2d2d-7c14-84f5-a557af1faa07/2026-05-25%20(5).png)
 
 ### fetch the data
 
@@ -425,7 +425,7 @@ once you have tried, here is what `data` actually looks like. open your browser 
 
 you will see fields like `data.title`, `data.url`, `data.explanation`, and `data.media_type`. it should look something like this:
 
-![](https://cdn.hackclub.com/019e7aa7-7d36-769a-85c8-bd3b7f5c1100/2026-05-25%20(6).png)  
+![The data from the API in the browser's console](https://cdn.hackclub.com/019e7aa7-7d36-769a-85c8-bd3b7f5c1100/2026-05-25%20(6).png)  
 the fields we care about are:
 
 -   `data.title`: the name of today’s image
@@ -449,7 +449,7 @@ i hope you must’ve tried it yourself, and if you were successful it would have
 
 `document.querySelector("#app")` finds the element with `id="app"` in your html, the empty div we created earlier. `.innerHTML` then fills it with whatever string you give it. since we are using backticks we can embed `${data.title}` directly inside the string, which gets replaced with the actual title nasa sent back. so instead of seeing `${data.title}` on the page, you see whatever today’s image is called. “Thackeray’s Globules” in my case. `<h1>` is normally a html tag that makes the biggest heading.
 
-![](https://cdn.hackclub.com/019e7aa8-536a-74b8-b855-08d3c291ee1b/2026-05-25%20(7).png)
+![The page with the title Thackeray's Globules](https://cdn.hackclub.com/019e7aa8-536a-74b8-b855-08d3c291ee1b/2026-05-25%20(7).png)
 
 **task 6:** try adding `data.url` as an image and `data.explanation` as a paragraph yourself in the same place where `data.title` exists, before scrolling down.
 
@@ -468,8 +468,8 @@ here is the full solution:
 ```
 
 it must be looking like this:  
-![](https://cdn.hackclub.com/019e7aa8-d4d6-700f-bb1a-32b13a9c8eff/2026-05-25%20(8).png)  
-![](https://cdn.hackclub.com/019e7aa9-23a8-7ae2-88d7-9ebbfd38a3e3/2026-05-25%20(9).png)
+![The page with the title and the picture of the day](https://cdn.hackclub.com/019e7aa8-d4d6-700f-bb1a-32b13a9c8eff/2026-05-25%20(8).png)  
+![The page scrolled down to the picture and its explanation](https://cdn.hackclub.com/019e7aa9-23a8-7ae2-88d7-9ebbfd38a3e3/2026-05-25%20(9).png)
 
 you can include whatever you want depending on your api and idea.  
 the image seems huge right now but dont worry that is something we will fix eventually with css styling.
@@ -525,7 +525,7 @@ fetch(`https://api.nasa.gov/planetary/apod?api_key=${API_KEY}`).then(response =>
 ```
 
 run this and you will only see the explanation - the title and image are completely gone because each `innerHTML` call wiped out the previous one.  
-![](https://cdn.hackclub.com/019e7aa9-b75f-75ff-8436-604483be2303/2026-05-25%20(10).png)
+![The page with only the explanation, without the title and picture](https://cdn.hackclub.com/019e7aa9-b75f-75ff-8436-604483be2303/2026-05-25%20(10).png)
 
 the fix is to store the media in a variable first, then set `innerHTML` exactly once with everything inside it:
 
@@ -551,7 +551,7 @@ document.querySelector("#app").innerHTML = `
 `;
 ```
 
-![](https://cdn.hackclub.com/019e7aaa-3adf-7177-b93d-bff288add8a3/2026-05-25%20(11).png)  
+![The page with the title, picture and explanation together](https://cdn.hackclub.com/019e7aaa-3adf-7177-b93d-bff288add8a3/2026-05-25%20(11).png)  
 see the difference? i made the size of image small by using inline styles: `style="width: 300px; height: 200px;"` to show everything at once . so don’t get confused :)
 
 ### handle errors
@@ -645,13 +645,13 @@ if any of this is unfamiliar, i’d recommend going through [MDN’s CSS basics]
 `margin: 0` removes the default white gap browsers add around the page. `min-height: 100vh` means the body is at least as tall as the screen. `vh` stands for viewport height. `position: relative` is needed so the side decorations know where to position themselves.
 
 you should be able to see the difference here:  
-![](https://cdn.hackclub.com/019e7aac-6c87-73b2-9dad-07e80067f865/2026-05-26.png)  
-![](https://cdn.hackclub.com/019e7aad-3157-7ad0-8640-0a35605d99e7/2026-05-26%20(1).png)
+![The page after the margins were removed](https://cdn.hackclub.com/019e7aac-6c87-73b2-9dad-07e80067f865/2026-05-26.png)  
+![The page before the margins were removed](https://cdn.hackclub.com/019e7aad-3157-7ad0-8640-0a35605d99e7/2026-05-26%20(1).png)
 
 ### body::before and body::after
 
 these are called **pseudo-elements**, they are fake elements that css creates without you writing any html. `content: ''` is required to make them appear even though they have no text. `position: fixed` keeps them stuck to the sides even when you scroll. `z-index: -1` puts them behind all your content.  
-![](https://cdn.hackclub.com/019e7aad-cf8f-7c1d-af10-23a592e56a08/BeFunky-collage%20(1).jpg)
+![Three steps of adding a purple strip to the side of the page](https://cdn.hackclub.com/019e7aad-cf8f-7c1d-af10-23a592e56a08/BeFunky-collage%20(1).jpg)
 
 ### clip-path: polygon()
 
@@ -673,7 +673,7 @@ clip-path: polygon(
 ```
 
 if you wanted curves instead you would use `path()`, but that’s a lot more complex and straight lines are enough for our zigzag.  
-![](https://cdn.hackclub.com/019e7aae-6b4d-78d0-82be-dfc4e80755ba/2026-05-26%20(9).png)  
+![The page with zigzag strips on both sides](https://cdn.hackclub.com/019e7aae-6b4d-78d0-82be-dfc4e80755ba/2026-05-26%20(9).png)  
 now i know what you’re thinking. nobody writes 40 points by hand. and you’re right. just use [Clippy](https://bennettfeely.com/clippy/) to create your own clip-path shape. it is a visual editor where you drag points around and it generates the css values for you. no manual coordinate writing needed.
 
 ### google fonts
@@ -704,7 +704,7 @@ p {
 }
 ```
 
-![](https://cdn.hackclub.com/019e7aaf-506e-7731-aa55-baeba12d6f1e/2026-05-26%20(12).png)
+![The page with a new font from Google Fonts](https://cdn.hackclub.com/019e7aaf-506e-7731-aa55-baeba12d6f1e/2026-05-26%20(12).png)
 
 ### @media (max-width: 600px)
 
@@ -720,13 +720,13 @@ one last thing. on small screens the side strips overlap the content. we hide th
 ```
 
 a **media query** applies styles only when a condition is true. in this case when the screen is narrower than 600px. resize your browser window and watch the strips disappear. that’s it, no javascript needed.  
-![](https://cdn.hackclub.com/019e7aaf-f5a8-7f91-aa67-948410aed3c5/2026-05-26%20(6).png)
+![The page on a narrow screen without the strips](https://cdn.hackclub.com/019e7aaf-f5a8-7f91-aa67-948410aed3c5/2026-05-26%20(6).png)
 
 and that’s a wrap on the styling!
 
 ## That's it!
 
 here is what we have now:  
-![](https://cdn.hackclub.com/019e7ab0-8296-7103-b85f-1821f63f7e45/2026-05-26%20(7).png)
+![The finished page: a title, a galaxy and its explanation between two purple zigzag strips](https://cdn.hackclub.com/019e7ab0-8296-7103-b85f-1821f63f7e45/2026-05-26%20(7).png)
 
 that’s it for the guide, but we’re not done! now it’s your chance to add a new advanced feature (like the API we added before, or a db, auth, etc.) plus make it your own! change the colors, add a clock, or anything else you would want to see each day. the hard part is done, the fun part is up to you :D

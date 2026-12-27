@@ -179,7 +179,7 @@ Now go to your python file and simply **double click on it to run it!**
   After running the script your output will look something like this! **Click on the image to see the video.**
 
  <a href="https://www.youtube.com/watch?v=AJJ_qFYRmgo&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=3" target="blank" >
- <img src="https://cdn.hackclub.com/01a29d45-9fb8-7a6f-98cd-26e869c917cb/loginpageopen.png" ></img>
+ <img alt="A video of the script opening a login page" src="https://cdn.hackclub.com/01a29d45-9fb8-7a6f-98cd-26e869c917cb/loginpageopen.png" ></img>
  </a>
 
 Congrats! You have completed your first Selenium Automation.

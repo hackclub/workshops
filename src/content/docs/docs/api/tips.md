@@ -9,7 +9,7 @@ Your program ran fine yesterday and today it throws an error you don't understan
 
 Many guides leave fields out, so check before you use them. `difficulty`, `time`, `minutes`, `ysws`, `program`, `source`, `license`, `lastChecked`, `thumbnail`, `slides` and `video` can all be `null`. `external` is `null` for every guide except the link guides. `minutes` is `null` when `time` is missing or can't be read as a length, so compare with `!== null` before you do any maths on it.
 
-`topics`, `languages`, `tags`, `credits` and `buildNext` are arrays, and they can be empty. Test them with `.includes()` or `.length`. Nearly half the guides have an empty `languages` list.
+`topics`, `languages`, `tags`, `credits` and `buildNext` are arrays, and they can be empty. Test them with `.includes()` or `.length`. A third of the guides have an empty `languages` list.
 
 Here's the trap people hit most. Say you want guides of an hour or less, and you write `g.minutes <= 60`. In JavaScript, `null <= 60` is `true`, so a guide with no time sneaks in. The same filter in Python raises an error, because `None <= 60` isn't allowed. Check for `null` first in both.
 

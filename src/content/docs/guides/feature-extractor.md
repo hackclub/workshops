@@ -11,6 +11,7 @@ languages: ["JavaScript"]
 difficulty: intermediate
 time: "1 hour"
 imported: true
+last_checked: "2026-12-27"
 ---
 ![The finished feature extractor app classifying video](https://cdn.hackclub.com/01a29d47-d5e0-7e52-a256-7f17f3c4c309/1main.gif)
 

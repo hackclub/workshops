@@ -7,7 +7,7 @@ authors:
   - { name: "leomcelroy", github: "leomcelroy" }
 ---
 
-<img width="500" alt="Screen Shot 2022-09-23 at 4 41 25 PM" src="https://cdn.hackclub.com/01a294f2-945d-78a1-8bfb-ebffd539599b/192053140-3bf9cc19-0aa4-4cdb-9845-e4fdf04f2286.jpg">
+<img width="500" alt="A room full of people with laptops watching a presentation" src="https://cdn.hackclub.com/01a294f2-945d-78a1-8bfb-ebffd539599b/192053140-3bf9cc19-0aa4-4cdb-9845-e4fdf04f2286.jpg">
 
 [Sprig](https://editor.sprig.hackclub.com/) es una herramienta desarrollada por Hack Club para ayudar a la gente a empezar rápidamente a crear interesantes juegos 2d usando [tilemaps](https://www.domestika.org/es/blog/7053-que-son-el-tileset-y-el-tilemap-en-el-desarrollo-de-videojuegos). Es un pequeño motor de juego integrado en un editor basado en la web con herramientas de arte y música integradas. ¡Si construyes un juego en Sprig y lo compartes en la galería de la comunidad, puedes conseguir una [Consola Sprig](https://sprig.hackclub.com)!
 
@@ -15,7 +15,7 @@ authors:
 > Si eres un hacker en solitario puedes saltar directamente al [editor de Sprig](https://editor.sprig.hackclub.com).
 > Sin embargo, es posible que pueda obtener algunos consejos útiles leyendo esto.
 
-<img width="500" alt="Screen Shot 2022-09-23 at 4 41 25 PM" src="https://cdn.hackclub.com/01a2b5ca-02f1-7895-b8a5-9d5bf836696b/192053241-51cd9891-2e13-482c-b5e0-2d285b87f62c.png">
+<img width="500" alt="El editor de Sprig con el código a la izquierda y un juego a la derecha" src="https://cdn.hackclub.com/01a2b5ca-02f1-7895-b8a5-9d5bf836696b/192053241-51cd9891-2e13-482c-b5e0-2d285b87f62c.png">
 
 Hemos diseñado Sprig para que puedas dirigir tus talleres con un mínimo de instrucción y un máximo de creación y exploración. Así es como yo dirigiría Sprig como taller.
 
@@ -23,7 +23,7 @@ Hemos diseñado Sprig para que puedas dirigir tus talleres con un mínimo de ins
 
 Da una demostración rápida de un juego relativamente completo con código accesible. Puedes ir a la [galería](https://sprig.hackclub.com/gallery) y filtrar los juegos con la etiqueta de `beginner`.
 
-<img width="500" alt="Screen Shot 2022-09-23 at 5 00 24 PM" src="https://cdn.hackclub.com/01a2b5ca-0401-7480-9394-e0547aa24def/192056026-c4c5492d-00e8-44fb-be35-6b74a1c3bfe2.png">
+<img width="500" alt="La galería de Sprig con el filtro de etiquetas abierto" src="https://cdn.hackclub.com/01a2b5ca-0401-7480-9394-e0547aa24def/192056026-c4c5492d-00e8-44fb-be35-6b74a1c3bfe2.png">
 
 Aquí hay algunos juegos que cumplen los criterios:
 
@@ -66,7 +66,7 @@ Si los juegos no están completos, anima a la gente a seguir trabajando en ellos
 También puedes animar a la gente a compartir los juegos que tienen hasta ahora publicando enlaces a esos juegos en el [canal Sprig](https://hackclub.slack.com/archives/C02UN35M7LGs) en Slack.
 Puede generar un enlace navegando a la opción `share` -> `as link` en el menú de archivos, como se ve a continuación:
 
-<img width="500" alt="Screen Shot 2022-09-23 at 4 41 25 PM" src="https://cdn.hackclub.com/01a2b5ca-0496-7c84-bf9a-ace1625b2ee8/192363738-35a5fa1e-d4e8-4b56-8ff1-878191ab8829.png" />
+<img width="500" alt="El menú de archivos de Sprig con las opciones share y as link" src="https://cdn.hackclub.com/01a2b5ca-0496-7c84-bf9a-ace1625b2ee8/192363738-35a5fa1e-d4e8-4b56-8ff1-878191ab8829.png" />
 
 Los miembros del club podrían dedicar fácilmente 3 o 4 reuniones a trabajar en los juegos.
 

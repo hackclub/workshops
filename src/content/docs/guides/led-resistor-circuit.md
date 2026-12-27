@@ -19,7 +19,7 @@ imported: true
 
 Here's a simple LED circuit with a battery and [resistor](#resistors):
 
-![](https://cdn.hackclub.com/01a2b489-634c-773b-97c8-0e4c74deac18/0screenshot_2024-03-02_at_09.55.48.png)
+![A circuit with a battery, a resistor and an LED in a loop](https://cdn.hackclub.com/01a2b489-634c-773b-97c8-0e4c74deac18/0screenshot_2024-03-02_at_09.55.48.png)
 
 ### Color
 

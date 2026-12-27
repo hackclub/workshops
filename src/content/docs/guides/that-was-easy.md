@@ -14,7 +14,7 @@ time: "1 hour"
 imported: true
 ---
 
-![](https://cdn.hackclub.com/01a28ff2-156c-7bf2-b61a-422340dd8149/2final.png)
+![A page with a large red button that says Easy](https://cdn.hackclub.com/01a28ff2-156c-7bf2-b61a-422340dd8149/2final.png)
 
 This workshop should take around 1 hour.
 
@@ -36,9 +36,7 @@ If this feels like an exorbitant amount of new tools -- you're absolutely right.
 
 ### Getting ready
 
-First let's open an online code editor, such as [vscode.dev](https://vscode.dev), and start a new HTML project
-
-![](https://cdn.hackclub.com/01a29051-13f4-764a-aeef-6a4881bb5b13/3html_repl.png)
+First let's open an online code editor, such as [vscode.dev](https://vscode.dev), and start a new HTML project. It needs three empty files next to each other: `index.html`, `script.js` and `style.css`.
 
 From there, clear the contents of `index.html` and paste in the following
 
@@ -214,9 +212,7 @@ var thatWasEasy
 
 Go ahead and download our "That was easy" audio: [that_was_easy.mp3](https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/main/examples/that-was-easy/final/that_was_easy.mp3). (The workshop's original sound file is no longer online, so this one was recorded with a speech synthesiser. Any short sound file works, so you can record your own too.)
 
-Once you've downloaded the audio file, click on the three dots above the file tree and select the "Upload file" option
-
-![](https://cdn.hackclub.com/01a29051-1dff-72f4-9a7c-15af9b315515/4upload.png)
+Once you've downloaded the audio file, move it into your project's folder, next to `index.html`. In an online editor you can usually drag the file into the list of files.
 
 Next, we'll make a new Audio object with the `that_was_easy.mp3`, and assign it to our variable, by modifying the line we just added:
 
@@ -486,7 +482,7 @@ Now that you know how to add sounds to buttons, you can do many things, includin
 
 | That Was Yeezy                                                         |
 | ---------------------------------------------------------------------- |
-| [![](https://cdn.hackclub.com/01a29051-2561-74ef-888e-b7929e91ce28/1example_yeezy.gif)](https://sohuang.github.io/that_was_easy/) |
+| [![A page with two red buttons: easy and yeezy](https://cdn.hackclub.com/01a29051-2561-74ef-888e-b7929e91ce28/1example_yeezy.gif)](https://sohuang.github.io/that_was_easy/) |
 
 **Made by Professionals:**
 

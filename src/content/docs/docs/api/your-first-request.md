@@ -29,16 +29,16 @@ You should see a block of text that starts with `{` and has words and numbers in
 
 The text is JSON, which is a way of writing down data so every language can read it. It has only a few parts.
 
-Curly braces `{ }` hold things that have names, like `"guideCount": 370`. The name is on the left, in quotes, and the value is on the right. Square brackets `[ ]` hold a list. Text goes in double quotes, numbers don't, and `null` means "there's nothing here". Here's the start of what you opened a moment ago:
+Curly braces `{ }` hold things that have names, like `"guideCount": 573`. The name is on the left, in quotes, and the value is on the right. Square brackets `[ ]` hold a list. Text goes in double quotes, numbers don't, and `null` means "there's nothing here". Here's the start of what you opened a moment ago:
 
 ```json
 {
-  "apiVersion": "1.0.0",
+  "apiVersion": "1.1.0",
   "generatedAt": "2026-12-20T19:24:00.174Z",
-  "guideCount": 370,
-  "programCount": 55,
-  "topicCount": 14,
-  "byDifficulty": { "beginner": 289, "intermediate": 66, "advanced": 11 }
+  "guideCount": 573,
+  "programCount": 68,
+  "topicCount": 11,
+  "byDifficulty": { "beginner": 390, "intermediate": 146, "advanced": 37 }
 }
 ```
 
@@ -70,7 +70,7 @@ const stats = await res.json();
 console.log(`${stats.guideCount} guides, ${stats.programCount} programs, ${stats.topicCount} topics`);
 ```
 
-Run it with `node first.mjs`. You should see a line like `370 guides, 55 programs, 14 topics`.
+Run it with `node first.mjs`. You should see a line like `573 guides, 68 programs, 11 topics`.
 
 Two steps happen there. `fetch` makes the request and gives you a response. `res.json()` reads the body of that response and turns the text into an object, so `stats.guideCount` is a number you can use. The `.mjs` ending matters, because it lets the file use `await` at the top.
 

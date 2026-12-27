@@ -29,13 +29,19 @@ This is a real record, from [`/api/v1/guides/javascript-snake.json`](/api/v1/gui
   "program": null,
   "source": "https://workshops.hackclub.com/javascript_snake/",
   "license": "CC BY-SA 4.0",
-  "lastChecked": null,
-  "unverified": true,
+  "lastChecked": "2026-12-27",
+  "unverified": false,
   "outdated": false,
   "thumbnail": "https://cdn.hackclub.com/01a28fec-4841-72c5-83f1-9bb71dcbc668/0javascript_snake_cover.png",
   "cover": "https://cdn.hackclub.com/01a28fec-4841-72c5-83f1-9bb71dcbc668/0javascript_snake_cover.png",
   "slides": null,
+  "slidesSource": null,
+  "slidesPdf": null,
+  "notes": null,
+  "poster": null,
   "video": null,
+  "parts": [],
+  "translations": [],
   "buildNext": [],
   "finish": true
 }
@@ -64,14 +70,20 @@ Every guide in `guides.json`, `catalog.json`, `guides/{slug}.json` and the `by-p
 | `ysws` | string or null | The slug of the program the guide belongs to, such as `embassy`. |
 | `program` | object or null | A short program record: `slug`, `name`, `status`, `url`, `site`, `icon`, `logo`, `art` and `color`. [Programs, topics and search](/docs/api/programs-and-topics/) explains them. |
 | `source` | string or null | Where the guide first appeared, when it was moved here. |
-| `license` | string or null | The licence the source states, such as `"CC BY-SA 4.0"`, `"MIT"` or `"No license in the source repo"`. A source with no open licence says `"none"`. |
+| `license` | string or null | The licence the source states, such as `"CC BY-SA 4.0"` or `"MIT"`. A source with no open licence says `"none"`. |
 | `lastChecked` | string or null | The date, as `YYYY-MM-DD`, when someone last checked that the guide works. |
 | `unverified` | boolean | `true` when there's no `lastChecked`. |
 | `outdated` | boolean | `true` when `lastChecked` is more than a year old. An unverified guide isn't marked outdated. |
 | `thumbnail` | string or null | The guide's own picture, as a full address, when it has one. |
 | `cover` | string | A picture to show for the guide: its `thumbnail`, or a drawing made for its topic when it has none. Always set. |
-| `slides` | string or null | A link to slides. |
+| `slides` | string or null | A link to the slides people present. |
+| `slidesSource` | string or null | The same slides where they can be copied and edited. |
+| `slidesPdf` | string or null | The slides as a PDF. |
+| `notes` | string or null | Speaker notes or a sheet to hand out. |
+| `poster` | string or null | A poster to hang up before the workshop. |
 | `video` | string or null | A link to a video of the guide. |
+| `parts` | array | For a workshop in parts: one entry per part, with its number in `part` and the same six fields as above. Empty for every other guide. |
+| `translations` | array | The guide in other languages. Each has a `locale`, such as `pt-br`, and a `url`. Empty when there are none. |
 | `buildNext` | string array | Slugs, like `guides/blink`, of guides the author suggests next. Empty when the author left it to the site to choose. |
 | `finish` | boolean | `false` when the guide has no "You built it" card at the end. Link guides have none. |
 
@@ -79,27 +91,23 @@ Image addresses are full URLs, so you can use them as they are.
 
 ## A link guide
 
-Some cards open another site, and those records look a little different. This is [`/api/v1/guides/shipfinity-onshape.json`](/api/v1/guides/shipfinity-onshape.json), with the long `program` part trimmed:
+A card can also open another site, and that record looks a little different: its `type` is `link`. No guide is one today, but writers can add them, so your code should expect them:
 
 ```json
 {
-  "slug": "guides/shipfinity-onshape",
-  "title": "Design a Gridfinity Bin in Onshape",
+  "slug": "guides/example-link",
+  "title": "A guide on another site",
   "type": "link",
-  "url": "https://guides.dino.icu/guides/shipfinity-onshape/",
-  "external": "https://shipfinity.hackclub.dev/guide/onshape",
+  "url": "https://guides.dino.icu/guides/example-link/",
+  "external": "https://example.com/guide",
   "difficulty": null,
   "time": null,
   "minutes": null,
-  "ysws": "shipfinity",
-  "license": "none",
-  "thumbnail": null,
-  "cover": "https://guides.dino.icu/covers/shipfinity-onshape.svg",
   "finish": false
 }
 ```
 
-Three things to take from it. `external` is where the card really goes, so link to that and not to `url`, which is a stub page on this site. `difficulty`, `time` and `minutes` are `null`, because a link guide doesn't have to carry them. And `finish` is `false`, since there's no "You built it" card on a guide that lives somewhere else. There are four of these today.
+Three things to take from it. `external` is where the card really goes, so link to that and not to `url`, which is a stub page on this site. `difficulty`, `time` and `minutes` can be `null`, because a link guide doesn't have to carry them. And `finish` is `false`, since there's no "You built it" card on a guide that lives somewhere else.
 
 ## Fields that need a closer look
 
@@ -107,11 +115,11 @@ Three things to take from it. `external` is where the card really goes, so link 
 
 **`thumbnail` and `cover`.** A guide can have a picture of its own, and most don't. When `thumbnail` is `null`, `cover` is a drawing the site makes for the guide's topic, like `https://guides.dino.icu/covers/shipfinity-onshape.svg`. `cover` is never empty, so use it when you need something to show.
 
-**`buildNext`.** It lists the guides an author picked for "What to build next", with `guides/` added to each name. No guide has picked any right now, because writers leave it to the site. The site's own suggestions on a guide's page aren't in the API, so an empty `buildNext` doesn't mean the page has no suggestions.
+**`buildNext`.** It lists the guides an author picked for "What to build next", with `guides/` added to each name. Most guides leave it to the site. The site's own suggestions on a guide's page aren't in the API, so an empty `buildNext` doesn't mean the page has no suggestions.
 
-**`finish`.** It's `true` for guides that end with a "You built it" card, and `false` for reference pages, tips and link guides. It's a good hint that a guide isn't a project to make. About a quarter of the guides have it set to `false`.
+**`finish`.** It's `true` for guides that end with a "You built it" card, and `false` for reference pages, tips and link guides. It's a good hint that a guide isn't a project to make. Nearly half of the guides have it set to `false`.
 
-**`minutes` and `time`.** They can disagree. `time` is the writer's words, so it can say something the site can't turn into a number, like `"n/a"`. Then `minutes` is `null` and `time` isn't. Sort and filter on `minutes`, and show `time` to people.
+**`minutes` and `time`.** They can disagree. `time` is the writer's words, so it can say something the site can't turn into a number, like `"a weekend"`. Then `minutes` is `null` and `time` isn't. Sort and filter on `minutes`, and show `time` to people.
 
 **`topics`.** The first one is the main one, and the guide's place in the sidebar is under it. A guide with two topics shows up in both topics' lists.
 

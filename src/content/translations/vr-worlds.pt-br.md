@@ -67,7 +67,7 @@ Mas, você pode estar se perguntando como colocar uma textura dentro daquela esf
 ```html
 <a-scene>
     <a-assets>
-        <img id="ceu" src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/vr_worlds/ceu.jpg">
+        <img id="ceu" src="https://cdn.aframe.io/360-image-gallery-boilerplate/img/sechelt.jpg">
     </a-assets>
     <a-sky src="#ceu"></a-sky>
 </a-scene>
@@ -244,6 +244,6 @@ Yay! você conseguiu chegar ao final desta oficina.
 
 Parabéns!!!🎉🎉
 
-![GIF](https://cdn.hackclub.com/019c258a-e7c3-7012-9c13-9bb677bbb384/0bec38a05d56ac6ae2d9dec2f482ebff9.gif)
+![Uma plateia de pé aplaudindo](https://cdn.hackclub.com/019c258a-e7c3-7012-9c13-9bb677bbb384/0bec38a05d56ac6ae2d9dec2f482ebff9.gif)
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

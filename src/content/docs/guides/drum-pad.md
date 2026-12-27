@@ -12,6 +12,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fea-5675-7351-9d86-9618b6b10d01/0screencapture-drum-emmanuel39hanks-repl-co-2020-11-07-23_43_18.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 
 Ever wondered how you can play sounds with code? In this workshop, we will be creating a drum pad that plays actual sounds.

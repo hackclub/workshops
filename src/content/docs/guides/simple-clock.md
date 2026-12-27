@@ -38,11 +38,11 @@ You can use any code editor that runs in your browser, such as [vscode.dev](http
 
 You should see something like the following:
 
-![Image](https://cdn.hackclub.com/01a28ff0-2cf4-7693-9cde-8672cf3ad7b2/image.png)
+![A new HTML project with its files on the left and an empty page on the right](https://cdn.hackclub.com/01a28ff0-2cf4-7693-9cde-8672cf3ad7b2/image.png)
 
 ## Part 3: Inspecting The Default Files
 
-![Image](https://cdn.hackclub.com/01a2b495-7faa-7728-a4dc-d6fdddec8393/giphy.gif)
+![A cartoon person looking at a computer through binoculars](https://cdn.hackclub.com/01a2b495-7faa-7728-a4dc-d6fdddec8393/giphy.gif)
 
 ### 1) The HTML file
 
@@ -52,7 +52,7 @@ At line 1 we have `<!DOCTYPE html>` This declares that this file is an HTML file
 
 Make sure to remove line 5 (`<meta name="viewport" content="width=device-width">`) which may cause some weird responsiveness issues for our workshop.
 
-![Image](https://cdn.hackclub.com/01a28ff0-be00-7482-8273-705d54a27f0b/metagif.gif)
+![The HTML file with the viewport line selected](https://cdn.hackclub.com/01a28ff0-be00-7482-8273-705d54a27f0b/metagif.gif)
 
 ### 2) The CSS file
 
@@ -146,11 +146,11 @@ Next, we'll need to add some styles to our clock! Following the 3 main steps giv
 
 1. Select the class designated to the clock div.
 
-![Image](https://cdn.hackclub.com/01a28ff0-c13d-7979-836f-2d9fbaaf0683/image.png)
+![The code .clock](https://cdn.hackclub.com/01a28ff0-c13d-7979-836f-2d9fbaaf0683/image.png)
 
 2. Open curly brackets to write the stylings.
 
-![Image](https://cdn.hackclub.com/01a28ff0-c3d2-78b1-a38b-922cc5ec5a65/image.png)
+![The code .clock with a pair of curly brackets](https://cdn.hackclub.com/01a28ff0-c3d2-78b1-a38b-922cc5ec5a65/image.png)
 
 3. Add the following styles to this class.
 
@@ -183,7 +183,7 @@ Also, we have added some shadows to the element. We gave multiple shadows so as 
 
 Now let's test our code! Click on the **RUN** button and Voila! Here's the basic background for our clock! (if it doesn't look like this, make sure you crosscheck every single line of code).
 
-![Image](https://cdn.hackclub.com/01a28ff0-c6ab-78f6-9774-d9dcf363880a/image.png)
+![A clock face without hands on a green background](https://cdn.hackclub.com/01a28ff0-c6ab-78f6-9774-d9dcf363880a/image.png)
 
 Next, give `position: relative;` , `width: 100%;` & `height: 100%` to the class `.clock-face`.
 (Try to do it on your own by following the 3 main steps of writing CSS).
@@ -254,7 +254,7 @@ Similarly, add more styles to your CSS code:
 
 Next, we give it a property of `top` to `50%`, basically it aligns the clock hands in the very center of our clock. To ensure that our clock rotates properly, we give the clock hands a `transform-origin: 100%;`. The transformation origin is the point around which a transformation is applied.
 
-![Image](https://cdn.hackclub.com/01a28ff0-c962-72ab-944e-41f0d8df933b/image.png)
+![A line that rotates around its middle with transform-origin 50%, and around its end with 100%](https://cdn.hackclub.com/01a28ff0-c962-72ab-944e-41f0d8df933b/image.png)
 
 Next we added more transition properties such as:
 
@@ -274,7 +274,7 @@ To align each hand properly, we give them a property of `right: 50%;`.
 
 Here's what we have so far:
 
-![Image](https://cdn.hackclub.com/01a28ff0-cce3-75c1-8335-829bf5a28107/image.png)
+![The clock with one hand that points to 12](https://cdn.hackclub.com/01a28ff0-cce3-75c1-8335-829bf5a28107/image.png)
 
 **What we did so far:**
 
@@ -282,7 +282,7 @@ Here's what we have so far:
 - We built the display of the clock with CSS.
 - Now with JavaScript, we will build the functionality of the clock.
 
-![Image](https://cdn.hackclub.com/01a2b495-8b5b-7b40-9f8c-74b8a00ee83a/giphy.gif)
+![Howie Mandel with his hands together, looking amazed](https://cdn.hackclub.com/01a2b495-8b5b-7b40-9f8c-74b8a00ee83a/giphy.gif)
 
 ## 3) JavaScript
 
@@ -329,7 +329,7 @@ const seconds = currentTime.getSeconds()
 
 Now, if we want the hands to rotate, we can't simply feed the current time to it. We'll need to convert the current values into degrees and then do the transition. Time to do some maths!
 
-![Image](https://cdn.hackclub.com/01a2b495-948f-74b9-9e71-cc949ace622e/giphy.gif)
+![A person thinking hard, with formulas around their head](https://cdn.hackclub.com/01a2b495-948f-74b9-9e71-cc949ace622e/giphy.gif)
 
 Code:
 
@@ -354,7 +354,7 @@ eg: if secondDeg = 150;
 then: secondHand.style.transform = 'rotate(150deg)';
 ```
 
-![Image](https://cdn.hackclub.com/01a28ff0-d0a3-7e5f-924d-80cb01d05ddb/image.png)
+![The process: turn the seconds into degrees, put the degrees in the CSS, and an example with 10 seconds](https://cdn.hackclub.com/01a28ff0-d0a3-7e5f-924d-80cb01d05ddb/image.png)
 
 **Challenge:** Do the same above process for fetching the minutes & hours and convert them into degrees.
 
@@ -520,7 +520,7 @@ setDate()
 
 **And congratulations! You just built a clock using nearly 30 lines of JavaScript!**
 
-![Image](https://cdn.hackclub.com/01a2b48f-dc36-72ca-92b9-4c2fc7342573/giphy.gif)
+![SpongeBob and Patrick cheering](https://cdn.hackclub.com/01a2b48f-dc36-72ca-92b9-4c2fc7342573/giphy.gif)
 
 ## Part 5: The End
 

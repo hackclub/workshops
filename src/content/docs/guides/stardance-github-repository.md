@@ -33,7 +33,7 @@ First of all, what *is* Git, and why do we need it? To start, Git and Github are
 -   Now, create a new repository, like so:
     
 
-![Image](https://cdn.hackclub.com/01a2b5bd-97ec-7aa6-89d1-425a98e71048/new-repository(small).png)
+![Step 1, the plus menu on GitHub, and step 2, New repository](https://cdn.hackclub.com/01a2b5bd-97ec-7aa6-89d1-425a98e71048/new-repository(small).png)
 
 1.  Choose a name for your repository, and a short description. You can change these later.
 2.  Set visibility to public and add README to on.
@@ -119,7 +119,7 @@ In the terminal, type `git clone <URL of Github repository>`. Obviously, replace
 
 You should put all of your code in your repository. Find your repository folder by clicking the **Show in File Explorer/Finder** button in Github Desktop.
 
-![Image](https://cdn.hackclub.com/01a2b5bd-9890-72f7-8209-68c84045c32d/open-repository-folder.png)
+![An arrow to the Show in Finder button in GitHub Desktop](https://cdn.hackclub.com/01a2b5bd-9890-72f7-8209-68c84045c32d/open-repository-folder.png)
 
 That will open your repository folder in your file browser. If you have already started coding your project, move your code into that folder. If you haven't started yet, then put your code in there when you do start!
 
@@ -129,7 +129,7 @@ Whenever you make an update to your project, you should "commit" your code. Comm
 
 Look for the sidebar on the left side of the Github Desktop app. It will show you all the files in your repository that are either new, edited, or deleted. It won't show files that haven't changed since your last commit. You can click on the files to see what exactly you changed in the file.
 
-![Image](https://cdn.hackclub.com/01a2b5bd-9950-70c2-94c0-f984cdb0c0c7/commit-changes.png)
+![GitHub Desktop with one changed file and a commit message filled in](https://cdn.hackclub.com/01a2b5bd-9950-70c2-94c0-f984cdb0c0c7/commit-changes.png)
 
 Make sure all the files are selected (have a checkmark beside them). Then in the little textbox below, put a message summarizing what you changed. If you want to put a longer explanation, put it in the larger textbox right below that. Then press the **commit** button at the bottom!
 

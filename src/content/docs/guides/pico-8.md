@@ -24,11 +24,11 @@ This workshop requires a copy of [Pico-8](https://www.lexaloffle.com/pico-8.php)
 
 It is also strongly recommended that you download this wonderful cheatsheet:
 
-![](https://cdn.hackclub.com/01a28fee-45d9-70c8-aa7a-18bd28faab21/0cheatsheet.png)
+![The PICO-8 cheat sheet](https://cdn.hackclub.com/01a28fee-45d9-70c8-aa7a-18bd28faab21/0cheatsheet.png)
 
 One common practice is to fullscreen it behind Pico, like so:
 
-![](https://cdn.hackclub.com/01a28fee-489b-7f9c-9a25-148764f6d7bc/0pico_with_cheatsheet.png)
+![A PICO-8 window on top of the cheat sheet](https://cdn.hackclub.com/01a28fee-489b-7f9c-9a25-148764f6d7bc/0pico_with_cheatsheet.png)
 
 ## Part 1: the early years
 
@@ -39,19 +39,19 @@ A couple of basic pieces of information about Pico: there are three modes.
 
 - The console mode
 
-  ![](https://cdn.hackclub.com/01a28fee-4bec-7cb1-830a-1ad918d067cd/0console.gif)
+  ![The PICO-8 console with a cursor](https://cdn.hackclub.com/01a28fee-4bec-7cb1-830a-1ad918d067cd/0console.gif)
 
   This is what you see on startup, and allows you to run a couple of basic commands. Don't worry too much about it for now.
 
 - The editor mode
 
-  ![](https://cdn.hackclub.com/01a28fee-4e47-7ccf-88c6-34cd9671aec4/0editor.png)
+  ![The PICO-8 code editor](https://cdn.hackclub.com/01a28fee-4e47-7ccf-88c6-34cd9671aec4/0editor.png)
 
   This is where you make your game. The editor has multiple tabs that give you access to various bits of functionality. **You can get to it by pressing `Esc` from the console mode.**
 
 - The game mode
 
-  ![](https://cdn.hackclub.com/01a28fee-507f-7276-872c-0182b2b9b08a/8game.png)
+  ![The finished game: a small character under falling raindrops](https://cdn.hackclub.com/01a28fee-507f-7276-872c-0182b2b9b08a/8game.png)
 
   This is where you can test your game. **You can get to it by pressing `Ctrl-R`. To get back to the editor, press `Esc` twice.**
 
@@ -59,7 +59,7 @@ A couple of basic pieces of information about Pico: there are three modes.
 
 Before we start coding we first need to take care of drawing the characters, or sprites, of our game. Go ahead and activate the editor mode and then click on the sprite editor tab. You can then use the various tools to draw a player and an object (like a rain drop) in 2 of the boxes. Feel free to play around with the various tools!
 
-![](https://cdn.hackclub.com/01a28fee-530a-7f98-add9-af13ac217dbe/0sprite_editor.gif)
+![The sprite editor with a purple character](https://cdn.hackclub.com/01a28fee-530a-7f98-add9-af13ac217dbe/0sprite_editor.gif)
 
 Note that you want your final sprites to be as close to the top left corner as possible, similar to how they're positioned in the GIF.
 
@@ -67,7 +67,7 @@ Note that you want your final sprites to be as close to the top left corner as p
 
 Before making the actual code, a bit of theory.
 
-![](https://cdn.hackclub.com/01a28fee-5520-7506-a880-8b7ca671453f/1gameloop.png)
+![The game loop: process input, update the game, render, wait, then start again](https://cdn.hackclub.com/01a28fee-5520-7506-a880-8b7ca671453f/1gameloop.png)
 
 Every game has something called a game loop, which is code that is called every frame. This game loop is split into three parts: first, the game collects user input (is the right arrow pressed?). Then, the game updates some internal variables (move the player right). Finally, the game redraws the screen to reflect the new state.
 
@@ -103,7 +103,7 @@ end
 
 `spr(1, 0, 0)` means to draw the second sprite in our spritesheet with its top left corner at `(0, 0)`. The reason that `1` points to the second sprite is because sprites are 0-indexed.
 
-![](https://cdn.hackclub.com/01a28fee-5789-7b57-b21b-45e4947d8282/2noclear.gif)
+![A black screen with a sprite cut off in the top left corner](https://cdn.hackclub.com/01a28fee-5789-7b57-b21b-45e4947d8282/2noclear.gif)
 
 When you actually execute this (`Ctrl-R`), you may notice two things: that the square is in a weird place and that there's junk on the screen. In order to solve the screen issue, you need to clear the screen by adding a `cls()` to the top of your `_draw` function.
 
@@ -120,7 +120,7 @@ Now every frame will start from a blank screen.
 
 The reason that the square is in the top-left corner is because coordinates actually work a little differently in Pico. As is drawn on the cheatsheet, the y-axis is actually flipped: this means that `(0, 0)` is actually the top-left corner. Remember this.
 
-![](https://cdn.hackclub.com/01a28fee-5a0f-7c38-91f5-c953b3b1cc4d/3coordinate_grid.png)
+![PICO-8's screen coordinates: (0, 0) at the top left and (127, 127) at the bottom right](https://cdn.hackclub.com/01a28fee-5a0f-7c38-91f5-c953b3b1cc4d/3coordinate_grid.png)
 
 ### Variables
 
@@ -241,7 +241,7 @@ If the boolean between the `if` and `then` is `true` then the up to `end` is run
 
 We can get that boolean with the `btn` function, which returns `true` or `false` depending on whether a button is pressed.
 
-![](https://cdn.hackclub.com/01a28fee-5c4b-753b-a6e3-aa25a971268c/4keyboard.png)
+![PICO-8's button numbers: left 0, right 1, up 2, down 3, O 4 and X 5](https://cdn.hackclub.com/01a28fee-5c4b-753b-a6e3-aa25a971268c/4keyboard.png)
 
 As shown on the cheatsheet, `btn` accepts a number (0-6) that denotes a keyboard button. Knowing that, try to write an implementation. Once you're done you can check your solution against ours:
 
@@ -314,11 +314,11 @@ end
 
 There is a problem with this code, however, which is that the player can actually go off-screen. The reason that this happens has to due with how coordinates in Pico work.
 
-![](https://cdn.hackclub.com/01a28fee-5e83-711d-9c5d-8195b31126ea/5square_edge.gif)
+![A square that goes past the right edge of the screen, because its top left corner is still inside](https://cdn.hackclub.com/01a28fee-5e83-711d-9c5d-8195b31126ea/5square_edge.gif)
 
 Because the coordinates refer to the left hand corner checking the bottom or right edge of the screen isn't actually going to work. Instead, what you need to do is to draw an imaginary line that equals the edge minus the square size and check that instead:
 
-![](https://cdn.hackclub.com/01a28fee-608a-701e-9982-b7ae3daddb4b/6square_edge_line.png)
+![A square that stops at a dashed line, one square's width before the edge](https://cdn.hackclub.com/01a28fee-608a-701e-9982-b7ae3daddb4b/6square_edge_line.png)
 
 Here is the updated code:
 
@@ -422,11 +422,11 @@ end
 
 The for loop in this example goes through `drops` and for every value in that table sets `drop` equal to the value. Since in this case that value is a coordinate pair, we then use it to draw a raindrop sprite in that location. We call `spr` with `2` because our raindrop sprite has that value in our spritesheet.
 
-![](https://cdn.hackclub.com/01a28fee-62f1-74e7-a6c1-054139a538f5/9spritesheet_rain.png)
+![The sprite editor with a blue raindrop](https://cdn.hackclub.com/01a28fee-62f1-74e7-a6c1-054139a538f5/9spritesheet_rain.png)
 
 Here is what the code would do if drops were equal to `{{0, 0}, {0, 0}, {0, 0}}`:
 
-![](https://cdn.hackclub.com/01a28fee-6562-72f8-923e-a1e5dc14ce26/7for_loop.gif)
+![A list of three pairs of zeros, with the second pair outlined](https://cdn.hackclub.com/01a28fee-6562-72f8-923e-a1e5dc14ce26/7for_loop.gif)
 
 ```lua
 drop = {0, 0}
@@ -455,7 +455,7 @@ end
 
 It's worth setting the rain speed to a variable so that it's easier to change it later on. Unfortunately, our game still looks like this:
 
-![](https://cdn.hackclub.com/01a28fee-67e7-740b-9648-4df6344a519d/0imperfect_rain.gif)
+![All the raindrops in one column at the left edge of the screen](https://cdn.hackclub.com/01a28fee-67e7-740b-9648-4df6344a519d/0imperfect_rain.gif)
 
 We can randomize the drops' starting x by using the `rnd` function, which returns a number from 0 up to but not including the number you give it.
 

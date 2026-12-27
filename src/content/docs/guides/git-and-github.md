@@ -249,13 +249,8 @@ in heading below**
   shipping label on it.
 - Don't make bad commit messages: be concise, but clear about what you did.
 
-  - Bad message example:
-
-    ![](https://cdn.hackclub.com/01a28feb-4b1f-7dec-8d04-12105f95d78c/8bad_commit_message.png)
-
-  - Good message example:
-
-    ![](https://cdn.hackclub.com/01a28feb-4da0-7d69-b950-6219267bf9db/7good_commit_message.png)
+  - Bad message example: `other stuff`
+  - Good message example: `Change the animation duration to 1s`
 
   ![git commit](https://cdn.hackclub.com/01a28feb-4fb2-7b98-9906-5c8332949c7d/1git_commit.gif)
 
@@ -393,8 +388,10 @@ Congrats, now you're a Git (6) God!
 - Think of committing as packaging something into a package and putting the
   shipping label on it.
 - Don't make bad commit messages: be concise, but clear about what you did.
-  ![Bad message example](https://cdn.hackclub.com/01a28feb-4b1f-7dec-8d04-12105f95d78c/8bad_commit_message.png)
-  ![Good message example](https://cdn.hackclub.com/01a28feb-4da0-7d69-b950-6219267bf9db/7good_commit_message.png)
+
+  - Bad message example: `other stuff`
+  - Good message example: `Change the animation duration to 1s`
+
   ![git commit](https://cdn.hackclub.com/01a28feb-4fb2-7b98-9906-5c8332949c7d/1git_commit.gif)
 
 4. Type: `git push`.

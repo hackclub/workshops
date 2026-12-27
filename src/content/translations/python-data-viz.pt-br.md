@@ -349,7 +349,7 @@ plt.show()
 
 #Fonte: https://matplotlib.org/gallery/shapes_and_collections/ellipse_demo.html
 ```
-**![](https://cdn.hackclub.com/01a2b5c9-f464-7aa4-a272-c3e44bb477eb/particulas.png)**
+**![Um gráfico com elipses coloridas aleatórias](https://cdn.hackclub.com/01a2b5c9-f464-7aa4-a272-c3e44bb477eb/particulas.png)**
 
 **OU** 
 
@@ -381,6 +381,6 @@ plt.title('Interesse no Tik Tok')
 ```
 Quer ajuda para adicionar Google Trends? [Clique aqui!](https://www.wevideo.com/view/1850050637)
 
-**![](https://cdn.hackclub.com/01a2b5c9-f4fe-7d72-9162-63104f26ba2a/tiktok.png)**
+**![Um gráfico de linha do interesse no TikTok ao longo de um ano](https://cdn.hackclub.com/01a2b5c9-f4fe-7d72-9162-63104f26ba2a/tiktok.png)**
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

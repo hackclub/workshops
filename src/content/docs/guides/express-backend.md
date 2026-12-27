@@ -232,7 +232,7 @@ To start using Node.js in a codespace, navigate to [this repo](https://github.co
 
 Once you've done that, you should have a 'codespace' that looks like this:
 
-![](https://cdn.hackclub.com/01a29d45-9a09-76b1-83d2-b45c79045bf5/codespace.png)
+![The project open in a GitHub codespace](https://cdn.hackclub.com/01a29d45-9a09-76b1-83d2-b45c79045bf5/codespace.png)
 
 Once you are there, navigate to the terminal and run the following command:
 
@@ -242,7 +242,7 @@ node server.js
 
 You should see a blank Hello World! appear!
 
-![](https://cdn.hackclub.com/01a29d45-9aa9-71fa-b394-01a1341c8c27/terminal.gif)
+![A terminal that says Server is running on http://localhost:3000](https://cdn.hackclub.com/01a29d45-9aa9-71fa-b394-01a1341c8c27/terminal.gif)
 
 Congrats! You're now a backend developer!
 

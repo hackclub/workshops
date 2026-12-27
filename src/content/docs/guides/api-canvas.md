@@ -11,6 +11,7 @@ languages: ["JavaScript", "JSON"]
 difficulty: intermediate
 time: "1 hour"
 imported: true
+last_checked: "2026-12-27"
 ---
 ![15-second gif of a simple website being changed beyond recognition](https://cdn.hackclub.com/01a29d45-c954-7569-869a-782de5b15ded/hc-api-workshop-demo.gif)
 

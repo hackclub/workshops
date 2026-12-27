@@ -71,6 +71,28 @@ A PDF shows its pages in the guide, with Open and Download buttons, and it works
 
 A `.ppt`, `.pptx`, `.pps` or `.ppsx` file at a web address shows in Office's viewer. One in `public/` shows there too, but only on the live site, because Office has to download it from the web, and only if it is under 10 MB. While you work on your own computer it is a download card. Keynote (`.key`) and OpenDocument (`.odp`) have no viewer that works on a web page, so they are always a download card.
 
+### Slides for the whole guide
+
+Is someone going to run your guide for their club? Put the deck in the front matter instead, as [`slides:`](/docs/write/front-matter/). It then gets a player above the guide with a **Present** button that fills the screen, and arrow keys to move through a PDF. The same player holds a PDF copy, a video, speaker notes and a poster when you add them:
+
+```yaml
+slides: "https://www.figma.com/proto/…"
+slides_source: "https://www.figma.com/file/…"
+slides_pdf: "https://cdn.hackclub.com/…/slides.pdf"
+notes: "https://cdn.hackclub.com/…/notes.pdf"
+```
+
+For a workshop in parts, list each part's files under `parts:`. The number belongs to the heading `## Part 2: …`, which gets a "Slides" link to that part's deck.
+
+```yaml
+parts:
+  - part: 1
+    slides: "https://www.figma.com/proto/…"
+  - part: 2
+    slides: "https://www.figma.com/proto/…"
+    notes: "https://cdn.hackclub.com/…/notes.pdf"
+```
+
 ## Code, circuits and projects
 
 A link to one of these on a line of its own runs in the page. The project has to be public.

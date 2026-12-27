@@ -138,7 +138,7 @@ _This feature is only available in VS Code_
 
 Open your `.slint` file and click `Show Preview` above your exported component. And voila:
 
-![](https://cdn.hackclub.com/019feae4-1809-7ca9-a21d-6cd654abb8dc/image.png)
+![Slint's live preview with a click counter and the text Hold A to exit](https://cdn.hackclub.com/019feae4-1809-7ca9-a21d-6cd654abb8dc/image.png)
 
 ## Business Logic
 

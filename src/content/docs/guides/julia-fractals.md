@@ -15,7 +15,7 @@ imported: true
 
 Fractals. You've seen them. They're beautiful:
 
-![File:Mandelbrot sequence new.gif](https://cdn.hackclub.com/01a2b489-47ed-7bd3-908e-672cc0116b4e/Mandelbrot_sequence_new.gif)
+![A dark red fractal with spirals](https://cdn.hackclub.com/01a2b489-47ed-7bd3-908e-672cc0116b4e/Mandelbrot_sequence_new.gif)
 
 What kind of crazy black magic lets computers draw these things?? It must be like… really complicated.
 

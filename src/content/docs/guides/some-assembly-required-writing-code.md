@@ -23,7 +23,7 @@ license: "CC BY-SA 4.0, code MIT"
 
 <p align="center">
   <br />
-  <img height="250" src="https://cdn.hackclub.com/019c1e52-462f-7132-9662-84c78b17e453/image.png">
+  <img alt="A drawing of a screen with assembly code" height="250" src="https://cdn.hackclub.com/019c1e52-462f-7132-9662-84c78b17e453/image.png">
 </p>
 <br />
 
@@ -67,7 +67,7 @@ Given that the processor on my MacBook Pro is an Intel X86 64 bit processor, I w
 
 <p align="center">
   <br />
-  <img width="250" src="https://cdn.hackclub.com/019c1e52-ee7c-749a-aa14-35eb9bfe48cb/image.png" />
+  <img alt="A drawing of a toolbox with a hammer, a ruler and a wrench" width="250" src="https://cdn.hackclub.com/019c1e52-ee7c-749a-aa14-35eb9bfe48cb/image.png" />
 </p>
 
 <br />
@@ -77,7 +77,7 @@ Given that the processor on my MacBook Pro is an Intel X86 64 bit processor, I w
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/cpu/physical-world.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -89,7 +89,7 @@ One unit of data, which is just a single 1 or 0, is called a **bit**.
 
 <p align="center">
   <br />
-  <img height="150" src="https://cdn.hackclub.com/019c1e4d-e7b8-71d3-94fb-3af451a0550d/image.png">
+  <img alt="A byte drawn as eight boxes with a 1 or a 0 in each, where one box is a bit" height="150" src="https://cdn.hackclub.com/019c1e4d-e7b8-71d3-94fb-3af451a0550d/image.png">
 </p>
 <br />
 
@@ -111,7 +111,7 @@ This is done with the [ASCII table](https://www.asciitable.com/)!
 
 <p align="center">
   <br />
-  <img height="500" src="https://cdn.hackclub.com/019c1e4f-6d75-7f4d-bdb2-b1c5708443e0/image.png">
+  <img alt="Part of the ASCII table: A is 65, B is 66, up to O, which is 79" height="500" src="https://cdn.hackclub.com/019c1e4f-6d75-7f4d-bdb2-b1c5708443e0/image.png">
   <br />
   <br />
   <span>
@@ -135,7 +135,7 @@ _Note: For more information on number systems and converting to binary, see [the
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/multitude.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -149,7 +149,7 @@ We'll be talking about the **x86-64** registers here, but the concepts apply to 
 
 <p align="center">
   <br />
-  <img src="https://cdn.hackclub.com/019c1ebb-cc4f-70a5-9198-7f0cb3a56ae1/image.png">
+  <img alt="A table of the x86-64 registers and what each one is for" src="https://cdn.hackclub.com/019c1ebb-cc4f-70a5-9198-7f0cb3a56ae1/image.png">
   <br />
   <span>
     <em>Commonly used registers</em>
@@ -212,7 +212,7 @@ So, another way to refer to the register size is as a quadruple word, or **qword
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/data.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -303,7 +303,7 @@ mov rax, rbx;
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/registers.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -429,7 +429,7 @@ Now that we have some basic math under our belt, let's try to map a real equatio
 
 <p align="center">
   <br />
-  <img height="200" src="https://cdn.hackclub.com/019c1ebe-c2df-7106-9b2f-081fb16d4c5a/image.png">
+  <img alt="A graph with a straight line through the middle" height="200" src="https://cdn.hackclub.com/019c1ebe-c2df-7106-9b2f-081fb16d4c5a/image.png">
   <br />
 </p>
 <p align="center">
@@ -474,7 +474,7 @@ Thanks for sticking with me to re-learn a little math. I think it's important to
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/instructions/mov.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -500,7 +500,7 @@ So let's say our first instruction is at memory address `0x00000001`. If we incr
 
 <p align="center">
   <br />
-  <img height="375" src="https://cdn.hackclub.com/019c1ebf-cfa3-72cf-a3b0-399a99c91881/image.png">
+  <img alt="The rip register moves from the first instruction to the next one after it has run" height="375" src="https://cdn.hackclub.com/019c1ebf-cfa3-72cf-a3b0-399a99c91881/image.png">
 </p>
 <br />
 
@@ -530,7 +530,7 @@ As a note, memory addresses are in <a href="https://github.com/hackclub/some-ass
 
 <p align="center">
   <br />
-  <img height="275" src="https://cdn.hackclub.com/019c1ec0-c2fe-73b8-96b5-60cd69001d3e/image.png">
+  <img alt="Instructions with their memory addresses, and the instruction pointer at .addNumbers" height="275" src="https://cdn.hackclub.com/019c1ec0-c2fe-73b8-96b5-60cd69001d3e/image.png">
   <br />
   <br />
   <span>
@@ -545,7 +545,7 @@ As a note, memory addresses are in <a href="https://github.com/hackclub/some-ass
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/instructions/math.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -685,7 +685,7 @@ _In assembly, we're subtracting `1` to the contents of the register `rax`. At th
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/instructions/jumps.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -761,7 +761,7 @@ Now we `cmp` compare our `rdx` counter with our `rax` exponent, which in the Jav
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/instructions/conditionals.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -776,7 +776,7 @@ Need something at the bottom? Too bad! You gotta go through the top.
 
 <p align="center">
   <br />
-  <img height="375" src="https://cdn.hackclub.com/019c1f07-3625-7f15-8d51-e1839d6da310/image.png">
+  <img alt="Pushing registers onto a stack one at a time, and popping them off in the opposite order" height="375" src="https://cdn.hackclub.com/019c1f07-3625-7f15-8d51-e1839d6da310/image.png">
   <br />
   <span>
     <em>
@@ -870,7 +870,7 @@ Using the stack is much faster, because the memory in the stack was already sect
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/instructions/functions.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -947,7 +947,7 @@ Let's get back to the stack. What the heck is this pushing and popping business?
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/instructions/loops.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -961,7 +961,7 @@ Let's take this JavaScript code, for example, where we're doing our handy dandy 
 
 <p align="center">
   <br />
-  <img height="200" src="https://cdn.hackclub.com/019c1ebe-c2df-7106-9b2f-081fb16d4c5a/image.png">
+  <img alt="A graph with a straight line through the middle" height="200" src="https://cdn.hackclub.com/019c1ebe-c2df-7106-9b2f-081fb16d4c5a/image.png">
   <br />
 </p>
 <p align="center">
@@ -1108,6 +1108,6 @@ However, if you break these conventions too often, you'll end up overwriting val
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/writing-code/instructions/stack.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>

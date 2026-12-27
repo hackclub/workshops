@@ -158,7 +158,7 @@ Esta é a parte mais emocionante do jogo, vamos descobrir qual jogador ganha. H�
 Há algumas maneiras possíveis de verificar se ganhamos. Um dos truques mais comuns é ter uma matriz de possíveis combinações vencedoras, que como você provavelmente já pode adivinhar, seria uma longa lista de matriz com 8 combinações. Em seguida, cruzá-la com nosso tabuleiro para encontrar uma combinação. Enquanto isso funciona, não é nem eficiente nem divertido. 
 O que vamos usar é um [quadrado mágico](https://pt.wikipedia.org/wiki/Quadrado_m%C3%A1gico) ✨. É uma grade quadrada de números que quando somados em linhas ou colunas ou na diagonal, sempre somam um número mágico. Que, em nosso caso, será 15. Esta foto da Wikipedia ilustra bem:
 
-![https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Magicsquareexample.svg/1280px-Magicsquareexample.svg.png](https://cdn.hackclub.com/01a2b495-c325-7226-b341-4d62cbabd83c/1280px-Magicsquareexample.svg.png)
+![A magic square: every row, column and diagonal adds up to 15](https://cdn.hackclub.com/01a2b495-c325-7226-b341-4d62cbabd83c/1280px-Magicsquareexample.svg.png)
 
 Podemos colocar todos os números inteiros no quadrado sequencialmente em uma matriz, e somar os valores de `X` e `O` no `tabuleiro` para ver se eles soma 15. Quem conseguir 15 primeiro é o vencedor. 
 

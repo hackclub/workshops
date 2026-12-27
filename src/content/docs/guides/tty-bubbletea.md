@@ -75,7 +75,7 @@ func main(){
 ```
 
 5. Now, in the terminal, run:
-![](https://cdn.hackclub.com/01a2b5bd-de29-7523-aa0d-0a32874e9058/imports.png)
+![A terminal with the commands go mod tidy and go run main.go](https://cdn.hackclub.com/01a2b5bd-de29-7523-aa0d-0a32874e9058/imports.png)
 If you followed everything correctly, there should be no errors!
 
 ## Part 1: The Structure
@@ -205,7 +205,7 @@ func main() {
 This just asks Bubble Tea to run the program, using the `initialMethod()` function we defined earlier, as our starting state. 
 
 You can run your application now. If you did everything correctly, you should see the following terminal output:
-![](https://cdn.hackclub.com/01a2b5bd-df19-77c3-a265-ffe65d907e9a/01-view.png)
+![The to-do app in the terminal with three open tasks](https://cdn.hackclub.com/01a2b5bd-df19-77c3-a265-ffe65d907e9a/01-view.png)
 
 ## Part 3: The Updates!
 Now, let's move on, and do something with our keys! I mean, let's add some keyboard commands. It's as simple as adding more switch-cases to the Update method. Here we go:
@@ -244,7 +244,7 @@ func (m model) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 
 Now, we've added some commands. If you press the up and down arrow keys on your keyboard, you can actually see a little cursor appear in front of the tasks, which we implemented in the previous step!  
 
-![](https://cdn.hackclub.com/01a2b5bd-dfb7-7a14-b07c-b324d8b77a31/02-updates.png)
+![The to-do app with the cursor on task 2, which is ticked](https://cdn.hackclub.com/01a2b5bd-dfb7-7a14-b07c-b324d8b77a31/02-updates.png)
 If you press the spacebar on any task, you can see that it'll be marked/unmarked. And when you press 'd' on any task, you can delete that task from the list! 
 
 Moving on, let's add the input box.
@@ -337,7 +337,7 @@ func (m model) View() tea.View {
 }
 ```
 Run your app and try it now! You'll be able to see a text input appear at the very top, which you can enter, leave and type in!
-![](https://cdn.hackclub.com/01a2b5bd-e06c-7023-bbf3-700d2eae795d/03-final.png)
+![The to-do app with the text field Enter The Task above the tasks](https://cdn.hackclub.com/01a2b5bd-e06c-7023-bbf3-700d2eae795d/03-final.png)
 But right now, the text input doesn't do very much. It just sits there.
 So let's change that, by making it so that pressing enter will add a new TODO. 
 

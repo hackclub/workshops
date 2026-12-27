@@ -12,6 +12,7 @@ difficulty: intermediate
 time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/01a29d47-e1ec-76fc-a78e-613d025b0e11/0todo_app.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 The combination of React and Firebase can move web applications to a whole new level. In this workshop, you will create an awesome full-stack To-do App using React for front-end and Firebase real-time database as back-end. By the end of this workshop, you will learn about Forms in React and implementing CRUD operations using Firebase. 
 
