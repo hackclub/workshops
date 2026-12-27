@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/playground/blob/main/app/assets/images/blocks/second-window/guide.md"
-license: "No license in the source repo"
+license: none
 ysws: playground
 topics: ["Games"]
 category: "Game engines"

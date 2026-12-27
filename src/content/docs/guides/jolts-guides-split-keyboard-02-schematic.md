@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/split-keyboard/02-schematic.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now we can start creating our schematic.

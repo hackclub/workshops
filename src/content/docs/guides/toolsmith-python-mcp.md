@@ -94,12 +94,12 @@ With FastMCP, you can define your tool function and register it in one step usin
 @mcp.tool
 def get_weather(city: str = Field(description="The city to get the weather for. Needs to be a big city.")) -> str:
     """Get the weather for a city."""
-    response = requests.get(f"https://goweather.xyz/weather/{city.lower()}")
+    response = requests.get(f"https://wttr.in/{city}?format=j1")
     if not response.ok:
         raise Exception(f"Couldn't get weather for {city}")
 
     data = response.json()
-    return str(data)
+    return str(data["current_condition"][0])
 ```
 
 > If you need to add additional fields, just expand the parameters of the function using `Field()`. For example:
@@ -137,12 +137,12 @@ mcp = FastMCP("My Weather Server")
 @mcp.tool
 def get_weather(city: str = Field(description="The city to get the weather for. Needs to be a big city.")) -> str:
     """Get the weather for a city."""
-    response = requests.get(f"https://goweather.xyz/weather/{city.lower()}")
+    response = requests.get(f"https://wttr.in/{city}?format=j1")
     if not response.ok:
         raise Exception(f"Couldn't get weather for {city}")
 
     data = response.json()
-    return str(data)
+    return str(data["current_condition"][0])
 
 def main():
     mcp.run()

@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Karo Roghzai", github: "Mostlime12195" }
 source: "https://github.com/hackclub/cupid/blob/main/web/guides/first-game/guide.md"
-license: "MIT"
+license: MIT
 ysws: cupid
 topics: [Games]
 category: "Start here"

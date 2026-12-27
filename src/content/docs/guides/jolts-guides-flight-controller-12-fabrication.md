@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/12-fabrication.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 To get your project ready for submission, we need to export the

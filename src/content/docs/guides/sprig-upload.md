@@ -6,7 +6,8 @@ category: "Sprig"
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/sprig/blob/main/docs/UPLOAD.md
-license: "No license in the source repo"
+license: MIT
+ysws: sprig
 ---
 
 So you have it, resting on your desk in front of you, in all of its spriggy glory: the handheld Sprig console!
@@ -27,12 +28,15 @@ Click on [this link](https://sprig.hackclub.com/pico-os.uf2) to download Spade, 
 
 ## BOOTSEL
 
+![The back of a Sprig, with an arrow to the small white button on the Pico](https://cdn.hackclub.com/01a2b62f-bf2b-7a14-8928-ce69302faca5/sprig.png)
 
 Hold that button right there, and plug in the sprig!
 
 ## Drag n Drop
 
 It should appear in your file menu as a separate drive, much like a USB.
+
+![A file window, with an arrow from pico-os.uf2 to the RPI-RP2 drive](https://cdn.hackclub.com/01a2b62f-c09f-7754-acbb-286acae16882/drag_n_drop.png)
 
 Just drop the .uf2 in there, and you're good to go! The device should immediately restart, and a message should appear on the screen.
 
@@ -42,6 +46,8 @@ Just drop the .uf2 in there, and you're good to go! The device should immediatel
 ```sh
 cp -X ~/Downloads/pico-os.uf2 /Volumes/RPI-RP2
 ```
+
+![The Sprig's screen saying: please upload a game](https://cdn.hackclub.com/01a2b62f-c140-76c7-8a7f-d5462c2aef79/default_screen.jpg)
 
 
 ## Okay but how do I upload MY game?

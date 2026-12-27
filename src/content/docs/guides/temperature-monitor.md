@@ -1,6 +1,6 @@
 ---
 title: "Temperature Monitor"
-description: "Build a temperature monitor with Arduino"
+description: "Build a temperature monitor with Arduino."
 type: workshop
 authors:
   - { name: "AthulBless", github: "AthulBless" }

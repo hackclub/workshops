@@ -1,6 +1,6 @@
 ---
 title: "Maze"
-description: "A \"Scary Maze Game\" clone"
+description: "Make your own version of the Scary Maze Game."
 type: workshop
 authors:
   - { name: "Hack Club staff" }
@@ -22,10 +22,10 @@ Your mission is to build your own version of [The Scary Maze Game](http://www.pl
 
 Navigate your mouse through the maze without touching the walls:
 
-![](https://cdn.hackclub.com/01a28fec-7304-702c-839e-9a854e2bda81/0demo.gif)
+![A blue maze with a mouse pointer at the start](https://cdn.hackclub.com/01a28fec-7304-702c-839e-9a854e2bda81/0demo.gif)
 
-[![](https://cdn.hackclub.com/01a28fec-75ac-7d59-9cab-4c1df3dea545/2bttn_play_now.png)][demo_output]
-[![](https://cdn.hackclub.com/01a28fec-77b9-7e41-ae23-454dc2d64596/3bttn_view_code.png)][demo]
+[![Play now](https://cdn.hackclub.com/01a28fec-75ac-7d59-9cab-4c1df3dea545/2bttn_play_now.png)][demo_output]
+[![View code](https://cdn.hackclub.com/01a28fec-77b9-7e41-ae23-454dc2d64596/3bttn_view_code.png)][demo]
 
 [demo]: https://jsbin.com/gist/58278dcbe1d720678fec17561a112be7
 [demo_output]: https://jsbin.com/gist/58278dcbe1d720678fec17561a112be7
@@ -66,7 +66,7 @@ function setup() {
   createCanvas(400, 400);                 // create a canvas
 
   maze = createSprite(200, 200);          // create a sprite in the center
-  mazeImg = loadImage('https://surrogate.hackedu.us/i.imgur.com/ImtI8zi.png');    // load an image
+  mazeImg = loadImage('https://i.imgur.com/ImtI8zi.png');    // load an image
   maze.addImage(mazeImg);                 // make the sprite have an image
 }
 

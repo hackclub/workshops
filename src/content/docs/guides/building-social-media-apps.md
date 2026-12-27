@@ -10,18 +10,12 @@ languages: ["HTML & JS", "JavaScript", "HTML"]
 difficulty: intermediate
 time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe8-5564-741f-8b6f-21eb51df2b93/0000slide_16_9_-_3__1__50.webp"
-slides: "https://www.figma.com/proto/erQf158AHyOtwmEqWUyI1p/Building-your-own-social-media-app?type=design&node-id=2-4&t=UixZlCs2fBTa1TgT-1&scaling=contain&page-id=2%3A2&mode=design"
 imported: true
 last_checked: "2026-12-19"
+slides: "https://www.figma.com/proto/erQf158AHyOtwmEqWUyI1p/Building-your-own-social-media-app?node-id=2-4&scaling=contain&page-id=2%3A2"
+slides_source: "https://www.figma.com/file/erQf158AHyOtwmEqWUyI1p/Building-your-own-social-media-app?node-id=2%3A2"
+slides_pdf: "https://cdn.hackclub.com/01a2b69c-9acb-7ae0-a49b-f57ee737a766/building_your_own_social_media_app.pdf"
 ---
-
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 At the end of this workshop, we'll create a social media app that handles users and posts.
 We'll be using [Firebase](https://firebase.google.com) SDKs to help us with user authentication and data storage.
@@ -57,7 +51,7 @@ The foundation of any social media app is creating and loading some sort of post
 
 ## Setting up
 
-Please fork/clone this Repl.it boilerplate to get started! We'll go over the files in a sec.
+[Set up a web page](/guides/place-to-code/#a-web-page) on your own computer, then make a second page called `create.html` with the same starter in it. You can delete `style.css` and `script.js`.
 
 ```
 index.html
@@ -66,7 +60,7 @@ create.html
 
 These are the two pages we'll be using for our app. `index.html` is the home page where we'll load posts and sign in, and `create.html` is where users can create posts.
 
-On each page, we have a basic HTML boilerplate with script and style tags. Conventionally, you'd have these in other files and link them to the HTML file, but for simplicity, we'll just keep them in the same file.
+On each page, add a `<style>` tag in the `<head>` and a `<script type="module">` tag at the end of the `<body>`. Conventionally, you'd have these in other files and link them to the HTML file, but for simplicity, we'll just keep them in the same file.
 
 ### Creating a Firebase account
 
@@ -81,7 +75,7 @@ Then, click and enable `Authentication` and `Firestore Database`.
 2. Click `Sign-in method` and enable `Google`
 3. Enable and save
 
-If you're using Replit, add your domain by going into Settings > Authorized Domains and add your project's domain. If you don't add the domain (localhost is already added), the authentication pop-up will close instantly.
+Once your app is online, add its address under **Settings > Authorized Domains**. Until you do, the sign-in pop-up closes instantly there. `localhost` is already on the list. If you use Live Server, open your page at `http://localhost:5500` rather than `http://127.0.0.1:5500`, which isn't.
 
 **Firestore**
 
@@ -232,7 +226,7 @@ Test it out! You should receive a prompt to login. <small>[Need help?](https://f
 
 ## Creating a post
 
-![Alt text](https://cdn.hackclub.com/01a28fe8-4a7f-7007-a1a6-d4e7a88dd994/3image-7.png)
+![A humpback whale jumping out of the sea](https://cdn.hackclub.com/01a28fe8-4a7f-7007-a1a6-d4e7a88dd994/3image-7.png)
 
 <details>
 <summary>Whale Fact!</summary>
@@ -317,14 +311,14 @@ if (!currentUser) {
 `auth.currentUser` lets us access the current user. If there is no current user, the variable will be `null`, so we can alert the user and not add anything. `return` will stop the function from executing any more code.
 
 Then, create a collection in Firestore. A collection holds all your documents. It's like a bucket for all your data.
-![Alt text](https://cdn.hackclub.com/01a28fe8-4d74-7d27-97d2-00b2158b17b1/4image-8.png)
-![Alt text](https://cdn.hackclub.com/01a28fe8-4fb9-736b-a3b4-68b1c102dc45/5image-9.png)
+![A blue bucket between two banana-shaped wet floor signs](https://cdn.hackclub.com/01a28fe8-4d74-7d27-97d2-00b2158b17b1/4image-8.png)
+![The Cloud Firestore page in Firebase with Start collection outlined in red](https://cdn.hackclub.com/01a28fe8-4fb9-736b-a3b4-68b1c102dc45/5image-9.png)
 
 > Choose a collection name that makes sense for your app! It doesn't have to be posts if that doesn't make sense. Maybe something like `recipes` or `clubs` would make more sense for your idea
 
 When you're prompted to create the first document, add sample data for the fields you've already created above. You can just click auto-ID for the document ID.
 _For example, in my case I'll add `name` and `description`._
-![Alt text](https://cdn.hackclub.com/01a28fe8-52dd-7191-a395-8e95a2aa1ff2/6image-10.png)
+![Firestore's Start a collection window with a name field and a description field](https://cdn.hackclub.com/01a28fe8-52dd-7191-a395-8e95a2aa1ff2/6image-10.png)
 
 Now, we can access the values of each input and add them to the database. We'll use `addDoc` to add a document to the database. `addDoc` takes in 2 parameters: the reference to the collection and the data to add. We'll use `collection` to reference the collection we want to add to, `name.value` to get the value of the first input, and `description.value` to get the value of the second input. We can also use `currentUser.displayName` to grab the name of the author to display.
 

@@ -78,7 +78,7 @@ void main() {
 }
 ```
 
-<img src="https://cdn.hackclub.com/01a2b4a7-0598-7c29-a142-50ed46388fcf/shadowmap.png" />
+<img alt="The shadow map: a grayscale picture of the world seen from the sun" src="https://cdn.hackclub.com/01a2b4a7-0598-7c29-a142-50ed46388fcf/shadowmap.png" />
 
 What you're seeing here are trees! On the left, we see what's closest to the sun, going further away as we go to the right of the map. White pixels mean "near", black pixels mean "far". If something is further away from the sun, it must be in shadow!
 
@@ -258,7 +258,7 @@ void main() {
 
 Now - after reloading with `R`, you'll notice that we have some odd patterns emerging:
 
-<img src="https://cdn.hackclub.com/01a2b4a7-0edc-7ccd-94de-b9672c1db0cd/shadowacne.png" />
+<img alt="A forest with striped patterns in its shadows" src="https://cdn.hackclub.com/01a2b4a7-0edc-7ccd-94de-b9672c1db0cd/shadowacne.png" />
 
 This is called **shadow acne**. It occurs when something ends up casting a shadow on *itself*, due to lack of precision in the shadow map. We can fix this by adding something known as **shadow bias**, where we offset surfaces slightly towards the sun to prevent them casting shadows on themselves.
 
@@ -329,7 +329,7 @@ void main() {
 }
 ```
 
-<img src="https://cdn.hackclub.com/01a2b4a7-1653-78bb-859a-e3d52533c100/no-shadowacne.png" />
+<img alt="The forest without the stripes, but with blocky shadows" src="https://cdn.hackclub.com/01a2b4a7-1653-78bb-859a-e3d52533c100/no-shadowacne.png" />
 
 Shadow acne eliminated! But, our shadows are a bit... blobby. That's because of our limited resolution of our shadow map - let's fix that.
 
@@ -358,7 +358,7 @@ void main() {
 }
 ```
 
-<img src="https://cdn.hackclub.com/01a2b4a7-1dcc-786d-b64e-c4ed8fe12d3b/shadowmap-2048.png" />
+<img alt="The forest with sharper shadows" src="https://cdn.hackclub.com/01a2b4a7-1dcc-786d-b64e-c4ed8fe12d3b/shadowmap-2048.png" />
 
 That's better - but still not ideal. The easy way to go around this is to increase the resolution to something like `8192` - but that would stress out our GPU. There's a smarter way to sharpen our shadows!
 
@@ -443,7 +443,7 @@ void main() {
 }
 ```
 
-<img src="https://cdn.hackclub.com/01a2b4a7-2625-7cb5-8e18-63094e62c02c/shadowmap-distorted.png" />
+<img alt="The distorted shadow map, with the middle enlarged" src="https://cdn.hackclub.com/01a2b4a7-2625-7cb5-8e18-63094e62c02c/shadowmap-distorted.png" />
 
 Success! Stuff in the middle of the shadowmap has been expanded to take up more space. Let's disable our preview.
 
@@ -541,14 +541,14 @@ void main() {
 
 Let's take a look at how it looks now:
 
-<img src="https://cdn.hackclub.com/01a2b4a7-2c8e-7e12-b400-2f5565896feb/shadows-crispy.png" />
+<img alt="The forest with crisp shadows" src="https://cdn.hackclub.com/01a2b4a7-2c8e-7e12-b400-2f5565896feb/shadows-crispy.png" />
 
 Nice and crispy! We can actually see the player's silhouette now!
 
 ## Transparent and Colored Shadows
 Let's take a look at how shadows are cast for stained glass.
 
-<img src="https://cdn.hackclub.com/01a2b4a7-347d-7aa8-aeee-dd652e87a46e/stained-glass-solid.png" />
+<img alt="A wall of rainbow stained glass that casts a dark shadow" src="https://cdn.hackclub.com/01a2b4a7-347d-7aa8-aeee-dd652e87a46e/stained-glass-solid.png" />
 
 Hmm... that doesn't look right. Stained glass is translucent, so it *should* be letting some light through. In our shader, we don't really treat translucent blocks different from solid ones - we should change that!
 
@@ -656,7 +656,7 @@ void main() {
 }
 ```
 
-<img src="https://cdn.hackclub.com/01a2b4a7-3ce6-7daf-b179-08e86debf538/stained-glass-translucent.png" />
+<img alt="The stained glass now lets light through and casts a lighter shadow" src="https://cdn.hackclub.com/01a2b4a7-3ce6-7daf-b179-08e86debf538/stained-glass-translucent.png" />
 
 That looks about right! In the next chapter, we'll implement **fog**.
 

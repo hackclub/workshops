@@ -6,7 +6,7 @@ category: "Meetings and events"
 difficulty: beginner
 time: "2 hours"
 source: https://github.com/hackclub/guide/blob/main/docs/meetings/workshop_day.md
-license: "No license in the source repo"
+license: MIT
 finish: false
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Tree Machine"
-description: "Generate virtual trees with p5"
+description: "Generate virtual trees with p5."
 type: workshop
 authors:
   - { name: "polytroper", github: "polytroper" }
@@ -14,10 +14,6 @@ thumbnail: "https://cdn.hackclub.com/01a28ff2-3280-7af9-9720-696eedd1cd1c/0demo-
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Guess what friends, today we’re making _trees_. That’s right, NATURE.
 
 Here’s my tree, for your perusal:
@@ -26,7 +22,7 @@ Here’s my tree, for your perusal:
 
 How can a whole tree fit inside a computer, you may ask? The answer is simple: **recursion**.
 
-**Click here to get started.**
+You need one file, `index.html`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer.
 
 ## Drawing a line
 

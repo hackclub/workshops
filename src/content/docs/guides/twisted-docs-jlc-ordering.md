@@ -6,7 +6,7 @@ category: "Hardware"
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Resources/jlc-ordering.md
-license: "No license in the source repo"
+license: none
 finish: false
 ---
 
@@ -26,7 +26,7 @@ For EasyEDA, simply go to your PCB view (not the schematic view) and click
 
 It will prompt you to check DRC which you should ALWAYS do
 
-![](https://cdn.hackclub.com/01a2b49c-4eef-7d12-a902-569e76a5c943/0c7636de3e8bfdc9d81aa68422c288ad41d1bf29_image.webp)
+![EasyEDA's File menu with Export and PCB Fabrication File (Gerber)](https://cdn.hackclub.com/01a2b49c-4eef-7d12-a902-569e76a5c943/0c7636de3e8bfdc9d81aa68422c288ad41d1bf29_image.webp)
 
 If you are doing PCBA (A PCB board with the parts assembled at the factory), you will also need the Bill of Materials(BOM), and a Pick and Place File. You can get them by doing:
 
@@ -75,7 +75,7 @@ High-spec options
 
 Try and always keep the high-spec options on the default. Changing them is quite expensive.
 
-![](https://cdn.hackclub.com/01a2b49c-6a0f-78bf-afbc-4f2c8cfd446c/5206e96557b4b3956db3fd0cfb81edbc627e9483_image.webp)
+![JLCPCB's High-spec Options with the default choices](https://cdn.hackclub.com/01a2b49c-6a0f-78bf-afbc-4f2c8cfd446c/5206e96557b4b3956db3fd0cfb81edbc627e9483_image.webp)
 
 ## 3. PCB Assembly
 

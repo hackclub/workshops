@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://hackcraft.hackclub.com/guide/mixin"
-license: "none"
+license: none
 ysws: hackcraft
 topics: [Games]
 category: "Minecraft"

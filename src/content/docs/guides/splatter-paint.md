@@ -1,6 +1,6 @@
 ---
 title: "Splatter Paint in Your Browser"
-description: "Crazy colorful splatter paint in your browser with Paper.js"
+description: "Crazy colorful splatter paint in your browser with Paper.js."
 type: jam
 authors:
   - { name: "sahitid", github: "sahitid" }
@@ -12,10 +12,6 @@ time: "30-45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28ff1-5243-764b-9668-cd79d0fd5dd3/1final-demo.png"
 imported: true
 ---
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 One of the most common myths about coding among people who are first learning to code is that coding mostly consists of sitting in a dark room all day writing algorithms in a black terminal window with green text, solving complex mathematical equations, and generally being a genius.
 
@@ -83,7 +79,7 @@ var path = new Path.Circle({
 })
 ```
 
-If you run your repl now and move your mouse around, you’ll see...nothing. You are, in fact, drawing circles, but the circles are currently transparent. So, let’s give them some color. Under the previous code snippet, still in the `onMouseMove` function, add:
+If you save now and move your mouse around, you’ll see...nothing. You are, in fact, drawing circles, but the circles are currently transparent. So, let’s give them some color. Under the previous code snippet, still in the `onMouseMove` function, add:
 
 ```js
 path.fillColor = {
@@ -115,7 +111,7 @@ Instead of using the more common hexademical or RGB color systems, Paper.js uses
 
 (If you’re interested in learning more about the HSB color system, check out [this fantastic explanation](https://learnui.design/blog/the-hsb-color-system-practicioners-primer.html))
 
-With this in mind, try running your repl now. Because you set `hue` to 0, you’re now drawing red circles! But your circles only appear in the top left corner of the screen. That’s because the width and height of your canvas are currently set to the Paper.js defaults (300px by 150px).
+With this in mind, save and look at your page now. Because you set `hue` to 0, you’re now drawing red circles! But your circles only appear in the top left corner of the screen. That’s because the width and height of your canvas are currently set to the Paper.js defaults (300px by 150px).
 
 Let’s make your canvas fill the whole screen. In your `style.css` file, add the following:
 
@@ -126,7 +122,7 @@ canvas {
 }
 ```
 
-Run your repl again.
+Save and look at your page again.
 
 Almost there. The CSS you just wrote set the canvas width and height to 100% of the parent element. In your `index.html` file, `<body>` is parent element of the `<canvas>` because you created the canvas in between the `<body>` tags.
 
@@ -158,7 +154,7 @@ canvas {
 }
 ```
 
-If you run your repl again, you should notice that your red circles are now filling the entire screen!
+If you save again, you should notice that your red circles are now filling the entire screen!
 
 ![Random pattern formed by red circles](https://cdn.hackclub.com/01a28ff1-5720-794f-a70b-c9bf618a75d6/6red-circles.jpg)
 
@@ -170,17 +166,17 @@ We’re getting somewhere, but this still doesn’t feel very splattery.
 
 Part of what makes splatter paint so fun to create and look at is the chaotic randomness of everything on the canvas. So, if you want to get your website as close to splatter paint as possible, the best way to do it is to introduce some randomness.
 
-Change the radius of your circles from `10` to `Math.round(Math.random() * 25) + 5`. This makes the radius a random number between 5 and 30. Then run the repl again.
+Change the radius of your circles from `10` to `Math.round(Math.random() * 25) + 5`. This makes the radius a random number between 5 and 30. Then save and look again.
 
 ![Circles with large radii forming a random pattern on a canvas](https://cdn.hackclub.com/01a28ff1-5c3b-776c-9337-7cebe365896a/4random-radius.jpg)
 
-Not bad, but it feels sort of mashed together, doesn’t it? Maybe we can make each circle unique by making it a different color than the last. Try changing the hue from `0` to `event.count * 3`. Run the repl and see what happens.
+Not bad, but it feels sort of mashed together, doesn’t it? Maybe we can make each circle unique by making it a different color than the last. Try changing the hue from `0` to `event.count * 3`. Save and see what happens.
 
 ![Rainbow assortment of circles of various sizes on a canvas](https://cdn.hackclub.com/01a28ff1-5e85-704d-9fa2-96d6cb3d8c55/3rainbow-colors.jpg)
 
 `event.count * 3` creates a rainbow effect by setting the hue on each circle to the total number of times a circle has been drawn multiplied by 3, which jumps around the HSB color wheel. And it looks great!
 
-Congratulations! You can now splatter colorful circles all over your screen. If you haven’t already, open your repl in a new tab and treat yourself to a bigger canvas to go crazy on.
+Congratulations! You can now splatter colorful circles all over your screen. If you haven’t already, open your page in its own tab and treat yourself to a bigger canvas to go crazy on.
 
 ## Hacking
 

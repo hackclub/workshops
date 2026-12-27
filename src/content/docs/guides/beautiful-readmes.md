@@ -59,7 +59,7 @@ If you really want to lighten stuff up, add a gif! GitHub Flavored Markdown supp
 
 Markdown supports a bunch of header sizes, but the only ones basically anybody uses are H1, H2, H3, and maybe H4. Here's what they look like:
 
-<img width="914" alt="image" src="https://cdn.hackclub.com/01a29d45-b0dd-7b51-8ae9-f29026ae46b6/05239ea4-7432-4f58-99d5-ed817a711390.png" />
+<img width="914" alt="Markdown headings from H1, the largest, to H6, the smallest" src="https://cdn.hackclub.com/01a29d45-b0dd-7b51-8ae9-f29026ae46b6/05239ea4-7432-4f58-99d5-ed817a711390.png" />
 
 H4 and smaller are really just excuses to be able to link to a particular part of a page, since you can get the same results just by bolding text.
 
@@ -69,7 +69,7 @@ You have to be careful, however, not to use headers too often. If you have secti
 
 Sometimes, when you have long paragraphs and maybe lengthy header names, you'll have text (and images too!) that stretch to the far right of the screen. This creates a block-like feeling, which can feel claustrophobic and tight. An easy way to break this up is to have things like lists and tables. Observe:
 
-<kbd> <img width="826" alt="image" src="https://cdn.hackclub.com/01a29d45-b166-79d2-95d1-016f2d308100/6635ff72-8e63-4338-954c-a7c0b59941df.png" /> </kbd>
+<kbd> <img width="826" alt="A long README text broken up by a bulleted list" src="https://cdn.hackclub.com/01a29d45-b166-79d2-95d1-016f2d308100/6635ff72-8e63-4338-954c-a7c0b59941df.png" /> </kbd>
 
 As you can see, that was a giant block of text broken up by a helpful list.
 

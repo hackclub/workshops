@@ -7,7 +7,7 @@ You build a bot on this API, it works for months, and then a field changes under
 
 ## Versions
 
-Every response has an `apiVersion`. The current one is `1.0.0`, and its addresses start with `/api/v1/`.
+Every response has an `apiVersion`. The current one is `1.1.0`, and its addresses start with `/api/v1/`.
 
 What can change inside `v1`? New fields and new endpoints can appear, so ignore any field your code doesn't know. What can't change is the existing fields: they keep their names, types and meanings. A change that removes or renames a field would come with a new path, like `/api/v2/`.
 

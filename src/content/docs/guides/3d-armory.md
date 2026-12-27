@@ -1,6 +1,6 @@
 ---
 title: "Forge of Legends: Crafting Weapons, Shields, and Armor in TinkerCAD"
-description: "In this Jam, you'll be creating an awesome sword (or other item) in TinkerCAD. You will learn valuable skills around not only how to 3D model the sword example but also generally the ways designers think of their objects. Building something tangible while learning important concepts - two birds with one stone!"
+description: "Model an awesome sword (or another item) in TinkerCAD, and learn how designers think about the objects they make."
 type: batch
 authors:
   - { name: "thesuperRL" }
@@ -12,6 +12,17 @@ difficulty: intermediate
 time: "1-2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe6-959e-7a3d-90ae-15aae36dfce2/0000image__4___1__50.webp"
 imported: true
+parts:
+  - part: 1
+    slides: "https://www.figma.com/proto/382ID03pU0oFQhYQRHc86V/Forge-of-Legends-Part-1-Presentation?node-id=1-3&scaling=contain&page-id=0%3A1"
+    slides_source: "https://www.figma.com/file/382ID03pU0oFQhYQRHc86V/Forge-of-Legends-Part-1-Presentation?node-id=0-1"
+    slides_pdf: "https://cdn.hackclub.com/01a2b69c-9d2f-76ed-8845-56ec9a777e83/forge_of_legends_part_1_presentation__2.pdf"
+    notes: "https://docs.google.com/document/d/1MsnPHKdCjI5Qz-b-30BlTOcyaVMjJLMo8Am--FTmLgA/edit"
+  - part: 2
+    slides: "https://www.figma.com/proto/tjUONBV4t7nCGpdYqXHfe0/Forge-of-Legends-Part-2-Presentation?node-id=2-14&scaling=contain&page-id=0%3A1"
+    slides_source: "https://www.figma.com/file/tjUONBV4t7nCGpdYqXHfe0/Forge-of-Legends-Part-2-Presentation?node-id=0%3A1"
+    slides_pdf: "https://cdn.hackclub.com/01a2b69c-9943-71e5-b639-81eb35522647/forge_of_legends_part_2_presentation__1.pdf"
+    notes: "https://docs.google.com/document/d/1MsnPHKdCjI5Qz-b-30BlTOcyaVMjJLMo8Am--FTmLgA/edit"
 ---
 
 
@@ -538,7 +549,7 @@ https://www.metmuseum.org/art/collection/search?showOnly=highlights&sortOrder=as
 
 Let's take a look at a real one
 
-![Cross Guard Sample Image](https://swordencyclopedia.com/wp-content/uploads/2023/06/Crossguard-Sword-Title.jpg)
+![Cross Guard Sample Image](https://cdn.hackclub.com/01a2b5be-4049-7482-9c97-80999335b174/Crossguard-Sword-Title-1024x640.jpg)
 
 (David Mickov, 6-7-2023, "The Different Crossguard Sword Types and Styles From Europe • Sword Encyclopedia," Sword Encyclopedia, https://swordencyclopedia.com/crossguard-sword/)
 

@@ -1,6 +1,6 @@
 ---
 title: "Vigenere Cipher"
-description: "Make a cryptographic cipher with python"
+description: "Make a cryptographic cipher with python."
 type: workshop
 authors:
   - { name: "polytroper", github: "polytroper" }
@@ -14,10 +14,6 @@ time: "2 hours"
 imported: true
 last_checked: 2026-12-19
 ---
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 :::caution[For learning only]
 The Vigenere cipher is a historical cipher, not modern encryption. It can be broken and should not be used to protect passwords, private messages, or other real secrets.
@@ -41,7 +37,7 @@ But messages and passwords are made of _text_—how can you add and subtract str
 
 Simple: first you turn each character into a _number_.
 
-Click here to get started.
+[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
 
 ## The Rotation Cipher
 

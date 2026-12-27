@@ -1,6 +1,6 @@
 ---
 title: "Python Data Viz"
-description: "Use python to create basic graphs and visualizations with real data"
+description: "Use Python to make graphs from real data."
 type: workshop
 authors:
   - { name: "maddieWillett-boop", github: "maddieWillett-boop" }
@@ -296,7 +296,7 @@ You could possibly get something that looks like this...
    ax.set_title("Chicken Little's Plot") #adds a title
    ax.legend() #adds a key of the graph
 ```
-\*\*PS. If you have never watched [Chicken Little](https://youtu.be/PPuk2JQgMkU), you must do that asap, you are missing out on an animated masterpiece.
+PS. If you have never watched [Chicken Little](https://youtu.be/PPuk2JQgMkU), you must do that asap, you are missing out on an animated masterpiece.
 
 ![Chicken Little!](https://cdn.hackclub.com/01a28fef-6170-7bcd-837f-af9127ea2ed2/0file_from_ios.gif)
 # Share Your Project! 
@@ -353,7 +353,7 @@ plt.show()
 
 #Source: https://matplotlib.org/gallery/shapes_and_collections/ellipse_demo.html
 ```
-**![](https://cdn.hackclub.com/01a28fef-6409-7bd6-ae16-3ce4449bc307/0image_from_ios.jpg)**
+**![A graph with random colored ellipses](https://cdn.hackclub.com/01a28fef-6409-7bd6-ae16-3ce4449bc307/0image_from_ios.jpg)**
 
 ---
 
@@ -385,4 +385,4 @@ plt.title('Interest in Tik Tok over time');
 ```
 Need help adding the Google trends data? [Click here!](https://www.wevideo.com/view/1850050637)
 
-**![](https://cdn.hackclub.com/01a28fef-6677-7230-9019-2a53a379bd33/0image_from_ios.jpg)**
+**![A line graph of the interest in TikTok over a year](https://cdn.hackclub.com/01a28fef-6677-7230-9019-2a53a379bd33/0image_from_ios.jpg)**

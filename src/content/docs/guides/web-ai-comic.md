@@ -1,50 +1,42 @@
 ---
 title: "Create Your Own Comic Book with AI"
-description: "In this jam, we'll be using ChatGPT to generate the text of a children's comic, and use Stable Diffusion to create pictures for the comic. Both ChatGPT and Stable Diffusion are completely free. Lastly, we'll walk through deploying your comic as a website (yes, with a live URL :)) so you can share it with your friends 🌎"
+description: "Write and draw a comic with the help of AI, then put it online as a website."
 type: jam
 authors:
   - { name: "ganning127", github: "ganning127" }
 source: "https://jams.hackclub.com/jam/web-ai-comic"
 topics: [AI, Web]
-languages: ["ChatGPT", "HTMl", "CSS", "StableDiffusion"]
+languages: ["HTML", "CSS"]
 difficulty: beginner
 time: "60 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29d4e-1e5a-7070-8d54-1169f9b8d7cd/00000thumbnail__2___1_-2_70_50.webp"
-slides: "https://www.figma.com/proto/vPvkTekK6hzED7fowx0aBf/ComicBookAi?type=design&node-id=1-2&t=Qgq1JvXvHyxwNwAo-0&scaling=contain&page-id=0%3A1"
 imported: true
+slides: "https://www.figma.com/proto/vPvkTekK6hzED7fowx0aBf/ComicBookAi?node-id=1-2&scaling=contain&page-id=0%3A1"
+slides_source: "https://www.figma.com/file/vPvkTekK6hzED7fowx0aBf/ComicBookAi?node-id=11%3A182"
+slides_pdf: "https://cdn.hackclub.com/01a2b69c-b02d-71d8-9674-3b556eb47a6b/comicbookai.pdf"
+notes: "https://hackmd.io/l3VKBJluTM2tdP40TDFCIw"
+poster: "https://cdn.hackclub.com/019c5a6a-3435-7b12-b04b-a216478feb4b/build_your_own_comic_book_with_ai.pdf"
 ---
-
-:::note[Set up without Replit]
-The original steps use Replit. You can do the same on your own computer:
-
-The site template for this jam is a Replit project. If you can't open it, write your own `index.html` with one image per comic panel, then serve the folder with `npx serve`.
-
-Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
-:::
 
 > 50-60 minutes, easy difficulty.
 
 Hey hacker, welcome to the land of writing and drawing, or rather, using **AI to write and draw for you**! 👋 In this jam, we'll be using **ChatGPT** to generate the text of a children's comic, and use **Stable Diffusion** to create pictures for the comic. Both ChatGPT and Stable Diffusion  are completely free. Lastly, we'll walk through deploying your comic as a website (yes, with a live URL :)) so you can share it with your friends 🌎
 
 This jam will take you from 0 to a ChatGPT and AI model "Hero":
-![](https://cdn.hackclub.com/01a29d4d-f458-7285-8dc2-11d8402bcac9/0image.png)
+![The boss from Office Space: Yeah, if you could just ask ChatGPT instead of me, that would be great](https://cdn.hackclub.com/01a29d4d-f458-7285-8dc2-11d8402bcac9/0image.png)
 
-As an example, here is an example of what your finished storybook may look like ([alex-gets-his-private-pilot-license.ganningxu.repl.co](https://alex-gets-his-private-pilot-license.ganningxu.repl.co))!
+As an example, here is an example of what your finished storybook may look like!
 
-![](https://cdn.hackclub.com/01a29d4d-f658-787d-bcb2-f80eb81d5a68/0screen_recording_2023-08-01_at_12.26.59_pm__2_.gif)
+![A comic page about a pilot, with a picture and text in every box](https://cdn.hackclub.com/01a29d4d-f658-787d-bcb2-f80eb81d5a68/0screen_recording_2023-08-01_at_12.26.59_pm__2_.gif)
 
-If you're interested, here's another comic that I made with ChatGPT and DALL-E ([robotics-mayhem.ganningxu.repl.co](https://robotics-mayhem.ganningxu.repl.co/))
-![](https://cdn.hackclub.com/01a29d4d-f75c-7b0b-a66f-73599cc71412/0screen_recording_2023-08-08_at_7.06.00_pm.gif)
+If you're interested, here's another comic that I made with ChatGPT and DALL-E:
+![A comic page about a hacker, with a picture and text in every box](https://cdn.hackclub.com/01a29d4d-f75c-7b0b-a66f-73599cc71412/0screen_recording_2023-08-08_at_7.06.00_pm.gif)
 
 Keep in mind that your result will be completely different. In fact, if it is the same, you're probably doing something wrong :) With that said, here are some resources that you may find helpful!
 
-**Link to demo**: https://alex-gets-his-private-pilot-license.ganningxu.repl.co
-
-**Comic Site HTML Template (you'll need this to o build your site)**: https://replit.com/@GanningXu/ComicAiSiteTemplate?v=1
-
 **ChatGPT** https://chat.openai.com
 
-**Stable Diffusion**: https://stablediffusionweb.com/#demo
+**Stable Diffusion**: https://stablediffusionweb.com
 
 **Outline**
 - **Basics of Prompt Engineering**
@@ -77,7 +69,7 @@ For more information on prompting basics, check out [promptingguide.ai](https://
 Next, we'll cover some common prompt engineering techniques. For each section, there will be a small challenge. You'll share your responses to each section on a Google Form that the club leader shares with you. You'll also have access to other people's responses, to stalk---I mean learn.
 
 Now, let's go into some specifics!
-![](https://cdn.hackclub.com/01a29d4d-f879-7731-a51d-4f8a21b37258/0giphy.gif)
+![SpongeBob and Patrick cheering](https://cdn.hackclub.com/01a29d4d-f879-7731-a51d-4f8a21b37258/0giphy.gif)
 
 ### Zero-Shot Prompting
 > ❓ Using zero-shot prompting, come up with a sentence of your own and ask ChatGPT to classify it as spam or safe :)
@@ -131,12 +123,12 @@ When we won the game, we all started to farduddle in celebration.
 When using Chain-of-Thought prompting, you'll want to ask the model to **explain the intermediate reasoning steps** before giving the final answer. 
 
 Here's an [example](https://towardsdatascience.com/prompt-engineering-guide-for-data-analysts-54f480ba4d98):
-![](https://cdn.hackclub.com/01a29d4e-014e-7e76-a907-afe99e06a19f/0image.png)
+![The same math problem with a wrong answer without Chain of Thought, and the right answer with it](https://cdn.hackclub.com/01a29d4e-014e-7e76-a907-afe99e06a19f/0image.png)
 
 Telling the model to solve it "step by step" helps it **think through its own answer**, giving more accurate results.
 
 Here's [another example](https://ai.googleblog.com/2022/05/language-models-perform-reasoning-via.html) (note that you can also "show" the model what step by step looks like):
-![](https://cdn.hackclub.com/01a29d4e-0013-7634-afb5-9110e4a5347e/0image.png)
+![Standard prompting gives a wrong answer. Chain of thought prompting shows its steps and gives the right answer](https://cdn.hackclub.com/01a29d4e-0013-7634-afb5-9110e4a5347e/0image.png)
 
 ### Generated Knowledge Prompting
 > ❓ Using generated knowledge prompting, get ChatGPT to write a three paragraph essay on why comics and AI belong together. 
@@ -148,15 +140,15 @@ You can think of [GKP](https://arxiv.org/pdf/2110.08387.pdf) as the model **"sea
 These two screenshots are one example of GKP.
 
 [Generating the information](https://towardsdatascience.com/prompt-engineering-guide-for-data-analysts-54f480ba4d98) ("the search"):
-![](https://cdn.hackclub.com/01a29d4e-01d7-7a57-b35c-0303a0e4c9b8/0image.png)
+![A prompt that asks for facts about cookie theft, and the model's answer](https://cdn.hackclub.com/01a29d4e-01d7-7a57-b35c-0303a0e4c9b8/0image.png)
 
 [Using information to make answer](https://towardsdatascience.com/prompt-engineering-guide-for-data-analysts-54f480ba4d98) ("the answer"):
-![](https://cdn.hackclub.com/01a29d4e-026e-7dc0-8dea-2a3e10128d0d/0image.png)
+![A prompt that uses those facts to write a short article, and the model's answer](https://cdn.hackclub.com/01a29d4e-026e-7dc0-8dea-2a3e10128d0d/0image.png)
 
 ### Self-Refine Prompting
 > ❓ Using self-refine prompting, ask ChatGPT to generate a function (in your choice of programming language) to play the game [fizzbuzz](https://en.wikipedia.org/wiki/Fizz_buzz#:~:text=Fizz%20buzz%20is%20a%20group,with%20the%20word%20%22fizzbuzz%22.). Though arguably Python is the best language hehe
 
-![](https://cdn.hackclub.com/01a29d4e-04b4-77f7-990e-397a6f8fd391/0coding.gif)
+![A cartoon person at an old computer](https://cdn.hackclub.com/01a29d4e-04b4-77f7-990e-397a6f8fd391/0coding.gif)
 
 You can think of SFP as the model "teaching itself". First, the user asks the model to provide an initial solution. Next, the user asks the model for problems with its original solution. Afterward, the user prompts the model to address the problems in its solution. This process can repeat until the user is happy with the result.
 
@@ -244,7 +236,7 @@ All three experts agree that the ball is in the bedroom.
 ## DAD JOKE COMPETITION
 AHA you didn't think you could skip this, did you >:) Here are the rules. Using the prompting techniques from above, generate five of your best dad jokes.
 
-![](https://cdn.hackclub.com/01a29d4e-04ef-7549-a0e5-ed6aec11c1a3/0image.png)
+![Buzz and Woody from Toy Story: Dad jokes, dad jokes everywhere](https://cdn.hackclub.com/01a29d4e-04ef-7549-a0e5-ed6aec11c1a3/0image.png)
 
 Your club leader will send a Google Form to everyone. At the end of the **five minutes**, submit your five jokes.
 
@@ -533,7 +525,7 @@ Prompt for Stable Diffusion:
 
 When feeding in a prompt to Stable Diffusion, you'll get four images. If you don't like them, feel free to adjust the prompt or click "Generate image" again. The image I liked the most was:
 
-![](https://cdn.hackclub.com/01a29d4e-06a4-79f9-8bce-a54d4dd97e3f/0image.png)
+![A comic drawing of a man and a boy looking up at an airplane](https://cdn.hackclub.com/01a29d4e-06a4-79f9-8bce-a54d4dd97e3f/0image.png)
 
 Make sure to save these images to your computer, as you'll be creating a website with them!
 
@@ -544,35 +536,35 @@ Continue doing this for the rest of the 8 sections.
 
 **Prompt 1**: Create a vibrant comic-style illustration featuring Alex, a determined high school student in North Carolina, who dreams of earning his private pilot license. Show Alex with a wide-eyed expression of excitement and wonder as he looks up at the sky filled with airplanes and clouds. Let his aviation enthusiast father be there, wearing a pilot's cap and sharing in his son's enthusiasm, supporting him in his journey. Surround them with motivational aviation posters and aviation-themed décor in the background, symbolizing Alex's aspirations and determination to soar high in the sky. Make sure to capture the essence of Alex's passion for flying and his desire to prove himself, both to his father and to himself, in the details of their expressions and body language.
     
-![](https://cdn.hackclub.com/01a29d4e-06a4-79f9-8bce-a54d4dd97e3f/0image.png)
+![A comic drawing of a man and a boy looking up at an airplane](https://cdn.hackclub.com/01a29d4e-06a4-79f9-8bce-a54d4dd97e3f/0image.png)
 
 **Prompt 2**: Create an expressive comic-style illustration depicting Alex's journey of setting his sights on earning his private pilot license. Show Alex in his room, surrounded by aviation posters, airplane models, and flight manuals, symbolizing his determination and focus on his dream. Capture the conflict of emotions on his face as he grapples with self-doubt and worries about the challenges ahead. Let his reflection in a mirror reveal a mix of determination and uncertainty, highlighting his inner struggle. Meanwhile, show his aviation enthusiast father by his side, offering encouraging words and support, showcasing their close bond. In the background, include scenes of Alex researching flight schools and requirements online, interacting with the local aviation community, and receiving valuable guidance, symbolizing the network of support he discovers. The illustration should portray both the emotional journey and the determination he gains from his support system, emphasizing the resilience of his character and the hope for a bright future in aviation
     
-![](https://cdn.hackclub.com/01a29d4e-0a57-7a4d-82ae-140231d17569/0image.png)
+![A comic drawing of a young man surrounded by airplanes and suitcases](https://cdn.hackclub.com/01a29d4e-0a57-7a4d-82ae-140231d17569/0image.png)
 
 **Prompt 3**: Create an engaging comic-style illustration showcasing Alex's exciting journey as he enrolls in a reputable local flight school to pursue his dream of becoming a pilot. Illustrate the moment he meets his flight instructor, Captain Johnson, who exudes an air of authority and experience. Show Captain Johnson with a caring yet firm expression, emphasizing his strict yet nurturing teaching style. As Alex interacts with his fellow aviation enthusiasts, Sarah and Mike, illustrate the budding friendship among the trio, capturing their shared passion for flying. They are seen exchanging aviation books, sharing stories, and cheering each other on during their flight training. The illustration should portray a sense of camaraderie and mutual support, highlighting the bond they form over their common aspirations and dedication to aviation. In the background, include scenes of the flight school's hangar, airplanes, and aviation-themed decorations, setting the stage for their exciting journey into the world of aviation
     
-![](https://cdn.hackclub.com/01a29d4e-0846-723e-aad0-0302f60b5879/0image.png)
+![A comic drawing of two pilots shaking hands](https://cdn.hackclub.com/01a29d4e-0846-723e-aad0-0302f60b5879/0image.png)
     
 **Prompt 4**: Create a vibrant comic-style illustration portraying the challenges and triumphs of Alex's flight training journey. Show Alex in the cockpit of a training aircraft, facing various difficulties while practicing complex flight maneuvers. Illustrate his expressions, body language, and interactions with his flight instructor, Captain Johnson, to convey the emotional ups and downs of the learning process. In contrast, depict heartwarming scenes of Alex's family and friends offering support and encouragement, standing by him through setbacks. Showcase a transformative moment where Alex's determination begins to shine through, as he gains confidence and embraces the learning process. Use dynamic poses and facial expressions to evoke empathy and admiration for Alex's resilience. In the background, include scenes of the flight school environment and other student pilots practicing, emphasizing the sense of community and shared experiences in aviation. The illustration should capture the essence of Alex's growth as a pilot, the power of determination, and the importance of a support system in overcoming challenges
 
-![](https://cdn.hackclub.com/01a29d4e-0cab-7a20-8b26-aca356dc081b/0image.png)
+![A comic drawing of a cockpit and two pilots](https://cdn.hackclub.com/01a29d4e-0cab-7a20-8b26-aca356dc081b/0image.png)
     
 **Prompt 5**: Craft a captivating comic-style illustration capturing the momentous occasion of Alex's first solo flight. Show Alex in the cockpit of a training aircraft, dressed in his flight gear, with a mix of excitement and nervousness evident on his face. Illustrate the aircraft's controls, surrounding instruments, and the vast sky outside, symbolizing the responsibility and freedom he feels as he takes control of the aircraft alone. Depict his flight instructor, Captain Johnson, watching from the ground with pride and confidence in his student's abilities. Use dynamic and expressive poses to convey the emotional intensity of the moment. In the background, include elements of the flight school environment, such as other planes and student pilots, adding to the sense of accomplishment and community. The illustration should capture the essence of Alex's personal growth, boosted confidence, and unwavering passion for aviation as he embarks on this significant turning point in his journey as a pilot."
 
-![](https://cdn.hackclub.com/01a29d4e-13f0-7e61-8ab6-ebc67a29909e/0image.png)
+![A comic drawing of a smiling pilot in a cockpit](https://cdn.hackclub.com/01a29d4e-13f0-7e61-8ab6-ebc67a29909e/0image.png)
     
 **Prompt 6**: Create a compelling comic-style illustration portraying the build-up to Alex's flight test. Show Alex and Captain Johnson in intense flight training sessions, with Alex's expressions conveying his mounting anxiety and determination to excel. Illustrate the cockpit environment, with flight instruments and checklists, to depict the preparation and focus required for the test. Highlight moments of perseverance and discipline as Alex dedicates himself to rigorous practice. Use Captain Johnson's mentorship and supportive gestures to show the valuable life lessons he imparts to Alex, emphasizing the importance of staying calm under pressure. Incorporate visual cues, such as a calendar marking the approaching test date, to build suspense. In the background, include scenes of the flight school and other student pilots, reflecting the atmosphere of anticipation and determination. The illustration should capture the emotional intensity and the valuable growth experiences that Alex undergoes in preparation for the flight test, showcasing his resilience and commitment to becoming a skilled pilot.
     
-![](https://cdn.hackclub.com/01a29d4e-0d2c-717a-b4c4-63e90f40edb8/0image.png)
+![A comic page with pilots talking to each other](https://cdn.hackclub.com/01a29d4e-0d2c-717a-b4c4-63e90f40edb8/0image.png)
     
 **Prompt 7**: Create an intense comic-style illustration capturing the pivotal flight test day for Alex. Show Alex in the cockpit of the aircraft, surrounded by stormy skies and turbulent weather, symbolizing the unexpected challenges he faces. Illustrate his focused expression and confident posture as he navigates through the turbulence, demonstrating his proficiency as a pilot. Use dynamic poses and flight maneuvers to convey the intensity of the situation. Depict the aircraft's controls and instruments to emphasize his decision-making skills under pressure. Show Captain Johnson observing from the ground with a mix of concern and pride, reflecting the stakes of the test. As Alex applies everything he's learned, illustrate moments of growth as both a pilot and an individual, capturing the sense of achievement and self-assurance. In the background, include elements of the flight school and other planes, adding to the immersive atmosphere of the test environment. The illustration should showcase the test's challenging nature, the demonstration of Alex's growth, and the significance of this day in his journey as a skilled pilot
 
-![](https://cdn.hackclub.com/01a29d4e-1229-7276-90dc-7ca56a53e048/0image.png)
+![A comic drawing of a dark airplane in a storm](https://cdn.hackclub.com/01a29d4e-1229-7276-90dc-7ca56a53e048/0image.png)
     
 **Prompt 8**: Create a triumphant comic-style illustration capturing the moment when Alex successfully completes his flight test and earns his private pilot license. Show Alex in the cockpit of the aircraft, with a jubilant expression and a sense of accomplishment evident on his face. Illustrate the flight test examiner presenting him with the pilot license, symbolizing the achievement of his dream. Use dynamic poses and a celebratory atmosphere to convey the excitement of the moment. In the background, include scenes of North Carolina's landscape, with the sky painted in warm hues during sunset or sunrise, signifying the beginning of a new chapter in Alex's life as a pilot. Show his family and friends cheering from the ground, reflecting the support and love that made this accomplishment possible. The illustration should portray the culmination of Alex's hard work, determination, and growth throughout the journey, showcasing the importance of pursuing one's dreams and the joy of achieving them with the backing of loved ones.
     
-![](https://cdn.hackclub.com/01a29d4e-1000-7a64-b5af-a2f0101a04c0/0image.png)
+![A comic drawing of a proud pilot in uniform](https://cdn.hackclub.com/01a29d4e-1000-7a64-b5af-a2f0101a04c0/0image.png)
     
 </details>
 
@@ -582,47 +574,134 @@ Now that you have your text and images, we'll be creating a website to host the 
 Also, if you have no experience with web development, don't panic, we'll walk you through each step.
 
 **Getting started with the template**
-1. First, using the [provided site template](https://replit.com/@GanningXu/ComicAiSiteTemplate?v=1), click "Fork"
-2. Name the template anything you'd like. For example, you could use the title of your comic.
-3. Now you should have an editable version that looks like this!
-![](https://cdn.hackclub.com/01a29d4e-12ee-771f-ba34-a891a26f5196/0screenshot_2023-07-26_at_9.39.15_pm.png)
 
-**Upload your images**
-1. In the left file pane, click the three dots, and then click "Upload File":
-![](https://cdn.hackclub.com/01a29d4e-18b0-79b9-b093-c5747128c4bd/0screenshot_2023-07-26_at_9.41.23_pm.png)
-2. Using your file explorer, upload all the saved images that Stable Diffusion (or whichever image generator you used) created. After uploading, your file pane should look something like this (of course, your files may have different names).
-![](https://cdn.hackclub.com/01a29d4e-1596-798d-a2bf-483f22c2cf29/0screenshot_2023-07-26_at_9.42.37_pm.png)
+You need two files: `index.html` and `style.css`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer. Copy this template into them:
+
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Comic Title Goes Here</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Comic Title Goes Here</h1>
+
+    <section>
+      <img src="source 1" alt="Section 1" />
+      <p>Description 1 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 2" alt="Section 2" />
+      <p>Description 2 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 3" alt="Section 3" />
+      <p>Description 3 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 4" alt="Section 4" />
+      <p>Description 4 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 5" alt="Section 5" />
+      <p>Description 5 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 6" alt="Section 6" />
+      <p>Description 6 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 7" alt="Section 7" />
+      <p>Description 7 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 8" alt="Section 8" />
+      <p>Description 8 goes here</p>
+    </section>
+  </body>
+</html>
+```
+
+```css title="style.css"
+body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  background: #fff8e7;
+  font-family: "Comic Sans MS", "Comic Neue", system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+h1 {
+  text-align: center;
+}
+
+section {
+  margin-bottom: 32px;
+  border: 4px solid black;
+  background: white;
+}
+
+section img {
+  display: block;
+  width: 100%;
+}
+
+section p {
+  margin: 0;
+  padding: 16px;
+}
+```
+
+**Add your images**
+
+Put all the images you saved in the same folder as `index.html`. Give them short names without spaces, such as `img1.png` and `img2.png`.
 
 **Editing the HTML file**
-1. Let's get the images and text you uploaded onto your site!
-3. Click into `index.html` on the file pane
-4. On line 12, replace "Comic Title Goes Here" with the title of your comic. 
-5. Replace `<source>` with the filename of your first image. 
-6. Next, replace "description goes here" with the ChatGPT generated text for the first section. 
-7. Scroll down, and do the same with `<source 2>` and "description 2 goes here"
-8. Repeat the process by replacing `<source x>` and "description x goes here" until you finish the last one (8).
+1. Let's get your images and text onto your site!
+2. Open `index.html` in your code editor.
+3. Replace "Comic Title Goes Here" with the title of your comic. It's in there twice: once for the browser tab, once for the page.
+4. Replace `source 1` with the filename of your first image.
+5. Next, replace "Description 1 goes here" with the ChatGPT generated text for the first section.
+6. Scroll down, and repeat this until you finish the last one (8).
 
+For example, since the filename of my first image is `img1.png`, my first section looks like this:
 
-For example, since the filename of my first image is called `img1.png` and filename of my second image is `img2.jpeg`, my `index.html` file looks like: 
+```html
+<section>
+  <img src="img1.png" alt="Alex and his father look up at a sky full of planes" />
+  <p>Meet Alex, a passionate high school student in North Carolina who dreams of earning his private pilot license.</p>
+</section>
+```
 
-![](https://cdn.hackclub.com/01a29d4e-1634-78e3-91ed-3e4c12bd055d/0screenshot_2023-07-26_at_9.50.44_pm.png)
+The `alt` text describes the picture for people who can't see it, so write one for each picture.
+
+Open `index.html` in your browser to see your comic!
 
 **Getting the URL**
-1. To get the sharable URL for your new site, first click the green "Run" button at the top of your screen.
-2. Next, find the URL of the "embeded" browser, where your site is showing, and copy that URL, as shown below!
-![](https://cdn.hackclub.com/01a29d4e-17e3-757b-ae96-bfc618dc237b/0screenshot_2023-07-26_at_9.58.02_pm.png)
+[Put your page online](/guides/place-to-code/#put-your-page-online) to get a URL that you can share.
 
 Feel free to share that URL with friends/family :) HOORAY, YOU DID IT!!!
 
-![](https://cdn.hackclub.com/01a29d4e-1c72-7d0d-88c1-45db59013c3d/0minions-yay.gif)
+![Two laughing minions with the text Yay](https://cdn.hackclub.com/01a29d4e-1c72-7d0d-88c1-45db59013c3d/0minions-yay.gif)
 
 ## Extensions
 If you're feeling adventurous (or just want to learn something new), here are some extensions you can try out!
-- **Add more images**: If you want to add more images to your comic, you can use the same process as above to generate the images. Then, simply upload them to the file pane on the left, and add them to the `index.html` file.
-- **Add a CSS stylesheet**: To make your site look even cooler, you can add a CSS stylesheet. You can learn more about CSS [here](https://www.w3schools.com/css/). To add a CSS stylesheet, simply create a new file called `style.css` and add your CSS code in there.
+- **Add more images**: If you want to add more images to your comic, you can use the same process as above to generate the images. Then, simply put them in the same folder, and add them to the `index.html` file.
+- **Change the look**: Try other colors, fonts and borders in `style.css`. You can learn more about CSS [here](https://www.w3schools.com/css/).
 - **Add more formatting to your comic**: You can add more formatting to your comic by adding HTML tags to your text. For example, you can add headings by using the `<h1>` tag, or add bold text by using the `<b>` tag. You can learn more about HTML tags [here](https://www.w3schools.com/html/html_formatting.asp).
-- **Add more images to the website**: You can add more images to your website by uploading them to the file pane on the left, and then adding them to the `index.html` file. You can learn more about HTML images [here](https://www.w3schools.com/html/html_images.asp).
-- **Add a title**: You can add a title to your comic by adding a `<title>` tag to your `index.html` file. You can learn more about the `<title>` tag [here](https://www.w3schools.com/tags/tag_title.asp).
+- **Add more images to the website**: You can add more images to your website by putting them in the same folder, and then adding them to the `index.html` file. You can learn more about HTML images [here](https://www.w3schools.com/html/html_images.asp).
 - **Add a favicon**: You can add a favicon to your comic by adding a `<link>` tag to your `index.html` file. You can learn more about favicons [here](https://www.w3schools.com/tags/tag_link.asp).
 - **Add a description**: You can add a description to your comic by adding a `<meta>` tag to your `index.html` file. You can learn more about the `<meta>` tag [here](https://www.w3schools.com/tags/tag_meta.asp).
 - **Add a background color**: You can add a background color to your comic by adding a `<body>` tag to your `index.html` file. You can learn more about the `<body>` tag [here](https://www.w3schools.com/tags/tag_body.asp).

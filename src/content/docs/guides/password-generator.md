@@ -1,6 +1,6 @@
 ---
 title: "Password Generator"
-description: "Build a password generator tool with HTML, CSS, and JavaScript"
+description: "Build a password generator tool with HTML, CSS, and JavaScript."
 type: workshop
 authors:
   - { name: "HariOm987", github: "HariOm987" }
@@ -15,19 +15,9 @@ thumbnail: "https://cdn.hackclub.com/01a28fed-c717-77df-b485-d8905bb2cb9f/0sampl
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, you are going to make a random alphanumeric password generator using which you can safeguard your social media accounts and much more, in just 20 minutes! 🤩
 
 **Note:** The purpose of this workshop is to teach you how to generate and store passwords. For the purposes of this workshop, the passwords are stored in a table in plaintext. In real life, passwords are encrypted and stored behind many layers of security. Don't store your real-life passwords on the website this workshop makes!
-
-Here’s the live demo and its source code. For entering inside the website, use `hariom` as password.
 
 ![final output of the codes provided in this workshop](https://cdn.hackclub.com/01a28fed-c717-77df-b485-d8905bb2cb9f/0sample-demo.png)
 
@@ -37,11 +27,7 @@ Basic knowledge of HTML, CSS, and JavaScript would be helpful for better underst
 
 # Part 2: Setup
 ## Setting up our code environment
-We’ll be using repl.it, a free, online code editor, to make this website. Get started by going to Replit. Your coding environment will instantly spin up!
-
-![starting window of repl.it on navigating using above link](https://cdn.hackclub.com/01a28fed-c9c3-7a80-bdbc-8aef877f06c0/0repl-starting-window.png) 
-
-^ Right now, your page will look like this.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 # Part 3: Building the Project
 ## 1) HTML
@@ -371,10 +357,10 @@ You accomplished it! Now your tool is fully functional and looks creative. 😍�
 # Hacking
 Here are some hacks you can try in your project.
 
-1- Try creating a button saying "**add**", using which you can add more entries to your password's table. Here's live demo and final output.
+1- Try creating a button saying "**add**", using which you can add more entries to your password's table. 
 
-2- Try linking the website of the services used in password's table. Here's live demo and final code.
+2- Try linking the website of the services used in password's table. 
 
-3- Try creating a tool in which user can select characters that needs to be included and excluded. Insert copy to clipboard button too. Here's live demo and final code.
+3- Try creating a tool in which user can select characters that needs to be included and excluded. Insert copy to clipboard button too.
 
 **Happy Hacking!**

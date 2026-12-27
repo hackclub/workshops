@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Henry Bass", github: "henrybass" }
 source: "https://github.com/hackclub/blot/blob/main/guides/eca.md"
-license: "MIT"
+license: MIT
 ysws: blot
 topics: ["Software"]
 tags: ["blot"]
@@ -77,7 +77,7 @@ The rules behind Elementary Cellular Automata, or ECA, are very simple.
 
 First, set up a strip of cells, with each one having a state of either one or zero. This is the first generation. Then, start iterating through the next generation. Depending on the 3 cells above, we either set this new cell as alive or dead. This is best explained in the gif below:
 
-<img src="https://cdn.hackclub.com/01a2b487-75b1-7cc4-9470-4ed341bce8f7/One-d-cellular-automate-rule-30.gif" width="512"/>
+<img alt="One row of a cellular automaton, rule 30, and how it sets the cells of the next row" src="https://cdn.hackclub.com/01a2b487-75b1-7cc4-9470-4ed341bce8f7/One-d-cellular-automate-rule-30.gif" width="512"/>
 
 The rules for when to set the new cell as a one or a zero are specified by a rule code. For example, here's how to interpret rule 30:
 
@@ -175,7 +175,7 @@ By using the following rendering method, we can get some visually interesting re
 - For each pixel rendered, check the 3 pixels above
 - Draw a line to any above pixel if it's filled
 
-<img src="https://cdn.hackclub.com/01a2b487-780f-7bad-8613-0dfbe5a3b271/0image.png" width="512"/>
+<img alt="A drawing of connected diagonal and straight lines made by the automaton" src="https://cdn.hackclub.com/01a2b487-780f-7bad-8613-0dfbe5a3b271/0image.png" width="512"/>
 
 Here's that in code:
 
@@ -232,6 +232,6 @@ drawTurtles([ t ])
 
 Great job! There are plenty of variations on ECAs that you can explore. Here's a few more drawings done with the code, by setting only the center pixel as a one:
 
-<img src="https://cdn.hackclub.com/01a2b487-7901-7a02-8664-1338f2dd2d3a/0image.png" width="512"/>
-<img src="https://cdn.hackclub.com/01a2b487-7a79-747b-a8e9-b6bc395c0381/0image.png" width="512"/>
-<img src="https://cdn.hackclub.com/01a2b487-7ba4-77ca-a8f4-4e45114a52aa/0image.png" width="512"/>
+<img alt="A Sierpinski-like triangle pattern made by an elementary cellular automaton" src="https://cdn.hackclub.com/01a2b487-7901-7a02-8664-1338f2dd2d3a/0image.png" width="512"/>
+<img alt="A dense dark triangle pattern made by an elementary cellular automaton" src="https://cdn.hackclub.com/01a2b487-7a79-747b-a8e9-b6bc395c0381/0image.png" width="512"/>
+<img alt="A tree-like triangle pattern made by an elementary cellular automaton" src="https://cdn.hackclub.com/01a2b487-7ba4-77ca-a8f4-4e45114a52aa/0image.png" width="512"/>

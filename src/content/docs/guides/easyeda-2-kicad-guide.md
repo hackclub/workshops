@@ -7,7 +7,7 @@ authors:
 credits:
   - { name: "Highway", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/highway" }
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/easyeda2kicad.md"
-license: "MIT"
+license: MIT
 ysws: highway
 topics: ["PCB", "Hardware"]
 category: "Learn PCB design"

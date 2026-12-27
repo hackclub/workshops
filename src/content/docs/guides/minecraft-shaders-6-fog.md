@@ -110,11 +110,11 @@ void main() {
 
 We raise `fogColor` to the power of `2.2` to account for the gamma correction applied to the sky. As we're using the default vanilla sky, we can use the Minecraft-defined `fogColor` - however, if, on your journey, you decide to write your own sky rendering, you can choose any other color you'd like!
 
-<img src="https://cdn.hackclub.com/01a2b4a7-43e1-7aeb-a91e-df741a227aa8/fog-toomuch.png" />
+<img alt="A Minecraft landscape with fog that starts close by" src="https://cdn.hackclub.com/01a2b4a7-43e1-7aeb-a91e-df741a227aa8/fog-toomuch.png" />
 
 The fog works! Actually... it works a little *too* well. There's too much fog! This is because the fog increases linearly as distant objects appear. We want it to only kick in when the objects are *very* far away. We can fix this by using an exponential function!
 
-<img src="https://cdn.hackclub.com/01a2b4a7-4d43-7de9-89fc-35a30ca03511/exp.webp" />
+<img alt="A graph of a straight line and an exponential curve that stays low and then rises fast" src="https://cdn.hackclub.com/01a2b4a7-4d43-7de9-89fc-35a30ca03511/exp.webp" />
 
 This is a graph where X is the distance, and Y is the fog amount. We currently are using the red function - we want to have something more similar to the blue one. Let's define it!
 
@@ -159,13 +159,13 @@ void main() {
 }
 ```
 
-<img src="https://cdn.hackclub.com/01a2b4a7-54d7-7a7e-a9b2-9f81e0bec9be/fog.png" />
+<img alt="A Minecraft landscape with fog only in the far distance" src="https://cdn.hackclub.com/01a2b4a7-54d7-7a7e-a9b2-9f81e0bec9be/fog.png" />
 
 That looks about right!
 
 ## Next steps
 
-<img src="https://cdn.hackclub.com/01a2b4a7-5d4f-7f07-a964-2a8b42547960/congrats.png" />
+<img alt="Congrats! A dinosaur in a party hat in front of the finished shader" src="https://cdn.hackclub.com/01a2b4a7-5d4f-7f07-a964-2a8b42547960/congrats.png" />
 
 Congrats! You just made your very first Minecraft shader. There's a lot of directions where you can take it - make it stylized, realistic, wacky, whatever your heart desires!
 

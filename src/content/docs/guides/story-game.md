@@ -1,6 +1,6 @@
 ---
 title: "Crafting a Build Your Own Adventure Game!"
-description: "Whether you have programmed your whole life or this is your very first project, there is plenty of fun to be had with creating a Choose Your Own Adventure Game (CYOA)! This build incorporates music, interactive elements, and the ability to control all stylistic features! The most important part is to use your imagination since there is no limit to what YOU can create!"
+description: "Make a Choose Your Own Adventure game in Python, with music and choices."
 type: jam
 authors:
   - { name: "necode2", github: "necode2" }
@@ -10,19 +10,13 @@ languages: ["Python"]
 difficulty: beginner
 time: "2-3 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe5-d5ed-7dcc-a6b1-bfecf67eaf28/story-game.webp"
-video: "https://cdn.hackclub.com/rescue?url=https://cloud-9mn1z1s9z-hack-club-bot.vercel.app/0coose_your_own_adventure_game.mp4"
+slides: "https://www.figma.com/proto/GzkGDAybZ9hO1AHfWMMvAR/CYOA-New-Jam-Presentation?node-id=5-2343&scaling=min-zoom&page-id=0%3A1"
+slides_source: "https://www.figma.com/file/GzkGDAybZ9hO1AHfWMMvAR/CYOA-New-Jam-Presentation?node-id=0%3A1"
+slides_pdf: "https://cdn.hackclub.com/01a2b69c-a3ef-7b28-bf68-023ffaab0c3c/cyoa_new_jam_presentation.pdf"
+poster: "https://cdn.hackclub.com/019c5a65-0aee-7186-ba44-5cf0782dcf8d/build_a_choose_your_own_adventure_game_.pdf"
+video: "https://cdn.hackclub.com/01a2b69c-ad0d-7bf4-835c-ce88a0a98712/0coose_your_own_adventure_game.mp4"
 imported: true
 ---
-
-:::note[Set up without Replit]
-The original steps use Replit. You can do the same on your own computer:
-
-1. Install [Python](https://www.python.org/downloads/) and save your game as `main.py`.
-2. Run it with `python main.py`.
-3. The `replit` audio module only works on Replit. Skip the music part, or use a library such as [pygame](https://www.pygame.org/docs/ref/mixer.html) for sound.
-
-Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
-:::
 
 ## Choose Wisely, Code Boldly; Crafting a Build Your Own Adventure Game!
 
@@ -34,18 +28,10 @@ can use to create more games or implement in other projects!
 
 ## What Will We Use?
 
-- We will be using an online coding platform called ***Replit***. It provides a browser based integrated development environment (IDE),
-  which allows users to write, run, and collaborate on programs with support multiple programming languages! The best part? It is
-  available on *ALL* devices!
-
-Here is Replit's Documentation for future Reference: https://docs.replit.com/
-
-- We will also be using ***Python*** to complete this project! Any familiarity with the language is recommended but *not* required!
+- We will be using ***Python*** to complete this project! Any familiarity with the language is recommended but *not* required!
 
 
 ## Why Choose Python?
-
-#### Click Here to Start Building: https://replit.com/
 
 1. Simplicity and Readability: Python's syntax is best known for its readability and simplicity making it a great option for beginners and
    those who would like a more straightforward language. 
@@ -58,10 +44,8 @@ Here is Replit's Documentation for future Reference: https://docs.replit.com/
 ## Level 1: The Storyteller's Forge
 ### Create your Text-Based Adventure Game
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-mxm9fsiqn-hack-club-bot.vercel.app/0level_2_cyoa.mp4" controls="controls" style={{width: "100%"}}></video>
+<video src="https://cdn.hackclub.com/019c5a94-d175-7999-a0bc-f897b8fa8712/level_2_cyoa.mp4" controls="controls" style="width: 100%"></video>
 
-
-Here is the example code of what we're going to create!: https://replit.com/@ConnemaraPony/Beginner-CYOA?v=1
 
 Building a Choose Your Own Adventure Game is kinda like making a **pizza**! First, the base! The most important part, and the thing that 
 holds everything up... *drum roll please...* the storyline!
@@ -140,18 +124,9 @@ Here are some tips that can help your character become more fleshed out, relatab
 Once you're all done writing everything up- let's start programming!
 
 
-## Setting Up Replit
-![Replit.com Home Page](https://cdn.hackclub.com/01a28ff1-c01c-7d01-97ed-bb05bfcd1aa3/0replit_sigh_up.gif) 
+## Setting Up Python
 
-Before continuing further, make sure to set up or log in to your https://replit.com account. 
-
-![Create a New Repl](https://cdn.hackclub.com/01a28ff1-c2f8-709a-a923-d07c208d8d54/0untitled_design.gif)
-
-Once there click on 'Create a New Repl'
-
-Pick 'Python' as your programming language. 
-
-And name the file what you would like ex. CYOA_Part_1
+[Set up Python](/guides/place-to-code/#python) on your own computer, and make a file called `main.py` for your game. To play it, open a terminal in the same folder and run `python main.py`.
 
 
 ### Main Game loop
@@ -203,14 +178,12 @@ gameStart = "yes"
 
 while gameStart == "yes":
 
-    # this is a comment, something that will not appear in the 
-      final game
+    # this is a comment, something that will not appear in the final game
     # It is great for taking notes and explaining code!
     # add all game-related content inside this loop
 
     print("Welcome to La Mia Pizzeria Preferita!")
-    print("What would you like for your toppings? Potatoes or 
-    Champignon Mushrooms")
+    print("What would you like for your toppings? Potatoes or Champignon Mushrooms")
 
     gameStart = input("Would you like to restart? ")
 
@@ -233,13 +206,13 @@ execute different blocks of code based on whether a condition is true or false!
 
 *unlike `while` loops* they do *not* run forever. 
 
-Using our example from before: `if pizza_choice`  is `==` to `"Potatoes"` then `:` let's `print("")` "You chose" `+ pizza_choice +` "!  
+Using our example from before: `if pizza_choice`  is `==` to `"Potatoes"` then `:` let's `print("")` "You chose " `+ pizza_choice +` "!  
 That's delicious! Coming right up!"
 
-But our other if/else if or in python, `elif pizza_choice` is `==` to `"Champignon Mushrooms"` then `:` let's `print("")` "You chose" `+ 
+But our other if/else if or in python, `elif pizza_choice` is `==` to `"Champignon Mushrooms"` then `:` let's `print("")` "You chose " `+ 
 pizza_choice +` "! It is a fan favorite!"
 
-But what if our user inputs something different? If we don't plan for that, then our program will have an `error` and the game will stop. 
+But what if our user inputs something different? If we don't plan for that, then nothing will happen and our player won't know why.
 So, if our player writes anything `else` or other than our option, then `:` we'll `print("")` out "Sorry we do not have that item. Come 
 back another time."
 
@@ -254,22 +227,18 @@ while gameStart == "yes":
     # add all game related content inside this loop
 
     print("Welcome to La Mia Pizzeria Preferita!")
-    print("What would you like for your toppings? Potatoes or 
-    Champignon Mushrooms")
+    print("What would you like for your toppings? Potatoes or Champignon Mushrooms")
 
     pizza_choice = input("Please choose one > ")
 
     if pizza_choice == "Potatoes":
-        print("You chose" + pizza_choice + "! That's delicious!
-        Coming right up!")
+        print("You chose " + pizza_choice + "! That's delicious! Coming right up!")
 
     elif pizza_choice == "Champignon Mushrooms":
-	        print("You chose" + pizza_choice + "! It is a fan   
-	        favorite!")
+        print("You chose " + pizza_choice + "! It is a fan favorite!")
 
     else:
-        print("Sorry we do not have that item. Come back another 
-        time.")
+        print("Sorry we do not have that item. Come back another time.")
 
     gameStart = input("Would you like to restart? ")
 
@@ -334,10 +303,7 @@ Once again, great job in finishing ***Level 1: The Storyteller's Forge***. Now w
 *sauce*! A cool add-on that gives a kick of flavor! In this level, we will be learning how to add background music, sound effects, text 
 animation, and color! 
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-mxm9fsiqn-hack-club-bot.vercel.app/0level_2_cyoa.mp4" controls="controls" style={{width: "100%"}}></video>
-
-Here is the example code of what we're going to create!: https://replit.com/@ConnemaraPony/Intermediate-CYOA?v=1
-
+<video src="https://cdn.hackclub.com/019c5a94-d175-7999-a0bc-f897b8fa8712/level_2_cyoa.mp4" controls="controls" style="width: 100%"></video>
 
 ## Making Music
 
@@ -361,31 +327,35 @@ Once you figure out your music and sound effects... it's time to start!
 
 ### Adding backGround() Music
 
-Adding music to your replit game is very simple! 
-Let's start off by `import`ing the module `audio from` a package called `replit`. And add it at the very top of our game (I'll be using 
-the pizza example from earlier):
-```py
-from replit import audio
+Adding music to your game is very simple! We'll use [pygame-ce](https://pyga.me), a package for making games in Python. Install it from your terminal:
 
-# Rest of the game code goes below
-GameStart = "yes"
-
-while GameStart == "yes":
-	...
+```sh
+python -m pip install pygame-ce
 ```
 
-Now you have to make sure to import your music files to the project. You can either drag and drop your files into the sidebar or press 
-"new file."
+Let's start off by `import`ing `pygame`, and starting its mixer (the part that plays sound). Add it at the very top of our game (I'll be using the pizza example from earlier):
+```py
+import pygame
 
-Once everything is downloaded let's define the music we're adding to our game. The function I'm going to `def` is the `backGround()` 
-function and then `:` I'm going to show where the program can locate my music file or `source`. I'll set `source =` to my 
-`audio.play_file('')` so that it knows to process and play my music, and inside the `''` I'll add my file name. In this case 
-`'Mezzogiorno.mp3'`. 
+pygame.mixer.init()
 
-*Note: Replit audio currently supports .wav, .mp3, and .aif files. If your file has a different extension then it will not work. *
+# Rest of the game code goes below
+gameStart = "yes"
 
-Now I need to make sure my music *plays* when the game is running. To do that I'll just call the function in the main loop like so: 
-`backGround()`
+while gameStart == "yes":
+    ...
+```
+
+Now put your music files in the same folder as `main.py`.
+
+Then let's define the music we're adding to our game. The function I'm going to `def` is the `backGround()` 
+function and then `:` I'm going to load my music file with `pygame.mixer.music.load('')`, and inside the `''` I'll add my file name. In this 
+case `'Mezzogiorno.mp3'`. Then `pygame.mixer.music.play(-1)` plays it. The `-1` means that it starts again when it's over.
+
+*Note: pygame plays .wav, .mp3, and .ogg files. If your file has a different extension then it may not work.*
+
+Now I need to make sure my music *plays* when the game is running. To do that I'll just call the function right before the main loop, so that it 
+only starts once: `backGround()`
 
 There you have it! Here is what the code should look like:
 ```py
@@ -398,53 +368,57 @@ Music provided by https://slip.stream
 Free Download / Stream: https://get.slip.stream/p2t2Ot
 
 """
-from replit import audio
+import pygame
+
+pygame.mixer.init()
 
 def backGround():
-    source = audio.play_file('Mezzogiorno.mp3')
-  
+    pygame.mixer.music.load('Mezzogiorno.mp3')
+    pygame.mixer.music.play(-1)
+
+backGround()
+
 gameStart = "yes"
 while gameStart == "yes":
-  # this is a comment, something that will not appear in the final 
-    game
+  # this is a comment, something that will not appear in the final game
   # It is great for taking notes and explaining code!
-  # add all game related content inside this loop   
-  
-  backGround()
-  
+  # add all game related content inside this loop
+
   ...
 ```
 
 ### Adding soundEffects() 
 
-You use the *exact* same process for sound effects. But how can we determine the *duration* of it? To do that we will need to `import 
-time` package. Then, we'll go to our `def` function, and under the `source = ...` we'll add `time.sleep()`. This tells the computer how 
-long the music should play until it quits/sleeps. Inside the `()` add the duration. I'll make it set to `(2)`. Then, call on the function 
-wherever you would like.
+Sound effects are short, so they get their own function: `pygame.mixer.Sound('')` loads the file, and `.play()` plays it on top of the music. The 
+rest of the game doesn't wait for it. If you want it to, `import time` and add `time.sleep()` under it. Inside the `()` add the number of seconds. 
+I'll set it to `(2)`. Then, call on the function wherever you would like.
 
 Here is our updated code with my `pop()` sound effect function:
 ```py
-from replit import audio
+import pygame
 import time
 
+pygame.mixer.init()
+
 def backGround():
-    source = audio.play_file('Mezzogiorno.mp3')
+    pygame.mixer.music.load('Mezzogiorno.mp3')
+    pygame.mixer.music.play(-1)
 
 def pop():
-    source = audio.play_file('Pop.mp3')
+    pygame.mixer.Sound('Pop.mp3').play()
     time.sleep(2)
-  
+
+backGround()
+
 gameStart = "yes"
 while gameStart == "yes":
-  # add all game related content inside this loop   
-  
-  backGround()
+  # add all game related content inside this loop
 
   pop()
   print("Welcome to La Mia Pizzeria Preferita!")
 
 ...
-  
+
 ```
 
 ## Text Animation
@@ -468,26 +442,29 @@ Now to call on it we can change any of the `print("")` functions we have to `typ
 like:
 
 ```py
-from replit import audio
+import pygame
 import time
+
+pygame.mixer.init()
 
 def typewriter(text):
     for letter in text:
        print(letter, end="", flush=True)
        time.sleep(0.05)
-    
+
 def backGround():
-    source = audio.play_file('Mezzogiorno.mp3')
+    pygame.mixer.music.load('Mezzogiorno.mp3')
+    pygame.mixer.music.play(-1)
 
 def pop():
-    source = audio.play_file('Pop.mp3')
+    pygame.mixer.Sound('Pop.mp3').play()
     time.sleep(2)
-  
+
+backGround()
+
 gameStart = "yes"
 while gameStart == "yes":
-  # add all game related content inside this loop   
-  
-  backGround()
+  # add all game related content inside this loop
 
   pop()
   typewriter("Welcome to La Mia Pizzeria Preferita!")
@@ -499,7 +476,7 @@ while gameStart == "yes":
 
 Another cool thing we can do is change our text's color! 
 
-For this, we need to head over to the tools sidebar and go to shell. In the shell let's type `pip install termcolor`. This is a package 
+For this, let's type `python -m pip install termcolor` in our terminal. This is a package 
 that will help us change the color of our text. It might take a couple of seconds to load. 
 
 After, let's head back to our `main.py` file and `import termcolor`. Let's `def` a new function and name it `change_color()` in the 
@@ -512,35 +489,42 @@ import termcolor
 
 def change_color(text, color):
     termcolor.cprint(text, color)
-  
+
 ```
 
 Now to call on it we can change any of the `print("")` functions we have to `change_color(("add whatever text we like here"), ("add 
 whatever color we like here"))`. Here is what our updated code should look like:
 ```py
-from replit import audio
+import pygame
 import time
+import termcolor
+
+pygame.mixer.init()
 
 def typewriter(text):
     for letter in text:
         print(letter, end="", flush=True)
         time.sleep(0.05)
-    
+
+def change_color(text, color):
+    termcolor.cprint(text, color)
+
 def backGround():
-    source = audio.play_file('Mezzogiorno.mp3')
+    pygame.mixer.music.load('Mezzogiorno.mp3')
+    pygame.mixer.music.play(-1)
 
 def pop():
-    source = audio.play_file('Pop.mp3')
+    pygame.mixer.Sound('Pop.mp3').play()
     time.sleep(2)
-  
+
+backGround()
+
 gameStart = "yes"
 while gameStart == "yes":
-  # add all game related content inside this loop   
-  
-  backGround()
+  # add all game related content inside this loop
 
   pop()
-  typewriter("Welcome to La Mia Pizzeria Preferita!", "red")
+  change_color("Welcome to La Mia Pizzeria Preferita!", "red")
 ```
 
 ## Congratulations!
@@ -563,21 +547,19 @@ Go to the next level now!
 Once again, great job in finishing **_Level 2: Sonic Sagas_**. Now we're moving on to the third and **final** layer of the **pizza**, 
 the *cheese*! It's the thing that all of our users will get to see and experience first before the storyline, music, etc. ***THE GUI!*** 
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-o4r2cm0xj-hack-club-bot.vercel.app/0point_systems_were_created_at_the_end_of_the_level_1_jam_.mp4" controls="controls" style={{width: "100%"}}></video>
-
-Here is the example code of what we're going to create!: https://replit.com/@ConnemaraPony/Advanced-CYOA?v=1
+<video src="https://cdn.hackclub.com/019c5a94-fa46-716e-ae9c-2a101762bd3e/point_systems_were_created_at_the_end_of_the_level_1_jam_.mp4" controls="controls" style="width: 100%"></video>
 
 ## Importing Libraries
 
-To begin we need to import these packages in our Repl:
+To begin we need to import these packages:
 ```py
 import tkinter as tk
 import time
-from replit import audio
+import pygame
 ```
 - `tkinter` is for creating the graphical user interface (GUI)
 - `time` is for delays in the typewriter effect and or specifying music duration
-- `audio` is for being able to read and play music 
+- `pygame` is for being able to read and play music 
 
 ## Point System
 
@@ -658,21 +640,20 @@ question where the user input is unique)
 def submit_name():
     global points
 
-	# retrieving user input to store in widget name_entry
+    # retrieving user input to store in widget name_entry
     name = name_entry.get()
-    
+
     # giving points
     add_points(10)
     print_points()
-    
+
     # what the user sees
-    typewriter(f"Hey {name}, now it's time to choose a morning 
-    activity!", output_text)
-    
-    # move on to the next frame and get current 
+    typewriter(f"Hey {name}, now it's time to choose a morning activity!", output_text)
+
+    # move on to the next frame and get current
     name_frame.pack_forget()
     activity_frame.pack()
-    
+
 ```
 
 Also, make sure to add each part of your story under a `def` function. For example, from above if our player had to choose a morning 
@@ -681,48 +662,39 @@ conditional statements and make sure to add `.pack_forget()` that closes a frame
 
 ```py
 def select_activity(activity):
-	
+
     if activity == "swimming":
         typewriter("You have chosen swimming!", output_text)
-        
+
         add_points(10)
         print_points()
-        
-        typewriter("\nYou go to the beach but boating is the only 
-        thing available. You get a boat. Things are
-        going smoothly until your motor gives out.", 
-        output_text)
-        
-        typewriter("\nYou have two options: SOS (try to flag down a 
-        boat for help) or fix (fix the motor 
-        yourself).\n", output_text)
-        
+
+        typewriter("\nYou go to the beach but boating is the only thing available. You get a boat. Things are going smoothly until your motor gives out.", output_text)
+
+        typewriter("\nYou have two options: SOS (try to flag down a boat for help) or fix (fix the motor yourself).\n", output_text)
+
         activity_frame.pack_forget()
         helpSwim_frame.pack()
-        
+
     elif activity == "hiking":
         add_points(5)
         print_points()
-        
-        typewriter("\nThere are no trail leaders available at this 
-        time. Try again later!", output_text)
-        
+
+        typewriter("\nThere are no trail leaders available at this time. Try again later!", output_text)
+
     elif activity == "volunteer":
         add_points(5)
         print_points()
-        
-        typewriter("\nUnfortunately, they are still setting up 
-        different volunteer opportunities. You decide to 
-        rest in the shade and read a book.", output_text)
-        
+
+        typewriter("\nUnfortunately, they are still setting up different volunteer opportunities. You decide to rest in the shade and read a book.", output_text)
+
     else:
-        
-        typewriter("\nUnfortunately, this activity is closed for 
-        the day for repairs.", output_text)
-        
+
+        typewriter("\nUnfortunately, this activity is closed for the day for repairs.", output_text)
+
         add_points(5)
         print_points()
-        
+
         typewriter("Choose a different activity", output_text)
 ```
 
@@ -732,79 +704,31 @@ Then for the choices that branch out from the original should be `def`ined in a 
 def submit_helpSwim():
     global points
     helpSwim = helpSwim_entry.get()
-    
+
     if helpSwim == "SOS":
         add_points(30)
         print_points()
-        typewriter("You start waving your hands 
-                   and yelling at the 
-                   top of your lungs.", 
-                   output_text)
-        typewriter("\nEach second that passes, 
-                   the boat is pulled 
-                   further away from shore. No 
-                   one is able to hear 
-                   you.", output_text)
-        typewriter("\nYou have to think of 
-                   another solution.", 
-                   output_text)
-        typewriter("\nYour other option is to 
-                   fix your motor...", 
-                   output_text)
-        typewriter("\nYou hop in the water to 
-                   check. It is 
-                   completely fried and there is 
-                   some plastic 
-                   tightly wrapped around it.", 
-                   output_text)
-        typewriter("\nThere is no chance for you 
-                   to fix it without 
-                   proper tools.", output_text)
-        typewriter("\nYou end up deciding to 
-                   swim back to shore.", 
-                   output_text)
-        typewriter("\nAs you are swimming back, 
-			       a person on a boat 
-                   spots you and helps you back 
-                   to camp and 
-                   explains what happened to the 
-                   counselors.", 
-                   output_text)
-        typewriter("\nYou are safe.", 
-                   output_text)
-        
+        typewriter("You start waving your hands and yelling at the top of your lungs.", output_text)
+        typewriter("\nEach second that passes, the boat is pulled further away from shore. No one is able to hear you.", output_text)
+        typewriter("\nYou have to think of another solution.", output_text)
+        typewriter("\nYour other option is to fix your motor...", output_text)
+        typewriter("\nYou hop in the water to check. It is completely fried and there is some plastic tightly wrapped around it.", output_text)
+        typewriter("\nThere is no chance for you to fix it without proper tools.", output_text)
+        typewriter("\nYou end up deciding to swim back to shore.", output_text)
+        typewriter("\nAs you are swimming back, a person on a boat spots you and helps you back to camp and explains what happened to the counselors.", output_text)
+        typewriter("\nYou are safe.", output_text)
+
     elif helpSwim == "fix":
         add_points(30)
         print_points()
-        typewriter("You consider yourself to be 
-                   a pretty strong 
-		           swimmer, so the strength of 
-		           the currents doesn't 
-		           faze you.", output_text)
-        typewriter("\nYou hop off the boat and 
-                  swim to the motor 
-			      area in the back.", 
-			      output_text)
-        typewriter("\nYour motor is completely 
-                  fried and there is 
-		          some plastic tightly wrapped 
-		          around it.", 
-		          output_text)
-        typewriter("\nThere is no chance for you                   to fix it without 
-                  proper tools.", output_text)
-        typewriter("\nYou end up deciding to 
-                  swim back to shore.",
-                  output_text)
-        typewriter("\nAs you are swimming back, 
-                  a person on a boat
-                  spots you and helps you back
-                  to camp and
-                  explains what happened to the
-                  counselors.", 
-                  output_text)
-        typewriter("\nYou are safe.", 
-                  output_text)
-    
+        typewriter("You consider yourself to be a pretty strong swimmer, so the strength of the currents doesn't faze you.", output_text)
+        typewriter("\nYou hop off the boat and swim to the motor area in the back.", output_text)
+        typewriter("\nYour motor is completely fried and there is some plastic tightly wrapped around it.", output_text)
+        typewriter("\nThere is no chance for you to fix it without proper tools.", output_text)
+        typewriter("\nYou end up deciding to swim back to shore.", output_text)
+        typewriter("\nAs you are swimming back, a person on a boat spots you and helps you back to camp and explains what happened to the counselors.", output_text)
+        typewriter("\nYou are safe.", output_text)
+
     else:
         print_points()
 ```
@@ -872,13 +796,10 @@ First step is to create a `label` that `=` its respective `frame`, displaying sp
 to answer. Then we want to make sure our `label` is organized and displayed within our frame using the `.pack` method:
 
 ```py
-helpSwim_label = tk.Label(helpSwim_frame,  
-                        text="SOS (try to flag
-                        down a boat for help) or 
-                        fix (fix the motor 
-                        yourself)?" 
-    
-helpSwim_label.pack() 
+helpSwim_label = tk.Label(helpSwim_frame,
+                        text="SOS (try to flag down a boat for help) or fix (fix the motor yourself)?")
+
+helpSwim_label.pack()
 ```
 
 ### User Text-Input!
@@ -887,7 +808,8 @@ Second step let's make this answer have a text input, to do that let's create a 
 sure it displays by using the `.pack` method:
 
 ```py
-helpSwim_entry = tk.Entry(helpSwim_frame) helpSwim_entry.pack() 
+helpSwim_entry = tk.Entry(helpSwim_frame)
+helpSwim_entry.pack()
 ```
 
 ### Buttons!
@@ -908,7 +830,7 @@ for now.
 Like before, our *last step* is using `.pack()` to make sure it is displayed correctly~ we should have something like this:
 
 ```py
-helpSwim_button = tk.Button(helpSwim_frame, text="Submit", command=submit_helpSwim, bg="purple") 
+helpSwim_button = tk.Button(helpSwim_frame, text="Submit", command=submit_helpSwim, bg="purple")
 
 helpSwim_button.pack()
 ```
@@ -929,8 +851,8 @@ are shown on a single line.
 It should look something like this:
 
 ```py
-output_text = tk.Text(window, height=10,  
-			         width=50, wrap=tk.WORD) 
+output_text = tk.Text(window, height=10,
+                     width=50, wrap=tk.WORD)
 ```
 
 As said before we want to make sure our text is on *read-only*. To do that we will configure or `config()` the state of the `output_text` 
@@ -939,7 +861,7 @@ widget and set it `=` to `tk.DISABLED` which doesn't allow the user to edit it.
 Lastly we *need* to `.pack` it to make sure it displays properly:
 
 ```py
-output_text.config(state=tk.DISABLED) 
+output_text.config(state=tk.DISABLED)
 output_text.pack()
 ```
 
@@ -949,7 +871,7 @@ buttons or text and even multiple text widgets!
 ## Displaying Frames and Starting Loop
 
 Finally, it's time for our open house! We can now display the welcome frame and start the GUI event loop using `mainloop()`:
-```py 
+```py
 welcome_frame.pack()
 window.mainloop()
 ```
@@ -971,8 +893,7 @@ Well, adventurers, there is nowhere to go but up from here! The sky's the limit 
 Most importantly USE YOUR RESOURCES! 
 There are plenty of amazing YouTube videos to learn more about programming with Python, more jams to create, lessons, books, and much more!
 
-The Replit Documentation can also play a great role in your exploration: 
-https://docs.replit.com/
+The [Python documentation](https://docs.python.org/3/tutorial/) can also play a great role in your exploration.
 
 Feeling stuck? Want new challenges or prompts? Head on over to HackClub's Slack where you can connect with a wonderful community of 
 creators and get feedback and help!

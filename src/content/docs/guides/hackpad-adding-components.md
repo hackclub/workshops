@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/hackpad/blob/main/website/src/pages/hackpad/OtherParts.mdx"
-license: "MIT"
+license: MIT
 ysws: hackpad
 topics: ["Hardware"]
 tags: ["xiao rp2040"]
@@ -54,7 +54,7 @@ It's called SK6812MINI-**E**, _NOT_ SK6812MINI (make sure your symbol and both f
 
 **IMPORTANT**: Make sure your pinout matches the following screenshot _exactly:_
 
-![screenshot of SK6812MINI E](https://cdn.hackclub.com/01a2b49a-1cc7-776d-bef9-b86251f1b7bc/sk6812minie.png)
+![The SK6812 MINI-E footprint with VCC, DOUT, DIN and GND pads](https://cdn.hackclub.com/01a2b49a-1cc7-776d-bef9-b86251f1b7bc/sk6812minie.png)
 
 Notice the small notch/cut on the bottom right corner - your LEDs _will_ not work if it's in a different orientation!
 
@@ -62,7 +62,7 @@ Notice the small notch/cut on the bottom right corner - your LEDs _will_ not wor
 
 OLED Displays are small screens that can display various pieces of info! Here's a cat animation I had earlier
 
-![image](https://cdn.hackclub.com/019faf6a-022d-7909-9c6d-6f1912a29d63/hackpad_fix.gif)
+![A finished hackpad with an OLED screen, a knob and white keycaps](https://cdn.hackclub.com/019faf6a-022d-7909-9c6d-6f1912a29d63/hackpad_fix.gif)
 
 For footprint, you can actually just use a 4 pin header! This is because the module uses a standard 2.54mm 4 pin header, there's no fancy external footprint needed
 

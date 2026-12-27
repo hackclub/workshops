@@ -7,7 +7,7 @@ authors:
 credits:
   - { name: "RaspAPI", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/raspapi" }
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/hosting/cf-tunnels.md"
-license: "none"
+license: none
 ysws: raspapi
 topics: [Web, Terminal]
 languages: ["Bash"]
@@ -61,7 +61,7 @@ Run that command in your terminal.
 
 Now, whether you're using Docker or not, you should have Cloudflared running on your computer. Configure it from the UI as such:
 
-![image](https://cdn.hackclub.com/019c2569-83c6-73a5-8e01-6b9b07abea60/image.png)
+![Cloudflare's tunnel settings with a hostname and the service set to HTTP on localhost:8000](https://cdn.hackclub.com/019c2569-83c6-73a5-8e01-6b9b07abea60/image.png)
 
 Add your domain, pick a subdomain you like, and tada! Your API is now live on the internet. Give yourself a round of applause.
 

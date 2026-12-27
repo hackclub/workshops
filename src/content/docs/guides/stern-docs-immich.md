@@ -5,7 +5,7 @@ topics: [Tools]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/immich.md
-license: "No license in the source repo"
+license: none
 ---
 
 Here is a quick, no-choices path to install Immich and take it for a test drive.

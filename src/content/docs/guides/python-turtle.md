@@ -1,6 +1,6 @@
 ---
 title: "Python Turtle"
-description: "Draw shapes & patterns using Python’s Turtle library"
+description: "Draw shapes & patterns using Python’s Turtle library."
 type: workshop
 authors:
   - { name: "YashKalbande", github: "YashKalbande" }
@@ -15,32 +15,26 @@ last_checked: "2026-12-19"
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 ## Introduction
 
 Welcome! Using Python, with the help of the turtle library, we can create stunning visuals. First, I'm going to present to you the basics of the Python turtle library. Then I’ll share with you how to draw shapes like triangles, stars, and hexagons. Finally, you’ll create your own graphics.
+
+![A spiral of six colours growing out of the middle of a black window](https://cdn.hackclub.com/01a2b656-b2ee-7f04-9eea-d0e879b7a732/python-turtle-turtle-benzene-ring-ee18.gif)
 
 
 ## Hello, Turtle!
 
 I’m sure everybody has used a drawing board as a kid. Now, imagine, instead of manually drawing on the board, you could command the system to draw for you. Isn’t that cool? Python’s turtle module lets you do that. It basically lets you create a drawing board and command a turtle to draw for you. A turtle is a tiny robot that draws on your screen, we can tell it to move around using Python commands.
 
-Start new coding environment of Python 3 on Replit for turtle graphics.
+[Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
 
-Then enter the following code in the newly-created `main.py` file:
+Then enter the following code in `main.py`:
 
 ```python 
 from turtle import *
 forward(100)
 ```
-Click on _Run Button_. Observe how the turtle moved forward 100 pixels? The turtle has a pen attached, and draws lines as it moves around the screen.
+Save it and press <kbd>F5</kbd> in IDLE to run it. Observe how the turtle moved forward 100 pixels? The turtle has a pen attached, and draws lines as it moves around the screen.
 
 Now, lets make the turtle move around canvas! Try using backward(distance) as well as turning the turtle by using right(angle) and left(angle). Eg backward(20) tells the turtle to move backwards 20 pixels, and right(90) tells the turtle to turn right 90 degrees. You can give more than one instruction at a time, they will be executed in order.
 
@@ -78,6 +72,8 @@ forward(100)
 ```
 
 Click on Run Button. The output of this program will look like this:
+
+![The turtle drawing a square](https://cdn.hackclub.com/01a2b631-5a85-7357-ba41-4056fa919799/square.gif)
 
 
 The instructions in your program tell the "turtle" how to move. The turtle draws a line behind it as it moves. This program draws a square. The steps given to the program are:
@@ -239,6 +235,8 @@ pencil.forward(100)
 turtle.done()
 ```
 
+![The turtle drawing a triangle](https://cdn.hackclub.com/01a2b631-7e69-772b-8437-9e60b24b1917/triangle.gif)
+
 
 **Star**<br />
 
@@ -253,6 +251,8 @@ for i in range(50):
 
 turtle.done()
 ```
+
+![The turtle drawing a star](https://cdn.hackclub.com/01a2b631-94b7-7ad7-a74b-a383ad7460f0/star.gif)
 
 
 **Hexagon**<br />
@@ -271,6 +271,8 @@ for i in range(num_sides):
 
 turtle.done()
 ```
+
+![The turtle drawing a hexagon](https://cdn.hackclub.com/01a2b631-a6c3-7c9a-a31d-2242642fa7b4/hexagon.gif)
 
 
 ## Rainbow Benzene
@@ -387,7 +389,7 @@ There are endless ways to make this turtle completely your own! Go back through 
 
 Here are some examples to give you some ideas:
 
-- Square spiral Demo and Code
-- Geometrical Wheel Shape Demo and Code
-- Colorful Spiral Demo and Code
+- Square spiral
+- Geometrical wheel
+- Colorful spiral
 

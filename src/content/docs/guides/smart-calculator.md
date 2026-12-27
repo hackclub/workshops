@@ -1,6 +1,6 @@
 ---
 title: "Smart Calculator"
-description: "Build a human-like calculator that responds to text prompts using Python"
+description: "Build a human-like calculator that responds to text prompts using Python."
 type: workshop
 authors:
   - { name: "iamsid47", github: "iamsid47" }
@@ -16,21 +16,15 @@ imported: true
 last_checked: 2026-12-19
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, we are going to make a calculator which can add, multiply, divide and subtract two numbers. But the catch is that instead of just adding those two numbers, we input a line in which we ask the program to either add, subtract, multiply, divide.
 
 For example: *Hey calc, can you give me the lcm of 9 and 3* and it will provide you with the LCM (least common multiple) of those two numbers.
 
 ![How it works](https://cdn.hackclub.com/01a28ff1-0bd0-72fc-81ac-c2ecdf8674c4/0how-calc-works.png)
 
-Final Product and Code
-
 ## Getting Started
 
-We're going to be using a free, online code editor, such as [vscode.dev](https://vscode.dev), to write our project. Create a new Python project to get started. Once your coding environment is ready, let's get started.
+[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
 
 The exciting part about this calculator is that it acts somewhat like a human. So, it should not just output numbers—it should welcome the user when they run it, and if it doesn't understand a prompt it should respond accordingly. Let's create some of these responses.
 

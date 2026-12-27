@@ -1,6 +1,6 @@
 ---
 title: "Dodge"
-description: "Bullet-dodging game using p5.js"
+description: "Make a bullet-dodging game using p5.js."
 type: workshop
 authors:
   - { name: "MaxWofford", github: "MaxWofford" }
@@ -15,19 +15,11 @@ thumbnail: "https://cdn.hackclub.com/019e0322-96ba-7067-b5fc-8b46ad37d2c0/unknow
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 What you'll build:
 
 ![brown objects falling from the sky while dinosaur moves horizontally across the screen](https://cdn.hackclub.com/01a28fea-3645-7b90-8804-8d81936c5034/1final_demo.gif)
 
-Links to a live demo and the final code below. This workshop should take around 1 hour and 15 minutes.
-
-**Live Demo**
-
-**Final Code**
+This workshop should take around 1 hour and 15 minutes.
 
 ---
 
@@ -48,11 +40,7 @@ p5.play is another library, which itself uses p5.js, and adds easy-to-use functi
 
 ## Part I. Setup
 
-Just as we've done previously, we're going to be building this project in Repl.it.
-
-Go ahead and spin up a new HTML repl before continuing.
-
-![user interface of a code editor with text](https://cdn.hackclub.com/01a28fea-391e-7746-b5e8-ec1c6dc7362b/3html_repl.png)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 Our project's code is going to be divided into two files: `index.html` (the HTML code) and `script.js` (the JavaScript code). The HTML file will tell the browser about the game's existence and how to display it on the page. The JavaScript file will tell the browser how to actually run the game.
 

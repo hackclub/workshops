@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "KOEGlike", github: "KOEGlike" }
 source: "https://github.com/hackclub/hackxpansion/blob/main/website/src/lib/content/docs/quickstart/first-driver.md"
-license: "GPL-3.0"
+license: GPL-3.0
 ysws: hackxpansion
 topics: [Hardware]
 languages: ["Rust"]
@@ -200,7 +200,7 @@ Some(id) if id == my_driver::MyDriver::ID => {
 }
 ```
 
-Rust crate names use underscores in code, so a crate named `my-driver` in `Cargo.toml` is imported as `my_driver`.
+rust crate names use underscores in code, so a crate named `my-driver` in `Cargo.toml` is imported as `my_driver`.
 
 6. Build the firmware by running `cargo build` from the `firmware` folder.
 7. Fix any compilation errors, then publish your driver crate on [crates.io](https://crates.io).

@@ -8,7 +8,7 @@ credits:
   - { name: "Solder", for: "Hack Club's PCB program, the source of this guide", url: "https://github.com/hackclub/solder" }
   - { name: "Solder", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/solder" }
 source: "https://github.com/hackclub/solder/blob/main/src/pages/ordering-your-pcb.md"
-license: "MIT"
+license: MIT
 topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner
@@ -29,17 +29,17 @@ The first thing is to export your PCB files for production! You need gerber (.gb
 
 To get those files, I like using KiCad's Fabrication Toolkit plugin! On the main screen, click on Plugin and Content Manager.
 
-![](https://cdn.hackclub.com/01a02095-a450-7b32-b551-f649ad3ec224/kicadexport1.png)
+![The KiCad start window with Plugin and Content Manager circled](https://cdn.hackclub.com/01a02095-a450-7b32-b551-f649ad3ec224/kicadexport1.png)
 
 Then, search "Fabrication Toolkit", click Install, and then click Apply Pending Changes in the bottom right.
 
-![](https://cdn.hackclub.com/01a02095-b65e-76f5-891b-eb1fb38e75d8/kicadexport2.png)
+![The Plugin and Content Manager with Fabrication Toolkit and Apply Pending Changes circled](https://cdn.hackclub.com/01a02095-b65e-76f5-891b-eb1fb38e75d8/kicadexport2.png)
 
 (If you're using PCBWay, you can also install PCBWay's fabrication toolkit!)
 
 Then, go to your PCB editor, and click on the Fabrication Toolkit symbol.
 
-![](https://cdn.hackclub.com/01a020a1-07b8-7552-b82c-b7adb32f74b1/kicadexport3.png)
+![The Fabrication Toolkit button in the PCB Editor's toolbar](https://cdn.hackclub.com/01a020a1-07b8-7552-b82c-b7adb32f74b1/kicadexport3.png)
 
 It should generate a .zip file of your gerber and drill files!
 
@@ -60,12 +60,12 @@ Upload the .zip of your gerber and drill files where it says *Add gerber file*!
 
 There are only two options you need to choose: the color of your PCB, and the surface finish. The color doesn't matter, so choose what you aesthetically want! For the surface finish, please choose LeadFree Hasl. ENIG is significantly more expensive :"D
 
-![](https://cdn.hackclub.com/01a02080-a129-787d-af62-d2c2f1fa7fdd/jlcordering1.png)
+![JLCPCB's order page with PCB Color and Surface Finish circled](https://cdn.hackclub.com/01a02080-a129-787d-af62-d2c2f1fa7fdd/jlcordering1.png)
 
 Save to cart when you're done!
 
 For shipping, choose Global Standard Direct Line.
 
-![](https://cdn.hackclub.com/01a0209a-c33b-797b-a3fc-ab20a5914ee3/jlcordering2.png)
+![JLCPCB's shipping methods with Global Standard Direct Line selected](https://cdn.hackclub.com/01a0209a-c33b-797b-a3fc-ab20a5914ee3/jlcordering2.png)
 
 JLCPCB has many coupons if it's your first time using it - I'd recommend adding one of those!

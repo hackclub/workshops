@@ -7,7 +7,7 @@ order: 27
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/07-enclosure.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 This enclosure is designed around the Seeed XIAO ESP32-C3 Tamagotchi PCB.
@@ -27,22 +27,22 @@ https://www.youtube.com/watch?v=d4QzBdcQoe0
 - Create a sketch (upper-left sketch button) and draw the shapes that
   include your tolerances and shell size:
 
-  ![](https://cdn.hackclub.com/019c5c8f-7d48-7dc5-9f80-8dcef93f84e0/image.png)
+  ![A sketch of the case around the outline of the board](https://cdn.hackclub.com/019c5c8f-7d48-7dc5-9f80-8dcef93f84e0/image.png)
 
-  ![](https://cdn.hackclub.com/019c5985-794b-78d8-bbec-b885edabe178/image.png)
+  ![The blue case bottom with the board inside it, seen from above](https://cdn.hackclub.com/019c5985-794b-78d8-bbec-b885edabe178/image.png)
 
-  ![](https://cdn.hackclub.com/019c5983-207f-747f-b33a-d92806aac17e/image.png)
+  ![Side view of the case with a rectangle where the opening will go](https://cdn.hackclub.com/019c5983-207f-747f-b33a-d92806aac17e/image.png)
 
 ### Iterate the board and the case together
 
 - The case revealed board problems: the vibration motor moved to the
   back and the screen got raised - from
 
-  ![](https://cdn.hackclub.com/019c59d1-a434-7b99-a5bf-7d486ab388f6/image.png)
+  ![The white top of the case with a screen opening and room for three buttons](https://cdn.hackclub.com/019c59d1-a434-7b99-a5bf-7d486ab388f6/image.png)
 
   to
 
-  ![](https://cdn.hackclub.com/019c59cf-3ea1-7c97-8367-5ef8e0558b2a/image.png)
+  ![The case top after the screen moved closer to its surface](https://cdn.hackclub.com/019c59cf-3ea1-7c97-8367-5ef8e0558b2a/image.png)
 
 - The headers overlapped the buzzer, so the buzzer moved to the middle of
   the board - the gap between the LCD and the headers leaves just enough
@@ -55,19 +55,19 @@ https://www.youtube.com/watch?v=d4QzBdcQoe0
 - The back half gets 3D-printed standoffs and large fillets to round the
   edges; the top half gets tolerance between the plate and the case:
 
-  ![](https://cdn.hackclub.com/019c5c85-9499-7b71-b5ed-3d3325909b62/image.png)
+  ![The finished case with a white top, a blue bottom and rounded edges](https://cdn.hackclub.com/019c5c85-9499-7b71-b5ed-3d3325909b62/image.png)
 
 - Cut holes for the battery and USB-C. The measured USB-C was about
   7 × 13 mm; these cutouts are 12.5 × 7.5 mm and work but are *tight* - add ~1 mm of margin, or test values on your own printer. The small
   bridging here prints fine:
 
-  ![](https://cdn.hackclub.com/019c5c85-ee74-7721-ab42-03937224ebe6/image.png)
+  ![The USB-C opening in the side of the case](https://cdn.hackclub.com/019c5c85-ee74-7721-ab42-03937224ebe6/image.png)
 
-  ![](https://cdn.hackclub.com/019c5c87-d8d2-7de5-bc94-b7690c845c4c/image.png)
+  ![A slot for the battery inside the case](https://cdn.hackclub.com/019c5c87-d8d2-7de5-bc94-b7690c845c4c/image.png)
 
 - Confirm nothing overlaps with the section view tool:
 
-  ![](https://cdn.hackclub.com/019c5c89-1791-78d6-9b35-902744dcb72a/image.png)
+  ![A section view of the case that shows no parts overlap](https://cdn.hackclub.com/019c5c89-1791-78d6-9b35-902744dcb72a/image.png)
 
 - Upload all the case files to your GitHub repo.
 

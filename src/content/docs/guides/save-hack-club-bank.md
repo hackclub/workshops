@@ -110,11 +110,22 @@ She says he is very dumb and lazy and would probably have used the **SHA-1 hash 
 
 ## Let the great hack begin 🐱‍💻
 
-Okay, so this is a small list of passwords [link to passwords](https://cdn.hackclub.com/rescue?url=https://cloud-nlh1tynsg.vercel.app/0wordlist.txt) that people like Badlo generally use! ( yes, these are available over the internet! really! )
+Okay, so this is a small list of passwords [link to passwords](https://web.archive.org/web/20250921043640/https://cloud-nlh1tynsg.vercel.app/0wordlist.txt) that people like Badlo generally use! ( yes, these are available over the internet! really! )
 
-Now [open this repl.it.](https://repl.it/@HARSHBAJPAI1/passwordcrackertemplate#index.js) I have already **made a template repl for you.** This repl has some code that we have already written for you which will save some development time for us! ( **don't delete any file from the repl** )
+[Set up a Node.js project](/guides/place-to-code/#nodejs), in your browser or on your own computer, and add the package that makes SHA-1 hashes:
 
-<img src="https://cdn.hackclub.com/01a2b4ab-6bab-7a42-8257-376ba1fc4ba1/repl_1(1).jpg" alt="Repl Image" width="" />
+```sh
+npm install sha1
+```
+
+Save the list as `wordlist.txt` in your project. Then make a file called `get_wordlist.js`, which reads it:
+
+```js title="get_wordlist.js"
+const fs = require('fs')
+
+module.exports = () =>
+  fs.readFileSync(__dirname + '/wordlist.txt', 'utf8').replaceAll('\r', '')
+```
 
 Now in your **index.js** write the following code.
 
@@ -142,9 +153,9 @@ console.log("badlo's password is =",badlo_password)
 
 After Writing the code your index.js will look like this:
 
-<img src="https://cdn.hackclub.com/01a2b4ab-734a-7b28-8e39-260e42513cd4/repl_1.png" alt="Repl Image" width="" />
+<img src="https://cdn.hackclub.com/01a2b4ab-734a-7b28-8e39-260e42513cd4/repl_1.png" alt="The finished index.js" width="" />
 
-1. Here **get_wordlist()** is a function that I have already written for you and we will just be importing it here. **sha1** function will help us to create the hash of a given password.
+1. Here **get_wordlist()** is the function from the file you just made, and we're importing it here. **sha1** function will help us to create the hash of a given password.
 
 2. **wordlist stores all the passwords** that we have in our list and all of these passwords are separated by a special character **'\n'.** **badlo_hash** stores the hash of Badlo's password and **badlo_password** will contain the password that will match Badlo' hash ( otherwise will have a default value “no password found”)
 
@@ -156,7 +167,7 @@ After Writing the code your index.js will look like this:
 
 ## Run 🏃‍♀️
 
-Now run the repl by clicking the **Run** button at the top! You will see that the password of Badlo is **sillyorpheus** ( hmm someone hates our dino 🦕 ).
+Now run `node index.js` in the terminal! You will see that the password of Badlo is **sillyorpheus** ( hmm someone hates our dino 🦕 ).
 
 ## Completing the Hack 🤛
 

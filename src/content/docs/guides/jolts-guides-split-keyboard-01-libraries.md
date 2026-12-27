@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/split-keyboard/01-libraries.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 After you created the KiCad project, we need to install some libraries.

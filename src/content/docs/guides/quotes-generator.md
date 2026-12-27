@@ -1,6 +1,6 @@
 ---
 title: "Quotes Generator"
-description: "Build a random quotes generator with ReactJS"
+description: "Build a random quotes generator with ReactJS."
 type: workshop
 authors:
   - { name: "faisalsayed10", github: "faisalsayed10" }
@@ -69,9 +69,15 @@ The button doesn't work yet, and there are no API calls. You'll add those next.
 
 You should see the title, placeholder quote, placeholder author, and a "New Quote" button in the preview window.
 
+Your page should look like this:
+
+![The Quotes Generator page with a sample quote, an author name and a New Quote button](https://cdn.hackclub.com/01a2b6a5-6129-799b-a0aa-6a2fb2fcde68/quotes-generator-basic-ui.webp)
+
 ## Step 3: Fetch quotes from the API
 
 The API is `https://type.fit/api/quotes`. If you open that link in a browser, you'll see a JSON file full of quotes.
+
+![A page of JSON, where every quote has a text and an author](https://cdn.hackclub.com/01a2b631-c730-7401-b523-de7737964f24/0image.png)
 
 1. At the top of `App.js`, import `useState` and store the URL in a constant. A `const` value never changes after it's set.
 

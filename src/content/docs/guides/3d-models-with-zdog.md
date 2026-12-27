@@ -1,6 +1,6 @@
 ---
 title: "Animated 3D Models"
-description: "Make animated 3D models using a simple JavaScript library"
+description: "Make animated 3D models using a simple JavaScript library."
 type: workshop
 authors:
   - { name: "wollygfx", github: "wollygfx" }
@@ -14,21 +14,11 @@ thumbnail: "https://cdn.hackclub.com/01a28fe5-47ee-77d4-8069-ab364d2dd046/3d-mod
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 We all have wanted to make 3D models at some point, and although it seems to be complicated, it’s not! In this workshop, we will be using a simple JavaScript library named [Zdog](https://zzz.dog/getting-started) that will let us make anything we want to in a matter of minutes.
 
 At the end of this workshop, you will be able to make 3D models like this one:
 
 ![examples](https://cdn.hackclub.com/01a28fe6-e54d-7f2a-901e-52d951325fe7/0large.gif)
-
-Here's a live demo of what we will make, you can also find the final code there.
 
 ![Hack Club 3D logo](https://cdn.hackclub.com/01a28fe6-e7a3-7885-a595-3ba5079cd6e5/0screen_recording_2020-10-21_at_7.00.53_am.gif)
 
@@ -36,9 +26,7 @@ Here's a live demo of what we will make, you can also find the final code there.
 
 This workshop requires a very basic knowledge of the following languages: HTML & JS. Don’t worry if you get stuck at some point in the workshop, everything is explained the best way for you to understand!
 
-For this workshop we will use Replit.
-
-![Setup](https://cdn.hackclub.com/01a28fe6-ea27-7fb3-aa44-d531409757ba/0image.png)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## HTML part
 
@@ -185,7 +173,7 @@ If you want to try and make more complex models you will need to use multiple sh
 
 Making multiple shapes is very easy, it’s as simple as putting multiple shapes together until you get what you want. The hardest part of this is to put everything where it must be, we can do this using the property: “translate”. Let’s see how it works!
 
-I wanna try making the Hack Club logo, but you can make whatever you want! Click here to see the final code.
+I wanna try making the Hack Club logo, but you can make whatever you want!
 
 First, let's change the class of our canvas in the `index.html` file from `model` to `hackclub`.
 
@@ -232,7 +220,7 @@ new Zdog.Box({
 4. As mentioned before, the stroke property helps the shape to look a little rounded.
 5. The translate property moves the square -18 within the z-axis. You can interpret this as if you were giving a shape a depth, so the shape is moved backwards.
 
-When running these few lines, we will get this:
+Reload the page and you get a red square with rounded corners.
 
 That looks perfect! Now I will create the letter h, so I am gonna need 3 more boxes:
 

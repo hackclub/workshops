@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Selena" }
 source: "https://shredder.hackclub.com/guides/godot/midi-plugin"
-license: "none"
+license: none
 ysws: shredder
 topics: [Games]
 category: "Music and sound"
@@ -100,7 +100,7 @@ Create a new scene, save it as `res://scenes/main.tscn`, and add the following n
 
 
 
-Set `main.tscn` as the main scene in **Project Settings → General → Application → Run → Main Scene = res://scenes/main.tscn **.
+Set `main.tscn` as the main scene in **Project Settings → General → Application → Run → Main Scene = res://scenes/main.tscn**.
 
 ![Set main.tscn as main scene](https://cdn.hackclub.com/01a2b495-1086-79a0-b031-e11b0efe9980/mainscene.png)
 

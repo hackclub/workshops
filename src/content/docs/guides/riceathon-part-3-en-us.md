@@ -7,7 +7,7 @@ order: 3
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/riceathon/blob/main/docs/better-guide/part-3/en-US.md
-license: "No license in the source repo"
+license: none
 ysws: riceathon
 ---
 What even is ricing?
@@ -31,6 +31,8 @@ mkdir -p ~/dotfiles
 > Dotfiles are these configuration files!
 
 Create a GitHub repository:
+
+![The green New button next to Top repositories on GitHub's home page](https://cdn.hackclub.com/01a2b62f-be03-753a-9afa-553bead62904/github-repo.png)
 
 ```sh
 cd ~/dotfiles
@@ -63,6 +65,8 @@ If you want inspiration, you can visit [r/unixporn](https://www.reddit.com/r/uni
 This guide will walk you through ricing a program that was installed in part 2, waybar :3
 
 Our end result should look somewhat like this!
+
+![A thin dark bar with the workspaces on the left, the date in the middle and system status on the right](https://cdn.hackclub.com/01a2b62f-bea8-72a8-8b3b-14a107cb5528/waybar.png)
 
 ## Fonts
 

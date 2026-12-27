@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Aarav J", github: "aaravjhamb" }
 source: "https://github.com/hackclub/forge/blob/main/guides/squeak/guide.md"
-license: "none"
+license: none
 credits:
   - { name: "Squeak", for: "the mouse kit and its design tutorial", url: "https://github.com/hackclub/squeak/blob/main/src/pages/Design.tsx" }
 ysws: forge

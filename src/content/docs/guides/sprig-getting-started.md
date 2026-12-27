@@ -8,7 +8,7 @@ authors:
   - { name: "Lucas", github: "LucasHT22" }
   - { name: "jeninh", github: "jeninh" }
 source: "https://github.com/hackclub/sprig/blob/main/docs/GETTING_STARTED.md"
-license: "MIT"
+license: MIT
 ysws: sprig
 topics: [Games]
 category: "Sprig"

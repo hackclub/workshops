@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Jolly" }
 source: "https://shredder.hackclub.com/guides/godot/conductor"
-license: "none"
+license: none
 ysws: shredder
 topics: [Games]
 category: "Music and sound"

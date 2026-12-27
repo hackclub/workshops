@@ -5,7 +5,7 @@ topics: [Tools]
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/embassy/blob/main/content/guides/readme.md
-license: "No license in the source repo"
+license: MIT
 ---
 
 A README is the first thing a reviewer opens. It is also the most common reason a project comes back: not code quality, not hours, just a repository with no instructions.

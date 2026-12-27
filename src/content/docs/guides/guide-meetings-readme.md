@@ -6,7 +6,7 @@ category: "Meetings and events"
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/guide/blob/main/docs/meetings/README.md
-license: "No license in the source repo"
+license: MIT
 finish: false
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Personal Website 2"
-description: "The personal website workshop, slide-deck style"
+description: "The personal website workshop, in the style of a slide deck."
 type: workshop
 authors:
   - { name: "MatthewStanciu", github: "MatthewStanciu" }

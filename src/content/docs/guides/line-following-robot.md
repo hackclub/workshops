@@ -1,6 +1,6 @@
 ---
 title: "Line Following Robot"
-description: "Make your very own Line Following Robot"
+description: "Make your very own Line Following Robot."
 type: workshop
 authors:
   - { name: "Prithul0218", github: "Prithul0218" }

@@ -7,7 +7,7 @@ authors:
 credits:
   - { name: "Hardware Codex", for: "Hack Club hardware docs, the source of this guide", url: "https://github.com/qcoral/hardware-docs" }
 source: "https://github.com/qcoral/hardware-docs/blob/main/site/src/content/docs/design/design-tips.md"
-license: "MIT"
+license: MIT
 topics: ["Tools", "CAD"]
 category: "Hardware"
 difficulty: beginner

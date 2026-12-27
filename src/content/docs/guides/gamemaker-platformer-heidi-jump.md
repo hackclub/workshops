@@ -33,11 +33,11 @@ next, open gamemaker (may take a little bit on the first time) and click **New >
 
 then it should open up your game editor! its a lot to take in, but i'll walk you through it. first close out of the welcome tab and lets get started!
 
-![](https://cdn.hackclub.com/01a2b497-ca8c-7f14-9ab5-9b49f072acf0/make-project.png)
+![GameMaker's new project window: Game, Blank Pixel Game and a project name](https://cdn.hackclub.com/01a2b497-ca8c-7f14-9ab5-9b49f072acf0/make-project.png)
 
-![](https://cdn.hackclub.com/01a2b497-d438-77a9-8ac3-273a90422987/welcome-tab.png)
+![GameMaker's welcome tab with an arrow to its close button](https://cdn.hackclub.com/01a2b497-d438-77a9-8ac3-273a90422987/welcome-tab.png)
 
-![](https://cdn.hackclub.com/01a2b497-dbdc-76ae-ba04-f95ca534250e/editor.png)
+![The empty GameMaker editor](https://cdn.hackclub.com/01a2b497-dbdc-76ae-ba04-f95ca534250e/editor.png)
 
 ## sprites
 
@@ -53,13 +53,13 @@ notice that each of these sprites are 16x16 pixels. generally, pixel art is done
 
 hit ctrl + s (windows) or cmd + s (mac) to save your project!. do this often!!!!
 
-![](https://cdn.hackclub.com/01a2b497-e3c2-7c58-80dd-684f0c417fe8/create-group.png)
+![The Asset Browser's right-click menu with Create Group outlined](https://cdn.hackclub.com/01a2b497-e3c2-7c58-80dd-684f0c417fe8/create-group.png)
 
-![](https://cdn.hackclub.com/01a2b497-ec21-798e-8666-4ea848c41b0f/create-sprite.png)
+![The Create menu with Sprite outlined](https://cdn.hackclub.com/01a2b497-ec21-798e-8666-4ea848c41b0f/create-sprite.png)
 
-![](https://cdn.hackclub.com/01a2b497-f4ee-736f-bdab-1f7a1fb3eb09/yes.png)
+![GameMaker's Import Files warning with Yes outlined](https://cdn.hackclub.com/01a2b497-f4ee-736f-bdab-1f7a1fb3eb09/yes.png)
 
-![](https://cdn.hackclub.com/01a2b497-fcc4-781c-baad-9dc27bab51f6/sprites-import.png)
+![The sprite editor with the pixel art of Heidi and the Import button outlined](https://cdn.hackclub.com/01a2b497-fcc4-781c-baad-9dc27bab51f6/sprites-import.png)
 
 ## objects
 
@@ -79,9 +79,9 @@ see the pictures on the right for how it should look when completed
 
 make sure to keep saving regularly! ctrl + s (windows) or cmd + s (mac)
 
-![](https://cdn.hackclub.com/01a2b498-03df-759c-98c2-015ded0f2f89/objects.png)
+![The oPlayer object with the sprite sPlayer selected](https://cdn.hackclub.com/01a2b498-03df-759c-98c2-015ded0f2f89/objects.png)
 
-![](https://cdn.hackclub.com/01a2b498-0b4d-7a7d-890c-35eece675db0/objects-sprites.png)
+![The Asset Browser with four objects and their sprites: flag, platform, player and spikes](https://cdn.hackclub.com/01a2b498-0b4d-7a7d-890c-35eece675db0/objects-sprites.png)
 
 ## rooms
 
@@ -99,13 +99,13 @@ you should also change the grid size in the top right corner of the room editort
 
 now, make a level! you can drag in the objects from the asset browser into the room, or after selecting an object you can hold alt and click and drag to paint an object into the room. here’s what i made ->
 
-![](https://cdn.hackclub.com/01a2b498-148f-781d-a186-487f299a729a/room-size.png)
+![The room settings with a width of 320 and a height of 180](https://cdn.hackclub.com/01a2b498-148f-781d-a186-487f299a729a/room-size.png)
 
-![](https://cdn.hackclub.com/01a2b498-1b4c-7330-88e8-a2f17cdd21cd/camera.png)
+![The viewport settings: viewports enabled, Viewport 0 visible, 320 by 180](https://cdn.hackclub.com/01a2b498-1b4c-7330-88e8-a2f17cdd21cd/camera.png)
 
-![](https://cdn.hackclub.com/01a2b498-244a-7fdb-a993-21150d3883fe/grids.png)
+![The grid settings with X and Y set to 16](https://cdn.hackclub.com/01a2b498-244a-7fdb-a993-21150d3883fe/grids.png)
 
-![](https://cdn.hackclub.com/01a2b498-2c0b-7e3f-a3cc-f43e405487b0/level.png)
+![A room with Heidi, platforms, spikes and a flag](https://cdn.hackclub.com/01a2b498-2c0b-7e3f-a3cc-f43e405487b0/level.png)
 
 ## testing the game
 
@@ -115,11 +115,11 @@ yay! your game is (hopefully) working, but it doesnt do anything yet
 
 lets fix that!
 
-![](https://cdn.hackclub.com/01a2b498-33e6-7623-845d-8d83baa27de1/html.png)
+![GameMaker's target menu with HTML5 selected](https://cdn.hackclub.com/01a2b498-33e6-7623-845d-8d83baa27de1/html.png)
 
-![](https://cdn.hackclub.com/01a2b498-3dae-75f2-bc48-e22cf0dc8a3c/play.png)
+![The play button in GameMaker's toolbar](https://cdn.hackclub.com/01a2b498-3dae-75f2-bc48-e22cf0dc8a3c/play.png)
 
-![](https://cdn.hackclub.com/01a2b498-4455-7b55-bbe0-5e6d5b9a97d7/web-run.png)
+![The game running, with Heidi on the first platform](https://cdn.hackclub.com/01a2b498-4455-7b55-bbe0-5e6d5b9a97d7/web-run.png)
 
 ## events
 
@@ -127,7 +127,7 @@ first open the **oPlayer** object (double click on it in the asset browser), cli
 
 click GML Code if prompted
 
-![](https://cdn.hackclub.com/01a2b498-4b6c-7f2a-8739-9ac35f4b6df5/events.png)
+![The oPlayer object with Create and Step events and the Add Event button outlined](https://cdn.hackclub.com/01a2b498-4b6c-7f2a-8739-9ac35f4b6df5/events.png)
 
 ## create event
 
@@ -183,7 +183,7 @@ first create a new object called **oSolid**, this will function as a parent obje
 
 then, go to **Parent** and add **oPlatform** as a child object
 
-![](https://cdn.hackclub.com/01a2b498-5272-7bdb-a8a9-ac001388b3b4/parent.png)
+![The oSolid object with oPlatform added as a child](https://cdn.hackclub.com/01a2b498-5272-7bdb-a8a9-ac001388b3b4/parent.png)
 
 ## collisions
 
@@ -248,7 +248,7 @@ you'll realize that heidi flips directions really weirdly, this is because her c
 
 go to the sprite **sPlayer** and change the center to **Bottom Centre**
 
-![](https://cdn.hackclub.com/01a2b498-5ad1-72bc-84af-800814baa35e/sprite-center.png)
+![The sprite editor with the origin set to Bottom Centre](https://cdn.hackclub.com/01a2b498-5ad1-72bc-84af-800814baa35e/sprite-center.png)
 
 ## next steps
 

@@ -5,7 +5,8 @@ topics: [Games]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/sprig/blob/main/docs/GETTING_STARTED.md
-license: "No license in the source repo"
+license: MIT
+ysws: sprig
 ---
 
 > [!WARNING]

@@ -1,6 +1,6 @@
 ---
 title: "Todo App"
-description: "Create a full-stack To-do App using React and Firebase"
+description: "Create a full-stack To-do App using React and Firebase."
 type: workshop
 authors:
   - { name: "giridhar7632", github: "giridhar7632" }
@@ -12,14 +12,13 @@ difficulty: intermediate
 time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/01a29d47-e1ec-76fc-a78e-613d025b0e11/0todo_app.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 The combination of React and Firebase can move web applications to a whole new level. In this workshop, you will create an awesome full-stack To-do App using React for front-end and Firebase real-time database as back-end. By the end of this workshop, you will learn about Forms in React and implementing CRUD operations using Firebase. 
 
 We are going to build something similar to this. 👇
 
 ![Final todo app](https://cdn.hackclub.com/01a29d47-e1ec-76fc-a78e-613d025b0e11/0todo_app.png)
-
-Check out [live demo](https://Todo-App-Final.giridharhackclu.repl.co) and [source code](https://repl.it/@Giridharhackclu/Todo-App-Final#src/App.js).
 
 This workshop should take about an hour to complete.
 
@@ -32,15 +31,121 @@ This workshop should take about an hour to complete.
 
 ## Coding Environment
 
-We will be using [Repl.it](https://repl.it) for building our project. [Repl.it](https://repl.it) is an online code editor where you can code in different languages without any installations.
+You need [Node.js](/guides/place-to-code/#nodejs) on your own computer. Open a terminal and make a React project with [Vite](https://vite.dev), then add Firebase to it:
 
-Fork this starter repl [here](https://repl.it/@Giridharhackclu/todo-app-starter#src/App.js). 
+```sh
+npm create vite@latest todo-app -- --template react
+cd todo-app
+npm install
+npm install firebase
+```
 
- It contains `create-react-app` and `firebase` installed. It also contains all the styles required so that we can focus only on React and Firebase.
+If it asks to install and start right away, choose no.
 
-After forking, press the `Run` button on the top. If you output something like this, you are good to go.
+Open the `todo-app` folder in your code editor. First, the icons: add this line inside the `<head>` of `index.html`.
 
-![starter template](https://cdn.hackclub.com/01a29d47-e2e4-7ed0-8696-50b9668d04ed/0todo-starter-template.png)
+```html
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+```
+
+Then replace everything in `src/App.css` with these styles, so that we can focus only on React and Firebase:
+
+```css title="src/App.css"
+body {
+  margin: 0;
+  background: #f3f4f8;
+  font-family: system-ui, sans-serif;
+}
+
+.App {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  color: #1f2d3d;
+}
+
+.App h1 {
+  text-align: center;
+}
+
+.input {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.input input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #c5cbd6;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 12px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.add-btn {
+  background: #338eda;
+}
+
+.add-btn i {
+  margin-right: 8px;
+}
+
+.del-btn {
+  background: #ec3750;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: white;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.task p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+```
+
+Remove the line `import './index.css'` from `src/main.jsx`, and replace everything in `src/App.jsx` with this:
+
+```jsx title="src/App.jsx"
+import React from 'react'
+import './App.css'
+
+function App() {
+  return (
+    <div className="App">
+      <h1>Todo App</h1>
+    </div>
+  );
+}
+
+export default App;
+```
+
+Now run `npm run dev` and open the address it prints. If you see the title, you are good to go.
 
 ## Creating a Firebase Project
 
@@ -72,7 +177,7 @@ Finally, hit `Create Project`.
 
 
 
-🎉 Bingo!!! Your Firebase project will be created. You should see something like this.  
+🎉 Bingo!!! Your Firebase project will be created.  
 
 
 
@@ -96,12 +201,13 @@ Here are your app credentials. This code helps your project connect to your Fire
 
 Make sure you copy your web app's Firebase configuration(`firebaseConfig` object). 
 
-Hop on to the forked Repl and create a new component, `Firebase.js` inside the `src` folder.
+Hop on to your project and create a new file, `Firebase.js` inside the `src` folder.
 
-In the `Firebase.js` component, import the `firebase` module, which is already installed, and paste the data you copied from Firebase. Your `Firebase.js` file will be like this with **your API keys**.
+In `Firebase.js`, import the `firebase` module, which you already installed, and paste the data you copied from Firebase. Your `Firebase.js` file will be like this with **your API keys**.
 
 ```jsx
-import firebase from 'firebase' // <–– importing firebase
+import firebase from 'firebase/compat/app' // <–– importing firebase
+import 'firebase/compat/database' // <–– and its database
 
 var firebaseConfig = {
     apiKey: "YOUR_API_KEY",
@@ -126,7 +232,7 @@ Open the Firebase project console. Click on the `Realtime Database` in the `Deve
 
 
 
-You will see something like this. :point_down: Click on the `Create Database` button.
+Click on the `Create Database` button.
 
 
 
@@ -134,11 +240,11 @@ Set `Start in Test Mode` and click on `Enable`.
 
 
 
-Then your Realtime Database will be created and initiated with `null`(nothing). 
+Then your Realtime Database will be created and initiated with `null`(nothing). Its address is at the top of the page. Make sure it's the same as the `databaseURL` in your `Firebase.js`, and add it if that line is missing. 
 
 
 
-Firebase initially allows anyone to read and write the database for 30 days. You can edit the rules anytime in the `Rules` tab.
+Firebase initially allows anyone to read and write the database for 30 days. That's fine while you're building, but don't put anything private in it. You can edit the rules anytime in the `Rules` tab.
 
 
 
@@ -162,13 +268,13 @@ Create a new folder inside the `src` folder and name it as `components`. All of 
 
 ### Inputting a Todo
 
-Create a new file in the `components` folder and name it `Input.js`. Import `React` into the component, create the functional component and export it.
+Create a new file in the `components` folder and name it `Input.jsx`. Import `React` into the component, create the functional component and export it.
 
 ```jsx
 import React from 'react'
 
 function Input() {
-  {/* code goes here*/}
+  return null // code goes here
 }
  
 export default Input
@@ -208,7 +314,7 @@ Add an `input` and a button `Add Todo` with a class of `add-btn` inside the `div
 </div>
 ```
 
-Here, `<i className="fa fa-plus-circle">` is the [plus icon](https://fontawesome.com/v4.7.0/icon/plus-circle) from [Font Awesome](https://fontawesome.com/v4.7.0/icons/) for styling. In the starter template, Font Awesome cdn was already linked in `public/index.html` file.
+Here, `<i className="fa fa-plus-circle">` is the [plus icon](https://fontawesome.com/v4.7.0/icon/plus-circle) from [Font Awesome](https://fontawesome.com/v4.7.0/icons/) for styling. We linked Font Awesome in `index.html` before.
 
 Form elements like `<input>`, `<select>` and `<textarea>` in React are slightly different from those of HTML. In HTML, they responsible on their own to handle the user input and update their respective values. But in React, the forms are controlled by components using state. Learn more about React forms [here](https://reactjs.org/docs/forms.html).
 
@@ -286,7 +392,7 @@ Here 👆, we added the data that we get as input into the database. By default,
 
 <details>
 
-<summary>Your final code in Input.js should look like this.</summary>
+<summary>Your final code in Input.jsx should look like this.</summary>
 
 ```jsx
 import React, { useState } from 'react'
@@ -324,11 +430,11 @@ export default Input
 
 </details>
 
-Now import `Input.js` into `App.js` and check your output by adding some data.
+Now import `Input.jsx` into `App.jsx` and check your output by adding some data.
 
 ```jsx
 import React from 'react'
-import Input from './components/Input' // <—— importing Input.js
+import Input from './components/Input' // <—— importing Input.jsx
 import './App.css'
 
 function App() {
@@ -353,7 +459,7 @@ The data you added through the `input` will be appended to our Firebase Database
 
 ### Creating Todo List
 
-Create a new component, `TodoList.js`, in the components folder. Import `React`, `Firebase`, create and export a functional component. 
+Create a new component, `TodoList.jsx`, in the components folder. Import `React`, `Firebase`, create and export a functional component. 
 
 ```jsx
 import React, { useState, useEffect } from 'react'
@@ -489,7 +595,7 @@ export default TodoList
 </details>   
 
 
-This will display the data that is retrieved from the database. Make sure you import and render the `TodoList` component into `App.js`.
+This will display the data that is retrieved from the database. Make sure you import and render the `TodoList` component into `App.jsx`.
 
 
 
@@ -501,7 +607,7 @@ Let's continue to work with **Update** and **Delete** operations.
 
 ### Creating Todo Item
 
-Create another file, `Todo.js`, in the `components` folder. Import React and Firebase. Also, create a functional component that takes a prop `todo`.
+Create another file, `Todo.jsx`, in the `components` folder. Import React and Firebase. Also, create a functional component that takes a prop `todo`.
 
 ```jsx
 import React from 'react'
@@ -559,8 +665,7 @@ function TodoList() {
   
   return (
     <div className="todo-list">
-      {todoList ? todoList.map((todo, i) => <Todo todo={ todo } key={ i } />) : null}    {/* <—— updated with 
-      <Todo />*/}
+      {todoList ? todoList.map((todo, i) => <Todo todo={ todo } key={ i } />) : null}
     </div>
   )
 }
@@ -596,10 +701,10 @@ Let's add functionality to the buttons.
 
 When the `checkbox` is checked, the task is completed. Let's update the value of `completed` to `true`.
 
-Add the `onClick` attribute to the checkbox that invokes `completeTodo` function. Whether the `checkbox` is checked or not depends on the `completed` value.
+Add the `onChange` attribute to the checkbox that invokes `completeTodo` function. Whether the `checkbox` is checked or not depends on the `completed` value.
 
 ```jsx
-<input type="checkbox" onClick={ completeTodo } checked={ todo.completed }/>
+<input type="checkbox" onChange={ completeTodo } checked={ todo.completed }/>
 ```
 
 To simultaneously write to specific children of a node without overwriting other child nodes, we can use the `update()` method. When we call `update()`, it updates lower-level child values by specifying a path for the key.
@@ -615,7 +720,7 @@ function completeTodo() {
 
 The above code updates the `completed` in the database.
 
-Click on `Run` and check whether it's working.
+Go to your browser and check whether it's working.
 
 
 
@@ -659,7 +764,7 @@ export default function Todo({ todo }) {
   return (
     <div className="todo-item">
       <div className="task">
-        <input type="checkbox" onClick={ completeTodo }checked={todo.completed}/>
+        <input type="checkbox" onChange={ completeTodo } checked={todo.completed}/>
         <p style={todo.completed ? completedStyle : null} >{todo.task}</p> {/* <—— adding className depending on todo.completed */}
       </div>
       <div className="buttons">
@@ -726,7 +831,7 @@ function Todo({ todo }) {
   return (
     <div className="todo-item">
       <div className="task">
-        <input type="checkbox" onClick={ completeTodo }checked={todo.completed}/>
+        <input type="checkbox" onChange={ completeTodo } checked={todo.completed}/>
         <p style={todo.completed ? completedStyle:null} >{todo.task}</p>
       </div>
       <div className="buttons">
@@ -743,7 +848,7 @@ export default Todo
 
 
 
-That's it, folks! We completed our Full-stack Todo App. Check your final code [here](https://repl.it/@Giridharhackclu/Todo-App-Final#src/App.js). ✌
+That's it, folks! We completed our Full-stack Todo App. ✌
 
 
 
@@ -763,12 +868,9 @@ These are some examples to inspire your thoughts.
 
 * **Example-1**: A Todo App where you can edit the added task, using [Material UI](https://material-ui.com/) for styling components.
 
-    [Demo](https://todo-list-app.giridharhackclu.repl.co/). [Source Code](https://repl.it/@Giridharhackclu/Todo-List-App#src/App.js).
     
 * **Example-2**: Contact Form using React and Firebase.
 
-    [Demo](https://Contact-form.giridharhackclu.repl.co). [Source Code](https://repl.it/@Giridharhackclu/Contact-form#src/App.js).
 
 * **Example-3**: Phonebook app (more inputs for database)
 
-    [Demo](https://phonebook.giridharhackclu.repl.co). [Source Code](https://repl.it/@Giridharhackclu/phonebook#src/App.js).

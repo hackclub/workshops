@@ -53,7 +53,7 @@ You can initialize this project by making a blank HTML file called `index.html`,
 </html>
 ```
 If you open this HTML file from your file system (File Explorer, Finder, etc) into your browser, it should display a white screen! Nice job - you've made a website! (unfortunately, a very boring one) Go ahead and publish this repository to GitHub!  
-![](https://cdn.hackclub.com/019efb50-479b-7a0e-8a9c-b9557bdae33b/image%20(6))
+![The Keep this code private checkbox, not ticked](https://cdn.hackclub.com/019efb50-479b-7a0e-8a9c-b9557bdae33b/image%20(6))
 ## Drawing something on the screen
 Let's now put something on this very blank site! We'll use something called a `<h1>` element, which is short for "heading 1!" We can place that inside the `<body>` tags, which should contain anything that visually shows up on the page.
 
@@ -75,7 +75,7 @@ If you're not familiar with what an element is - it's a single piece of HTML, ma
 ```
 Now, save your file (Ctrl+S on Windows, Cmd+S on Mac) - your browser can only show your latest changes if the file's actually been saved! Then go back to your file in the browser and refresh - a little text in the corner saying "Hello!" should appear! Now your page is not so empty anymore :)
 (P.S. Don't forget to keep saving! You need to save every time you want to check your changes on the website!)  
-![](https://cdn.hackclub.com/019f1f30-79c7-7102-8166-9c9866afdc7e/Pasted%20image%2020260630161546.png)
+![A white page with the word Hello!](https://cdn.hackclub.com/019f1f30-79c7-7102-8166-9c9866afdc7e/Pasted%20image%2020260630161546.png)
 We'll also assign an ID to this heading - this will be important later, when we need to use the element in JavaScript!
 ```html
 <body>
@@ -135,7 +135,7 @@ Okay, if we want to gamble, we have to make things random! The basis of all thin
 	</script>
 </head>
 ```
-If you did everything right, this popup should show when you press "o," displaying a random number! ![](https://cdn.hackclub.com/019f1f30-045e-7f37-b6c5-98865cc2b26c/Pasted%20image%2020260630165555.png)  
+If you did everything right, this popup should show when you press "o," displaying a random number! ![A popup with a random number between 0 and 1](https://cdn.hackclub.com/019f1f30-045e-7f37-b6c5-98865cc2b26c/Pasted%20image%2020260630165555.png)  
 Oh, but... why is it a decimal number? Why is it only numbers between 0-1? Ah, that's because the random function in JavaScript only returns a random number between 0 and 1. While this is not very useful on its own, we can combine it with other math functions to make it generate useful numbers!
 ```js
 document.addEventListener("keydown", (event) => {
@@ -233,7 +233,7 @@ h1 { /* now these rules only apply to h1 tags! */
 }
 ```
 You can also figure out how to set a custom font using Google Fonts - but I suggest to do this later! If you've followed along correctly, your code and website should look like this:  
-![](https://cdn.hackclub.com/019f1f2f-68ad-70f0-b4f2-4da11efa4a47/Pasted%20image%2020260701120402.png)
+![A blue page with Hello! in the middle](https://cdn.hackclub.com/019f1f2f-68ad-70f0-b4f2-4da11efa4a47/Pasted%20image%2020260701120402.png)
 When you press the "o" key, it should show a random number! Let's make it actually show the number now, instead of just the word "Hello!" Before we do that - let's actually change the text to something useful:
 ```html
 <body>
@@ -312,7 +312,7 @@ If you run this code, you may notice that it doesn't work. This is because, this
 ```
 
 Now if you check your website - it should work! A random number should appear when you press the "o" key! What number did you get? I got 6 :)  
-![](https://cdn.hackclub.com/019f1f2a-e2f2-78aa-be2d-d7523fb4ce4d/Pasted%20image%2020260701131801.png)
+![A blue page with a large 6 in the middle](https://cdn.hackclub.com/019f1f2a-e2f2-78aa-be2d-d7523fb4ce4d/Pasted%20image%2020260701131801.png)
 Nice! Now we have a working way to generate random numbers and display them on the screen! However, this is far from a game - right now, every roll you make just kinda disappears the second you press "o" again. Let's fix that.
 ## Turning it into a real game
 Let's give your rolls something to actually build towards, by keeping track of a coin balance that grows every time you play, and rewarding you for saving it up!

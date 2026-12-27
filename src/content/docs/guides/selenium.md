@@ -179,7 +179,7 @@ Now go to your python file and simply **double click on it to run it!**
   After running the script your output will look something like this! **Click on the image to see the video.**
 
  <a href="https://www.youtube.com/watch?v=AJJ_qFYRmgo&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=3" target="blank" >
- <img src="https://cdn.hackclub.com/01a29d45-9fb8-7a6f-98cd-26e869c917cb/loginpageopen.png" ></img>
+ <img alt="A video of the script opening a login page" src="https://cdn.hackclub.com/01a29d45-9fb8-7a6f-98cd-26e869c917cb/loginpageopen.png" ></img>
  </a>
 
 Congrats! You have completed your first Selenium Automation.
@@ -309,7 +309,7 @@ You need to find the **_Tweet TextField_** and store it in a variable by using *
 Watch the below video to know how to find them!
 **_Finding XPath of these elements is a little bit tricky so watching the below video is highly advisable._**
 
-<a src="https://www.youtube.com/watch?v=-yQYCtXVvVc&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=7" target="blank" > <img alt="youtube video image"  src="https://cdn.hackclub.com/01a29d45-a192-726a-a6ea-e4169fea0774/xpathvideo2.png" ></img> </a>
+<a href="https://www.youtube.com/watch?v=-yQYCtXVvVc&list=PLI1vug3dpq4pjVuLc7bMShzb7Bu_8GW1E&index=7" target="blank" > <img alt="youtube video image"  src="https://cdn.hackclub.com/01a29d45-a192-726a-a6ea-e4169fea0774/xpathvideo2.png" ></img> </a>
 
 Now you have watched the video and have a good understanding of how this thing is going to work!
 

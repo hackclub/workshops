@@ -1,6 +1,6 @@
 ---
 title: "Making 3D Worlds in HTML"
-description: "Making 3D Worlds in HTML"
+description: "Build a 3D scene for your browser with A-Frame and plain HTML."
 type: jam
 authors:
   - { name: "shubhampatilsd", github: "shubhampatilsd" }
@@ -10,24 +10,18 @@ languages: ["HTML", "CSS", "JavaScript"]
 difficulty: beginner
 time: "90 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fe7-3bbc-742f-afe3-3fcaecd786d0/0slide_16_9_-_1thumbnail.png"
-slides: "https://www.figma.com/proto/mxwZ1xrkPSWKDvU3VTX9Au/Hackaccino-Slides?page-id=0%3A1&node-id=1-2&viewport=-7853%2C490%2C0.74&t=V1iwVSMKcxtlBxPL-1&scaling=contain&content-scaling=fixed"
 imported: true
+slides: "https://www.figma.com/proto/mxwZ1xrkPSWKDvU3VTX9Au/Hackaccino-Slides?page-id=0%3A1&node-id=1-2&scaling=contain&content-scaling=fixed"
+slides_source: "https://www.figma.com/design/mxwZ1xrkPSWKDvU3VTX9Au/Hackaccino-Slides?node-id=1-2"
+slides_pdf: "https://cdn.hackclub.com/01a2b69c-9fb0-7b38-a78f-4fe92683b886/hackaccino_slides.pdf"
 ---
-
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 Hey there 👋
 
 If you've ever wanted to make your own immersive and expansive 3D worlds, you've come to the right spot. Imagine big forests, huge deserts, all the things in your imagination coming to life.
 
 **Outline:**
-1. Setting up Replit
+1. Setting up your files
 2. What's A-Frame?
 3. Adding A-Frame
 4. Creating a scene
@@ -36,13 +30,9 @@ If you've ever wanted to make your own immersive and expansive 3D worlds, you've
 7. Customization
 8. Deploying your site
 9. Wrapping up
-## Setting up Replit 
-Go to [https://replit.com](https://replit.com) and create/log into an account:
-![Replit authentication page](https://cdn.hackclub.com/01a28fe7-1181-78d9-b06a-faae5295908a/0image.png)
+## Setting up your files
 
-Then, go ahead and create a project by going to "Create Repl" on the sidebar > selecting HTML, CSS, JS > giving it a title > hitting "Create Repl"
-
-![Creating HTML CSS JS Repl](https://cdn.hackclub.com/01a28fe7-1496-74bc-b26e-32cb8f7f00b1/0outputgif.gif)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## What's A-Frame?
 
@@ -125,13 +115,7 @@ The possibilities are truly endless with A-Frame, and it's super easy to share y
 
 ## Deploying your site
 
-It's really simple to deploy your site. Go to https://netlify.app and create an account.
-
-After doing so, go to Replit and download your files as a `.zip` file. You can do this by clicking the three dots above all your files and clicking "Download as ZIP":
-
-![image of ui to download as zip](https://cdn.hackclub.com/01a28fe7-2dcd-7b4b-b93a-49f717291b26/0image.png)
-
-After this, go to https://app.netlify.com/drop and drag and drop your `.zip` file there.
+Put your three files in one folder, open [Netlify Drop](https://app.netlify.com/drop) and drag the folder onto the page. Your site gets an address you can share. Make a free account to keep it online.
 
 After it uploads, click "Open production deploy" to see your live site!
 
@@ -142,7 +126,7 @@ Awesome work on this site! To wrap up, we suggest sharing your site in our [Slac
 
 Here's some cool stuff that Hack Clubbers have made:
 
-1. [Adrian De Gendt](https://github.com/Space1415/) made an amazing [solar system model](https://subsequent-thoughtful-tarantula.glitch.me/) 
+1. [Adrian De Gendt](https://github.com/Space1415/) made an amazing solar system model 
 ![solar system example from adrian de gendt](https://cdn.hackclub.com/01a28fe7-3338-7af5-8101-537971c6b5b8/0image.png)
 
 2. [Aayan Rahman](https://github.com/aayanrahman/) made [Bloxy](https://aayanrahman.github.io/HackaccinoGrant.github.io/), a block-game demo inspired by Minecraft 

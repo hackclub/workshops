@@ -6,7 +6,7 @@ authors:
   - { name: "Kovid Goyal" }
   - { name: "cloudglides", github: "cloudglides" }
 source: "https://github.com/hackclub/tty/blob/main/guides/kovid.mdx"
-license: "MIT"
+license: MIT
 ysws: tty
 topics: [Terminal]
 category: "Terminal apps"

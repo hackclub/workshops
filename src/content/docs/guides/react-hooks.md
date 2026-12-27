@@ -1,6 +1,6 @@
 ---
 title: "React Hooks API"
-description: "An introduction to the new React Hooks API"
+description: "Learn how React Hooks work, with small examples."
 type: workshop
 authors:
   - { name: "shmishtopher", github: "shmishtopher" }

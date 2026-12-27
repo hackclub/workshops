@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/OnBoard/blob/main/examples/ingredients/555_timer.md"
-license: "No license in the source repo"
+license: none
 ysws: onboard
 topics: ["Hardware"]
 languages: []
@@ -21,11 +21,11 @@ Timers are common in electronics. Here are a couple examples of how to use them:
 
 Here's a simple timer circuit in action:
 
-![](https://cdn.hackclub.com/01a2b495-cf68-769b-b832-8d37394035ce/0image.png)
+![A 555 timer circuit with two 4k resistors and a 100n capacitor](https://cdn.hackclub.com/01a2b495-cf68-769b-b832-8d37394035ce/0image.png)
 
 The diagram labels the output 1800Hz, but with the values shown (R1 = R2 = 4kΩ, C1 = 100nF) the standard formula, f = 1.44 / ((R1 + 2 × R2) × C1), gives about 1200Hz.
 
-<!-- ![](https://cdn.hackclub.com/01a2b495-e369-712f-a1fd-39a13b60c133/0screenshot_2024-03-02_at_10.25.05.png) -->
+<!-- ![A 555 timer circuit that makes an LED blink](https://cdn.hackclub.com/01a2b495-e369-712f-a1fd-39a13b60c133/0screenshot_2024-03-02_at_10.25.05.png) -->
 
 ## How fast do you run it?
 
@@ -73,9 +73,9 @@ Here's an example using a potentiometer to change the frequency of the timer.
 
 When `Switch 1` is pressed, the timer will oscillate at one frequency, but when `SW2` is pressed, it'll operate at a higher frequency. 
 
-<!-- ![](https://cdn.hackclub.com/01a2b495-e367-7992-aa7d-98b4eea25b9a/0image.png) -->
+<!-- ![A 555 timer circuit with three switches and variable resistors](https://cdn.hackclub.com/01a2b495-e367-7992-aa7d-98b4eea25b9a/0image.png) -->
 
-![](https://cdn.hackclub.com/01a2b495-eeea-7ba9-97b8-05069364086f/0image.png)
+![A 555 timer circuit with two switches and variable resistors](https://cdn.hackclub.com/01a2b495-eeea-7ba9-97b8-05069364086f/0image.png)
 
 If you ever want a handy tool to calculate the frequency of your 555 timer, check out this calculator:
 https://ohmslawcalculator.com/555-astable-calculator

@@ -1,6 +1,6 @@
 ---
 title: "Geometric Pattern"
-description: "Generate geometric patterns using p5.js"
+description: "Generate geometric patterns using p5.js."
 type: workshop
 authors:
   - { name: "jkwok91", github: "jkwok91" }
@@ -14,20 +14,12 @@ thumbnail: "https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sampl
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different. Cloud9 has closed, so use [GitHub Codespaces](https://github.com/features/codespaces) or [vscode.dev](https://vscode.dev) where it mentions Cloud9.
-:::
-
 What you'll build
-![](https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sample1.png)
+![A pattern of overlapping circles that fades from pink to red](https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sample1.png)
 
 Links to a live demo and the final code below. This workshop should take around 1 hour.
 
-[Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/geometric-pattern/final) · [Live Demo](http://prophetorpheus.github.io/geometric_pattern/)
+[Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/geometric-pattern/final) · [Live Demo](/demos/geometric-pattern/)
 
 _Warning: the following demo involves flashing colors and is not recommended for those with a history of epilepsy._ There's also an [animated demo][animated_live_demo].
 
@@ -39,9 +31,7 @@ We'll be creating a cool graphic like the one above, using JavaScript and p5.js.
 
 ## Part I: Set-up
 
-First, go to Replit and spin up a new HTML repl
-
-![](https://cdn.hackclub.com/01a28feb-2aa5-7811-b7be-dc7115175be9/5html_repl.png)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 From here, clear the contents of `index.html` and put the following in its place
 
@@ -142,9 +132,7 @@ function draw() {
 }
 ```
 
-**Run** to see the updated website. It might also be helpful to open up the external preview:
-
-![](https://cdn.hackclub.com/01a28feb-2cfa-76e1-82d9-930ea20dd761/0preview.gif)
+Save and refresh the page to see the updated website.
 
 In this example, the first two arguments we pass to the circle function are the x and y coordinates of the center of the circle. We've passed in `width/2` and `height/2`, respectively, which means the center of the circle will also be the center of the canvas. The last argument is the diameter of the circle. Since we want to draw a circle, we're passing the same value for both.
 
@@ -164,13 +152,13 @@ function draw() {
 }
 ```
 
-![](https://cdn.hackclub.com/01a28feb-2f15-785f-bfd0-744eef5da935/04_half_circles.png)
+![Five overlapping circles in a row](https://cdn.hackclub.com/01a28feb-2f15-785f-bfd0-744eef5da935/04_half_circles.png)
 
 So here we've drawn 4.5 circles. Why is there a half-circle? Check out the documentation for [`circle()`](https://p5js.org/reference/#/p5/circle) and see if you can figure it out.
 
 Anyway, we can draw 7.5 more, since we've made room for 12 (when we set `NUM_CIRCLES`). Keep going until it looks like this:
 
-![](https://cdn.hackclub.com/01a28feb-3179-7cf0-94d5-f66021076d72/112_circles.png)
+![Twelve overlapping circles in a row across the whole canvas](https://cdn.hackclub.com/01a28feb-3179-7cf0-94d5-f66021076d72/112_circles.png)
 
 Great, now that we've drawn one row of circles in the middle, we have to draw the other rows. Guess we'll be writing a lot of `circle()` statements.
 
@@ -245,9 +233,9 @@ As with the previous while-loop's `x`, we're executing the code inside the `{` a
 
 Using this incrementing `y` variable as our y-coordinate is how we're able to draw rows up and down the canvas.
 
-Go ahead and **Run** your repl to see your updated website!
+Save and look at your updated page!
 
-![](https://cdn.hackclub.com/01a28feb-33a8-79b0-805b-592c1c189f78/2circle_array.png)
+![Rows of overlapping circles that fill the whole canvas](https://cdn.hackclub.com/01a28feb-33a8-79b0-805b-592c1c189f78/2circle_array.png)
 
 ### Offsetting the Circles in the Y-Direction
 
@@ -447,11 +435,11 @@ function draw() {
 }
 ```
 
-If your page has frozen, you've probably introduced an infinite loop. Refresh your Cloud 9 workspace and check your code!
+If your page has frozen, you've probably introduced an infinite loop. Close the tab, find the loop that never ends, and open the page again.
 
 Save to see the changes!
 
-**Run** your repl once again now that we've done some more work.
+Now we've done some more work, look at your page again.
 
 ## Part III: Adding Color
 
@@ -561,11 +549,11 @@ This code says that if the user presses a key with the `keyCode` 115 or 83 (whic
 
 The `return false;` at the end of the function tells the browser to ignore any default behavior that might be associated with the pressed key (ex. if you press <kbd>enter</kbd>, the browser thinks that you're trying to submit a form by default -- this prevents that).
 
-Now let's **Run** the repl once again
+Save, click on your page and press <kbd>s</kbd> to try it.
 
 ### Making It Live
 
-Congratulations! Your website is live at your URL and is looking dang fantastic!
+Your pattern is looking dang fantastic! [Put it online](/guides/place-to-code/#put-your-page-online) to share it.
 
 ## Part V: Animate It
 
@@ -625,7 +613,7 @@ gVal = (gVal + 7) % 256
 bVal = (bVal + 3) % 256
 ```
 
-JavaScript `%` operator does something stupid, in that it mods negative numbers incorrectly. We can get around this by recognizing that subtracting 2 and modding is the same as adding 254 and modding.
+javascript `%` operator does something stupid, in that it mods negative numbers incorrectly. We can get around this by recognizing that subtracting 2 and modding is the same as adding 254 and modding.
 
 ```js
 rVal = (rVal + 254) % 256
@@ -690,7 +678,7 @@ function draw() {
 }
 ```
 
-![](https://cdn.hackclub.com/01a28feb-35f5-7f93-ac54-0f06701a47f9/2sample2.gif)
+![A pattern with purple, dark blue and green bands](https://cdn.hackclub.com/01a28feb-35f5-7f93-ac54-0f06701a47f9/2sample2.gif)
 
 ## Part VI: Hacking
 
@@ -698,16 +686,16 @@ Ideas:
 
 - try different colors until you find a combination you like (you can do this by changing the start values of `rVal`, `gVal`, and `bVal`. You can also change the incrementing value)
 - try no fill to make cool line art with overlapping circles
-  > ![](https://cdn.hackclub.com/01a28feb-3899-76c7-96e7-b9d4ca2f76eb/6overlapping_circle_pattern.png)
+  > ![Black and white line art made of overlapping circles](https://cdn.hackclub.com/01a28feb-3899-76c7-96e7-b9d4ca2f76eb/6overlapping_circle_pattern.png)
 - change number of circles per line
 - change number of lines / spacing of lines
 - change shape of circles (what about horizontally fat ovals? vertically tall ovals?)
 - change placement or spacing of circles
-  > ![](https://cdn.hackclub.com/01a28feb-3abd-7510-93cf-66dff7ee373b/3circle_columns.png)
+  > ![Columns of overlapping circles that change from green to purple](https://cdn.hackclub.com/01a28feb-3abd-7510-93cf-66dff7ee373b/3circle_columns.png)
 - change shapes (p5.js offers easy functions to make triangles, rectangles, and more)
 - p5.js knows where your mouse [x](https://p5js.org/reference/#/p5/mouseX) and [y](https://p5js.org/reference/#/p5/mouseY) coordinates are. You could have the seizure-inducing colors only on mouse over.
 
-![](https://cdn.hackclub.com/01a28feb-3ce9-7f6c-8f8e-d68c2adf7812/4sample4.png)
+![A pattern of many coloured stripes with rows of stars](https://cdn.hackclub.com/01a28feb-3ce9-7f6c-8f8e-d68c2adf7812/4sample4.png)
 
 **Examples:**
 

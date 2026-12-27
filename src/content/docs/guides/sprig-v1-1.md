@@ -9,7 +9,8 @@ time: "1 hour"
 source: https://github.com/hackclub/sprig/blob/main/docs/assembly/v1.1.md
 credits:
   - { name: "Sprig's revision 1.0 assembly guide", for: "the photos and the revision 1.0 steps", url: "https://github.com/hackclub/sprig/blob/main/docs/assembly/v1.0.md" }
-license: "No license in the source repo"
+license: MIT
+ysws: sprig
 ---
 
 Your Sprig console is a piece of open source hardware and can also be used as a hardware development kit (all the unused GPIO pins are broken out!). We made it into a game console and invite you to enjoy it as such. But we encourage you to make it something else! Feel free to use your Sprig or any of its components to make anything you can dream of!

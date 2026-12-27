@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Henry Bass", github: "henrybass" }
 source: "https://github.com/hackclub/blot/blob/main/guides/joydivision.md"
-license: "MIT"
+license: MIT
 ysws: blot
 topics: ["Software"]
 tags: ["blot"]
@@ -66,7 +66,7 @@ const renderTurtles = drawTurtles;
 
 Here's the cover to Joy Division's first album. The actual album is based on [real data](https://blogs.scientificamerican.com/sa-visual/pop-culture-pulsar-origin-story-of-joy-division-s-unknown-pleasures-album-cover-video/), but we'll try to make a simpler version.
 
-<img src="https://cdn.hackclub.com/01a2b487-8071-74e3-b7c3-529599568f5e/iu" width="512"/>
+<img alt="The cover of Joy Division's Unknown Pleasures: white stacked waves on black" src="https://cdn.hackclub.com/01a2b487-8071-74e3-b7c3-529599568f5e/iu" width="512"/>
 
 First, let's start by noticing what we see in the image. It seems to be composed of several horizontal lines, each vertically distorted randomly. More specifically, the distortion closer to the center is more extreme, while it's flattened farther out. There's also another, smaller amount of random distortion evenly distributed across each line.
 
@@ -177,4 +177,4 @@ The occlusion works best when `dx` is really low.
 
 And that's it, you're done! When drawing the final image, you should see something like this:
 
-<img src="https://cdn.hackclub.com/01a2b487-8adc-74f0-b373-89c2a0477528/0image.png" width="512"/>
+<img alt="The finished drawing: stacked lines with peaks in the middle" src="https://cdn.hackclub.com/01a2b487-8adc-74f0-b373-89c2a0477528/0image.png" width="512"/>

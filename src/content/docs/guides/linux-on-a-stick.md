@@ -1,6 +1,6 @@
 ---
 title: "Linux on a Stick"
-description: "Portable Linux system"
+description: "Put a Linux system on a USB stick and carry it with you."
 type: workshop
 authors:
   - { name: "retiform", github: "retiform" }
@@ -20,7 +20,7 @@ Ever wished you could have your favorite programs on every computer you use? Wan
 
 Well now you can, with the power of shoving a full Linux distro onto a USB stick/external hard drive!
 
-Disclaimer: USB flash drives have a limited number of times they can be rewritten, and depending on the number cycles your device can handle, installing a full Linux distro may cause it to fail faster if you install and uninstall stuff/get updates a lot. Basically, ** make backups! ** People using external hard drives should be fine, as they are intended to be rewritten a lot.
+Disclaimer: USB flash drives have a limited number of times they can be rewritten, and depending on the number cycles your device can handle, installing a full Linux distro may cause it to fail faster if you install and uninstall stuff/get updates a lot. Basically, **make backups!** People using external hard drives should be fine, as they are intended to be rewritten a lot.
 
 Disclaimer 2: this will only work on computers that allow USB boot, so some Chromebooks, and computers with a BIOS password may not allow you to boot from USB. Also, I am not responsible for people freaking out when they see their computers have completely different OSes on them. (Live USB booting is not permanent and will not store anything on their computer unless make it).
 
@@ -67,10 +67,14 @@ Next open your program of choice, select the USB drive you intend to use **Be ca
 
 Select the ISO file you downloaded earlier, and make sure to set as much persistent storage as you want under the persistent storage option. **Do not hit the download button in LiLi/UUI** pressing that will redownload the ISO image, and will download an outdated version of it.
 
+![Linux Live USB Creator with the ISO button picked, and a file window open on the downloaded ISO](https://cdn.hackclub.com/01a2b656-a3d7-723c-b5f9-9b4984f61d0d/linux-on-a-stick-0nlhhvmj-808c.png)
+
 
 At this moment you will only be able to set 4 GB of storage, but that is normal, and is due to the FAT32 filesystem. We will fix this later. Install the ISO to your flash drive, and find something to do while it loads.
 
 Your config should look something like this:
+
+![Linux Live USB Creator with the USB drive, the ISO and 4090 MB of persistence picked](https://cdn.hackclub.com/01a2b630-09bc-7583-9d51-9b92e8d1bbea/00uL8YKH.jpg)
 
 
 Please note: If you are using Unetbootin on Windows, the program will appear unresponsive, and Windows will tell you this. The installation should keep going, unless the program actually did crash. Just be patient, wait at least 20 minutes and the installation should finish.
@@ -96,6 +100,8 @@ The first thing to do is boot into Linux from a different drive, then plug in yo
 
 After you unmount, right click again, and click resize. Then resize the partition on your persistent USB drive to the smallest possible size. Also make sure the partition has 0 MiB preceding it, so your new storage partition can use all of the free space.
 
+![The resize window in GParted, with 0 MiB before the partition and the size set to the smallest](https://cdn.hackclub.com/01a2b630-21fd-70e0-b4dc-ad059b9ee0ff/0blYp32b.png)
+
 
 Now all we have to do is create a new casper-rw partition instead of a file! We will do this by right clicking on the unallocated space and creating a new partition. Set the file system to ext4, and then label it as `casper-rw`.
 
@@ -110,6 +116,8 @@ Once the setup finishes open a terminal (Ctrl + Alt + T) and type the following 
 `df . -h`
 
 You will see something like this:
+
+![A terminal running df . -h, with 13G under Avail](https://cdn.hackclub.com/01a2b630-3a95-72b0-955b-c7493aa275fb/0syLOs0h.jpg)
 
 
 Check that under the `Avail` column you see a value similar to the available space of the USB. If you still see 4 GB or similar, repeat the partitioning step.

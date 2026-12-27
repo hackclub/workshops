@@ -1,6 +1,6 @@
 ---
 title: "GitHub Pages"
-description: "Launch your website with GitHub's free hosting"
+description: "Launch your website with GitHub's free hosting."
 type: workshop
 authors:
   - { name: "sethtrei", github: "sethtrei" }
@@ -43,7 +43,7 @@ Make a repository following this format:
 
 So if your username is `supersam`, your repository would be `supersam.github.io`.
 
-> ![](https://cdn.hackclub.com/01a28feb-715c-7c23-8abf-5e6b26917655/2createrepo.gif)
+> ![GitHub's Create a new repository page with the name yourusername.github.io](https://cdn.hackclub.com/01a28feb-715c-7c23-8abf-5e6b26917655/2createrepo.gif)
 
 # Clone into Codespaces or Your Editor
 
@@ -59,7 +59,7 @@ a way to edit our code.
 
 3. In the terminal type: `git clone [then the link you just copied]`
 
-   > ![](https://cdn.hackclub.com/01a28feb-73e5-7375-8b96-33b7e4135331/1clone.gif)
+   > ![A terminal with git clone typed into it](https://cdn.hackclub.com/01a28feb-73e5-7375-8b96-33b7e4135331/1clone.gif)
 
 **Congrats! You can now edit and save in your repository!**
 
@@ -135,4 +135,4 @@ The URL to your website is the same name as your repository so it should be
 
 Congrats! Now you can share the URL to anyone!
 
-> ![](https://cdn.hackclub.com/01a28feb-768c-735b-8bbc-ee6bc714ef23/0celebrate.gif)
+> ![Stephen Colbert dancing with joy](https://cdn.hackclub.com/01a28feb-768c-735b-8bbc-ee6bc714ef23/0celebrate.gif)

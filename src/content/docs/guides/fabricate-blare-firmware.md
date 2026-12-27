@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://fabricate.hackclub.com/docs/blare/firmware.md"
-license: "No license in the source repo"
+license: none
 ysws: fabricate
 topics: ["Hardware"]
 tags: ["xiao esp32-c3", "arduino"]

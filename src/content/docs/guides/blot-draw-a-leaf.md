@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Leo McElroy", github: "leomcelroy" }
 source: "https://github.com/hackclub/blot/blob/main/guides/leaf.md"
-license: "MIT"
+license: MIT
 ysws: blot
 topics: ["Software"]
 tags: ["blot"]
@@ -37,7 +37,7 @@ We'll start with the outline of the leaf.
 
 <img
   width="382"
-  alt="Screen Shot 2023-07-03 at 2 16 33 PM"
+  alt="The outline of a leaf with slightly wobbly edges"
   src="https://cdn.hackclub.com/01a29d45-b218-7edd-b07f-7c86ac6cde56/7027b27a-cc5f-4565-9357-2c8fd1b21e6f.png"
 />
 
@@ -79,7 +79,7 @@ drawLines(finalLines);
 
 <img
   width="366"
-  alt="Screen Shot 2023-07-03 at 2 17 32 PM"
+  alt="A line made of three straight parts, the start of the leaf's top edge"
   src="https://cdn.hackclub.com/01a29d45-b2b7-74f9-8f48-e4fc1d2be201/c919b844-9106-488c-840f-a93bb48d0729.png"
 />
 
@@ -98,7 +98,7 @@ const topEdge = [
 
 <img
   width="374"
-  alt="Screen Shot 2023-07-03 at 2 19 18 PM"
+  alt="The same line as a smooth curve"
   src="https://cdn.hackclub.com/01a29d45-b33e-79b5-99d3-4497b39744d9/1ed396a9-41bd-42d6-bd60-95dd8eea3719.png"
 />
 
@@ -128,7 +128,7 @@ bt.join(finalLines, topEdge);
 
 <img
   width="378"
-  alt="Screen Shot 2023-07-03 at 2 22 51 PM"
+  alt="Two mirrored curves that form a leaf outline"
   src="https://cdn.hackclub.com/01a29d45-b3df-7194-b930-3a3da0b12251/88b1ccfb-0811-49bf-80f5-ce3cf7c93609.png"
 />
 
@@ -158,7 +158,7 @@ Try playing with the multiplication terms.
 
 <img
   width="358"
-  alt="Screen Shot 2023-07-03 at 2 23 45 PM"
+  alt="The leaf outline with some noise added to its edges"
   src="https://cdn.hackclub.com/01a29d45-b479-7e3f-af17-ef7de6a860e2/d547cd78-ec67-4fbe-8c72-78363c611946.png"
 />
 
@@ -170,7 +170,7 @@ After adding the veins our leaf will look like this.
 
 <img
   width="347"
-  alt="Screen Shot 2023-07-03 at 2 25 44 PM"
+  alt="A leaf with broken, curved veins inside its outline"
   src="https://cdn.hackclub.com/01a29d45-b54d-7c99-9083-497355f7fb9e/ad810112-ca58-48f4-8961-311cb7d44ec7.png"
 />
 
@@ -224,7 +224,7 @@ bt.join(finalLines, makeVeins());
 
 <img
   width="363"
-  alt="Screen Shot 2023-07-03 at 2 32 08 PM"
+  alt="The leaf with evenly spaced curved veins on its top half"
   src="https://cdn.hackclub.com/01a29d45-b5d7-7a6e-b7d0-e9d2dd238cf7/03698576-c5ec-4aaf-9168-7bcaa90274bf.png"
 />
 
@@ -244,7 +244,7 @@ bt.trim(line, 0, trimTo);
 
 <img
   width="350"
-  alt="Screen Shot 2023-07-03 at 2 33 06 PM"
+  alt="The top veins cut to different lengths, with every fifth one longer"
   src="https://cdn.hackclub.com/01a29d45-b6ac-7320-8233-9198bcb4efd9/46cfb081-9b3c-4e1f-bca6-336be48e1828.png"
 />
 
@@ -260,7 +260,7 @@ bt.iteratePoints(line, pt => {
 
 <img
   width="346"
-  alt="Screen Shot 2023-07-03 at 2 33 49 PM"
+  alt="The top veins broken into small dashes"
   src="https://cdn.hackclub.com/01a29d45-b745-7630-beeb-23e0c7a08be3/98c82e8e-aa3c-4d5a-a24e-74d13cd5d4a6.png"
 />
 
@@ -274,7 +274,7 @@ bt.join(finalLines, bottomVeins);
 
 <img
   width="352"
-  alt="Screen Shot 2023-07-03 at 2 34 39 PM"
+  alt="Broken veins on both halves of the leaf"
   src="https://cdn.hackclub.com/01a29d45-b7cc-7dd8-a0b1-fdb6572f4dda/b7a4bf33-5598-4ee3-9787-6b57de6cdae4.png"
 />
 
@@ -297,7 +297,7 @@ bt.join(finalLines, stem);
 
 <img
   width="426"
-  alt="Screen Shot 2023-07-03 at 2 35 26 PM"
+  alt="The leaf with a straight stem through its middle"
   src="https://cdn.hackclub.com/01a29d45-b88a-79d6-99cb-f88765d9056e/7cf0afbc-af28-439b-a672-17e60080b8bb.png"
 />
 
@@ -318,7 +318,7 @@ And now we have a leaf!
 
 <img
   width="416"
-  alt="Screen Shot 2023-07-03 at 2 37 02 PM"
+  alt="The finished leaf, bent slightly upwards"
   src="https://cdn.hackclub.com/01a29d45-b935-7e1c-bb68-c77ae95ac137/ced13771-b8e6-4eb0-a035-5528c9e38cde.png"
 />
 

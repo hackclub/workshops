@@ -16,10 +16,6 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 :::note[Setup]
 This example uses only Python's standard library. Create a file named `main.py` in a project folder and run it with `python main.py` (or `python3 main.py`, depending on your system).
 :::
@@ -109,7 +105,7 @@ if (choice == '1'):
 - Then, we write the hashed password to the `save.dat` file.
 - Finally, we close the file to save our changes.
   
-To add a little flair at the end, we will add some colored text to confirm that the user successfully signed up. On the left side of repl.it, create a new file named `FColor.py`.
+To add a little flair at the end, we will add some colored text to confirm that the user successfully signed up. Next to `main.py`, create a new file named `FColor.py`.
 
 
 The colors we will be using are referred to as ANSI escape sequences. Each sequence represents either a color, background, or style. These codes are used in terminals, including the Windows Command Prompt!
@@ -169,7 +165,7 @@ if(choice == '1'):
 
 </details>
 
-If you click the green "Run" button at the top of your repl, here's what you should see:
+Run `python main.py`, and here's what you should see:
 
 ![Signing up output](https://cdn.hackclub.com/01a28fef-72df-7f8f-ae0f-f9d2eae1953f/0c71e3ba10a973ffedf0d70027dec5942.png)
 

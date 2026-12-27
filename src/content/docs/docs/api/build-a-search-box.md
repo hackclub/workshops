@@ -38,7 +38,7 @@ Add a script at the bottom of the file. It downloads the index once, when the pa
 </script>
 ```
 
-Reload the page. You should see "370 guides loaded", or whatever the number is today.
+Reload the page. You should see "573 guides loaded", or whatever the number is today.
 
 If you see nothing, open the browser console. Open the page through a local server, like `python -m http.server`, because most browsers won't let a page opened straight from disk `fetch` a file. A red message about CORS usually means the page fetches from an old address; the [tips page](/docs/api/tips/#from-a-web-page) has what to check.
 

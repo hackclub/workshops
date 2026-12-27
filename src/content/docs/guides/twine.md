@@ -1,6 +1,6 @@
 ---
 title: "Twine"
-description: "Build a text adventure game"
+description: "Build a text adventure game with Twine."
 type: workshop
 authors:
   - { name: "remixz", github: "remixz" }
@@ -12,10 +12,6 @@ difficulty: beginner
 time: "1 hour"
 imported: true
 ---
-
-:::caution[Some tools have changed]
-Cloud9 has closed, so use [GitHub Codespaces](https://github.com/features/codespaces) or [vscode.dev](https://vscode.dev) where it mentions Cloud9.
-:::
 
 Welcome! In this workshop you'll be creating your very own text adventure using a tool called [Twine](http://twinery.org). It uses an easy-to-follow interface to lay out your story, but you'll also be using some very basic functions called "macros", which we'll be discussing later. Here's an example of what you'll have created by the end of this workshop.
 
@@ -134,7 +130,7 @@ To finish up, we need to do one last thing: Save our stories! Twine automaticall
 
 ![Twine dashboard with options menu open on story created](https://cdn.hackclub.com/01a28ff2-5f38-749c-973f-f2bb518ad9c3/1dashboard-2.png)
 
-Twine will automatically download your story into an HTML file. To add it to your website, create a new directory called `twine_workshop` in the Cloud9 sidebar of your projects' workspace. Once you have that, drag the downloaded HTML file into that directory. Then go to the console at the bottom of the screen and run the following commands to add your adventure to your GitHub repository (and therefore your website).
+Twine will automatically download your story into an HTML file. To add it to your website, create a new directory called `twine_workshop` in your website's folder. Once you have that, drag the downloaded HTML file into that directory. Then go to the console at the bottom of the screen and run the following commands to add your adventure to your GitHub repository (and therefore your website).
 
 1. `git add -A` to add all changes.
 2. `git commit -m 'Add Twine story'` to make a commit with the message 'Add Twine story.'

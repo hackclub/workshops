@@ -11,7 +11,7 @@ credits:
   - { name: "Violet", for: "original README guide for Phantom", url: "https://github.com/purestellenium/phantom" }
   - { name: "cloudglides", for: "original README guide for Embassy and MIT copyright holder (2026)", url: "https://github.com/cloudglides" }
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/markdown.md"
-license: "MIT"
+license: MIT
 topics: [Tools]
 languages: [Markdown]
 difficulty: beginner

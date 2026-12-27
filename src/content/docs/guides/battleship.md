@@ -15,27 +15,15 @@ thumbnail: "https://cdn.hackclub.com/01a28fe8-09aa-7b91-b9f2-9222e9a150a9/0scree
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 <img src="https://cdn.hackclub.com/01a28fe8-09aa-7b91-b9f2-9222e9a150a9/0screenshot__1442_.png" width="380" alt="Battleship Guessing Example">
 
 In this workshop, we're going to make a fully-functional implementation of the popular game Battleship, in C#! Ready to get started?
 
 <img src="https://cdn.hackclub.com/01a2b487-4abe-7fdd-8d8e-4dca13ae7aca/tenor.gif" width="400" alt="Battleship Gif">
 
-Final Demo and Code
-
 ## Getting started
 
-We're going to use Replit, a free, online code editor, to create the project. To get started, visit Replit.
-
-<img src="https://cdn.hackclub.com/01a28fe8-0c0d-73ae-968c-c157c66b3a02/0screenshot__1402_.png" width="600" alt="C# Repl">
+We're writing this in C#. [Set up a C# project](/guides/place-to-code/#c) first: it takes a few minutes, and gives you a `Program.cs` file to write your code in.
 
 Don't worry if you've never written C# before. As long as you've written code in most languages before, you'll be able to easily pick it up!
 
@@ -43,7 +31,7 @@ Don't worry if you've never written C# before. As long as you've written code in
 
 <img src="https://cdn.hackclub.com/01a2b487-4d4f-7bda-b859-516d1983ab5c/200.gif" width="400" alt="Spongebob Gif">
 
-When your repl spins up, you should see this code already added in the `main.cs` file:
+Replace everything in `Program.cs` with this:
 
 ```csharp
 using System;
@@ -483,7 +471,7 @@ Here, we:
 
 I sunk your battleship! Wait, wrong line. I mean you've finished the workshop! That sounds better.
 
-Try it yourself! Play the game with the computer by clicking the green "Run" button at the top of your repl.
+Try it yourself! Run `dotnet run` and play against the computer.
 
 <details>
 

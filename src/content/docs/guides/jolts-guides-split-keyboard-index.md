@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "8 hours total"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/split-keyboard/index.mdx
-license: "No license in the source repo"
+license: none
 finish: false
 ---
 Hii! Do you not want to get carpal tunnel? Or just think that split

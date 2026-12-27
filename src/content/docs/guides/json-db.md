@@ -14,15 +14,6 @@ thumbnail: "https://cdn.hackclub.com/01a28fec-506c-77df-b69d-1357fc2b3da2/0image
 imported: true
 ---
 
-:::note[Set up without Replit]
-The original steps use Replit. You can do the same on your own computer:
-
-1. Install [Node.js](https://nodejs.org), then run `npm init -y` and `npm install express cors`.
-2. Run the server with `node index.js` instead of the Run button, and open `http://localhost:3000`.
-
-Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
-:::
-
 Databases are often used in projects to persist and store data associated with certain users. In this workshop, you'll be building your very own database with the power of JavaScript!
 
 # Prerequisites
@@ -36,21 +27,19 @@ Before starting this workshop, you should ideally have knowledge of:
 
 # Getting Started
 
-We're going to be using [repl.it](https://repl.it), a free, online code editor, to write our code. Create a new Node.js project by visiting [repl.it/languages/nodejs](https://repl.it/languages/nodejs).
-
-To get started, we'll need to
+[Set up a Node.js project](/guides/place-to-code/#nodejs) on your own computer. Then we'll need to:
 
 1. Initialize an `npm` project
 2. Install the dependencies associated with it. In this case, we'll need `express` (a web server framework) and `cors` (an express middleware).
 
-To do this, head over to the `Shell` tab and run:
+To do this, open a terminal in your project folder and run:
 
 ```shell
 # Initialize an npm project in the current directory. The --yes "flag" accepts default values when prompted.
 npm init --yes
 
 # Install (shorthand: i) both the express and cors packages for our project
-npm [i/install] express cors
+npm install express cors
 ```
 
 ![Initialize npm and install dependencies](https://cdn.hackclub.com/01a2b489-3d3b-7443-844c-60199ca042aa/1npm-install-deps.png)
@@ -82,15 +71,19 @@ app.listen(PORT, () => {
 })
 ```
 
-Now, let's run this! Hit the big green run button on the top of your editor to do so:
+Now, let's run this! In the terminal, type:
 
-![Run program](https://cdn.hackclub.com/01a2b489-51ac-78ed-912a-8d863a883475/5run.png)
+```sh
+node index.js
+```
 
-Awesome! We'll head over to [hoppscotch](https://hoppscotch.io/) to finish up this basic server. Hoppscotch is an awesome website to send HTTP requests to a remote server! Let's sent a GET request the root (`/`) of our server.
+Stop it with <kbd>Ctrl</kbd>+<kbd>C</kbd>, and start it again after every change.
 
-Copy the URL of your repl (in the format: `https://PROJECTNAME.YOURUSERNAME.repl.co`) and set the request type to `GET`. The screenshow below shows what this step looks like for me:
+Awesome! Open `http://localhost:3000` in your browser, and you should get a plain response.
 
-In the screenshot below, I've copied in the URL of my REPL (in the format: `https://<PROJECT_NAME>.<USERNAME>.repl.co`) and set the request type to GET.
+A browser's address bar only sends `GET` requests, and we'll soon need `POST` as well. For that, open [hoppscotch](https://hoppscotch.io/), an awesome website to send HTTP requests to a server. Your server runs on your own computer, which websites can't reach by themselves, so install the [Hoppscotch browser extension](https://docs.hoppscotch.io/documentation/features/interceptor#browser-extension) and pick it as the interceptor in the settings. Then let's send a GET request to the root (`/`) of our server.
+
+Set the request type to `GET` and the URL to `http://localhost:3000`. The screenshot shows the same step, with the address of my own server:
 
 ![Request](https://cdn.hackclub.com/01a2b489-6f5f-7a5e-885c-b4d36db4f121/3request.png)
 
@@ -231,7 +224,14 @@ app.listen(PORT, () => {
 
 Now, head back to `hoppscotch` and send a request to `/getAll`! You should get back whatever you put in your `STORE` file:
 
-![getAll endpoint](https://web.archive.org/web/20240628000854im_/https://cloud-2m3vf7nmm.vercel.app/0get-all.png)
+```json
+{
+  "status": "success",
+  "response": {
+    "hello": "world"
+  }
+}
+```
 
 Perfect! Now, let's try to add an endpoint for setting a key in your database:
 
@@ -281,12 +281,7 @@ app.post('/set', async (req, res) => handle(req, res, db.set))
 
 Notice that we specified `/set` as a POST request with `app.post`. This is because we'll need to provide a JSON body to this request.
 
-Awesome! We should now be able to set keys! Let's hop back over to `hoppscotch` and test it:
-
-![POST request set endpoint](https://web.archive.org/web/20240628000854im_/https://cloud-2m3vf7nmm.vercel.app/2post-set.png)
-
-
-As you can see, we've set the HTTP request method to POST, added a body of:
+Awesome! We should now be able to set keys! Let's hop back over to `hoppscotch` and test it. Set the request method to POST, put `/set` at the end of the address, and add a body of:
 
 ```json
 {
@@ -295,7 +290,7 @@ As you can see, we've set the HTTP request method to POST, added a body of:
 }
 ```
 
-Set your Content Type (HTTP header) to `application/json`, and hit Send!
+Set the content type to `application/json`, and hit Send! The answer repeats the key and value you sent.
 
 Now that we've got our GET and POST endpoints working, let's add one more to clear our database! All we need to do is serialize an empty object and write that to our `STORE`. Let's add another function for this in `db.js`:
 
@@ -340,13 +335,13 @@ Let's do a quick recap of what we just did!
 
 4. Learned about asynchronous JavaScript and Node.js's event loop!
 
-Great job, you've made it to the end! Here's the final product, for reference: [https://repl.it/@SafinSingh/JsonDB](https://repl.it/@SafinSingh/JsonDB)
+Great job, you've made it to the end! 
 
 Here's some things you could do to possibly go further with our database:
 
-1. Implement an endpoint to get a certain key from our store ([source](https://repl.it/@SafinSingh/JsonDB-1))
-2. Store your data in YAML format rather than JSON ([souce](https://repl.it/@SafinSingh/JsonDB-2))
-3. Write logging middleware for express to make it easier to see who sent requests ([source](https://repl.it/@SafinSingh/JsonDB-3))
+1. Implement an endpoint to get a certain key from our store
+2. Store your data in YAML format rather than JSON
+3. Write logging middleware for express to make it easier to see who sent requests
 
 Here are some links to help you do those!
 

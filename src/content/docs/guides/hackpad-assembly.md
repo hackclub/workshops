@@ -26,7 +26,7 @@ Before anything, congratulate yourself for getting your parts! It's probably sur
 
 Note the direction of the diodes - they have a little black bar on one side so you can know the polarity! Make sure you don't solder them on backwards
 
-![image](https://cdn.hackclub.com/019ecd27-c342-7cdc-a38c-efdf551b5cbf/paste-1781558395350.png)
+![A diode with the black bar at one end circled](https://cdn.hackclub.com/019ecd27-c342-7cdc-a38c-efdf551b5cbf/paste-1781558395350.png)
 
 Make sure to clip the legs off after - it'll be a lot easier to solder everything else once you do! Wirecutters work best, but scissors work in a pinch.
 

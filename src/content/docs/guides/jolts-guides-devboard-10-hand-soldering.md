@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/10-hand-soldering.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now if you've decided to take the VERY FUN ROUTE of hand soldering your

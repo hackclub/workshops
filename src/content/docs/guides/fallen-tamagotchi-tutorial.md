@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/docs/tamagotchi.mdx"
-license: "No license in the source repo"
+license: none
 ysws: fallen
 topics: ["Hardware"]
 tags: ["xiao esp32-c3"]
@@ -131,7 +131,7 @@ First, I imported the XIAO-ESP32-C3 from the [SeeedStudio Wiki](https://wiki.see
 
 I downloaded from this:
 
-![](https://cdn.hackclub.com/019d848c-2e6a-7afd-ab8b-fc6f28d32ac7/image.png)
+![The PCB Design Libraries section of the Seeed wiki with a link to the XIAO footprints](https://cdn.hackclub.com/019d848c-2e6a-7afd-ab8b-fc6f28d32ac7/image.png)
 
 I then clicked **A** (Add Symbol), searched for the part, and imported it. I ended up with this:
 
@@ -188,7 +188,7 @@ I then connect GND to GND, 5V to +5V, +3V3 to 3V3, and BAT to +BATT as shown bel
 
 **Why didn't I connect the top pads?**
 
-![](https://cdn.hackclub.com/01a2b488-5710-7d16-97b8-111bf76f4735/ozimcj.png)
+![The top pads of the XIAO ESP32-C3 symbol, left unconnected](https://cdn.hackclub.com/01a2b488-5710-7d16-97b8-111bf76f4735/ozimcj.png)
 
 I didn't connect them because I don't need JTAG debugging for this project. A JTAG debug cable is a special cable that connects your computer to these pads, letting you pause your program mid-run and inspect exactly what's happening inside the chip line by line. USB-C handles everything we need here.
 
@@ -214,11 +214,11 @@ Do I need pull-up resistors on SDA and SCL?
 
 I checked the [datasheet](https://www.lcsc.com/datasheet/C5248080.pdf) attached on the LCSC page and found that VCC should be connected to 3V3.
 
-![](https://cdn.hackclub.com/01a294f2-7756-7a31-8852-6ccc7d1e52de/15b279c4-acc2-40db-b04b-2e664e778855.png)
+![A row from the screen's datasheet with a supply voltage of 2.8 to 3.3 V](https://cdn.hackclub.com/01a294f2-7756-7a31-8852-6ccc7d1e52de/15b279c4-acc2-40db-b04b-2e664e778855.png)
 
 So I connected it like this:
 
-![](https://cdn.hackclub.com/01a2b488-628e-7fe0-ab2c-08679777140f/34nu2g.png)
+![The OLED screen wired to the XIAO's SDA and SCL pins, 3.3V and ground](https://cdn.hackclub.com/01a2b488-628e-7fe0-ab2c-08679777140f/34nu2g.png)
 
 <h3 id="adding-buttons">Adding Buttons</h3>
 
@@ -232,7 +232,7 @@ What does "active-low" mean?
 
 Each button connects one side to **GND** and the other to a **GPIO pin** with the XIAO's **internal pull‑up** enabled. This makes the pin read **HIGH** when the button is idle, and **LOW** when the button is pressed.
 
-![](https://cdn.hackclub.com/01a2b488-7bbd-72ce-94c8-bf91081231ad/bclgxg.png)
+![Three buttons wired between GPIO pins and ground](https://cdn.hackclub.com/01a2b488-7bbd-72ce-94c8-bf91081231ad/bclgxg.png)
 
 What is a GPIO pin?
 
@@ -244,7 +244,7 @@ I also added a buzzer from [here](https://www.lcsc.com/product-detail/C49246964.
 
 The buzzer is wired with one pin to a GPIO output and the other to GND, letting the GPIO drive it with a square‑wave tone.
 
-![](https://cdn.hackclub.com/01a2b488-8fb7-752d-aad3-4083028461f8/4ksaud.png)
+![The schematic with a buzzer added on one of the GPIO pins](https://cdn.hackclub.com/01a2b488-8fb7-752d-aad3-4083028461f8/4ksaud.png)
 
 <h3 id="power--battery-setup">Power &amp; Battery Setup</h3>
 
@@ -254,13 +254,13 @@ The XIAO ESP32C3 has built-in battery charging, so all you need to do is connect
 
 BAT is connected only to the battery because it is a dedicated charging pin, separate from the main 3.3V power rail. GND however is shared across everything on the board, since all components need a common ground reference to work correctly.
 
-![](https://cdn.hackclub.com/01a2b488-9f94-7c31-8588-7dd70e8795ec/wbgbys.png)
+![The battery connected to the XIAO's battery pads](https://cdn.hackclub.com/01a2b488-9f94-7c31-8588-7dd70e8795ec/wbgbys.png)
 
 > **Don't forget to place no-connect flags where there aren't connections!**
 
 Press `Q` → click the pin to place the no-connect flag
 
-![](https://cdn.hackclub.com/01a2b488-ab8c-7780-881c-1e2a2ad80f59/3dtovm.png)
+![The finished schematic with no-connect flags on the unused pins](https://cdn.hackclub.com/01a2b488-ab8c-7780-881c-1e2a2ad80f59/3dtovm.png)
 
 > **Note:** In schematics, inputs are generally placed on the left and outputs on the right. This is a common convention that makes your schematic easier to read, since signal flow goes left to right just like reading a book. You don't have to follow this strictly, but it is good practice to keep things consistent!
 
@@ -268,7 +268,7 @@ Press `Q` → click the pin to place the no-connect flag
 
 This is my final schematic! Let's make the PCB now. First, let's assign footprints. Click this:
 
-![](https://cdn.hackclub.com/01a294f2-7849-76ce-8398-d6c7611f5c39/7fdab501-5c92-4df0-b032-ab40fdc7018a.png)
+![The Assign Footprints button in KiCad's toolbar](https://cdn.hackclub.com/01a294f2-7849-76ce-8398-d6c7611f5c39/7fdab501-5c92-4df0-b032-ab40fdc7018a.png)
 
 Then assign the corresponding EasyEDA / OPL parts! For the buttons, import from [here](https://www.lcsc.com/product-detail/C2888493.html)!
 
@@ -324,7 +324,7 @@ I found the default outline options limiting and wanted to create something more
 
 You can also use the KiCad tools on the right to draw the outline. They work well! I just wanted to make a cool and unique border. You should try it!
 
-![](https://cdn.hackclub.com/019d6fd1-62ad-753b-81ce-07980f6496e3/image.png)
+![The drawing tools in KiCad's PCB editor: line, arc, rectangle, circle, polygon and curve](https://cdn.hackclub.com/019d6fd1-62ad-753b-81ce-07980f6496e3/image.png)
 
 <h3 id="component-placement">Component Placement</h3>
 
@@ -343,7 +343,7 @@ What are ratlines?
 
 Here's what I ended up with!
 
-![](https://cdn.hackclub.com/01a2b488-c020-71f3-8ab1-669f9260f934/hww8o3.png)
+![The oval board with all parts placed and a drawing of Orpheus on the silkscreen](https://cdn.hackclub.com/01a2b488-c020-71f3-8ab1-669f9260f934/hww8o3.png)
 
 ---
 
@@ -415,7 +415,7 @@ The footprint will refresh with the corrected pad numbering: one net on Side A, 
 
 > Does this not work? Try deleting the buttons, and updating from schematic again :)
 
-![](https://cdn.hackclub.com/019d6529-b11d-7d96-830f-c7431f1d8092/image.png)
+![A push button footprint with its two GND pads and two signal pads](https://cdn.hackclub.com/019d6529-b11d-7d96-830f-c7431f1d8092/image.png)
 
 We do something similar to the XIAO footprint.
 
@@ -433,9 +433,9 @@ Fix the pin numbers to match. Keep in mind that the footprint is mirrored, so if
 
 Here are some useful diagrams!
 
-![](https://cdn.hackclub.com/019e9092-784f-741c-8e92-4dabde84ffb6/image.png)
+![The front pinout of the Seeed XIAO ESP32-C3](https://cdn.hackclub.com/019e9092-784f-741c-8e92-4dabde84ffb6/image.png)
 
-![](https://cdn.hackclub.com/019e9092-573a-7d08-a428-c32b4c5da3f0/image.png)
+![The back pinout of the Seeed XIAO ESP32-C3](https://cdn.hackclub.com/019e9092-573a-7d08-a428-c32b4c5da3f0/image.png)
 
 Here is the final result:
 
@@ -617,21 +617,21 @@ I then experimented a lot with the CAD. I used revolve, but it did not look nice
 
 To make these, I created a sketch by clicking the sketch button in the upper left and made multiple shapes that include tolerance and my shell size.
 
-![](https://cdn.hackclub.com/019c5c8f-7d48-7dc5-9f80-8dcef93f84e0/image.png)
+![A sketch of the case around the outline of the board](https://cdn.hackclub.com/019c5c8f-7d48-7dc5-9f80-8dcef93f84e0/image.png)
 
-![](https://cdn.hackclub.com/019c5985-794b-78d8-bbec-b885edabe178/image.png)
+![The blue case bottom with the board inside it, seen from above](https://cdn.hackclub.com/019c5985-794b-78d8-bbec-b885edabe178/image.png)
 
-![](https://cdn.hackclub.com/019c5983-207f-747f-b33a-d92806aac17e/image.png)
+![Side view of the case with a rectangle where the opening will go](https://cdn.hackclub.com/019c5983-207f-747f-b33a-d92806aac17e/image.png)
 
 I also decided to change the PCB to raise the screen!
 
 From
 
-![](https://cdn.hackclub.com/019c59d1-a434-7b99-a5bf-7d486ab388f6/image.png)
+![The white top of the case with a screen opening and room for three buttons](https://cdn.hackclub.com/019c59d1-a434-7b99-a5bf-7d486ab388f6/image.png)
 
 to
 
-![](https://cdn.hackclub.com/019c59cf-3ea1-7c97-8367-5ef8e0558b2a/image.png)
+![The case top after the screen moved closer to its surface](https://cdn.hackclub.com/019c59cf-3ea1-7c97-8367-5ef8e0558b2a/image.png)
 
 My headers overlapped with the buzzer, so I decided to reposition the buzzer to the middle of the board! The gap between the OLED and the headers should give me enough space!
 
@@ -639,19 +639,19 @@ My headers overlapped with the buzzer, so I decided to reposition the buzzer to 
 
 I made the back portion with 3D-printed standoffs and added large fillets to round the edges. I made the top part and added some tolerance between the top of the plate and the bottom of the top half of the case!
 
-![](https://cdn.hackclub.com/019c5c85-9499-7b71-b5ed-3d3325909b62/image.png)
+![The finished case with a white top, a blue bottom and rounded edges](https://cdn.hackclub.com/019c5c85-9499-7b71-b5ed-3d3325909b62/image.png)
 
 I added a hole for the battery and a hole for the USB-C. Overhangs like these can cause printing issues, but this small amount of bridging should be fine!
 
 I also made sure to add an offset to the USB-C hole! The USB-C port measured about 7 × 13 mm with my calipers, so I'd recommend making the hole about 1 mm bigger just in case. If you have a 3D printer, you can test values yourself! My values (12.5 × 7.5 mm) worked for me, although they are pretty tight, so **I would definitely make it a little bigger**.
 
-![](https://cdn.hackclub.com/019c5c85-ee74-7721-ab42-03937224ebe6/image.png)
+![The USB-C opening in the side of the case](https://cdn.hackclub.com/019c5c85-ee74-7721-ab42-03937224ebe6/image.png)
 
-![](https://cdn.hackclub.com/019c5c87-d8d2-7de5-bc94-b7690c845c4c/image.png)
+![A slot for the battery inside the case](https://cdn.hackclub.com/019c5c87-d8d2-7de5-bc94-b7690c845c4c/image.png)
 
 Finally, I used the section view tool to confirm that there is no overlapping:
 
-![](https://cdn.hackclub.com/019c5c89-1791-78d6-9b35-902744dcb72a/image.png)
+![A section view of the case that shows no parts overlap](https://cdn.hackclub.com/019c5c89-1791-78d6-9b35-902744dcb72a/image.png)
 
 Now, my design is finished! I uploaded all necessary files to my GitHub repo.
 

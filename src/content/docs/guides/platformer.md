@@ -1,6 +1,6 @@
 ---
 title: "Platformer"
-description: "Simple side-scrolling platformer game"
+description: "Make a simple side-scrolling platformer game."
 type: workshop
 authors:
   - { name: "jkwok91", github: "jkwok91" }
@@ -15,10 +15,6 @@ thumbnail: "https://cdn.hackclub.com/019e0326-aff8-7fc2-ac7e-f39f0d740786/unknow
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 What you'll build:
 
 ![Square particles moving in a game](https://cdn.hackclub.com/01a28fee-828b-7ec7-8905-7f5acfe9f367/0final_demo.gif)
@@ -27,15 +23,9 @@ _We recommend going through this workshop in Google Chrome._
 
 In this workshop we'll continue our foray into game development in p5.js by creating a simple platformer. It should take around 60 minutes.
 
-**Live Demo**
-
-**Final Code**
-
----
-
 ## Part I: Set-up
 
-Go ahead and spin up a new HTML repl and proceed once it's loaded
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ### Priming the HTML File
 
@@ -730,11 +720,7 @@ It's time to add in our sprite images! This exercise is left to the user.
 
 ## Part IX: Publishing and Sharing
 
-Make sure you're logged into your Repl.it account and, if you want to, go ahead and change the name of your repl by clicking on the pencil next to it.
-
-![Edit button for changing project name](https://cdn.hackclub.com/01a28fee-898a-71ba-b801-dc086d0b9f9d/4edit_name.png)
-
-Your game is now live and playable on `REPL_NAME--USERNAME.repl.co`!!
+[Put your game online](/guides/place-to-code/#put-your-page-online) and it gets an address anyone can play it at.
 
 Be sure to post your creation in the [`#ship`](https://hackclub.slack.com/messages/ship/) channel on [Slack](https://slack.hackclub.com)!
 

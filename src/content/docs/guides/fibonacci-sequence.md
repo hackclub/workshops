@@ -16,14 +16,6 @@ imported: true
 last_checked: 2026-12-19
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, we will walk through how to build **a Fibonacci graph generator!**
 
 ![Fibonacci graph](https://cdn.hackclub.com/01a28fea-7dbf-7fc5-9918-c715c912bd75/0fibonacci-test2.png)
@@ -40,13 +32,9 @@ You may also notice that the "Fibonacci graph" picture at the beginning of this 
 
 Sound interesting? Let's build it with Python!
 
-Final demo and code
-
 ## Getting started
 
-![Create a repl](https://cdn.hackclub.com/01a28fea-8289-73de-befd-3ccd811a08e8/0fibo-repl.png)
-
-We're going to be using Replit, a free, online code editor, to code our project. To get started, visit Replit. Your coding environment will spin up instantly!
+[Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
 
 ## Importing Modules
 
@@ -253,13 +241,10 @@ You did it! You just created history's most amazing graph generation application
 
 The fun doesn't stop here. Here are some ways you can take this project even further 🚀
 
-- Instead of printing the whole graph, you can just print the number on the **n\***th\* place.
+- Instead of printing the whole graph, you can just print the number on the *n*th place.
 - It is also possible to the Fibonacci graph in a backward direction. Meaning that we start from infinity and then head over to one and finally zero. This is a bit hypothetical but it would be pretty cool to get answers from the generator like **infinite + x/n**.
-
-### Demos
-
-- In this version, you can first specify the number of elements (**nth value**) and the output will generate the Golden Spiral until that value only.
-- If you just wanted to generate the sequence instead of generating the Golden Spiral, you can refer to this version.
-- Ever wanted to count the number of Prime numbers in the Fibonacci Sequence? Here's a demo which can fetch that for you!
+- Ask for the number of elements (**nth value**) first, and draw the Golden Spiral up to that value only.
+- Print just the sequence, without the Golden Spiral.
+- Count how many of the numbers in the Fibonacci Sequence are prime.
 
 Happy Hacking ♥

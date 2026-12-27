@@ -1,11 +1,11 @@
 ---
 title: "Tamagotchi firmware: Set up the Arduino IDE"
-description: "First, install the [Arduino IDE](https://www.arduino.cc/en/software/)."
+description: "Install the Arduino IDE and get it ready for the board in your Tamagotchi."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi-firmware/set-up-the-arduino-ide.mdx"
-license: "No license in the source repo"
+license: none
 ysws: fallen
 topics: ["Hardware"]
 tags: ["xiao esp32-c3", "arduino"]

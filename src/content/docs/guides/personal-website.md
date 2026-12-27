@@ -1,6 +1,6 @@
 ---
 title: "Personal Website"
-description: "Make your first website from scratch"
+description: "Make your first website from scratch."
 type: workshop
 authors:
   - { name: "MaxWofford", github: "MaxWofford" }

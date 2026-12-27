@@ -9,13 +9,15 @@ If you're writing a guide and want to know which links work, read [Pictures, vid
 
 ## The pieces
 
-Three files do all of it.
+Three files do nearly all of it.
 
 `src/lib/embeds.ts` runs at build time. It takes the HTML of a page and returns new HTML. The comment at the top of the file lists every link it understands, so read that first.
 
 `src/components/Article.tsx` calls it. It turns the guide's Markdown into HTML with `src/lib/markdown.ts`, hands that to `embed()`, and gives the page the result. A guide's page also calls `embedFor()` on a guide's `slides` field, which is why a host that works in the body works for `slides` in the front matter too.
 
 `src/scripts/media.ts` runs in the browser. The markup from `embeds.ts` is mostly static, and this file brings it to life: it swaps a play button for the real player, draws PDF pages, turns 3D models and opens the picture viewer. The heavy parts load only when that kind of embed scrolls near the screen.
+
+The player for a workshop's slides, above the guide, is a component of its own: `src/components/Presenter.tsx`. `src/components/GuideEnd.tsx` reads `slides`, `slides_pdf`, `notes`, `poster`, `video` and `parts` from the front matter and hands them to it.
 
 The styles for all of it are in `src/styles/hackclub.css`, under the `embed` and `media` class names.
 

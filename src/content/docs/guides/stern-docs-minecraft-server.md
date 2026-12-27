@@ -5,7 +5,7 @@ topics: [Games]
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/minecraft-server.md
-license: "No license in the source repo"
+license: none
 ---
 
 A Minecraft server is a player or business-owned multiplayer game server for the 2011 Mojang Studios video game Minecraft. In this context, the term "server" often refers to a network of connected servers, rather than a single machine. Players can start their own server either by setting one up on a computer using software provided by Mojang, or by using a hosting provider so they can have their server run on dedicated machines with guaranteed uptime. The largest server is widely accepted to be the minigame server Hypixel, and previously, Mineplex.

@@ -1,6 +1,6 @@
 ---
 title: "Intro to Web Components"
-description: "An introduction to web components and custom elements"
+description: "Learn to make your own HTML elements with web components."
 type: workshop
 authors:
   - { name: "shmishtopher", github: "shmishtopher" }

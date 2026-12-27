@@ -54,7 +54,7 @@ The ATmega328 has 32 KB (with 0.5 KB occupied by the bootloader). It also has 2 
 
 ## Pin Mapping
 
-![](https://cdn.hackclub.com/01a28ff2-6400-7a92-815b-f2bb674d2552/1atmega168pinmap2.png)
+![The pins of the ATmega168 and the matching Arduino pins](https://cdn.hackclub.com/01a28ff2-6400-7a92-815b-f2bb674d2552/1atmega168pinmap2.png)
 
 ## Arduino IDE
 

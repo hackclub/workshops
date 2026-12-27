@@ -14,29 +14,15 @@ thumbnail: "https://cdn.hackclub.com/01a28fed-b827-743a-bd61-5b4bce6b923b/0scree
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop you'll learn how to make a painting application using HTML, CSS & JavaScript. Follow along with me and see how easy it is!
 
 ![final demo](https://cdn.hackclub.com/01a28fed-ad39-75b0-ac85-0cb4da9f00d9/0image.png)
-
-Live Demo
-<br>
-Source Code
 
 ## Set Up
 
 This workshop requires some basic knowledge of HTML, CSS, & JavaScript. Don’t worry if you get stuck at some point in the workshop, everything is explained the best way for you to understand!
 
-For this workshop we will use Replit, a free, online code editor. Create an HTML project there. Once your coding environment spins up, you should see this:
-
-![Setup](https://cdn.hackclub.com/01a28fe6-ea27-7fb3-aa44-d531409757ba/0image.png)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## HTML
 

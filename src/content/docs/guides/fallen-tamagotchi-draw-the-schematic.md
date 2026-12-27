@@ -1,11 +1,11 @@
 ---
 title: "Tamagotchi: Draw the schematic"
-description: "A **schematic** is like a wiring diagram: it describes which components should be connected to each other. It doesn't say where they'll be placed on the board, and it doesn't physically conn"
+description: "Draw the wiring diagram of your Tamagotchi in KiCad: the screen, buttons and battery."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi/schematic.mdx"
-license: "No license in the source repo"
+license: none
 ysws: fallen
 topics: ["Hardware"]
 tags: ["xiao esp32-c3"]
