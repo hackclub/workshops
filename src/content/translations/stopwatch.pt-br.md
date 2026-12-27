@@ -11,7 +11,7 @@ authors:
 Aposto que você já usou um cronômetro muitas vezes, seja para corridas ou apenas para se divertir! Você já se perguntou como seria legal se construíssemos nosso próprio cronômetro? Bem, hoje, vamos construir juntos um cronômetro simples e bonito!
 
 <a href="https://cronometro.biel42.repl.co/" target="_blank">
-<img src="https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/cronometro/img/project.png">
+<img src="https://cdn.hackclub.com/01a2b5ca-087c-7f12-bb47-8115dac98789/project.png">
 </a>
 
 Aqui está o [código fonte](https://repl.it/@biel42/cronometro#index.html) e a [demonstração ao vivo](https://cronometro.biel42.repl.co/).
@@ -34,7 +34,7 @@ Além disso, preparei um código inicial para que você possa começar. Basta ir
 
 Você deve ver algo como parecido com isto:
 
-![Starter Code](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/cronometro/img/0image.png)
+![Starter Code](https://cdn.hackclub.com/01a2b5ca-0524-777c-99f3-326db6a00479/0image.png)
 
 Clique no botão **FORK** na parte superior para começar a editar!
 
@@ -65,7 +65,7 @@ Dentro da div `principal`, adicionaremos uma tag `<p>` com uma classe de `tempo`
 
 Se você clicar **RUN**, verá que construímos um layout básico do nosso cronômetro!
 
-![Layout Básico](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/cronometro/img/1image.png)
+![Layout Básico](https://cdn.hackclub.com/01a2b5ca-05b8-7a05-a589-d89a551e0d49/1image.png)
 
 Agora, acrescentaremos alguns botões para o funcionamento de nosso cronômetro. Crie uma tag `<div>` abaixo da nossa tag `<p>` e adicione 3 botões dentro dela com o texto e a classe de `iniciar`, `parar` e `resetar` respectivamente.
 
@@ -102,7 +102,7 @@ Este é nosso código até agora:
 
 E isto é o que você verá quando clicar em **RUN**.
 
-![Saída esperada após escriver todo o código html](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/cronometro/img/2image.png)
+![Saída esperada após escriver todo o código html](https://cdn.hackclub.com/01a2b5ca-0670-754c-8671-3bdd52df6491/2image.png)
 
 Aqui está uma curiosidade engraçada: Você acabou de terminar de escrever o HTML!
 
@@ -245,7 +245,7 @@ Agora, sempre que alguém clicar no botão (iniciar), a função `iniciar()`ser�
 
 Vamos voltar ao nosso arquivo JavaScript e testá-lo!
 
-![Teste](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/cronometro/img/0test.gif)
+![Teste](https://cdn.hackclub.com/01a2b5ca-0708-719f-a47f-baefc9a9e06a/0test.gif)
 
 Hmm... Funciona, mas não como esperado. Existem 2 falhas.
 
@@ -441,7 +441,7 @@ function resetar() {
 
 Aqui está o projeto finalizado:
 
-![GIF do projeto finalizado](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/cronometro/img/1final.gif)
+![GIF do projeto finalizado](https://cdn.hackclub.com/01a2b5ca-07d9-7597-9e63-1e3e755522ce/1final.gif)
 
 ## Parte 4: Final
 

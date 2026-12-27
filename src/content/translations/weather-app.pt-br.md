@@ -12,7 +12,7 @@ Você é um iniciante em JavaScript e não sabe por onde começar? Se sim, você
 
 Aqui está como ficará a versão final:
 
-![app final](https://github.com/hack-club-brasil/v1/raw/main/docs/workshops/app-do-tempo/img/final.PNG)
+![app final](https://cdn.hackclub.com/01a2b5ca-dbad-7cfd-95e9-c13f74f3a2e9/final.PNG)
 
 O [código fonte](https://repl.it/@hcbjcentro/app-do-tempo) e a [demo](https://app-do-tempo.hcbjcentro.repl.co/) estão aqui.
 
@@ -32,7 +32,7 @@ Comece criando um [novo projeto HTML/CSS no repl.it](https://repl.it/languages/h
 
 Você deve ver três arquivos: `index.html`, `style.css`, e `script.js`.
 
-![tela no repl.it](https://github.com/hack-club-brasil/v1/raw/main/docs/workshops/app-do-tempo/img/inicio.PNG)
+![tela no repl.it](https://cdn.hackclub.com/01a2b5ca-e3b5-7536-9117-ed7200e8d83c/inicio.PNG)
 
 ## 3. Criando o esqueleto do app
 
@@ -586,7 +586,7 @@ Uhuuu! Terminamos de programar nosso aplicativo meteorológico e ele está pront
 
 Para ver o resultado, clique no botão verde `Run` no topo do seu projeto.
 
-![app](https://github.com/hack-club-brasil/v1/raw/main/docs/workshops/app-do-tempo/img/run.gif)
+![app](https://cdn.hackclub.com/01a2b5ca-ef65-7b76-9157-ecc91f1ffd37/run.gif)
 
 ## 6. Hackeando
 

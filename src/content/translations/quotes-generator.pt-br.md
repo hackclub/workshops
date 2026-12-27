@@ -10,7 +10,7 @@ authors:
 
 Neste workshop, vamos construir um gerador de citações aleatórias usando uma API no React. Ao final, você terá aprendido a lidar com APIs no React, bem como alguns conceitos interessantes como React Hooks!
 
-[![Gerador de Citações](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-citacoes/img/final.PNG)](https://pxm8s.csb.app/)
+[![Gerador de Citações](https://cdn.hackclub.com/01a2b5c9-f5b5-72f3-bc42-a665aa0fd349/final.png)](https://pxm8s.csb.app/)
 
 Esse é o [código final](https://codesandbox.io/s/gerador-de-citacoes-final-pxm8s).
 
@@ -80,7 +80,7 @@ Construímos uma UI bem básica para nosso projeto e tudo é autoexplicativo aqu
 
 Esta é a aparência de sua janela de preview:
 
-![Janela de preview](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-citacoes/img/preview.PNG)
+![Janela de preview](https://cdn.hackclub.com/01a2b5c9-f663-7bf3-84a7-f484dc5ddfe8/preview.png)
 
 ### 3) Chamada da API
 
@@ -180,7 +180,7 @@ Isso nos retornará o objeto que está no índice de `numAleatorio()`.
 
 Agora, apenas um objeto aleatório contendo a citação e o autor será armazenado dentro do estado `aspas`.
 
-![Apenas 1 citação sendo armazenada no estado](https://web.archive.org/web/20230518125300id_/https://cloud-7drh3ecj9.vercel.app/1image.png)
+![Apenas 1 citação sendo armazenada no estado](https://cdn.hackclub.com/01a2b5cb-a76d-74e5-a901-f881d0b1ba56/1image.png)
 
 Seu código até agora:
 
@@ -309,11 +309,11 @@ export default function App() {
 ```
 
 Este é o nosso projeto final:
-![Visualização final](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-citacoes/img/gifinal.gif)
+![Visualização final](https://cdn.hackclub.com/01a2b5c9-f827-78b3-8211-bd25a03fe40d/gifinal.gif)
 
 Yay! Acabamos! Aprendemos como lidar com APIs no React e construímos um gerador de citações aleatórias simples, mas muito massa!!
 
-![Yaaaay](https://media.giphy.com/media/TdfyKrN7HGTIY/giphy.gif)
+![Yaaaay](https://cdn.hackclub.com/01a2b48f-dc36-72ca-92b9-4c2fc7342573/giphy.gif)
 
 ## Parte 4: O Fim
 

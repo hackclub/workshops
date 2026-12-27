@@ -13,7 +13,7 @@ authors:
 
 La razón por la que te estoy mostrando esto, ¡es porque tú vas a crear tu propia montaña con Python!🐍🚀
 
-![Impresionado g.i.f](https://media.giphy.com/media/5p2wQFyu8GsFO/giphy.gif)
+![Impresionado g.i.f](https://cdn.hackclub.com/01a2b487-4833-705c-9d87-8d48d12ec689/giphy.gif)
 
 [Demo final y código](https://repl.it/@ShiveshSingh/Mtbrunoplot)
 
@@ -193,7 +193,7 @@ plt.show()
 
 ## Hackear
 
-![Felicitaciones g.i.f](https://web.archive.org/web/20250921043638id_/https://cloud-1th3ydnib.vercel.app/2workshop_happy.gif)
+![Felicitaciones g.i.f](https://cdn.hackclub.com/01a2b5cb-86a9-755a-b364-76e3f211fb89/2workshop_happy.gif)
 
 Ahora que has explorado cómo hacer una montaña 3D básica, las posibilidades son infinitas. Los verdaderos científicos de datos usan Python, junto con las herramientas que usaste en este taller, para hacer visualizaciones de datos complejas. Aquí hay algunos ejemplos que se me ocurrieron y que puedes probar, ¡pero trata de encontrar algunas cosas interesantes que puedas hacer además de estas!
 
@@ -204,7 +204,7 @@ Ahora que has explorado cómo hacer una montaña 3D básica, las posibilidades s
   - [Demo imagen](https://cdn.hackclub.com/019c258c-64fb-75a2-b87a-12bc7cf63b83/0screenshot_2021-01-10_at_15.24.00.png)
   - [Código](https://repl.it/@ShiveshSingh/Surface-Plot-3D#main.py)
 - Ejemplo 3, utilizando bucles, una lista y una función seno para hacer una gráfica de isolínea.
-  - [Demo imagen](https://web.archive.org/web/20250921043640id_/https://cloud-iwpkargvc.vercel.app/1screenshot_2021-01-10_at_15.25.30.png)
+  - [Demo imagen](https://cdn.hackclub.com/01a2b5be-4cd6-7e83-b57d-47d5a928047f/1screenshot_2021-01-10_at_15.25.30.png)
   - [Código](https://repl.it/@ShiveshSingh/3D-Contour-Plot#main.py)
 
 ¡Feliz hackeo!

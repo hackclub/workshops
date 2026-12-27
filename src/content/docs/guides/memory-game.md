@@ -139,11 +139,11 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     {
       name: '5',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/55.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-1bd6-7495-a877-70ecd4f3d89d/55.png'
     },
     {
       name: '6',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/06.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-3f08-7032-a3c8-a7a5a298aaba/06.png'
     },
     {
       name: '1',
@@ -163,11 +163,11 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     {
       name: '5',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/55.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-1bd6-7495-a877-70ecd4f3d89d/55.png'
     },
     {
       name: '6',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/06.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-3f08-7032-a3c8-a7a5a298aaba/06.png'
     }
   ]
 
@@ -191,8 +191,8 @@ Now we have to create four constants as:
 ```js
 const board = document.querySelector('.board')
 const result = document.querySelector('#score')
-const placeholder = 'https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png'
-const blank = 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/6blank.png'
+const placeholder = 'https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png'
+const blank = 'https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png'
 ```
 
 Now create a function `createBoard()` and loop over through elements in `cardArray` using `for` loop and add cards to our game board.
@@ -242,7 +242,7 @@ The function we created finally, will be:
 
 ```js
 const board = document.querySelector('.board')
-const placeholder = 'https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png'
+const placeholder = 'https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png'
 
 // create game board
 function createBoard() {
@@ -334,8 +334,8 @@ function flipCard() {
 
   const board = document.querySelector('.board')
   const result = document.querySelector('#score')
-  const placeholder = "https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png"
-  const blank = "https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/6blank.png"
+  const placeholder = "https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png"
+  const blank = "https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png"
   var cardsClicked = []
   var cardsClickedId = []
   var cardsMatched = []
@@ -454,8 +454,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const board = document.querySelector('.board')
   const result = document.querySelector('#score')
-  const placeholder = "https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png"
-  const blank = "https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/6blank.png"
+  const placeholder = "https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png"
+  const blank = "https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png"
   var cardsClicked = []
   var cardsClickedId = []
   var cardsMatched = []

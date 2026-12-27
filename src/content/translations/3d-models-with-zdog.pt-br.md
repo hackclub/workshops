@@ -123,7 +123,7 @@ Este código atualiza e renderiza nossa ilustração da Zdog que foi declarada n
 
 Agora vamos clicar no botão **Run** para ver o que acontece...
 
-![Render imagem](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/modelos-3d/img//cubo-cinza.png)
+![Render imagem](https://cdn.hackclub.com/01a2b5c9-d65a-7f8a-a7cc-639233596a7f/cubo-cinza.png)
 
 Parabéns, você acabou de fazer seu primeiro modelo 3D... Sim, talvez não seja o que você estava esperando. Vamos consertar isso animando-o.
 
@@ -157,7 +157,7 @@ Explicação:
 
 Agora você pode clicar em run novamente!
 
-![modelo animado](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/modelos-3d/img//cubo.gif)
+![modelo animado](https://cdn.hackclub.com/01a2b5c9-d702-7d6b-93b8-b4d71da9e154/cubo.gif)
 
 Incrível, não é?
 
@@ -220,7 +220,7 @@ new Zdog.Box({
 
 Ao executarmos estas poucas linhas, conseguiremos isto:
 
-![quadrado vermelho](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/modelos-3d/img//quadrado-hc.gif)
+![quadrado vermelho](https://cdn.hackclub.com/01a2b5c9-d79f-7d44-ac45-4688d4a52656/quadrado-hc.gif)
 
 Ficou perfeito! Agora vamos criar a letra h, para isso vamos precisar de mais 3 caixas:
 

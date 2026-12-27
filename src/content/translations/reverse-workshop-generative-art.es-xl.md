@@ -29,7 +29,7 @@ Algunos tips:
 
 Clic en "Ejemplos" y luego "Canvas Starter"
 
-<img width="1204" alt="Ventana de Ejemplos" src="https://user-images.githubusercontent.com/27078897/141502840-742144d2-8b45-4254-8e87-d4bad254a74e.png">
+<img width="1204" alt="Ventana de Ejemplos" src="https://cdn.hackclub.com/01a294f2-933c-7616-b89e-15e8bcf491ab/141502840-742144d2-8b45-4254-8e87-d4bad254a74e.png">
 
 ## Ejemplos
 
@@ -37,7 +37,7 @@ Clic en "Ejemplos" y luego "Canvas Starter"
 
 Copie fragmentos de código de estos ejemplos para componer su dibujo.
 
-<img width="1185" alt="Pagina de Ejemplos" src="https://user-images.githubusercontent.com/27078897/141502874-ae243edd-2c53-46bf-a31c-d437d1a343ae.png">
+<img width="1185" alt="Pagina de Ejemplos" src="https://cdn.hackclub.com/01a294f2-93b8-70e9-b634-e1af3fb40c8a/141502874-ae243edd-2c53-46bf-a31c-d437d1a343ae.png">
 
 Si tienes problemas para conseguir algo interesante puedes echar un vistazo a [este ejemplo](https://hackclub.github.io/live-editor/?file=rec0dC5MA1jcNF7hP). Pero, **advertido**, esto puede estropear parte de la diversión de descubrir cómo hacerlo tú mismo.
 

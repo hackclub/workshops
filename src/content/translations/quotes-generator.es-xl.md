@@ -180,7 +180,7 @@ Esto nos retornará el objeto que se encuentra en el índice retornado por `rand
 
 Ahora solo un objeto aleatorio que contiene la frase y el autor será almacenado en nuestra variable de estado `quotes`.
 
-![Solo una frase se guarda en estado](https://web.archive.org/web/20230518125300id_/https://cloud-7drh3ecj9.vercel.app/1image.png)
+![Solo una frase se guarda en estado](https://cdn.hackclub.com/01a2b5cb-a76d-74e5-a901-f881d0b1ba56/1image.png)
 
 <details><summary>Tu código hasta ahora se debería ver así:</summary>
 
@@ -266,7 +266,7 @@ Cada que le demos clic al botón, la función `getQuotes()` será llamada y reto
 
 ¡Wow! ¡Acabas de escribir un código alucinante!
 
-![Mind blowing!](https://media.giphy.com/media/OK27wINdQS5YQ/giphy.gif)
+![Mind blowing!](https://cdn.hackclub.com/01a2b5ca-4809-7583-9ffe-052b0bd6e58f/giphy.gif)
 
 <details><summary>El Código Final:</summary>
 
@@ -315,7 +315,7 @@ Así es como se ve nuestro proyecto:
 
 ¡Acabamos! Aprendimos cómo manejar APIs en React y construimos un simple pero increíble generador de frases aleatorias.
 
-![Celebración](https://media.giphy.com/media/TdfyKrN7HGTIY/giphy.gif)
+![Celebración](https://cdn.hackclub.com/01a2b48f-dc36-72ca-92b9-4c2fc7342573/giphy.gif)
 
 ## Parte 4: El Final 
 

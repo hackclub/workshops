@@ -41,7 +41,7 @@ setLegend([jogador, bitmap`...`]);
 
 `setLegend` nos permite configurar um sprite para nosso personagem. Podemos clicar em `bitmap` para abrir o editor de pixel e desenhar uma arte para nosso sprite.
 
-![Editor de Bitmap](https://user-images.githubusercontent.com/27078897/197604643-2a59cc85-5a07-446d-95b3-d9be844b62c0.gif)
+![Editor de Bitmap](https://cdn.hackclub.com/01a294f2-a47e-7873-8096-31a32a11937f/197604643-2a59cc85-5a07-446d-95b3-d9be844b62c0.gif)
 
 O bitmap é armazenado como uma string. Para dar uma olhada, clique na pequena seta ao lado do número da linha. Você pode minimizá-lo clicando na área novamente.
 
@@ -148,7 +148,7 @@ const niveis = [map`.`];
 ```
 No momento, temos apenas um nível, então vamos fazer algo com ele! Clique em `map` para abrir o editor de mapas. **Certifique-se de clicar em executar** para carregar a legenda antes de editar o mapa.
 
-![Editor de Mapa](https://user-images.githubusercontent.com/27078897/197605676-4c1e7a9b-3acc-41f5-a958-8e15dc55ba91.gif)
+![Editor de Mapa](https://cdn.hackclub.com/01a294f2-a5c8-7354-afed-38b8ab8478c2/197605676-4c1e7a9b-3acc-41f5-a958-8e15dc55ba91.gif)
 
 Para definir o mapa para que o jogador possa vê-lo, use `setMap`, outra função fornecida pelo Sprig.
 
@@ -204,7 +204,7 @@ onInput("d", () => {
 });
 ```
 
-![onInput demo](https://user-images.githubusercontent.com/27078897/197607562-15d0146f-329c-4b90-ac91-584d1290528e.gif)
+![onInput demo](https://cdn.hackclub.com/01a294f2-a72d-7003-8cd0-dee91fbbd7ad/197607562-15d0146f-329c-4b90-ac91-584d1290528e.gif)
 
 Agora, ao clicar em "Run", você poderá mover o jogador com `w`, `a`, `s` e `d`! No momento, o jogador pode atravessar pela parede e pela caixa. Vamos consertar isso.
 
@@ -220,7 +220,7 @@ setSolids([jogador, caixa, parede]);
 
 Agora esses sprites não vão se sobrepor.
 
-![setSolids demo](https://user-images.githubusercontent.com/27078897/197606834-9c3c3e48-84bd-49a3-938e-43eea8ea05ce.gif)
+![setSolids demo](https://cdn.hackclub.com/01a294f2-a8a7-7816-b5d8-2a69a4e2654b/197606834-9c3c3e48-84bd-49a3-938e-43eea8ea05ce.gif)
 
 Queremos que o jogador empurre caixas, então vamos usar `setPushables` do Sprig:
 
@@ -234,7 +234,7 @@ O argumento passado para `setPushables` significa que todo sprite do tipo `jogad
 
 Vamos experimentar agora!
 
-![setPushables demo](https://user-images.githubusercontent.com/27078897/197606970-76f14b26-b3b2-44dd-ac96-a3459613a7b9.gif)
+![setPushables demo](https://cdn.hackclub.com/01a294f2-aa12-7fc1-9db4-c48d8904fde3/197606970-76f14b26-b3b2-44dd-ac96-a3459613a7b9.gif)
 
 ## Condição de vitória
 
@@ -277,7 +277,7 @@ j.p.
 ];
 ```
 
-![Win condition demo](https://user-images.githubusercontent.com/27078897/197607684-45683107-fb28-4900-95ff-cd0b1b69c1f5.gif)
+![Win condition demo](https://cdn.hackclub.com/01a294f2-abf1-7e8d-b405-4ed09a089311/197607684-45683107-fb28-4900-95ff-cd0b1b69c1f5.gif)
 
 Legal!
 
@@ -350,21 +350,21 @@ Depois de baixar o arquivo, você precisa carregá-lo na galeria do Sprig para q
 
 Comece inscrevendo-se em uma [conta] do GitHub (https://github.com/signup). Depois de criar uma conta, vá para o [repositório Sprig](https://github.com/hackclub/sprig) e clique em "Fork" no canto superior direito. Você será redirecionado para uma página semelhante a esta:
 
-![Fork Sprig](https://sprig.hackclub.com/screenshots/fork.png)
+![Fork Sprig](https://cdn.hackclub.com/01a2b495-9c03-7c9c-add8-f74bbcdda710/fork.png)
 
 Depois de fazer fork do repo, abra a pasta `games` dentro do seu fork e clique no botão "Add file" que você verá no canto superior direito e, em seguida, em "Upload file":
 
-![Add file to fork](https://sprig.hackclub.com/screenshots/upload.png)
+![Add file to fork](https://cdn.hackclub.com/01a2b495-a3bc-7951-b210-f3b148fd6d75/upload.png)
 
 Você pode adicionar o arquivo do jogo e, em seguida, rolar para baixo e clicar em "Commit file".
 
 Se você quiser adicionar uma thumbnail ao seu jogo na galeria, você pode! Por padrão, será o primeiro mapa do seu jogo. Se você quiser mudar isso, você pode. Basta tirar uma captura de tela do seu jogo no formato PNG, ir para a pasta `img` dentro da pasta `games` e, em seguida, fazer o upload da imagem lá. Verifique de nomear seu arquivo de imagem com o nome de arquivo do seu jogo!
 
-![Add thumbnail to fork](https://sprig.hackclub.com/screenshots/thumbnail.png)
+![Add thumbnail to fork](https://cdn.hackclub.com/01a2b495-acad-710e-9925-f938cbcbf83c/thumbnail.png)
 
 A última coisa a fazer é abrir um pull request, que irá atualizar a galeria oficial com o seu jogo. Na página principal do seu fork, clique em "Contribute", depois em "Open Pull Request" e "Create Pull Request". Nomeie sua pull request com o nome do seu jogo e, na caixa de descrição, escreva uma descrição do seu jogo e sua experiência de codificação.
 
-![Open pull request in fork](https://sprig.hackclub.com/screenshots/contribute.png)
+![Open pull request in fork](https://cdn.hackclub.com/01a2b495-b60c-78bf-8ee8-ee05b0366bce/contribute.png)
 
 Quando terminar, clique em "Create Pull Request"! Vamos dar uma olhada no seu jogo e, assim que for aprovado, seu jogo aparecerá na galeria!
 

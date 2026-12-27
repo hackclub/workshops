@@ -11,7 +11,7 @@ authors:
 Neste workshop, você aprenderá como criar seu próprio Mundo VR usando a [A-Frame](https://aframe.io/), uma estrutura web para construir experiências 3D/AR/VR.
 
 Aqui está a [demo ao vivo](https://mundo-vr.hcbjcentro.repl.co) e o [código fonte](https://repl.it/@hcbjcentro/Mundo-VR) de que estamos fazendo:
-![VR World](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/mundos-vr/img/DEMO.png)
+![VR World](https://cdn.hackclub.com/01a2b5ca-0a85-7dc3-8f6c-0b338af56390/DEMO.png)
 
 ## Instalação
 
@@ -100,7 +100,7 @@ Detalhando:
 
 Depois de importarmos a imagem de um chão e clicarmos em `run`, veremos um belo chão renderizado.
 
-![Chão renderizado](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/mundos-vr/img/recording.gif)
+![Chão renderizado](https://cdn.hackclub.com/01a2b5be-1f02-7bdf-a225-4bd6fd7ac666/0screen_recording_2020-11-16_at_6.36.26_pm.gif)
 
 Mas nosso projeto parece meio entediante, então vamos corrigir ele adicionando modelos 3d. Há duas maneiras de fazer isso:
 1. Criando modelos 3D nós mesmos.
@@ -118,7 +118,7 @@ Vamos explicar isso:
 
 *Nota: A A-frame usa um sistema de coordenadas à direita e usa como unidade de distância o medidor (m)*
 
-![Caixa primitiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/mundos-vr/img/0box.gif)
+![Caixa primitiva](https://cdn.hackclub.com/01a2b5be-2149-7028-a96c-b97db0bbb9c4/0box.gif)
 
 Agora, podemos usar a caixa que acabamos de criar como pai e depois criar várias crianças primitivas.
 
@@ -139,7 +139,7 @@ Vamos explicar isto:
 2. Depois criamos 2 caixas azuis com metade da altura das 2 caixas pretas, e então movemos estas caixas dentro da coordenada y.
 3. Finalmente, criamos outra caixa com a largura do filho pai e a altura das caixas pretas, depois elas foram movidas nas coordenadas y e z.
 
-![Cadeira renderizada](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/mundos-vr/img/0chaor.gif)
+![Cadeira renderizada](https://cdn.hackclub.com/01a2b5be-2311-7c8f-8621-18773738562f/0chaor.gif)
 
 Com este método você pode fazer quase tudo o que quiser, é só utilizar a imaginação. Agora, vou lhe mostrar como importar um modelo 3D.
 
@@ -238,7 +238,7 @@ Vamos explicar isso:
 
 Isto é o que o código acima renderiza:
 
-![Texto renderizado](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/mundos-vr/img/eihackclub.gif)
+![Texto renderizado](https://cdn.hackclub.com/01a2b5ca-0b6d-7c99-aba8-5017e0614426/eihackclub.gif)
 
 E é isso para o workshop de hoje :)
 

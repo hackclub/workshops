@@ -10,7 +10,7 @@ authors:
 
 O Jogo da Velha é um jogo que a maioria de nós já jogou quando estávamos entediados na aula. É também um desafio clássico de programação quando se aprende uma nova linguagem. Por mais complicado que possa parecer no início, na verdade é bastante fácil de codificar e leva menos de 80 linhas.
 
-![GIF mostrando o jogo Jogo da Velha rodando em um terminal](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-velha/img//jogando.gif)
+![GIF mostrando o jogo Jogo da Velha rodando em um terminal](https://cdn.hackclub.com/01a2b5ca-0904-71c8-9cfa-8c64ac842b79/jogando.gif)
 
 Neste workshop, faremos o Jogo da Velha em Python, e você poderá jogar com um amigo usando o terminal.
 
@@ -121,7 +121,7 @@ def PegarNumero():
 ```
 Agora você pode ir em frente e executar a função para ver se ela filtra corretamente as entradas inválidas.
 
-![Código pegando números entre 1 e 9](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-velha/img//testando-input.PNG)
+![Código pegando números entre 1 e 9](https://cdn.hackclub.com/01a2b5ca-096f-7d8f-a94f-636ebabd2701/testando-input.png)
 
 ## O loop principal
 
@@ -147,7 +147,7 @@ Precisamos de um loop para executar o jogo, pois haverá até 9 rodadas (uma par
 
 Ambos os jogadores devem agora ser capazes de colocar um sinal em seus turnos. 
 
-![Código recebendo entrada de ambos os jogadores](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-velha/img//turnos.PNG)
+![Código recebendo entrada de ambos os jogadores](https://cdn.hackclub.com/01a2b5ca-0a06-7259-a618-a2b9cb867d40/turnos.png)
 
 Mas, nunca verificamos se um jogador ganhou ou se os jogadores ficaram sem jogadas. Vamos agora fazer isso a seguir.
 
@@ -158,7 +158,7 @@ Esta é a parte mais emocionante do jogo, vamos descobrir qual jogador ganha. H�
 Há algumas maneiras possíveis de verificar se ganhamos. Um dos truques mais comuns é ter uma matriz de possíveis combinações vencedoras, que como você provavelmente já pode adivinhar, seria uma longa lista de matriz com 8 combinações. Em seguida, cruzá-la com nosso tabuleiro para encontrar uma combinação. Enquanto isso funciona, não é nem eficiente nem divertido. 
 O que vamos usar é um [quadrado mágico](https://pt.wikipedia.org/wiki/Quadrado_m%C3%A1gico) ✨. É uma grade quadrada de números que quando somados em linhas ou colunas ou na diagonal, sempre somam um número mágico. Que, em nosso caso, será 15. Esta foto da Wikipedia ilustra bem:
 
-![https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Magicsquareexample.svg/1280px-Magicsquareexample.svg.png](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Magicsquareexample.svg/1280px-Magicsquareexample.svg.png)
+![https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Magicsquareexample.svg/1280px-Magicsquareexample.svg.png](https://cdn.hackclub.com/01a2b495-c325-7226-b341-4d62cbabd83c/1280px-Magicsquareexample.svg.png)
 
 Podemos colocar todos os números inteiros no quadrado sequencialmente em uma matriz, e somar os valores de `X` e `O` no `tabuleiro` para ver se eles soma 15. Quem conseguir 15 primeiro é o vencedor. 
 

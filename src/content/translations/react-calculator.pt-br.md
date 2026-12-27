@@ -193,7 +193,7 @@ export default Botao;
 
 Você está se saindo muito bem até agora! Recomendo que você relaxe e faça uma pausa de 5 minutos!
 
-![Um sapo bonito relaxando como eu lhe disse](https://media.giphy.com/media/9u1J84ZtCSl9K/giphy.gif)
+![Um sapo bonito relaxando como eu lhe disse](https://cdn.hackclub.com/01a2b495-405e-7f60-9be0-f9a561c7ba06/giphy.gif)
 
 ### 3) Criando o componente 'App'.
 
@@ -290,7 +290,7 @@ Agora, sua janela de preview deve estar assim:
 
 Agora acabamos a UI de nossa calculadora! Agora tudo o que resta é fazer as funções apropriadas para que nossa calculadora funcione, bem como passar as `props` apropriadas para os `Botoes`!
 
-![Woohoo, você fez um ótimo trabalho!](https://media.giphy.com/media/3NtY188QaxDdC/giphy.gif)
+![Woohoo, você fez um ótimo trabalho!](https://cdn.hackclub.com/01a2b495-4c81-7640-b28c-b0007944e7dc/giphy.gif)
 
 ## 4) Criando as funções de nossa calculadora.
 
@@ -355,7 +355,7 @@ Se todas as condições se revelarem falsas, finalmente ela atualizará o estado
 
 Caraca, essa foi complicadinha! Espero que você tenha entendido o que e por que escrevemos este código.
 
-![WOAH!!!](https://media.giphy.com/media/3o6ZtmGkSCwGWQNTOg/giphy.gif)
+![WOAH!!!](https://cdn.hackclub.com/01a2b487-56a3-7bde-a980-43740c23fac0/giphy.gif)
 
 Agora, faremos uso da biblioteca `mathjs` que, se você olhar nas dependências do projeto, ela já está instalada para você. Só precisamos importá-la em nosso projeto e as funções de dentro dela estarão prontas para uso.
 
@@ -459,7 +459,7 @@ Com isso, terminamos de construir nossa calculadora!! 🥳🥳
 
 Você deve estar muito orgulhoso de ter construído esta calculadora incrível!
 
-![yay](https://media.giphy.com/media/xUPGcMzwkOY01nj6hi/giphy.gif)
+![yay](https://cdn.hackclub.com/01a2b487-60e3-7f10-805c-03600b6aa45b/giphy.gif)
 
 Certifique-se de criar uma conta no CodeSandbox para salvar esta criação ou você vai perdê-la 😧.
 
