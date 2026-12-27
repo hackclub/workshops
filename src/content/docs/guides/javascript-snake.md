@@ -15,18 +15,10 @@ thumbnail: "https://cdn.hackclub.com/01a28fec-4841-72c5-83f1-9bb71dcbc668/0javas
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Snake is addicting. We've all played the game on those tiny flip phones and as programmers, wondered the internal logic of them. But it turns out that creating one is a super easy thing to do! This workshop exists to teach you how to create your own **customizable** snake game that works smooth and looks good! **Are you excited???**
 
 ### What you'll build
-Here's a demo on what you'll be building. Also, the final code and the final demo:
+Here's what you'll be building:
 
 ![Final game screenshot](https://cdn.hackclub.com/01a28fec-4841-72c5-83f1-9bb71dcbc668/0javascript_snake_cover.png)
 
@@ -34,23 +26,70 @@ Here's a demo on what you'll be building. Also, the final code and the final dem
 Although *technically*, there aren't any prerequisites, this workshop will be a whole lot more fun if you have a basic understanding of HTML, CSS, and JavaScript. But don't worry if you don't, because we all learn by doing! We'll also be using Bootstrap which as a CSS styling framework.
 
 ### What this workshop will cover, and what it won't
-Workshops get really boring when they're absurdly long, so we'll be focusing on just JavaScript for most of it. However, we'll go over the starter template for clarification.
+Workshops get really boring when they're absurdly long, so we'll be focusing on just JavaScript for most of it. The page and its styles are ready for you to paste in, and we'll go over them first.
 
-### And finally... your IDE
-An IDE (Integrated Development Environment) is just fancy speak for where your code will run. We'll be using Replit as our IDE because...  
-1. It saves your code in the cloud
-2. All you need is an internet connection and a web browser
-3. It's really easy to fork from
+## Let's begin, shall we?
 
-## Lets begin, shall we?
+### Step 0: Get the starter template
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
-### Step 0: ~~Stealing~~ Forking the starter template
-Yeah, I lied. Before we begin coding, we need to fork (copy) the starter template. Here's how ...
-1. Navigate to the Starter Template
-2. Edit anything and the template will be copied as one of your repls
-3. Click on the run button to run the website, and click on the "open in a new tab" button on the right of the url inside the repl's output.
+Then replace what's in them with these three:
 
-You can make a change now, like changing the pages title in the ```<title>``` tag or adding a random space. Another option is to wait until we start coding JavaScript!
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>JS Snake</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2"
+      crossorigin="anonymous" />
+    <!-- Link to our style.css stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="snake-container" class="snake-container container">
+      <div class="d-flex justify-content-between">
+        <span id="score">Score: 0</span>
+        <span id="length">Length: 1</span>
+      </div>
+      <canvas id="snake-canvas"></canvas>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+```css title="style.css"
+:root {
+  --beige: #f5f5dc;
+}
+
+.snake-container {
+  margin-top: 30px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: var(--beige);
+}
+
+#snake-canvas {
+  background-color: white;
+}
+```
+
+```js title="script.js"
+'use strict';
+
+let snakeContainer = document.getElementById('snake-container');
+let snakeCanvas = document.getElementById('snake-canvas');
+let scoreDisplay = document.getElementById('score');
+let lengthDisplay = document.getElementById('length');
+
+snakeCanvas.width = snakeContainer.offsetWidth - 60;
+snakeCanvas.height = snakeCanvas.width / 2.5;
+```
+
+Save, and you should see a beige box with a score, a length and an empty white field in it.
 
 ### Step 1: Slaughter all confusion
 We need to eliminate any confusion that stems from the starter template. To do that, I'll go over the individual files one by one.
@@ -59,7 +98,7 @@ We need to eliminate any confusion that stems from the starter template. To do t
 HTML stands for **Hyper Text Markup Language** and is used for defining the **basic structure and content** of a web page. HTML consists of opening tags followed by closing tags. Inside the two tags, we add in our content. We use HTML to define a ```<div>``` (container) for our snake game and ```<span>```/```<svg>``` elements for the play button and stats. Now lets go over it!
 
 
-- ```html <!DOCTYPE html>``` tells the browser to render the file as an HTML document
+- `<!DOCTYPE html>` tells the browser to render the file as an HTML document
 - Inside ```<html lang="en">``` is where all of our content goes
 - Inside the ```<head>``` tag is where content that is more geared towards accessiblity, metadata, and the title. It is not visible on the page, except for the title.
 - Finally, the ```<body>``` houses the visible part of our program and everthing that is rendered on page load. We add JavaScript after definining our HTML elements to avoid errors orginiating from accidently accessing an HTML element before it has been loaded, and to make our pages load vital components first.
@@ -93,7 +132,7 @@ Finally, we add an HTML ```<canvas>``` element. I want to give special attention
 
 ![Image of HTML Canvas coordinate system](https://cdn.hackclub.com/01a28fec-4ad4-7750-a8e4-e6754f93d4c7/0canvas_example.png)
 
-The last elements are the ```<script>``` tags with a ```src``` attribute defining the url. The first three are Bootstrap's required scripts and the last one refers to ours.
+The last element is the ```<script>``` tag, with a ```src``` attribute that points to our own `script.js`.
 
 #### The CSS file
 CSS stands for Cascading Style Sheets and defines how the HTML elements look to the user. CSS syntax looks like this:
@@ -262,7 +301,7 @@ Finally, we change the ```innerHTML``` properties of our score and length elemen
 
 Finally, add ```render();``` immediately after ```let moveDirection = null;```. This calls the function for an initial render, and we'll remove it later.
 
-That's it for this milestone! You should have a render working with score and length variables. Be sure to check milestone-1 for accuracy. 
+That's it for this milestone! You should have a render working with score and length variables. If nothing shows, open the console: a typo shows up there in red. 
    
 ### Milestone 2
 In this milestone we'll make our ```main()``` function and begin adding the components of our main loop!
@@ -403,9 +442,9 @@ All this does is makes a ```oppositeDirection``` variable to decide where the sn
 ### And we're done!
 
 
-Congrats! You can check the final code for accuracy and mess around with the result. Fiddle colors, add custom CSS, the choice is yours! If you need inspiration, here are some extensions you can try making:
-- The snake game with a play button. You don't have to refresh to play again. Here's the demo
-- The snake game with added sounds!. Whenever the snake bumps into something or eats food it plays a sound! Here's the demo
-- Rainbow colors. Right now our snake is looking a bit bland.... Why don't we add rainbow colors to it??? Plus, we'll make it flash!!! Here's the demo
+Congrats! Now mess around with the result. Fiddle colors, add custom CSS, the choice is yours! If you need inspiration, here are some extensions you can try making:
+- The snake game with a play button. You don't have to refresh to play again.
+- The snake game with added sounds! Whenever the snake bumps into something or eats food it plays a sound!
+- Rainbow colors. Right now our snake is looking a bit bland.... Why don't we add rainbow colors to it??? Plus, we'll make it flash!!!
 
 Feel free to ping me with any questions/concerns on Slack (@Gurshan), or [my github](https://github.com/GurshanBrar). Show off your creations in #ship too!

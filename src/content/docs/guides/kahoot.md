@@ -57,12 +57,16 @@ On the day, load the slideshow from [here](https://workshop-deck-playground.hack
 
 Run the slideshow through, make sure to give the attendees time to type out their code. 
 
-Make sure that the students **fork** the starter repo at: https://hack.af/kahoot-repl
+Before they start, make sure that every student has [a Node.js project](/guides/place-to-code/#nodejs), and has run this in its terminal:
+
+```sh
+npm install kahoot.js-updated
+```
 
 When you reach the `Let's give it a go!` slide, pass your students the Kahoot code and let them run their programs. 
 Load up Kahoot's reports tab and show the student's scores.
 
-Then comes the challenge section. Begin by doing as the slides instruct. However, if you find the students are struggling load up the starter repl and add the following code:
+Then comes the challenge section. Begin by doing as the slides instruct. However, if you find the students are struggling add the following code to `index.js`:
 
 ```javascript
 const Kahoot = require("kahoot.js-updated"); 
@@ -108,10 +112,10 @@ Have students write this code for themselves and then run a demo by providing yo
 
 Lastly, run the hacking section for students and do a demo for them. Be prepared to support the students.
 
-Here are some samples:
+Here are some ideas. Only try them on games you started yourself:
 
-- [Spam Kahoot with loads of new users](https://repl.it/@sampoder/spam-kahoooot), it repeats the join command 100 times or up until we get rate limited by Kahoot.
-- [Send the Rick Roll lyrics to Kahoot](https://repl.it/@sampoder/rickroll-kahoot), it has a string of the song lyric and then splits that into an array and then loops over that array and joins with the username being a song lyric line.
-- [A Custom Kahoot CLI](https://repl.it/@sampoder/kahoot-custom-client), when a new question comes in it presents the choice and then takes in user input for the answer.
+- Fill your own Kahoot with loads of new users. It repeats the join command 100 times or up until we get rate limited by Kahoot.
+- Send the Rick Roll lyrics to Kahoot. It has a string of the song lyric and then splits that into an array and then loops over that array and joins with the username being a song lyric line.
+- A Custom Kahoot CLI. When a new question comes in it presents the choice and then takes in user input for the answer.
 
 Hope you enjoyed! Message me (@sampoder) on Slack if you need help / have feedback :D

@@ -15,27 +15,13 @@ thumbnail: "https://cdn.hackclub.com/01a28fe9-97fc-7c28-8f72-c3db4e9ab140/0scree
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Create the dice rolling simulation of your dreams with this workshop by using Python and the turtle library. It's cool even if you don't play DND! Maybe you just like rolling dice?
 
 <img src="https://cdn.hackclub.com/01a28fe9-97fc-7c28-8f72-c3db4e9ab140/0screenshot__1424_.png" width="900" alt="Dice Rolling Example">
 
-Final demo and code
-
 ## Getting started
 
-We're going to use Replit, a free, online coding environment, to create the project.
-
-Create a new Python repl by going to Replit
-
-<img src="https://cdn.hackclub.com/01a28fe9-9a6a-7a7e-995b-2bfa563f5ede/0screenshot__1423_.png" width="600" alt="Python Repl">
+[Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
 
 ## Initial Statements
 
@@ -111,7 +97,7 @@ The `dice.py` file that we imported earlier and will create in a moment is used 
 
 Create the `dice.py` file as shown below. We're gonna put all of our fancy dice functions in this file.
 
-<img src="https://cdn.hackclub.com/01a28fe9-9de4-7ff7-9bce-01d6c67c0313/0screenshot__1421_.png" width="600" alt="Python Repl">
+<img src="https://cdn.hackclub.com/01a28fe9-9de4-7ff7-9bce-01d6c67c0313/0screenshot__1421_.png" width="600" alt="An empty file called dice.py, next to main.py">
 
 ```py
 import turtle

@@ -15,17 +15,11 @@ thumbnail: "https://cdn.hackclub.com/019e02ff-fd17-7f05-8b52-a74814961a7d/unknow
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Have you ever wondered how to build a clock? Have you ever wanted to build your own clock but didn't because it was hard? Well, today I'm going to show you how to build one and you know what? It's very simple!
 
 It will look something like this (But make sure you do add some custom CSS) :
 
 ![homepage](https://cdn.hackclub.com/01a28ff0-bafe-7881-98d8-67b74aa65001/image.png)
-
-Here's the live demo and final code.
 
 
 ## Part 1: Prerequisites
@@ -95,7 +89,7 @@ This is what your code should look like so far:
 <html>
   <head>
     <meta charset="utf-8" />
-    <title>repl.it</title>
+    <title>JavaScript Clock</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
   </head>
   <body>
@@ -530,13 +524,7 @@ setDate()
 
 ## Part 5: The End
 
-If your editor asks you to create an account, make sure you do so to save this wonderful piece of creation!
-
-The screenshots below show how Repl.it account sign-up looked when this was written:
-
-![Image](https://cdn.hackclub.com/01a28ff0-d3f0-76bf-a006-7df65edcdb89/image.png)
-
-![Image](https://cdn.hackclub.com/01a28ff0-d788-7dd2-b682-056d26e90ead/image.png)
+To share your clock, [put it online](/guides/place-to-code/#put-your-page-online).
 
 If you still face difficulties in signing up watch [this](https://www.youtube.com/watch?v=Mtqp4CUepk0).
 

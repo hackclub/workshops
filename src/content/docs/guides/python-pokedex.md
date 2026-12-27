@@ -16,23 +16,15 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Have you ever wanted to play a Pokemon game in your terminal? In this workshop, we'll learn about file and exception handling, random sampling, and code organization!
 
 [Final code](https://github.com/ryanchou-dev/Pokemon_Game)
 
 ## Setting up
 
-You can [install Python locally](https://www.python.org/downloads/) on your computer or use Replit, a free, online IDE, to write the code for this project. Start a new Python file here.
+[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
 
-Once you have your Python file open, let's import three libraries!
+In your Python file, let's import three libraries!
 
 ```py
 import random as rand

@@ -15,31 +15,18 @@ thumbnail: "https://cdn.hackclub.com/01a28ff1-5013-772f-8ce9-b8cf363b3fec/0image
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, you're going to make a colorful spinning wheel with your own custom content, in 20 minutes!
-
-Here's the live demo and the final code.
 
 ![Final Output of our Workshop](https://cdn.hackclub.com/01a28ff1-3893-79e5-a8cc-7608896b66a5/0final.png)
 
 ^^^ If you will follow this workshop strictly then you will make something like the above picture, but feel free to add up your imaginations with patterns and colors and you will end up with something better than this. So let's begin. 😁✨
 
 # Part 1: Prerequisites
-* An account on an online code editor (optional)
 * Basic knowledge of HTML, CSS and JavaScript would be helpful but is not necessary to continue further.
 
 # Part 2: Setup
 ## Setting up our code environment
-In this workshop, we'll be using a free, online code editor, such as [vscode.dev](https://vscode.dev).
-
-Create a new HTML project to get started.
-
-![Default Code](https://cdn.hackclub.com/01a28ff1-3aff-731a-8b3c-efda3015fd9a/0default-file.png)
-
-^ Right now your page will look like this.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 # Part 3: Inspecting The Default Files 
 Here on the left side in the files section, you can see 3 files that are:

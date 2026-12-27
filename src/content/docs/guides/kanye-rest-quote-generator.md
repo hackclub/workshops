@@ -15,10 +15,6 @@ imported: true
 last_checked: 2026-12-21
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 So you listened to "Mercy", "Flashing Lights" and "FourFiveSeconds". Now you're looking for inspiration from Kanye? Yeah me too!! In this workshop, you will build a Kanye quote generator. By the end of this workshop, you will learn how to do three things:
 
 - Fetch from an API using web requests
@@ -35,7 +31,7 @@ Flask is a web application framework for Python. With it, you can super-easily b
 
 ## Getting started
 
-The original hosted starter project is no longer linked. Create a new Replit Python project or a folder on your computer. Add `main.py`, `templates/index.html`, and `static/style.css` as the steps below introduce them. For a local project, install the two Python packages with `python -m pip install flask requests`; after the last step, run `python main.py` and open the local address Flask prints.
+[Set up Python](/guides/place-to-code/#python) and make a folder for the project. Add `main.py`, `templates/index.html` and `static/style.css` as the steps below introduce them. In a terminal in that folder, [turn on a place for packages](/guides/place-to-code/#add-a-package) and run `python -m pip install flask requests`.
 
 ### But where's the data?
 
@@ -119,7 +115,7 @@ def index():
 
 ![present](https://cdn.hackclub.com/01a28fea-f843-720f-96c0-12daa176b229/0garfield.gif)
 
-By default, Flask looks for any HTML files you pass to the `render_template` function in a folder called `templates`. On the sidebar on the left of your repl, click on the folder called `templates` to open it. Then, open the `index.html` file inside it. You should see the following code:
+By default, Flask looks for any HTML files you pass to the `render_template` function in a folder called `templates`. Make a folder called `templates`, and make the `index.html` file inside it. You should see the following code:
 
 ```html
 <!DOCTYPE html>
@@ -282,7 +278,7 @@ This starts Flask's development server and binds it to all network interfaces on
  
 </details>
 
-To see what you made, click the green "Run" button at the top of your repl.
+To see what you made, run `python main.py` in your terminal and open the address it prints.
 
 Yay!!! You did it!!!!
 

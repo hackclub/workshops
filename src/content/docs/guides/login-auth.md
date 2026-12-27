@@ -21,13 +21,6 @@ You will make something like this 👇
 
 ![live gif](https://cdn.hackclub.com/01a29d47-f2b1-7a24-9304-865aa37ba2cd/loginv2.gif)
 
-[Check out this demo of the final product!](https://Loginauth.tanishqsoni.repl.co)
-
-You can test out the demo site using the following credentials:
-
-- Email: `login@authentication.com`
-- Password: `password`
-
 ### Getting Started 🚀
 
 To get started, you should have a basic knowledge of:
@@ -119,23 +112,17 @@ Then click on `Add User` and add an `Email` and `Password` for that user. Once d
 
 ## Designing a webpage 🖊️
 
-First, you need to set up a coding environment. I suggest you use [Repl.it](https://repl.it) as it sets everything for you with just one click.
-
-To get started, go to [https://repl.it/languages/html](https://repl.it/languages/html).
-
-It looks like this 👇
-
-<a href="https://repl.it/languages/html" target="_blank"><img src="https://cdn.hackclub.com/01a29d48-074a-779b-af5b-13f99e202fd6/c2.png" alt="Repl page" ></a>
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ### Coding Part </>
 
 #### HTML
 
-When you take a look at the `index.html` file in your repl you'll see the `<html>` tag which is the root of the HTML file. Inside the `<html>` tag you'll see the `<body>` tag. This is the main body of the HTML file and contains all the content for our webpage.
+When you take a look at the `index.html` file you'll see the `<html>` tag which is the root of the HTML file. Inside the `<html>` tag you'll see the `<body>` tag. This is the main body of the HTML file and contains all the content for our webpage.
 
 You will also find lines like:
 
-- `<link href="style.css" rel="stylesheet" type="text/css">`, which links your CSS file (`style.css`) with the HTML.
+- `<link rel="stylesheet" href="style.css" />`, which links your CSS file (`style.css`) with the HTML.
 - `<script src="script.js"></script>`, which links your JavaScript file (`script.js`) with the HTML. It should be placed just above closing body tag `</body>`.
 
 In the `<body>` tag, you need to create two divisions. The first division is for the login page and the second is for the logout page.
@@ -211,10 +198,10 @@ So here is what your HTML code should look like so far:
 
 As you can see, both divisions are being displayed on the same page. You need to display the second division after the user successfully logged-in as it contains the logout button.
 
-For that, you need to use JavaScript. But before moving on, remember you saved some lines of JavaScript code from Firebase? They should look something like this:
+For that, you need to use JavaScript. But before moving on, remember you saved some lines of JavaScript code from Firebase? They should look something like this. If Firebase gave you code with `import` in it, use only the part inside `firebaseConfig` and copy the rest from here:
 
 ```html
-<script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script>
   // Your web app's Firebase configuration
   var firebaseConfig = {
@@ -234,20 +221,20 @@ For that, you need to use JavaScript. But before moving on, remember you saved s
 Here is an **important** step, look at very first line of code:
 
 ```html
-<script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 ```
 
-This will give you an error, as it only loads the Firebase library. So for that, add the line below under that first line.
+This only loads the main part of Firebase. We also need the part that signs people in, so add the line below under that first line.
 
 ```html
-<script src="https://www.gstatic.com/firebasejs/4.8.1/firebase.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 ```
 
 After adding it, your code should look like this:
 
 ```html
-<script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-app.js"></script>
-<script src="https://www.gstatic.com/firebasejs/4.8.1/firebase.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script>
   // Your web app's Firebase configuration
   var firebaseConfig = {
@@ -288,8 +275,8 @@ Here is your final HTML code:
       <h3>YAYYY! You successfully logged-in using Firebase.....</h3>
       <button onclick="logout()">Logout</button>
     </div>
-    <script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-app.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/4.8.1/firebase.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
     <script>
       // Your web app's Firebase configuration
       var firebaseConfig = {
@@ -311,7 +298,7 @@ Here is your final HTML code:
 
 #### JavaScript
 
-The javaScript is in the `script.js` file present in your repl just below the `index.html` file. JavaScript handles the logic of your webpage.
+The javaScript is in the `script.js` file next to the `index.html` file. JavaScript handles the logic of your webpage.
 
 Here you only have to write a small amount of JavaScript code because Firebase has some pre-defined methods for authentication. Checkout [Firebase Documentation on web authentication](https://firebase.google.com/docs/auth/web/start) for more information.
 
@@ -502,7 +489,7 @@ As you can see, the main goal of this workshop is completed here. To make your w
 
 #### CSS
 
-The `style.css` file present in your repl just below `script.js` gives styles and designs to your webpage.
+The `style.css` file next to `script.js` gives styles and designs to your webpage.
 
 You just need to:
 
@@ -524,15 +511,13 @@ body {
 }
 ```
 
-This way you can add styles to divisions, ids, and the whole webpage. Inspect my [CSS file](https://repl.it/@tanishqsoni/Loginauth#style.css).
+This way you can add styles to divisions, ids, and the whole webpage.
 
 You can select different colors from a [color picker](https://www.google.com/search?q=color+picker) to give your webpage a cool colorful look.
 
 If you need help regarding the various keywords used in CSS you can go through the [CSS documentation](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference).
 
 Yayyy 🎊! You are done!!
-
-Take a look at the [final code](https://repl.it/@tanishqsoni/Loginauth).
 
 ## Hooray!🎉
 
@@ -552,25 +537,16 @@ Here are some examples 👇
 - `Email verification` feature.
 - `Anonymous Login` feature so a user can visit the page without login.
 
-### ⭐ Live examples with code
+### ⭐ How to do each of them
 
 #### Create Account
 
-In this feature, you can type an email and password of your choice and click on `create an account`.
-
-- [Live example](https://loginauthcreateaccount.tanishqsoni.repl.co/)
-- [Code](https://repl.it/@tanishqsoni/loginauthcreateaccount)
+In this feature, you can type an email and password of your choice and click on `create an account`. The method is [`createUserWithEmailAndPassword`](https://firebase.google.com/docs/auth/web/password-auth#create_a_password-based_account).
 
 #### Email verification
 
-In this feature, you can send a verification email to verify your account after login.
-
-- [Live example](https://loginauthemailverification.tanishqsoni.repl.co/)
-- [Code](https://repl.it/@tanishqsoni/Loginauthemailverification)
+In this feature, you can send a verification email to verify your account after login. The method is [`sendEmailVerification`](https://firebase.google.com/docs/auth/web/manage-users#send_a_user_a_verification_email).
 
 #### Anonymous Login
 
-In this feature, you can log in anonymously without entering an email or password.
-
-- [Live example](https://loginauthanonymous.tanishqsoni.repl.co/)
-- [Code](https://repl.it/@tanishqsoni/Loginauthanonymous)
+In this feature, you can log in anonymously without entering an email or password. The method is [`signInAnonymously`](https://firebase.google.com/docs/auth/web/anonymous-auth).

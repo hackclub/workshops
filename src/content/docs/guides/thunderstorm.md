@@ -15,7 +15,11 @@ imported: true
 ---
 Ever wanted your own private, portable thunderstorm?
 
-Well I have, so I built one—[check it out here](https://thunderstorm--polytrope.repl.co).
+Well I have, so I built one—[check it out here](/demos/thunderstorm/).
+
+:::caution[Flashing lights]
+This project flashes the whole screen, several times in a row. Skip it, or make the flash dimmer and slower, if flashing lights can hurt you or somebody who'll see it.
+:::
 
 ![Example of this project](https://cdn.hackclub.com/01a29d4b-fd18-74c0-b625-3e748ae5e684/0storm_tree.gif)
 
@@ -27,13 +31,17 @@ All you need is three simple parts:
 
 Plus some simple JavaScript to flash the background and play thunder when you click.
 
-**[Click here](https://repl.it/@polytrope/thunderstorm-starter) to begin.**
+To begin, [set up a web page](/guides/place-to-code/#a-web-page) in a folder on your own computer. You only need the `index.html`. Then save these three sounds in the same folder (right-click, then choose to save the link):
+
+- [rain.mp3](/demos/thunderstorm/rain.mp3)
+- [thunder_start.mp3](/demos/thunderstorm/thunder_start.mp3)
+- [thunder_sprites.mp3](/demos/thunderstorm/thunder_sprites.mp3)
 
 (Tech used: Basic HTML/CSS, `setTimeout`, Howler, `Math.random`)
 
 ## Let’s Make a Sky
 
-To start, I’ve given you some audio clips, an image, and a basic HTML file with 3 parts:
+To start, replace everything in your `index.html` with these 3 parts:
 
 ```html
 <style>
@@ -59,7 +67,7 @@ We’ll use the `body` element as our sky. Let’s give it some color in our `st
 </style>
 ```
 
-Now if you hit Run, you should see a dark blue sky.
+Now if you refresh the page, you should see a dark blue sky.
 
 ## Make it Flash
 
@@ -73,7 +81,7 @@ Now let’s use js to make the sky change colors.
 </script>
 ```
 
-Run the site—the background should immediately turn white.
+Refresh the page—the background should immediately turn white.
 
 We want each click to trigger a flash, so let’s create a `flashOn` function and “call” (trigger) it whenever we click anywhere in the window.
 
@@ -130,7 +138,7 @@ function flashOn() {
 }
 ```
 
-Now hit Run, click the sky, and you should get a flash!
+Now refresh, click the sky, and you should get a flash!
 
 ## Make it Rain
 
@@ -233,13 +241,13 @@ So your full script should look like…
 </script>
 ```
 
-Now if you hit Play and click the sky, the rain should start after a single flash—just make sure your sound is on!
+Now if you refresh and click the sky, the rain should start after a single flash—just make sure your sound is on!
 
 ## Make it Storm
 
 Okay, now let's turn up the storminess with a big thunderclap at the start.
 
-First we create a new Howl for "thunder_start.mp3", and a `playBigThunder` function that does exactly what is sounds like.
+First we create a new Howl for "thunder_start.mp3", and a `playBigThunder` function that does exactly what it sounds like.
 
 ```html
 <script>
@@ -275,7 +283,7 @@ function click() {
     firstClick = false
 
     // Play the starting thunder after a 1000ms delay
-    setTimeout(thunderStart.play, 1000)
+    setTimeout(playBigThunder, 1000)
   }
 }
 ```
@@ -284,11 +292,11 @@ function click() {
 
 For everything after the first click, let's play a randomized thunder sound.
 
-I packed four random thunder sounds into one file called "thunder_sprites.mp3". Go ahead and listen to it in the Files section on the left side of your repl.it project.
+I packed four random thunder sounds into one file called "thunder_sprites.mp3". Go ahead and listen to it: it's in your project's folder.
 
 Each sound is 8 seconds long; so 0–8s is Thunder A, 8–16s is Thunder B, and so on. I broke the sound up into 4 "sprites" so the computer loads one file instead of four.
 
-Let's create a Howl for "thunder_sprites.mp3" with an option called `sprites`, which gives the time range for each thunder sound in milliseconds.
+Let's create a Howl for "thunder_sprites.mp3" with an option called `sprite`, which gives the start and the length of each thunder sound in milliseconds.
 
 We'll also create a function called `playRandomThunder`, which does exactly what it sounds like. This function uses `Math.random()`, which provides a random number between 0 and 1. It also uses `Math.floor()`, which rounds a number down.
 
@@ -306,9 +314,9 @@ We'll also create a function called `playRandomThunder`, which does exactly what
     // Four sprites, each 8 seconds
     sprite: {
       a: [0, 8000],
-      b: [8000, 16000],
-      c: [16000, 24000],
-      d: [24000, 32000]
+      b: [8000, 8000],
+      c: [16000, 8000],
+      d: [24000, 8000]
     },
     volume: 0.5
   })
@@ -340,7 +348,7 @@ function click() {
     firstClick = false
 
     // Play the starting thunder after a 1000ms delay
-    setTimeout(thunderStart.play, 1000)
+    setTimeout(playBigThunder, 1000)
   }
   // Otherwise, play thunder after a random delay between 2000ms and 5000ms
   else {
@@ -350,7 +358,7 @@ function click() {
 }
 ```
 
-Now if you hit Play and click the sky, you will get randomized thunder sounds!
+Now if you refresh and click the sky, you will get randomized thunder sounds!
 
 Your full script should look like this:
 
@@ -376,9 +384,9 @@ Your full script should look like this:
     // Four sprites, each 8 seconds
     sprite: {
       a: [0, 8000],
-      b: [8000, 16000],
-      c: [16000, 24000],
-      d: [24000, 32000]
+      b: [8000, 8000],
+      c: [16000, 8000],
+      d: [24000, 8000]
     },
     volume: 0.5
   })
@@ -504,7 +512,7 @@ In our `style` section, we’ll set this `div` to be:
 </style>
 ```
 
-Now if you hit Run, you should see a "landscape”—which is really just a black box.
+Now if you refresh, you should see a "landscape”—which is really just a black box.
 
 Let's put something _on_ the landscape now. I used a picture of a tree, which I copied out of an old xkcd comic (thanks Randall Munroe!).
 
@@ -514,7 +522,7 @@ But _you_ should use something of your own choosing! Code is creative—think ab
 
 ![Example of this project with a Mystery Emoji](https://cdn.hackclub.com/01a29d4d-df9c-7425-a3b7-24e6574d0048/1storm_poo.gif)
 
-Drag/drop the image into your repl.it window to upload it into your project. Name the file something like "thing.png" or "thing.jpg" (whatever the original file was—probably .png or .jpg—use that).
+Put the image in your project's folder. Name the file something like "thing.png" or "thing.jpg" (whatever the original file was—probably .png or .jpg—use that).
 
 Then add an image to your HTML (`<img>`), name it "thing", and:
 
@@ -549,7 +557,5 @@ That’s it y’all. You got yourself a storm.
 
 _Sources:_
 
-- _[Thanks to BlueDelta on freesound.org for the heavy thunder sound.](https://freesound.org/people/BlueDelta/sounds/446753/)_
-- _[Thanks to inchadney on freesound.org for the rain sound.](https://freesound.org/people/inchadney/sounds/104390/)_
-- _[Thanks to 99sounds.org for the smaller thunderclap sounds.](http://99sounds.org/rain-and-thunder/)_
-- _[Thanks to Randall Munroe of xkcd for the tree image.](https://xkcd.com/1110/)_
+- The three sounds are made by a computer, because the recordings this project started with are gone. If you want the real thing, listen to [BlueDelta's heavy thunder](https://freesound.org/people/BlueDelta/sounds/446753/) and [inchadney's rain](https://freesound.org/people/inchadney/sounds/104390/) on freesound.org.
+- [Thanks to Randall Munroe of xkcd for the tree image.](https://xkcd.com/1110/)

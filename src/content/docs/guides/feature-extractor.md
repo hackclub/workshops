@@ -14,21 +14,78 @@ imported: true
 ---
 ![The finished feature extractor app classifying video](https://cdn.hackclub.com/01a29d47-d5e0-7e52-a256-7f17f3c4c309/1main.gif)
 
-[Demo](https://feature-extractor--jajoosam.repl.co) ⏯️ [Code](https://feature-extractor--jajoosam.repl.co/__repl) 👨‍💻 [Video Walkthrough](https://feature-extractor--jajoosam.repl.co/demo.mp4) 🎦
-
 Machine Learning is a super cool way to build AI apps - but I won't lie, it is a lot of math. Luckily, thanks to [ml5.js](https://ml5js.org) - we don't need to spend months understanding ML, we can apply it and develop some cool uses in our app within just a few hours 😄
 
 This is a guide to build a feature extractor - something that can get a video stream from your webcam and predict what it sees, once it is trained with a little bit of data - just like in the video above!
 
-## 🍴 Forking the frontend
+## 🍴 Setting up the frontend
 
 I don't want to waste too much of your time with the frontend I used for this app - I think it'd be much better if I skipped right to the JavaScript, and logic.
 
-You should fork this repl - [https://repl.it/@jajoosam/feature-extractor-start](https://repl.it/@jajoosam/feature-extractor-start) - so that you have the HTML already there! It's essentially just a few `div`s for holding the video and some other text, along with some buttons to control our app!
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. Copy these two into them. It's essentially just a few `div`s for holding the video and some other text, along with some buttons to control our app!
+
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Feature extractor</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Feature extractor</h1>
+
+    <!-- The webcam goes in here -->
+    <div id="video"></div>
+
+    <!-- Each button adds a picture to its category, and counts them -->
+    <div class="buttons">
+      <button id="red">🔴 <span id="redCount">0</span></button>
+      <button id="blue">🔵 <span id="blueCount">0</span></button>
+    </div>
+
+    <!-- How the training is going -->
+    <p id="info">Add about 20 pictures to each category, then train.</p>
+
+    <button id="train">Train 🚋</button>
+    <button id="predict" style="display: none">Predict 🔮</button>
+
+    <!-- p5.js, ml5.js and then our own code -->
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.min.js"></script>
+    <script src="https://unpkg.com/ml5@0.12.2/dist/ml5.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+```css title="style.css"
+body {
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+#video video {
+  max-width: 100%;
+  border-radius: 12px;
+}
+
+.buttons {
+  margin: 16px 0;
+}
+
+button {
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 12px;
+  background: #222;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+```
 
 I've commented everything (except the CSS 😛) - so you should be able to go through the frontend and understand the basic layout of the app in a few minutes. Once you're done, head over to `script.js`
-
-![The starter project open in Replit](https://cdn.hackclub.com/01a29d47-e0b0-7405-b423-ffb55a251216/3replit-ui-screenshot.png)
 
 ## ✏️ Declaring the variables
 
@@ -151,7 +208,7 @@ With `.mousePressed()` we're defining what happens when any of these buttons are
 
 - Increase the count by 1, using the `++` operator
 - Capture the current frame from the webcam video and add it to the classifier, with `classifier.addImage()`. These images are used to train the model to know the difference between an image that's for switching to a red background and an image that's for switching to a blue background.
-- Update the count on our app by changing the button's text, with `.html()`
+- Update the count on our app by changing the number in the button, with `.html()`
 
 Next up, we have this whole block - where we train the classifier itself:
 
@@ -214,9 +271,7 @@ function gotResults(err, result) {
 }
 ```
 
-That's all the code we have to write to build the example feature extractor. I highly recommend going through the final code so that you can see how everything fits together well - I know there are quite a few functions too keep track of, but I've commented everything to make it easier 😅
-
-[https://repl.it/@jajoosam/feature-extractor](https://repl.it/@jajoosam/feature-extractor)
+That's all the code we have to write to build the example feature extractor. I highly recommend going through your code once more so that you can see how everything fits together well - I know there are quite a few functions too keep track of, but I've commented everything to make it easier 😅
 
 Now go ahead, try it out! Here are some things I did to see if the feature extractor would work (it did!) 👇
 
@@ -239,12 +294,10 @@ Here are a few ideas 💡
 
 ## 👨‍🏫 what else is there?
 
-ml5.js can do crazy things! You can integrate image classification into your own app [like I did](https://repl.it/talk/challenge/male-A-scavenger-hunt-with-image-classification/10185), find similar words which fit into a text, get a precise skeleton of human bodies and even transfer the styles in images - look at what my picture looks like, when composed with the style of a cool painting 🖌️
+ml5.js can do crazy things! You can integrate image classification into your own app, find similar words which fit into a text, get a precise skeleton of human bodies and even transfer the styles in images - look at what my picture looks like, when composed with the style of a cool painting 🖌️
 
 ![mepaint](https://cdn.hackclub.com/01a29d48-0098-7635-9151-fc4600b8283e/2painted-sam.png)
 
 You should take a look at the many [examples on the ml5.js website](https://ml5js.org/docs/quick-start) - or take a look at [Dan Shiffman's videos on ml5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YPSwT06y_AEYTqIwbeam3y), he covers loads of things you can do with it - and explains everything with a ton of energy. I highly recommend watching his videos on the [Coding Train](https://www.youtube.com/user/shiffman) YouTube!
 
 If you have any questions or need any help with a project you're building, feel free to ping @jajoosam on the hackclub slack :)
-
-> _A big thank you to repl.it for allowing us to republish this workshop!_

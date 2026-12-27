@@ -14,19 +14,9 @@ time: "45 minutes"
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 We can read all the content on websites, but wouldn't it be cool if we could automatically read specific data from websites whenever you wanted? If this interested you, this workshop is for you. I will be showing you how to use webscraping to create a tool that can gather current COVID data and displays it as text.
 
 *Note: not all webpages can be read using this technique. If data is loaded in using ajax or after the inital page request this method may not work.*
-
-Final Result and Code
 
 ![Terminal output with covid data](https://cdn.hackclub.com/01a28fef-f757-7179-af4e-1b5e5f59c65b/0screen_shot_2021-01-13_at_4.01.40_pm.png)
 
@@ -35,13 +25,13 @@ You should have a basic understanding of **HTML** and **Python** and how to use 
 
 ## Setup
 
-We will be using Replit, an online code editor that allows you to write and run code from any computer!
+[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
 
-Spin up a Python3 repl.
+Before we can start coding, we need a couple of packages. In a terminal in your project's folder, [turn on a place for them](/guides/place-to-code/#add-a-package) and run:
 
-Before we can start coding, we need to install a couple of external libraries. Follow the image below to find where to add the packages. Once in this menu you will need to install `beautifulsoup4`, `requests`, and `lxml`.
-
-![Repl.it packages menu](https://cdn.hackclub.com/01a28fef-fa09-762c-b9c1-a43752f0f3ab/0ezgif.com-video-to-gif.gif)
+```sh
+python -m pip install beautifulsoup4 requests lxml
+```
 
 #### What each package does
  `requests` is a Python library which makes it very easy to request a webpage. Requesting a webpage means we give the `requests` library a url and it returns all the HTML from the url we provide.

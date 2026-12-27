@@ -16,23 +16,15 @@ imported: true
 last_checked: 2026-12-19
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 <img src="https://cdn.hackclub.com/01a28ff0-836b-7f48-8577-55f3c47341aa/0screenshot__1406_.png" width="900" alt="Snowman Example">
 
 Have you ever had a dream where you used Python's turtle library to draw snowmen to your computer screen that you can control with your keyboard? Probably not (it would be really weird if you did) but who cares because that's what we're going to make today! It's cool I swear. Let's create your own scalable snowmen to move around the screen!
 
 <img src="https://cdn.hackclub.com/01a2b495-2181-7f18-bcc6-745015c9728b/693c5ec302f67ef040ad65f21bb25684.gif" width="380" alt="Snoopy Winter Gif">
 
-Final Demo and Code
+## Setting up
 
-# Code Editor Setup
-
-We're going to use an online code editor, such as [vscode.dev](https://vscode.dev), to create the project. Think of it as writing code and running it on a website.
-
-Create a new Python project in your editor.
+[Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
 
 ## Initial Statements
 

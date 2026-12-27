@@ -17,48 +17,18 @@ Ever wanted a todo list that's simple, easy, and integrated into your favorite m
 
 Today, we'll be creating a Slack bot that maintains a todo list using [Bolt.js](https://slack.dev/bolt-js/) and [Node.js](https://nodejs.org/)
 
-Here's the [final code](https://github.com/khrj/hackclub-workshops/tree/main/showcase/TodoSlackApp). A live demo is available as "@Todo Bot" on the [Hack Club Slack](https://hackclub.com/slack/).
+Here's the [original code](https://github.com/khrj/hackclub-workshops/tree/main/showcase/TodoSlackApp). It was written for an online editor that no longer has a free plan, so it starts up and stores its lists a little differently from what you'll build here.
 
 If you get stuck anywhere in this workshop, feel free to ask me questions! I'm @KhushrajRathod.
 
 ## Part 1: Preparing your environment
-### Part 1.1: Preparing repl.it
+### Part 1.1: Preparing Node.js
 
-Today we'll be using repl.it. Repl.it is an online code editor that we can use so we don't have to download a lot of stuff or resort to _Notepad/TextEdit_. Think of it as Google Docs, but for code (and also much more fun :D).
+[Set up a Node.js project](/guides/place-to-code/#nodejs) on your own computer. Then add Bolt, by running this in the terminal:
 
-Follow these steps:
-
-- Open https://repl.it/
-- Click "Sign up"
-
-![Arrow to sign up button on top right](https://cdn.hackclub.com/01a2b495-41b3-7389-88ba-54849d766989/9signup-step1.png)
-
-- Fill in some details
-
-![Arrow to "Username", "Email" and "Password" fields in center of screen](https://cdn.hackclub.com/01a2b495-5383-71c1-905e-dacefc6e187d/0signup-step2.png)
-
-- You now have a Repl.it account! Next, click "New repl"
-
-![Arrow to New repl button on the top left](https://cdn.hackclub.com/01a2b495-6e49-79e2-bf6a-f8d8f119b229/6new-step1.png)
-
-- Search for "Node.js" in the search box, click "Node.js" and click "Create repl".
-
-![Find node.js in the search box](https://cdn.hackclub.com/01a2b495-91df-720a-b99b-2b818ef4ad69/0screenshot_2020-11-16_at_1.29.29_pm.png)
-
-- You now have a Node.js repl setup successfully
-
-![Arrow pointing to preview URL on top right of repl.it](https://cdn.hackclub.com/01a2b495-a273-7d42-bd4f-94769c07dff0/3copyurlfromreplit.png)
-
-#### Repl.it basics
-
-<video muted autoplay loop controls>
-    <source src="https://cdn.hackclub.com/01a2b5bf-6a44-7433-86a4-ea757993225c/0repl.it_basics.mp4" type="video/mp4">
-    <ul>To add a file, click "Add file" in the top left and give it a name</ul>
-    <ul>To write code, simply start typing in the code editor in the center of the screen</ul>
-    <ul>To run code, click Run and refresh your page preview</ul>
-    <ul>To format your code, click "auto-format" in the top-center of the screen</ul>
-    <ul>To reload your page preview, click "Refresh" in the top-center of the screen</ul>
-</video>
+```sh
+npm install @slack/bolt
+```
 
 ### Part 1.2: Getting Slack tokens
 
@@ -72,14 +42,19 @@ Follow these steps:
 
 ![Arrow pointing to "Create App"](https://cdn.hackclub.com/01a2b495-dac7-7219-8b15-d9a9c8f17e20/0createslackappdetails.png)
 
+- Go to "Socket Mode" in the sidebar and turn it on. Slack asks for a token name, anything will do. Copy the token you get, it starts with `xapp-`. We'll need this later.
+
+Socket Mode lets your bot connect to Slack, instead of Slack having to find your computer on the internet.
+
 - Inside Basic Information, go to "Add features and functionality" and click "Slash Commands"
 
 ![Arrows pointing to various places: 1. "Basic Information" on left sidebar, 2. "Add features and functionality" and 3. "Slash commands" in the dropdown](https://cdn.hackclub.com/01a2b495-ef51-79f7-a4af-c5347007b0c7/2basicinfo-features-slashcommands.png)
 
 - Click "Create new command" and fill in the details for your command:
     - Command: /todolist (Note: If you're using the hackclub workspace, you'll need to use a different name for your command, such as /yournametodolist)
-    - Request URL: https://yourappname.yourusername.repl.co/slack/events where `yourappname` is your repl's name and `yourusername` is your repl.it username. For e.x., my repl's name is TodoSlackApp and my repl.it username is KhushrajRathod, so my request URL is https://TodoSlackApp.KhushrajRathod.repl.co/slack/events
     - Short Description: Show your todo list
+
+The picture also has a Request URL. You won't see that field, because Socket Mode doesn't need one.
 
 ![Filled in details](https://cdn.hackclub.com/01a2b495-fcf2-7d0d-89e7-546aa368f1cb/4createnewcommand.png)
 
@@ -87,7 +62,7 @@ Follow these steps:
 
 #### Challenge
 
-Create two more commands, /todolistadd and /todolistremove. Use the same request URL, you may add a description and usage hint as you please.
+Create two more commands, /todolistadd and /todolistremove. You may add a description and usage hint as you please.
 
 ---
 
@@ -99,9 +74,7 @@ Create two more commands, /todolistadd and /todolistremove. Use the same request
 
 ![Three scopes present, commands, chat:write and chat:write.public](https://cdn.hackclub.com/01a2b5ca-7288-704b-82fe-b0e8819dbb73/0scopes.png)
 
-- Scroll back to the top of "OAuth & Permissions" and click "Add to Workspace". Slack will ask you to authenticate with your workspace, once you're done with that you should be able to see a Bot User OAuth Access Token, copy that -- we'll need this later.
-
-- Next, go back to "Basic Information" in the sidebar, scroll down to "App Credentials" and click "Show" next to Signing Secret. Copy the signing secret too -- we'll need this later.
+- Scroll back to the top of "OAuth & Permissions" and click "Install to Workspace". Slack will ask you to authenticate with your workspace, once you're done with that you should be able to see a Bot User OAuth Token that starts with `xoxb-`, copy that -- we'll need this later.
 
 We've finished setting up the Slack API side of our app!
 
@@ -109,27 +82,28 @@ We've finished setting up the Slack API side of our app!
 
 ## Part 2: Programming the bot backend
 
-Head back to repl.it and open your Repl so we can get started! First, create a new file named ".env" (without quotes). This file will contain your signing secret and bot token, as `.env` is not visible to people viewing / forking your repl.
+Head back to your project so we can get started! First, create a new file named `.env`. This file will contain your two tokens. Add `.env` to your `.gitignore`, so it never ends up on GitHub: anyone with these tokens can control your bot.
 
-Inside `.env`, define your variables as follows (replace yourbottoken and yoursigningsecret with the tokens you copied above):
+Inside `.env`, define your variables as follows (replace yourbottoken and yourapptoken with the tokens you copied above):
 
-```ini
+```ini title=".env"
 SLACK_BOT_TOKEN=yourbottoken
-SLACK_SIGNING_SECRET=yoursigningsecret
+SLACK_APP_TOKEN=yourapptoken
 ```
 
-This file will automatically be injected by repl.it into process.env in Node.js. Open the `index.js` file, and add the following:
+Open the `index.js` file, and add the following:
 
 ```js
 const { App } = require('@slack/bolt')
 
 const app = new App({
-    signingSecret: process.env.SLACK_SIGNING_SECRET,
     token: process.env.SLACK_BOT_TOKEN,
+    appToken: process.env.SLACK_APP_TOKEN,
+    socketMode: true,
 })
 
 async function main () {
-    await app.start(process.env.PORT || 3000)
+    await app.start()
 
     app.command('/todolist', async ({ command, ack, say }) => {
         await ack()
@@ -152,7 +126,13 @@ Explanation:
     1. Acknowledge that command (Slack requires you to acknowledge all requests - otherwise it displays a "Timed out" error to the user)
     2. Reply with "Hello!"
 
-Run your Repl, and open a channel in your Slack workspace. Try running `/todolist` -- You should see "Hello!" as a response from the bot.
+Run your bot. The first part of this command puts your tokens into `process.env`:
+
+```sh
+node --env-file=.env index.js
+```
+
+Then open a channel in your Slack workspace. Try running `/todolist` -- You should see "Hello!" as a response from the bot.
 
 ### Challenge
 
@@ -166,12 +146,13 @@ Here's how your code should look now:
 const { App } = require('@slack/bolt')
 
 const app = new App({
-    signingSecret: process.env.SLACK_SIGNING_SECRET,
     token: process.env.SLACK_BOT_TOKEN,
+    appToken: process.env.SLACK_APP_TOKEN,
+    socketMode: true,
 })
 
 async function main () {
-    await app.start(process.env.PORT || 3000)
+    await app.start()
 
     app.command('/todolist', async ({ command, ack, say }) => {
         await ack()
@@ -194,16 +175,29 @@ async function main () {
 main()
 ```
 
-To store users' todo lists, we'll be using the [repl.it database](https://docs.repl.it/misc/database). Repl.it provides a handy client for the database to use with Node.js.
+To store users' todo lists, we'll be using a file called `todos.json`. Your bot makes it the first time somebody adds something.
 
-- First, import the library and create a client (at the very top of your file)
+- First, add two functions that read and write the file (at the very top of your `index.js`)
 
 ```js
-const Client = require("@replit/database")
-const database = new Client()
+const fs = require('fs')
+
+function getTodos (user) {
+    if (!fs.existsSync('todos.json')) return []
+    const all = JSON.parse(fs.readFileSync('todos.json', 'utf8'))
+    return all[user] || []
+}
+
+function setTodos (user, todos) {
+    const all = fs.existsSync('todos.json')
+        ? JSON.parse(fs.readFileSync('todos.json', 'utf8'))
+        : {}
+    all[user] = todos
+    fs.writeFileSync('todos.json', JSON.stringify(all, null, 2))
+}
 ```
 
-Repl.it's database is a key-value database. For us, we'll set the keys as the users' ids and the values as arrays containing their todo lists.
+Our file works like a key-value database. We'll set the keys as the users' ids and the values as arrays containing their todo lists.
 
 ```js
 user1 = [Todo1, Todo2, Todo3, Todo4...]
@@ -212,7 +206,7 @@ user3 = [Todo1...]
 // and so on
 ```
 
-Every time a user requests their todo list, we'll get their value from the database, parse it to store as an array, and display the array formatted nicely. For updating, we'll follow the same procedure, except instead of displaying the array, we'll make the changes, convert back to a string and set it in the database.
+Every time a user requests their todo list, we'll get their array from the file, and display it formatted nicely. For updating, we'll follow the same procedure, except instead of displaying the array, we'll make the changes and save it.
 
 - Now, for the `/todolist` command we want to get the user's array and display it.
 
@@ -220,7 +214,7 @@ Every time a user requests their todo list, we'll get their value from the datab
 app.command('/todolist', async ({ command, ack, say }) => {
     await ack()
 
-    let currentUserTodo = JSON.parse(await database.get(command.user_id)) || [] // Get the user's array, and if the user has never used this todo list before, use an empty array
+    let currentUserTodo = getTodos(command.user_id) // Get the user's array, and if the user has never used this todo list before, use an empty array
 
     // Nicely format the array as a list with numbers
     let response = ""
@@ -237,58 +231,36 @@ app.command('/todolist', async ({ command, ack, say }) => {
 })
 ```
 
-- Next, for the `/todolistadd` command, we want to get the user's array, add the item to the list, and set the array in the database.
+- Next, for the `/todolistadd` command, we want to get the user's array, add the item to the list, and save the array.
 
 ```js
 app.command('/todolistadd', async ({ command, ack, say }) => {
     await ack()
-    let currentUserTodo = JSON.parse(await database.get(command.user_id)) || [] // Same as previous command, get the array, if it doesn't exist, use an empty one
+    let currentUserTodo = getTodos(command.user_id) // Same as previous command, get the array, if it doesn't exist, use an empty one
     currentUserTodo.push(command.text) // Add the new item to the array
-    await database.set(command.user_id, JSON.stringify(currentUserTodo)) // Set the array in the database
+    setTodos(command.user_id, currentUserTodo) // Save the array
     await say(`Added\n• ${command.text}\n to your todo list`) // Confirm adding the item to the user
 })
 ```
 
-- For the `/todolistremove` command, we want to remove the item from the array and then set it in the database.
+- For the `/todolistremove` command, we want to remove the item from the array and then save it.
 
 ```js
 app.command('/todolistremove', async ({ command, ack, say }) => {
     await ack()
-    let currentUserTodo = JSON.parse(await database.get(command.user_id)) || [] // Same as previous command
+    let currentUserTodo = getTodos(command.user_id) // Same as previous command
     let removed = currentUserTodo[command.text - 1] // Store the value that will be removed so we can show "Removed xxxxxxxx from your todo list" later
     currentUserTodo.splice(command.text - 1, 1) // Splice the array and remove the item at the provided item number from todo list
-    await database.set(command.user_id, JSON.stringify(currentUserTodo)) // Set the array in the database
+    setTodos(command.user_id, currentUserTodo) // Save the array
     await say(`Removed\n• ${removed}\n from your todo list`)
 })
 ```
 
-We're done setting up the bot! Run the repl and go to your Slack workspace, you should be able to run `/todolist`, `/todolistadd` and `/todolistremove`!
+We're done setting up the bot! Stop it with <kbd>Ctrl</kbd>+<kbd>C</kbd>, run it again and go to your Slack workspace, you should be able to run `/todolist`, `/todolistadd` and `/todolistremove`!
 
-## Setting up uptimerobot
+## Keeping it online
 
-At the moment, your bot will go offline after an hour due to your repl going to sleep. Uptimerobot will send a HTTP request every 5 minutes to keep your repl alive.
-
-- Go to https://uptimerobot.com and click "Register for FREE"
-
-![Arrow pointing to "Register for FREE" on top right](https://cdn.hackclub.com/01a2b496-357e-77aa-b06d-133cedd12d8f/4register.png)
-
-- Enter your name, email and create a password
-
-![Arrows pointing to various fields on register page](https://cdn.hackclub.com/01a2b496-5449-7b66-9d3d-172750133ef1/3details.png)
-
-- Click "Add New Monitor"
-
-![Arrow pointing to "Add New Monitor" on top left](https://cdn.hackclub.com/01a2b496-63d2-7bfb-8af9-9325fa9faf14/2addnewmonitor.png)
-
-- Click the dropdown next to monitor type, and click "HTTP(s)"
-
-![Arrow pointing to "HTTP(s)" in monitor type dropdown](https://cdn.hackclub.com/01a2b5ca-aa10-78bd-948a-806c81ca2bf4/1typehttp.png)
-
-- Enter anything for friendly name, set the URL as your repl.it preview URL, and make sure you uncheck any alert contacts.
-
-![Arrows pointing to empty URL field and unchecked alert contacts - Bolt doesn't actually serve any HTTP requests to it and will return 404s, creating useless alerts](https://cdn.hackclub.com/01a2b5bf-2cb5-79bd-8974-8a99a1b22a4d/0monitordetails.png)
-
-- Click "Create Monitor", and you're done!
+At the moment, your bot goes offline when you close the terminal or your laptop. To keep it running, put it on a server that never sleeps. [Nest](/guides/nest/) is Hack Club's free one. Copy your files there, except `node_modules`, run `npm install`, and start the bot the same way.
 
 ![Dumbledore and Snape partying](https://cdn.hackclub.com/01a2b496-8fcc-7928-b0af-bfd5692ddf2d/3dumbledoreparty.gif)
 

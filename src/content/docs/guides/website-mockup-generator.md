@@ -15,10 +15,6 @@ thumbnail: "https://cdn.hackclub.com/01a28ff3-5d30-799f-8da3-b97e1c516f2e/0scree
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Creating mockups for websites manually can be pretty time-consuming. In this workshop, we're going to make it easy by writing our own website mockup generator with HTML, CSS, and JavaScript!
 
 Here's what it'll look like:
@@ -40,13 +36,65 @@ It is recommended to have a basic understanding of:
 
 ### Setting up your code editor
 
-We're going to be using an online code editor, such as [vscode.dev](https://vscode.dev), to write this project. The original starter project link is no longer available, so create a new HTML project and follow the steps below.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
-In order to keep it tight, we're not going to be writing any CSS for this workshop. If you click on `style.css`, you'll notice that the starter code comes with a fully-written CSS file. However, I highly recommend playing around with the CSS after this workshop, and making it totally your own!
+In order to keep it tight, we're not going to be writing any CSS ourselves. Paste this into `style.css`. After the workshop, I highly recommend playing around with it and making it totally your own!
+
+```css title="style.css"
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f1f3f5;
+}
+
+.cont {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  background: white;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.color_cont {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+#color_demo {
+  flex: none;
+  width: 42px;
+  border-radius: 8px;
+  background: #b6b308;
+}
+
+button {
+  margin-bottom: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 99px;
+  font-size: 1rem;
+  color: white;
+  background: #ec3750;
+  cursor: pointer;
+}
+
+#resultImg {
+  max-width: 100%;
+}
+```
 
 ## Part 3: Building The Website Mockup Generator
 
-Once your repl spins, up, you're ready to get going!
+Now you're ready to get going!
 
 ![Coding cat](https://cdn.hackclub.com/01a2b496-313e-7a98-936f-e3f4d4c47118/giphy.gif)
 
@@ -68,7 +116,6 @@ Next, let's add a heading to the website. Add the following code in between the 
 
 ```html
 <body>
-  <!-- the rest of the code repl.it put in here for you !-->
   <h1>Website Mockup Generator</h1>
 </body>
 ```
@@ -103,7 +150,7 @@ Then, inside this `<div>`, add another `<div>`:
 
 ```html
 <div class="color_cont">
-  <div class="color_demo"></div>
+  <div id="color_demo"></div>
 </div>
 ```
 
@@ -115,7 +162,7 @@ Now, we need to add a second input for selecting a color. After the `color_demo`
 
 ```html
 <div class="color_cont">
-  <div class="color_demo"></div>
+  <div id="color_demo"></div>
   <input type="text" id="bgColor" value="b6b308">
 </div>
 ```
@@ -198,7 +245,7 @@ Nice! You've now written all of the HTML you need for this workshop.
 
 </details>
 
-Want to see what it looks like so far? Click the green "Run" button at the top of your repl. Here's what it should look like:
+Want to see what it looks like so far? Save and look at your page: you should see a white card with a title, two inputs and two buttons.
 
 ### 2) `script.js`
 
@@ -303,6 +350,7 @@ const Download = document.getElementById("Download");
 
 const generateMockup = () => {
   const websiteAddress = document.getElementById("websiteAddress").value;
+  const bgColor = document.getElementById("bgColor").value;
   const mockup = 'https://2s9e3bif52.execute-api.eu-central-1.amazonaws.com/production/screenshot?url=' + websiteAddress + '&color=' + bgColor;
   resultImg.src = mockup;
 
@@ -316,11 +364,7 @@ const generateMockup = () => {
 
 ## Part 5: The End
 
-Yay!!! You did it! Check out your final project by pressing the *'Run'* button on the top of your repl. You will see the preview of the website mockup generator in the right side pane.
-
-![Pressing the run button](https://cdn.hackclub.com/01a28ff3-54dc-7698-8d82-5f4befc6e200/0mockuprun.gif)
-
-If you want to open the website in a new tab, you can do so by clicking the icon that looks like an arrow coming out of a square at the top right.
+Yay!!! You did it! Save, type the address of a website, starting with `https://`, and press **Create Mockup**. The picture takes a few seconds to arrive.
 
 ![Man celebrating](https://cdn.hackclub.com/01a2b496-3a89-72bc-9fd5-be7b528db781/giphy.gif)
 

@@ -17,14 +17,6 @@ slides_source: "https://www.figma.com/file/erQf158AHyOtwmEqWUyI1p/Building-your-
 slides_pdf: "https://cdn.hackclub.com/019c5a66-82c8-7b71-a5fc-63eae138cf74/building_your_own_social_media_app.pdf"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 At the end of this workshop, we'll create a social media app that handles users and posts.
 We'll be using [Firebase](https://firebase.google.com) SDKs to help us with user authentication and data storage.
 
@@ -59,7 +51,7 @@ The foundation of any social media app is creating and loading some sort of post
 
 ## Setting up
 
-Please fork/clone this Repl.it boilerplate to get started! We'll go over the files in a sec.
+[Set up a web page](/guides/place-to-code/#a-web-page) on your own computer, then make a second page called `create.html` with the same starter in it. You can delete `style.css` and `script.js`.
 
 ```
 index.html
@@ -68,7 +60,7 @@ create.html
 
 These are the two pages we'll be using for our app. `index.html` is the home page where we'll load posts and sign in, and `create.html` is where users can create posts.
 
-On each page, we have a basic HTML boilerplate with script and style tags. Conventionally, you'd have these in other files and link them to the HTML file, but for simplicity, we'll just keep them in the same file.
+On each page, add a `<style>` tag in the `<head>` and a `<script type="module">` tag at the end of the `<body>`. Conventionally, you'd have these in other files and link them to the HTML file, but for simplicity, we'll just keep them in the same file.
 
 ### Creating a Firebase account
 
@@ -83,7 +75,7 @@ Then, click and enable `Authentication` and `Firestore Database`.
 2. Click `Sign-in method` and enable `Google`
 3. Enable and save
 
-If you're using Replit, add your domain by going into Settings > Authorized Domains and add your project's domain. If you don't add the domain (localhost is already added), the authentication pop-up will close instantly.
+Once your app is online, add its address under **Settings > Authorized Domains**. Until you do, the sign-in pop-up closes instantly there. `localhost` is already on the list. If you use Live Server, open your page at `http://localhost:5500` rather than `http://127.0.0.1:5500`, which isn't.
 
 **Firestore**
 

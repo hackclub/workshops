@@ -16,15 +16,9 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, we're going to use [React Hooks](https://reactjs.org/docs/hooks-intro.html) to create a random color scheme generator.
 
 ![Final Result](https://cdn.hackclub.com/01a28fe8-cf99-7a32-83f2-68133b1fe434/0colorscheme.png)
-
-Here's the live demo and source code
 
 ## Prerequisites
 
@@ -291,8 +285,6 @@ export default function App() {
 Click on the `Run` button to see the output. You can see random color-schemes on the webpage. When you click the `Change` button the colors will change. 
 
 
-You can check the final code here.
-
 The `useState()` and `useEffect` are the most used hooks in react. There are other additional hooks and are rarely used.
 
 - [`useContext`](https://reactjs.org/docs/hooks-reference.html#usecontext) 
@@ -313,13 +305,10 @@ Make use of your creativity, use hooks in your projects, and share it with me on
 
 ## Inspiration
 
-- Example-1: Demo. Source code.<br>
 Monochrome Color Schemes - It generates monochrome color-schemes. Same as the project in this workshop, but with different types of schemes.
 
-- Example-2: Demo. Source code.<br>
 Analogic Color Schemes -   It generates Analogic-complement color-schemes. Same as the project in this workshop, but with a different type of scheme.
 
-- Example-3: Demo. Source code.<br>
 In this example, the [randomcolor](https://randomcolor.lllllllllllllllll.com/) package is not used. Instead created a custom function to generate random colors.
 
 Use the power of React Hooks in your next React project. Hope you enjoy this workshop!

@@ -17,32 +17,75 @@ In this workshop, you're going to build a typing test website with HTML, CSS, an
 
 ![Screenshot of the final site for the test portion](https://cdn.hackclub.com/01a29d47-e424-73fc-8f51-fe3af4507635/0javascript_typing_test_final_image_1.png)
 
-[Final demo](https://javascript-typing-test-final.gurshanbrar.repl.co/)
-<br>
-[Final code](https://repl.it/@GurshanBrar/Javascript-Typing-Test-Final)
-
 ### Prerequisites
 This project will be more fun to code if you have a general understanding of HTML, CSS, and JavaScript. However, don't worry if you don't because you can definitely complete this workshop without any prerequisites.
 
-### The IDE
-An IDE (Integrated Development Environment) is just fancy speak for where your code will run. We'll be using [repl.it](https://repl.it) as our IDE because...
-
-1. It saves your code in the cloud
-2. All you need is an internet connection and a web browser
-3. It's really easy to fork (copy) from
-
 # Let's start!
 
-## Step 0: Forking the starter repl
-To fork (copy) the starter template,
+## Step 0: The starter
 
-1. Navigate to the [Starter Template](https://replit.com/@GurshanBrar/Javascript-Typing-Test-Starter)
-2. Edit anything and the template will be copied as one of your repls
-3. Click on the run button to run the website, and click on the "open in a new tab" button on the right of the url inside the repl's output.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. Then paste these in:
+
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Typing Test</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="main" class="container box">
+      <h1>Typing Test</h1>
+      <p>Start typing. The clock starts with your first key.</p>
+      <p id="text-container"></p>
+    </div>
+    <div id="results" class="container box">
+      <h1>Your results</h1>
+      <p>Speed: <span id="wpm"></span></p>
+      <p>Accuracy: <span id="accuracy"></span></p>
+      <p>Time: <span id="time"></span></p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+```css title="style.css"
+.box {
+  margin-top: 40px;
+  padding: 30px;
+  border-radius: 10px;
+  background-color: #f1f3f5;
+}
+
+#text-container {
+  color: black;
+  font-family: monospace;
+  font-size: 1.5rem;
+}
+
+/* hidden until you finish typing */
+#results {
+  display: none;
+}
+```
+
+```js title="script.js"
+'use strict';
+let main = document.getElementById('main');
+let textContainer = document.getElementById('text-container');
+let resultsContainer = document.getElementById('results');
+let wpmText = document.getElementById('wpm');
+let accuracyText = document.getElementById('accuracy');
+let timeText = document.getElementById('time');
+```
 
 ## Step 1: Explaining the starter template
 
-Now that you've forked the starter project, let's quickly go over the code that was just dumped in your lap:
+Let's quickly go over the code you just pasted in:
 
 In the `index.html` file, we're:
 
@@ -50,14 +93,13 @@ In the `index.html` file, we're:
 - Importing [Bootstrap](https://getbootstrap.com), which will help us style our website
 - Linking the `style.css` file to the `index.html` file
 - Setting up the content on the website (the purpose of each line will become clear as we go along)
-- Import Bootstrap's scripts
 - Importing our `script.js` file
 
 In the `style.css` file, we're just setting up some initial styles.
 
 In the `script.js` file, we're selecting some elements from our HTML file so that we can easily modify them in the workshop.
 
-If you're curious to see what the starter code outputs, click the green "Run" button at the top of the page.
+Save and look at your page: you should see a gray box with a title and one line of text.
 
 If you don't understand some of the code, you're welcome to ask your club leader or someone around you for some help. But don't worry about understanding every single line—it'll become a lot clearer as we go along.
 
@@ -284,9 +326,9 @@ Finally, we set the display of our ```main``` container to ```'none'``` and the 
 
 Thats it! We've finished coding the typing test workshop. You should feel proud of yourself because you learned many new skills such as functions, backticks, operators, ```if``` statements, and more! This workshop is pretty hackable, though. Here are some examples of extending it:
 
-- A try again button! We can add a try again button to our workshop. Here's the [final demo](https://javascript-typing-test-final-1.gurshanbrar.repl.co/) and the [source code](https://repl.it/@GurshanBrar/JavaScript-Typing-Test-v1#index.html).
-- Save our results in ```localStorage```. ```localStorage``` is a place on a user's browser to store data. We can store the results there, and fetch them every time we complete the typing test! The [final demo](https://javascript-typing-test-v2.gurshanbrar.repl.co/) and the [source code](https://repl.it/@GurshanBrar/JavaScript-Typing-Test-v2#script.js).
-- Add a nice little navbar. We can add a navbar that links to your github and has a link to Hack Club. Just make sure to read the comment inside the HTML file. The [final demo](https://javascript-typing-test-v3.gurshanbrar.repl.co/) and the [source code](https://repl.it/@GurshanBrar/JavaScript-Typing-Test-v3#index.html).
+- A try again button! We can add a try again button to our workshop.
+- Save our results in ```localStorage```. ```localStorage``` is a place on a user's browser to store data. We can store the results there, and fetch them every time we complete the typing test!
+- Add a nice little navbar. We can add a navbar that links to your github and has a link to Hack Club.
 
 A version with all of these features is [here](https://javascript-typing-test.netlify.app)
 

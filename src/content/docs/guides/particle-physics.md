@@ -29,7 +29,7 @@ When you are done with this workshop, you should end up with something similar t
 
 ![Colourful particles orbiting each other](https://cdn.hackclub.com/01a28fed-c4ab-74ac-9dc8-44b537ede360/0particle-physics-summary.png)
 
-The live demo is offline right now. You can still inspect the [final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/particle-physics/final).
+[Live demo](/demos/particle-physics/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/particle-physics/final).
 
 This workshop should take 30-45 minutes to complete.
 

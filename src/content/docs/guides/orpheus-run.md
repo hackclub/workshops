@@ -15,19 +15,9 @@ thumbnail: "https://cdn.hackclub.com/01a28fed-7572-7a04-b50f-e2fd758c32cb/0image
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 You probably must have played Temple Run or the famous 404 Dino game! What if we create our own simple version of that? Well, we are going to do exactly the same in today's workshop! And you know what? It only requires HTML, CSS and JavaScript!
 
 ![Demo of our today's workshop](https://cdn.hackclub.com/01a28fed-5781-7a8f-b97a-7b27edea709e/01.gif)
-
-Here's the source code.
 
 This workshop should take 45 minutes to 1 hour to complete.
 
@@ -45,14 +35,9 @@ Download it by going [here](https://cdn.hackclub.com/019c258e-1420-7b20-86a1-a43
 
 ## Part 2: Setup
 
-For writing our code, we'll be using Replit which is an online code editor!
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
-To start, go to this starter code and Replit will create a starter HTML project for you!
-
-Also import the downloaded Orpheus image into your repl.
-
-Here's how:  
-![importing orpheus image into the repl](https://cdn.hackclub.com/01a28fed-59ed-769c-9a31-97623e5f1b3b/02.gif)
+Put the picture of Orpheus next to them.
 
 ![let's begin!](https://cdn.hackclub.com/01a2b494-ee1d-703a-8538-fb82949150ef/giphy.gif)
 
@@ -117,7 +102,7 @@ We won't see anything special in our preview window as we haven't added any styl
 
 ![css](https://cdn.hackclub.com/01a28fed-5f13-7bd6-a82e-46598aa5c063/0image.png)
 
-It's time to write some styles for our DOM elements so that we can see them on the screen! Head over to the `style.css` file in your repl and let's start writing.
+It's time to write some styles for our DOM elements so that we can see them on the screen! Head over to the `style.css` file and let's start writing.
 
 ```css
 @import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@300;400;500;600&display=swap');
@@ -559,7 +544,7 @@ Epic! This was really fun, right? Now it is up to you to do crazy things with th
 
 ![yay](https://cdn.hackclub.com/01a2b487-60e3-7f10-805c-03600b6aa45b/giphy.gif)
 
-Make sure you create an account on Replit to save this wonderful piece of creation or you'll loose it 😧.
+[Put it online](/guides/place-to-code/#put-your-page-online) to show it to your friends.
 
 Here are some tasks for you:
 

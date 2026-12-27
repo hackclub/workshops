@@ -15,14 +15,6 @@ thumbnail: "https://cdn.hackclub.com/01a28fef-249d-7d89-ad19-fc5699cb3e45/0image
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, we make a Christmas greeting using a Python library called [turtle](https://docs.python.org/3/library/turtle.html)!
 
 
@@ -35,7 +27,7 @@ To break it down a bit more, the leaves and stem will be made out of multiple bo
 
 # Shall we start coding?
 
-Create a new Python project on repl.it by visiting Replit .
+[Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
 
 We are gonna make 2 python files.
 1.  ******Figures.py****** - A python file in which we code the functions that we will use to create the boxes/rectangles, the tiny circles, and the star.
@@ -43,10 +35,9 @@ We are gonna make 2 python files.
 
 # Let's code Figures.py first.
 
-Using the sidebar on the left, create a file and name it 'Figures.py'. (You should see a file called 'main.py', don't worry about that yet)
-![alt Creating file](https://cdn.hackclub.com/01a29051-0479-7fb5-895d-698b138df1a5/0creatingfile.gif)
+In the same folder, create a second file and name it `Figures.py`. (Leave `main.py` for later.)
 
-Now in the coding window:
+In `Figures.py`:
 
 First, let's import the turtle library:
 ```python
@@ -359,7 +350,7 @@ turtle.done()
 
 Now, let's run the code. 
 # Running the code
-Click the green "Run" button on the top of the repl.it windows. A screen will be shown on the right side displaying the turtle graphics that you coded. 
+Run `main.py` with <kbd>F5</kbd> in IDLE, or `python main.py` in a terminal. A window opens with the turtle graphics that you coded.
 If you face any errors, try commenting out each portion of the code and making only a certain section work. This generally helps to figure out the error.
 
 # Hacking

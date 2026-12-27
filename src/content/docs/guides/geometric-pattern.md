@@ -14,20 +14,12 @@ thumbnail: "https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sampl
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different. Cloud9 has closed, so use [GitHub Codespaces](https://github.com/features/codespaces) or [vscode.dev](https://vscode.dev) where it mentions Cloud9.
-:::
-
 What you'll build
 ![](https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sample1.png)
 
 Links to a live demo and the final code below. This workshop should take around 1 hour.
 
-[Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/geometric-pattern/final) · [Live Demo](http://prophetorpheus.github.io/geometric_pattern/)
+[Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/geometric-pattern/final) · [Live Demo](/demos/geometric-pattern/)
 
 _Warning: the following demo involves flashing colors and is not recommended for those with a history of epilepsy._ There's also an [animated demo][animated_live_demo].
 
@@ -39,9 +31,7 @@ We'll be creating a cool graphic like the one above, using JavaScript and p5.js.
 
 ## Part I: Set-up
 
-First, go to Replit and spin up a new HTML repl
-
-![](https://cdn.hackclub.com/01a28feb-2aa5-7811-b7be-dc7115175be9/5html_repl.png)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 From here, clear the contents of `index.html` and put the following in its place
 
@@ -245,7 +235,7 @@ As with the previous while-loop's `x`, we're executing the code inside the `{` a
 
 Using this incrementing `y` variable as our y-coordinate is how we're able to draw rows up and down the canvas.
 
-Go ahead and **Run** your repl to see your updated website!
+Save and look at your updated page!
 
 ![](https://cdn.hackclub.com/01a28feb-33a8-79b0-805b-592c1c189f78/2circle_array.png)
 
@@ -447,11 +437,11 @@ function draw() {
 }
 ```
 
-If your page has frozen, you've probably introduced an infinite loop. Refresh your Cloud 9 workspace and check your code!
+If your page has frozen, you've probably introduced an infinite loop. Close the tab, find the loop that never ends, and open the page again.
 
 Save to see the changes!
 
-**Run** your repl once again now that we've done some more work.
+Now we've done some more work, look at your page again.
 
 ## Part III: Adding Color
 
@@ -561,11 +551,11 @@ This code says that if the user presses a key with the `keyCode` 115 or 83 (whic
 
 The `return false;` at the end of the function tells the browser to ignore any default behavior that might be associated with the pressed key (ex. if you press <kbd>enter</kbd>, the browser thinks that you're trying to submit a form by default -- this prevents that).
 
-Now let's **Run** the repl once again
+Save, click on your page and press <kbd>s</kbd> to try it.
 
 ### Making It Live
 
-Congratulations! Your website is live at your URL and is looking dang fantastic!
+Your pattern is looking dang fantastic! [Put it online](/guides/place-to-code/#put-your-page-online) to share it.
 
 ## Part V: Animate It
 

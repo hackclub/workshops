@@ -36,9 +36,75 @@ If this doesn't quite make sense to you right now, don't worry about it—you'll
 
 # Getting started
 
-![The starter project on replit](https://cdn.hackclub.com/01a29d45-d04f-7041-afdb-cc439c67a43a/screen_shot_2020-09-29_at_4.09.11_pm.png)
+Start with an empty project: [Set up a Node.js project](/guides/place-to-code/#nodejs), in your browser or on your own computer. Then add the two packages we'll use, by running this in the terminal:
 
-Get started by [opening the starter project](https://repl.it/@TechBug2012/hc-api-canvas-starter#index.js) on repl.it. When you open it, you should see something like this.
+```sh
+npm install express socket.io
+```
+
+Now make the website you're about to wreak havoc on. It needs two folders, `views` and `public`, with these files in them:
+
+```html title="views/index.html"
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>API canvas</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/socket.io/socket.io.js"></script>
+  </head>
+  <body>
+    <h1>My website</h1>
+    <p>What a nice, quiet website. It would be a shame if something happened to it.</p>
+    <script src="/emojis.js"></script>
+    <script src="/script.js"></script>
+  </body>
+</html>
+```
+
+```css title="public/style.css"
+body {
+  text-align: center;
+  font-family: sans-serif;
+  overflow: hidden;
+}
+
+h1 {
+  color: #338eda;
+}
+
+.emoji {
+  position: fixed;
+  top: -60px;
+  font-size: 40px;
+  animation: fall 4s linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(calc(100vh + 120px)) rotate(360deg);
+  }
+}
+```
+
+```js title="public/emojis.js"
+const emojis = ['🎉', '🦕', '🌈', '🍕', '✨']
+
+function makeItRain() {
+  for (let i = 0; i < 60; i++) {
+    const emoji = document.createElement('div')
+    emoji.className = 'emoji'
+    emoji.textContent = emojis[Math.floor(Math.random() * emojis.length)]
+    emoji.style.left = Math.random() * 100 + 'vw'
+    emoji.style.animationDelay = Math.random() * 3 + 's'
+    emoji.addEventListener('animationend', () => emoji.remove())
+    document.body.append(emoji)
+  }
+}
+```
+
+Add an empty file called `public/script.js` too. That's where your own code goes later.
 
 ## Starting a webserver with Express
 
@@ -61,9 +127,7 @@ const http = require('http').Server(app)
 http.listen(3000)
 ```
 
-![Clicking Run now starts up a server, but doesn't do anything yet](https://cdn.hackclub.com/01a29d45-d0dd-709b-9a49-a8fc157eeb70/screen_shot_2020-09-29_at_4.20.08_pm.png)
-
-If you click the green "Run" button at the top of your repl, you should notice that the server starts up, but nothing really happens yet.
+In the terminal, run `node index.js`. The server starts up. If you open `http://localhost:3000` in your browser, though, all it says is `Cannot GET /`. There's nothing to show yet!
 
 ## Serving HTML
 
@@ -75,9 +139,7 @@ app.get('/', (req, res) => {
 })
 ```
 
-![Gif showing how to restart your server on replit](https://cdn.hackclub.com/01a29d45-d18b-7dbd-9333-1f9a199770e4/screen_recording_2020-09-30_at_10.59.01_am.gif)
-
-Restart the server by clicking "Stop" at the top, then clicking it again when it says "Run", then clicking the refresh icon near the top middle of the website preview (it's a big janky, I know).
+Restart the server: press <kbd>Ctrl</kbd>+<kbd>C</kbd> in the terminal to stop it, and run `node index.js` again. Then reload the page. You'll do this after every change to `index.js`.
 
 ![A website with some HTML now loads](https://cdn.hackclub.com/01a29d45-d2cd-710c-b8b0-253a264af083/screen_shot_2020-09-29_at_4.23.24_pm.png)
 
@@ -85,7 +147,7 @@ You should see that some HTML loads. So, what is the code that you just typed, a
 
 ![The sidebar contains a folder called views, with an html file, and public, with a css file and a javascript file](https://cdn.hackclub.com/01a29d45-d382-7bdb-8c46-db13f346cba6/screen_shot_2020-09-29_at_4.27.54_pm.png)
 
-If you take a look at your sidebar, you'll see that the starter project contains a folder called `views`, which contains an HTML file; and a folder called `public`, which contains a CSS file, a JavaScript file called `index.js`, and another JavaScript file called `emojiRain.js`. This is the way Express apps are commonly set up: HTML files are served from a `views` folder, and other files are served from a `public` folder.
+If you take a look at your sidebar, you'll see that your project contains a folder called `views`, which contains an HTML file; and a folder called `public`, which contains a CSS file, a JavaScript file called `script.js`, and another JavaScript file called `emojis.js`. This is the way Express apps are commonly set up: HTML files are served from a `views` folder, and other files are served from a `public` folder.
 
 Here's where things get a little bit confusing: while all of these files look like they're in the same place, they're actually running in different places at different times. All of the code in `index.js` runs on a server, while all of the code in the files in `views` and `public` run in your browser. It may look like we're making a website here, but we're actually making a web app running on a server that loads a website. When you visit the website where your server is hosted, your web browser sends a web request to the server, and in response the server sends back HTML and CSS that your browser loads.
 
@@ -103,7 +165,7 @@ app.use(express.static('public'))
 
 ![CSS now loads in](https://cdn.hackclub.com/01a29d45-d3f1-7b39-837e-7b6bfa0c5b74/screen_shot_2020-09-29_at_4.54.18_pm.png)
 
-If you restart the server and refresh your website preview, you should notice that the heading is blue and the text is centered. Good news! The CSS loaded in, and any code we write in the client-side `script.js` file will take effect.
+If you restart the server and reload the page, you should notice that the heading is blue and the text is centered. Good news! The CSS loaded in, and any code we write in the client-side `script.js` file will take effect.
 
 # Building an API
 
@@ -124,7 +186,7 @@ The server that powers this API is hosted on `api.adviceslip.com`. When you visi
 
 ## Writing your first API endpoint
 
-Let's write your first API endpoint. Head back over to the `index.js` file in your repl. Between the line that starts with `app.use` and the line that starts with `app.get`, add:
+Let's write your first API endpoint. Head back over to the `index.js` file. Between the line that starts with `app.use` and the line that starts with `app.get`, add:
 
 ```js
 app.get('/hello', (req, res) => {
@@ -134,11 +196,7 @@ app.get('/hello', (req, res) => {
 
 HTTP requests must return a **status code**. `200` means `OK`. But there are a _lot_. [Learn more about status codes if you're interested!](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 
-Stop and restart your server. Then, copy the link to the website preview link...
-
-![Pointing to the website preview, the url at the top](https://cdn.hackclub.com/01a29d45-d847-7490-b234-ad826343931c/screen_shot_2020-09-29_at_5.23.22_pm.png)
-
-...open a new tab, paste the url in, and add `/hello` at the end of it. Then hit enter.
+Stop and restart your server. Then open a new tab and go to `http://localhost:3000/hello`.
 
 ![A website that's entirely blank except for a Hi there, at the api endpoint you just wrote](https://cdn.hackclub.com/01a29d45-d596-77b5-be11-df4081612af6/screen_shot_2020-09-29_at_5.25.21_pm.png)
 
@@ -190,9 +248,9 @@ socket.on('emojis', () => {
 
 `makeItRain()` is a function inside `emojis.js` that makes emojis fall on your screen.
 
-Let's see it in action! Restart your server, refresh the page, copy your website preview link, then in a new tab, visit your website preview link with `/emojis` at the end.
+Let's see it in action! Restart your server and reload the page. Then, in a new tab, visit `http://localhost:3000/emojis`.
 
-After you do that, head back over to your repl. You should see it raining emojis now!
+After you do that, go back to the first tab. You should see it raining emojis now!
 
 ![script code with emojis raining in the website preview](https://cdn.hackclub.com/01a29d45-d65d-77a7-9057-38a5eedd8fdd/screen_shot_2020-09-29_at_5.58.28_pm.png)
 
@@ -206,19 +264,12 @@ Head back over to the `index.js` file. After the last endpoint that you wrote, a
 app.post('/background', (req, res) => {})
 ```
 
-Before we proceed, we need to add another library: `body-parser`. Because we're going to send a POST request to this endpoint, we'll need to provide data, and we'll need a way to be able to extract and use that data.
+Because we're going to send a POST request to this endpoint, we'll need to provide data, and we'll need a way to be able to extract and use that data. Express can do that for us.
 
-At the top of the file, where you imported everything else, add:
-
-```js
-const bodyParser = require('body-parser')
-```
-
-Then, just under the line that starts with `app.use`, add:
+Just under the line that starts with `app.use`, add:
 
 ```js
-app.use(bodyParser.urlencoded({ extended: true }))
-app.use(bodyParser.json())
+app.use(express.json())
 ```
 
 Without this, the server would receive the POST request, but it wouldn't be able to see any of the data.
@@ -242,21 +293,21 @@ socket.on('background', (data) => {
 })
 ```
 
-Restart your repl by clicking the "Stop" button at the top and then clicking "Run".
+Restart your server, and reload the page.
 
-We've been hitting our API endpoints from our browser so far because the browser easily sends GET requests. But in order to hit this endpoint, we'll need to use a service that makes HTTP requests for us.
+We've been hitting our API endpoints from our browser so far because the browser easily sends GET requests. But in order to hit this endpoint, we'll need something that can send POST requests too.
 
-![reqbin website](https://cdn.hackclub.com/01a29d45-d7a1-7dbc-9cda-02d27cf687b8/screen_shot_2020-09-29_at_6.41.17_pm.png)
+Every browser has one built in: the console. Open your page, press <kbd>F12</kbd> (<kbd>Cmd</kbd>+<kbd>Option</kbd>+<kbd>I</kbd> on a Mac), choose **Console**, and paste this in:
 
-In a new tab, open [reqbin.com](https://reqbin.com). In the URL section, paste your website preview URL followed by `/background`. Change the request type to `POST` in the dropdown. Then, click on "Content", and in the text area, add:
-
-```json
-{
-  "color": "#f34569"
-}
+```js
+fetch('/background', {
+  method: 'POST',
+  headers: { 'Content-Type': 'application/json' },
+  body: JSON.stringify({ color: '#f34569' })
+})
 ```
 
-Click "Send". When you go back to your repl, you should notice that the background of your website is a pinkish color!
+Press <kbd>Enter</kbd>, and you should notice that the background of your website is a pinkish color!
 
 ![Website with a pink background](https://cdn.hackclub.com/01a29d45-d88f-71da-b5b7-5ae0ba1955ad/screen_shot_2020-09-29_at_6.53.11_pm.png)
 
@@ -264,8 +315,8 @@ _Try some other colors! Google "random html color" and swap the "color" value ou
 
 # Next Steps
 
-This is a great start! But it's not nearly as exciting as the gif at the beginning of the website. It's up to you to figure that out, and make this entirely your own!
+This is a great start! But your website is still in one piece! It's up to you to figure that out, and make this entirely your own!
 
-[Here's the link to the demo](https://hc-intro-to-apis.techbug2012.repl.co). [Here's a link to the code](https://repl.it/@TechBug2012/hc-intro-to-apis#index.js). Spend some time playing around with it—there's lots to discover! Then, spend the rest of the meeting writing your own unique API endpoints that do crazy things. By the end of the meeting, your website should look totally different than how it looks like right now, and it should also look different from the websites of the others in the meeting with you.
+Spend the rest of the meeting writing your own unique API endpoints that do crazy things. By the end of the meeting, your website should look totally different than how it looks like right now, and it should also look different from the websites of the others in the meeting with you.
 
 Ready? Go!

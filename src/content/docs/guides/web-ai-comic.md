@@ -18,14 +18,6 @@ notes: "https://hackmd.io/l3VKBJluTM2tdP40TDFCIw"
 poster: "https://cdn.hackclub.com/019c5a6a-3435-7b12-b04b-a216478feb4b/build_your_own_comic_book_with_ai.pdf"
 ---
 
-:::note[Set up without Replit]
-The original steps use Replit. You can do the same on your own computer:
-
-The site template for this jam is a Replit project. If you can't open it, write your own `index.html` with one image per comic panel, then serve the folder with `npx serve`.
-
-Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
-:::
-
 > 50-60 minutes, easy difficulty.
 
 Hey hacker, welcome to the land of writing and drawing, or rather, using **AI to write and draw for you**! 👋 In this jam, we'll be using **ChatGPT** to generate the text of a children's comic, and use **Stable Diffusion** to create pictures for the comic. Both ChatGPT and Stable Diffusion  are completely free. Lastly, we'll walk through deploying your comic as a website (yes, with a live URL :)) so you can share it with your friends 🌎
@@ -33,22 +25,18 @@ Hey hacker, welcome to the land of writing and drawing, or rather, using **AI to
 This jam will take you from 0 to a ChatGPT and AI model "Hero":
 ![](https://cdn.hackclub.com/01a29d4d-f458-7285-8dc2-11d8402bcac9/0image.png)
 
-As an example, here is an example of what your finished storybook may look like ([alex-gets-his-private-pilot-license.ganningxu.repl.co](https://alex-gets-his-private-pilot-license.ganningxu.repl.co))!
+As an example, here is an example of what your finished storybook may look like!
 
 ![](https://cdn.hackclub.com/01a29d4d-f658-787d-bcb2-f80eb81d5a68/0screen_recording_2023-08-01_at_12.26.59_pm__2_.gif)
 
-If you're interested, here's another comic that I made with ChatGPT and DALL-E ([robotics-mayhem.ganningxu.repl.co](https://robotics-mayhem.ganningxu.repl.co/))
+If you're interested, here's another comic that I made with ChatGPT and DALL-E:
 ![](https://cdn.hackclub.com/01a29d4d-f75c-7b0b-a66f-73599cc71412/0screen_recording_2023-08-08_at_7.06.00_pm.gif)
 
 Keep in mind that your result will be completely different. In fact, if it is the same, you're probably doing something wrong :) With that said, here are some resources that you may find helpful!
 
-**Link to demo**: https://alex-gets-his-private-pilot-license.ganningxu.repl.co
-
-**Comic Site HTML Template (you'll need this to o build your site)**: https://replit.com/@GanningXu/ComicAiSiteTemplate?v=1
-
 **ChatGPT** https://chat.openai.com
 
-**Stable Diffusion**: https://stablediffusionweb.com/#demo
+**Stable Diffusion**: https://stablediffusionweb.com
 
 **Outline**
 - **Basics of Prompt Engineering**
@@ -586,35 +574,123 @@ Now that you have your text and images, we'll be creating a website to host the 
 Also, if you have no experience with web development, don't panic, we'll walk you through each step.
 
 **Getting started with the template**
-1. First, using the [provided site template](https://replit.com/@GanningXu/ComicAiSiteTemplate?v=1), click "Fork"
-2. Name the template anything you'd like. For example, you could use the title of your comic.
-3. Now you should have an editable version that looks like this!
-![](https://cdn.hackclub.com/01a29d4e-12ee-771f-ba34-a891a26f5196/0screenshot_2023-07-26_at_9.39.15_pm.png)
 
-**Upload your images**
-1. In the left file pane, click the three dots, and then click "Upload File":
-![](https://cdn.hackclub.com/01a29d4e-18b0-79b9-b093-c5747128c4bd/0screenshot_2023-07-26_at_9.41.23_pm.png)
-2. Using your file explorer, upload all the saved images that Stable Diffusion (or whichever image generator you used) created. After uploading, your file pane should look something like this (of course, your files may have different names).
-![](https://cdn.hackclub.com/01a29d4e-1596-798d-a2bf-483f22c2cf29/0screenshot_2023-07-26_at_9.42.37_pm.png)
+You need two files: `index.html` and `style.css`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer. Copy this template into them:
+
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Comic Title Goes Here</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Comic Title Goes Here</h1>
+
+    <section>
+      <img src="source 1" alt="Section 1" />
+      <p>Description 1 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 2" alt="Section 2" />
+      <p>Description 2 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 3" alt="Section 3" />
+      <p>Description 3 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 4" alt="Section 4" />
+      <p>Description 4 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 5" alt="Section 5" />
+      <p>Description 5 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 6" alt="Section 6" />
+      <p>Description 6 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 7" alt="Section 7" />
+      <p>Description 7 goes here</p>
+    </section>
+
+    <section>
+      <img src="source 8" alt="Section 8" />
+      <p>Description 8 goes here</p>
+    </section>
+  </body>
+</html>
+```
+
+```css title="style.css"
+body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 16px;
+  background: #fff8e7;
+  font-family: "Comic Sans MS", "Comic Neue", system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+h1 {
+  text-align: center;
+}
+
+section {
+  margin-bottom: 32px;
+  border: 4px solid black;
+  background: white;
+}
+
+section img {
+  display: block;
+  width: 100%;
+}
+
+section p {
+  margin: 0;
+  padding: 16px;
+}
+```
+
+**Add your images**
+
+Put all the images you saved in the same folder as `index.html`. Give them short names without spaces, such as `img1.png` and `img2.png`.
 
 **Editing the HTML file**
-1. Let's get the images and text you uploaded onto your site!
-3. Click into `index.html` on the file pane
-4. On line 12, replace "Comic Title Goes Here" with the title of your comic. 
-5. Replace `<source>` with the filename of your first image. 
-6. Next, replace "description goes here" with the ChatGPT generated text for the first section. 
-7. Scroll down, and do the same with `<source 2>` and "description 2 goes here"
-8. Repeat the process by replacing `<source x>` and "description x goes here" until you finish the last one (8).
+1. Let's get your images and text onto your site!
+2. Open `index.html` in your code editor.
+3. Replace "Comic Title Goes Here" with the title of your comic. It's in there twice: once for the browser tab, once for the page.
+4. Replace `source 1` with the filename of your first image.
+5. Next, replace "Description 1 goes here" with the ChatGPT generated text for the first section.
+6. Scroll down, and repeat this until you finish the last one (8).
 
+For example, since the filename of my first image is `img1.png`, my first section looks like this:
 
-For example, since the filename of my first image is called `img1.png` and filename of my second image is `img2.jpeg`, my `index.html` file looks like: 
+```html
+<section>
+  <img src="img1.png" alt="Alex and his father look up at a sky full of planes" />
+  <p>Meet Alex, a passionate high school student in North Carolina who dreams of earning his private pilot license.</p>
+</section>
+```
 
-![](https://cdn.hackclub.com/01a29d4e-1634-78e3-91ed-3e4c12bd055d/0screenshot_2023-07-26_at_9.50.44_pm.png)
+The `alt` text describes the picture for people who can't see it, so write one for each picture.
+
+Open `index.html` in your browser to see your comic!
 
 **Getting the URL**
-1. To get the sharable URL for your new site, first click the green "Run" button at the top of your screen.
-2. Next, find the URL of the "embeded" browser, where your site is showing, and copy that URL, as shown below!
-![](https://cdn.hackclub.com/01a29d4e-17e3-757b-ae96-bfc618dc237b/0screenshot_2023-07-26_at_9.58.02_pm.png)
+[Put your page online](/guides/place-to-code/#put-your-page-online) to get a URL that you can share.
 
 Feel free to share that URL with friends/family :) HOORAY, YOU DID IT!!!
 
@@ -622,11 +698,10 @@ Feel free to share that URL with friends/family :) HOORAY, YOU DID IT!!!
 
 ## Extensions
 If you're feeling adventurous (or just want to learn something new), here are some extensions you can try out!
-- **Add more images**: If you want to add more images to your comic, you can use the same process as above to generate the images. Then, simply upload them to the file pane on the left, and add them to the `index.html` file.
-- **Add a CSS stylesheet**: To make your site look even cooler, you can add a CSS stylesheet. You can learn more about CSS [here](https://www.w3schools.com/css/). To add a CSS stylesheet, simply create a new file called `style.css` and add your CSS code in there.
+- **Add more images**: If you want to add more images to your comic, you can use the same process as above to generate the images. Then, simply put them in the same folder, and add them to the `index.html` file.
+- **Change the look**: Try other colors, fonts and borders in `style.css`. You can learn more about CSS [here](https://www.w3schools.com/css/).
 - **Add more formatting to your comic**: You can add more formatting to your comic by adding HTML tags to your text. For example, you can add headings by using the `<h1>` tag, or add bold text by using the `<b>` tag. You can learn more about HTML tags [here](https://www.w3schools.com/html/html_formatting.asp).
-- **Add more images to the website**: You can add more images to your website by uploading them to the file pane on the left, and then adding them to the `index.html` file. You can learn more about HTML images [here](https://www.w3schools.com/html/html_images.asp).
-- **Add a title**: You can add a title to your comic by adding a `<title>` tag to your `index.html` file. You can learn more about the `<title>` tag [here](https://www.w3schools.com/tags/tag_title.asp).
+- **Add more images to the website**: You can add more images to your website by putting them in the same folder, and then adding them to the `index.html` file. You can learn more about HTML images [here](https://www.w3schools.com/html/html_images.asp).
 - **Add a favicon**: You can add a favicon to your comic by adding a `<link>` tag to your `index.html` file. You can learn more about favicons [here](https://www.w3schools.com/tags/tag_link.asp).
 - **Add a description**: You can add a description to your comic by adding a `<meta>` tag to your `index.html` file. You can learn more about the `<meta>` tag [here](https://www.w3schools.com/tags/tag_meta.asp).
 - **Add a background color**: You can add a background color to your comic by adding a `<body>` tag to your `index.html` file. You can learn more about the `<body>` tag [here](https://www.w3schools.com/tags/tag_body.asp).

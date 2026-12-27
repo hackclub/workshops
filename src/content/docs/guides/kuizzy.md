@@ -14,14 +14,6 @@ last_checked: "2026-12-19"
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Love [Kahoot](https://kahoot.com/)? I do! Today we're making a Kahoot clone—Kuizzy—using :
 
 - [SweetAlert](https://sweetalert.js.org/), a beautiful JS alert library which serves as a replacement for the default [JavaScript alert](https://developer.mozilla.org/en-US/docs/Web/API/Window/alert), 
@@ -39,42 +31,24 @@ Difficulty: Moderate
 This workshop requires a fairly good understanding of Node.js and JavaScript (Functions, Objects, Promises, EventEmitters). 
 Although you should still be able to follow along event with no / little understanding, you might get confused throughout.
 
-## Part 1: Preparing repl.it
+## Part 1: Preparing Node.js
 
-Repl.it is an online code editor that we'll be using today. It's like Google Docs, but for code.
-
-Follow these steps:
-
-* Open Replit
-* Click "Sign up"
-
-
-* Fill in some details
-
-
-* You now have a Repl.it account!
-
-### Repl.it basics
-
-<a href="https://www.youtube.com/watch?v=7alknyXs3E8">
-
-
-</a>
+Install Node.js on your own computer and get a code editor: [Set up a Node.js project](/guides/place-to-code/#nodejs) has the steps. Come back when you have both. The starter code is already a project, so you can skip `npm init`.
 
 ## Part 2: The Starter Code
 
 We'll be focusing on JavaScript for this workshop, so I've already done the HTML and CSS for you.
-To get started, go to this [Starter Code](https://github.com/khrj/hackclub-workshops/tree/main/showcase/Kuizzy-starter) and fork it
+Download the [starter code](https://github.com/khrj/hackclub-workshops/tree/main/showcase/Kuizzy-starter): open the [whole repository](https://github.com/khrj/hackclub-workshops), choose **Code > Download ZIP**, unzip it and open the `showcase/Kuizzy-starter` folder in your editor. Open a terminal in that folder and run `npm install`.
 
 If you take a look at the starter code, you'll see the following:
 
 * `app.js` -- Your app's server (I'll be referring to this as "Server JavaScript" further in the workshop)
 * a `public` directory, containing:
-    - an `index.html` file -- This is what anyone will see when they visit your repl preview
+    - an `index.html` file -- This is what anyone will see when they visit your Kuizzy, at `http://localhost:3000`
     - a `styles.css` file -- Styles for the `index.html` above
     - an `index.js` file -- This is the JavaScript that'll run when someone joins your Kuizzy (I'll be referring to this as "Client JavaScript for `/`")
     - a `hosts` directory, containing:
-        - an `index.html` file -- This is what you will see when hosting your Kuizzy at https://your-repl-preview-link/host
+        - an `index.html` file -- This is what you will see when hosting your Kuizzy at `http://localhost:3000/host`
         - a `styles.css` file -- Styles for your `/host` page
         - an `index.js` file -- JavaScript that'll run when you host your Kuizzy (I'll be referring to this as "Client JavaScript for `/host`")
 
@@ -104,7 +78,7 @@ Explanation:
 * Following that we start socket.io which allows us to connect to our frontend using WebSockets
 * After that we import the built in events and create a new EventEmitter which we'll use later
 
-Set `KUIZZY_HOST_PASSWORD` as a server environment variable using Replit Secrets or your hosting provider's environment settings. Use a long, unique password and never put its value in client JavaScript, a committed `.env` file, or source control. The host enters it at runtime, and Socket.IO sends that input to the server for verification. Public hosting must use HTTPS/WSS so the password is encrypted in transit. If the variable is missing, host login stays disabled.
+Set `KUIZZY_HOST_PASSWORD` as a server environment variable in a `.env` file on your own computer (run the server with `node --env-file=.env app.js`), or in your hosting provider's environment settings. Use a long, unique password and never put its value in client JavaScript, a committed `.env` file, or source control. The host enters it at runtime, and Socket.IO sends that input to the server for verification. Public hosting must use HTTPS/WSS so the password is encrypted in transit. If the variable is missing, host login stays disabled.
 
 Next, enter
 
@@ -156,7 +130,7 @@ http.listen(3000, () => {
 Explanation:
 
 * We're printing "A user connected!" every time a user connects to our WebSocket.
-* `app.use(express.static('public'))` serves all files in the public directory. This automatically sends the `index.html` file to whoever vists your repl preview link, and sends the `index.html` inside `host` to whoever visits `https://your-repl-link/host`. It also serves the CSS and JS files present inside public which are referenced by the `index.html` files.
+* `app.use(express.static('public'))` serves all files in the public directory. This automatically sends the `index.html` file to whoever visits your Kuizzy, and sends the `index.html` inside `host` to whoever visits `https://your-repl-link/host`. It also serves the CSS and JS files present inside public which are referenced by the `index.html` files.
 
 Next, let's setup the data. Below the `require` statements, add your questions (The one's you'll use for your Kuizzy) in the following format:
 
@@ -301,7 +275,7 @@ Next, in your Client JavaScript for `/` , add
 const socket = io()
 ```
 
-If you run your code now, you should see "A user connected!" in your repl console. In your Server Javascript in `io.on('connection', (socket) => {` , add
+If you run your code now, you should see "A user connected!" in your terminal. In your Server Javascript in `io.on('connection', (socket) => {` , add
 
 ``` js
 socket.emit('connected')

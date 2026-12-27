@@ -15,10 +15,6 @@ thumbnail: "https://cdn.hackclub.com/01a28ff0-436f-7987-b58c-1e6eda9f3752/0image
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 You probably must have built navbars for your websites. It is a challenging task for many of us to make a good and responsive navbar. Well, today we'll be building a fully responsive navbar! It is not only easy to build but also very smooth and beautiful!
 
 But first, Let's have a look on various navbars on the internet:
@@ -40,9 +36,6 @@ And this is what we'll be building today!
 Here's a sneak peek:
 
 ![sneak peek](https://cdn.hackclub.com/01a28ff0-2a29-7d37-b5d4-c0ee30d781ac/workshop-nav.gif)
-
-Here's the live demo.  
-Here's the source code.
 
 ## Part 1: Prerequisites
 

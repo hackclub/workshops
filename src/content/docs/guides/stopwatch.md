@@ -15,15 +15,9 @@ thumbnail: "https://cdn.hackclub.com/019e030c-274a-7d90-b0f6-7f7bcde68e32/unknow
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 I bet you have used a stopwatch many times be it racing or just for fun! Have you wondered how cool would it be if we built our own stopwatch? Well today, we will together build a simple but sweet stopwatch!
 
 ![Stopwatch](https://cdn.hackclub.com/01a28ff1-a43c-7b71-abcf-4df0a8669460/0image.png)
-
-Here's the source code and the live demo.
 
 ## Part 1: Prerequisites
 
@@ -35,25 +29,75 @@ You should have a beginner understanding of:
 
 ## Part 2: Setup
 
-### Setting up your code environment
-
-You can use any code editor that runs in your browser, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io).
-
-Also, I have prepared a starter code for you to begin with. Just go here and your coding environment will spin up in just a few seconds!
-
-You should see something like the following:
-
-![Starter Code](https://cdn.hackclub.com/01a28ff1-a6a2-748d-bf1d-5527b10202fe/0image.png)
-
-Click on the **FORK** button on the top and you are good to go!
-
-## Part 3: Building the project
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ### 1) Starter Code
 
-Let's first have a look at our starter code. In our `index.html` file, we have a `container` div and an `<h1>` tag inside it.
+Replace what's in `index.html` and `style.css` with these:
 
-Next if we take a look in our `style.css` file, all the styles are prewritten for you! But if you want to change any styles, feel free to do it!
+```html title="index.html"
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Stopwatch</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>STOPWATCH</h1>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+```css title="style.css"
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: white;
+  background: linear-gradient(120deg, #338eda, #33d6a6);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.main {
+  padding: 20px 40px 40px;
+  border-radius: 12px;
+  text-align: center;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.time {
+  margin: 20px 0;
+  font-family: monospace;
+  font-size: 4rem;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 99px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+```
+
+`index.html` has a `container` div with an `<h1>` tag inside it. All the styles are written for you in `style.css`, but change any you like!
+
+## Part 3: Building the project
 
 ### 2) HTML
 
@@ -72,7 +116,7 @@ Inside the `main` div, we will add a `<p>` tag with a class of `time` and sepera
 </p>
 ```
 
-If you click **RUN**, you'll see that we have built a basic layout for our stopwatch!
+Save, and you'll see that we have built a basic layout for our stopwatch!
 
 ![Basic Layout](https://cdn.hackclub.com/01a28ff1-a8e9-73bc-87b4-6e6330b35adb/0image.png)
 
@@ -110,7 +154,7 @@ Next, we will add some buttons for the functioning of our stopwatch. Create a `<
 
 </details>
 
-And this is what you'll see when you click **RUN**
+And this is what you'll see:
 
 ![Output after writing the HTML code](https://cdn.hackclub.com/01a28ff1-ab25-78c9-befc-7d7972af532d/0image.png)
 

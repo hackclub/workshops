@@ -14,17 +14,6 @@ thumbnail: "https://cdn.hackclub.com/01a28ff1-0946-7098-bb75-e3cf773470e3/0scree
 imported: true
 ---
 
-:::note[Set up without Replit]
-The original steps use Replit. You can do the same on your own computer:
-
-1. Install [Node.js](https://nodejs.org) 20 or newer, then run `npm init -y` and `npm install @slack/web-api axios`.
-2. Run the script with `node --env-file=.env index.js`.
-
-Where the text says to add a secret, put `NAME=value` lines in a file called `.env` and keep that file out of Git.
-
-Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
-:::
-
 <s>Having a plain old profile picture is so 2020. </s> Having a Slack Profile Picture that changes throughout the day is a great way to mix things up on Slack. In this workshop, we'll be learning how to make a dynamic profile picture that changes as the day progresses. We'll be using Node.js deployed as a [Vercel](https://vercel.com) Serverless Function and triggered by [cron-job.org](https://cron-job.org/en/). You'll be learning the basics of getting a Slack User Token, creating a Node.js program and deploying that program as a serverless function.
 
 ## Obtaining a Slack Token
@@ -74,19 +63,22 @@ Copy the generated token and store it in a safe space. Don't share it with anyon
 
 ## Building our program
 
-To get started you are going to want to create a new Node.js  [repl.it](http://repl.it/)  project, [click here to do so](https://repl.it/languages/nodejs).
+To get started, [set up a Node.js project](/guides/place-to-code/#nodejs) on your own computer. Then add the two packages we'll use, by running this in the terminal:
 
-Let's get going by adding your Slack token to your environment variables. What are environment variables? These are super secret variables that you don't want to store publicly. 
+```sh
+npm install axios @slack/web-api
+```
 
-Repl.it provides us an easy way to pass in these environment variables to our app, head over to the "Secrets" tab in the left sidebar:
-![Secrets tab in repl.it](https://cdn.hackclub.com/01a29d45-bfdc-7dda-9219-df2b2b0fcfb7/118370466-73263280-b5c5-11eb-96ee-511a11161b06.png)
+Let's get going by adding your Slack token to your environment variables. What are environment variables? These are super secret variables that you don't want to store publicly.
 
-and inside the "key" type `SLACK_TOKEN` and inside the "value" section, paste in your Slack OAuth token and click on `Add new secret` button:
+Make a file called `.env`, and paste your Slack OAuth token into it:
 
-![adding the secret in repl.it](https://cdn.hackclub.com/01a29d45-c0ce-79c3-8894-0634205d09bb/118370721-a7e6b980-b5c6-11eb-812e-e5bd3b1dc780.png)
+```sh title=".env"
+SLACK_TOKEN=paste-your-token-here
+```
 
 
-Now, let's add two packages (`axios` & `@slack/web-api`) to our `index.js` file.
+Now, let's import those two packages (`axios` & `@slack/web-api`) in our `index.js` file.
 
 ```javascript
 const { WebClient } = require('@slack/web-api');
@@ -140,7 +132,7 @@ Now to run this function, just add the following to the bottom of you `index.js`
 ```javascript
 setPFP()
 ```
-This simply calls your function, now click `Run ►`.
+This simply calls your function, now run `node --env-file=.env index.js`.
 
 Check Slack... do you see any difference in your profile? Fingers crossed you do but if you don't, check the console for any errors and check your code for any typos ;)
 
@@ -156,24 +148,26 @@ To do so we'll need to know how many hours have passed in the day, right?
 var hour = new Date().getHours()
 ```
 
-Add this code to your program at the **start** of your function, it creates a variable and assigns it the value of how many hours have passed. If you add `console.log(hour)` you'll notice that these hours aren't in your timezone (unless you are in an exact UTC zone). This is because these times are in UTC. I'm not going to go on and on about [timezone nonsense](http://www.physicalgeography.net/fundamentals/images/world_time2.gif) but you'll need to add or remove the UTC offset for your region.
+Add this code to your program at the **start** of your function, it creates a variable and assigns it the value of how many hours have passed. On your own computer that's your own time. A server usually runs on UTC, though, so once this is online the hours won't be yours. That's why we'll use the UTC hour everywhere, and add or remove the offset for your region.
 
 For example, I live in Singapore so my timezone is UTC+8 and has an offset of +8 so I would write:
 
 ```javascript
-var hour = new Date().getHours() + 8
+var hour = (new Date().getUTCHours() + 8) % 24
 ```
+
+The `% 24` starts again at 0 after midnight, so 20 + 8 becomes 4 and not 28.
 
 Now let's set the image based on hours using a couple of `if` statements and an `else` statement:
 
 ```javascript
 let image
-if (5 < hour && hour < 12) {
+if (5 <= hour && hour < 12) {
   image = await axios.get(images.morning, {
     responseType: "arraybuffer",
   });
 }
-else if (12 < hour && hour < 20) {
+else if (12 <= hour && hour < 20) {
   image = await axios.get(images.afternoon, {
     responseType: "arraybuffer",
   });
@@ -196,14 +190,14 @@ const images = {
   "night": "https://images.unsplash.com/photo-1519446251021-1c4ee77fec1e?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=913&q=80"
 } 
 async function setPFP() {
-  var hour = new Date().getHours() + 8
+  var hour = (new Date().getUTCHours() + 8) % 24
   let image
-  if (5 < hour && hour < 12) {
+  if (5 <= hour && hour < 12) {
     image = await axios.get(images.morning, {
       responseType: "arraybuffer",
     });
   }
-  else if (12 < hour && hour < 20) {
+  else if (12 <= hour && hour < 20) {
     image = await axios.get(images.afternoon, {
       responseType: "arraybuffer",
     });
@@ -231,7 +225,7 @@ Anyhow, we'll need to move our code inside of an `api` folder. So create a new f
 Now we'll need to replace `setPFP()` with:
 
 ```javascript
-export default async (req, res) => {
+module.exports = async (req, res) => {
   await setPFP()
   res.send("Started changing your PFP!")
 }
@@ -240,29 +234,22 @@ That's all the code changes we'll need. Now we need to deploy it!
 
 First, we'll add it to GitHub (a code hosting platform). If you don't have an account please register one [here](https://github.com) and then come back :)
 
-Click the `Version Control` button:
+Before anything else, make a file called `.gitignore` so your token and your packages stay on your computer:
 
-![Version Control Icon on Repl.it](https://cdn.hackclub.com/01a28ff0-e531-78a0-a04f-ec87ce8f8d40/0screenshot_2020-11-21_at_5.36.01_pm.png)
+```txt title=".gitignore"
+.env
+node_modules
+```
 
-Then click the `Create a Git Repo` button
-
-![Create a Git Repo Button](https://cdn.hackclub.com/01a28ff0-e7a7-7eff-aa8e-a8c84c0a3595/0screenshot_2020-11-21_at_5.40.05_pm.png)
-
-Then click `Connect to GitHub`. The following process is different for different people so please follow the onscreen instructions.
-
-![Connect to GitHub Button](https://cdn.hackclub.com/01a28ff0-ea34-74b8-b952-72ee11498b64/0screenshot_2020-11-21_at_5.47.33_pm.png)
-
-Once you get to this screen, copy this link.
-
-![Link to copy with arrow](https://cdn.hackclub.com/01a28ff0-ec84-703b-9f47-923944ca9a12/0screenshot_2020-11-21_at_5.43.50_pm.png)
+Then put your project in a new repository. In VS Code, open **Source Control** on the left and click **Publish to GitHub**. Choose a private repository.
 
 Now head to vercel.com and register for an account.
 
-Once you have registered for Vercel, visit https://vercel.com/import and click this button:
+Once you have registered for Vercel, visit [vercel.com/new](https://vercel.com/new) and connect your GitHub account:
 
 ![Vercel Git Repo Button](https://cdn.hackclub.com/01a28ff0-eefc-780f-a901-d4728fbb1340/0screenshot_2020-11-21_at_5.52.09_pm.png)
 
-Paste in the link you previously copied and click continue. Click continue again and then deploy!
+Choose your repository from the list, click import, and then deploy!
 
 ![Congrats page](https://cdn.hackclub.com/01a28ff0-f122-7c71-bf1d-c8448ae9d45e/0screenshot_2020-11-21_at_5.56.17_pm.png)
 

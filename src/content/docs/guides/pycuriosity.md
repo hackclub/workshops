@@ -16,14 +16,6 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Build an API explorer that gets images from Curiosity, a NASA Mars rover, such as this one!
 ![One of Curiosity's images](https://cdn.hackclub.com/01a29051-0646-7cc6-90cd-029d8894ddba/0mars.jpg)
 
@@ -40,7 +32,7 @@ to one of NASA's APIs, or request information from NASA's servers.
 
 You can browse through NASA's APIs at [api.nasa.gov](https://api.nasa.gov/), and sign up for an API key if you want.
 This isn't strictly required, as we'll see later on. The API we'll be using in this workshop is called the [Mars Rover Photos API](https://github.com/corincerami/mars-photo-api),
-an API for, well, Mars rover photos.
+an API for, well, Mars rover photos. NASA has switched its own copy off, so we'll ask one that volunteers run instead. It works the same way and has the same photos.
 
 For simplicity, we won't create a GUI, but rather enable program execution using command line arguments(arguments that
 can modify the flow of a program), using Python's builtin ```argparse```, a powerful library to parse command line arguments.
@@ -71,7 +63,41 @@ After going through the documentation, the following parameters are necessary to
 Also, we need a place to store the data we're requesting, so we also need a file name from the user.
 
 #### Starting the project
-Fork the starting repl. Let's see what we got-
+[Set up Python](/guides/place-to-code/#python), make a file called `project.py`, and paste this in:
+
+```python title="project.py"
+"""PyCuriosity: explore the photos taken by Curiosity, a rover on Mars."""
+# TODO: imports
+
+# TODO: the API key, from an environment variable
+
+
+def main():
+    """Reads the command line arguments."""
+    # TODO: check that there is an API key
+    # TODO: set up argparse
+    # TODO: call explore_mars_rover_photos
+
+
+def explore_mars_rover_photos(file_name, date):
+    """Writes the addresses of a day's photos to a file, and saves one photo."""
+    # TODO: check the date and the file name
+    # TODO: ask the API for the photos
+    # TODO: write their addresses to the file
+    # TODO: save the first photo
+
+
+if __name__ == "__main__":
+    main()
+```
+
+Then [add the package](/guides/place-to-code/#add-a-package) we'll use to talk to the API, `requests`:
+
+```sh
+python -m pip install requests
+```
+
+Let's see what we got:
 - Right away you'll see a bunch of TODOs, incase you want to attempt the project solo
 - Underneath the program/module docstring, you'll see a comment for imports. As mentioned earlier, we'll be using the
 ```requests``` module to make a GET request to the API and ```argparse``` to validate command line arguments. Add the
@@ -119,9 +145,7 @@ API_KEY = os.environ.get("API_KEY")
 It's a good idea to get used to this, because this is standard practice when working with APIs.
 
 Next, we need to export the API key as an environment variable so the above code works. 
-To do so, click on Shell, next to Console, on replit
-
-![Clicking on shell](https://cdn.hackclub.com/01a29051-0d3a-7d2c-a6a3-50e3e827b65e/0shell.png)
+To do so, open a terminal in your project folder.
 
 If you signed up for an API key at [api.nasa.gov](https://api.nasa.gov/), copy it to your clipboard, and type in the 
 following command
@@ -132,6 +156,7 @@ If you didn't sign up for an API key, NASA allows using a demo key, which can be
 ```shell
 export API_KEY=DEMO_KEY
 ```
+That's for Mac and Linux. On Windows, in PowerShell, write `$env:API_KEY="DEMO_KEY"` instead. The volunteers' copy doesn't check the key, but most APIs do, so it's worth knowing how this is done.
 
 ### Programming ```main()```
 First, we need to check if the API key exists, and exit the program if the API key doesn't exist, as it's a requirement to call the API. This can be done using the builtin ```sys``` module, with the ```sys.exit()``` function. See [documentation](https://python.readthedocs.io/en/latest/library/sys.html),
@@ -297,7 +322,7 @@ def main():
 def explore_mars_rover_photos(file_name, date):
     ...
     # Sets up request parameters
-    mars_endpoint = "https://api.nasa.gov/mars-photos/api/v1/rovers/curiosity/photos"
+    mars_endpoint = "https://rovers.nebulum.one/api/v1/rovers/curiosity/photos"
     params = {
         "earth_date": date,
         "api_key": API_KEY
@@ -308,7 +333,7 @@ def explore_mars_rover_photos(file_name, date):
     api_response = requests.get(mars_endpoint, params, timeout=TIMEOUT)
     rover_images = api_response.json()
 ```
-The above code block first sets up the API endpoint, or the URL we use to make a GET request to NASA's servers. We
+The above code block first sets up the API endpoint, or the URL we make a GET request to. We
 then set up the request header in the ```params``` dictionary, short for parameters, to provide the API parameters or
 requirements (the API key and the date), then we finally make a GET request using [```requests.get()```](https://requests.readthedocs.io/en/latest/),
 complete with the request header.
@@ -321,7 +346,7 @@ Then we convert the API response to JSON data, or essentially a massive Python d
 ### Parsing the JSON data
 To get a good idea for how the returned JSON data looks like, consider installing this [Chrome extension](https://chrome.google.com/webstore/detail/json-viewer-pro/eifflpmocdbdmepbjaopkkhbfmdgijcc),
 and then try out a sample query:
-> https://api.nasa.gov/mars-photos/api/v1/rovers/curiosity/photos?earth_date=2015-6-3&api_key=DEMO_KEY
+> https://rovers.nebulum.one/api/v1/rovers/curiosity/photos?earth_date=2024-06-03
 
 This should give you a good feel for how the JSON data returned looks like, and what keys we need to access.
 
@@ -388,7 +413,7 @@ and then save the image.
 def explore_mars_rover_photos(file_name, date):
     # Gets image and saves it
     file_name = f"mars{file_extension}"
-    image = requests.get(image_url, timeout=TIMEOUT)
+    image = requests.get(images[0], timeout=TIMEOUT)
 
     with open(file_name, 'wb') as file:
         file.write(image.content)
@@ -422,12 +447,16 @@ pylint <file_name.py>
 Follow `pylint`'s suggestions to format code according to the PEP-8 style guide.
 
 ## Finishing up
-
+Run it, with a day when Curiosity was taking photos:
+```shell
+python project.py -m photos.txt 2024-06-03
+```
+You should get a `photos.txt` full of addresses, and one photo from Mars next to it.
 
 ## Hacking
-Here are some ways to expand on the project(repls linked below)-
+Here are some ways to expand on the project:
 1. Add another API, in this example I've added the APOD API, but you could expand even further and potentially add all of [NASA's APIs](https://api.nasa.gov), and use the data to plot graphs, store images, etc.
-2. Integrate into a Flask app(replit), or a [Django app(how to write a Django app)](https://docs.djangoproject.com/en/4.1/intro/tutorial01/) if you're super experienced, to showcase all those images we collected, instead of just saving the first one.
+2. Integrate into a [Flask app](/guides/flask-login/), or a [Django app(how to write a Django app)](https://docs.djangoproject.com/en/4.1/intro/tutorial01/) if you're super experienced, to showcase all those images we collected, instead of just saving the first one.
 3. Create a GUI with Python's builtin [`tkinter`](https://docs.python.org/3/library/tkinter.html) module, because GUIs look nicer and cleaner compared to a command line application, and are more user friendly if you want to share your project with the world.
 
 Want to put an API project online after building it? See the hosting options for [Nest](/guides/nest/), [Cloudflare Tunnel](/guides/cloudflare-tunnels-selfhosted/) and [ngrok](/guides/ngrok-selfhosted/).

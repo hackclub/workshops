@@ -16,46 +16,133 @@ slides_source: "https://www.figma.com/file/fUIpjYIAnybmQXUOr8rEPn/KaboomJam?node
 slides_pdf: "https://cdn.hackclub.com/019c5a67-6860-704b-a9a0-a4e9c69b009c/kaboomjam__1_.pdf"
 ---
 
-:::note[Set up without Glitch]
-The original steps use Glitch. You can do the same on your own computer:
-
-1. Make a folder with an `index.html` file containing `<script src="https://unpkg.com/kaboom@3000.0.1/dist/kaboom.js"></script>` followed by `<script src="game.js"></script>`.
-2. Write your code in `game.js`.
-3. Serve the folder with `npx serve` and open the address it prints.
-4. Put your own sprite images in the folder and pass their file names to `loadSprite`.
-
-Where the text below mentions Glitch screens or links, use these steps instead. Old starter and demo links may no longer open.
-:::
-
 Hello!! In this Jam, you will be designing and building a web game. When you're all done, it'll look a bit like this:
 ![A demonstration of a completed platformer game](https://cdn.hackclub.com/01a29d47-e74c-7ed9-b0a1-9dfde0887c10/0screen_recording_2023-08-04_at_11.06.53_am.gif)
 
 ## So how are we gonna do this?
 Here are the steps we'll go through to build your own game:
-1. Get started with [Glitch](https://glitch.com)
+1. Set up a web page
 2. Start with a simple template game
 3. Add more levels to the template
 4. Share your game!
 ---
 ## Get set up
-First, let's get started on [🎏 Glitch](https://glitch.com).
-<details>
-<summary>Hey, what's Glitch?</summary>
-  
-           Glitch is a site that makes it super simple to build web apps. You can code in your browser and see your results live.
-
-</details>
-
-1. Go to [glitch.com](https://glitch.com) and click `Sign Up`.
-   ![Glitch.com's header, with an arrow pointing to the Sign Up button](https://cdn.hackclub.com/01a29d47-e81e-7439-aad8-2e904c554e11/0scr-20230714-psiv-3.png)
-2. Choose how you'd like to sign up - you can use a GitHub account or a Google account, or if you don't have either, click `Email Magic Link` and you'll get a link and code in your email. 
-3. Either click the link in the email or enter the code from the message in your browser.
-4. Wahoo! You're ready to code!
+You need two files: `index.html` and `game.js`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer. You won't need the `style.css` or `script.js` that it mentions.
 ---
 ## Start coding
 Now, it's time to code!
 
-Start by remixing my template. Head to https://glitch.com/~kaboom-game-template, then scroll down and click `Remix your own` below the preview. Now you've got your own code editor!
+Start by copying my template into your two files:
+
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>My game</title>
+  </head>
+  <body>
+    <script src="https://unpkg.com/kaboom@3000.0.1/dist/kaboom.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
+```
+
+```js title="game.js"
+kaboom()
+
+// Load the sprites
+loadSprite("bean", "https://kaboomjs.com/sprites/bean.png")
+loadSprite("coin", "https://kaboomjs.com/sprites/coin.png")
+loadSprite("spike", "https://kaboomjs.com/sprites/spike.png")
+loadSprite("grass", "https://kaboomjs.com/sprites/grass.png")
+
+// TODO make the game better!
+// 1. Bean is very heavy. Make them more floaty
+// 2. The coins do nothing. Make them collectible
+// 3. The level is tiny. Make it bigger
+setGravity(2400)
+
+const SPEED = 480
+
+const levels = [
+[
+// Design the level layout with symbols
+"@  ^ $$",
+"=======",
+],
+// TODO add more levels
+]
+
+let levelID = 0
+let player
+
+function renderNewLevel(id) {
+  destroyAll("*") // clear the previous level
+
+  const level = addLevel(levels[id], {
+    tileWidth: 64,
+    tileHeight: 64,
+    pos: vec2(100, 200),
+    // What each symbol means
+    tiles: {
+      "@": () => [
+        sprite("bean"),
+        area(),
+        body(),
+        anchor("bot"),
+        "player",
+      ],
+      "=": () => [
+        sprite("grass"),
+        area(),
+        body({ isStatic: true }),
+        anchor("bot"),
+      ],
+      "$": () => [
+        sprite("coin"),
+        area(),
+        anchor("bot"),
+        "coin",
+      ],
+      "^": () => [
+        sprite("spike"),
+        area(),
+        anchor("bot"),
+        "danger",
+      ],
+    },
+  })
+
+  player = level.get("player")[0]
+  const start = player.pos.clone()
+
+  // Back to the start if you touch a spike, or fall off the level
+  player.onCollide("danger", () => {
+    addKaboom(player.worldPos())
+    player.pos = start.clone()
+  })
+  player.onUpdate(() => {
+    if (player.pos.y > 1000) player.pos = start.clone()
+  })
+
+  // What happens when you touch a coin?
+  player.onCollide("coin", (coin) => {
+    // TODO
+  })
+}
+
+renderNewLevel(levelID)
+
+// Controls
+onKeyPress("space", () => {
+  if (player.isGrounded()) player.jump()
+})
+onKeyDown("left", () => player.move(-SPEED, 0))
+onKeyDown("right", () => player.move(SPEED, 0))
+```
+
+Open `index.html` in your browser. Use the left and right arrow keys to move, and the space bar to jump.
 
 Before we go any further, let's take a look at the structure of a Kaboom game.
 ```js
@@ -66,9 +153,9 @@ Every Kaboom game's code will start with this - it initializes the library and g
 
 Pretty boring. Let's get some action going!
 ```js
-loadSprite("bean", "https://cdn.glitch.global/6e7edbfb-3679-4519-bb57-df3008b83592/bean.png?v=1688618964513")
+loadSprite("bean", "https://kaboomjs.com/sprites/bean.png")
 ```
-This loads in a sprite so you can use it later. You pass in a name for the sprite (here, it's `bean`) and a URL. I've included a bunch of sample sprites in the project (check the `📦 Assets` tab in the sidebar!).
+This loads in a sprite so you can use it later. You pass in a name for the sprite (here, it's `bean`) and a URL. The template uses four sprites that come from Kaboom's website. Yours can also be a picture in the same folder: then the URL is just its file name, and you have to put the page online or use a local server to see it.
 
 ```js
 add([ 
@@ -173,7 +260,7 @@ Here are the general steps you'll need to do in order to do this. You can pull d
 <details>
 <summary>1. Import a sprite to use for the goal</summary>
   
-Go to the `📦 Assets` tab in your project and find a sprite you want to use for the goal. Click on it and choose `Copy URL`. Then find the place in the code where we load in sprites. Add your new sprite!
+Pick a sprite you want to use for the goal. `https://kaboomjs.com/sprites/portal.png` works well. Then find the place in the code where we load in sprites. Add your new sprite!
 
 </details>
 <details>
@@ -185,13 +272,13 @@ Remember when you added some more space to the previous level? Do that again, bu
 <details>
 <summary>3. Map the symbol you used to your sprite</summary>
   
-Now take a look at the `renderNewLevel` function in the code. This function includes a dictionary of all the sprites used in each map. Go ahead and add the portal to that dictionary! 
+Now take a look at the `renderNewLevel` function in the code. This function includes a dictionary of all the sprites used in each map. Go ahead and add the portal to that dictionary, with a tag such as `"portal"` at the end! 
 
 </details>
 <details>
 <summary>4. Add some code to move to the next level</summary>
   
-Look at the bottom of the code. Remember when you added code to make the coin collectable? Try to copy that for the portal. When the player hits the portal: you'll want to **increase the `levelID` counter** and **render the next level**.
+Remember when you added code to make the coin collectable? Try to copy that for the portal. When the player hits the portal: you'll want to **increase the `levelID` counter** and **render the next level**.
 
 </details>
 
@@ -205,12 +292,4 @@ You can also add more sprites, [some sound effects](https://kaboomjs.com/play?ex
 
 --- 
 ## Sharing your game
-Now that you've made the perfect game, it's time to let others play it. Just follow these steps: (On my end, I've had issues with the "Edit project details" menu. This works a lot better for me.)
-1. Click `🎏 Settings` in the top left, above the file list.
-2. Click `Go to project page`
-3. On that page, click `👆 Edit details`
-4. Enter your new project name, then save it!
-5. Click the `Edit project` button to get back to coding.
-
-To get a link that your friends can use to play your game, click the big purple `Share` button at the top, then copy the `Live site` link.
-![A screenshot of Glitch's share dialog with the "Live site" link highlighted](https://cdn.hackclub.com/01a29d47-eea8-7b5d-9ed1-82f36c1f713f/0image.png)
+Now that you've made the perfect game, it's time to let others play it. [Put your page online](/guides/place-to-code/#put-your-page-online), and send the link to your friends!
