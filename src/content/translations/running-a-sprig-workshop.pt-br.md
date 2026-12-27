@@ -5,26 +5,15 @@ lang: "pt-BR"
 source: "https://workshops.hackclub.com/sprig/pt-br/"
 ---
 
----
-title: 'Faça um workshop sobre Sprig!'
-description: 'Use o editor de jogos Sprig no seu clube.'  
-author: '@leomcelroy, @LucasHT22'
----
-
-[](img/screenshot.jpg)
-
 Sprig é uma ferramenta desenvolvida pelo Hack Club para ajudar as pessoas a começarem rapidamente a fazer jogos interessantes. É um pequeno mecanismo de jogo embutido em um editor baseado na web com ferramentas integradas de arte e música. Se você construir um jogo no Sprig e compartilhá-lo na galeria da comunidade, você pode obter um Sprig Console!
 
->Este workshop foi desenvolvido para ajudar os líderes de clube a usar o Sprig em seus clubes. Se você é um hacker solo, pode ir direto para o [editor Sprig](editor.sprig.hackclub.com). Você pode pegar algumas dicas úteis lendo isso.
-
-[](img/penguin_slide.png)
+>Este workshop foi desenvolvido para ajudar os líderes de clube a usar o Sprig em seus clubes. Se você é um hacker solo, pode ir direto para o [editor Sprig](https://editor.sprig.hackclub.com). Você pode pegar algumas dicas úteis lendo isso.
 
 Projetamos o Sprig para se encaixar em workshops com instrução simples e criação/exploração máximas. É assim que eu administraria o Sprig como um workshop.
 
 ## Demonstração (2 minutos)
 
 Dê uma rápida demonstração de um jogo bastante completo com código acessível. Você pode ir para a galeria e classificar pela tag `beginner`.
-[](img/galleryrl.png)
 
 Aqui estão alguns jogos que atendem aos critérios:
 
@@ -62,8 +51,6 @@ Depois que as pessoas concluírem o tutorial, incentive a começar a pensar em s
 Reúna a atenção de todos e peça que compartilhem seus jogos com você. Pergunte se alguém gostaria de fazer uma demonstração do jogo para o grupo. Celebre o trabalho e use como uma chance para cada pessoa obter feedback, inspiração e motivação.
 
 Se os jogos estiverem completos, [faça um PR](https://sprig.hackclub.com/share) para enviá-los à galeria e [ganhe um console Sprig](https://sprig.hackclub.com/).
-
-[](img/file.png)
 
 ## Referência
 

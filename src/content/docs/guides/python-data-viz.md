@@ -1,6 +1,6 @@
 ---
 title: "Python Data Viz"
-description: "Use python to create basic graphs and visualizations with real data"
+description: "Use Python to make graphs from real data."
 type: workshop
 authors:
   - { name: "maddieWillett-boop", github: "maddieWillett-boop" }

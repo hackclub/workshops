@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/blot/blob/main/guides/tree.md"
-license: "MIT"
+license: MIT
 ysws: blot
 topics: ["Software"]
 tags: ["blot"]

@@ -8,7 +8,7 @@ languages: [CSS]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/02-css-basics.md
-license: "No license in the source repo"
+license: none
 ---
 CSS (Cascading Style Sheets) controls how HTML looks: color, spacing, layout, and fonts. HTML gives a page its content. CSS gives it its style.
 

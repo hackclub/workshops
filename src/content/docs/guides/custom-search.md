@@ -1,6 +1,6 @@
 ---
 title: "Custom Search Engine"
-description: "Build a search engine of your own, with Wikipedia's free search API"
+description: "Build a search engine of your own, with Wikipedia's free search API."
 type: workshop
 authors:
   - { name: "rajanwastaken", github: "rajanwastaken" }

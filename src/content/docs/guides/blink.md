@@ -1,6 +1,6 @@
 ---
 title: "Blink"
-description: "Blink an LED with Arduino"
+description: "Blink an LED with an Arduino, the first step in hardware."
 type: workshop
 authors:
   - { name: "Athulbless", github: "Athulbless" }

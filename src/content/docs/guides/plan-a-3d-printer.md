@@ -8,7 +8,7 @@ credits:
   - { name: "Infill", for: "the original design tips", url: "https://github.com/hackclub/infill/blob/main/website/src/content/docs/overview/DesigningTips.md" }
   - { name: "Alex Ren", for: "MIT copyright and permission notice", url: "https://github.com/hackclub/infill/blob/main/LICENSE" }
 source: "https://github.com/hackclub/infill/blob/main/website/src/content/docs/overview/DesigningTips.md"
-license: "MIT"
+license: MIT
 ysws: infill
 topics: ["Hardware"]
 category: "Projects"

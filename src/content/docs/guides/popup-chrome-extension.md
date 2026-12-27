@@ -1,6 +1,6 @@
 ---
 title: "Build a Chrome extension!"
-description: "Hack your way to productivity by building your own bookmarking Chrome extension"
+description: "Hack your way to productivity by building your own bookmarking Chrome extension."
 type: workshop
 authors:
   - { name: "shreyfirst", github: "shreyfirst" }

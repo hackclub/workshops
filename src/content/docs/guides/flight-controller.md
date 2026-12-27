@@ -1,12 +1,12 @@
 ---
 title: "Flight Controller"
-description: "A guide on how to make your own Flight Controller"
+description: "Design your own flight controller, from the schematic to the finished PCB."
 type: guide
 authors:
   - { name: "NotARoomba" }
   - { name: "Aarav J", github: "aaravjhamb" }
 source: "https://github.com/hackclub/forge/blob/main/guides/flightcontroller/guide.md"
-license: "none"
+license: none
 ysws: forge
 topics: ["PCB", "Hardware"]
 languages: [C, Python]
@@ -226,7 +226,7 @@ This code basically calls the `easyeda2kicad.py` library for every line that is 
 
 Now after creating both of those files, in your favorite IDE, edit `lcsc.txt` with the part numbers of the chips that you are going to use.
 
-For example, let's say I want to add a USB-C port from LCSC. Go to [`www.lcsc.com`](www.lcsc.com) and search for USB-C.
+For example, let's say I want to add a USB-C port from LCSC. Go to [`www.lcsc.com`](https://www.lcsc.com) and search for USB-C.
 
 ![LCSC Search](https://cdn.hackclub.com/01a2b498-c452-7cb7-81a6-e0f83d2c2257/6d46cca468d8ed4fca37d81d019dec3b15a68818_lcsc.webp)
 

@@ -1,6 +1,6 @@
 ---
 title: "That Was Easy"
-description: "Website with clickable buttons that make sounds"
+description: "Make a website with buttons that play sounds."
 type: workshop
 authors:
   - { name: "jkwok91", github: "jkwok91" }

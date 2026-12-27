@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "45 minutes"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/04-flash.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now lot's of SoC's include flash storage, but the RP2040 actually doesn't,

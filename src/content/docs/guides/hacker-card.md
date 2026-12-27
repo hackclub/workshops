@@ -1,6 +1,6 @@
 ---
 title: "Make your own PCB Hacker Card"
-description: "Let's build a business card -- but with a twist -- it can transmit a URL on tap and light up! You'll learn the basics of designing a PCB, and you can order the cards from a PCB maker."
+description: "Design a PCB business card that lights up and sends a link when someone taps it."
 type: jam
 authors:
   - { name: "maggie-j-liu", github: "maggie-j-liu" }
@@ -92,7 +92,7 @@ The datasheet says
 
 So we'll connect the capacitor between `VOUT` and GND (the `VSS` pin).
 
-<video src="https://cdn.hackclub.com/019c5905-2c38-71df-89bc-f2db3d185204/wire-tool.mp4" controls="controls" style={{ maxWidth: "480px" }}></video>
+<video src="https://cdn.hackclub.com/019c5905-2c38-71df-89bc-f2db3d185204/wire-tool.mp4" controls="controls" style="max-width: 480px"></video>
 
 - The pins `LA` and `LB` are for the antenna, so we'll wire up the antenna between those two pins.
 - > If NTAG I2C also powers the I2C bus, then VCC must be connected to VOUT
@@ -185,7 +185,7 @@ Zooooming in, we see that it's between the antenna loop and pin #8 on the NFC ch
 2. On the right sidebar, set `Routing Conflict` to `Ignore`. This step is generally not needed (for normal manual routing), but there's a small issue with the footprints that makes it necessary here.
 3. Click between the two pads that need to be connected. The thin blue line should disappear, and a red trace should connect the two pads.
 
-<video src="https://cdn.hackclub.com/019c5905-28fc-7469-b7e1-baef94eea8bc/manual-routing.mp4" controls="controls" style={{ maxWidth: "480px" }}></video>
+<video src="https://cdn.hackclub.com/019c5905-28fc-7469-b7e1-baef94eea8bc/manual-routing.mp4" controls="controls" style="max-width: 480px"></video>
 
 Now, your PCB card is functional. Woooo! 🎉
 

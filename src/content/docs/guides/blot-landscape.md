@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Henry Bass", github: "henrybass" }
 source: "https://github.com/hackclub/blot/blob/main/guides/landscape.md"
-license: "MIT"
+license: MIT
 ysws: blot
 topics: ["Software"]
 tags: ["blot"]

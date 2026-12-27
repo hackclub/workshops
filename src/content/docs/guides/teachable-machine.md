@@ -1,6 +1,6 @@
 ---
 title: "Teachable Machine"
-description: "Easily get started with machine learning—no coding required"
+description: "Easily get started with machine learning—no coding required."
 type: workshop
 authors:
   - { name: "MatthewStanciu", github: "MatthewStanciu" }

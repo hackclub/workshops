@@ -1,6 +1,6 @@
 ---
 title: "Parallax Effect"
-description: "Creating greater user experience on web using JavaScript"
+description: "Give a web page depth with a parallax effect in JavaScript."
 type: workshop
 authors:
   - { name: "giridhar7632", github: "giridhar7632" }

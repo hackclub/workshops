@@ -1,6 +1,6 @@
 ---
 title: "Discord poll bot in Rust"
-description: "Make a Discord polling bot in Rust using the Serenity library"
+description: "Make a Discord polling bot in Rust using the Serenity library."
 type: workshop
 authors:
   - { name: "anirudhb", github: "anirudhb" }

@@ -1,6 +1,6 @@
 ---
 title: "Create Your Personal Web-based Operating System"
-description: "What if instead of directing random strangers on the internet to your boring personal website, you could direct them to an entire OS - where through exploring, they get to know you?"
+description: "Build a personal website that looks and works like an operating system."
 type: batch
 authors:
   - { name: "SerenityUX" }
@@ -312,7 +312,7 @@ Padding is the gap between the photo and the frame. If you had a box with an ite
 
 Also... here's a comedy skit by Shubham at Epoch Bay Area to learn about Margin and Padding
 
-<video src="https://cdn.hackclub.com/019d2abc-8c14-7db5-800a-99c5795b18df/VID_20221230_184903086.mp4" controls="controls" style={{maxWidth: "480px"}}>
+<video src="https://cdn.hackclub.com/019d2abc-8c14-7db5-800a-99c5795b18df/VID_20221230_184903086.mp4" controls="controls" style="max-width: 480px">
 </video>
 
 We'll get more into this later, but right now I would just like to bring our items closer together.

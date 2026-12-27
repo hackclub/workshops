@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Kibb" }
 source: "https://shredder.hackclub.com/guides/music/theory"
-license: "none"
+license: none
 ysws: shredder
 topics: [Games]
 category: "Music and sound"

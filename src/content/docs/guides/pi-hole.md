@@ -1,13 +1,13 @@
 ---
 title: "Block ads on your network with Pi-hole"
-description: "Pi-hole is a Linux network-level advertisement and Internet tracker blocking application which acts as a DNS sinkhole and optionally a DHCP server, intended for use on a private network."
+description: "Block ads and trackers for every device on your home network."
 type: guide
 authors:
   - { name: "Ad-archer", github: "AD-Archer" }
 credits:
   - { name: "CloudFALL", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/stern-docs" }
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/pi-hole.md"
-license: "none"
+license: none
 ysws: cloudfall
 topics: ["Web"]
 category: "Servers and self-hosting"

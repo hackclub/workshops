@@ -1,6 +1,6 @@
 ---
 title: "Rock Paper Scissors"
-description: "Make a simple rock paper scissors game using Python"
+description: "Make a simple rock paper scissors game using Python."
 type: workshop
 authors:
   - { name: "JackTDC", github: "JackTDC" }

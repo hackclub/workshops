@@ -7,7 +7,7 @@ order: 3
 difficulty: advanced
 time: "3 hours"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/usb-hub/pcb.md
-license: "No license in the source repo"
+license: none
 build_next: [macondo-docs-en-usb-hub-ordering]
 ---
 # PCB

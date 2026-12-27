@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/09-fabrication.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now that we've finished our PCB, let's get it fabricated.

@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "profsucrose", github: "profsucrose" }
 source: "https://github.com/hackclub/blot/blob/main/guides/roots.md"
-license: "MIT"
+license: MIT
 ysws: blot
 topics: ["Software"]
 tags: ["blot"]

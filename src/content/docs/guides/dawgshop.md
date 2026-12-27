@@ -1,6 +1,6 @@
 ---
 title: "The Dawgshop"
-description: "Dynamically modify your page with jQuery, dawg"
+description: "Dynamically modify your page with jQuery, dawg."
 type: workshop
 authors:
   - { name: "nguyenbrian", github: "nguyenbrian" }

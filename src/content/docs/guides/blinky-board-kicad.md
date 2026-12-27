@@ -6,7 +6,7 @@ authors:
   - { name: "Tanishq Goyal" }
   - { name: "Aarav J", github: "aaravjhamb" }
 source: "https://github.com/hackclub/forge/blob/main/guides/blinky/guide.md"
-license: "none"
+license: none
 ysws: forge
 topics: ["PCB", "Hardware"]
 category: "Boards to build"

@@ -68,15 +68,15 @@ This should open up the schematic editor. Once you're in, press the A key on you
 - SW_Push (this will be our switch! copy this 3 times)
 
 After, your schematic should look something like this:
-<img src="https://cdn.hackclub.com/019c295f-e6e4-7a8e-97c0-81cb64e25e92/image.png" style={{ maxHeight: '300px'}} />
+<img src="https://cdn.hackclub.com/019c295f-e6e4-7a8e-97c0-81cb64e25e92/image.png" style="max-height: 300px" />
 
 Next, we need to actually wire these components together! To do so, press the W key on your keyboard. This should make a green wire start to appear. Connect all your switches to pins 11, 10, and 9 of the microcontroller:
-<img src="https://cdn.hackclub.com/019c2961-c885-70b4-a4fa-c23be6fde671/image.png" style={{ maxHeight: '300px'}} />
+<img src="https://cdn.hackclub.com/019c2961-c885-70b4-a4fa-c23be6fde671/image.png" style="max-height: 300px" />
 (to get the GND symbol, press P and search for it!)
 
 Once all the components are connected, we can start assigning _footprints_ to the symbols we have here. Footprints are what gets physically drawn on the PCB. To do this, click the "run footprint assignment tool" in the top right.
 
-<img src="https://cdn.hackclub.com/01a2b488-96f0-7835-9c6a-4a577e2517b7/footprintassign.png" style={{ maxHeight: '200px' }} />
+<img src="https://cdn.hackclub.com/01a2b488-96f0-7835-9c6a-4a577e2517b7/footprintassign.png" style="max-height: 200px" />
 
 This should open up a window where you can assign different footprints to your components! Assign them based on the image below:
 <img src="https://cdn.hackclub.com/019c296a-4155-7baa-8aa2-7e1389ebc367/image.png" />
@@ -91,16 +91,16 @@ Go back to KiCad project page, and hit the "PCB editor" button. Once the PCB edi
 It should have dumped all the components on the page. Right click the XIAO, and click "flip side". This should flip the footprint to the other side - this means when soldering, we will be assembling the macropad on the *bottom*
 
 After that, arrange all the components like so:
-<img src="https://cdn.hackclub.com/01a2b488-a9e1-71b4-ae96-2c4c21c5e425/pcblayout.png" style={{ maxHeight: '400px'}}/>
+<img src="https://cdn.hackclub.com/01a2b488-a9e1-71b4-ae96-2c4c21c5e425/pcblayout.png" style="max-height: 400px"/>
 
 Now it's time to route the PCB! Hit X on your keyboard and hit any golden pad with a blue line. It should dim the entire screen and show you where to go. Route the PCB like so:
 
-<img src="https://cdn.hackclub.com/01a2b488-b539-77bf-bd02-738d352a71ff/routedpcb.png" style={{ maxHeight: '400px'}}/>
+<img src="https://cdn.hackclub.com/01a2b488-b539-77bf-bd02-738d352a71ff/routedpcb.png" style="max-height: 400px"/>
 
 (to get the blue lines, change the layer on the right from F.cu to B.cu)
 
 Our PCB is almost done, but we need one final step; we need to actually define the size of the board! Head on over to Edge.cuts, and draw a rectangle outline our board:
-<img src="https://cdn.hackclub.com/01a2b488-bfc2-7c6d-bfe5-87178e118dcb/edgecuts.png" style={{ maxHeight: '400px'}} />
+<img src="https://cdn.hackclub.com/01a2b488-bfc2-7c6d-bfe5-87178e118dcb/edgecuts.png" style="max-height: 400px" />
 
 You can measure how long your pcb ends up being by using the "measure" tool!
 
@@ -116,21 +116,21 @@ Before we start designing, it's useful to familiarize yourself with the differen
 For this guide, we'll be using a sandwich-mount style.
 
 To start, make a new sketch. Draw a rectangle with the same dimensions as our PCB from earlier, plus 0.4mm on each side to account for printing tolerances:
-<img src="https://cdn.hackclub.com/01a2b488-d922-754d-832f-3bc6798bbdee/sketch1.png" className="max-w-96" />
+<img src="https://cdn.hackclub.com/01a2b488-d922-754d-832f-3bc6798bbdee/sketch1.png" style="max-width: 24rem" />
 
 (I didn't quite do that here - it's supposed to be 19.4mm and 57.8mm!)
 
 Next, draw a larger rectangle with a 10mm margin:
-<img src="https://cdn.hackclub.com/01a2b488-e407-77de-8dfe-006c655c6607/sketchmarg.png" className="max-w-96" />
+<img src="https://cdn.hackclub.com/01a2b488-e407-77de-8dfe-006c655c6607/sketchmarg.png" style="max-width: 24rem" />
 
 Next, we're going to draw the accomodating holes for it:
-<img src="https://cdn.hackclub.com/01a2b488-f8f8-7b7e-a50d-b351c030464c/sketchhole.png" className="max-w-96" />
+<img src="https://cdn.hackclub.com/01a2b488-f8f8-7b7e-a50d-b351c030464c/sketchhole.png" style="max-width: 24rem" />
 
 Extrude the base of the case by 3mm:
-<img src="https://cdn.hackclub.com/01a2b489-0af9-795d-88f3-7ab3ade642ca/extrudebase.png" className="max-w-96" />
+<img src="https://cdn.hackclub.com/01a2b489-0af9-795d-88f3-7ab3ade642ca/extrudebase.png" style="max-width: 24rem" />
 
 Extrude the sides by 10mm (it should be 13mm tall in total!):
-<img src="https://cdn.hackclub.com/01a2b489-12f6-77cf-8e13-d84167341ee4/extrudewall.png" className="max-w-96" />
+<img src="https://cdn.hackclub.com/01a2b489-12f6-77cf-8e13-d84167341ee4/extrudewall.png" style="max-width: 24rem" />
 
 That's the bottom half of the plate done. Next, we're going to make the plate. Head on over to [ai03's plate generator](https://kbplate.ai03.com/)
 and paste in the following data:
@@ -140,13 +140,13 @@ and paste in the following data:
 ```
 
 That should generate a plate. Hit download DXF, and then import that into Fusion 360 - make sure that the plate is centered!
-<img src="https://cdn.hackclub.com/01a2b489-2531-74eb-886f-51ea0e06e7e4/platesketch.png" className="max-w-96" />
+<img src="https://cdn.hackclub.com/01a2b489-2531-74eb-886f-51ea0e06e7e4/platesketch.png" style="max-width: 24rem" />
 
 Extrude the plate by 3mm:
-<img src="https://cdn.hackclub.com/01a2b489-2f1f-7975-8628-bcb2d7f04386/extrudeplate.png" className="max-w-96" />
+<img src="https://cdn.hackclub.com/01a2b489-2f1f-7975-8628-bcb2d7f04386/extrudeplate.png" style="max-width: 24rem" />
 
 Lastly, add a USB cutout:
-<img src="https://cdn.hackclub.com/01a2b489-387f-7b2c-b028-4c6053ac8e8f/usbcutout.png" className="max-w-96" />
+<img src="https://cdn.hackclub.com/01a2b489-387f-7b2c-b028-4c6053ac8e8f/usbcutout.png" style="max-width: 24rem" />
 
 Congrats!! You are now done your case
 

@@ -1,6 +1,6 @@
 ---
 title: "Python Turtle"
-description: "Draw shapes & patterns using Python’s Turtle library"
+description: "Draw shapes & patterns using Python’s Turtle library."
 type: workshop
 authors:
   - { name: "YashKalbande", github: "YashKalbande" }

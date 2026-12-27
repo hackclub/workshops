@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/apex/blob/main/real-website/src/content/resources/testing.md"
-license: "No license in the source repo"
+license: none
 topics: ["Hardware"]
 languages: []
 difficulty: beginner

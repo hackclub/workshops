@@ -126,7 +126,7 @@ In order to represent those ASCII numbers in just `0`s and `1`s, we have to conv
 
 Our ASCII table goes up to the number 255. In binary, `11111111` is 255. So 8 bits covers all of the ASCII characters!
 
-_Note: For more information on number systems and converting to binary, see the [number systems](#number-systems) section, but for now it's totally fine to hand wave this part!_
+_Note: For more information on number systems and converting to binary, see [the math section](/guides/some-assembly-required-math/#the-math-section), but for now it's totally fine to hand wave this part!_
 
 <br />
 
@@ -157,7 +157,7 @@ We'll be talking about the **x86-64** registers here, but the concepts apply to 
 </p>
 <br />
 
-There are a few registers to choose from, and each one of them has a convention set up for how to use it. Some of the registers are general purpose, meaning you can store whatever you need to there while your program is executing. But there are also some specialized registers that are used for specific data, like [the instruction pointer](#the-instruction-pointer) or [the stack pointer](#the-stack-pointer), which we will talk about soon.
+There are a few registers to choose from, and each one of them has a convention set up for how to use it. Some of the registers are general purpose, meaning you can store whatever you need to there while your program is executing. But there are also some specialized registers that are used for specific data, like [the instruction pointer](#the-instruction-pointer) or [the stack pointer](#how-it-all-stacks-up), which we will talk about soon.
 
 ### Register data
 

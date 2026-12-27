@@ -1,6 +1,6 @@
 ---
 title: "Tree Machine"
-description: "Generate virtual trees with p5"
+description: "Generate virtual trees with p5."
 type: workshop
 authors:
   - { name: "polytroper", github: "polytroper" }

@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://pathfinder.hackclub.com/"
-license: "none"
+license: none
 topics: ["PCB", "Hardware"]
 languages: [C++]
 category: "Boards to build"

@@ -1,6 +1,6 @@
 ---
 title: "Making 3D Worlds in HTML"
-description: "Making 3D Worlds in HTML"
+description: "Build a 3D scene for your browser with A-Frame and plain HTML."
 type: jam
 authors:
   - { name: "shubhampatilsd", github: "shubhampatilsd" }

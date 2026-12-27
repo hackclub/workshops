@@ -1,6 +1,6 @@
 ---
 title: "Drum Pad"
-description: "Creating a Drum Pad with HTML, CSS & JS"
+description: "Create a drum pad with HTML, CSS and JavaScript."
 type: workshop
 authors:
   - { name: "emmanuel39hanks", github: "emmanuel39hanks" }

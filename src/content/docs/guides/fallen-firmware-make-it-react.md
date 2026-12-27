@@ -1,11 +1,11 @@
 ---
 title: "Tamagotchi firmware: Make it react"
-description: "Stats decay over time using [`millis()`](https://docs.arduino.cc/language-reference/en/functions/time/millis/) instead of [`delay()`](https://docs.arduino.cc/language-reference/en/functions/"
+description: "Make your pet's stats fall over time, and let the buttons bring them back up."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi-firmware/make-it-react.mdx"
-license: "No license in the source repo"
+license: none
 ysws: fallen
 topics: ["Hardware"]
 tags: ["xiao esp32-c3", "arduino"]

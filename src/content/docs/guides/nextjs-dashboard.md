@@ -1,6 +1,6 @@
 ---
 title: "Dashboard with Next.js"
-description: "News/weather personal dashboard built with React & Next.js"
+description: "Build a personal dashboard with news and weather, using React and Next.js."
 type: workshop
 authors:
   - { name: "lachlanjc", github: "lachlanjc" }

@@ -1,6 +1,6 @@
 ---
 title: "API Canvas"
-description: "Make a web API that wreaks havoc on your website"
+description: "Make a web API that wreaks havoc on your website."
 type: workshop
 authors:
   - { name: "MatthewStanciu", github: "MatthewStanciu" }

@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/01-planning.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Before starting any engineering project, define the problem you're solving

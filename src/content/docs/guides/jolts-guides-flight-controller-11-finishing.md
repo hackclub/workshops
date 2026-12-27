@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/11-finishing.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now I'm going to fix the silkscreen component names so that they look

@@ -1,6 +1,6 @@
 ---
 title: "JavaScript Typing Test"
-description: "A Typing Test website built with HTML, CSS, and JavaScript"
+description: "A Typing Test website built with HTML, CSS, and JavaScript."
 type: workshop
 authors:
   - { name: "GurshanBrar", github: "GurshanBrar" }

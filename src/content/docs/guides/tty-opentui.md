@@ -1,11 +1,11 @@
 ---
 title: "Making your first TUI with opentui"
-description: "A todo app in your terminal using react, bun and opentui"
+description: "A todo app in your terminal using react, bun and opentui."
 type: guide
 authors:
   - { name: "cloudglides", github: "cloudglides" }
 source: "https://github.com/hackclub/tty/blob/main/guides/opentui.mdx"
-license: "MIT"
+license: MIT
 ysws: tty
 topics: [Terminal, Web]
 category: "Terminal apps"

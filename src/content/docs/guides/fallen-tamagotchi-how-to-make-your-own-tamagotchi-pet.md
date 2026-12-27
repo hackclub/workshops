@@ -1,11 +1,11 @@
 ---
 title: "Tamagotchi: How to make your own Tamagotchi pet"
-description: "By the end of this workshop you will have designed a real circuit board for your own Tamagotchi: a screen, three buttons and a battery, all controlled by a tiny computer. **No experience nee"
+description: "Design a real circuit board for your own Tamagotchi, with a screen, three buttons and a battery. No experience needed."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi/overview.mdx"
-license: "No license in the source repo"
+license: none
 ysws: fallen
 topics: ["Hardware"]
 tags: ["xiao esp32-c3"]

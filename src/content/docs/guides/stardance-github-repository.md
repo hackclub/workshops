@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://stardance.hackclub.com/resources/github_repository"
-license: "No license in the source repo"
+license: none
 ysws: stardance
 topics: ["Tools"]
 category: "Software"

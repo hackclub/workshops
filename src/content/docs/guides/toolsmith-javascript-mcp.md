@@ -109,7 +109,7 @@ const inputSchema = {
 
 ```js
 async function getWeather({ city }) {
-  const response = await fetch(`https://goweather.xyz/weather/${city.toLowerCase()}`);
+  const response = await fetch(`https://wttr.in/${encodeURIComponent(city)}?format=j1`);
   if (!response.ok) {
     throw new Error(`Couldn't get weather for ${city}`);
   }
@@ -117,7 +117,7 @@ async function getWeather({ city }) {
   const data = await response.json();
 
   return {
-    content: [{ type: "text", text: JSON.stringify(data) }]
+    content: [{ type: "text", text: JSON.stringify(data.current_condition[0]) }]
   };
 }
 ```

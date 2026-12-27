@@ -1,6 +1,6 @@
 ---
 title: "Twine"
-description: "Build a text adventure game"
+description: "Build a text adventure game with Twine."
 type: workshop
 authors:
   - { name: "remixz", github: "remixz" }

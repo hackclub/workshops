@@ -1,6 +1,6 @@
 ---
 title: "Color Scheme Generator"
-description: "Create color schemes using React Hooks"
+description: "Create color schemes using React Hooks."
 type: workshop
 authors:
   - { name: "giridhar7632", github: "giridhar7632" }
@@ -282,7 +282,7 @@ export default function App() {
 }
 ```
 
-Click on the `Run` button to see the output. You can see random color-schemes on the webpage. When you click the `Change` button the colors will change. 
+Refresh the page to see the output. You can see random color-schemes on the webpage. When you click the `Change` button the colors will change. 
 
 
 The `useState()` and `useEffect` are the most used hooks in react. There are other additional hooks and are rarely used.

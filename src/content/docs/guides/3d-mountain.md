@@ -1,6 +1,6 @@
 ---
 title: "3D Mountain"
-description: "Create a 3D mountain with Python data viz tools"
+description: "Create a 3D mountain with Python data viz tools."
 type: workshop
 authors:
   - { name: "shivesh01", github: "shivesh01" }

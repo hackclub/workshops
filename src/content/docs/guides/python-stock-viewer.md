@@ -1,6 +1,6 @@
 ---
 title: "Stock Visualizer in Python"
-description: "Make a stock visualizer in Python and learn how to use web requests"
+description: "Make a stock visualizer in Python and learn how to use web requests."
 type: workshop
 authors:
   - { name: "sohamb117", github: "sohamb117" }

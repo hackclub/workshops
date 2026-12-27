@@ -1,6 +1,6 @@
 ---
 title: "Simple Calculator"
-description: "Build a simple calculator with ReactJS"
+description: "Build a simple calculator with ReactJS."
 type: workshop
 authors:
   - { name: "faisalsayed10", github: "faisalsayed10" }

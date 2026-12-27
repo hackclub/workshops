@@ -18,7 +18,7 @@ slides_pdf: "https://cdn.hackclub.com/019c5a62-e382-72d2-8855-0c511b82481e/onlin
 poster: "https://cdn.hackclub.com/019c5a65-9632-7fe6-8610-47f8a1227166/online-store-poster.pdf"
 ---
 
-<video controls style={{width: "400px"}}> <source src="https://cdn.hackclub.com/019c5a70-6b6c-7f5d-9d32-d0685d8b70fa/store_preview.mp4" type="video/mp4" /></video>
+<video controls style="width: 400px"> <source src="https://cdn.hackclub.com/019c5a70-6b6c-7f5d-9d32-d0685d8b70fa/store_preview.mp4" type="video/mp4" /></video>
 
 [Sample Figma Design](https://www.figma.com/file/R0x2u5Z0n1wcOAbVVekcei/The-Cow-Charm?type=design&node-id=34%3A423&mode=design&t=68QuGZqGJfs2QT92-1)
 [Interactive Demo](https://www.figma.com/proto/R0x2u5Z0n1wcOAbVVekcei/The-Cow-Charm?page-id=34%3A423&type=design&node-id=34-507&viewport=535%2C362%2C0.09&t=RaHKT5mf6K7wXh1B-1&scaling=scale-down&starting-point-node-id=34%3A507&mode=design)
@@ -77,7 +77,7 @@ You should be instantly booted into a new design file!
 <summary>Not there?</summary>
 
 If you're redirected to the dashboard instead, just click the **+ New Design File** button!
-<video controls style={{width: "400px"}}> <source src="https://cdn.hackclub.com/019c5a70-63a8-7108-9a21-78f0303b11a8/file_from_dashboard.mp4" type="video/mp4" /></video>
+<video controls style="width: 400px"> <source src="https://cdn.hackclub.com/019c5a70-63a8-7108-9a21-78f0303b11a8/file_from_dashboard.mp4" type="video/mp4" /></video>
 
 </details>
 
@@ -173,7 +173,7 @@ Let's give your project an awesome name! Click into the area which says "Untitle
 
 Next, we'll make a frame for the landing page of our website. We'll do this by clicking the hashtag-esque button on the navbar, and clicking **Desktop > Macbook Pro 16"** as our size.
 
-<video controls style={{width: "400px"}}> <source src="https://cdn.hackclub.com/019c5a70-6c16-773e-b5fd-a808d4c305ad/2023-07-15_21-19-10.mp4" type="video/mp4"/> </video>
+<video controls style="width: 400px"> <source src="https://cdn.hackclub.com/019c5a70-6c16-773e-b5fd-a808d4c305ad/2023-07-15_21-19-10.mp4" type="video/mp4"/> </video>
 
 Note that you can always extend the height of the frame as you need.
 
@@ -428,7 +428,7 @@ Feel free to browse through and find something awesome for your design. One that
 If you'd like to implement this prototype into a working website, work through [HTML Basics](/guides/guide-to-web-dev-01-html-basics/) and [CSS Basics](/guides/guide-to-web-dev-02-css-basics/) to build your design in HTML and CSS! Also, try enabling "**Dev Mode**" in Figma (a switch on the top right corner) to see property values in CSS and example code for some objects!
 
 It's been a blast building this with you! Catch you later :>
-<video controls style={{width: "400px"}}> <source src="https://cdn.hackclub.com/019c5a6f-a8e7-7f68-b2e5-f059886bffb1/0718.mp4" type="video/mp4"/> </video>
+<video controls style="width: 400px"> <source src="https://cdn.hackclub.com/019c5a6f-a8e7-7f68-b2e5-f059886bffb1/0718.mp4" type="video/mp4"/> </video>
 <br/>
 <small>"Oh, Christmas Tree" Kevin MacLeod (incompetech.com)
 Licensed under Creative Commons: By Attribution 4.0 License

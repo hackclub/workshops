@@ -1,6 +1,6 @@
 ---
 title: "Build a game (with explosions!)"
-description: "In this Jam, you'll be designing and creating a fun platformer-style game and sharing it with your friends."
+description: "Design a fun platformer with explosions, and share it with your friends."
 type: jam
 authors:
   - { name: "ajs256", github: "ajs256" }

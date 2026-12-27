@@ -1,6 +1,6 @@
 ---
 title: "Rickroll Leader Prep"
-description: "Club leaders: learn how to to prep for running the Rickroll workshop in a club meeting"
+description: "Club leaders: get ready to run the Rickroll workshop in a club meeting."
 type: workshop
 authors:
   - { name: "MatthewStanciu", github: "MatthewStanciu" }

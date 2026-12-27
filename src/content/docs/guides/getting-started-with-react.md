@@ -1,6 +1,6 @@
 ---
 title: "Getting Started with React"
-description: "A collection of information about React.js"
+description: "Learn what React is and how components, props and state fit together."
 type: workshop
 authors:
   - { name: "itenpn", github: "itenpn" }

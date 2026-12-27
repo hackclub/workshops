@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/sprig/blob/main/games/maze_game_starter-1.md"
-license: "MIT"
+license: MIT
 ysws: sprig
 topics: [Games]
 languages: ["JavaScript"]

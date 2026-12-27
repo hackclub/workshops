@@ -7,7 +7,7 @@ order: 1
 difficulty: intermediate
 time: "6 hours total"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/usb-hub/index.md
-license: "No license in the source repo"
+license: none
 finish: false
 build_next: [macondo-docs-en-usb-hub-schematics]
 ---

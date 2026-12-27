@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/01-schematic.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 So create a new KiCad project by going **File → New Project**, and choosing

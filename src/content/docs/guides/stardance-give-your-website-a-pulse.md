@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://stardance.hackclub.com/missions/nasa-page/guide"
-license: "No license in the source repo"
+license: none
 ysws: stardance
 topics: ["Web"]
 category: "Websites and CSS"

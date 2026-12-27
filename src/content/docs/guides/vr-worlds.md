@@ -1,6 +1,6 @@
 ---
 title: "VR World"
-description: "Create your own VR World"
+description: "Create your own VR World."
 type: workshop
 authors:
   - { name: "wollygfx", github: "wollygfx" }
@@ -71,7 +71,7 @@ But, you might be wondering how to put a texture inside of that sphere instead o
 ```html
 <a-scene>
     <a-assets>
-        <img id="sky-texture" src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/vr_worlds/sky.jpg">
+        <img id="sky-texture" src="https://cdn.aframe.io/360-image-gallery-boilerplate/img/sechelt.jpg">
     </a-assets>
     <a-sky src="#sky-texture"></a-sky>
 </a-scene>

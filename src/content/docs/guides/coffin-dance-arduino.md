@@ -1,6 +1,6 @@
 ---
 title: "Meme Songs with Arduino"
-description: "Building an online Arduino application that plays the Coffin Dance"
+description: "Build an online Arduino project that plays the Coffin Dance."
 type: workshop
 authors:
   - { name: "rohan-bansal", github: "rohan-bansal" }
@@ -106,7 +106,7 @@ Next, we need to configure the resistors to the right resistance value. This ens
 
 ![resistor_config](https://cdn.hackclub.com/01a28fe8-bd72-77fa-82b2-9bec2ef22a38/0resistor_config.png) 
 
-You can ignore the name field, as that isn't important to the circuit, just for labeling purposes. Make sure that the dropdown is set to plain [ohms](ynderhost.com/) (symbol for electrical resistance).
+You can ignore the name field, as that isn't important to the circuit, just for labeling purposes. Make sure that the dropdown is set to plain [ohms](https://en.wikipedia.org/wiki/Ohm) (symbol for electrical resistance).
 
 It's time to wire up the circuit! By clicking a port on either the piezo, resistor, or Arduino, you should be able to create a wire. Wire the circuit as below:
 

@@ -1,6 +1,6 @@
 ---
 title: "Vigenere Cipher"
-description: "Make a cryptographic cipher with python"
+description: "Make a cryptographic cipher with python."
 type: workshop
 authors:
   - { name: "polytroper", github: "polytroper" }

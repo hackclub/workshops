@@ -1,6 +1,6 @@
 ---
 title: "Forge of Legends: Crafting Weapons, Shields, and Armor in TinkerCAD"
-description: "In this Jam, you'll be creating an awesome sword (or other item) in TinkerCAD. You will learn valuable skills around not only how to 3D model the sword example but also generally the ways designers think of their objects. Building something tangible while learning important concepts - two birds with one stone!"
+description: "Model an awesome sword (or another item) in TinkerCAD, and learn how designers think about the objects they make."
 type: batch
 authors:
   - { name: "thesuperRL" }

@@ -6,20 +6,17 @@ category: "Hardware"
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Resources/bom.md
-license: "No license in the source repo"
+license: none
 ysws: twisted
 ---
 
----
 > As you create hardware projects for Twisted, you will be required to include a BOM, or Bill of Materials, in .csv format. If you have any questions or suggestions, reach out in #hardware or DM @Tanishq Goyal!
 
---- 
 ## What is a BOM? Why is this important?
 
 
-A BOM, or Bill of Materials, is the comprehensive list of ==**all**== required parts that you need to manufacture a finished product. Writing a BOM involves creating a document with a clear, organized structure to list all components, parts, and raw materials needed to manufacture a product. Think of this as a recipe: you need to specify exactly how much of each ingredient is needed, along with accurate costs, to ensure the final product turns out correctly. This is one of the most important parts of an open-source hardware project, as it is impossible to build anything without materials. 
+A BOM, or Bill of Materials, is the comprehensive list of **all** required parts that you need to manufacture a finished product. Writing a BOM involves creating a document with a clear, organized structure to list all components, parts, and raw materials needed to manufacture a product. Think of this as a recipe: you need to specify exactly how much of each ingredient is needed, along with accurate costs, to ensure the final product turns out correctly. This is one of the most important parts of an open-source hardware project, as it is impossible to build anything without materials. 
 
---- 
 ## What Is Included in Your BOM? 
 
 In industrial BOMs, you will generally include information such as part numbers, part names, descriptions, manufacturer/manufacturing method, etc. If you are interested, check out [this BOM writing guide](https://durolabs.co/blog/bill-of-materials-example/)

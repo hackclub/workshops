@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://bashed.hackclub.com/guides/how-to-fish"
-license: "none"
+license: none
 ysws: bashed
 topics: [Terminal]
 category: "Shell scripting"

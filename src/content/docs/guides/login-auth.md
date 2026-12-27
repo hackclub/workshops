@@ -1,6 +1,6 @@
 ---
 title: "Web Login"
-description: "Build a secure web login page using Firebase & JavaScript"
+description: "Build a secure web login page using Firebase & JavaScript."
 type: workshop
 authors:
   - { name: "tanishq-soni", github: "tanishq-soni" }

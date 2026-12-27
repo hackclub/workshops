@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Leo McElroy", github: "leomcelroy" }
 source: "https://github.com/hackclub/blot/blob/main/guides/leaf.md"
-license: "MIT"
+license: MIT
 ysws: blot
 topics: ["Software"]
 tags: ["blot"]

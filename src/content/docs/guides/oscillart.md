@@ -1,6 +1,6 @@
 ---
 title: "Oscillart: Create Sine Wave Music and Art"
-description: "Build your own JavaScript web app! Use the Web Audio API to play music, Canvas to draw sine waves, and MediaRecorder to record your artwork. Add sliders and inputs so users can customize the art and music."
+description: "Play music and draw its sine waves in a web app with the Web Audio API and Canvas, then record your artwork."
 type: batch
 authors:
   - { name: "celesteroselli", github: "celesteroselli" }

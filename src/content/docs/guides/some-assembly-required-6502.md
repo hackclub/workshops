@@ -45,7 +45,7 @@ The 6502 processor has 6 [registers](/guides/some-assembly-required-how-a-cpu-wo
 
 We also have access to memory, or [RAM](/guides/some-assembly-required-how-a-cpu-works/#fetch). Memory addresses are 16 bits long. But, as we mentioned previously, the 6502 processor is an 8-bit processor. Uh oh! What can we do?
 
-Well first, when talking about register data, we must remember that computers only understand numbers, usually represented by [binary digits](/guides/some-assembly-required-math/#binary-base-2). When writing assembly language, we can also use [hex numbers](/guides/some-assembly-required-math/#hexadecimal), which can be a little easier to read.
+Well first, when talking about register data, we must remember that computers only understand numbers, usually represented by [binary digits](/guides/some-assembly-required-math/#binary-base-2). When writing assembly language, we can also use [hex numbers](/guides/some-assembly-required-math/#hexadecimal-base-16), which can be a little easier to read.
 
 This is important because later when you look at code examples, you'll see that data is written with only 2 digit [hex numbers](/guides/some-assembly-required-math/#hexadecimal-base-16) like `$02`.
 
@@ -69,7 +69,7 @@ Before we get into the nitty gritty of 6502, here's a few things you should know
 
 1. When coding in 6502 (and other assembly languages), we're only doing two things: adding data or modifying it.
 1. An instruction has two parts: operation and argument. You can think of each as answering the questions "what to do" and "who to do it to". For example with `lda #$00`, `lda` is the operation (also known as **opcode**, remember this!) and `#$00` is the argument. In this case, `lda` means load whatever the argument is to [register](/guides/some-assembly-required-how-a-cpu-works/#fetch) `A`. So when executed, this instruction will load `#$00` (which is also just 0) in register `A`.
-1. Anything starting with `$` like `$00` is in [hexadecimal](/guides/some-assembly-required-math/#hexadecimal) format
+1. Anything starting with `$` like `$00` is in [hexadecimal](/guides/some-assembly-required-math/#hexadecimal-base-16) format
 1. Anything prefixed with `#` like `#$00` is a literal number value while others refer to a [memory location in RAM](/guides/some-assembly-required-how-a-cpu-works/#fetch)
 
 ## Common Instructions Explained

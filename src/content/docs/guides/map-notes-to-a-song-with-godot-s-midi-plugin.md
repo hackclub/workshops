@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Selena" }
 source: "https://shredder.hackclub.com/guides/godot/midi-plugin"
-license: "none"
+license: none
 ysws: shredder
 topics: [Games]
 category: "Music and sound"

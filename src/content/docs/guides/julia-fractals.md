@@ -1,6 +1,6 @@
 ---
 title: "Julia Fractals"
-description: "Draw some fractals with math.js and HTML Canvas"
+description: "Draw Julia fractals with math.js and HTML Canvas."
 type: workshop
 authors:
   - { name: "polytroper", github: "polytroper" }

@@ -1,6 +1,6 @@
 ---
 title: "Dodge"
-description: "Bullet-dodging game using p5.js"
+description: "Make a bullet-dodging game using p5.js."
 type: workshop
 authors:
   - { name: "MaxWofford", github: "MaxWofford" }

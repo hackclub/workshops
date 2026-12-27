@@ -1,6 +1,6 @@
 ---
 title: "Atari Breakout"
-description: "Build the classic Atari Breakout game using p5.js"
+description: "Build the classic Atari Breakout game using p5.js."
 type: workshop
 authors:
   - { name: "shayanhalder", github: "shayanhalder" }

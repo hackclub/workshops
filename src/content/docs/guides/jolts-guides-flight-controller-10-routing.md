@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: advanced
 time: "3 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/10-routing.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Before we start routing, let's configure the `Design Rules`. These are

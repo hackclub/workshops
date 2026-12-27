@@ -1,6 +1,6 @@
 ---
 title: "Build an API in C with Mongoose"
-description: "Build a simple API using the Mongoose library in C"
+description: "Build a simple API in C using the Mongoose library."
 type: guide
 authors:
   - { name: "Samhithpola", github: "SamhithPola2025" }
@@ -8,7 +8,7 @@ authors:
 credits:
   - { name: "RaspAPI", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/raspapi" }
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/building/c-mongoose.md"
-license: "none"
+license: none
 ysws: raspapi
 topics: [Web]
 languages: ["C", "Bash"]

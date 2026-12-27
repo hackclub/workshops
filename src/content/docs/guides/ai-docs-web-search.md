@@ -6,7 +6,7 @@ category: "Use AI in your apps"
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/ai-docs/blob/main/guide/web-search.md
-license: "No license in the source repo"
+license: none
 ---
 Ground your AI responses with real-time web data using the [Hack Club Search API](https://search.hackclub.com). This guide shows how to combine Hack Club AI with web search for more accurate, up-to-date responses.
 

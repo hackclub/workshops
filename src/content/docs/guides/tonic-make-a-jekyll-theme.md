@@ -13,7 +13,7 @@ difficulty: beginner
 time: "3 hours"
 finish: false
 imported: true
-license: "MIT"
+license: MIT
 ---
 
 In this guide you will build your own Jekyll theme, from an empty repository to a published site. It starts from the [tonic-starter](https://github.com/hackclub/tonic-starter) template.

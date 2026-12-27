@@ -48,7 +48,7 @@ Brute Force technique is a technique in which we check all the possible solution
 
 ![brute force poster](https://cdn.hackclub.com/01a28fed-e323-7300-9055-f19a042ace5a/0image.png)
 
-In short, think that we have a list of passwords that we think can be someone’s password, then we try all of these passwords until unless we find the right one. Bizzare right? I know it sounds really inefficient but this solution is being used already with some efficiency improvements to it ( check [Appendix](#Appendix)  )  also thanks to Moore's Law that with increasing computing power the solution is becoming more and more efficient.
+In short, think that we have a list of passwords that we think can be someone’s password, then we try all of these passwords until unless we find the right one. Bizzare right? I know it sounds really inefficient but this solution is being used already with some efficiency improvements to it ( check [Appendix](#appendix)  )  also thanks to Moore's Law that with increasing computing power the solution is becoming more and more efficient.
 
 ![I see GIF](https://cdn.hackclub.com/01a2b488-a7bc-7c2c-8edf-8e2a2ed92c69/giphy.gif)
 
@@ -77,7 +77,7 @@ _We are on purpose using a Wordlist which is very small_ so that the purpose of 
 
 
 
-Now, in reality, Brute Force can be made to yield more accurate result by social engineering the victim ( check [Appendix](#Appendix) ). 
+Now, in reality, Brute Force can be made to yield more accurate result by social engineering the victim ( check [Appendix](#appendix) ). 
 
 ## But I want to be a Hacking God :_:
 

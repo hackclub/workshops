@@ -1,6 +1,6 @@
 ---
 title: "Feature Extractor"
-description: "Build your first ML app, with just a little JavaScript"
+description: "Build your first ML app, with just a little JavaScript."
 type: workshop
 authors:
   - { name: "jajoosam", github: "jajoosam" }

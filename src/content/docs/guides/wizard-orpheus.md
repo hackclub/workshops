@@ -1,6 +1,6 @@
 ---
 title: "Make an AI Game in 40 Lines"
-description: "In this workshop, you will make your own AI Game in 40 lines of code using Wizard Orpheus! Wizard Orpheus is a JavaScript library that makes it easy peasy to build AI apps in JavaScript with minimal prior knowledge!"
+description: "Make your own AI game in 40 lines of code with the Wizard Orpheus library."
 type: jam
 authors:
   - { name: "zachlatta", github: "zachlatta" }

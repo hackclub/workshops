@@ -6,7 +6,7 @@ category: "Other"
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/syncthing.md
-license: "No license in the source repo"
+license: none
 ---
 
 Syncthing is a peer-to-peer file synchronization utility, designed to sync files between devices on a local network or between remote devices over the Internet. It runs on Windows, macOS, Linux, Android, iOS, *BSD and illumos. The software is free and open source, and its version 1.0 was released in 2019 after 5 years in beta.

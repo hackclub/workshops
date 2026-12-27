@@ -1,6 +1,6 @@
 ---
 title: "Crafting a Build Your Own Adventure Game!"
-description: "Whether you have programmed your whole life or this is your very first project, there is plenty of fun to be had with creating a Choose Your Own Adventure Game (CYOA)! This build incorporates music, interactive elements, and the ability to control all stylistic features! The most important part is to use your imagination since there is no limit to what YOU can create!"
+description: "Make a Choose Your Own Adventure game in Python, with music and choices."
 type: jam
 authors:
   - { name: "necode2", github: "necode2" }

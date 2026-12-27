@@ -1,6 +1,6 @@
 ---
 title: "SparkleTilt: Design a Digital Level PCB"
-description: "Ever wondered how your phone knows when you tilt it? What makes an Arduino tick? With this jam, you'll level up your circuit skills by building your own Arduino-compatible level PCB! You can use it to measure angles, decorate your room, or do anything you can with an Arduino!"
+description: "Build your own Arduino-compatible board that measures how far it is tilted and shows it with lights."
 type: batch
 authors:
   - { name: "karmanyaahm", github: "karmanyaahm" }
@@ -35,7 +35,7 @@ If you follow through these 4 jams, your finished SparkleTilt will look somethin
 
 ### Prerequisites
 
-If you are not already familiar with the basics of using an ECAD tool like EasyEDA or KiCAD, check out another jam like [the PCB Hacker card](../../../jam/hacker-card). The rest of this workshop will assume you know how to draw a schematic from pictures.
+If you are not already familiar with the basics of using an ECAD tool like EasyEDA or KiCAD, check out another jam like [the PCB Hacker card](/guides/hacker-card/). The rest of this workshop will assume you know how to draw a schematic from pictures.
 
 <!-- Ideally a better version of this video will be made by a Hack Clubber, but this is the best basic video we have now -->
 [This YouTube video](https://www.youtube.com/watch?v=EPH23zhPg50) demonstrates the basics of navigating around KiCAD.
@@ -515,7 +515,7 @@ You can click on the blue `B.Cu` layer in the Layers sidebar to visually bring t
 ![](https://cdn.hackclub.com/01a294f4-1dd7-7d24-b4e9-f91e26a82a74/130.webp)
 
 
-Just like that, use vias and thoughtful crossings to connect D0/D1 to the USB chip and D11/12/13 to the ICSP header. However try to minimize the length of traces on the back, because of the [ground plane](#Ground%20Plane) we will later put in.
+Just like that, use vias and thoughtful crossings to connect D0/D1 to the USB chip and D11/12/13 to the ICSP header. However try to minimize the length of traces on the back, because of the [ground plane](#ground-plane) we will later put in.
 
 
 #### The other tracks
@@ -791,9 +791,9 @@ This is the final schematic:
 ![](https://cdn.hackclub.com/01a294fd-08e1-736b-9c53-ded92b9731f7/212.webp)
 
 
-> KiCAD doesn't have a TP4057 symbol by default, see the [Component Listing](#Component%20Listing) to download it.
+> KiCAD doesn't have a TP4057 symbol by default, see the [Component Listing](#component-listing) to download it.
 
-As covered in [the voltage dilemma](#The%20Voltage%20Dilemma), we need several voltage rails for different applications.
+As covered in [the voltage dilemma](#the-voltage-dilemma), we need several voltage rails for different applications.
 
 The accelerometer, USB interface, and microcontroller all run off of 3.3V VCC from the voltage regulator.
 
@@ -889,7 +889,7 @@ If you copy and paste them, the blocks will be linked and making a change to one
 
 ### Component Listing
 
-To add symbols, see the [CH340N from Part 1](./part-1#USB%20Interface). Just like that, in the PCB view, you can add custom footprint libraries. My custom symbols (TP4057) and footprints (LEDs) are in [custom-leds.pretty.zip](https://cdn.hackclub.com/019c5a6b-5fc7-7763-af8b-321f198997a5/custom-leds.pretty.zip), which you need can extract into your KiCAD project folder. You could also find such footprints elsewhere on the internet, or create them from the datasheet.
+To add symbols, see the [CH340N from Part 1](#usb). Just like that, in the PCB view, you can add custom footprint libraries. My custom symbols (TP4057) and footprints (LEDs) are in [custom-leds.pretty.zip](https://cdn.hackclub.com/019c5a6b-5fc7-7763-af8b-321f198997a5/custom-leds.pretty.zip), which you need can extract into your KiCAD project folder. You could also find such footprints elsewhere on the internet, or create them from the datasheet.
 
 ![](https://cdn.hackclub.com/01a29505-5714-7aba-bd81-bcd378bd858c/2131.webp)
 
@@ -945,7 +945,7 @@ The switch is oriented (and wired in the schematic) in such a way that the switc
 ![](https://cdn.hackclub.com/01a29509-9c59-74e3-863f-24574728e3a1/1829.webp)
 
 
-And my overly complicated parallel LEDs were laid out as shown. Of course, you can't use both at the same time due to color encoding differences (see the [LEDs section on grouping](#LEDs)). The through-holes provide a free via to run VDrive on the other side and access the ground plane. If you have a peninsula like this, double-check that the ground plane isn't constricted through a bottleneck. There's no harm in running traces on top of the plane to ensure there's enough capacity.
+And my overly complicated parallel LEDs were laid out as shown. Of course, you can't use both at the same time due to color encoding differences (see the [LEDs section on grouping](#leds)). The through-holes provide a free via to run VDrive on the other side and access the ground plane. If you have a peninsula like this, double-check that the ground plane isn't constricted through a bottleneck. There's no harm in running traces on top of the plane to ensure there's enough capacity.
 
 ![](https://cdn.hackclub.com/01a2950a-6c5d-7b94-9289-48dfc1523bb7/2030.webp)
 
@@ -994,7 +994,7 @@ I can't wait to see how you remix this. You can share your designs and get feedb
 
 In this jam, we will take a KiCAD PCB and order it through JLCPCB with assembly[^2].
 
-If you're just jumping in, make sure you have your [DRC checked](./part-2#Design%20Rules%20Checker) from Part 2 of this jam series.
+If you're just jumping in, make sure you have your [DRC checked](#design-rules-checker) from Part 2 of this jam series.
 
 
 Here are some component notes[^3]:

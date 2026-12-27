@@ -1,6 +1,6 @@
 ---
 title: "Serverless Contact Form"
-description: "Make a website “contact me” form using Netlify serverless functions"
+description: "Make a website “contact me” form using Netlify serverless functions."
 type: workshop
 authors:
   - { name: "shreyfirst", github: "shreyfirst" }

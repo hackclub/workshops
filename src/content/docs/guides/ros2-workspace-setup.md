@@ -7,7 +7,7 @@ authors:
 credits:
   - { name: "Waypoint", for: "the original ROS 2 workspace guide", url: "https://github.com/hackclub/waypoint" }
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/guides/ros2-package-guide/workspace.md"
-license: "MIT"
+license: MIT
 ysws: waypoint
 topics: ["Hardware", "Terminal"]
 category: "Robotics"

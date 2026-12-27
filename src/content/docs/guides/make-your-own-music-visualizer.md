@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://waveform.hackclub.com/tutorial"
-license: "none"
+license: none
 topics: [Web]
 languages: ["HTML", "JavaScript"]
 difficulty: beginner

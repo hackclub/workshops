@@ -1,6 +1,6 @@
 ---
 title: "Find Bigfoot"
-description: "Simple game to find Bigfoot using HTML, CSS and JS"
+description: "Simple game to find Bigfoot using HTML, CSS and JS."
 type: workshop
 authors:
   - { name: "ad510", github: "ad510" }
@@ -61,7 +61,7 @@ Luckily for you, we've done the hard part of wrangling him out of the jungle and
 So now you have to put an **image** of him into your game, like you did in the [Personal Website](../personal-website/) workshop. To add an image, we use:
 
 ```html
-<img src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/find_bigfoot/[URL]" />
+<img src="[file name]" />
 ```
 
 When you're done, you should see Bigfoot in the live preview, like this:
@@ -75,7 +75,7 @@ And the `index.html` file looks like this:
 <html>
   <head></head>
   <body>
-    <img src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/find_bigfoot/bigfoot.png" />
+    <img src="bigfoot.png" />
   </body>
 </html>
 ```
@@ -115,7 +115,7 @@ The first link takes you [here](http://www.w3schools.com/js/js_popup.asp):
 It looks like when you run `alert("I am an alert box!");` it opens a pop-up box showing the text inside the quotes. So if we put 2 and 2 together, our `img` tag should look like this:
 
 ```html
-<img src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/find_bigfoot/bigfoot.png" onclick="alert("Woohoo, you win! You found Bigfoot!");">
+<img src="bigfoot.png" onclick="alert("Woohoo, you win! You found Bigfoot!");">
 ```
 
 Change your `img` tag to look like that too, then click Bigfoot in the live preview.
@@ -138,7 +138,7 @@ At this point, your `<img>` should look like this:
 
 ```html
 <img
-  src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/find_bigfoot/bigfoot.png"
+  src="bigfoot.png"
   onclick="alert('Woohoo, you win! You found Bigfoot!');"
 />
 ```

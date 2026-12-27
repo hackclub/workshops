@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: beginner
 time: "45 minutes"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/05-io-headers.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now we have all the components for our board to actually work, so we just

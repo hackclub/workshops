@@ -1,6 +1,6 @@
 ---
 title: "Host your API on Nest"
-description: "Host on Hack Club's very own Nest!"
+description: "Put your API online with Nest, Hack Club's free hosting."
 type: guide
 authors:
   - { name: "Nihaal" }
@@ -8,7 +8,7 @@ authors:
 credits:
   - { name: "RaspAPI", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/raspapi" }
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/hosting/nest.md"
-license: "none"
+license: none
 ysws: raspapi
 topics: [Web, Terminal]
 languages: ["Bash", "Python"]

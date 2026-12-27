@@ -1,6 +1,6 @@
 ---
 title: "Slack Todo List"
-description: "Make a todo list Slack bot with Node.js and Bolt"
+description: "Make a todo list Slack bot with Node.js and Bolt."
 type: workshop
 authors:
   - { name: "khrj", github: "khrj" }

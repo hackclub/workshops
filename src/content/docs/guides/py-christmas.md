@@ -1,6 +1,6 @@
 ---
 title: "PyChristmas"
-description: "Make Christmas greetings with Turtle graphics in Python"
+description: "Make Christmas greetings with Turtle graphics in Python."
 type: workshop
 authors:
   - { name: "raz8153", github: "raz8153" }

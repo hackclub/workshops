@@ -13,7 +13,7 @@ credits:
   - { name: "Solder", for: "Hack Club's PCB program, the source of this guide", url: "https://github.com/hackclub/solder" }
   - { name: "Solder", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/solder" }
 source: "https://github.com/hackclub/solder/blob/main/src/pages/tutorial.md"
-license: "MIT"
+license: MIT
 ysws: solder
 topics: ["PCB", "Hardware"]
 category: "Learn PCB design"

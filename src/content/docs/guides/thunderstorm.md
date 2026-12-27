@@ -1,6 +1,6 @@
 ---
 title: "Thunderstorm"
-description: "A thunderstorm in your browser"
+description: "Make a thunderstorm in your browser."
 type: workshop
 authors:
   - { name: "polytroper", github: "polytroper" }

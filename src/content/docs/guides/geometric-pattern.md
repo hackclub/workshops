@@ -1,6 +1,6 @@
 ---
 title: "Geometric Pattern"
-description: "Generate geometric patterns using p5.js"
+description: "Generate geometric patterns using p5.js."
 type: workshop
 authors:
   - { name: "jkwok91", github: "jkwok91" }

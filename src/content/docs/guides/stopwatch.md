@@ -1,6 +1,6 @@
 ---
 title: "Stopwatch"
-description: "Build a simple stopwatch with HTML, CSS, & JavaScript"
+description: "Build a simple stopwatch with HTML, CSS, & JavaScript."
 type: workshop
 authors:
   - { name: "faisalsayed10", github: "faisalsayed10" }

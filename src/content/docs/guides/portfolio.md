@@ -1,6 +1,6 @@
 ---
 title: "Portfolio"
-description: "Build your first website"
+description: "Build your first website, a portfolio about you."
 type: workshop
 authors:
   - { name: "jonleung", github: "jonleung" }

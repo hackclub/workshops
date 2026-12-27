@@ -1,6 +1,6 @@
 ---
 title: "Hacking Kahoot"
-description: "A learning activity focused around the Kahoot API"
+description: "Explore how Kahoot works by using its API."
 type: workshop
 authors:
   - { name: "sampoder", github: "sampoder" }

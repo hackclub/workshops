@@ -1,11 +1,11 @@
 ---
 title: "Tamagotchi firmware: Draw it and run it"
-description: "Create 1-bit sprites for the pet using [draw-to-bit](https://draw-to-bit.vercel.app/), which exports pixel art as C byte arrays."
+description: "Turn pixel art into sprites for your pet, then put the first code on your board."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi-firmware/draw-it-and-run-it.mdx"
-license: "No license in the source repo"
+license: none
 ysws: fallen
 topics: ["Hardware"]
 tags: ["xiao esp32-c3", "arduino"]
@@ -14,7 +14,7 @@ order: 10
 languages: ["C++"]
 difficulty: intermediate
 time: "1 hour"
-build_next: [fallen-cad-sketch-the-case]
+build_next: [fallen-cad-design-the-case]
 imported: true
 ---
 

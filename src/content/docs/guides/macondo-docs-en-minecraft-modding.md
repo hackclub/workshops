@@ -5,7 +5,7 @@ topics: [Games]
 difficulty: intermediate
 time: "4 hours"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/minecraft-modding.md
-license: "No license in the source repo"
+license: none
 ---
 By [@KaiDevrim](https://github.com/KaiDevrim)
 

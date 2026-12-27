@@ -1,6 +1,6 @@
 ---
 title: "KanyeRest Quote Generator"
-description: "Make a quote generator with Flask"
+description: "Make a quote generator with Flask."
 type: workshop
 authors:
   - { name: "s1ntaxe770r", github: "s1ntaxe770r" }

@@ -1,6 +1,6 @@
 ---
 title: "Konami Code"
-description: "Add a fun Easter Egg to your website with JavaScript"
+description: "Add a fun Easter Egg to your website with JavaScript."
 type: workshop
 authors:
   - { name: "faisalsayed10", github: "faisalsayed10" }

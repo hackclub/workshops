@@ -1,6 +1,6 @@
 ---
 title: "Make Your Own Electronic Trash Out Of A Magical Hat"
-description: "Let's build a hacky electronics gizmo -- but with a twist -- you can only use three components that you draw out of a cap! You'll learn the basics of designing a PCB, and you can get the cards made for free, with Hack Club's OnBoard."
+description: "Draw three components out of a cap and design a PCB that uses only those."
 type: jam
 authors:
   - { name: "maxwofford", github: "maxwofford" }

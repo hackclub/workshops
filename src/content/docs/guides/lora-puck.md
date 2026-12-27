@@ -1,11 +1,11 @@
 ---
 title: "LoRa Puck"
-description: "Learn how basic RF boards work, and make your own"
+description: "Learn how basic RF boards work, and make your own."
 type: guide
 authors:
   - { name: "Aarav J", github: "aaravjhamb" }
 source: "https://github.com/hackclub/forge/blob/main/guides/lora/guide.md"
-license: "none"
+license: none
 ysws: forge
 topics: ["PCB", "Hardware"]
 category: "Boards to build"
@@ -34,7 +34,7 @@ The final product will be a 4-layer board with an SX1262 radio module, an RP2040
 5. [Layout](#general-layout)
 6. [Routing](#routing)
 7. [Guidelines for Routing RF Traces](#guidelines-for-routing-rf-traces)
-8. [Calculating Microstrips](#calculating-microstrips)
+8. [Calculating Transmission Lines](#calculating-transmission-lines)
 9. [Appendix](#appendix)
 
 

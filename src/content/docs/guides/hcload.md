@@ -231,7 +231,7 @@ Add the following to `mod.ts`:
 ```js
 import { connect, disconnect } from 'https://deno.land/x/ngrok@2.2.3/mod.ts'
 import { Application, send } from 'https://deno.land/x/oak@v6.3.1/mod.ts'
-import ky from 'https://unpkg.com/ky/index.js'
+import ky from 'https://unpkg.com/ky'
 import * as path from "https://deno.land/std@0.75.0/path/mod.ts"
 
 export default async function (filePath: string): Promise<void> {
@@ -300,7 +300,7 @@ export default async function (filePath: string): Promise<string> {
 ```js
 import { connect, disconnect } from 'https://deno.land/x/ngrok@2.2.3/mod.ts'
 import { Application, send } from 'https://deno.land/x/oak@v6.3.1/mod.ts'
-import ky from 'https://unpkg.com/ky/index.js'
+import ky from 'https://unpkg.com/ky'
 import * as path from "https://deno.land/std@0.75.0/path/mod.ts"
 
 export default async function (filePath: string): Promise<string> { // <--- Changed

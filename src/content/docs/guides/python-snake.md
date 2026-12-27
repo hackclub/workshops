@@ -1,6 +1,6 @@
 ---
 title: "Snake Game"
-description: "The classic snake game recreated in Python"
+description: "The classic snake game recreated in Python."
 type: workshop
 authors:
   - { name: "kyryloren", github: "kyryloren" }

@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://coral.hackclub.com/docs/building/starting-a-hardware-project"
-license: "No license in the source repo"
+license: none
 topics: ["Hardware"]
 category: "Start here"
 languages: []

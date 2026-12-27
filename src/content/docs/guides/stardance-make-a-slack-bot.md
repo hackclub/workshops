@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://stardance.hackclub.com/missions/slack-bot/guide"
-license: "No license in the source repo"
+license: none
 ysws: stardance
 topics: ["Bots"]
 languages: ["JavaScript"]
@@ -338,12 +338,12 @@ app.command("/bot_name-joke", async ({ ack, respond }) => {
   await ack();
 
   try {
-    const response = await axios.get("https://official-joke-api.appspot.com/random_joke");
+    const response = await axios.get("https://v2.jokeapi.dev/joke/Any?safe-mode&type=twopart");
     await respond({
       text:
 `${response.data.setup}
 
-${response.data.punchline}`
+${response.data.delivery}`
     });
   } catch (err) {
     await respond({ text: "Failed to fetch a joke." });

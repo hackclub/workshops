@@ -1,11 +1,11 @@
 ---
 title: "Tamagotchi firmware: Match the pins to your schematic"
-description: "Before writing any code, open your `.kicad_sch` and confirm each component's connections to the MCU. Your pin mappings in firmware must match the schematic."
+description: "Read the pin numbers from your schematic, so the code talks to the right parts."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi-firmware/match-the-pins-to-your-schematic.mdx"
-license: "No license in the source repo"
+license: none
 ysws: fallen
 topics: ["Hardware"]
 tags: ["xiao esp32-c3", "arduino"]

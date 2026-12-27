@@ -1,6 +1,6 @@
 ---
 title: "Robotic Emails"
-description: "Build a mass-emailer with easy templating in Python"
+description: "Build a mass-emailer with easy templating in Python."
 type: workshop
 authors:
   - { name: "rohan-bansal", github: "rohan-bansal" }

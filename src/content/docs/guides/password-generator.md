@@ -1,6 +1,6 @@
 ---
 title: "Password Generator"
-description: "Build a password generator tool with HTML, CSS, and JavaScript"
+description: "Build a password generator tool with HTML, CSS, and JavaScript."
 type: workshop
 authors:
   - { name: "HariOm987", github: "HariOm987" }

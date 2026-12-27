@@ -1,6 +1,6 @@
 ---
 title: "Weather App"
-description: "Making a Weather App using HTML, CSS and JavaScript"
+description: "Making a Weather App using HTML, CSS and JavaScript."
 type: workshop
 authors:
   - { name: "gautamjajoo", github: "gautamjajoo" }

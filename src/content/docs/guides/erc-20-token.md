@@ -1,6 +1,6 @@
 ---
 title: "Create your own Club Crypto Currency"
-description: "In this Jam, you'll be creating an awesome cryptocurrency which you will be able to personilize and share with others!"
+description: "Create your own cryptocurrency, make it personal and share it with others."
 type: jam
 authors:
   - { name: "briyandyju09", github: "briyandyju09" }

@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/shrink/blob/main/app/%28guides%29/app/guides/content/setup.md"
-license: "MIT"
+license: MIT
 ysws: shrink
 topics: ["Web"]
 category: "Websites and CSS"

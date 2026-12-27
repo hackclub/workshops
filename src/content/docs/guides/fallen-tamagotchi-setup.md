@@ -1,11 +1,11 @@
 ---
 title: "Tamagotchi: Setup"
-description: "KiCad is the free app we'll design the circuit board in. Download the **newest stable release** from [kicad.org/download](https://www.kicad.org/download/):"
+description: "Install KiCad and the part libraries you need to design your Tamagotchi's board."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi/setup.mdx"
-license: "No license in the source repo"
+license: none
 ysws: fallen
 topics: ["Hardware"]
 tags: ["xiao esp32-c3"]

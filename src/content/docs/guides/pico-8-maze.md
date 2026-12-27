@@ -1,6 +1,6 @@
 ---
 title: "PICO-8 Maze"
-description: "A \"scary maze\" game built on the PICO-8"
+description: "Make a scary maze game on the PICO-8."
 type: workshop
 authors:
   - { name: "jajoosam", github: "jajoosam" }

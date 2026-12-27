@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/OnBoard/blob/main/examples/ingredients/led.md"
-license: "No license in the source repo"
+license: none
 ysws: onboard
 topics: ["Hardware"]
 languages: []

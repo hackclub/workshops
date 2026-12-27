@@ -1,12 +1,12 @@
 ---
 title: "Creating Your Own 3D Club Lofi Animation"
-description: "In this workshop, you'll create an awesome unique Lofi Animation using Voxels! It will be a lot of fun and you will have an awesome animation as a result!"
+description: "Make a lofi animation of your club out of voxels."
 type: jam
 authors:
   - { name: "GalaxyGamingBoy" }
 source: "https://jams.hackclub.com/jam/voxel-animation"
 topics: [Web]
-languages: ["Javascript", "JavaScript", "HTML"]
+languages: ["JavaScript", "HTML"]
 difficulty: intermediate
 time: "1.5-2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28ff3-0379-752d-b1b5-bfab643b8421/0lofi.gif"

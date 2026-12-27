@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://folktale.hackclub.com/guide/3"
-license: "No license in the source repo"
+license: none
 ysws: folktale
 topics: ["Tools"]
 category: "Software"

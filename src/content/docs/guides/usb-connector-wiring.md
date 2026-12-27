@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/OnBoard/blob/main/examples/ingredients/usb.md"
-license: "No license in the source repo"
+license: none
 ysws: onboard
 topics: ["PCB", "Hardware"]
 category: "Learn PCB design"

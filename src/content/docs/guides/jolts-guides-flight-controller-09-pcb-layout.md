@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: advanced
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/09-pcb-layout.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now go to the PCB section in KiCad. There's a button at the top of the

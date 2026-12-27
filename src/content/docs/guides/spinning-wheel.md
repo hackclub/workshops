@@ -1,6 +1,6 @@
 ---
 title: "Spin The Wheel"
-description: "Build a random picker spinning wheel using HTML, CSS, and JavaScript"
+description: "Build a random picker spinning wheel using HTML, CSS, and JavaScript."
 type: workshop
 authors:
   - { name: "HariOm987", github: "HariOm987" }
