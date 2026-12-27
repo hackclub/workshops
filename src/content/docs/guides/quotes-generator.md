@@ -71,7 +71,7 @@ You should see the title, placeholder quote, placeholder author, and a "New Quot
 
 Your page should look like this:
 
-![The Quotes Generator page with a sample quote, an author name and a New Quote button](quotes-generator-basic-ui.webp)
+![The Quotes Generator page with a sample quote, an author name and a New Quote button](https://cdn.hackclub.com/01a2b6a5-6129-799b-a0aa-6a2fb2fcde68/quotes-generator-basic-ui.webp)
 
 ## Step 3: Fetch quotes from the API
 
