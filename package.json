@@ -41,7 +41,7 @@
     "kubai-icons": "^0.28.2",
     "next": "^16.3.6",
     "pagefind": "^1.6.0",
-    "pdfjs-dist": "^5.7.284",
+    "pdfjs-dist": "^6.5.438",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-fullstory": "^1.4.0",
