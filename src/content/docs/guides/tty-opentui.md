@@ -29,13 +29,13 @@ its actually a bit too easy? im going to use bun
 run `bun create tui --template react` in your terminal and it should start an interactive wizard
 after that fillout the basic deets
 
-![the create tui wizard installing everything](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/opentui/01-create.png)
+![the create tui wizard installing everything](https://cdn.hackclub.com/01a2b67c-562b-7aec-a836-f1e472adffaf/01-create.png)
 
 yipe we got a boilerplate, after that pretty much like your gazllion react applications run `bun run dev` in another terminal window (dont forget to cd into your directory)
 
 the output should look something like:
 
-![the default opentui boilerplate running](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/opentui/02-boilerplate.png)
+![the default opentui boilerplate running](https://cdn.hackclub.com/01a2b67c-5238-785c-ba32-cc03ca97088d/02-boilerplate.png)
 
 yay we got our own TUI!!!! wonderful.. but this guide is a bit too small so im going to add a few more components
 
@@ -65,7 +65,7 @@ i just replaced the inner `<box>` with this so its all centered under the logo:
 </box>
 ```
 
-![a textbox under the opentui logo](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/opentui/03-textbox.png)
+![a textbox under the opentui logo](https://cdn.hackclub.com/01a2b67c-549c-7c49-99e8-bf2f2061946b/03-textbox.png)
 
 yay our own textbox
 
@@ -110,7 +110,7 @@ function App() {
 
 The text below the input updates as you type.
 
-![text under the textbox updating as you type](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/opentui/04-live.png)
+![text under the textbox updating as you type](https://cdn.hackclub.com/01a2b67c-5812-75da-8a86-38f6ce3c2ef8/04-live.png)
 
 ## Building a todo list
 
@@ -155,7 +155,7 @@ A few details:
 - The handler reads from `value` state rather than the argument `onSubmit` receives. In OpenTUI 0.8 that argument is typed as `string | SubmitEvent`, so calling `.trim()` on it does not compile.
 - Empty or whitespace-only entries are ignored.
 
-![a todo list with three items](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/opentui/05-todo.png)
+![a todo list with three items](https://cdn.hackclub.com/01a2b67c-56d0-7cce-9820-ca766120c881/05-todo.png)
 
 ## Exiting with Escape
 
@@ -185,7 +185,7 @@ Note that pressing Escape under `bun run dev` will appear to hang. The `dev` scr
 bun src/index.tsx
 ```
 
-![the terminal prompt back after pressing esc](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/opentui/06-esc.png)
+![the terminal prompt back after pressing esc](https://cdn.hackclub.com/01a2b67c-55c5-764a-82f2-e2012124ee37/06-esc.png)
 
 ## Next steps
 

@@ -22,7 +22,7 @@ A PCB is a foundational component in electronics, designed as a board (usually w
 
 You can use a breadboard to prototype; however, with a PCB, the components are soldered onto the board instead of having wires everywhere. The copper traces act like tiny wires that connect components together so electricity flows through the correct path in a complete circuit. You may consider the components as buildings, the traces as roads, and electric current as cars traveling between them. The point is, it is a clean, compact, and reliable way for electrical components to work. 
 
-![What is High Speed PCB Design_-97613.jpg](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/What_is_High_Speed_PCB_Design_-97613.jpg)
+![What is High Speed PCB Design_-97613.jpg](https://cdn.hackclub.com/01a2b67c-0a9d-75fb-aff1-afc32ed05fe5/What_is_High_Speed_PCB_Design_-97613.jpg)
 
 ## **Types of PCB**
 
@@ -54,7 +54,7 @@ To design your PCB, you’ll need to install KiCad, a free and open-source PCB d
 
 P.S. There is no functional difference across the locations mentioned. For North America, you could get either the GitHub or MIT one. 
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-064d-7689-8820-d1c9b7cd6264/image.png)
 
 ## Step Two: Creating Schematic
 
@@ -75,7 +75,7 @@ The components we’ll be using are:
 - x1 1 Push Button
 - x1 9V Battery Holder Clip
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%201.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-041b-73bd-8ff9-a401e1b19848/image%201.png)
 
 Now open the schematic editor and use the “Add Symbol” tool to search for and insert components from the built-in library. 
 
@@ -94,13 +94,13 @@ R
 Resistor
 Keywords: R res resistor
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/b46dd394-39d5-426a-8245-58c4acc5bbad.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-0901-7ca6-af25-e1f305c6b507/b46dd394-39d5-426a-8245-58c4acc5bbad.png)
 
 R_Variable
 Variable resistor
 Keywords: R res resistor variable potentiometer rheostat
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%202.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-07b3-75a4-aa4c-e680e9eb9944/image%202.png)
 
 P.S: After you add the components, you can rotate their position with the shortcut R key. 
 
@@ -112,7 +112,7 @@ C_Polarized
 Polarized capacitor
 Keywords: cap capacitor
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%203.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-0bf0-71f1-b3f1-5e6cbdff1e41/image%203.png)
 
 Now we are going to add the push button switch (SW), which is used to turn on the lights when you press it. In your heart PCB, the pushbutton acts as a momentary switch that connects the battery to the circuit only while it's pressed by closing the circuit. To add the momentary switch, look for the SW Push Button. 
 
@@ -120,7 +120,7 @@ SW_Push
 Push button switch, generic, two pins
 Keywords: switch normally-open pushbutton push-button
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/f7983228-009f-44fc-9e8f-b1712f5c99e3.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-0fb5-75dd-903a-ef56df7da9e8/f7983228-009f-44fc-9e8f-b1712f5c99e3.png)
 
 Now we need to add the battery. To do so, look up BT and add it to your schematic diagram. 
 
@@ -128,7 +128,7 @@ Battery
 Multiple-cell battery
 Keywords: batt voltage-source cell
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%204.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-0d2b-727e-8d6b-3a21c4a39666/image%204.png)
 
 Next, add the ground (GND) connection to the schematic. It represents the reference point of the circuit and provides a path for electrical current to return to the battery. It should be connected to the GND of the 555 timer IC and the cathode (negative side) of the battery. 
 
@@ -136,7 +136,7 @@ GND
 Power symbol creates a global label with name "GND" , ground
 Keywords: global power
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%205.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-0e77-7cf5-8c0e-cd24bd24b86a/image%205.png)
 
 You should also place a PWR_FLAG symbol on the power line coming from the battery. The power flag isn’t a real component in the physical circuit; instead, it tells KiCad that the wire is intentionally supplying power. This prevents showing electrical rule check warnings and makes the design properly powered. 
 
@@ -144,7 +144,7 @@ PWR_FLAG
 Special symbol for telling ERC where power comes from
 Keywords: flag power
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%206.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-10d5-74ec-8af7-74bf18f3ae54/image%206.png)
 
 You will also need LEDs, as many as you want to be on your PCB board. For this heart PCB, I’ll be adding 16 of them. In the same process, look up for LED and GND to add in the cathode (negative part). In an LED symbol, the end with the straight line is the cathode. 
 
@@ -152,23 +152,23 @@ LED
 Light emitting diode
 Keywords: LED diode
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%207.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-1238-79c8-b119-d9008f2c7a05/image%207.png)
 
 GND
 Power symbol creates a global label with name "GND" , ground
 Keywords: global power
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%208.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-165c-7d35-9926-12288e8faab7/image%208.png)
 
 Now, we’re going to add labels from the timer’s pin 3. It is the output pin that switches on and off to create the blinking effect. Without a label, we need to wire the anode from all LEDs to this pin 3. However, with a label, we can wire two pins without adding physical wire between them. As long as both pins have the same name, KiCan knows that they’re connected. 
 
 Click "Global Labels” in the right sidebar (shortcut key Ctrl + L) and create the label TOUT (timer output). Now add this label to pin 3 of your timer 555 as well as to all the anodes (positive sides) of each LED.  
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%209.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-13b6-7ea7-bd2c-e25b1c49f6c4/image%209.png)
 
 This is how the LED schematic should look like:
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%2010.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-1526-74eb-bced-cb3f1fcb86ea/image%2010.png)
 
 ### Assign Footprints
 
@@ -176,9 +176,9 @@ The footprints are the physical shapes of the parts that will go on yotu PCB. Ea
 
 On the top menu bar of the schematic page, go to Tools and then to Assign Footprints. A window will open showing all your components on the left and the footprint library on the right. In the search bar above, you can search for the name of the footprints and add it to the components. 
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%2011.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-189e-79ea-a4ad-9aad5416b124/image%2011.png)
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%2012.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-19f4-7ec1-805b-899ccfe56981/image%2012.png)
 
 Battery: Connector_Wire:SolderWire-0.1sqmm_1x02_P3.6mm_D0.4mm_OD1mm
 C_Polarized:
@@ -201,7 +201,7 @@ Now that all components are placed, it’s time to wire them together. Wiring th
 
 To draw wires, you can select the draw wire option on the right sidebar, or else choose shortcut key W and double-click to end drawing. 
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%2013.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-02cf-70d7-821e-d6fb734fa7d9/image%2013.png)
 
 **Powering the Circuit** 
 
@@ -231,7 +231,7 @@ You are now done with the schematic of your first PCB project!!!
 
 As you are done with schematic, you need to open your schematic in the PCB editor. In the top menu bar, click on "switch to PCB editor.” It will open a new tab in the PCB editor with all the components in the schametic file. 
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%2014.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-04f5-7376-981d-ea17d7bbda87/image%2014.png)
 
 ### Drawing the Shape
 
@@ -239,13 +239,13 @@ Now we’ll be drawing the shape for how we want the PCB to be manufactured. It�
 
 First, you should make sure that you are on the Edge.Cuts layer. Anything you draw on this layer becomes the physical boundary of your PCB. So now with the drawing tool on the right side bar (using line, arc, shapes) we draw the heart shape. Make sure to connect all the points and so that it is a closed loop. Later, you will place all of your components inside this outline. 
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/4cfe1cc1-98d2-4baa-bf72-f2314a050dce.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-0368-7df6-bb24-5816b86b1b49/4cfe1cc1-98d2-4baa-bf72-f2314a050dce.png)
 
 ### Arrange the Components
 
 Now arrange all your components inside the outline you just drew. For this heart PCB, I’ll be putting all the LEDs all around the corner and the 555 timer, resistors, capacitor, push button in the middle. You are free to choose where to place what components on your PCB board. However, make sure you don’t cram all of components in one spot because you need enough roon to draw the copper traces (wires) between pins. 
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%2015.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-099b-7dbd-9882-bc6be4956041/image%2015.png)
 
 ### Routing PCB
 
@@ -257,7 +257,7 @@ Select the route single track button on the right side and connect the pins by f
 
 After you are done tracing to route the PCB, you should always run the Design Rule Check (DRC). It will show any errors you have on the tracing, in terms of hacing extra tracing not connected to anywhere and such. Fix any errors the DRC finds before exportign your PCB for manufacturing. 
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%2016.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-084b-7285-8019-3e38024531e6/image%2016.png)
 
 ## Step Four: Export the PCB Board
 
@@ -267,9 +267,9 @@ YAYY! You just finished designing yoru first PCB!
 
 Now is the fun part of taking a look at your PCB board in the 3D viewer. In the top menu, there’s an option for 3D view. You should inspect your PCB from all angles and make sure it looks like the way you want it to be manufactured. 
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%2017.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-06d8-7b9a-a250-30dcfa608b90/image%2017.png)
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image%2018.png)
+![image.png](https://cdn.hackclub.com/01a2b67c-0b33-731d-abf2-69c3247eca6c/image%2018.png)
 
 ### Download Your PCB for Manufacturing
 

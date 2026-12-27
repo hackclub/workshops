@@ -24,7 +24,7 @@ To download and install KiCAD, follow the tutorial on the [pathfinder website](h
 
 To start your download, go to [kicad.org/download](https://kicad.org/download)
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step1.1.png)
+![screenshot](https://cdn.hackclub.com/01a2b67c-1045-7a2e-936c-3efcb5816664/step1.1.png)
 
 ## Step 2: Configure Your Sensor
 
@@ -32,9 +32,9 @@ Before we start making our PCB, we've gotta choose a sensor to put on your board
 
 Visit [JLCPCB.com/parts](https://jlcpcb.com/parts) and search for sensors. You could use a humidity sensor, light sensor (photoresistor), a touch sensor, or even a Geiger counter (which tracks radiation)! The possibilities are endless.
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step2.1.webp)
+![screenshot](https://cdn.hackclub.com/01a2b67c-1300-73d2-b237-442ea9d4d5c1/step2.1.webp)
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step2.2.webp)
+![screenshot](https://cdn.hackclub.com/01a2b67c-1183-74ae-a54e-979936672421/step2.2.webp)
 
 When you're browsing for sensors, you'll see a lot of filters. We don't care about most of these (mostly because they're inaccurate). We need only I2C sensors, but if you select that filter and there's only like 2 available sensors that show up, something's probably wrong. You can totally use them, especially if they're in stock and cheap, but most of the time they're not, so we'll have to do some manual digging.
 
@@ -48,9 +48,9 @@ In the checkbox section below the filters, check the box for "Economic" PCBA typ
 
 You should also filter to make sure it's In Stock, so check that box as well.
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step2.3.webp)
+![screenshot](https://cdn.hackclub.com/01a2b67c-1476-7cc4-9dfc-2f5b6745fcd6/step2.3.webp)
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step2.4.webp)
+![screenshot](https://cdn.hackclub.com/01a2b67c-15d3-7d45-9e6c-fae4781a77e1/step2.4.webp)
 
 Now we have to make sure that the sensor supports I2C. Click your first result and open up its datasheet. A datasheet is a sheet about a components data (pretty self-explanatory.) If your results are super expensive (>$5), you can sort by price ascending.
 
@@ -62,7 +62,7 @@ You can also just ctrl-f I2C and see what pops up, but you'll need the pinout ta
 
 Once you've found a sensor you like, has Economic PCBA, and supports I2C, you're set! I'm choosing the MPU-6500 because I've worked with MPUs before and it's expensive enough that it'll be good quality.
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step2.5.webp)
+![screenshot](https://cdn.hackclub.com/01a2b67c-177e-7a72-859a-2d7d0f1826c6/step2.5.webp)
 
 ## Step 3: Make Your Schematic
 
@@ -72,9 +72,9 @@ It doesn't matter where you get your symbol and footprint from, or even if you g
 
 Import the footprint and symbol into KiCAD. (if you don't know how, you should do [Pathfinder](https://pathfinder.hackclub.com) !)
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step3.1.webp)
+![screenshot](https://cdn.hackclub.com/01a2b67c-196b-7858-ae24-5570fd4f68ab/step3.1.webp)
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step3.2.gif)
+![screenshot](https://cdn.hackclub.com/01a2b67c-1daa-7e3a-943d-d05466c3b51f/step3.2.gif)
 
 Open up KiCAD's schematic editor and place your sensor's symbol. Most likely, your sensor is a square with a bunch of pins sticking out each side. Your symbol won't look like this, but make sure the pins on the symbol match the ones on the pinout table.
 
@@ -82,7 +82,7 @@ We're going to be using the XIAO RP2040 microcontroller, just like [Pathfinder](
 
 In my Hermes, I used a 0.96" OLED screen so I could display my sensor's information (they're also communicating using I2C), so if you wanted to use a screen, 7 segment display, or something else, you totally can. Just make sure it's I2C enabled, read the datasheet for that part, and follow its pinout table.
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step3.3.gif)
+![screenshot](https://cdn.hackclub.com/01a2b67c-1e7a-77a5-b94a-74b0c89b9772/step3.3.gif)
 
 I2C is great because there's only 2 pins, AND because the wiring is insanely simple. All SDA pins connect and all SCL pins connect. No matter how many components you have, all SDA pins connect and all SCL pins connect.
 
@@ -92,7 +92,7 @@ You HAVE to connect a 4.7k resistor to the SDA and SCL pins on your XIAO. These 
 
 For the rest of your schematic, your sensor's datasheet will be your best friend. It'll tell you what each pin does, where you have to connect it, and if you need capacitors, resistors, or any other add-ons that you may not have known otherwise.
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step3.4.webp)
+![screenshot](https://cdn.hackclub.com/01a2b67c-1c0c-7b55-b640-1accfdbac869/step3.4.webp)
 
 For example, I had no idea the MPU-6500 needed 3 capacitors. After reading through the pinout table and seeing a bunch of weird pins (FSYNC and VDDIO), I scrolled down and it showed me a sample circuit for the sensor, where I saw what each pin should be connected to and where I had to use capacitors. While your datasheet may not have a sample circuit, it's common to catch little details like that while you're wiring your schematic.
 
@@ -102,7 +102,7 @@ This is what my finished schematic looks like! I copied the datasheet's sample c
 
 At first glance, this looks complicated as heck. But once you look at each individual pin, it'll start to make sense. 
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step3.5.png)
+![screenshot](https://cdn.hackclub.com/01a2b67c-1f5c-77dc-a241-dccdeb891cac/step3.5.png)
 
 I bought a sensor and an OLED display, maybe you get a sensor and a knob (to control sensivity?), or a sensor and switch to control settings. Maybe you get an OLED screen and 2 switches, the sky's the limit. You'll buy the XIAO and any other non-SMD parts you use on Digikey, Aliexpress, or a local parts supplier.
 
@@ -112,9 +112,9 @@ Now for the easy part. You've already learned how to do basic routing from the [
 
 Make sure to run DRC often to make sure you're on the right track! (Tools -> Design Rules Checker)
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step4.1.png)
+![screenshot](https://cdn.hackclub.com/01a2b67c-1d5f-70d7-97f8-32c7b221ac77/step4.1.png)
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step4.2.webp)
+![screenshot](https://cdn.hackclub.com/01a2b67c-22f8-79c8-a56e-8be71c2f4bb0/step4.2.webp)
 
 When you're finishing up your placement and routing, make sure to put the Hermes logo on your PCB's silkscreen (along with you and your board's name). You can find the Hermes logo [here](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/hermesfavi.png).
 
@@ -126,7 +126,7 @@ When you're using I2C, each device has an address. This is so the microcontrolle
 
 To check your components' addresses, go to their datasheet and ctrl-f "address". My MPU-6500 has a default address of 1101000, which is [0x68] in hex (that's what Arduino and C++ use).
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step5.1.gif)
+![screenshot](https://cdn.hackclub.com/01a2b67c-2009-7f33-ae24-b5c98a4cafb5/step5.1.gif)
 
 You'll also probably see a method to set a different address. This is to make sure that, in case two components have the same default address, you can change one. On the MPU-6500, if you send voltage to the AD0 pin (that's the AD0 = 1), you'll get an address of 1101001 ([0x69] in hex).
 
@@ -167,7 +167,7 @@ Just like digitalRead and digitalWrite read and write values from inputs and out
 
 But before you do that, you have to do **Wire.beginTransmission(address)**, and if you want to switch the device the microcontroller is communicating with, you have to do **Wire.endTransmission()** and then **Wire.beginTransmission(address2)**
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step5.2.gif)
+![screenshot](https://cdn.hackclub.com/01a2b67c-219c-7f45-96f3-6c72f0dc54c5/step5.2.gif)
 
 Most I2C sensors need to be "woken up" and configured before they start sending data. This is usually by writing a hex value to a certain register (mini I2C address).
 
@@ -179,7 +179,7 @@ Sensor registers are addresses you use to get data and interact with the sensor'
 
 According to my sensor's register map doc, we need to write [0x00] to register [0x6B] (PWR_MGMT_1) to wake it up.
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step5.3.gif)
+![screenshot](https://cdn.hackclub.com/01a2b67c-2444-799f-b104-e87eb9f23147/step5.3.gif)
 
 *Sensor boot-up:*
 
@@ -228,7 +228,7 @@ Now the fun part, getting data. Sensors output their data on registers, which ar
 
 Read through your register map and search for output registers. Looking at the register map, the MPU-6500 stores gyro data on registers [0x43]-[0x48].
 
-![screenshot](https://raw.githubusercontent.com/hackclub/stasis/main/public/starter-projects/hermes/public/stepimgs/step5.4.webp)
+![screenshot](https://cdn.hackclub.com/01a2b67c-291c-79e6-b4d8-7ddd41cde6ea/step5.4.webp)
 
 *getting data:*
 

@@ -84,7 +84,7 @@ Follow these steps:
 
 You just finished Part 1!!
 
-![Minions cheering](https://web.archive.org/web/20250729205326im_/https://cloud-pq5lbfiab.vercel.app/0cheer.gif)
+![Minions cheering](https://cdn.hackclub.com/01a2b67c-3352-76d9-b010-1c37dbc1cb13/0cheer.gif)
 
 ## Part 2: Preparing your website
 ### Thinking about the website layout
