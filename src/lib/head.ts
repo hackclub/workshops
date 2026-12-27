@@ -4,76 +4,168 @@
 //   - structured data (JSON-LD), which search engines use to understand what a page is: a guide is a piece of learning
 //     material with a level and a time, the home page is a site you can search
 //   - links to the same page as Markdown and, for a guide, as JSON
-import type { Metadata } from 'next';
-import type { Entry } from './content';
-import { authorsOf, toMinutes } from './guides';
-import { ogSlug } from './og-slug';
-import { translationsOf } from './pages';
-import { abs, NAME } from './site';
+import type { Metadata } from 'next'
+import type { Entry } from './content'
+import { authorsOf, toMinutes } from './guides'
+import { ogSlug } from './og-slug'
+import { translationsOf } from './pages'
+import { abs, NAME } from './site'
 
-const pageUrl = (id: string) => abs(id === 'index' ? '/' : `/${id}/`);
+const pageUrl = (id: string) => abs(id === 'index' ? '/' : `/${id}/`)
 
 export function metadataFor({ id, data: d }: Entry): Metadata {
-  const url = pageUrl(id);
-  const slug = id.replace(/^guides\//, '');
+  const url = pageUrl(id)
+  const slug = id.replace(/^guides\//, '')
   const keywords =
-    id === 'index' ? ['Hack Club', 'hackclub', 'Hack Club guides', 'YSWS', 'You Ship We Ship', 'workshops', 'jams', 'coding guides for teens']
-    : id.startsWith('ysws/') ? ['Hack Club', 'YSWS', 'You Ship We Ship', d.title]
-    : id.startsWith('guides/') ? ['Hack Club', ...(d.ysws ? [d.ysws] : []), ...d.topics, ...d.languages, ...d.tags]
-    : undefined;
-  const translations = id.startsWith('guides/') ? translationsOf(id) : [];
-  const images = [{ url: abs(`/og/${ogSlug(id)}.jpg`), width: 1200, height: 630, type: 'image/jpeg', alt: `${d.title}, on ${NAME}` }];
+    id === 'index'
+      ? [
+          'Hack Club',
+          'hackclub',
+          'Hack Club guides',
+          'YSWS',
+          'You Ship We Ship',
+          'workshops',
+          'jams',
+          'coding guides for teens'
+        ]
+      : id.startsWith('ysws/')
+        ? ['Hack Club', 'YSWS', 'You Ship We Ship', d.title]
+        : id.startsWith('guides/')
+          ? [
+              'Hack Club',
+              ...(d.ysws ? [d.ysws] : []),
+              ...d.topics,
+              ...d.languages,
+              ...d.tags
+            ]
+          : undefined
+  const translations = id.startsWith('guides/') ? translationsOf(id) : []
+  const images = [
+    {
+      url: abs(`/og/${ogSlug(id)}.jpg`),
+      width: 1200,
+      height: 630,
+      type: 'image/jpeg',
+      alt: `${d.title}, on ${NAME}`
+    }
+  ]
   return {
     title: d.title,
     description: d.description,
     keywords,
     alternates: {
       canonical: url,
-      ...(translations.length ? { languages: { en: url, ...Object.fromEntries(translations.map((t) => [t.data.lang, abs(t.href)])) } } : {}),
-      types: { 'text/markdown': abs(`/${id}.md`), ...(id.startsWith('guides/') && d.type !== 'link' ? { 'application/json': abs(`/api/v1/guides/${slug}.json`) } : {}) },
+      ...(translations.length
+        ? {
+            languages: {
+              en: url,
+              ...Object.fromEntries(
+                translations.map(t => [t.data.lang, abs(t.href)])
+              )
+            }
+          }
+        : {}),
+      types: {
+        'text/markdown': abs(`/${id}.md`),
+        ...(id.startsWith('guides/') && d.type !== 'link'
+          ? { 'application/json': abs(`/api/v1/guides/${slug}.json`) }
+          : {})
+      }
     },
-    openGraph: { title: d.title, description: d.description, type: id === 'index' ? 'website' : 'article', url, locale: 'en', siteName: NAME, images },
-    twitter: { card: 'summary_large_image', images },
-  };
+    openGraph: {
+      title: d.title,
+      description: d.description,
+      type: id === 'index' ? 'website' : 'article',
+      url,
+      locale: 'en',
+      siteName: NAME,
+      images
+    },
+    twitter: { card: 'summary_large_image', images }
+  }
 }
 
 export function structuredData({ id, data: d }: Entry): object[] {
-  const url = pageUrl(id);
-  const site = { '@type': 'WebSite', name: NAME, url: abs('/') };
+  const url = pageUrl(id)
+  const site = { '@type': 'WebSite', name: NAME, url: abs('/') }
   if (id === 'index')
-    return [{
-      '@context': 'https://schema.org', ...site, description: d.description, about: 'Hack Club', inLanguage: 'en',
-      potentialAction: { '@type': 'SearchAction', target: `${url}?q={search_term_string}#guides`, 'query-input': 'required name=search_term_string' },
-    }];
+    return [
+      {
+        '@context': 'https://schema.org',
+        ...site,
+        description: d.description,
+        about: 'Hack Club',
+        inLanguage: 'en',
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: `${url}?q={search_term_string}#guides`,
+          'query-input': 'required name=search_term_string'
+        }
+      }
+    ]
   if (id.startsWith('ysws/'))
-    return [{
-      '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${d.title}: guides`, description: d.description, url,
-      about: { '@type': 'Thing', name: `${d.title} (a Hack Club YSWS program)` }, isPartOf: site,
-    }];
-  if (!id.startsWith('guides/') || d.type === 'link') return [];
-  const minutes = toMinutes(d.time);
-  const [h, m] = [Math.floor(minutes / 60), minutes % 60];
-  const topic = d.topics[0];
+    return [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: `${d.title}: guides`,
+        description: d.description,
+        url,
+        about: {
+          '@type': 'Thing',
+          name: `${d.title} (a Hack Club YSWS program)`
+        },
+        isPartOf: site
+      }
+    ]
+  if (!id.startsWith('guides/') || d.type === 'link') return []
+  const minutes = toMinutes(d.time)
+  const [h, m] = [Math.floor(minutes / 60), minutes % 60]
+  const topic = d.topics[0]
   return [
     {
-      '@context': 'https://schema.org', '@type': 'LearningResource', name: d.title, headline: d.title, description: d.description, url,
-      image: abs(`/og/${ogSlug(id)}.jpg`), inLanguage: 'en', learningResourceType: 'Guide', isAccessibleForFree: true,
+      '@context': 'https://schema.org',
+      '@type': 'LearningResource',
+      name: d.title,
+      headline: d.title,
+      description: d.description,
+      url,
+      image: abs(`/og/${ogSlug(id)}.jpg`),
+      inLanguage: 'en',
+      learningResourceType: 'Guide',
+      isAccessibleForFree: true,
       keywords: [...d.topics, ...d.languages, ...d.tags].join(', '),
       ...(d.difficulty ? { educationalLevel: d.difficulty } : {}),
-      ...(minutes < 9999 ? { timeRequired: `PT${h ? `${h}H` : ''}${m ? `${m}M` : ''}` } : {}),
-      ...(d.last_checked ? { dateModified: d.last_checked.toISOString().slice(0, 10) } : {}),
+      ...(minutes < 9999
+        ? { timeRequired: `PT${h ? `${h}H` : ''}${m ? `${m}M` : ''}` }
+        : {}),
+      ...(d.last_checked
+        ? { dateModified: d.last_checked.toISOString().slice(0, 10) }
+        : {}),
       ...(d.license && d.license !== 'none' ? { license: d.license } : {}),
-      author: authorsOf(d).map(({ name, github }) => ({ '@type': 'Person', name, ...(github ? { url: `https://github.com/${github}` } : {}) })),
+      author: authorsOf(d).map(({ name, github }) => ({
+        '@type': 'Person',
+        name,
+        ...(github ? { url: `https://github.com/${github}` } : {})
+      })),
       isPartOf: site,
-      about: ['Hack Club', ...d.topics],
+      about: ['Hack Club', ...d.topics]
     },
     {
-      '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
       itemListElement: [
         { name: NAME, item: abs('/') },
-        ...(topic ? [{ name: topic, item: abs(`/?topic=${encodeURIComponent(topic)}#guides`) }] : []),
-        { name: d.title, item: url },
-      ].map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x })),
-    },
-  ];
+        ...(topic
+          ? [
+              {
+                name: topic,
+                item: abs(`/?topic=${encodeURIComponent(topic)}#guides`)
+              }
+            ]
+          : []),
+        { name: d.title, item: url }
+      ].map((x, i) => ({ '@type': 'ListItem', position: i + 1, ...x }))
+    }
+  ]
 }

@@ -13,11 +13,22 @@ for (const name of ['clicker-game', 'tier-list']) {
   const out = join(demos, name)
   console.log(`Building ${name}`)
   execSync('bun install', { cwd: dir, stdio: 'inherit' })
-  execSync(`bunx vite build --outDir ${JSON.stringify(out)} --emptyOutDir`, { cwd: dir, stdio: 'inherit' })
+  execSync(`bunx vite build --outDir ${JSON.stringify(out)} --emptyOutDir`, {
+    cwd: dir,
+    stdio: 'inherit'
+  })
 }
 
 // Plain HTML projects: copy as they are
-for (const name of ['colorful-grammar', 'geometric-pattern', 'particle-physics', 'pomodoro-app', 'that-was-easy', 'thunderstorm', 'whackamole']) {
+for (const name of [
+  'colorful-grammar',
+  'geometric-pattern',
+  'particle-physics',
+  'pomodoro-app',
+  'that-was-easy',
+  'thunderstorm',
+  'whackamole'
+]) {
   const out = join(demos, name)
   console.log(`Copying ${name}`)
   rmSync(out, { recursive: true, force: true })

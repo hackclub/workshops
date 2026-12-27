@@ -9,7 +9,9 @@ html:not(:has(.sidebar)) {
 /* Add scroll padding to ensure anchor headings aren't obscured by nav */
 html {
   /* Additional padding is needed to account for the mobile TOC */
-  scroll-padding-top: calc(1.5rem + var(--sl-nav-height) + var(--sl-mobile-toc-height));
+  scroll-padding-top: calc(
+    1.5rem + var(--sl-nav-height) + var(--sl-mobile-toc-height)
+  );
 }
 main {
   padding: var(--sl-main-pad);
@@ -121,7 +123,8 @@ main {
     min-width: 0;
   }
 
-  :where(header) .right-group, :where(header) .social-icons {
+  :where(header) .right-group,
+  :where(header) .social-icons {
     gap: 1rem;
     align-items: center;
   }
@@ -139,24 +142,28 @@ main {
       --__toc-width: 0rem;
     }
     :where(header) .header {
-      --__sidebar-width: max(0rem, var(--sl-content-inline-start, 0rem) - var(--sl-nav-pad-x));
+      --__sidebar-width: max(
+        0rem,
+        var(--sl-content-inline-start, 0rem) - var(--sl-nav-pad-x)
+      );
       --__main-column-fr: calc(
-        (
-            100% + var(--__sidebar-pad, 0rem) - var(--__toc-width, var(--sl-sidebar-width)) -
-              (2 * var(--__toc-width, var(--sl-nav-pad-x))) - var(--sl-content-inline-start, 0rem) -
-              var(--sl-content-width)
-          ) / 2
+        (100% + var(--__sidebar-pad, 0rem) -
+            var(--__toc-width, var(--sl-sidebar-width)) -
+            (2 * var(--__toc-width, var(--sl-nav-pad-x))) -
+            var(--sl-content-inline-start, 0rem) - var(--sl-content-width)) /
+          2
       );
       display: grid;
       grid-template-columns:
-        /* 1 (site title): runs up until the main content column’s left edge or the width of the title, whichever is the largest */
-        minmax(
-          calc(var(--__sidebar-width) + max(0rem, var(--__main-column-fr) - var(--sl-nav-gap))),
+        /* 1 (site title): runs up until the main content column’s left edge or the width of the title, whichever is the largest */ minmax(
+          calc(
+            var(--__sidebar-width) +
+              max(0rem, var(--__main-column-fr) - var(--sl-nav-gap))
+          ),
           auto
         )
         /* 2 (search box): all free space that is available. */
-        1fr
-        /* 3 (right items): use the space that these need. */
+        1fr /* 3 (right items): use the space that these need. */
         auto;
       align-content: center;
     }
@@ -220,7 +227,8 @@ main {
     cursor: pointer;
     user-select: none;
   }
-  :where([data-sidebar-list]) summary::marker, :where([data-sidebar-list]) summary::-webkit-details-marker {
+  :where([data-sidebar-list]) summary::marker,
+  :where([data-sidebar-list]) summary::-webkit-details-marker {
     display: none;
   }
 
@@ -244,17 +252,21 @@ main {
     line-height: 1.4;
   }
 
-  :where([data-sidebar-list]) a:hover, :where([data-sidebar-list]) a:focus {
+  :where([data-sidebar-list]) a:hover,
+  :where([data-sidebar-list]) a:focus {
     color: var(--sl-color-white);
   }
 
-  :where([data-sidebar-list]) [aria-current='page'], :where([data-sidebar-list]) [aria-current='page']:hover, :where([data-sidebar-list]) [aria-current='page']:focus {
+  :where([data-sidebar-list]) [aria-current='page'],
+  :where([data-sidebar-list]) [aria-current='page']:hover,
+  :where([data-sidebar-list]) [aria-current='page']:focus {
     font-weight: 600;
     color: var(--sl-color-text-invert);
     background-color: var(--sl-color-text-accent);
   }
 
-  :where([data-sidebar-list]) a > *:not(:last-child), :where([data-sidebar-list]) .group-label > *:not(:last-child) {
+  :where([data-sidebar-list]) a > *:not(:last-child),
+  :where([data-sidebar-list]) .group-label > *:not(:last-child) {
     margin-inline-end: 0.25em;
   }
 
@@ -373,12 +385,9 @@ main {
   @media (min-width: 72rem) {
     :where(.right-sidebar) .sl-container {
       max-width: calc(
-        (
-          (
-              100vw - var(--sl-sidebar-width) - 2 * var(--sl-content-pad-x) - 2 *
-                var(--sl-sidebar-pad-x)
-            ) * 0.25 /* MAGIC NUMBER 🥲 */
-        )
+        ((100vw - var(--sl-sidebar-width) - 2 * var(--sl-content-pad-x) - 2 *
+            var(--sl-sidebar-pad-x)) *
+          0.25) /* MAGIC NUMBER 🥲 */
       );
     }
   }
@@ -395,7 +404,8 @@ main {
     display: block;
     border-radius: 0.25rem;
     padding-block: 0.25rem;
-    padding-inline: calc(1rem * var(--depth) + var(--pad-inline)) var(--pad-inline);
+    padding-inline: calc(1rem * var(--depth) + var(--pad-inline))
+      var(--pad-inline);
     line-height: 1.25;
   }
   :where(.toc, .mobile-toc) a[aria-current='true'] {
@@ -417,7 +427,9 @@ main {
   :where(.toc, .mobile-toc) .isMobile:first-child > li:first-child > a {
     border-top: 0;
   }
-  :where(.toc, .mobile-toc) .isMobile a[aria-current='true'], :where(.toc, .mobile-toc) .isMobile a[aria-current='true']:hover, :where(.toc, .mobile-toc) .isMobile a[aria-current='true']:focus {
+  :where(.toc, .mobile-toc) .isMobile a[aria-current='true'],
+  :where(.toc, .mobile-toc) .isMobile a[aria-current='true']:hover,
+  :where(.toc, .mobile-toc) .isMobile a[aria-current='true']:focus {
     color: var(--sl-color-white);
     background-color: unset;
   }
@@ -459,7 +471,8 @@ main {
     font-size: var(--sl-text-xs);
     outline-offset: var(--sl-outline-offset-inside);
   }
-  :where(.mobile-toc) summary::marker, :where(.mobile-toc) summary::-webkit-details-marker {
+  :where(.mobile-toc) summary::marker,
+  :where(.mobile-toc) summary::-webkit-details-marker {
     display: none;
   }
 
@@ -529,7 +542,8 @@ main {
       width: max(
         var(--sl-sidebar-width),
         calc(
-          var(--sl-sidebar-width) + (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2
+          var(--sl-sidebar-width) +
+            (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2
         )
       );
     }
@@ -556,7 +570,8 @@ main {
       width: min(
         calc(100% - var(--sl-sidebar-width)),
         calc(
-          var(--sl-content-width) + (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2
+          var(--sl-content-width) +
+            (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2
         )
       );
     }

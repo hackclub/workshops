@@ -1,18 +1,60 @@
 /* The bar on top (src/components/Header.tsx): the sidebar button, the logo and the links. */
 
-:where(header) .header-bar { display: flex; align-items: center; gap: 0.75rem; height: 100%; position: relative; }
-:where(header) .rest { flex: 1; min-width: 0; height: 100%; }
-:where(header) .fold {
-  display: none; place-items: center; flex: none; width: 2.25rem; height: 2.25rem; padding: 0; margin-inline-start: -0.5rem;
-  border: 0; border-radius: 0.6rem; background: none; color: var(--g-muted); cursor: pointer;
-  transition: background 0.12s ease, color 0.12s ease;
+:where(header) .header-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  height: 100%;
+  position: relative;
 }
-:where(header) .fold:hover { background: var(--g-fill); color: var(--g-ink); }
-:where(header) .fold:focus-visible { outline: 2px solid var(--hc-red); outline-offset: 2px; }
-:where(header) .fold svg { width: 1.35rem; height: 1.35rem; }
+:where(header) .rest {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+}
+:where(header) .fold {
+  display: none;
+  place-items: center;
+  flex: none;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  margin-inline-start: -0.5rem;
+  border: 0;
+  border-radius: 0.6rem;
+  background: none;
+  color: var(--g-muted);
+  cursor: pointer;
+  transition:
+    background 0.12s ease,
+    color 0.12s ease;
+}
+:where(header) .fold:hover {
+  background: var(--g-fill);
+  color: var(--g-ink);
+}
+:where(header) .fold:focus-visible {
+  outline: 2px solid var(--hc-red);
+  outline-offset: 2px;
+}
+:where(header) .fold svg {
+  width: 1.35rem;
+  height: 1.35rem;
+}
 /* On phones Starlight's own menu button opens the sidebar, so this one only shows on wider screens. */
-@media (min-width: 50rem) { :where(header) .fold { display: grid; } }
-:where(header) .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (min-width: 50rem) {
+  :where(header) .fold {
+    display: grid;
+  }
+}
+:where(header) .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
 
 .site-title.brand {
   display: inline-flex;
@@ -25,8 +67,14 @@
   font-size: 1.35rem;
   white-space: nowrap;
 }
-:where(.brand) img { height: 1.75rem; width: auto; }
-:where(.brand) span { line-height: 1; transform: translateY(0.08em); }
+:where(.brand) img {
+  height: 1.75rem;
+  width: auto;
+}
+:where(.brand) span {
+  line-height: 1;
+  transform: translateY(0.08em);
+}
 
 @layer starlight.core {
   :where(.social-icons) a {
@@ -41,53 +89,208 @@
 
 /* The theme menu (src/components/ThemeMenu.tsx) */
 
-.tm { position: relative; display: inline-flex; }
-:where(.tm) .trigger {
-  position: relative; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; padding: 0;
-  border: 1px solid transparent; border-radius: 999px; background: none; color: var(--g-muted); cursor: pointer;
-  transition: background-color var(--m-fast) var(--m-fluid), color var(--m-fast) var(--m-fluid), border-color var(--m-fast) var(--m-fluid), scale var(--m-base) var(--m-spring);
+.tm {
+  position: relative;
+  display: inline-flex;
 }
-:where(.tm) .trigger:hover, :where(.tm)[data-open='true'] .trigger { background: var(--g-fill); color: var(--g-ink); }
-:where(.tm)[data-open='true'] .trigger { border-color: var(--g-rule); }
-:where(.tm) .trigger:active { scale: 0.9; }
-:where(.tm) .trigger:focus-visible { outline: 2px solid var(--hc-red); outline-offset: 2px; }
+:where(.tm) .trigger {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: none;
+  color: var(--g-muted);
+  cursor: pointer;
+  transition:
+    background-color var(--m-fast) var(--m-fluid),
+    color var(--m-fast) var(--m-fluid),
+    border-color var(--m-fast) var(--m-fluid),
+    scale var(--m-base) var(--m-spring);
+}
+:where(.tm) .trigger:hover,
+:where(.tm)[data-open='true'] .trigger {
+  background: var(--g-fill);
+  color: var(--g-ink);
+}
+:where(.tm)[data-open='true'] .trigger {
+  border-color: var(--g-rule);
+}
+:where(.tm) .trigger:active {
+  scale: 0.9;
+}
+:where(.tm) .trigger:focus-visible {
+  outline: 2px solid var(--hc-red);
+  outline-offset: 2px;
+}
 /* The faces sit on top of each other; the ones you didn't choose are turned away and shrunk. */
-:where(.tm) .face { grid-area: 1 / 1; display: grid; place-items: center; transition: rotate var(--m-morph) var(--m-spring), scale var(--m-morph) var(--m-spring), opacity var(--m-base) var(--m-fluid); }
-:where(.tm) .face svg { width: 1.15rem; height: 1.15rem; }
-.tm[data-choice]:not([data-choice='light']) [data-face='light'], .tm[data-choice]:not([data-choice='dark']) [data-face='dark'], .tm[data-choice]:not([data-choice='auto']) [data-face='auto'], .tm:not([data-choice]) [data-face='auto'], :root[data-theme='dark'] .tm:not([data-choice]) [data-face='light'], :root[data-theme='light'] .tm:not([data-choice]) [data-face='dark'] { opacity: 0; rotate: -90deg; scale: 0.4; }
+:where(.tm) .face {
+  grid-area: 1 / 1;
+  display: grid;
+  place-items: center;
+  transition:
+    rotate var(--m-morph) var(--m-spring),
+    scale var(--m-morph) var(--m-spring),
+    opacity var(--m-base) var(--m-fluid);
+}
+:where(.tm) .face svg {
+  width: 1.15rem;
+  height: 1.15rem;
+}
+.tm[data-choice]:not([data-choice='light']) [data-face='light'],
+.tm[data-choice]:not([data-choice='dark']) [data-face='dark'],
+.tm[data-choice]:not([data-choice='auto']) [data-face='auto'],
+.tm:not([data-choice]) [data-face='auto'],
+:root[data-theme='dark'] .tm:not([data-choice]) [data-face='light'],
+:root[data-theme='light'] .tm:not([data-choice]) [data-face='dark'] {
+  opacity: 0;
+  rotate: -90deg;
+  scale: 0.4;
+}
 
 /* The menu unfolds out of the button's corner with a soft spring, like the other menus. */
 :where(.tm) .menu {
-  position: absolute; z-index: 40; top: calc(100% + 0.45rem); right: 0; min-width: 10.5rem; padding: 0.35rem;
-  display: grid; gap: 0.1rem;
-  border: 1px solid var(--g-rule); border-radius: 1rem; background: var(--g-paper);
-  box-shadow: 0 22px 50px -20px color-mix(in srgb, #000 50%, transparent), 0 4px 12px -6px color-mix(in srgb, #000 20%, transparent);
+  position: absolute;
+  z-index: 40;
+  top: calc(100% + 0.45rem);
+  right: 0;
+  min-width: 10.5rem;
+  padding: 0.35rem;
+  display: grid;
+  gap: 0.1rem;
+  border: 1px solid var(--g-rule);
+  border-radius: 1rem;
+  background: var(--g-paper);
+  box-shadow:
+    0 22px 50px -20px color-mix(in srgb, #000 50%, transparent),
+    0 4px 12px -6px color-mix(in srgb, #000 20%, transparent);
   transform-origin: top right;
-  opacity: 0; scale: 0.92; translate: 0 -6px; clip-path: inset(0 0 100% 30% round 1rem); visibility: hidden;
-  transition: opacity var(--m-base) var(--m-fluid), scale var(--m-morph) var(--m-spring-soft), translate var(--m-morph) var(--m-spring-soft),
-    clip-path var(--m-morph) var(--m-spring-soft), visibility 0s linear var(--m-morph);
+  opacity: 0;
+  scale: 0.92;
+  translate: 0 -6px;
+  clip-path: inset(0 0 100% 30% round 1rem);
+  visibility: hidden;
+  transition:
+    opacity var(--m-base) var(--m-fluid),
+    scale var(--m-morph) var(--m-spring-soft),
+    translate var(--m-morph) var(--m-spring-soft),
+    clip-path var(--m-morph) var(--m-spring-soft),
+    visibility 0s linear var(--m-morph);
 }
-:where(.tm)[data-up='true'] .menu { top: auto; bottom: calc(100% + 0.45rem); transform-origin: bottom right; translate: 0 6px; clip-path: inset(100% 0 0 30% round 1rem); }
-:where(.tm)[data-open='true'] .menu { opacity: 1; scale: 1; translate: 0; clip-path: inset(0 0 0 0 round 1rem); visibility: visible; transition-delay: 0s; }
+:where(.tm)[data-up='true'] .menu {
+  top: auto;
+  bottom: calc(100% + 0.45rem);
+  transform-origin: bottom right;
+  translate: 0 6px;
+  clip-path: inset(100% 0 0 30% round 1rem);
+}
+:where(.tm)[data-open='true'] .menu {
+  opacity: 1;
+  scale: 1;
+  translate: 0;
+  clip-path: inset(0 0 0 0 round 1rem);
+  visibility: visible;
+  transition-delay: 0s;
+}
 :where(.tm) .glow {
-  position: absolute; inset-inline: 0.35rem; top: 0; height: 2.25rem; border-radius: 0.65rem; opacity: 0; pointer-events: none; background: var(--g-fill);
-  transition: translate var(--m-morph) var(--m-spring-soft), height var(--m-morph) var(--m-spring-soft), opacity var(--m-fast) var(--m-fluid);
+  position: absolute;
+  inset-inline: 0.35rem;
+  top: 0;
+  height: 2.25rem;
+  border-radius: 0.65rem;
+  opacity: 0;
+  pointer-events: none;
+  background: var(--g-fill);
+  transition:
+    translate var(--m-morph) var(--m-spring-soft),
+    height var(--m-morph) var(--m-spring-soft),
+    opacity var(--m-fast) var(--m-fluid);
 }
 :where(.tm) .item {
-  position: relative; display: flex; align-items: center; gap: 0.6rem; width: 100%; height: 2.25rem; padding: 0 0.65rem;
-  border: 0; border-radius: 0.65rem; background: none; font: inherit; font-size: 0.875rem; font-weight: 600; color: var(--g-soft);
-  text-align: start; cursor: pointer;
-  opacity: 0; translate: 0 4px; transition: opacity var(--m-base) var(--m-fluid), translate var(--m-slow) var(--m-fluid), color var(--m-fast) var(--m-fluid);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  height: 2.25rem;
+  padding: 0 0.65rem;
+  border: 0;
+  border-radius: 0.65rem;
+  background: none;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--g-soft);
+  text-align: start;
+  cursor: pointer;
+  opacity: 0;
+  translate: 0 4px;
+  transition:
+    opacity var(--m-base) var(--m-fluid),
+    translate var(--m-slow) var(--m-fluid),
+    color var(--m-fast) var(--m-fluid);
 }
-:where(.tm)[data-open='true'] .item { opacity: 1; translate: 0; }
-:where(.tm)[data-open='true'] .item:nth-of-type(2) { transition-delay: 30ms; }
-:where(.tm)[data-open='true'] .item:nth-of-type(3) { transition-delay: 60ms; }
-:where(.tm) .item:hover, :where(.tm) .item:focus-visible { color: var(--g-ink); outline: none; }
-:where(.tm) .item svg { flex: none; width: 1.05rem; height: 1.05rem; color: var(--g-muted); transition: color var(--m-fast) var(--m-fluid), rotate var(--m-slow) var(--m-spring); }
-:where(.tm) .item:hover svg:first-child { rotate: -12deg; }
-:where(.tm) .item[aria-checked='true'] { color: var(--g-red-text, var(--hc-red)); }
-:where(.tm) .item[aria-checked='true'] > svg:first-child { color: currentColor; }
-:where(.tm) .tick { margin-inline-start: auto; display: grid; opacity: 0; scale: 0.5; transition: opacity var(--m-base) var(--m-fluid), scale var(--m-slow) var(--m-spring); }
-:where(.tm) .tick svg { width: 0.95rem; height: 0.95rem; color: currentColor; }
-:where(.tm) .item[aria-checked='true'] .tick { opacity: 1; scale: 1; }
-@media (prefers-reduced-motion: reduce) { :where(.tm) .face, :where(.tm) .trigger, :where(.tm) .menu, :where(.tm) .glow, :where(.tm) .item, :where(.tm) .tick { transition: none; } }
+:where(.tm)[data-open='true'] .item {
+  opacity: 1;
+  translate: 0;
+}
+:where(.tm)[data-open='true'] .item:nth-of-type(2) {
+  transition-delay: 30ms;
+}
+:where(.tm)[data-open='true'] .item:nth-of-type(3) {
+  transition-delay: 60ms;
+}
+:where(.tm) .item:hover,
+:where(.tm) .item:focus-visible {
+  color: var(--g-ink);
+  outline: none;
+}
+:where(.tm) .item svg {
+  flex: none;
+  width: 1.05rem;
+  height: 1.05rem;
+  color: var(--g-muted);
+  transition:
+    color var(--m-fast) var(--m-fluid),
+    rotate var(--m-slow) var(--m-spring);
+}
+:where(.tm) .item:hover svg:first-child {
+  rotate: -12deg;
+}
+:where(.tm) .item[aria-checked='true'] {
+  color: var(--g-red-text, var(--hc-red));
+}
+:where(.tm) .item[aria-checked='true'] > svg:first-child {
+  color: currentColor;
+}
+:where(.tm) .tick {
+  margin-inline-start: auto;
+  display: grid;
+  opacity: 0;
+  scale: 0.5;
+  transition:
+    opacity var(--m-base) var(--m-fluid),
+    scale var(--m-slow) var(--m-spring);
+}
+:where(.tm) .tick svg {
+  width: 0.95rem;
+  height: 0.95rem;
+  color: currentColor;
+}
+:where(.tm) .item[aria-checked='true'] .tick {
+  opacity: 1;
+  scale: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(.tm) .face,
+  :where(.tm) .trigger,
+  :where(.tm) .menu,
+  :where(.tm) .glow,
+  :where(.tm) .item,
+  :where(.tm) .tick {
+    transition: none;
+  }
+}
