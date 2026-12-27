@@ -400,7 +400,7 @@ robot-emails,3,no,/?topic=Software#guides,"Updated for app passwords, but code a
 rock-paper-scissors,2,no,/?topic=Games#guides,"Built on a player=False loop with awkward globals, has broken indentation in snippets and ends with account and URL sharing steps left from Replit."
 ros2-fundamentals,4,yes,,"Gives runnable commands with expected results for each concept and a clear readiness check, leaning on official Jazzy tutorials for depth."
 ros2-workspace-setup,4,yes,,"Complete from package creation through setup.py, build, run and verification with troubleshooting; the data_files snippet omits entry_points, a small trap. Required by later parts."
-running-a-sprig-workshop,3,no,/guides/sprig-getting-started,"The agenda is runnable but promises Sprig consoles for gallery submissions (which sprig.md says publishing does not guarantee, and may have ended), and it has several typos."
+running-a-sprig-workshop,3,no,/guides/sprig-first-game,"The agenda is runnable but promises Sprig consoles for gallery submissions (which sprig.md says publishing does not guarantee, and may have ended), and it has several typos."
 rust-axum-web-service,4,yes,,"Full code, then a section-by-section explanation, curl tests and extensions; one sentence is left unfinished."
 rust-egui-desktop-app,2,no,/guides/rust-getting-started,"The code implements only App::update, but the eframe that 'cargo add' now installs (0.38) requires App::ui, so it will not compile, and the release workflow is only described."
 rust-getting-started,4,yes,,"Install, language basics and a complete working program explained piece by piece, with pinned dependencies and challenges."
@@ -465,15 +465,15 @@ split-keyboard,2,no,/?topic=Hardware#guides,"The PCB is described as 'basically 
 spotify-display-a-tutorial,2,no,/?topic=Hardware#guides,"Screen wiring is explicitly 'not in this guide', the redirect URI set 'for now' is never changed so sign-in is likely to fail, and nothing covers assembly."
 sprig-dodge,4,yes,,"Step-by-step build with explanations, final code and a GIF; blemishes are typos ('doge', 'looses') and a console-kit promise that may no longer hold."
 sprig-first-game,4,yes,,Builds a Sokoban game step by step with GIFs for each mechanic and a full final listing; the console-giveaway gallery section at the end is a removable blemish.
-sprig-getting-started,4,yes,,Builds the game one concept at a time with GIFs of each result and a full working listing at the end.
-sprig-how-to-grow-a-sprig,2,no,/guides/sprig-getting-started,A screenshot write-up that says it does not cover every detail; the 'fab' and 'sprig' libraries it needs are never linked and the CAD and manufacturing sections are a few lines each.
+sprig-getting-started,4,no,/guides/sprig-first-game,Builds the game one concept at a time with GIFs of each result and a full working listing at the end. Removed as a copy of sprig-first-game.
+sprig-how-to-grow-a-sprig,2,no,/guides/sprig-first-game,A screenshot write-up that says it does not cover every detail; the 'fab' and 'sprig' libraries it needs are never linked and the CAD and manufacturing sections are a few lines each.
 sprig-maze-game-characters-enemies-maps,3,no,/guides/sprig-first-game,"The solutions never call setMap to load the first level in code, 'search the toolkit' has no link, and the 'show solution' text leaves solutions always visible."
 sprig-maze-game-mechanics,2,no,/guides/sprig-first-game,"Several solutions fail: lowercase 'oninput', steps never reset, a const 'previousX' is reassigned, and win(), lose() and resetLevel() are never defined."
 sprig-sokoban-tutorial,3,no,/guides/sprig-first-game,"Usable fill-in exercise, but it teaches the same box-pushing game as the getting-started guide with less explanation, and one starter level has no goals so it skips on any input."
 sprig-toolkit-reference,4,yes,,"Complete, scannable reference of the level, input, sprite, text and sound functions with short examples; the other Sprig guides rely on it."
 sprig-upload,4,yes,,"Short and complete with pictures, the firmware download still works, and it covers macOS and Linux permission problems."
 sprig-v1-1,4,yes,,"Parts list and a photo for each assembly step, with revision 1.0 differences set out at the end; only useful to someone who has the kit."
-sprig,2,no,/guides/sprig-getting-started,"Mostly pointers to in-editor tutorials and slides, with no code or steps of its own and very thin later parts."
+sprig,2,no,/guides/sprig-first-game,"Mostly pointers to in-editor tutorials and slides, with no code or steps of its own and very thin later parts."
 squeak,2,no,/?topic=CAD#guides,"It is mostly screenshots with one-line captions, explains very little and depends on an external Onshape document."
 ssh-app,2,no,/?topic=Terminal#guides,"It has no code at all, just library links and idea lists wrapped in Shush program submission rules, followed by Nest-specific hosting notes."
 stardance-blare-alarm-clock,2,no,/ysws/stardance/,"Wiring and footprints are left to a single screenshot each and the firmware ends by printing 42, with no keys, buzzer, time or alarm, on a program kit."

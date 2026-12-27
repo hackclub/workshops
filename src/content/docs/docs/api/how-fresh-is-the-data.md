@@ -76,7 +76,7 @@ const guides = await loadGuides();
 console.log(guides[0].title);
 ```
 
-Run it twice with `node load-guides.mjs`. The first time you see `Downloaded 167 guides from ...`, and the second time `Using the copy from ...`. The guide list and the date will be whatever is current for you.
+Run it twice with `node load-guides.mjs`. The first time you see `Downloaded 166 guides from ...`, and the second time `Using the copy from ...`. The guide list and the date will be whatever is current for you.
 
 The same thing in Python:
 

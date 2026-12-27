@@ -56,7 +56,7 @@ await writeFile(FILE, JSON.stringify({ generatedAt, guides: now }, null, 1));
 Run it with `node whats-new.mjs`. The first time, you should see:
 
 ```txt
-First run. Remembering 167 guides. Run it again later to see what's new.
+First run. Remembering 166 guides. Run it again later to see what's new.
 ```
 
 The number will be whatever the site has today. A new file, `seen.json`, now sits next to the script. Run it again straight away and you'll see `0 new, 0 checked again, 0 gone`, because nothing has changed in the last few seconds.

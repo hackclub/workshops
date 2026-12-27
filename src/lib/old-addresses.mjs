@@ -132,7 +132,7 @@ const REVIEWED = {
     /rust_text_game /rust_text_game/pt-br`,
   '/guides/sound-galaxy': `
     /jam/splatter-paint /muse /muse/es-xl /splatter_paint/es-xl /splatter_paint/pt-br`,
-  '/guides/sprig-getting-started': `
+  '/guides/sprig-first-game': `
     /batch/sprig /batch/sprig/part-1 /batch/sprig/part-2 /batch/sprig/part-3 /batch/sprig/part-4 /sprig /sprig/es-xl
     /sprig/pt-br`,
   '/guides/synth': `
@@ -140,9 +140,7 @@ const REVIEWED = {
   '/guides/teachable-machine': `
     /digit_recognition`,
   '/guides/tree-machine': `
-    /jam/particle-physics`,
-  '/guides/weather-app': `
-    /weather_grapher`
+    /jam/particle-physics`
 }
 
 /** The id each "## Part 2: ..." heading of a guide gets on its page (src/lib/markdown.ts makes them the same way). */

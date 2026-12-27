@@ -336,10 +336,8 @@ const REVIEWED = {
   '/guides/sound-galaxy': `
     muse muse/es-xl splatter-paint splatter-paint/es-xl splatter-paint/pt-br`,
   '/guides/sprig-first-game': `
-    sprig-maze-game-characters-enemies-maps sprig-maze-game-mechanics sprig-sokoban-tutorial`,
-  '/guides/sprig-getting-started': `
-    running-a-sprig-workshop running-a-sprig-workshop/es-xl running-a-sprig-workshop/pt-br sprig
-    sprig-how-to-grow-a-sprig`,
+    running-a-sprig-workshop running-a-sprig-workshop/es-xl running-a-sprig-workshop/pt-br sprig sprig-getting-started
+    sprig-how-to-grow-a-sprig sprig-maze-game-characters-enemies-maps sprig-maze-game-mechanics sprig-sokoban-tutorial`,
   '/guides/stardance-github-repository': `
     club-git-meeting embassy-git-and-github guide-to-web-dev-04-git-and-github making-your-first-commit
     set-up-git-and-push-your-first-project`,
@@ -391,9 +389,7 @@ const REVIEWED = {
     stardance-blare-alarm-clock stardance-build-your-own-blog stardance-give-your-website-a-pulse
     stardance-make-a-warioware-game`,
   '/ysws/tty/': `
-    tty-bubbletea tty-opentui`,
-  '/ysws/waypoint/': `
-    waypoint-event-based-keyboard-teleop waypoint-polish-ros2-package waypoint-ros2-message-types`
+    tty-bubbletea tty-opentui`
 }
 const reviewed = Object.fromEntries(
   Object.entries(REVIEWED).flatMap(([to, names]) =>
