@@ -94,6 +94,8 @@ Learn more about the [`MapContainer component`](https://react-leaflet.js.org/doc
 
 You'll be able to see a basic map container rendered on the browser!
 
+![The page title above an empty grey map with zoom buttons](https://web.archive.org/web/20250921043622id_/https://cloud-6du06y3zt.vercel.app/1image.png)
+
 
 Next we’ll add a TileLayer inside our `MapContainer`. It is used to load and display tile layers of the map using a specific tile url.
 
