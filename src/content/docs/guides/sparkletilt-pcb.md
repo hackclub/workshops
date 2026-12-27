@@ -150,7 +150,7 @@ Since we will be powering a bunch of LEDs, I picked a big diode JLCPCB had as a 
 
 Then, to tell the USB-C port that we are drawing power from it, CC1 and CC2 have to each be connected through separate 5.1k resistors to ground[^4]. That tells the USB-C power adapter that we can draw up to 5V 3A.
 
-You can download the KiCAD CH340N footprint here: [ch340n.kicad_sym](https://cdn.hackclub.com/rescue?url=https://cloud-b6v3rkn29-hack-club-bot.vercel.app/0ch340n.kicad_sym). Then, put it in your project folder and add it to your symbol library in Preferences > Manage Symbol Libraries > Project Specific Libraries.
+You can download the KiCAD CH340N footprint here: [ch340n.kicad_sym](https://cdn.hackclub.com/019c5a6b-59ff-72a5-96af-9ca92cb1ac99/ch340n.kicad_sym). Then, put it in your project folder and add it to your symbol library in Preferences > Manage Symbol Libraries > Project Specific Libraries.
 
 ![](https://cdn.hackclub.com/01a294f9-70b7-7af3-aa66-17ac910348b6/87.1.webp)
 
@@ -247,7 +247,7 @@ Some footprints, like the Arduino Nano outline, which is not a real component in
 
 0402, 0603, 0805, and 1206 are common sizes of small two-terminal SMD components like resistors, capacitors, and diodes. 0805 is very common and somewhat convenient to place by hand, so we will use **0805** for all our components[^1].
 
-<a title="Zerodamage, CC BY 3.0 &lt;https://creativecommons.org/licenses/by/3.0&gt;, via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File:SMT_sizes,_based_on_original_by_Zureks.svg"><img style={{backgroundColor: "white"}} width="256" alt="SMT sizes, based on original by Zureks" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/SMT_sizes%2C_based_on_original_by_Zureks.svg/256px-SMT_sizes%2C_based_on_original_by_Zureks.svg.png"/></a>
+![Surface-mount part sizes, from the largest to the smallest, next to a match head](https://upload.wikimedia.org/wikipedia/commons/3/34/SMT_sizes%2C_based_on_original_by_Zureks.svg "SMT sizes, by Zerodamage, CC BY 3.0, via Wikimedia Commons")
 
 To find our first capacitor, go to [jlcpcb.com/parts](https://jlcpcb.com/parts). In this case, we will search for 100nF, our first capacitor.
 
@@ -769,7 +769,7 @@ This is a simple set of switches that can be read with the microcontroller's int
 
 #### Battery Charging
 
-[The datasheet](https://cdn.hackclub.com/rescue?url=https://cloud-b6v3rkn29-hack-club-bot.vercel.app/1tp4057-google-translated-datasheet.pdf) for the TP4057 recommends this circuit if we want the Red LED to light up when it's charging, the Green LED when it's charged, and both lights off if no battery is connected.
+[The datasheet](https://cdn.hackclub.com/019c5a6b-5def-7da9-9dcf-a954b33893ca/tp4057-google-translated-datasheet.pdf) for the TP4057 recommends this circuit if we want the Red LED to light up when it's charging, the Green LED when it's charged, and both lights off if no battery is connected.
 
 ![](https://cdn.hackclub.com/01a294f9-e67c-7c02-b9e5-a8267b235aad/010.webp)
 
@@ -889,11 +889,11 @@ If you copy and paste them, the blocks will be linked and making a change to one
 
 ### Component Listing
 
-To add symbols, see the [CH340N from Part 1](./part-1#USB%20Interface). Just like that, in the PCB view, you can add custom footprint libraries. My custom symbols (TP4057) and footprints (LEDs) are in [custom-leds.pretty.zip](https://cdn.hackclub.com/rescue?url=https://cloud-b6v3rkn29-hack-club-bot.vercel.app/2custom-leds.pretty.zip), which you need can extract into your KiCAD project folder. You could also find such footprints elsewhere on the internet, or create them from the datasheet.
+To add symbols, see the [CH340N from Part 1](./part-1#USB%20Interface). Just like that, in the PCB view, you can add custom footprint libraries. My custom symbols (TP4057) and footprints (LEDs) are in [custom-leds.pretty.zip](https://cdn.hackclub.com/019c5a6b-5fc7-7763-af8b-321f198997a5/custom-leds.pretty.zip), which you need can extract into your KiCAD project folder. You could also find such footprints elsewhere on the internet, or create them from the datasheet.
 
 ![](https://cdn.hackclub.com/01a29505-5714-7aba-bd81-bcd378bd858c/2131.webp)
 
-![](https://cdn.hackclub.com/rescue?url=https://cloud-rbtn9ts6c-hack-club-bot.vercel.app/2232.webp)
+![](https://web.archive.org/web/20250310213941id_/https://cloud-rbtn9ts6c-hack-club-bot.vercel.app/2232.webp)
 
 
 

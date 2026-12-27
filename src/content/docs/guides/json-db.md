@@ -231,7 +231,14 @@ app.listen(PORT, () => {
 
 Now, head back to `hoppscotch` and send a request to `/getAll`! You should get back whatever you put in your `STORE` file:
 
-![getAll endpoint](https://web.archive.org/web/20240628000854im_/https://cloud-2m3vf7nmm.vercel.app/0get-all.png)
+```json
+{
+  "status": "success",
+  "response": {
+    "hello": "world"
+  }
+}
+```
 
 Perfect! Now, let's try to add an endpoint for setting a key in your database:
 
@@ -281,12 +288,7 @@ app.post('/set', async (req, res) => handle(req, res, db.set))
 
 Notice that we specified `/set` as a POST request with `app.post`. This is because we'll need to provide a JSON body to this request.
 
-Awesome! We should now be able to set keys! Let's hop back over to `hoppscotch` and test it:
-
-![POST request set endpoint](https://web.archive.org/web/20240628000854im_/https://cloud-2m3vf7nmm.vercel.app/2post-set.png)
-
-
-As you can see, we've set the HTTP request method to POST, added a body of:
+Awesome! We should now be able to set keys! Let's hop back over to `hoppscotch` and test it. Set the request method to POST, put `/set` at the end of the address, and add a body of:
 
 ```json
 {
@@ -295,7 +297,7 @@ As you can see, we've set the HTTP request method to POST, added a body of:
 }
 ```
 
-Set your Content Type (HTTP header) to `application/json`, and hit Send!
+Set the content type to `application/json`, and hit Send! The answer repeats the key and value you sent.
 
 Now that we've got our GET and POST endpoints working, let's add one more to clear our database! All we need to do is serialize an empty object and write that to our `STORE`. Let's add another function for this in `db.js`:
 

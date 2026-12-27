@@ -41,7 +41,7 @@ You should know the basics (and I mean, very basics) of:
 
 We also require a picture of Orpheus so that we can use it as the game character!
 
-Download it by going [here](https://cdn.hackclub.com/rescue?url=https://cloud-iz63k53d6.vercel.app/0image.png).
+Download it by going [here](https://cdn.hackclub.com/019c258e-1420-7b20-86a1-a43f45ef7276/0image.png).
 
 ## Part 2: Setup
 

@@ -102,5 +102,5 @@ Every pad has a net, the button pads read 1/1 and 2/2 by physical side,
 and the XIAO's BAT pads are through-hole. Save and update the PCB from
 schematic:
 
-![Final result](https://stasis.hackclub.com/019dae24-0e74-7c16-9f29-a181bbd5ce82/image.png)
+![Final result](https://cdn.hackclub.com/019dae24-0e74-7c16-9f29-a181bbd5ce82/image.png)
 :::

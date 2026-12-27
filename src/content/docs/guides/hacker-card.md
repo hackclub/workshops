@@ -11,7 +11,8 @@ languages: []
 difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/019d2a9c-2b04-75a5-9dbe-dca14b0452d5/000hacker_card_jam_thumbnail__1__50.webp"
-slides: "https://www.figma.com/proto/0ucrvtjExgBSEJ6WkTvegZ/hacker-card-jam?type=design&node-id=1-4&t=f8tg0SGZ0aMs0SFo-0&scaling=contain&page-id=0%3A1"
+slides: "https://www.figma.com/proto/0ucrvtjExgBSEJ6WkTvegZ/hacker-card-jam?node-id=1-4&scaling=contain&page-id=0%3A1"
+slides_pdf: "https://cdn.hackclub.com/019d2a9b-c6f1-75e3-8e1b-1f4fbe630250/0hacker_card_jam-min.pdf"
 video: "https://cdn.hackclub.com/019d2a9d-4afc-7eb9-9d6d-a6337d1795e0/Build%20a%20Circuit%20Board%20with%20Maggie.mp4"
 imported: true
 ---
@@ -91,7 +92,7 @@ The datasheet says
 
 So we'll connect the capacitor between `VOUT` and GND (the `VSS` pin).
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-bfxdnmxrd-hack-club-bot.vercel.app/1wire-tool.mp4" controls="controls" style={{ maxWidth: "480px" }}></video>
+<video src="https://cdn.hackclub.com/019c5905-2c38-71df-89bc-f2db3d185204/wire-tool.mp4" controls="controls" style={{ maxWidth: "480px" }}></video>
 
 - The pins `LA` and `LB` are for the antenna, so we'll wire up the antenna between those two pins.
 - > If NTAG I2C also powers the I2C bus, then VCC must be connected to VOUT
@@ -184,7 +185,7 @@ Zooooming in, we see that it's between the antenna loop and pin #8 on the NFC ch
 2. On the right sidebar, set `Routing Conflict` to `Ignore`. This step is generally not needed (for normal manual routing), but there's a small issue with the footprints that makes it necessary here.
 3. Click between the two pads that need to be connected. The thin blue line should disappear, and a red trace should connect the two pads.
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-bfxdnmxrd-hack-club-bot.vercel.app/0manual-routing.mp4" controls="controls" style={{ maxWidth: "480px" }}></video>
+<video src="https://cdn.hackclub.com/019c5905-28fc-7469-b7e1-baef94eea8bc/manual-routing.mp4" controls="controls" style={{ maxWidth: "480px" }}></video>
 
 Now, your PCB card is functional. Woooo! 🎉
 

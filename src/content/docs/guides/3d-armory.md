@@ -12,6 +12,17 @@ difficulty: intermediate
 time: "1-2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe6-959e-7a3d-90ae-15aae36dfce2/0000image__4___1__50.webp"
 imported: true
+parts:
+  - part: 1
+    slides: "https://www.figma.com/proto/382ID03pU0oFQhYQRHc86V/Forge-of-Legends-Part-1-Presentation?node-id=1-3&scaling=contain&page-id=0%3A1"
+    slides_source: "https://www.figma.com/file/382ID03pU0oFQhYQRHc86V/Forge-of-Legends-Part-1-Presentation?node-id=0-1"
+    slides_pdf: "https://cdn.hackclub.com/019c5a6a-c142-7228-bfd2-000c53779bfe/forge_of_legends_part_1_presentation__2_.pdf"
+    notes: "https://docs.google.com/document/d/1MsnPHKdCjI5Qz-b-30BlTOcyaVMjJLMo8Am--FTmLgA/edit"
+  - part: 2
+    slides: "https://www.figma.com/proto/tjUONBV4t7nCGpdYqXHfe0/Forge-of-Legends-Part-2-Presentation?node-id=2-14&scaling=contain&page-id=0%3A1"
+    slides_source: "https://www.figma.com/file/tjUONBV4t7nCGpdYqXHfe0/Forge-of-Legends-Part-2-Presentation?node-id=0%3A1"
+    slides_pdf: "https://cdn.hackclub.com/019c5a6b-d426-77a8-a23f-de566ea898d5/forge_of_legends_part_2_presentation__1_.pdf"
+    notes: "https://docs.google.com/document/d/1MsnPHKdCjI5Qz-b-30BlTOcyaVMjJLMo8Am--FTmLgA/edit"
 ---
 
 
@@ -538,7 +549,7 @@ https://www.metmuseum.org/art/collection/search?showOnly=highlights&sortOrder=as
 
 Let's take a look at a real one
 
-![Cross Guard Sample Image](https://swordencyclopedia.com/wp-content/uploads/2023/06/Crossguard-Sword-Title.jpg)
+![Cross Guard Sample Image](https://web.archive.org/web/20230620081449id_/https://swordencyclopedia.com/wp-content/uploads/2023/06/Crossguard-Sword-Title-1024x640.jpg)
 
 (David Mickov, 6-7-2023, "The Different Crossguard Sword Types and Styles From Europe • Sword Encyclopedia," Sword Encyclopedia, https://swordencyclopedia.com/crossguard-sword/)
 

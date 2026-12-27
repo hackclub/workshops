@@ -11,8 +11,10 @@ languages: ["HTML", "JavaScript"]
 difficulty: intermediate
 time: "1.5-2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe7-65c1-7c95-bd71-d8e020addff5/00000image__2___1_-2_50.webp"
-slides: "https://www.figma.com/proto/eT0znn6hYdESlhCSfmmwBG/Untitled?type=design&node-id=1-2&t=jECJDbIDCUZQwKjc-1&scaling=contain&page-id=0%3A1&mode=design"
 imported: true
+slides: "https://www.figma.com/proto/eT0znn6hYdESlhCSfmmwBG/Untitled?node-id=1-2&scaling=contain&page-id=0%3A1"
+slides_source: "https://www.figma.com/file/eT0znn6hYdESlhCSfmmwBG/Untitled?node-id=1%3A2"
+slides_pdf: "https://cdn.hackclub.com/019c5a68-6a41-7f47-ab8f-ec634b876df6/ai_trip_itinerary_planner.pdf"
 ---
 
 :::caution[Keep your provider key on the server]

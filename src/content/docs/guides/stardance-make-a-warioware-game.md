@@ -400,11 +400,7 @@ We need to create a **script** for each node we want to add code to. Remember, a
 
 To add a script, click the 2D Scene and the paper scroll button above all your nodes. This adds a script attached to that 2D Scene.
 
-![](https://stardance.hackclub.com/Screenshot%202026-05-18%20at%2011.55.13%E2%80%AFAM.png)
-
-Name it “timer\_screen”.
-
-![](https://stardance.hackclub.com/Screenshot%202026-05-18%20at%2011.55.11%E2%80%AFAM.png)
+Name it “timer\_screen” and press **Create**. Godot opens the new script in the script editor.
 
 The resulting code should be exactly this for the “timer\_screen” script:
 

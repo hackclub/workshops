@@ -10,7 +10,11 @@ languages: ["Python"]
 difficulty: beginner
 time: "2-3 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe5-d5ed-7dcc-a6b1-bfecf67eaf28/story-game.webp"
-video: "https://cdn.hackclub.com/rescue?url=https://cloud-9mn1z1s9z-hack-club-bot.vercel.app/0coose_your_own_adventure_game.mp4"
+slides: "https://www.figma.com/proto/GzkGDAybZ9hO1AHfWMMvAR/CYOA-New-Jam-Presentation?node-id=5-2343&scaling=min-zoom&page-id=0%3A1"
+slides_source: "https://www.figma.com/file/GzkGDAybZ9hO1AHfWMMvAR/CYOA-New-Jam-Presentation?node-id=0%3A1"
+slides_pdf: "https://cdn.hackclub.com/019c5a67-6196-73fb-b936-6a33b28a6ad5/cyoa_new_jam_presentation.pdf"
+poster: "https://cdn.hackclub.com/019c5a65-0aee-7186-ba44-5cf0782dcf8d/build_a_choose_your_own_adventure_game_.pdf"
+video: "https://web.archive.org/web/20251205085053id_/https://cloud-9mn1z1s9z-hack-club-bot.vercel.app/0coose_your_own_adventure_game.mp4"
 imported: true
 ---
 
@@ -58,7 +62,7 @@ Here is Replit's Documentation for future Reference: https://docs.replit.com/
 ## Level 1: The Storyteller's Forge
 ### Create your Text-Based Adventure Game
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-mxm9fsiqn-hack-club-bot.vercel.app/0level_2_cyoa.mp4" controls="controls" style={{width: "100%"}}></video>
+<video src="https://cdn.hackclub.com/019c5a94-d175-7999-a0bc-f897b8fa8712/level_2_cyoa.mp4" controls="controls" style={{width: "100%"}}></video>
 
 
 Here is the example code of what we're going to create!: https://replit.com/@ConnemaraPony/Beginner-CYOA?v=1
@@ -334,7 +338,7 @@ Once again, great job in finishing ***Level 1: The Storyteller's Forge***. Now w
 *sauce*! A cool add-on that gives a kick of flavor! In this level, we will be learning how to add background music, sound effects, text 
 animation, and color! 
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-mxm9fsiqn-hack-club-bot.vercel.app/0level_2_cyoa.mp4" controls="controls" style={{width: "100%"}}></video>
+<video src="https://cdn.hackclub.com/019c5a94-d175-7999-a0bc-f897b8fa8712/level_2_cyoa.mp4" controls="controls" style={{width: "100%"}}></video>
 
 Here is the example code of what we're going to create!: https://replit.com/@ConnemaraPony/Intermediate-CYOA?v=1
 
@@ -563,7 +567,7 @@ Go to the next level now!
 Once again, great job in finishing **_Level 2: Sonic Sagas_**. Now we're moving on to the third and **final** layer of the **pizza**, 
 the *cheese*! It's the thing that all of our users will get to see and experience first before the storyline, music, etc. ***THE GUI!*** 
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-o4r2cm0xj-hack-club-bot.vercel.app/0point_systems_were_created_at_the_end_of_the_level_1_jam_.mp4" controls="controls" style={{width: "100%"}}></video>
+<video src="https://cdn.hackclub.com/019c5a94-fa46-716e-ae9c-2a101762bd3e/point_systems_were_created_at_the_end_of_the_level_1_jam_.mp4" controls="controls" style={{width: "100%"}}></video>
 
 Here is the example code of what we're going to create!: https://replit.com/@ConnemaraPony/Advanced-CYOA?v=1
 

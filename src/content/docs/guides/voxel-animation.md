@@ -10,8 +10,11 @@ languages: ["Javascript", "JavaScript", "HTML"]
 difficulty: intermediate
 time: "1.5-2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28ff3-0379-752d-b1b5-bfab643b8421/0lofi.gif"
-slides: "https://www.figma.com/proto/ImHTihOiCSxpcpS2AC7zYy/Voxel-Animation---Slides"
 imported: true
+slides: "https://www.figma.com/proto/ImHTihOiCSxpcpS2AC7zYy/Voxel-Animation---Slides"
+slides_source: "https://www.figma.com/file/ImHTihOiCSxpcpS2AC7zYy/Voxel-Animation---Slides"
+slides_pdf: "https://cdn.hackclub.com/019c5a69-aa64-716e-807c-367574479c6c/voxel_animation_-_slides__1_.pdf"
+notes: "https://cdn.hackclub.com/019c5905-3df5-7fad-9bed-c8e89f42ef09/three.js_ultimate_geometry_guide__1_.pdf"
 ---
 
 :::note[Set up without Replit]
@@ -104,7 +107,7 @@ The process of uploading assets like images is very easy!
 All you need to do is to drag and drop it into the `assets` folder ot wherever else in your project!
 
 <video controls style={{width: "400px"}}>
-	<source src="https://cdn.hackclub.com/rescue?url=https://cloud-ldawt72v9-hack-club-bot.vercel.app/0uploadtoreplit.mp4" type="video/mp4"/>
+	<source src="https://cdn.hackclub.com/019c5a65-88ae-78cb-9fe4-9743267d8ca1/uploadtoreplit.mp4" type="video/mp4"/>
 </video>
 
 So yea, that's everything about replit, that you will need to know!
@@ -659,7 +662,7 @@ TIPS
 6) Look back at the code in this guide for more examples
 ```
 
-If you would like to learn how to add more shapes to use in your lofi animation, check out the workshop's geometry notes [here](https://cdn.hackclub.com/rescue?url=https://cloud-bt4376wp7-hack-club-bot.vercel.app/0three.js_ultimate_geometry_guide.pdf)
+If you would like to learn how to add more shapes to use in your lofi animation, check out the workshop's geometry notes [here](https://cdn.hackclub.com/019c5a65-1510-7186-9914-9764967bb047/three.js_ultimate_geometry_guide.pdf)
 
 Farewell traveler!
 <img src="https://cdn.hackclub.com/01a2b496-1842-7465-854b-59edff4be622/giphy.gif" width="25%"/>

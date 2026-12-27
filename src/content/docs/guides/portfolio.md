@@ -246,7 +246,7 @@ picture of yourself).
 
 This is a link to my picture:
 
-    https://web.archive.org/web/20251024220247id_/https://cloud-hjaqtb9xx-hack-club-bot.vercel.app/0C6P1T0G.jpg
+    https://cdn.hackclub.com/01a29051-b981-7215-8cae-1d6fcaa474d6/0C6P1T0G.jpg
 
 Feel free to copy and paste that into JS Bin and do the following:
 
@@ -287,13 +287,13 @@ For example, in an `<input>` tag:
 - `"text"` is the value of the `type` attribute
 
 ```html
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-lbmvo751w-hack-club-bot.vercel.app/0C6P1T0G.jpg" /> ^^^ "src" is the name of the
+<img src="https://cdn.hackclub.com/01a29051-b981-7215-8cae-1d6fcaa474d6/0C6P1T0G.jpg" /> ^^^ "src" is the name of the
 attribute (think the name of the setting, like temperature)
 ```
 
 ```html
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-bkqc0919n-hack-club-bot.vercel.app/0C6P1T0G.jpg" /> ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-"https://web.archive.org/web/20251024220247id_/https://cloud-hjaqtb9xx-hack-club-bot.vercel.app/0C6P1T0G.jpg" is the value of the "src" attribute (think
+<img src="https://cdn.hackclub.com/01a29051-b981-7215-8cae-1d6fcaa474d6/0C6P1T0G.jpg" /> ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+"https://cdn.hackclub.com/01a29051-b981-7215-8cae-1d6fcaa474d6/0C6P1T0G.jpg" is the value of the "src" attribute (think
 value of the setting like 350)
 ```
 

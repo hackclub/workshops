@@ -10,8 +10,10 @@ languages: ["JavaScript"]
 difficulty: intermediate
 time: "30 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29d47-f458-753b-959e-7a2d8e2aeb2f/0kaboom.gif"
-slides: "https://www.figma.com/proto/fUIpjYIAnybmQXUOr8rEPn/KaboomJam?type=design&node-id=1-2&t=phUMnwxbFt7UStva-1&scaling=contain&page-id=0%3A1&mode=design"
 imported: true
+slides: "https://www.figma.com/proto/fUIpjYIAnybmQXUOr8rEPn/KaboomJam?node-id=1-2&scaling=contain&page-id=0%3A1"
+slides_source: "https://www.figma.com/file/fUIpjYIAnybmQXUOr8rEPn/KaboomJam?node-id=0%3A1"
+slides_pdf: "https://cdn.hackclub.com/019c5a67-6860-704b-a9a0-a4e9c69b009c/kaboomjam__1_.pdf"
 ---
 
 :::note[Set up without Glitch]

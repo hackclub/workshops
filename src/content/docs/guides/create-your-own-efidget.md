@@ -14,6 +14,8 @@ difficulty: intermediate
 time: "4+ hours"
 thumbnail: "https://cdn.hackclub.com/01a29051-33b8-7dac-a613-9d6b3e7912df/rescue"
 imported: true
+slides: "https://www.figma.com/deck/bpMcruhywK3fOXJMLUdjI0"
+slides_source: "https://www.figma.com/slides/bpMcruhywK3fOXJMLUdjI0/Pathfinder-for-Clubs?node-id=2-86"
 ---
 
 This project uses a Seeed XIAO RP2040 and C++ firmware written as Arduino sketches. Pathfinder, the event this guide came from, has ended; the tutorial still works.
@@ -91,7 +93,7 @@ First, let's add the microcontroller. This is the brains of the operation: it do
 
 A microcontroller is a PCB too! It's got a bunch of components, one of which is a chip (in this case the RP2040 chip), which actually does all the work. Everything else on the microcontroller board is an LED, a button, monitors power, or makes sure the chip doesn't overheat. 
 
-![](https://www.newark.com/productimages/large/en_US/55AK3428-40.jpg)
+![](https://web.archive.org/web/20261124022226id_/https://www.newark.com/productimages/large/en_US/55AK3428-40.jpg)
 
 ![](https://cdn.hackclub.com/01a2b488-163c-72ec-8030-a56a4a4d291b/step2.3.gif)
 

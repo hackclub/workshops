@@ -10,9 +10,11 @@ languages: ["HTML & JS", "JavaScript", "HTML"]
 difficulty: intermediate
 time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe8-5564-741f-8b6f-21eb51df2b93/0000slide_16_9_-_3__1__50.webp"
-slides: "https://www.figma.com/proto/erQf158AHyOtwmEqWUyI1p/Building-your-own-social-media-app?type=design&node-id=2-4&t=UixZlCs2fBTa1TgT-1&scaling=contain&page-id=2%3A2&mode=design"
 imported: true
 last_checked: "2026-12-19"
+slides: "https://www.figma.com/proto/erQf158AHyOtwmEqWUyI1p/Building-your-own-social-media-app?node-id=2-4&scaling=contain&page-id=2%3A2"
+slides_source: "https://www.figma.com/file/erQf158AHyOtwmEqWUyI1p/Building-your-own-social-media-app?node-id=2%3A2"
+slides_pdf: "https://cdn.hackclub.com/019c5a66-82c8-7b71-a5fc-63eae138cf74/building_your_own_social_media_app.pdf"
 ---
 
 :::note[Replit]
