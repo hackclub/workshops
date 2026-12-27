@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://playground.hackclub.com/guide"
-license: "none"
+license: none
 ysws: playground
 topics: ["Games"]
 category: "Game engines"
@@ -27,13 +27,13 @@ You’ll build a little pet that lives on your desktop: a Godot game with no win
 
 Open Godot, click Create New Project, name your game, select the Compatibility renderer, for Project Path select a Game folder, and click Create.
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/new-project-poster.webp" aria-label="Screen recording: the Create New Project window, with the name My very cool pet, the Compatibility renderer picked, and Create clicked."><source src="/guides/playground-desktop-pet/new-project.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-afc1-7cf9-85bc-3962b680c9d6/new-project-poster.webp" aria-label="Screen recording: the Create New Project window, with the name My very cool pet, the Compatibility renderer picked, and Create clicked."><source src="/guides/playground-desktop-pet/new-project.mp4" type="video/mp4"></video>
 
 #### Install Godot Hackatime, and set up Hackatime on your machine
 
 Open the Asset Store tab, search for Wakatime, and install “Godot Super Wakatime” by BartoszB
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/install-wakatime-poster.webp" aria-label="Screen recording: Godot's Asset Store tab, searching for wakatime and installing Godot Super Wakatime."><source src="/guides/playground-desktop-pet/install-wakatime.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b0a1-72f3-8293-5a8091641e3b/install-wakatime-poster.webp" aria-label="Screen recording: Godot's Asset Store tab, searching for wakatime and installing Godot Super Wakatime."><source src="/guides/playground-desktop-pet/install-wakatime.mp4" type="video/mp4"></video>
 
 Then enable the plugin. Go to **Project > Project Settings > Plugins**, find “Godot Super Wakatime” in the list, and tick its Enabled checkbox.
 
@@ -47,7 +47,7 @@ GitHub is a website that allows anyone to share their code, and keep it safe.
 
 open [https://github.com/new](https://github.com/new) to create a new repository, name it, make it public. Don’t add a license or gitignore as this will make the next step harder. You can add one later !
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/github-repo-poster.webp" aria-label="Screen recording: GitHub's new repository page, naming the repository My very cool pet, keeping it public, and creating it."><source src="/guides/playground-desktop-pet/github-repo.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b161-7020-b676-6150d850eeef/github-repo-poster.webp" aria-label="Screen recording: GitHub's new repository page, naming the repository My very cool pet, keeping it public, and creating it."><source src="/guides/playground-desktop-pet/github-repo.mp4" type="video/mp4"></video>
 
 ### Sync your Godot project with the GitHub repo you just made
 
@@ -115,7 +115,7 @@ Click 2D scene in Godot to create a 2D scene
 
 then press <kbd>Cmd S</kbd> on macOS or <kbd>Ctrl+S</kbd> on Windows and Linux to save, and give your scene a name.
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/2d-scene-poster.webp" aria-label="Screen recording: clicking 2D Scene to make the root node, then saving the scene as Main_scene.tscn."><source src="/guides/playground-desktop-pet/2d-scene.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b2a9-7400-99ad-0466cad638af/2d-scene-poster.webp" aria-label="Screen recording: clicking 2D Scene to make the root node, then saving the scene as Main_scene.tscn."><source src="/guides/playground-desktop-pet/2d-scene.mp4" type="video/mp4"></video>
 
 Now that you have the scene, let's add some things to it.
 
@@ -124,13 +124,13 @@ In the Scene panel (top left), click **+** to add a new node.
 1.  type animatedSprite 2D into the search bar.
 2.  Select AnimatedSprite2D, and click Create.
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/add-node-poster.webp" aria-label="Screen recording: the Create New Node window, searching for animated and creating an AnimatedSprite2D."><source src="/guides/playground-desktop-pet/add-node.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b369-7ba8-9b2c-01b16f3080bb/add-node-poster.webp" aria-label="Screen recording: the Create New Node window, searching for animated and creating an AnimatedSprite2D."><source src="/guides/playground-desktop-pet/add-node.mp4" type="video/mp4"></video>
 
 Repeat this process to add an **Area2D** node and a **CollisionShape2D** node.
 
 Drag the CollisionShape2D node onto the Area2D node so the CollisionShape2D node becomes a child of the Area2D node
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/collision-child-poster.webp" aria-label="Screen recording: dragging CollisionShape2D onto Area2D in the Scene panel, so it sits under Area2D."><source src="/guides/playground-desktop-pet/collision-child.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b3ff-7a85-863b-8396ba7d75d1/collision-child-poster.webp" aria-label="Screen recording: dragging CollisionShape2D onto Area2D in the Scene panel, so it sits under Area2D."><source src="/guides/playground-desktop-pet/collision-child.mp4" type="video/mp4"></video>
 
 Once you’ve done that your scene tree should look like this.
 
@@ -184,7 +184,7 @@ I’m using this free sprite pack I found on [itch.io](https://itch.io) you can 
 
 import your pet’s assets into your project’s FileSystem, you can do this by just dragging your assets in.
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/import-sprites-poster.webp" aria-label="Screen recording: dragging Crow.png from a Finder window into Godot's FileSystem panel."><source src="/guides/playground-desktop-pet/import-sprites.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b4dd-72a8-a2b2-d37c4d0e5660/import-sprites-poster.webp" aria-label="Screen recording: dragging Crow.png from a Finder window into Godot's FileSystem panel."><source src="/guides/playground-desktop-pet/import-sprites.mp4" type="video/mp4"></video>
 
 To add animations, select AnimatedSprite2D in the Scene tree in the top left,
 
@@ -192,13 +192,13 @@ To add animations, select AnimatedSprite2D in the Scene tree in the top left,
 
 Add a new SpriteFrames resource to the AnimatedSprite2D on the right in the inspector
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/sprite-frames-poster.webp" aria-label="Screen recording: in the Inspector, opening the Sprite Frames menu and picking New SpriteFrames."><source src="/guides/playground-desktop-pet/sprite-frames.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b5e6-7706-b997-36e8198c5def/sprite-frames-poster.webp" aria-label="Screen recording: in the Inspector, opening the Sprite Frames menu and picking New SpriteFrames."><source src="/guides/playground-desktop-pet/sprite-frames.mp4" type="video/mp4"></video>
 
 If you’re using a Sprite Sheet like me, you can use the Add Frames from Sprite Sheet button to slice your Sprite Sheet into its individual frames, else you can easily add frames individually rather than using a Sprite Sheet.
 
 Slice your Sprite Sheet, and rename the animation.
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/sprite-sheet-poster.webp" aria-label="Screen recording: opening Crow.png with Add Frames from Sprite Sheet, setting the grid, picking a row of frames, adding them, and renaming the animation."><source src="/guides/playground-desktop-pet/sprite-sheet.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b68d-7209-a2f3-d6f0d3d19b9d/sprite-sheet-poster.webp" aria-label="Screen recording: opening Crow.png with Add Frames from Sprite Sheet, setting the grid, picking a row of frames, adding them, and renaming the animation."><source src="/guides/playground-desktop-pet/sprite-sheet.mp4" type="video/mp4"></video>
 
 Add more animations for each state your pet has, I’m going to make Walk, and Idle
 
@@ -206,11 +206,11 @@ Add more animations for each state your pet has, I’m going to make Walk, and I
 
 Click play to see your animation!
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/play-animation-poster.webp" aria-label="Screen recording: the crow in the editor, playing its Idle and then its Walk animation."><source src="/guides/playground-desktop-pet/play-animation.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b751-7de2-85e9-96d4e86cfcab/play-animation-poster.webp" aria-label="Screen recording: the crow in the editor, playing its Idle and then its Walk animation."><source src="/guides/playground-desktop-pet/play-animation.mp4" type="video/mp4"></video>
 
 Select the CollisionShape2D, assign a RectangleShape2D to the Shape field, and scale it to fit the sprite
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/collision-shape-poster.webp" aria-label="Screen recording: selecting CollisionShape2D, picking a new RectangleShape2D for its Shape, and dragging the rectangle's handles to fit the crow."><source src="/guides/playground-desktop-pet/collision-shape.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b80f-7e68-9663-64f740011536/collision-shape-poster.webp" aria-label="Screen recording: selecting CollisionShape2D, picking a new RectangleShape2D for its Shape, and dragging the rectangle's handles to fit the crow."><source src="/guides/playground-desktop-pet/collision-shape.mp4" type="video/mp4"></video>
 
 ### Yay! The scene is set up, now we can add the functionality
 
@@ -220,11 +220,11 @@ Attach a script to the base Node2D node
 -   Click the create script button
 -   Name it whatever you want
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/attach-script-poster.webp" aria-label="Screen recording: selecting Node2D, clicking the attach script button, naming the script whatever.gd, and creating it."><source src="/guides/playground-desktop-pet/attach-script.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b8d9-7b0d-8e95-6a9a4e19b9d5/attach-script-poster.webp" aria-label="Screen recording: selecting Node2D, clicking the attach script button, naming the script whatever.gd, and creating it."><source src="/guides/playground-desktop-pet/attach-script.mp4" type="video/mp4"></video>
 
 Remove everything except for extends Node2D
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/clear-script-poster.webp" aria-label="Screen recording: the new script, with everything below extends Node2D selected to delete."><source src="/guides/playground-desktop-pet/clear-script.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b991-760b-b4e2-d2ede80cd320/clear-script-poster.webp" aria-label="Screen recording: the new script, with everything below extends Node2D selected to delete."><source src="/guides/playground-desktop-pet/clear-script.mp4" type="video/mp4"></video>
 
 ## Make it move
 
@@ -508,7 +508,7 @@ The first step is to install Godot's export templates. Open **Editor > Manage Ex
 
 We're exporting for desktop, so select Desktop. When you have the platform you want to publish to selected, click **Install Selected Templates**.
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/install-templates-poster.webp" aria-label="Screen recording: in the Export Templates window, choosing Desktop and clicking Install Selected Templates."><source src="/guides/playground-desktop-pet/install-templates.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-ba15-784f-ace1-08e7e06dbb67/install-templates-poster.webp" aria-label="Screen recording: in the Export Templates window, choosing Desktop and clicking Install Selected Templates."><source src="/guides/playground-desktop-pet/install-templates.mp4" type="video/mp4"></video>
 
 They should then install and show up under the Installed Templates menu.
 
@@ -550,7 +550,7 @@ Fill it out!!!! Add a cover image, a tagline, a name and screenshots for the wor
 
 Scroll down and upload the playable files.
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://raw.githubusercontent.com/hackclub/playground/main/app/assets/images/guide/itch-upload-poster.webp" aria-label="Screen recording: on itch.io's project page, scrolling down to Uploads and uploading crowpet.exe, with a progress bar."><source src="/guides/playground-desktop-pet/itch-upload.mp4" type="video/mp4"></video>
+<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-baa3-72d3-ae86-52bfec7a2a4c/itch-upload-poster.webp" aria-label="Screen recording: on itch.io's project page, scrolling down to Uploads and uploading crowpet.exe, with a progress bar."><source src="/guides/playground-desktop-pet/itch-upload.mp4" type="video/mp4"></video>
 
 And then set the visibility to public.
 

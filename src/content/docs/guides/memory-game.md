@@ -1,6 +1,6 @@
 ---
 title: "Memory Game"
-description: "Create your own memory game using JavaScript"
+description: "Create your own memory game using JavaScript."
 type: workshop
 authors:
   - { name: "giridhar7632", github: "giridhar7632" }
@@ -15,19 +15,9 @@ thumbnail: "https://cdn.hackclub.com/019e0335-b171-7622-9cc4-209aaadda0f3/unknow
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
-Memory Game, also known as Matching Game, is a simple card game where you need to match pairs by turning over two cards at a time. In this workshop, we are going to build a simple memory game using JavaScript. Take a peek at the final project and the code.
+Memory Game, also known as Matching Game, is a simple card game where you need to match pairs by turning over two cards at a time. In this workshop, we are going to build a simple memory game using JavaScript.
 
 ![Final Project](https://cdn.hackclub.com/01a28fec-8e9e-7398-9356-db9ddafbf365/0memory_game.gif)
-
-Live demo and source code.
 
 ## How to play...
 
@@ -46,15 +36,31 @@ You should have basic knowledge of HTML5, CSS3, and JavaScript. We will use some
 
 ## Setup
 
-Replit is an online code editor. There is no need to install anything, which makes coding simpler.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. Then paste these styles into `style.css`:
 
-Fork the starter repl here. Your development environment will be ready in a few seconds!
+```css title="style.css"
+body {
+  text-align: center;
+  font-family: sans-serif;
+  color: white;
+  background: #17171d;
+}
 
-![Repl](https://cdn.hackclub.com/01a28fec-9462-79b5-9ff4-c00b15da856e/0memory-game-starter.png)
+/* four cards of 100 pixels in each row */
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  width: 400px;
+  margin: 0 auto;
+}
 
-It contains an empty `index.html` file linked with `style.css` and `script.js` files.
+.board img {
+  width: 100px;
+  height: 100px;
+}
+```
 
-We will create a simple 3 x 4 memory card game in this workshop, using images as cards. Public links for the images will be provided along with the code. If you prefer local images, you can download them here. You can also add your images. Please make sure that they are 100 x 100 px to avoid further styling.
+We will create a simple 3 x 4 memory card game in this workshop, using images as cards. Public links for the images will be provided along with the code. You can also add your images. Please make sure that they are 100 x 100 px to avoid further styling.
 
 After setting up, let's get going.
 
@@ -98,11 +104,9 @@ Create a `div` element with a class of `board`. We will create the game board us
 
 </details>
 
-Click the Run button to check your output, whether all the tags are working.
+Save and look at your page to check that all the tags are working. The black background comes from the styles you pasted in earlier, so yours may look a little different from the picture.
 
 ![CSS output](https://cdn.hackclub.com/01a28fec-971c-74e5-962c-a9b6b73c9776/0screenshot_2020-10-31_133838.png)
-
-All the styles are prewritten in the starter template. You will see this kind of output. 👆
 
 We completed the markup of our project. Now flip over to `script.js`, and let's start creating the game.
 
@@ -123,51 +127,51 @@ document.addEventListener('DOMContentLoaded', () => {
   const cardArray = [
     {
       name: '1',
-      img: 'https://web.archive.org/web/20250921043635id_/https://cloud-5ystxzer7.vercel.app/11.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-b905-7994-b05a-40d6fb5100d4/11.png'
     },
     {
       name: '2',
-      img: 'https://web.archive.org/web/20250921043638id_/https://cloud-5ystxzer7.vercel.app/22.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-c74a-7fdf-a364-8035993321b7/22.png'
     },
     {
       name: '3',
-      img: 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/33.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-d78c-7e0b-858d-8c71b1ed9aeb/33.png'
     },
     {
       name: '4',
-      img: 'https://web.archive.org/web/20250921043636id_/https://cloud-5ystxzer7.vercel.app/44.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-ea66-7569-a9cc-84ff3aad8c95/44.png'
     },
     {
       name: '5',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/55.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-1bd6-7495-a877-70ecd4f3d89d/55.png'
     },
     {
       name: '6',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/06.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-3f08-7032-a3c8-a7a5a298aaba/06.png'
     },
     {
       name: '1',
-      img: 'https://web.archive.org/web/20250921043635id_/https://cloud-5ystxzer7.vercel.app/11.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-b905-7994-b05a-40d6fb5100d4/11.png'
     },
     {
       name: '2',
-      img: 'https://web.archive.org/web/20250921043638id_/https://cloud-5ystxzer7.vercel.app/22.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-c74a-7fdf-a364-8035993321b7/22.png'
     },
     {
       name: '3',
-      img: 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/33.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-d78c-7e0b-858d-8c71b1ed9aeb/33.png'
     },
     {
       name: '4',
-      img: 'https://web.archive.org/web/20250921043636id_/https://cloud-5ystxzer7.vercel.app/44.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-ea66-7569-a9cc-84ff3aad8c95/44.png'
     },
     {
       name: '5',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/55.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-1bd6-7495-a877-70ecd4f3d89d/55.png'
     },
     {
       name: '6',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/06.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-3f08-7032-a3c8-a7a5a298aaba/06.png'
     }
   ]
 
@@ -191,8 +195,8 @@ Now we have to create four constants as:
 ```js
 const board = document.querySelector('.board')
 const result = document.querySelector('#score')
-const placeholder = 'https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png'
-const blank = 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/6blank.png'
+const placeholder = 'https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png'
+const blank = 'https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png'
 ```
 
 Now create a function `createBoard()` and loop over through elements in `cardArray` using `for` loop and add cards to our game board.
@@ -242,7 +246,7 @@ The function we created finally, will be:
 
 ```js
 const board = document.querySelector('.board')
-const placeholder = 'https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png'
+const placeholder = 'https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png'
 
 // create game board
 function createBoard() {
@@ -334,8 +338,8 @@ function flipCard() {
 
   const board = document.querySelector('.board')
   const result = document.querySelector('#score')
-  const placeholder = "https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png"
-  const blank = "https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/6blank.png"
+  const placeholder = "https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png"
+  const blank = "https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png"
   var cardsClicked = []
   var cardsClickedId = []
   var cardsMatched = []
@@ -454,8 +458,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const board = document.querySelector('.board')
   const result = document.querySelector('#score')
-  const placeholder = "https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png"
-  const blank = "https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/6blank.png"
+  const placeholder = "https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png"
+  const blank = "https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png"
   var cardsClicked = []
   var cardsClickedId = []
   var cardsMatched = []
@@ -507,6 +511,8 @@ createBoard()
 
 You might notice that the cards are not random. So we have to shuffle the `cardArray` every time before creating the board, using the `sort()` method. The [sort()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) method sorts the elements of an array in place and returns the sorted array.
 
+![The memory game with its fruit pairs in the same order twice, not shuffled](https://cdn.hackclub.com/01a2b630-5df7-7215-8487-2a8e1cc7235d/1screenshot_2020-11-11_105448.png)
+
 
 Add the following piece of code just after the `cardArray`, before the constants we created.
 
@@ -517,8 +523,6 @@ cardArray.sort(() => 0.5 - Math.random())
 Finally, we finished our memory game.
 
 ![Hooray!!!](https://cdn.hackclub.com/01a28fec-aa91-797c-90c7-b1832d8923e0/0hooray.gif)
-
-Check the final code here.
 
 ![final output](https://cdn.hackclub.com/01a28fec-ae15-7132-b6a4-cc569a500e24/0final-memory-game.gif)
 

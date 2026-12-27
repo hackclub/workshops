@@ -1,6 +1,6 @@
 ---
 title: "Tunes on JS"
-description: "Make a piano for your web browser with Tone.js"
+description: "Make a piano for your web browser with Tone.js."
 type: workshop
 authors:
   - { name: "sampoder", github: "sampoder" }
@@ -14,19 +14,21 @@ thumbnail: "https://cdn.hackclub.com/01a28ff2-436f-770b-9cd2-244c77857461/0scree
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 We've all mashed our fingers on a piano, thinking we're creating something amazing (of course you are!). Ok, maybe that's just me. Today, I thought it'd be cool if we created a piano using HTML & JS all with the help of a great libary called [Tone.js](http://tonejs.github.io/)!
 
 ## Getting started
 
-We'll be writing code in an online code editor today! It's an online code editor, think of it a bit like the Google Docs for coding! During this workshop, I want to focus on the JavaScript that runs the project, so I've prepared a starter for you to use. Head on over to this starter code.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
-Let me just quickly explain the starter code. In there you will find three files: `index.html`, `style.css` and `script.js`. The JavaScript file is currently empty, on the other hand the rest of the files have been set up to create a basic UI.
+During this workshop, I want to focus on the JavaScript that runs the project, so I've prepared the page and its styles for you to paste in. `script.js` stays empty for now.
 
-At the top of `index.html` we reference our stylesheets and metadata. To make styling super easy, I've also added [GitHub’s Markdown CSS file](https://github.com/sindresorhus/github-markdown-css).
+Let me quickly explain them. To make styling super easy, I've added [GitHub’s Markdown CSS file](https://github.com/sindresorhus/github-markdown-css). Put this line in the `<head>` of `index.html`, above the one for `style.css`:
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/github-markdown-css@5/github-markdown.css" />
+```
+
+Then replace the whole `<body>` with this one. It should end up looking like this:
 
 <img src="https://cdn.hackclub.com/01a28ff2-3c1d-722a-bca5-0ddde57a41fd/screenshot_2020-09-17_at_7.06.42_pm.png" alt="Our starter site">
 
@@ -57,7 +59,7 @@ At the top of `index.html` we reference our stylesheets and metadata. To make st
 </body>
 ```
 
-I'll quickly break this down. The class applied to the `<body>` tag ensures that the Github Markdown styles are applied. Then in the first `<div>` tag we provide a basic introduction to the site. Then in the second `div` there are a `span` element for each key we will be using. Then at the end, we add all of our Javascript scripts. Let me break down the CSS file:
+I'll quickly break this down. The class applied to the `<body>` tag ensures that the Github Markdown styles are applied. Then in the first `<div>` tag we provide a basic introduction to the site. Then in the second `div` there are a `span` element for each key we will be using. Then at the end, we add all of our Javascript scripts. This goes in `style.css`:
 
 ```css
 body {
@@ -103,7 +105,7 @@ document.onkeydown = function (e) {
 }
 ```
 
-Whenever a key is pressed it will log 'Key pressed!'. You can try it too! Just type this into your `script.js` file, click 'Run', then click the browser preview and press a key. You should see the logs in the console.
+Whenever a key is pressed it will log 'Key pressed!'. You can try it too! Just type this into your `script.js` file, save, click on your page and press a key. You should see the logs in the console.
 
 The next step is knowing what key we pressed, we want to get a bit more info to do that. We can do this with the following snippet. Building on top of our previous function, we are now getting data from the browser through the event. In this data we get a keyCode this can be used to identify the key that was pressed. The snippet gets all the information from the event that fired the function.
 

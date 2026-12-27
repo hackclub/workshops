@@ -1,13 +1,13 @@
 ---
 title: "Sourcing parts"
-description: "Welcome to part sourcing!"
+description: "Find electronic parts for your project, and compare the shops that sell them."
 type: guide
 authors:
   - { name: "Alex Ren", github: "qcoral" }
 credits:
   - { name: "Hardware Codex", for: "Hack Club hardware docs, the source of this guide", url: "https://github.com/qcoral/hardware-docs" }
 source: "https://github.com/qcoral/hardware-docs/blob/main/site/src/content/docs/design/part-sourcing.md"
-license: "MIT"
+license: MIT
 topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner

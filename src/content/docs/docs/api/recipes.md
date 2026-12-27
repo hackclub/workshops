@@ -3,7 +3,7 @@ title: Filtering and sorting recipes
 description: Short, copy-ready JavaScript and Python snippets for the questions people ask the guides API most, from "beginner guides under an hour" to a CSV for a spreadsheet.
 ---
 
-You have 370 guides in a list and you need ten of them for Saturday's workshop. Which ones? The API can't filter for you, since it only serves files, so you download the list once and ask your own questions of it. This page is a pile of those questions, each with a snippet you can paste.
+You have 573 guides in a list and you need ten of them for Saturday's workshop. Which ones? The API can't filter for you, since it only serves files, so you download the list once and ask your own questions of it. This page is a pile of those questions, each with a snippet you can paste.
 
 Every recipe starts from the same place, a `guides` list. Load it once at the top, then use whichever recipe you like. The numbers in the comments are from the day we wrote this, and yours will be a bit different.
 
@@ -120,8 +120,8 @@ For a faster version that you can run on every keypress, see [Build a search box
 ### Guides with a video, or only the link guides
 
 ```js
-const withVideo = guides.filter((g) => g.video !== null); // 5
-const linkGuides = guides.filter((g) => g.external !== null); // 4
+const withVideo = guides.filter((g) => g.video !== null); // 6
+const linkGuides = guides.filter((g) => g.external !== null); // none today
 ```
 
 ```python
@@ -150,7 +150,7 @@ shortest = sorted(
 )
 ```
 
-Even without the link guides, one guide at the moment has a `time` of `"n/a"`, and its `minutes` is `null`. It ends up last, and that's right.
+A `time` can be words the site can't read as a length, and then `minutes` is `null`. Such a guide ends up last, and that's right.
 
 ### Easiest first
 

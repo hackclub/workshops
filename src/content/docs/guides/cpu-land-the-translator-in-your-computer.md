@@ -14,7 +14,7 @@ difficulty: advanced
 time: "1 hour"
 finish: false
 imported: true
-license: "MIT"
+license: MIT
 ---
 
 *Part 5 of 6 of [Putting the "You" in CPU](https://cpu.land).*

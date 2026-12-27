@@ -16,21 +16,11 @@ thumbnail: "https://cdn.hackclub.com/01a28fec-8c27-7ad6-aaa8-1147c7ec3522/0image
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different. Glitch no longer hosts projects, so use another host, such as [GitHub Pages](https://pages.github.com), where it mentions Glitch.
-:::
-
 Do you like memes? Ever wanted to make your own, but didn't know which apps to install? Don't worry because in this workshop, you'll be creating your own ***Meme Generator***—or as I like to call it, the *Meme-Genie*.
 
 ![Meme Generator demo](https://cdn.hackclub.com/01a28fec-79e8-7e7a-976a-dde8527da43f/0image.png)
 
 Let's get started!
-
-Source code can be found here.
 
 ## Part 1: Prerequisites
 
@@ -42,9 +32,7 @@ Basic knowledge of:
 
 ## Part 2: Setting Up The Environment
 
-We'll be using an online code editor called Replit for this workshop.
-
-To get started, go to Replit. Your coding environment will spin up in just a few seconds!
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ![Excited doge](https://cdn.hackclub.com/01a28fec-7ca6-7934-a836-ca7045d6ad81/0giphy.gif)
 
@@ -463,9 +451,9 @@ Here are some things you can try to add:
 
 ## Part 5: The End
 
-If you haven't created an account on Replit, make sure you do so to save this wonderful creation!
+To share your meme generator, [put it online](/guides/place-to-code/#put-your-page-online).
 
-If you're having trouble signing up, ask your club leader or someone on the [Hack Club Slack](https://hackclub.com/slack)!
+If you're stuck, ask your club leader or someone on the [Hack Club Slack](https://hackclub.com/slack)!
 
 ### Some More Examples
 

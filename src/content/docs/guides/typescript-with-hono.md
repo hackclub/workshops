@@ -8,7 +8,7 @@ authors:
 credits:
   - { name: "RaspAPI", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/raspapi" }
 source: "https://github.com/hackclub/raspapi/blob/main/src/content/guides/building/ts-hono.md"
-license: "none"
+license: none
 ysws: raspapi
 topics: [Web]
 languages: ["TypeScript", "SQL", "Bash"]

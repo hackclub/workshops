@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://waveform.hackclub.com/tutorial"
-license: "none"
+license: none
 topics: [Web]
 languages: ["HTML", "JavaScript"]
 difficulty: beginner
@@ -23,17 +23,17 @@ It was made for Waveform, a Hack Club event that has ended, so its prizes are cl
 
 if you're like me, you're probably not a musical genius, nor an artistic one. but...you also want to play around with music and art and build something swanky n' cool... like these things!
 
-![](https://cdn.hackclub.com/01a2b494-eaec-7693-890a-1d582d8fd4cf/1vissonance.png) [vissonance](https://tariqksoliman.github.io/Vissonance/)
+![Vissonance: colorful rings that move with the music](https://cdn.hackclub.com/01a2b494-eaec-7693-890a-1d582d8fd4cf/1vissonance.png) [vissonance](https://tariqksoliman.github.io/Vissonance/)
 
-![](https://cdn.hackclub.com/01a2b494-f46c-761b-a399-afa3faf56dab/3waveform.png) [waveform (is it bad if i plug my own visualizer? :p)](https://waveform.hackclub.com/)
+![The Waveform website, with its name over a colorful swirl](https://cdn.hackclub.com/01a2b494-f46c-761b-a399-afa3faf56dab/3waveform.png) [waveform (is it bad if i plug my own visualizer? :p)](https://waveform.hackclub.com/)
 
-![](https://cdn.hackclub.com/01a2b494-fe07-75f2-85c1-4f917f35ebd2/2lines.png) [joy division lines](https://labs.fluuu.id/lines/)
+![Thin white lines that draw a waveform on a black background](https://cdn.hackclub.com/01a2b494-fe07-75f2-85c1-4f917f35ebd2/2lines.png) [joy division lines](https://labs.fluuu.id/lines/)
 
 when I started looking into building my own visualizer, I realized that I was super confused on figuring out how the webaudio API worked. the API is intended for special use audio applications, so piecing the API to visualizations can be a little confusing at first. this tutorial is intended for you to get a quickstart on the API and get a general idea of how it works. You'll write the visualizer in JavaScript, and use a small piece of HTML for the start button. I won't be spoonfeeding you details on specifics on audio and visualizations, that is for you to figure out and experiment on!
 
 the web audio API works in a graph formation. you have an input node (which can be your microphone, or a playing piece of audio), some nodes in the middle (analyser/filters/gain/other effects), and the destination node. this entire graph operates in the audio context.
 
-![](https://cdn.hackclub.com/01a2b495-0823-72f6-9a81-c69eb560709f/4webaudiograph.png)
+![The audio context: input, then effects, then destination](https://cdn.hackclub.com/01a2b495-0823-72f6-9a81-c69eb560709f/4webaudiograph.png)
 
 it's easy to set up an audio context like so...
 
@@ -143,7 +143,7 @@ tada!!!!!!!
   * my own visualizer uses filters to help separate beats 
     * look for biquad filters! I used a lowpass and peaking filter to make beats more clear and measurable
     * look at time domains! this will give you the waveform on the...uh...time domain (it's a little hard to explain, but it'll look like this)   
-![5timedomain.png](https://cdn.hackclub.com/01a2b495-11fc-76f7-91d2-baef47911fbd/5timedomain.png)   
+![A thin line that wobbles like a sound wave](https://cdn.hackclub.com/01a2b495-11fc-76f7-91d2-baef47911fbd/5timedomain.png)   
 since it's the waveform over time, you could probably get the average energy of the wave. this might be useful in detecting beats. [RMS](https://en.wikipedia.org/wiki/Root_mean_square) may also be helpful 
   * there are PLENTY of wonderful examples over at [Awesome Audio Viz](https://github.com/willianjusten/awesome-audio-visualization?tab=readme-ov-file)
 

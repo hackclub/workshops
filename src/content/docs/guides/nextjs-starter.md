@@ -1,6 +1,6 @@
 ---
 title: "Starting with Next.js"
-description: "Intro to React & Next.js with a shopping list website"
+description: "Meet React and Next.js by building a shopping list website."
 type: workshop
 authors:
   - { name: "lachlanjc", github: "lachlanjc" }

@@ -1,6 +1,6 @@
 ---
 title: "The Dawgshop"
-description: "Dynamically modify your page with jQuery, dawg"
+description: "Dynamically modify your page with jQuery, dawg."
 type: workshop
 authors:
   - { name: "nguyenbrian", github: "nguyenbrian" }
@@ -104,9 +104,7 @@ Our focus for this workshop is the the basics of JavaScript + jQuery. Let's fini
 
 Note: All of this must be enclosed by the `<body>` tag. The closing tag, `</body>`, should be after your script tags.
 
-**[Let's go](https://youtu.be/AYD4dZqCpdU?t=17)**
-
-_Please ~~don't~~ turn up that hard to our workshop_
+**Let's go!**
 
 1. To enclose our content, we'll create a `<div>` tag
 
@@ -148,7 +146,7 @@ Indent your code!
 `<input/>` is self-enclosed tag for creating an input box. The `/` is how it
 closes itself. We'll be able to type in this box!
 
-![Screenshot](https://cdn.hackclub.com/01a28fe9-753d-7b31-a505-64837f274dbf/0screenshot.png)
+![An input box with the words insert text](https://cdn.hackclub.com/01a28fe9-753d-7b31-a505-64837f274dbf/0screenshot.png)
 
 Give this input box an id of "text-input"
 
@@ -318,7 +316,7 @@ WHOA HOLD UP DID YOU SEE THAT?????
 
 LOOK AGAIN.
 
-![Screenshot](https://cdn.hackclub.com/01a28fe9-7e99-7172-a856-37bd96bffd85/1screenshot2.png)
+![A line of jQuery with the dollar sign circled in red](https://cdn.hackclub.com/01a28fe9-7e99-7172-a856-37bd96bffd85/1screenshot2.png)
 
 You're probably wondering what the heck that `$` is doing here. Remember the libraries section in the slidedeck?
 

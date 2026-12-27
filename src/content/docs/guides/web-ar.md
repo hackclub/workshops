@@ -44,7 +44,7 @@ You should have a basic understanding of HTML, CSS, and JavaScript. If you can s
 
 1. Take a moment to look around and familiarize yourself with this lovely dashboard.
 
-![image (19).png](https://cdn.hackclub.com/01a28ff3-3c00-7d4a-a8db-9fbd9628eed7/4image__19___1_.png)
+![A code editor with labels for the left sidebar, the source code, the toolbar and the right sidebar](https://cdn.hackclub.com/01a28ff3-3c00-7d4a-a8db-9fbd9628eed7/4image__19___1_.png)
 
 **Source Code:** The canvas where all your creativity takes the form of code.
 

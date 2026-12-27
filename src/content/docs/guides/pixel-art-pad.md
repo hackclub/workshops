@@ -1,6 +1,6 @@
 ---
 title: "Pixel Art Pad"
-description: "Build a pixel art pad using HTML and Java"
+description: "Build a pixel art pad using HTML and Java."
 type: workshop
 authors:
   - { name: "hackyguru", github: "hackyguru" }
@@ -14,14 +14,6 @@ thumbnail: "https://cdn.hackclub.com/01a28fee-6a7a-7b83-bd34-48a31be03a13/0pixel
 imported: true
 last_checked: "2026-12-19"
 ---
-
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 Java has earned a bit of a negative reputation among young people. After all, many college classes and even AP Computer Science in high schools introduce beginners to the world of programming by teaching them how to write boring, outdated desktop applications using Java. But just because computer science classes make Java boring doesn't mean it has to be! In this workshop, you're going to use Java as a tool for creative coding in the web by coding your own pixel art pad.
 
@@ -75,21 +67,7 @@ We will be using a library called Processing.js, which makes it super easy to wr
 
 ## Part 3: Getting started
 
-### Setting up Repl.it
-
-We're going to be writing our code in an online code editor called Replit. To get started, go to Replit. Your coding environment will be created in a few moments.
-
-![Setting up repl.it](https://cdn.hackclub.com/01a28fee-6cf7-7c2e-9b99-9579430d0a3c/0setuprepl.gif)
-
-Once your repl is setup, you are all set to continue!
-
-## Part 4: Setting Up The Required Files
-
-### 1) Deleting unnecessary files
-
-When your repl starts up, you should see 3 files on the sidebar to the left: `index.html`, `style.css`, and `script.js`. Delete `style.css` and `script.js`. We're not going to be using them for this workshop.
-
-![Deleting files](https://cdn.hackclub.com/01a28fee-6f87-7fed-ab88-397fa09ee871/0deletingfiles.gif)
+You need one file, `index.html`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer. Delete `style.css` and `script.js` if you have them, because we're not going to be using them for this workshop.
 
 ### 2) Creating the Java file
 
@@ -103,7 +81,7 @@ You should now have two files called `index.html` and `index.java`.
 
 ### 1) index.html
 
-First, let's write the required HTML code for the pixel art pad. Repl.it should have already added some starter code to the `index.html` file:
+First, let's write the required HTML code for the pixel art pad. Replace everything in `index.html` with this:
 
 ```html
 <!DOCTYPE html>
@@ -111,7 +89,7 @@ First, let's write the required HTML code for the pixel art pad. Repl.it should 
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width">
-    <title>repl.it</title>
+    <title>Pixel Art Pad</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
   </head>
   <body>
@@ -555,7 +533,7 @@ void mousePressed()
 
 </details>
 
-And with that, you've finished! Run the code by clicking the green "Run" button at the top of your repl. If all goes well, you should see something like this:
+And with that, you've finished! Save and look at your page. If all goes well, you should see something like this:
 
 ![Pressing the run button](https://cdn.hackclub.com/01a28fee-7509-7ef7-8fdd-1caef24e17a0/0running.gif)
 

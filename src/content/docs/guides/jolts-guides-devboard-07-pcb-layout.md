@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: advanced
 time: "3 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/07-pcb-layout.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now that all that stuffs done, tap the switch to PCB editor button on the

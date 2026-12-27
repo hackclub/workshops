@@ -46,6 +46,8 @@ The Hack Club CDN API only accepts an array of URLs and not direct file uploads.
 2. Expose the file server to the internet using [ngrok](https://ngrok.com/)
 3. Send the URL of the ngrok instance to the API
 
+![How an upload works: the program asks the CDN for a file URL, the CDN fetches the file through ngrok, and the CDN answers with the hosted URL](https://cdn.hackclub.com/01a2b62f-e234-77a0-82d7-c1e699c0458d/0cdn-workflow.png)
+
 
 To make it possible to reuse our program in other programs, we'll be creating a [Library](https://en.wikipedia.org/wiki/Library_(computing)) (we'll call this `mod.ts`) and a [CLI](https://en.wikipedia.org/wiki/Command-line_interface) (we'll call this `hcload.ts`) for it.
 
@@ -231,7 +233,7 @@ Add the following to `mod.ts`:
 ```js
 import { connect, disconnect } from 'https://deno.land/x/ngrok@2.2.3/mod.ts'
 import { Application, send } from 'https://deno.land/x/oak@v6.3.1/mod.ts'
-import ky from 'https://unpkg.com/ky/index.js'
+import ky from 'https://unpkg.com/ky'
 import * as path from "https://deno.land/std@0.75.0/path/mod.ts"
 
 export default async function (filePath: string): Promise<void> {
@@ -300,7 +302,7 @@ export default async function (filePath: string): Promise<string> {
 ```js
 import { connect, disconnect } from 'https://deno.land/x/ngrok@2.2.3/mod.ts'
 import { Application, send } from 'https://deno.land/x/oak@v6.3.1/mod.ts'
-import ky from 'https://unpkg.com/ky/index.js'
+import ky from 'https://unpkg.com/ky'
 import * as path from "https://deno.land/std@0.75.0/path/mod.ts"
 
 export default async function (filePath: string): Promise<string> { // <--- Changed

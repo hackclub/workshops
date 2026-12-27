@@ -1,6 +1,6 @@
 ---
 title: "Create your own Club Crypto Currency"
-description: "In this Jam, you'll be creating an awesome cryptocurrency which you will be able to personilize and share with others!"
+description: "Create your own cryptocurrency, make it personal and share it with others."
 type: jam
 authors:
   - { name: "briyandyju09", github: "briyandyju09" }
@@ -11,8 +11,12 @@ languages: ["Solidity"]
 difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/019d2a9d-f7ae-7f0d-8ef2-987d3d91fd48/000image__1__50.webp"
-slides: "https://www.figma.com/proto/UFFlwD9kEFmMkygaY8yG3h/Untitled?type=design&node-id=2-2&t=IebotsxN9M6q3Edr-1&scaling=contain&page-id=0%3A1&mode=design"
 imported: true
+slides: "https://www.figma.com/proto/UFFlwD9kEFmMkygaY8yG3h/Untitled?node-id=2-2&scaling=contain&page-id=0%3A1"
+slides_source: "https://www.figma.com/file/UFFlwD9kEFmMkygaY8yG3h/Untitled?node-id=0%3A1"
+slides_pdf: "https://cdn.hackclub.com/019c5a68-7eb0-733e-88d8-72e1e45199a5/make_your_own_club_token_w_solidity.pdf"
+notes: "https://cdn.hackclub.com/019c5a68-8fbf-7dc1-9428-5c0eb0fa981e/notes_for_this_jam__for_learner_to_note__jot_down_.pdf"
+poster: "https://cdn.hackclub.com/019c5a6f-07be-7c51-93bb-0edc64fa44a7/red_modern_and_minimalist_crypto_tips_your_story.png"
 ---
 
 **Before you start.**: This guide takes about 30 minutes to complete. Easy Difficulty, Good start for any newbies.
@@ -241,7 +245,7 @@ _mint is used to set and create an amount of tokens in the blockchain, you can i
 ## How to share tokens?
 
 * remember steps 13-17? just redo it on your reciever's (the person you want to send the tokens to) metamask
-* IMPORTANT STEP - You can rename the Network name to your coins name and ** ADD YOUR (THE PERSON SENDING THE TOKEN) Quicknode http link (step 9) and paste it in the reciever's NEW RPC URL field.
+* IMPORTANT STEP - You can rename the Network name to your coins name and **ADD YOUR (THE PERSON SENDING THE TOKEN) Quicknode http link** (step 9) and paste it in the reciever's NEW RPC URL field.
 * then go back your dashboard, click on your coin, click on send, paste the recievers address (step 18) to send it to him! Its that easy!!!!
 
   ![sending](https://cdn.hackclub.com/01a29050-db85-7bbd-a42d-17d1182cf776/0how_to_send_tokens.gif)

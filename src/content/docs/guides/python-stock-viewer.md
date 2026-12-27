@@ -1,6 +1,6 @@
 ---
 title: "Stock Visualizer in Python"
-description: "Make a stock visualizer in Python and learn how to use web requests"
+description: "Make a stock visualizer in Python and learn how to use web requests."
 type: workshop
 authors:
   - { name: "sohamb117", github: "sohamb117" }
@@ -14,14 +14,6 @@ time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28fef-a6a7-716f-a816-a86acd14ce65/0545f63e3d1003e629450f6017d83582d.jpg"
 imported: true
 ---
-
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 Everyone uses websites. Chances are, you're using a website right now. But how do websites get access to data that is constantly changing? The answer: HTTP requests. The [Requests](https://requests.readthedocs.io/en/master/) library in Python is an easy way to integrate your program with resources online. It provides a simple way to work with HTTP requests, which are a vital part of most large applications.
 
@@ -37,19 +29,7 @@ HTTP requests are a type of request a program can send to a server to get data b
 
 ## Setting Up
 
-I'll be working in Replit for this example, but you can use any IDE you want. If you're not using repl.it or you already know how to set this up, skip to "Importing the Libraries."
-
-So let's head over to Replit and make an account or log in. You can do this by pressing one of these buttons: 
-
-![LogIn](https://cdn.hackclub.com/01a28fef-985d-72c0-ad51-15a877f55197/image.png)
-
-Now that you've hopefully made an account and signed in, you should be given a page listing all your repls. Let's make a new repl with the + icon in the corner: 
-
-![Plus](https://cdn.hackclub.com/01a28fef-9ac4-7522-b1ea-3ef9bc4c2358/image.png)
-
-Okay, let's make this repl use Python and give it a cool and imaginative name: 
-
-![ReplSetUp](https://cdn.hackclub.com/01a28fef-9dbb-7ca5-8fe3-0d0a83137cc9/image.png)
+[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`. You also need a few packages, so [turn on a place for them](/guides/place-to-code/#add-a-package) in a terminal in your project's folder.
 
 And now we should have a workspace where we can code in Python. Let's move on to actually writing the code.
 

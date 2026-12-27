@@ -1,11 +1,11 @@
 ---
 title: "Tribute"
-description: "A short guide to creating webpages"
+description: "Make a fan page about something you love."
 type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://tribute.athena.hackclub.com/"
-license: "none"
+license: none
 topics: [Web]
 category: "Websites and CSS"
 difficulty: beginner
@@ -34,7 +34,7 @@ You'll learn:
 
 
 
-![](https://cdn.hackclub.com/019d30f1-01c8-7d5a-a3c5-c972136308b2/image.png) orpheus  Follow
+![A drawing of a smiling dinosaur waving](https://cdn.hackclub.com/019d30f1-01c8-7d5a-a3c5-c972136308b2/image.png) orpheus  Follow
 
 ## what to make?
 
@@ -56,7 +56,7 @@ Don't restrict yourself to what you think a normal website might look like. Be c
 
 40 notes
 
-![](https://cdn.hackclub.com/019d30f1-01c8-7d5a-a3c5-c972136308b2/image.png) orpheus  Follow
+![A drawing of a smiling dinosaur waving](https://cdn.hackclub.com/019d30f1-01c8-7d5a-a3c5-c972136308b2/image.png) orpheus  Follow
 
 ## how to make it
 
@@ -68,7 +68,7 @@ Let's use the example of Undertale from before. Undertale has a fairly simple de
 
 ←→⟳ localhost:8000 ×
 
-![](https://cdn.hackclub.com/019d30f1-9e41-7d88-ab94-b22ce6fc68ce/image.png)
+![A black and white drawing of two video game characters](https://cdn.hackclub.com/019d30f1-9e41-7d88-ab94-b22ce6fc68ce/image.png)
 
 A raccoon approaches. 
 
@@ -162,19 +162,19 @@ There's a few different options for storing your code. One example is GitHub, wh
   * Sign up for GitHub [here](https://github.com/signup).
   * Download GitHub Desktop [here](https://desktop.github.com/download). Open it and log in with the GitHub account you just made!
   * Make a new repository using the GitHub Desktop UI, by pressing File > New Repository. Call it something like "my-website" - make your repository **public** and initialise it with a README.md. This will make a new folder on your device, typically in the **Documents/GitHub** folder.
-![](https://cdn.hackclub.com/01a2b495-f65d-7a89-a311-c597bc14083d/image.png)
+![GitHub Desktop's File menu with New repository](https://cdn.hackclub.com/01a2b495-f65d-7a89-a311-c597bc14083d/image.png)
   * Install [Visual Studio Code](https://code.visualstudio.com/download), and set up [Hackatime](https://hackatime.hackclub.com/). (You might have this set up already, which is great!)
   * Open VS Code and open the folder that GitHub Desktop made for you (in the Documents folder!) using File > Open Folder, or press Ctrl/Cmd + O.
   * While in VS Code, make a new file called `index.html` in that folder.
   * Install the [VS Code Live Server extension](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer). This will let you see your website in the browser! At any point in development, click the 'Go Live' button to start serving your website.
-![](https://cdn.hackclub.com/01a2b496-0340-7557-a1fb-b4eb6a5b545a/image.png)
+![An arrow to the Go Live button at the bottom of VS Code](https://cdn.hackclub.com/01a2b496-0340-7557-a1fb-b4eb6a5b545a/image.png)
   * Now, if you start writing your HTML in `index.html`, you'll be able to see your work live.
 
 
 
 64 notes
 
-![](https://cdn.hackclub.com/019d30f1-01c8-7d5a-a3c5-c972136308b2/image.png) orpheus  Follow
+![A drawing of a smiling dinosaur waving](https://cdn.hackclub.com/019d30f1-01c8-7d5a-a3c5-c972136308b2/image.png) orpheus  Follow
 
 ## another example
 
@@ -197,7 +197,7 @@ Hi :3 I'm Orpheus, and this is my website. I'm a dinosaur! Lorem ipsum dolor sit
 
 Here's a small demo!
 
-![](https://cdn.hackclub.com/01a28ff2-35f1-7a2b-9747-399bf00fcd36/1dinosaur_holding_rubber_duck.png)
+![A drawing of a dinosaur sitting with a duck in its arms](https://cdn.hackclub.com/01a28ff2-35f1-7a2b-9747-399bf00fcd36/1dinosaur_holding_rubber_duck.png)
 
 The issue is sometimes, your inline CSS styles get a bit complicated when you're making your website. That's why you can put your CSS styles in a different file. Name it something useful - like `styles.css`. 
 
@@ -249,7 +249,7 @@ Now, go forth and make your website yourself! Remember, [Neocities](https://neoc
 
 68 notes
 
-![](https://cdn.hackclub.com/019d30f1-01c8-7d5a-a3c5-c972136308b2/image.png) orpheus  Follow
+![A drawing of a smiling dinosaur waving](https://cdn.hackclub.com/019d30f1-01c8-7d5a-a3c5-c972136308b2/image.png) orpheus  Follow
 
 ## making your website real
 
@@ -267,9 +267,9 @@ Here's where GitHub saves the day again! GitHub is both a website that you can u
 
   * First, let's make your code public. Open GitHub Desktop again - you should see a summary of your project changes.
   * On the left hand side, you'll see an option to 'commit your file'. This just means save your changes! Give it a descriptive commit message, such as 'add initial files', then press 'Commit to main'.
-![](https://cdn.hackclub.com/01a2b496-0d3a-7645-95c0-7ac06d2c8384/image.png)
+![The commit message box in GitHub Desktop outlined](https://cdn.hackclub.com/01a2b496-0d3a-7645-95c0-7ac06d2c8384/image.png)
   * After that - let's make your changes appear on GitHub itself! Press the 'push origin' button to push your changes to your GitHub repository.
-![](https://cdn.hackclub.com/01a2b496-17a8-787f-ae1f-ffdcb3642791/image.png)
+![The Push origin button in GitHub Desktop outlined](https://cdn.hackclub.com/01a2b496-17a8-787f-ae1f-ffdcb3642791/image.png)
   * Go to GitHub.com and find your repository! Follow these steps to publish your website permanently online. You'll be given a link in the format `YOURUSERNAME.github.io/nameofyourrepository`. Send this link to anyone who you want to show off your project too!
 ![Publishing a static website on GitHub pages.](https://cdn.hackclub.com/019d30f3-566d-7995-b59d-b2a3e2197078/file2.gif) 
 
@@ -284,7 +284,7 @@ If not - no worries! Feel free to ask for help in the Hack Club Slack.
 
 73 notes
 
-![](https://cdn.hackclub.com/019d30f1-01c8-7d5a-a3c5-c972136308b2/image.png)
+![A drawing of a smiling dinosaur waving](https://cdn.hackclub.com/019d30f1-01c8-7d5a-a3c5-c972136308b2/image.png)
 
 orpheus' awesome blog [ ](https://github.com/hackclub/tribute)
 

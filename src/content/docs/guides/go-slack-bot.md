@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "BananaJeans", github: "BananaJeanss" }
 source: "https://github.com/hackclub/go-ship/blob/main/public/guides/slack.md"
-license: "MIT"
+license: MIT
 ysws: go-ship
 topics: [Bots]
 languages: [Go]

@@ -1,6 +1,6 @@
 ---
-title: "EchoAR Models"
-description: "Displaying EchoAR Models that you can see in Augmented Reality"
+title: "3D models in augmented reality"
+description: "Show 3D models on your page, and put them in your room with a phone."
 type: workshop
 authors:
   - { name: "aaditgupta21", github: "aaditgupta21" }
@@ -12,14 +12,13 @@ difficulty: beginner
 time: "30 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29d4e-44b2-71bb-8cfd-11b4ab9b626e/0unknown.png"
 imported: true
+last_checked: "2026-12-27"
 ---
-In this workshop, we will talk about how to display 3D Models and show them in AR (Augmented Reality) inside an HTML webpage using EchoAR.
+In this workshop, we will talk about how to display 3D Models and show them in AR (Augmented Reality) inside an HTML webpage. You can turn a model around on any screen, and put it on your own desk with a phone.
 
 The Final Project will look like this.
 
 ![Final Project](https://cdn.hackclub.com/01a2b487-76c1-784a-a956-c33796e03454/0unknown.png) ![Final Project](https://cdn.hackclub.com/01a2b487-89f7-7cc7-94f1-7590dd8808d3/0unknown.png)
-
-Here's the [Live Demo](https://EchoAR-Models.aaditgupta21.repl.co) and [Final Code](https://repl.it/@aaditgupta21/EchoAR-Models)
 
 ## Prerequisites
 
@@ -31,15 +30,9 @@ You should have a basic understanding of:
 
 ## Setup
 
-### Setting up Environment on Repl.it
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
-[Repl.it](https://repl.it) is a great online IDE to let you make this project. Repl.it is not mandatory but it is what I will be using throughout this workshop.
-
-To create your repl, go to [https://repl.it/languages/html](https://repl.it/languages/html). You may need to sign up, so you can use any of the options there to sign up.
-
-After a few seconds you should see this page.
-
-![Repl.it Home Screen for HTML Language](https://cdn.hackclub.com/01a2b487-b237-7efd-bf1a-7870a85c1161/0unknown.png)
+Your models need to be reachable by your phone later on, so an online editor or a page you put online works best.
 
 ## Learning the Default Files
 
@@ -51,99 +44,46 @@ At the top of the file we have `<!DOCTYPE html>`. This line helps tell the brows
 
 ### CSS/JS Files File
 
-In the `<head>` tag of your HTML, you should see these lines.
+The starter has these two lines, one in the `<head>` and one at the end of the `<body>`.
 
 ```html
-<link href="style.css" rel="stylesheet" type="text/css" />
+<link rel="stylesheet" href="style.css" />
 <script src="script.js"></script>
 ```
 
 This is linking the `style.css` file and the `script.js` file to your `index.html` file.
 
-## Setting up EchoAR Account and Uploading Models to EchoAR
+## Getting some models
 
-[EchoAR Website](https://echoar.xyz) is a platform where you can store your 3D models and all the relevant formats for different platforms. You can sign up at their website, and you should be good to go under the "Individual (Free)" plan.
+3D models come in many kinds of files. The web uses `.glb`, which keeps the shape, the colours and the pictures on it in one file.
 
-![EchoAR Sign Up Page](https://cdn.hackclub.com/01a2b487-c7bb-71bb-bf81-323833024742/0unknown.png)
-
-Once you sign up, you can click on the "Add to Cloud" button in order to add a 3D model to EchoAR.
-
-![Add Image Button](https://cdn.hackclub.com/01a2b487-e700-7b36-8651-82648ec4c66b/0unknown.png)
-
-You can choose one of their premade models or upload your own 3D Model (as GLB File) and select the target as "Anywhere".
-
-![Picking the 3D Model on the EchoAR Website](https://cdn.hackclub.com/01a2b487-f915-7a68-9fe9-2988e4c794d2/0unknown.png)
-
-Then, click the share icon and go to the link on your keyboard.
-
-![Share Button on the EchoAR Website](https://cdn.hackclub.com/01a2b488-16e6-708f-8c35-839aff35c547/0unknown.png)
-
-Next, inspect the page s with "Inspect Element" so we can get the model links
-
-![Right Click dialog on EchoAR Screen](https://cdn.hackclub.com/01a2b488-2e90-7ba9-9238-9cac893afc53/0unknown.png)
-
-Go to the `Elements` tab and look for the `modal-viewer` element and copy the `src` and `ios-src` (you may have to open up the `body` element to find the `modal-viewer` element). We need to get the `ios-src` as ios phones need a different file to run.
-
-![Inspect Modal-Viewer Element](https://cdn.hackclub.com/01a2b488-3d21-7c92-ae1a-174eb1c71f5f/0unknown.png)
-
-Repeat this for all the models that you want in your application.
+To start with, we'll use two free ones that are already online: an [astronaut](https://modelviewer.dev/shared-assets/models/Astronaut.glb) and a [robot](https://modelviewer.dev/shared-assets/models/RobotExpressive.glb). When you want your own, make one in [Tinkercad](#tinkercad-models), or pick one from [Poly Pizza](https://poly.pizza) and download it as GLB. Add the file to your project, next to `index.html`.
 
 ## Creating the HTML
 
-First, we need to import some scripts people have made in order to use AR and make it compatible with different browsers and devices. These imports go at the end of the `head` tag. In addition, we import `Bootstrap` in order to easily style our website.
+First, we need to import a script people have made that shows 3D models and opens them in AR. In addition, we import `Bootstrap` in order to easily style our website. Both go at the end of the `head` tag.
 
 ```html
 <link
   rel="stylesheet"
-  href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
-  integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
-  crossorigin="anonymous"
+  href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
 />
-```
-
-```html
-<!-- Our own custom scripts -->
-<script defer src="./script.js"></script>
-
-<!-- Edge/Firefox WebComponent Support -->
-<script src="https://unpkg.com/@webcomponents/webcomponentsjs@2.1.3/webcomponents-loader.js"></script>
-<!-- Intersection Observer polyfill -- better performance Safari/IE11 -->
-<script src="https://unpkg.com/intersection-observer@0.5.1/intersection-observer.js"></script>
-<!-- Improves Resize Behavior for non-chrome browsers -->
-<script src="https://unpkg.com/resize-observer-polyfill@1.5.0/dist/ResizeObserver.js"></script>
-<!-- Polyfill for full Screen to fully support AR -->
-<script src="https://unpkg.com/fullscreen-polyfill@1.0.2/dist/fullscreen.polyfill.js"></script>
-<!-- Magic Leap support -->
-<script src="https://unpkg.com/@magicleap/prismatic/prismatic.min.js"></script>
-<!-- Removes focus from some input types -->
-<script
-  src="https://unpkg.com/focus-visible@5.0.2/dist/focus-visible.js"
-  defer
-></script>
-<!-- Loads modal viewer for modern browsers -->
 <script
   type="module"
-  src="https://unpkg.com/@google/model-viewer/dist/model-viewer.js"
-></script>
-<!-- Loads modal viewer for old browsers -->
-<script
-  nomodule
-  src="https://unpkg.com/@google/model-viewer/dist/model-viewer-legacy.js"
+  src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.1.0/dist/model-viewer.min.js"
 ></script>
 ```
 
-The main imports here are the last two imports which gives us a Web Component called `model-viewer`. You can read more about what a Web Component is and the `model-viewer` Web Component specifically [here](https://developers.google.com/web/updates/2019/02/model-viewer). This Web Component allows us to display 3D models in the browser. In addition, it also works with AR on Android using ARCore and works with AR on IOS using ARKit.
+The script gives us a Web Component called `model-viewer`. You can read more about it on [its website](https://modelviewer.dev). This Web Component allows us to display 3D models in the browser. In addition, it also works with AR on Android using ARCore and works with AR on IOS using ARKit.
 
 Inside the `body` tag we add the `model-viewer` Web Component which displays our 3D Model. Inside the `model-viewer` we have a button which will be displayed on compatible devies and will allow the user to see the object in AR (the `slot` and `ar-button` settings help display it). We use the classes `btn` and `btn-primary` as bootstrap gives the stylings for them.
 
 ```html
 <model-viewer
-  quick-look-browsers="safari chrome"
   camera-controls
   auto-rotate
   ar
-  unstable-webxr
-  preload
+  ar-modes="webxr scene-viewer quick-look"
   shadow-intensity="1"
   loading="eager"
   id="modal-viewer"
@@ -156,12 +96,10 @@ Inside the `body` tag we add the `model-viewer` Web Component which displays our
 
 On the `model-viewer` we set some properties, here are what they each do:
 
-- `quick-look-browsers` Alows you to launch on IOS with both Safari and Chrome
 - `camera-controls` Enables the user to control the model (ie. move it around/rotate it)
 - `auto-rotate` Automatically rotates the model
 - `ar` Enables the use of AR on the model
-- `unstable-webxr` Enables AR Experiences using the device's webXR API
-- `preload` Enables preloading of the model
+- `ar-modes` Lists the ways to open AR. The browser picks the first one the phone has: `webxr` and `scene-viewer` are for Android, `quick-look` is for iPhones and iPads
 - `shadow-intensity` Turns on shadows for the model
 - `loading` Loads the model immediatly (since it is "eager")
 - `id` sets an id that we can use to access it from the JS and control its styling in the CSS
@@ -171,9 +109,11 @@ You can learn about more properties of the model-viewer on their [documentation]
 Above this, we can have some buttons which can be used to switch models. In addition, we will make the function `switchModel` used in the `onclick` when we work on the javascript.
 
 ```html
-<button class="btn btn-primary" onclick="switchModel('car')">Car</button>
-<button class="btn btn-primary" onclick="switchModel('skyscraper')">
-  Skyscraper
+<button class="btn btn-primary" onclick="switchModel('astronaut')">
+  Astronaut
+</button>
+<button class="btn btn-primary" onclick="switchModel('robot')">
+  Robot
 </button>
 ```
 
@@ -197,7 +137,7 @@ We can also give the buttons some margins so they are a bit spread out.
 }
 ```
 
-## Connecting EchoAR models to the website using JavaScript
+## Connecting the models to the website using JavaScript
 
 First, we want to get the modal-viewer element from the [DOM (Document Object Model) Document](https://www.w3schools.com/js/js_htmldom_document.asp) and put it into a variable so that we can change the sources of the modal viewer.
 
@@ -205,36 +145,29 @@ First, we want to get the modal-viewer element from the [DOM (Document Object Mo
 var modalviewer = document.getElementById('modal-viewer')
 ```
 
-Next, we want to create an object, or key-value store, containing the sources for each of our models. Here is an example with the sources for a Skyscraper and Car Object I have uploaded to echoAR. For each model we store the `src`, `ios-src`, and `alt`. You can add more models by adding a new block in the `models` object. You can learn more about javascript objects [here](https://www.w3schools.com/js/js_objects.asp).
+Next, we want to create an object, or key-value store, containing the source of each of our models. For each model we store the `src`, which is where the file is, and the `alt`, which describes it for people who can't see it. For a model in your own project, the `src` is only its file name, such as `box.glb`. You can add more models by adding a new block in the `models` object. You can learn more about javascript objects [here](https://www.w3schools.com/js/js_objects.asp).
 
 ```javascript
 var models = {
-  skyscraper: {
-    src:
-      'https://echoar-storage.s3.us-east-2.amazonaws.com/0_model_samples/d686a655-e800-430d-bfd2-e38cdfb0c9e9.glb',
-    iosSrc:
-      'https://echoar-storage.s3.us-east-2.amazonaws.com/0_model_samples/d686a655-e800-430d-bfd2-e38cdfb0c9e9.usdz',
-    alt: 'Skyscraper'
+  astronaut: {
+    src: 'https://modelviewer.dev/shared-assets/models/Astronaut.glb',
+    alt: 'An astronaut in a white space suit'
   },
-  car: {
-    src:
-      'https://echoar-storage.s3.us-east-2.amazonaws.com/polished-math-8279/c40af116-f3b3-4d3e-b442-b767f7bb6070.glb',
-    iosSrc:
-      'https://echoar-storage.s3.us-east-2.amazonaws.com/polished-math-8279/50cda243-ccd3-4628-b1bf-14ecd3263cbd.usdz',
-    alt: 'Car'
+  robot: {
+    src: 'https://modelviewer.dev/shared-assets/models/RobotExpressive.glb',
+    alt: 'A yellow robot with big black eyes'
   }
 }
 ```
 
-Now, we create a function to switch the model shown in the model-viewer. Model, is a string passed into the function with the name of the model we want to display (eg. `skyscraper`). We get the data for the relevant model by using `models[model]`, and then get the use the `setAttribute` function on the `modalviewer` to set the `src`, `ios-src`, and `alt` attributes of the modal viewer.
+iPhones need a different kind of file, `.usdz`. We don't have to worry about that: `model-viewer` makes one from the `.glb` when it's needed.
+
+Now, we create a function to switch the model shown in the model-viewer. Model, is a string passed into the function with the name of the model we want to display (eg. `robot`). We get the data for the relevant model by using `models[model]`, and then get the use the `setAttribute` function on the `modalviewer` to set the `src` and `alt` attributes of the modal viewer.
 
 ```javascript
 function switchModel(model) {
   //Set src
   modalviewer.setAttribute('src', models[model].src)
-
-  //Set ios source
-  modalviewer.setAttribute('ios-src', models[model].iosSrc)
 
   //Set alt text
   modalviewer.setAttribute('alt', models[model].alt)
@@ -244,8 +177,10 @@ function switchModel(model) {
 Finally, we can set a default model by calling the `switchModel` function and specifying our default model.
 
 ```javascript
-switchModel('car')
+switchModel('astronaut')
 ```
+
+To see it in AR, [put your page online](/guides/place-to-code/#put-your-page-online) and open it on a phone. The "See in AR" button only shows up on devices that can do it, so you won't see it on a computer.
 
 ## TinkerCAD Models
 
@@ -261,7 +196,7 @@ You should then see this screen.
 
 Then click Create New Design. Here I created a simple box model. You can make anything you want.
 
-![Example TinkerCAD Model](https://cdn.hackclub.com/01a2b67b-f4bd-78f3-a25f-b40523b55603/0unknown.png)
+![Example TinkerCAD Model](https://cdn.hackclub.com/01a2b5be-6545-7bf6-ad59-a3fa0fbd4fcb/0unknown.png)
 
 After you're done with your model click the export button on the top right.
 
@@ -271,22 +206,22 @@ Then pick the .glb option and download it.
 
 ![Download Section Image](https://cdn.hackclub.com/01a2b488-8885-7d26-be2b-ac70701b1287/0unknown.png)
 
-Now that you have downloaded your model, you can upload your model to EchoAR by following the instructions in the `Setting up EchoAR Account and Uploading Models to EchoAR` section.
+Now that you have downloaded your model, add the file to your project and give it a block of its own in the `models` object.
 
 ## Finished Product
 
 Voila!! You finished! If you are a little confused with something, please feel free to dm me on the HackClub Slack, `@aadit`.
 
-![Congratulations image](https://cdn.hackclub.com/01a2b67c-037b-7ed3-a32a-ed403698ed3b/0unknown.png)
+![Congratulations image](https://cdn.hackclub.com/01a2b5be-748b-78fd-92c2-a3d9591ef6dd/0unknown.png)
 
 ## Hacking
 
 Here are some things which you can do:
 
-1. Switch the AR Model every 10 seconds. Here's an [example](https://repl.it/@aaditgupta21/EchoAR-Switch-Every-Ten-Seconds) of one I made.
+1. Switch the model every 10 seconds. [`setInterval`](https://developer.mozilla.org/en-US/docs/Web/API/Window/setInterval) runs a function again and again.
 
-2. Make a function that would switch the model randomly. Here is the [code](https://repl.it/@aaditgupta21/EchoAR-Model-Random) for mine.
+2. Make a function that would switch the model randomly.
 
-3. Create an `Add` Button, to add 3D Models from the frontend. Here's an [example](https://repl.it/@aaditgupta21/EchoAR-Add-Button) of mine.
+3. Create an `Add` button, to add 3D models from the page itself.
 
 Once you have made your own hack of this project, share it in `#ship` channel on the HackClub slack, or dm it to me `@aadit`. I would love to see your cool project!

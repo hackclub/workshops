@@ -5,7 +5,7 @@ topics: [Hardware]
 difficulty: advanced
 time: "15+ hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/flightcontroller.md
-license: "No license in the source repo"
+license: none
 ysws: twisted
 ---
 
@@ -216,7 +216,7 @@ This code basically calls the `easyeda2kicad.py` library for every line that is 
 
 Now after creating both of those files, in your favorite IDE, edit `lcsc.txt` with the part numbers of the chips that you are going to use.
 
-For example, let's say I want to add a USB-C port from LCSC. Go to [`www.lcsc.com`](www.lcsc.com) and search for USB-C.
+For example, let's say I want to add a USB-C port from LCSC. Go to [`www.lcsc.com`](https://www.lcsc.com) and search for USB-C.
 
 ![LCSC Search](https://cdn.hackclub.com/01a2b496-a8d8-7b1c-be8e-bac9b2b3c323/6d46cca468d8ed4fca37d81d019dec3b15a68818_lcsc.webp)
 
@@ -740,11 +740,11 @@ Before continuing on to the PCB, we have to `Assign Footprints` which basically 
 
 Click on this button to open the footprint selection screen:
 
-![alt text](https://cdn.hackclub.com/01a2b499-07e8-7df9-9774-e900468e2f1d/47bd7fde766bb2c548baa32176a3533c3103db33_footprint_assignment_button.webp)
+![The Assign Footprints button in KiCad's toolbar](https://cdn.hackclub.com/01a2b499-07e8-7df9-9774-e900468e2f1d/47bd7fde766bb2c548baa32176a3533c3103db33_footprint_assignment_button.webp)
 
 The lines in yellow are components whose footprints we have to assign:
 
-![alt text](https://cdn.hackclub.com/01a2b499-1109-73fd-8413-26c3e3ec9b8c/1cb8be2bf72a5f041a41b00fd790e0ffd0edd4ce_footprint_assignment_list.webp)
+![The Assign Footprints window with the unassigned parts in yellow](https://cdn.hackclub.com/01a2b499-1109-73fd-8413-26c3e3ec9b8c/1cb8be2bf72a5f041a41b00fd790e0ffd0edd4ce_footprint_assignment_list.webp)
 
 But since it's mainly resistors and capacitors, that makes it a lot easier.
 Since we're designing a flight controller, this has to be as small as possible, so I am going to be choosing the smallest footprints I can (while staying within good practices). The smaller the footprint, the more it can heat up and the less it can tolerate (for resistors and capacitors). A rule of thumb that I go by is any resistors under 80K I assign a 0201 footprint, over that and it's 0402. For capacitors, any `bulk capacitors` (capacitors that have high values like 4.7 µF or 10 µF) I usually assign 0402. Any bigger than 10 µF and I assign 0805, but it depends on the datasheet of the component. Under the application and implementation section there is usually a table that specifies which footprints/components to use. 
@@ -752,22 +752,22 @@ Since we're designing a flight controller, this has to be as small as possible, 
 
 Now all that's left is to finish adding the footprints for these symbols:
 
-![alt text](https://cdn.hackclub.com/01a2b499-1ad7-7a42-b1e8-55acabd5dd99/42be801f6fc4d7af4b65337780ca1afb4b01a196_footprint_remaining_symbols.webp)
+![The parts that still need a footprint](https://cdn.hackclub.com/01a2b499-1ad7-7a42-b1e8-55acabd5dd99/42be801f6fc4d7af4b65337780ca1afb4b01a196_footprint_remaining_symbols.webp)
 
 For the LED, I am going to have it in a 0402 package. And for the headers, I am going to use these footprints (basically the standard headers for jumper cables):
 
-![alt text](https://cdn.hackclub.com/01a2b499-24e8-775f-9472-4fd1cc7fa3b1/f8246043724ffe459aa341c245cff08d1e198467_header_footprints.webp)
+![The header footprints filled in](https://cdn.hackclub.com/01a2b499-24e8-775f-9472-4fd1cc7fa3b1/f8246043724ffe459aa341c245cff08d1e198467_header_footprints.webp)
 
 The inductors are a bit trickier. For this, you're gonna have to go into the datasheet and see where it says the size:
 
-![alt text](https://cdn.hackclub.com/01a2b499-2ebc-757e-a66d-6373ad80d7ab/d8449e733e2ae102ba2db187f6254531169b35b5_inductor_datasheet_size.webp)
+![The 3.3V buck converter with its inductor and capacitors](https://cdn.hackclub.com/01a2b499-2ebc-757e-a66d-6373ad80d7ab/d8449e733e2ae102ba2db187f6254531169b35b5_inductor_datasheet_size.webp)
 
 For that `5.6uH` inductor, I am going to be using `C18236327` (LCSC Part Number).
 
 
 For the 5V buck-boost, I am going to be using `C3033018`. I also noticed that I had the inductor value wrong from the datasheet. **THIS IS WHY DOUBLE CHECKING IS IMPORTANT:**
 
-![alt text](https://cdn.hackclub.com/01a2b499-38ae-7da8-8ddb-02e9f1fa3bc7/f5c011b94dcb8880132b1bfbf4c25f4e2ada8786_inductor_value_correction.webp)
+![The capacitors and inductor of the 5V converter](https://cdn.hackclub.com/01a2b499-38ae-7da8-8ddb-02e9f1fa3bc7/f5c011b94dcb8880132b1bfbf4c25f4e2ada8786_inductor_value_correction.webp)
 
 For the final inductor in the battery charging IC, I am going to use `C435392`.
 
@@ -780,15 +780,15 @@ Now go to the PCB section in KiCad. There's a button at the top of the schematic
 
 Then to import all of our components from the schematic, we hit this button:
 
-![alt text](https://cdn.hackclub.com/01a2b499-40b6-7df4-b95f-4ce7f7053387/5c74ad43a8d12b6293d3d5c8a165571429b15d21_pcb_import_button.webp)
+![The Update PCB from Schematic button](https://cdn.hackclub.com/01a2b499-40b6-7df4-b95f-4ce7f7053387/5c74ad43a8d12b6293d3d5c8a165571429b15d21_pcb_import_button.webp)
 
 A screen should pop up:
 
-![alt text](https://cdn.hackclub.com/01a2b499-48a7-709c-9104-c7b345504f09/38d7e9aa0d1f121cdd315f49eea2970d624b423c_pcb_update_from_schematic.webp)
+![The Update PCB from Schematic window without errors or warnings](https://cdn.hackclub.com/01a2b499-48a7-709c-9104-c7b345504f09/38d7e9aa0d1f121cdd315f49eea2970d624b423c_pcb_update_from_schematic.webp)
 
 There should be no errors or warnings. Then press Update PCB to import everything from the schematic.
 
-![alt text](https://cdn.hackclub.com/01a2b499-4f35-7307-91e7-ec0c0cc3e3b3/acc124764d7af00c01c48aab5526f883f428efbc_pcb_components_imported.webp)
+![All the parts on top of each other after the import](https://cdn.hackclub.com/01a2b499-4f35-7307-91e7-ec0c0cc3e3b3/acc124764d7af00c01c48aab5526f883f428efbc_pcb_components_imported.webp)
 
 Now comes the fun part, part placement!
 
@@ -798,7 +798,7 @@ A `PCB` (Printed Circuit Board) is a board used to mechanically support and elec
 
 In KiCad, if you look to the right, it shows the different layers:
 
-![alt text](https://cdn.hackclub.com/01a2b499-57c3-7c87-b0ec-f7a3a910a8ae/5e8975a52959dff20a3e83a73cd1b9c36cede118_pcb_layers_panel.webp)
+![The layer list in the PCB Editor](https://cdn.hackclub.com/01a2b499-57c3-7c87-b0ec-f7a3a910a8ae/5e8975a52959dff20a3e83a73cd1b9c36cede118_pcb_layers_panel.webp)
 
 `F.Cu` and `B.Cu` (Front Copper and Back Copper) are our copper layers (denoted by the `.Cu`). The only other layers that are important to us are `F/B.Silkscreen` and `Edge.Cuts`. The silkscreen layers allow us to put text/images and is usually that white text that you find on any PCB. `Edge.Cuts` is the layer for the edges of the board (e.g., where JLCPCB will cut to make the outline). For now we will focus on the copper layers and routing. We can add more copper layers later in the board settings.
 
@@ -810,65 +810,65 @@ I personally have always relied on this one trick to route my PCBs and it has al
 
 Starting with USB-C, go to the schematic and select the USB-C section:
 
-![alt text](https://cdn.hackclub.com/01a2b499-601c-7c69-ba62-7515ed3781df/a84b22f03308e15d2e999dd0c2f0c62e3386d37d_schematic_usbc_selection.webp)
+![The USB-C section of the schematic](https://cdn.hackclub.com/01a2b499-601c-7c69-ba62-7515ed3781df/a84b22f03308e15d2e999dd0c2f0c62e3386d37d_schematic_usbc_selection.webp)
 
 Then going back to the PCB editor, you should see that the connector and its parts are selected. Then drag them off to one side.
 
-![alt text](https://cdn.hackclub.com/01a2b499-68c1-7e44-9335-91a82dfd6fc2/bf96d2f4b657f7c458e53cf5cad485d0d5afd551_pcb_usbc_components_placed.webp)
+![The USB-C parts moved away from the rest](https://cdn.hackclub.com/01a2b499-68c1-7e44-9335-91a82dfd6fc2/bf96d2f4b657f7c458e53cf5cad485d0d5afd551_pcb_usbc_components_placed.webp)
 
 Do the same for each of the sections and after you've done that you should get something like this: 
 
-![alt text](https://cdn.hackclub.com/01a2b499-7211-79d7-a287-6cb9477bcbc3/51cd3927e5619231b3af5cd9604d8cd486de681a_pcb_all_groups_separated.webp)
+![All the parts split into groups around the microcontroller](https://cdn.hackclub.com/01a2b499-7211-79d7-a287-6cb9477bcbc3/51cd3927e5619231b3af5cd9604d8cd486de681a_pcb_all_groups_separated.webp)
 
 Now go section by section and place the components close to where they're supposed to be connected. Make sure to place decoupling capacitors close to the pins that they need to decouple or they won't work.
 
 Example of the USB-C connector:
 
-![alt text](https://cdn.hackclub.com/01a2b499-7b40-7c63-a01a-cc09853aa9be/3b629c240ec77ab266a3a0afa108f11405ccf7c3_pcb_usbc_layout_example.webp)
+![The USB-C connector with its two resistors close by](https://cdn.hackclub.com/01a2b499-7b40-7c63-a01a-cc09853aa9be/3b629c240ec77ab266a3a0afa108f11405ccf7c3_pcb_usbc_layout_example.webp)
 
 I placed the resistors close to the pins that they need to decouple and in a good orientation so that I can connect that ground pin easily.
 
 For the 3.3V Buck converter I routed it like this:
 
-![alt text](https://cdn.hackclub.com/01a2b499-84e4-7ade-9287-482094d3478b/6b75e5537f105b5c5353c57aed6bc4d04d905716_pcb_3v3_buck_initial.webp)
+![The parts of the 3.3V converter placed close together](https://cdn.hackclub.com/01a2b499-84e4-7ade-9287-482094d3478b/6b75e5537f105b5c5353c57aed6bc4d04d905716_pcb_3v3_buck_initial.webp)
 
 But now I'm realizing that the components I chose are too small so I am going to make the capacitors and resistors a bit bigger:
 
-![alt text](https://cdn.hackclub.com/01a2b499-8ea9-7ad0-93f5-ad3b7cc77be4/ec4820e3eabc124f44d0fae69a5be5e72f6fb5d0_pcb_3v3_buck_adjusted.webp)
+![The same parts with larger capacitors and resistors](https://cdn.hackclub.com/01a2b499-8ea9-7ad0-93f5-ad3b7cc77be4/ec4820e3eabc124f44d0fae69a5be5e72f6fb5d0_pcb_3v3_buck_adjusted.webp)
 
 Ignore the silkscreen for now (the yellow) we are going to come back to that later.
 
 Continue on for each of the chips. For example, here is how I placed the 5V buck-boost converter:
 
-![alt text](https://cdn.hackclub.com/01a2b499-9952-70f8-b867-05a9c0bf408c/803dc0894d23718ebdefc5765b7360d2ded21e1b_pcb_5v_buck_boost_layout.webp)
+![The parts of the 5V converter placed close together](https://cdn.hackclub.com/01a2b499-9952-70f8-b867-05a9c0bf408c/803dc0894d23718ebdefc5765b7360d2ded21e1b_pcb_5v_buck_boost_layout.webp)
 
 As you can see, the capacitors are close to the pin and to each other, and all of the components I have placed in a way where I can create easy connections like so:
 
-![alt text](https://cdn.hackclub.com/01a2b499-a2fa-720f-a9e2-ebb294680dc9/188b44883ac680256966226baef217e27d79acf7_pcb_5v_buck_boost_routed.webp)
+![The 5V converter with its traces](https://cdn.hackclub.com/01a2b499-a2fa-720f-a9e2-ebb294680dc9/188b44883ac680256966226baef217e27d79acf7_pcb_5v_buck_boost_routed.webp)
 
 Moving on to the battery charger:
 
-![alt text](https://cdn.hackclub.com/01a2b499-aa53-70c6-be19-437575183a38/c50c289127f6626e398e1dd93f156aa9239ca0dc_pcb_battery_charger_layout.webp)
+![The battery charger with its parts around it](https://cdn.hackclub.com/01a2b499-aa53-70c6-be19-437575183a38/c50c289127f6626e398e1dd93f156aa9239ca0dc_pcb_battery_charger_layout.webp)
 
 Crystals:
-![alt text](https://cdn.hackclub.com/01a2b499-b23e-7d2d-ad44-e5463c51028e/76f227974fe3d2b921e392e30138a33b9446e04f_pcb_crystals_layout.webp)
+![The two crystals with their capacitors](https://cdn.hackclub.com/01a2b499-b23e-7d2d-ad44-e5463c51028e/76f227974fe3d2b921e392e30138a33b9446e04f_pcb_crystals_layout.webp)
 
 microSD Card:
 
-![alt text](https://cdn.hackclub.com/01a2b499-b9a3-7b9f-b6cc-6cc6fd5b7c68/41d6114e338889ba5d63748b70cfa9f866ba72e4_pcb_microsd_layout.webp)
+![The microSD card slot with its resistors](https://cdn.hackclub.com/01a2b499-b9a3-7b9f-b6cc-6cc6fd5b7c68/41d6114e338889ba5d63748b70cfa9f866ba72e4_pcb_microsd_layout.webp)
 
 For the STM32/microcontroller, it's a personal preference of mine to rotate it 45 degrees so that it's "easier" (subjectively) to route later. You can change this by editing the `orientation` property:
 
-![alt text](https://cdn.hackclub.com/01a2b499-c2b6-7c29-a6e7-dc2b396a801a/8c1f0de5244fd0ec0d7717ce06b3c9b516a39b67_pcb_stm32_orientation.webp)
+![The orientation of the microcontroller set to 45 degrees](https://cdn.hackclub.com/01a2b499-c2b6-7c29-a6e7-dc2b396a801a/8c1f0de5244fd0ec0d7717ce06b3c9b516a39b67_pcb_stm32_orientation.webp)
 
 Also for these decoupling caps:
-![alt text](https://cdn.hackclub.com/01a2b499-cd07-7ff7-aef2-690885e29a4f/76502c959ad4635ccd32438fe04be6963847d750_pcb_bulk_decoupling_caps.webp)
+![Three 1 uF capacitors and one 10 uF capacitor between 3.3V and ground](https://cdn.hackclub.com/01a2b499-cd07-7ff7-aef2-690885e29a4f/76502c959ad4635ccd32438fe04be6963847d750_pcb_bulk_decoupling_caps.webp)
 
 I changed the sizes to be 0402 as they are bulk decoupling capacitors and should always be a bit bigger than the normal ones.
 
 After laying out the decoupling capacitors for the STM32, it looks like this:
 
-![alt text](https://cdn.hackclub.com/01a2b499-d5eb-7c19-9ded-f9179636504b/5dfeaa33d4b381d5c84d2e703e40e1cc59e76e8a_pcb_stm32_decoupling_layout.webp)
+![The microcontroller at a 45 degree angle with its capacitors around it](https://cdn.hackclub.com/01a2b499-d5eb-7c19-9ded-f9179636504b/5dfeaa33d4b381d5c84d2e703e40e1cc59e76e8a_pcb_stm32_decoupling_layout.webp)
 
 That one capacitor that is by itself on the right is the big 10 µF capacitor that I plan on laying out later depending on where the 3.3V is coming from.
 
@@ -876,17 +876,17 @@ That one capacitor that is by itself on the right is the big 10 µF capacitor th
 
 After you're done laying out all of the `passive components` (resistors, inductors, capacitors, etc.) and their respective ICs, it's time to layout each of those groups on the board.
 
-![alt text](https://cdn.hackclub.com/01a2b499-e0d3-7ebf-a129-4f069f867351/dc1f136a2df1a4ca28bcb8c33d55769bf3cb4857_pcb_initial_board_layout.webp)
+![All the finished groups around the microcontroller](https://cdn.hackclub.com/01a2b499-e0d3-7ebf-a129-4f069f867351/dc1f136a2df1a4ca28bcb8c33d55769bf3cb4857_pcb_initial_board_layout.webp)
 
 Here's what my "board" layout is and I'm going to play around with the placement of each of the groups before routing to make it more compact.
 
 **TIP**
-![alt text](https://cdn.hackclub.com/01a2b499-eb37-7223-80cb-4771619b3fbe/92272445077cc29c87fd74e989962ff542e9123c_pcb_group_components_tip.webp)
+![The right-click menu with Grouping and Group Items](https://cdn.hackclub.com/01a2b499-eb37-7223-80cb-4771619b3fbe/92272445077cc29c87fd74e989962ff542e9123c_pcb_group_components_tip.webp)
 It may be helpful to literally group them in KiCad to move them around easier.
 
 After a bit of laying out and thinking I came up with this:
 
-![alt text](https://cdn.hackclub.com/01a2b499-f485-7191-922c-3564471ba5fa/3ef2a6374abc23e6a60bff482baacbaf339947b9_pcb_final_layout_organized.webp)
+![All the parts placed together in a compact layout](https://cdn.hackclub.com/01a2b499-f485-7191-922c-3564471ba5fa/3ef2a6374abc23e6a60bff482baacbaf339947b9_pcb_final_layout_organized.webp)
 
 The battery charger is close to VBUS and then VSYS has an easy path through to the 3.3V buck converter and 5V buck-boost. The battery connector is also on that side. On the top is the microSD card with a connection to the STM32 directly under it. On the top left are the buttons for boot and reset and also the 2 clocks. On the bottom left is the IMU that is kept separated from the rest to reduce noise (happened by accident lol) and the STM32 in the middle whose USB DP and DN pins are inline with the USB-C port.
 
@@ -894,37 +894,37 @@ You don't have to use this exact layout but try to have one that's "organized".
 
 Now after defining the layout, go to the `Edge.Cuts` layer and create a rectangle with the tool on the side:
 
-![alt text](https://cdn.hackclub.com/01a2b499-fcb3-7e79-a1ed-3e8f625bfd33/2f8a0dea520b2ac94f1f2f45f5c41641d1f7ba56_pcb_edge_cuts_tool.webp)
+![The Draw Rectangles button and the Edge.Cuts layer](https://cdn.hackclub.com/01a2b499-fcb3-7e79-a1ed-3e8f625bfd33/2f8a0dea520b2ac94f1f2f45f5c41641d1f7ba56_pcb_edge_cuts_tool.webp)
 
 This will be the PCB outline.
 
-![alt text](https://cdn.hackclub.com/01a2b49a-05c9-7837-8e0d-c66dd5609289/448816c6d568b80d56df0a55174900900238a363_pcb_board_outline_drawn.webp)
+![The board outline drawn around the parts](https://cdn.hackclub.com/01a2b49a-05c9-7837-8e0d-c66dd5609289/448816c6d568b80d56df0a55174900900238a363_pcb_board_outline_drawn.webp)
 
-![alt text](https://cdn.hackclub.com/01a2b49a-0f96-79b6-8507-90540256613e/a0be299721829a198f4767003db2bde317e1fe49_pcb_board_dimensions.webp)
+![The outline's size: 40 by 46 mm](https://cdn.hackclub.com/01a2b49a-0f96-79b6-8507-90540256613e/a0be299721829a198f4767003db2bde317e1fe49_pcb_board_dimensions.webp)
 When I originally created the board size to cover all of the parts, it had a size of 42.7mm x 47.8 mm so I decided to round it to 40mm x 46mm (optional). After creating the board outline, you may need to shuffle some stuff around for it to fit. It's good practice to put the USB-C connector hanging out a bit so that you have space to plug in the cable like so:
 
-![alt text](https://cdn.hackclub.com/01a2b49a-190a-784f-a86c-d001ac58b954/a8d0756383184e8dfe1608b29c6214f451bf6638_pcb_usbc_overhang.webp)
+![The USB-C connector sticking out over the edge of the board](https://cdn.hackclub.com/01a2b49a-190a-784f-a86c-d001ac58b954/a8d0756383184e8dfe1608b29c6214f451bf6638_pcb_usbc_overhang.webp)
 
 After organizing it, look at the board in the 3D viewer to get a good feel for how the components are going to look. Don't worry if the silkscreen/3D models look terrible for now, we will fix that at the end.
 
-![alt text](https://cdn.hackclub.com/01a2b49a-2082-7a2e-b61b-e43a263d4440/5d9e172b022b401c32c22f828ad2da025c2590c1_pcb_3d_view_top.webp)
+![The 3D Viewer button in KiCad's toolbar](https://cdn.hackclub.com/01a2b49a-2082-7a2e-b61b-e43a263d4440/5d9e172b022b401c32c22f828ad2da025c2590c1_pcb_3d_view_top.webp)
 
-![alt text](https://cdn.hackclub.com/01a2b49a-28c4-7264-9509-bbfcd6805929/fd2612614f050ddaf3424b4a6970b447ff157a89_pcb_3d_view_side.webp)
+![The 3D view of the flight controller](https://cdn.hackclub.com/01a2b49a-28c4-7264-9509-bbfcd6805929/fd2612614f050ddaf3424b4a6970b447ff157a89_pcb_3d_view_side.webp)
 
 ## Routing
 
 Before we start routing, let's configure the `Design Rules`. These are rules that KiCad has to impose certain restrictions like spacing between components and track width and via size, among other things. It is also where we can add default sizes for `vias` (holes that connect tracks between layers) and `tracks` (copper lines that connect components).
 
 Go to the `Pre-defined Sizes` section:
-![alt text](https://cdn.hackclub.com/01a2b49a-3170-7acd-9db5-00ab6b6399e5/8d91bc46653535a8416d3165bc3cff5bef3da659_pcb_predefined_sizes.webp)
+![The Pre-defined Sizes page of the Board Setup window](https://cdn.hackclub.com/01a2b49a-3170-7acd-9db5-00ab6b6399e5/8d91bc46653535a8416d3165bc3cff5bef3da659_pcb_predefined_sizes.webp)
 
 I am going to add `0.6mm`, `0.4mm` and `0.2mm` track widths. For vias, I usually go with vias that have `0.6mm Diameter / 0.3mm Hole` and `0.4 Diameter / 0.2mm Hole`.
 
 Now after that we have to edit the `constraints` of the board so that KiCad doesn't throw an error when we try to place them. Go to the `Board Setup` and then `Constraints`.
 
-![alt text](https://cdn.hackclub.com/01a2b49a-3abd-75bc-8ab6-63fa4d8b4a87/1aadb0c0da8763f5512198ce4104451067d8ac24_pcb_board_setup_constraints.webp)
+![The Board Setup button in the PCB Editor](https://cdn.hackclub.com/01a2b49a-3abd-75bc-8ab6-63fa4d8b4a87/1aadb0c0da8763f5512198ce4104451067d8ac24_pcb_board_setup_constraints.webp)
 
-![alt text](https://cdn.hackclub.com/01a2b49a-4327-7e92-a061-ba2ec0a5a10c/151af206137f6852dc0e64675b698ed13e723c66_pcb_constraints_settings.webp)
+![The Constraints page of the Board Setup window](https://cdn.hackclub.com/01a2b49a-4327-7e92-a061-ba2ec0a5a10c/151af206137f6852dc0e64675b698ed13e723c66_pcb_constraints_settings.webp)
 
 Here we are going to change a couple of settings due to the size of our board. We need to be able to place smaller vias and traces, so change the `Minimum via diameter` to `0.4mm` and the `Minimum through hole` to `0.2mm`. After that's done, click OK and you can start routing!
 
@@ -936,19 +936,19 @@ Basically connect each of the pads to their connections and try to use as few vi
 
 Starting with the USB-C data lines, these are what's known as a `differential pair`, so they have to be the same length as they carry a signal that needs to be in sync with the other and the only way for that to happen is if they're the same length. Start connecting them like so:
 
-![alt text](https://cdn.hackclub.com/01a2b49a-4dc0-7fca-9037-10afc68f4443/5007b05f91d2c46e7748ab71fafc4dd2392e53ae_pcb_usb_differential_start.webp)
+![The two USB_DN pads joined together, and the two USB_DP pads joined together](https://cdn.hackclub.com/01a2b49a-4dc0-7fca-9037-10afc68f4443/5007b05f91d2c46e7748ab71fafc4dd2392e53ae_pcb_usb_differential_start.webp)
 
 Then go to `Route > Route Differential Pair` 
-![alt text](https://cdn.hackclub.com/01a2b49a-574c-71d3-816d-262e374900a6/e3044760e0daa41c1c2f93a840b88a1a24e39881_pcb_route_differential_pair_menu.webp)
+![KiCad's Route menu with Route Differential Pair selected](https://cdn.hackclub.com/01a2b49a-574c-71d3-816d-262e374900a6/e3044760e0daa41c1c2f93a840b88a1a24e39881_pcb_route_differential_pair_menu.webp)
 and then click on the USB_DP to the far right:
-![alt text](https://cdn.hackclub.com/01a2b49a-5f2e-744c-aaad-f10724d264b3/f9bda1da977a8f5bbd12305a27a8ade3f0bda3a8_pcb_usb_differential_routing.webp)
+![The USB data lines routed next to each other to the microcontroller](https://cdn.hackclub.com/01a2b49a-5f2e-744c-aaad-f10724d264b3/f9bda1da977a8f5bbd12305a27a8ade3f0bda3a8_pcb_usb_differential_routing.webp)
 Then route it to the STM32. That's basically the only component that needs differential routing.
 
 Moving on, just some general tips. I personally like to use `0.6mm` or `0.4mm` width for power stuff, mainly anything that runs either 5V (0.6mm) or 3.3V (0.4mm), and you can change the track width or via size from these drop downs at the top.
 
-![alt text](https://cdn.hackclub.com/01a2b49a-6863-70e8-9df5-ed52e3354740/17ab1fcc961849b7c96f3142f1cb00eadc32fe91_pcb_track_width_dropdown.webp)
+![The track width menu with 0.6 mm selected](https://cdn.hackclub.com/01a2b49a-6863-70e8-9df5-ed52e3354740/17ab1fcc961849b7c96f3142f1cb00eadc32fe91_pcb_track_width_dropdown.webp)
 
-![alt text](https://cdn.hackclub.com/01a2b49a-7099-7033-a543-24f81fd46d1a/531b3f680cbc585654d518cdafe03b0a691225dd_pcb_via_size_dropdown.webp)
+![A wide trace from the battery pin](https://cdn.hackclub.com/01a2b49a-7099-7033-a543-24f81fd46d1a/531b3f680cbc585654d518cdafe03b0a691225dd_pcb_via_size_dropdown.webp)
 
 I also like to do the same as in the layout where I route all of the passive components to their respective ICs before then routing those groups together. For example, routing the decoupling capacitors to the IMU before connecting it to the STM32:
 
@@ -968,92 +968,92 @@ Sometimes for VBUS on USB-C or any other component, you might have vias that can
 
 If KiCad doesn't let you place a via on a pad for whatever reason, you can edit the clearance in `Board Setup > Net Classes`. I set it to 0.15, but try not to set it any lower as the minimum for JLCPCB is `0.1mm`: 
 
-![alt text](https://cdn.hackclub.com/01a2b49a-a094-794a-a4a6-31f432b00cf4/ce45b43a0986bfd9f7c09d50e6264f37e2999a2f_pcb_net_classes_clearance.webp)
+![A trace that is too close to the pad next to it, shown in green](https://cdn.hackclub.com/01a2b49a-a094-794a-a4a6-31f432b00cf4/ce45b43a0986bfd9f7c09d50e6264f37e2999a2f_pcb_net_classes_clearance.webp)
 
-![alt text](https://cdn.hackclub.com/01a2b49a-a904-7ec1-81aa-17892c900825/907eb54dbe539772ada718d0a0494d23abd6ada0_pcb_via_on_pad_placed.webp)
+![The Net Classes page with a clearance of 0.15 mm](https://cdn.hackclub.com/01a2b49a-a904-7ec1-81aa-17892c900825/907eb54dbe539772ada718d0a0494d23abd6ada0_pcb_via_on_pad_placed.webp)
 
 
 This is how I routed the Battery charger:
-![alt text](https://cdn.hackclub.com/01a2b49a-b374-7123-81f6-59ce6ba03104/f01878d60b3499c1f3119d121367adc095038a66_pcb_battery_charger_routed.webp)
+![The battery charger with its traces](https://cdn.hackclub.com/01a2b49a-b374-7123-81f6-59ce6ba03104/f01878d60b3499c1f3119d121367adc095038a66_pcb_battery_charger_routed.webp)
 
 See how I used wider traces for power lines and thinner traces for the other pins. I plan on wiring the I2C lines and INT pins connecting to the BMP580 like so:
 
-![alt text](https://cdn.hackclub.com/01a2b49a-bc08-792b-8b07-1e6276abbf12/c03529ba4eee753126b6da05aa60ca9f3615b498_pcb_bmp580_i2c_routing.webp)
+![The I2C and INT lines on the back of the board](https://cdn.hackclub.com/01a2b49a-bc08-792b-8b07-1e6276abbf12/c03529ba4eee753126b6da05aa60ca9f3615b498_pcb_bmp580_i2c_routing.webp)
 
 I connected them to the STM32 through the underside to save space (very useful sometimes). Also, I hid the silkscreen layer so that I can route easier.
 
 Then routed the microSD card:
 
-![alt text](https://cdn.hackclub.com/01a2b49a-c53c-7795-9ca5-e2a9dc122f92/2f7a053291e85d75db06de364503279d2fb4ecee_pcb_microsd_routed.webp)
+![The microSD card slot connected through the back of the board](https://cdn.hackclub.com/01a2b49a-c53c-7795-9ca5-e2a9dc122f92/2f7a053291e85d75db06de364503279d2fb4ecee_pcb_microsd_routed.webp)
 
 Then finally I routed the 3.3V line, using 0.6mm tracks and then branching off into smaller 0.3mm tracks to connect to the different ICs.
 
 **REMEMBER THAT THE 3.3V MUST GO THROUGH THE DECOUPLING CAPACITORS FIRST BEFORE REACHING THE PIN LIKE SO:**
-![alt text](https://cdn.hackclub.com/01a2b49a-cfcd-7882-a5ad-13906f898cd2/3b489d22eedc68b7b8af7e759accc98384f6952d_pcb_3v3_through_decoupling_caps.webp)
+![The 3.3V trace goes through the capacitor first, then to the pin](https://cdn.hackclub.com/01a2b49a-cfcd-7882-a5ad-13906f898cd2/3b489d22eedc68b7b8af7e759accc98384f6952d_pcb_3v3_through_decoupling_caps.webp)
 
 After routing your board should look something like this:
 
-![alt text](https://cdn.hackclub.com/01a2b49a-d8e0-73c0-86e9-132e84b752a4/6123dcda724abdbe564862cfd59c388e0b517837_pcb_all_routed_complete.webp)
+![The board with all its traces](https://cdn.hackclub.com/01a2b49a-d8e0-73c0-86e9-132e84b752a4/6123dcda724abdbe564862cfd59c388e0b517837_pcb_all_routed_complete.webp)
 
 Now we are going to add the ground pours. This is so that we don't have to manually connect all of the ground pads and it also helps with interference and noise across the board.
 
 Go to the right and click on `Draw filled zones` and click on one corner and a window should pop up:
 
-![alt text](https://cdn.hackclub.com/01a2b49a-e2c1-7386-96f6-299d27f0a802/c3f4c371c8fd4741834a16bd88776552bde60f16_pcb_ground_pour_settings.webp)
+![The Copper Zone Properties window with the GND net selected](https://cdn.hackclub.com/01a2b49a-e2c1-7386-96f6-299d27f0a802/c3f4c371c8fd4741834a16bd88776552bde60f16_pcb_ground_pour_settings.webp)
 
 Here you need to select both layers of copper and select the GND net. Then you need to change the clearance and minimum width to both 0.2mm and also change the `Pad connection` to `Solid` or `Thermal reliefs`. Solid allows the ground plane to connect to the pads better but Thermal reliefs is good if you need to solder/fix the board as the solid ground plane makes it difficult to heat up specific components. For this tutorial I am going to use `Solid` but feel free to use `Thermal reliefs` if you want to be able to solder it later. Press OK and start creating the zone like so:
 
-![alt text](https://cdn.hackclub.com/01a2b49a-ebf3-70ee-a11b-ebc0d579e44f/cc3274a0944f55f82864c3bea41ba4661f439a0e_pcb_ground_pour_outline.webp)
+![Drawing the ground zone around the board](https://cdn.hackclub.com/01a2b49a-ebf3-70ee-a11b-ebc0d579e44f/cc3274a0944f55f82864c3bea41ba4661f439a0e_pcb_ground_pour_outline.webp)
 
 You want it to look something like this:
 
-![alt text](https://cdn.hackclub.com/01a2b49a-ebf3-70ee-a11b-ebc0d579e44f/cc3274a0944f55f82864c3bea41ba4661f439a0e_pcb_ground_pour_outline.webp)
+![Drawing the ground zone around the board](https://cdn.hackclub.com/01a2b49a-ebf3-70ee-a11b-ebc0d579e44f/cc3274a0944f55f82864c3bea41ba4661f439a0e_pcb_ground_pour_outline.webp)
 
 Then press `b` on your keyboard and it should fill the zone automatically (`Ctrl-b` to clear them).
 
-![alt text](https://cdn.hackclub.com/01a2b49a-f51e-7bf4-b674-eba799999899/e859b4408e82c40d7110b84e302d63c6321d0211_pcb_ground_pour_complete.webp)
+![The outline of the ground zone around the whole board](https://cdn.hackclub.com/01a2b49a-f51e-7bf4-b674-eba799999899/e859b4408e82c40d7110b84e302d63c6321d0211_pcb_ground_pour_complete.webp)
 
 Now you should check if you have any `ratlines` (blue lines that signal unconnected pins) and fix them. In my case, I forgot to connect the servos so I will do that now.
 
 Now you need to check if there are any holes that don't have any ground plane and add a `stitching via` (via that connects ground/power planes to cover everything) like so:
 
-![alt text](https://cdn.hackclub.com/01a2b49a-ff39-71e5-a764-eb88faf89dd4/7f4ea2670025d1c5407cfa5b9f8970bd26e693bd_pcb_stitching_via_location.webp)
+![An area without a ground plane next to C9](https://cdn.hackclub.com/01a2b49a-ff39-71e5-a764-eb88faf89dd4/7f4ea2670025d1c5407cfa5b9f8970bd26e693bd_pcb_stitching_via_location.webp)
 
-![alt text](https://cdn.hackclub.com/01a2b49b-0895-793c-8a87-c158673c7b6f/0489a1ccd8b17372d37ac83946b4439ebb4ba2c3_pcb_stitching_via_placed.webp)
+![The same area with a stitching via](https://cdn.hackclub.com/01a2b49b-0895-793c-8a87-c158673c7b6f/0489a1ccd8b17372d37ac83946b4439ebb4ba2c3_pcb_stitching_via_placed.webp)
 
 You also might see a ratline connecting a piece of the ground plane. This usually means that you need a stitching via in that area.
 
-![alt text](https://cdn.hackclub.com/01a2b49b-1201-788d-92f6-d599f65caff4/703ebc948aacf286334890e817b472366d6ff5b0_pcb_ground_plane_disconnected.webp)
+![A ratline to a piece of the ground plane that isn't connected](https://cdn.hackclub.com/01a2b49b-1201-788d-92f6-d599f65caff4/703ebc948aacf286334890e817b472366d6ff5b0_pcb_ground_plane_disconnected.webp)
 
 As you can see, the ground plane connecting to Pin 18 isn't connected to the rest of the ground plane, so we need to add a stitching via there like so:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-1999-7164-9aa9-bee68ae081c9/ec259459e9e0e4c3d3ec97dab4e053765ff8d524_pcb_ground_plane_connected.webp)
+![The same piece connected with a stitching via](https://cdn.hackclub.com/01a2b49b-1999-7164-9aa9-bee68ae081c9/ec259459e9e0e4c3d3ec97dab4e053765ff8d524_pcb_ground_plane_connected.webp)
 
 **SUPER IMPORTANT: FOR ANY COMPONENTS THAT HAVE A THERMAL PAD, CONNECT IT TO GND WITH A STITCHING VIA (depends on the chip but check the datasheet to be sure):**
 
-![alt text](https://cdn.hackclub.com/01a2b49b-21c1-7dd2-bb7f-c617bfc611fb/70c2572d368bbde4d8af647dafe78bf1b493eb01_pcb_thermal_pad_via.webp)
+![A via in the middle of the chip's thermal pad](https://cdn.hackclub.com/01a2b49b-21c1-7dd2-bb7f-c617bfc611fb/70c2572d368bbde4d8af647dafe78bf1b493eb01_pcb_thermal_pad_via.webp)
 (You can edit the properties by right clicking the pad and editing the `Net name`.)
 
-![alt text](https://cdn.hackclub.com/01a2b49b-2a92-78ea-a19d-78652cefc2df/3fe26fcb5a9cae8992bb10b34b497173445ac4bc_pcb_thermal_pad_net_edit.webp)
+![The Pad Properties window for pad 25 with the net name GND](https://cdn.hackclub.com/01a2b49b-2a92-78ea-a19d-78652cefc2df/3fe26fcb5a9cae8992bb10b34b497173445ac4bc_pcb_thermal_pad_net_edit.webp)
 
 Also Notice how I didn't connect the grounds together and connected both PGND and GND, that was made automatically by KiCad when I connected the EP Pin of the battery charger:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-3327-77ac-ab63-f7c8a0dad099/36dd873c5b6c3f7f9e4329ad3f084c63c892d65b_pcb_pgnd_gnd_connection.webp)
+![The EP pin connected to both PGND and GND](https://cdn.hackclub.com/01a2b49b-3327-77ac-ab63-f7c8a0dad099/36dd873c5b6c3f7f9e4329ad3f084c63c892d65b_pcb_pgnd_gnd_connection.webp)
 
 After connecting everything we are going to run `Check DRC` which basically checks the design rules and makes sure our board is ready for production.
 
-![alt text](https://cdn.hackclub.com/01a2b49b-3c47-758d-a67c-30c3832a8caf/f6a6cf323c7105e70c08637bea442c94347b4722_pcb_drc_check_button.webp)
+![The Design Rules Checker button in the PCB Editor](https://cdn.hackclub.com/01a2b49b-3c47-758d-a67c-30c3832a8caf/f6a6cf323c7105e70c08637bea442c94347b4722_pcb_drc_check_button.webp)
 
 
 Then click on `Run DRC`:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-4642-7198-9e6f-35633f1b99f1/550bd5b3051d387fda135777b466598f695b90e5_pcb_drc_run_button.webp)
+![The Design Rules Checker while it runs](https://cdn.hackclub.com/01a2b49b-4642-7198-9e6f-35633f1b99f1/550bd5b3051d387fda135777b466598f695b90e5_pcb_drc_run_button.webp)
 
-![alt text](https://cdn.hackclub.com/01a2b49b-4f1f-7ec2-a8b4-828ad63229a8/9a99952db4d7dcb741463d6788c673ab0329500f_pcb_drc_results.webp)
+![The Design Rules Checker with a list of annular width errors](https://cdn.hackclub.com/01a2b49b-4f1f-7ec2-a8b4-828ad63229a8/9a99952db4d7dcb741463d6788c673ab0329500f_pcb_drc_results.webp)
 
 Unselect the warnings and look at the errors. If there are any errors about unconnected pads then you should probably go back and make sure that everything is connected. There are some errors but those are from the parts that we imported like the USB-C and microSD card that KiCad is complaining about the holes:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-587f-7ab8-b016-3b5dc525d3d7/ca24efa42d21abb21263b99ff999a1f61d7e940e_pcb_drc_errors_from_imports.webp)
+![An error highlighted on the microSD card slot](https://cdn.hackclub.com/01a2b49b-587f-7ab8-b016-3b5dc525d3d7/ca24efa42d21abb21263b99ff999a1f61d7e940e_pcb_drc_errors_from_imports.webp)
 
 Those errors are safe to ignore but any others you should probably fix.
 
@@ -1065,33 +1065,33 @@ Now all that's left is to add silkscreen and make it look pretty and then get th
 
 Now I'm going to fix the silkscreen component names so that they look better (and a bit smaller). Go to `Edit > Text & Graphics Properties`
 
-![alt text](https://cdn.hackclub.com/01a2b49b-60e2-7424-9e91-f7afec0929b8/ac3b345f193c7bde36330edcabd45c878d050897_pcb_text_graphics_menu.webp)
+![KiCad's Edit menu with Edit Text & Graphics Properties selected](https://cdn.hackclub.com/01a2b49b-60e2-7424-9e91-f7afec0929b8/ac3b345f193c7bde36330edcabd45c878d050897_pcb_text_graphics_menu.webp)
 
 This window should show up:
-![alt text](https://cdn.hackclub.com/01a2b49b-6a6b-7544-bc88-e182d811ee59/0f1bc20f8f294ffea47f49206060fb12132170de_pcb_reference_designators_window.webp)
+![The Edit Text and Graphics Properties window with Reference designators ticked](https://cdn.hackclub.com/01a2b49b-6a6b-7544-bc88-e182d811ee59/0f1bc20f8f294ffea47f49206060fb12132170de_pcb_reference_designators_window.webp)
 
 Here you're going to select `Reference designators` as this will select all of the designators (R1, C1, etc...) on the board so we can edit their properties. Then in the action I am going to change the font and the size:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-72aa-78d6-bb2d-0de43cb8a770/85edc6cf9f0421dd70af49c57c3ac9f0de3c0f29_pcb_silkscreen_font_settings.webp)
+![The new font with a text width and height of 0.5 mm](https://cdn.hackclub.com/01a2b49b-72aa-78d6-bb2d-0de43cb8a770/85edc6cf9f0421dd70af49c57c3ac9f0de3c0f29_pcb_silkscreen_font_settings.webp)
 
 You can set these values to whatever you want but I am going to go with this. Then click `Apply` to test it out and `Apply and Close` when you are done.
 
 Now all I'm going to do is organize the references like this:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-7cce-7275-b62a-c24e9dd52ca9/712a95b8bd5dc06f155910859b92d2b0cb91bd29_pcb_silkscreen_before.webp)
+![The buttons with their labels in the wrong places](https://cdn.hackclub.com/01a2b49b-7cce-7275-b62a-c24e9dd52ca9/712a95b8bd5dc06f155910859b92d2b0cb91bd29_pcb_silkscreen_before.webp)
 (before)
-![alt text](https://cdn.hackclub.com/01a2b49b-8614-739a-8d78-675bb369afa0/b84fb7526df22229a5b75049c35bd29c2c9b61e0_pcb_silkscreen_after.webp)
+![The buttons with the labels RESET and BOOT next to them](https://cdn.hackclub.com/01a2b49b-8614-739a-8d78-675bb369afa0/b84fb7526df22229a5b75049c35bd29c2c9b61e0_pcb_silkscreen_after.webp)
 (after)
 
 This is completely optional but look at how neat it looks now with all the designators/references properly sized and placed:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-8e1d-720a-8a3a-7c367ebb99c8/6aa086f11b5db28d64eb4f1e5a0f1e14b202d60f_pcb_silkscreen_organized.webp)
+![The 3D view of the board with all its labels in place](https://cdn.hackclub.com/01a2b49b-8e1d-720a-8a3a-7c367ebb99c8/6aa086f11b5db28d64eb4f1e5a0f1e14b202d60f_pcb_silkscreen_organized.webp)
 
 I even added text to the battery connector to show which side is + and -.
 
 If you want to add the 3D models to render, then just go to properties and find a 3D model that works for you:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-96a8-7fed-b50a-3c0a2fa40223/6e9d9f24a82f3ddf2646ef9358a2859d422eb5e9_pcb_3d_model_properties.webp)
+![The 3D Models tab of the Footprint Properties window](https://cdn.hackclub.com/01a2b49b-96a8-7fed-b50a-3c0a2fa40223/6e9d9f24a82f3ddf2646ef9358a2859d422eb5e9_pcb_3d_model_properties.webp)
 
 (You may have to click on the folder icon next to the path/show button to change the 3D model from a `.wrl` to the `.step` in the same folder for imported LCSC parts for it to show. Just changing the name will not update it.)
 
@@ -1103,61 +1103,61 @@ If you want to add the 3D models to render, then just go to properties and find 
 
 And you're done!
 
-![alt text](https://cdn.hackclub.com/01a2b49b-b2c2-7297-8d22-167ee484e5be/50d7618ce15309279a6206f3cdfa7024a8a57cb3_pcb_final_complete.webp)
+![The 3D view of the finished board with the USB-C port, card slot and connectors](https://cdn.hackclub.com/01a2b49b-b2c2-7297-8d22-167ee484e5be/50d7618ce15309279a6206f3cdfa7024a8a57cb3_pcb_final_complete.webp)
 
 # Exporting Production Files
 
 To get your project ready for submission, we need to export the production files (gerbers, etc.). These files tell JLCPCB or whatever board manufacturer how to make the board and which components to place.
 
-![alt text](https://cdn.hackclub.com/01a2b49b-bba1-7204-a0d5-8059bf0917b7/a0641970cc3d80902ed1c175e30f17c2872ea231_jlcpcb_plugin_icon.webp)
+![The KiCad start window with Plugin and Content Manager selected](https://cdn.hackclub.com/01a2b49b-bba1-7204-a0d5-8059bf0917b7/a0641970cc3d80902ed1c175e30f17c2872ea231_jlcpcb_plugin_icon.webp)
 
 Thankfully, there's a plugin that KiCad has to make this export easy. Go to the `Plugin and Content Manager` in KiCad and search for `jlc`.
 
 You should see this plugin show up:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-c4f5-73d5-9242-bad18be34236/cbf1490de31b0932d2dcdc4515af6478308481e1_jlcpcb_plugin_install.webp)
+![The Fabrication Toolkit in the Plugin and Content Manager](https://cdn.hackclub.com/01a2b49b-c4f5-73d5-9242-bad18be34236/cbf1490de31b0932d2dcdc4515af6478308481e1_jlcpcb_plugin_install.webp)
 
 Press the install button and then `Apply Pending Changes` to install it. Finally, go back to your PCB screen and you should see this icon:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-ce9b-7c9c-a0b8-1b8a9aa7ceec/912cf846c397933d69b474862440ff35b3b6f185_jlcpcb_fabrication_icon.webp)
+![The Fabrication Toolkit button in the PCB Editor](https://cdn.hackclub.com/01a2b49b-ce9b-7c9c-a0b8-1b8a9aa7ceec/912cf846c397933d69b474862440ff35b3b6f185_jlcpcb_fabrication_icon.webp)
 
 A window should open and click `Generate`:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-d5fc-713f-a169-ee148839be22/cd613f813c276c666a4f8dac1c326394d9614d5d_jlcpcb_generate_window.webp)
+![The Fabrication Toolkit window with the Generate button](https://cdn.hackclub.com/01a2b49b-d5fc-713f-a169-ee148839be22/cd613f813c276c666a4f8dac1c326394d9614d5d_jlcpcb_generate_window.webp)
 
 It should create this directory in the `hardware` folder:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-dfe8-7ca5-84a8-cacdad0cd9d1/69d6c2eb3eb07c8b5d1597a030fc1bf6048a6483_jlcpcb_production_folder.webp)
+![The production folder with bom.csv, designators.csv, netlist.ipc, positions.csv and a ZIP file](https://cdn.hackclub.com/01a2b49b-dfe8-7ca5-84a8-cacdad0cd9d1/69d6c2eb3eb07c8b5d1597a030fc1bf6048a6483_jlcpcb_production_folder.webp)
 
 But I'm going to copy it out of that folder and move it to the root so that reviewing is much easier.
 
-![alt text](https://cdn.hackclub.com/01a2b49b-e991-7a64-9ad6-9d352d4828a6/8352ad45cd7ccff9c36babb4455258598c247a99_production_folder_moved.webp)
+![The production folder moved to the root of the project](https://cdn.hackclub.com/01a2b49b-e991-7a64-9ad6-9d352d4828a6/8352ad45cd7ccff9c36babb4455258598c247a99_production_folder_moved.webp)
 
 Now open [JLCPCB](https://jlcpcb.com/) and upload the gerbers (ZIP file that has the name of the KiCad project) in the `production` folder to see how much it costs.
 
-![alt text](https://cdn.hackclub.com/01a2b49b-f18f-738d-ac73-bccf493a5e06/7e39144c9db40181e599d0ca5d7801a4b46a2949_jlcpcb_upload_gerbers.webp)
+![JLCPCB's order page with the uploaded board](https://cdn.hackclub.com/01a2b49b-f18f-738d-ac73-bccf493a5e06/7e39144c9db40181e599d0ca5d7801a4b46a2949_jlcpcb_upload_gerbers.webp)
 
 Select `PCBA` and make sure that it is only one side and that you order 2 and not 5 boards assembled to minimize cost:
 
-![alt text](https://cdn.hackclub.com/01a2b49b-fb68-7478-bc29-33bfa09ed0ab/89c577fe501c0d75c65cffc5779a8c087aaf1398_jlcpcb_pcba_settings.webp)
+![JLCPCB's PCB Assembly options with the top side and two boards selected](https://cdn.hackclub.com/01a2b49b-fb68-7478-bc29-33bfa09ed0ab/89c577fe501c0d75c65cffc5779a8c087aaf1398_jlcpcb_pcba_settings.webp)
 
 Continue and upload the `BOM and CPL` (BOM = bom.csv, basically the components and their ID; CPL = positions.csv, where exactly the components are placed):
 
-![alt text](https://cdn.hackclub.com/01a2b49c-0514-7982-846c-17a31132ca7b/5d416a7f80f2a1edde04c7cddce06ae755dbeabe_jlcpcb_bom_cpl_upload.webp)
+![JLCPCB's upload page with bom.csv and positions.csv](https://cdn.hackclub.com/01a2b49c-0514-7982-846c-17a31132ca7b/5d416a7f80f2a1edde04c7cddce06ae755dbeabe_jlcpcb_bom_cpl_upload.webp)
 
 Depending on the sensors you use, you may have to use standard PCBA:
 
-![alt text](https://cdn.hackclub.com/01a2b49c-0e69-7f09-af37-ee046982ef87/fae08bdf789daec4ad92938e3bb98aa2ccf00408_jlcpcb_standard_pcba.webp)
+![A part in JLCPCB's list that needs Standard assembly](https://cdn.hackclub.com/01a2b49c-0e69-7f09-af37-ee046982ef87/fae08bdf789daec4ad92938e3bb98aa2ccf00408_jlcpcb_standard_pcba.webp)
 
 If there are any components that have shortfall, then you need to order them separately and add them to your library before ordering:
 
-![alt text](https://cdn.hackclub.com/01a2b49c-174b-789e-bb96-09e55949a3da/c228a66275da19d1c764edca0fd4b57594c1ec2d_jlcpcb_component_shortfall.webp)
+![JLCPCB's Search Parts window with a part that is short in stock](https://cdn.hackclub.com/01a2b49c-174b-789e-bb96-09e55949a3da/c228a66275da19d1c764edca0fd4b57594c1ec2d_jlcpcb_component_shortfall.webp)
 
-![alt text](https://cdn.hackclub.com/01a2b49c-1ee3-72d1-8cf9-7f24f3173551/309859e47ab12113c2301b697d507e5930f1ad82_jlcpcb_parts_list.webp)
+![The page of that part in JLCPCB's library, with an order button](https://cdn.hackclub.com/01a2b49c-1ee3-72d1-8cf9-7f24f3173551/309859e47ab12113c2301b697d507e5930f1ad82_jlcpcb_parts_list.webp)
 
 Continue without placing the parts for now to get the general cost of the board:
 
-![alt text](https://cdn.hackclub.com/01a2b49c-2847-7095-9810-4abc77248722/d0959ff7ab616e8d3d994604bad7e69b68ada6ad_jlcpcb_final_cost.webp)
+![JLCPCB's quote with the price of every step](https://cdn.hackclub.com/01a2b49c-2847-7095-9810-4abc77248722/d0959ff7ab616e8d3d994604bad7e69b68ada6ad_jlcpcb_final_cost.webp)
 
 **CONGRATS! YOU'VE MADE YOUR FIRST FLIGHT CONTROLLER!**
 

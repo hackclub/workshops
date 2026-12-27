@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/08-silkscreen.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now before we get all excited, let's polish up our PCB a little bit! We're

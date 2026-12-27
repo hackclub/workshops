@@ -1,6 +1,6 @@
 ---
 title: "VR World"
-description: "Create your own VR World"
+description: "Create your own VR World."
 type: workshop
 authors:
   - { name: "wollygfx", github: "wollygfx" }
@@ -14,13 +14,9 @@ thumbnail: "https://cdn.hackclub.com/01a29051-2f7f-754c-bfc1-998d49f0be79/0image
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, you'll learn how to create your own VR World using [A-Frame](https://aframe.io/), a web framework for building 3D/AR/VR experiences.
 
-Here is the live demo and the source code of what we are making:
+Here is what we are making:
 ![VR World](https://cdn.hackclub.com/01a29051-1b20-770a-8455-25894baff6c3/0image.png)
 
 ## Set-up
@@ -75,7 +71,7 @@ But, you might be wondering how to put a texture inside of that sphere instead o
 ```html
 <a-scene>
     <a-assets>
-        <img id="sky-texture" src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/vr_worlds/sky.jpg">
+        <img id="sky-texture" src="https://cdn.aframe.io/360-image-gallery-boilerplate/img/sechelt.jpg">
     </a-assets>
     <a-sky src="#sky-texture"></a-sky>
 </a-scene>
@@ -88,9 +84,7 @@ This will render a beautifully textured sky.
 
 ![Sky texture](https://cdn.hackclub.com/01a29051-224a-736c-839f-58f5ee010a59/0screen_recording_2020-11-16_at_6.19.29_pm.gif)
 
-Uploading images to Repl.it is very simple, just go to the navigation bar and click on **Upload file**:
-
-![Uploading files to Repl.it](https://cdn.hackclub.com/01a29051-2676-7d72-beb0-118bba1bb27e/0image.png)
+To use your own picture, put it next to your `index.html`.
 
 Now that we have a sky, we'll need a floor too. We can simply do this using the `<a-plane>` component.
 ```html
@@ -103,7 +97,7 @@ Breaking down:
 
 After clicking on run, we'll see a beautiful ground rendered.
 
-![Ground rendered](https://cdn.hackclub.com/01a2b67c-8f69-716b-900a-0beccdff6055/0screen_recording_2020-11-16_at_6.36.26_pm.gif)
+![Ground rendered](https://cdn.hackclub.com/01a2b5be-1f02-7bdf-a225-4bd6fd7ac666/0screen_recording_2020-11-16_at_6.36.26_pm.gif)
 
 But this looks kinda boring, so let's fix this by adding 3d models. There are 2 ways to do this:
 1. Creating 3D models by ourselves.
@@ -119,7 +113,7 @@ Let's break this down:
 
 *Note: A-frame uses a right-handed coordinate system and uses as distance unit the meter (m)*
 
-![Box primitive](https://cdn.hackclub.com/01a2b67c-8aa4-7326-a496-aebfe595ef3f/0box.gif)
+![Box primitive](https://cdn.hackclub.com/01a2b5be-2149-7028-a96c-b97db0bbb9c4/0box.gif)
 
 Now, we can use the box we just created as a parent and then create a bunch of child primitives.
 ```html
@@ -138,7 +132,7 @@ Let's break this down:
 2. Then we created 2 blue boxes with half of the height of the 2 black boxes, and then we moved these boxes within the y coordinate.
 3. Finally, we created another box with the width of the parent child and the height of the black boxes, then I moved it within the y and z coordinates.
 
-![Rendered chair](https://cdn.hackclub.com/01a2b67c-8c68-7298-95f2-97569569dbf4/0chaor.gif)
+![Rendered chair](https://cdn.hackclub.com/01a2b5be-2311-7c8f-8621-18773738562f/0chaor.gif)
 
 With this method you can make almost whatever you want, it's just about imagination. Now, I'll show you how to import a 3D Model.
 

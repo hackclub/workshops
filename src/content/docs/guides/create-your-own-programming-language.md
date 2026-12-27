@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://easel.hackclub.com/orpheus-finds-easel"
-license: "none"
+license: none
 topics: ["Software"]
 category: "Build a language or engine"
 order: 5

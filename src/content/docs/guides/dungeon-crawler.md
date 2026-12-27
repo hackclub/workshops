@@ -15,21 +15,11 @@ thumbnail: "https://cdn.hackclub.com/01a28fea-5e31-7169-8a5f-412b4e0bb5a0/0scree
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Dungeon crawlers are cool, so let's make our own. You can even make your own custom map! In this workshop, we will be creating a dungeon crawler overworld with Python and the turtle library.
 
 <img src="https://cdn.hackclub.com/01a28fea-5e31-7169-8a5f-412b4e0bb5a0/0screenshot__1430_.png" width="900" alt="Dungeon Crawler Example">
 
 <img src="https://cdn.hackclub.com/01a2b488-2124-7d24-aba3-8139a37d1d3f/200.gif" width="380" alt="Knight Dancing Gif">
-
-Final demo and code
 
 ## Getting started
 
@@ -37,11 +27,9 @@ Let's begin!
 
 <img src="https://cdn.hackclub.com/01a2b488-1b83-7176-a154-c1003ae38259/tenor.gif" width="380" alt="Bart Simpson Dancing Gif">
 
-We're going to use Replit, a free, online code editor, to create the project. Get started by going to Replit.
+[Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
 
-<img src="https://cdn.hackclub.com/01a28fea-61de-7906-89a2-0f7e56bb3597/0screenshot__1431_.png" width="600" alt="Python Repl">
-
-Once your repl spins up, start by importing the [turtle](https://docs.python.org/3/library/turtle.html) library at the top of the `main.py` file. If you haven't used it before, Turtle allows us to easily add graphics in Python.
+Start by importing the [turtle](https://docs.python.org/3/library/turtle.html) library at the top of the `main.py` file. If you haven't used it before, Turtle allows us to easily add graphics in Python.
 
 ```py
 import turtle
@@ -538,7 +526,7 @@ turtle.mainloop()
 
 </details>
 
-Run the program by clicking the green "Run" button at the top of your repl. Play around with the output and see what it's like. Then, create your own map by modifying the values in the `map.txt` file!
+Run the program with <kbd>F5</kbd> in IDLE, or `python main.py` in a terminal. Play around with the output and see what it's like. Then, create your own map by modifying the values in the `map.txt` file!
 
 ## Hacking
 

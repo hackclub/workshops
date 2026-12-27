@@ -7,7 +7,7 @@ order: 21
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/01-getting-started.mdx
-license: "No license in the source repo"
+license: none
 build_next: [jolts-guides-tamagotchi-02-schematic]
 ---
 

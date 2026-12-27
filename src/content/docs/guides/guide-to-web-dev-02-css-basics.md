@@ -8,7 +8,7 @@ languages: [CSS]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/02-css-basics.md
-license: "No license in the source repo"
+license: none
 ---
 CSS (Cascading Style Sheets) controls how HTML looks: color, spacing, layout, and fonts. HTML gives a page its content. CSS gives it its style.
 
@@ -196,7 +196,7 @@ Flexbox affects the direct children of `.layout`. The `gap` belongs to the conta
 }
 ```
 
-CSS normally follows the HTML order. Use `justify-content` to distribute items along the main direction (a row by default), and `align-items` to line them up across it. Try `justify-content: space-between` and `align-items: center` and observe which direction each changes.
+css normally follows the HTML order. Use `justify-content` to distribute items along the main direction (a row by default), and `align-items` to line them up across it. Try `justify-content: space-between` and `align-items: center` and observe which direction each changes.
 
 ## Worked example
 

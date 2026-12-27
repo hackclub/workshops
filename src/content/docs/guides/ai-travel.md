@@ -11,8 +11,10 @@ languages: ["HTML", "JavaScript"]
 difficulty: intermediate
 time: "1.5-2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe7-65c1-7c95-bd71-d8e020addff5/00000image__2___1_-2_50.webp"
-slides: "https://www.figma.com/proto/eT0znn6hYdESlhCSfmmwBG/Untitled?type=design&node-id=1-2&t=jECJDbIDCUZQwKjc-1&scaling=contain&page-id=0%3A1&mode=design"
 imported: true
+slides: "https://www.figma.com/proto/eT0znn6hYdESlhCSfmmwBG/Untitled?node-id=1-2&scaling=contain&page-id=0%3A1"
+slides_source: "https://www.figma.com/file/eT0znn6hYdESlhCSfmmwBG/Untitled?node-id=1%3A2"
+slides_pdf: "https://cdn.hackclub.com/01a2b69c-9c8e-7f8c-8467-00308730a195/ai_trip_itinerary_planner.pdf"
 ---
 
 :::caution[Keep your provider key on the server]
@@ -34,7 +36,7 @@ There is no verified live demo link for this guide.
 
 The page collects a destination and two dates. A small Node server checks those values, asks an AI provider for an itinerary, checks the returned data, and sends a simple JSON response back to the page. The browser then adds each event to the page using DOM methods, so model text is treated as text and never as HTML.
 
-You need Node.js 20.6 or newer. You can use Replit's Node.js template or install Node on your computer. The examples use Node's built-in HTTP server and `fetch`, so no extra packages are needed. The API key must be provided as a Replit Secret or a local `.env` value.
+You need Node.js 20.6 or newer. [Set up a Node.js project](/guides/place-to-code/#nodejs) on your computer if you don't have it yet. The examples use Node's built-in HTTP server and `fetch`, so no extra packages are needed. The API key must be provided in a `.env` file.
 
 ## 1. Create the page
 
@@ -145,7 +147,7 @@ OPENAI_MODEL=gpt-4o-mini
 PORT=3000
 ```
 
-Replace the placeholder with a key from your provider account. Keep `.env` on your computer and never paste its contents into chat, screenshots, or source control. On Replit, add `OPENAI_API_KEY` and `OPENAI_MODEL` under Tools → Secrets instead; secrets are environment variables for the server. Use your provider's current model list if the example model is unavailable to your account.
+Replace the placeholder with a key from your provider account. Keep `.env` on your computer and never paste its contents into chat, screenshots, or source control. Use your provider's current model list if the example model is unavailable to your account.
 
 ## 5. Add the server endpoint
 
@@ -349,7 +351,7 @@ For local development, load `.env` and start the server from the project folder:
 node --env-file=.env server.mjs
 ```
 
-Open `http://localhost:3000`, enter a destination and dates, and submit. In Replit, add the secrets first, then use the Run button or run `npm start` in the Shell and open the web preview. The server and page must use the same origin so `/api/itinerary` reaches this server.
+Open `http://localhost:3000`, enter a destination and dates, and submit. The server and page must use the same origin so `/api/itinerary` reaches this server.
 
 If the page says the server is missing configuration, check the server's environment variables and restart it. If the provider rejects the request, confirm the key, model access, and billing in your provider account. Never print the API key in logs to debug it.
 

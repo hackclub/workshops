@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/07-mcu-schematic.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now after adding all of the pins and peripherals and knowing which pins

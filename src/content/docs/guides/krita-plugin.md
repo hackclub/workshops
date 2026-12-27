@@ -91,7 +91,7 @@ myaction.triggered.connect(myfunc)
 
 ### The GUI
 
-Krita uses a framework called [Qt](https://doc.qt.io/) (aka [PyQt](https://doc.qt.io/qtforpython-6/) in Python) to display graphics. We'll make a simple pop-up that can be accessed from the main menu. First, import[[1]](#footnote-1) PyQt and some of its modules so we can modify Krita's GUI.
+Krita uses a framework called [Qt](https://doc.qt.io/) (aka [PyQt](https://doc.qt.io/qtforpython-6/) in Python) to display graphics. We'll make a simple pop-up that can be accessed from the main menu. First, import PyQt and some of its modules so we can modify Krita's GUI.
 
 ```python
 from PyQt5.QtCore import *
@@ -129,7 +129,7 @@ mylayout.addWidget(mybutton)
 mypopup.setLayout(mylayout)
 ```
 
-We're done with the pop-up window now! Run `mypopup.exec_()`[[2]](#footnote-2) to open up the popup window. When you click the button, you'll get some output in the console below.
+We're done with the pop-up window now! Run `mypopup.exec_()` to open up the popup window. When you click the button, you'll get some output in the console below.
 
 Let's add a menu to the main menu:
 

@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/06-stm32cubemx.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Since we are using an STM32, there is a really cool piece of software

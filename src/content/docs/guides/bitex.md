@@ -15,25 +15,16 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
 :::note
 Updated for Manifest V3 (current Chrome).
 :::
 
-:::caution[Some tools have changed]
-It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 Today we'll be building a simple chrome extension which is based on web technologies. It uses HTML, CSS and JavaScript and once, we build it, it will track live Bitcoin prices! 
 
 Here's how it will look like:
 
 ![Demo of how our extension will look like](https://cdn.hackclub.com/01a28fe8-0e99-7361-bff0-324835f07370/0image.png)
-
-Here's the source code.
 
 ## Part 1: Prerequisites
 
@@ -47,9 +38,7 @@ You should have a beginner understanding of:
 
 ## Part 2: Setup
 
-For writing our code, we'll be using Replit but later, we'll need to download it inorder to test our extension.
-
-To get started, go to Replit and create a new HTML/CSS/JS project.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. An extension only runs from a folder on your computer, so if you work in the browser, you'll download your files at the end.
 
 ## Part 3: Building the project
 
@@ -88,7 +77,7 @@ In Manifest V3, `action` replaces both `browser_action` and `page_action`, so th
 
 Next, the `action` will need the `default_title`, `default_icon` and the `default_popup` values for our extension to work. (Although these values are optional but for our case, we need them.)
 
-**NOTE:** You can download the icon which I used [here](https://cdn.hackclub.com/rescue?url=https://cloud-ixdoyae2t.vercel.app/0image.png).
+**NOTE:** You can download the icon which I used [here](https://cdn.hackclub.com/019c258b-fd5b-7c5a-b872-dfca660c5f6c/0image.png).
 
 The popup fetches prices from CoinGecko, so declare that API host in `host_permissions`. Chrome asks users to grant access to this host when they install the extension.
 
@@ -110,9 +99,7 @@ Let's start building the UI for our extension. Building an extension's UI is no 
 </body>
 ```
 
-**NOTE:** Download `bitcoin.png` from [here](https://cdn.hackclub.com/rescue?url=https://cloud-94v45750t.vercel.app/0image.png) and simply drag and drop it into your repl!
-
-![demo on how to drag and drop files in repl.it](https://cdn.hackclub.com/01a28fe8-1662-7175-8713-69871dd2f65f/01.gif)
+**NOTE:** Download `bitcoin.png` from [here](https://cdn.hackclub.com/019c258c-0209-7e41-8e0b-42ca4fe71ba5/0image.png) and put it next to your other files.
 
 We simply create a `div` element containing a heading, an image and also another `div` which will display `Loading...` for now.
 
@@ -381,11 +368,7 @@ And now its finally time to turn this into an extension!
 
 ### 6) Adding your extension to Chrome
 
-First we'll need to download our code. For this, simply click on the 3 vertical dots on the left and select the option `Download as zip`.
-
-![visual tutorial on how to do it](https://cdn.hackclub.com/01a28fe8-2011-78d4-b8a9-3581c06a0abb/0image.png)
-
-Once you have download the zip file. Extract it. It will then give you a folder of your repl's name with our code inside!
+If you wrote your code in the browser, download the project now and unzip it. On StackBlitz, that's the cloud with an arrow above the list of files. If you worked on your own computer, you already have the folder.
 
 Next, navigate to `chrome://extensions` in your chrome browser. You'll see a list of all your installed extensions!
 

@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "KOEGlike", github: "KOEGlike" }
 source: "https://github.com/hackclub/hackxpansion/blob/main/website/src/lib/content/docs/quickstart/first-app.md"
-license: "GPL-3.0"
+license: GPL-3.0
 ysws: hackxpansion
 topics: [Hardware]
 languages: ["Rust"]
@@ -138,7 +138,7 @@ _This feature is only available in VS Code_
 
 Open your `.slint` file and click `Show Preview` above your exported component. And voila:
 
-![](https://cdn.hackclub.com/019feae4-1809-7ca9-a21d-6cd654abb8dc/image.png)
+![Slint's live preview with a click counter and the text Hold A to exit](https://cdn.hackclub.com/019feae4-1809-7ca9-a21d-6cd654abb8dc/image.png)
 
 ## Business Logic
 
@@ -349,7 +349,7 @@ AppDescriptor {
 },
 ```
 
-Rust crate names use underscores in code, so a crate named `my-app` in `Cargo.toml` is imported as `my_app`.
+rust crate names use underscores in code, so a crate named `my-app` in `Cargo.toml` is imported as `my_app`.
 
 7. Build the firmware with only your app enabled by running this from the `firmware` folder:
 

@@ -25,7 +25,7 @@ It's the first program I've written in assembly that actually does something (ot
 
 <p align="center">
   <br />
-  <img src="https://cdn.hackclub.com/019c1eba-edb0-78b6-89af-349896d76df1/image.png">
+  <img alt="The uppercaser program printing UPPERCASE THIS FOR ME, one word per line" src="https://cdn.hackclub.com/019c1eba-edb0-78b6-89af-349896d76df1/image.png">
   <br />
   <span>
     <em>

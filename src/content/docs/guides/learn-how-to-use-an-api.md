@@ -1,6 +1,6 @@
 ---
 title: "Learn how to use an API"
-description: "Build a custom new-tab homepage that pulls NASA's photo of the day, a live clock, and your local weather, using plain HTML, CSS, and JavaScript to call REST APIs. By Nico from Resolution Coding."
+description: "Build a new-tab page with NASA's photo of the day, a live clock and your local weather, and learn to call REST APIs."
 type: guide
 authors:
   - { name: "Macondo" }

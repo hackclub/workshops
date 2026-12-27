@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/02-usb-c.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 We have our power decoupling, but we don't actually have a power source yet

@@ -1,6 +1,6 @@
 ---
 title: "Konami Code"
-description: "Add a fun Easter Egg to your website with JavaScript"
+description: "Add a fun Easter Egg to your website with JavaScript."
 type: workshop
 authors:
   - { name: "faisalsayed10", github: "faisalsayed10" }
@@ -13,15 +13,8 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/019e075e-86bb-71fc-bd6e-85f997816140/unknown__2___1_.png"
 imported: true
+last_checked: "2026-12-27"
 ---
-
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 You may have heard about movie Easter Eggs or video game Easter Eggs before, but have you ever heard about website Easter Eggs? The internet is filled with copious amounts of weird and wonderful hidden features!
 
@@ -41,8 +34,6 @@ Here's the demo of what we'll be building:
 
 ![GIF of confetti on website after entering password](https://cdn.hackclub.com/01a28fec-5309-7e56-8697-6ec7f0af9576/konamigif.gif)
 
-Here's the live demo and the source code.
-
 ## Part 1: Prerequisites
 
 You should have a beginner understanding of HTML, CSS, and JavaScript.
@@ -51,23 +42,32 @@ You should also know the basics of [Arrays](https://www.w3schools.com/js/js_arra
 
 ## Part 2: Setup
 
-### Setting up your code environment on Repl.it
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
-Replit is an online code editor. You don't have to use Repl.it but I suggest you do as it sets everything up for you and you don't require any installations.
+Then replace what's in `index.html` with this. It also loads two libraries: `confetti.js` for the confetti and `anime.js` for the animation.
 
-To get started, go to this starter code. Now you'll see a 'fork' option on the top. Click it and your coding environment will spin up in just a few seconds!
-
-You should see something like the following:
-
-![Screenshot of repl.it interface](https://cdn.hackclub.com/01a28fec-55a6-77ea-8a11-5bd00ea88f24/image.png)
+```html title="index.html"
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Konami Code</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+    <script src="https://unpkg.com/confetti-js/dist/index.min.js"></script>
+  </head>
+  <body>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
 
 ## Part 3: Building the project
 
 ### 1) HTML
 
 Let's start writing the HTML code required in the `index.html` file.
-
-The starter code contains the two libraries, `confetti.js` and `anime.js` already installed and imported for you!
 
 Add some basic HTML code inside of our `<body>` tag.
 
@@ -91,10 +91,10 @@ We are done with our HTML and here is our final code:
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <title>repl.it</title>
+    <title>Konami Code</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
-    <script src="https://cutt.ly/anime_js"></script>
-    <script src="index.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
+    <script src="https://unpkg.com/confetti-js/dist/index.min.js"></script>
   </head>
   <body>
     <canvas id="my-canvas"></canvas>
@@ -107,7 +107,7 @@ We are done with our HTML and here is our final code:
 </html>
 ```
 
-Here is what you will see on clicking 'RUN'
+Save, and here is what you will see:
 
 ![Screenshot of large text saying "Password Please, Hello Comrade"](https://cdn.hackclub.com/01a28fec-595b-7f28-90a8-689309e531cc/image.png)
 
@@ -225,7 +225,7 @@ window.addEventListener('keyup', keysDetector)
 
 Learn more about [`addEventListener()`](https://www.w3schools.com/js/js_htmldom_eventlistener.asp).
 
-'RUN' this code, click on the preview window once so that it gets focused and then try typing any keys. Keep a watch on the console!
+Save, open the console, click on your page once so that it gets focused, and try typing any keys.
 
 Voila! The keys pressed by the user is getting logged! We will make use of these keys to check whether the keys match the Konami Code.
 
@@ -260,9 +260,9 @@ Here's how to do it:
 keys.push(e.key)
 ```
 
-Try console logging the `keys` array inside the function. RUN the code and try pressing the keys. You'll see the keys getting pushed inside the array!
+Try console logging the `keys` array inside the function. Save and try pressing the keys. You'll see the keys getting pushed inside the array!
 
-**Note:** Make sure your preview window is focused when you are pressing the keys.
+**Note:** Make sure you've clicked on your page when you are pressing the keys.
 
 We don't need the `keys` array to get bigger and bigger. We definitely need a limit, right? That limit will be the length of our `secretCode` array. Whenever the number of keys exceed the length of `secretCode` array, we will remove the first element of the `keys` array.
 
@@ -289,7 +289,7 @@ And now, the time has come! We will compare both the arrays and whenever `keys =
 
 But wait a minute...
 
-![Image](https://cdn.hackclub.com/01a2b48f-cc9a-77ca-a6d6-ec07f31360a1/giphy.gif)
+![Seth Meyers pointing a finger, as if asking for a moment](https://cdn.hackclub.com/01a2b48f-cc9a-77ca-a6d6-ec07f31360a1/giphy.gif)
 
 Unfortunately, we can't simply write `keys === secretCode` and get away with it :( The reason for this is as arrays are objects in JavaScript, the triple equals operator `(===)` only returns true if the arrays are the same reference.
 
@@ -318,7 +318,7 @@ if (JSON.stringify(keys) === JSON.stringify(secretCode)) {
 
 **Note:** This will also be included in the function. Except for the event listener, nothing is outside the function.
 
-RUN the code and try typing the secret code which you have given (it is "hack" in my case). You'll surely see a TADAAA!! in the console whenever the arrays match each other.
+Save and try typing the secret code which you have given (it is "hack" in my case). You'll surely see a TADAAA!! in the console whenever the arrays match each other.
 
 Okay, so now we are sure that our code works perfectly! So, instead of console logging, we will make some pretty changes to our website.
 
@@ -358,7 +358,7 @@ function keysDetector(e) {
 }
 ```
 
-RUN the code and see what you have built! But wait, this is definitely not over. If you remember, we had also added the `anime.js` library in our HTML. Time to use it!
+Save and see what you have built! But wait, this is definitely not over. If you remember, we had also added the `anime.js` library in our HTML. Time to use it!
 
 Using `anime.js` in our code is as simple as calling the `anime()` function in our code! But the function needs an object as a parameter and just like the confetti settings, we also need to add settings to this object.
 
@@ -423,31 +423,13 @@ And we have built our own Easter Egg for our website!
 
 Try to type the Konami Code which you have specified on the website and see the magic!
 
-![Image](https://cdn.hackclub.com/01a2b48f-dc36-72ca-92b9-4c2fc7342573/giphy.gif)
+![SpongeBob and Patrick cheering](https://cdn.hackclub.com/01a2b48f-dc36-72ca-92b9-4c2fc7342573/giphy.gif)
 
 ## Part 4: The End
 
-If you haven't created an account on Replit, make sure you do so to save this wonderful creation!
-
-If you face any difficulties in signing up, [watch this](https://www.youtube.com/watch?v=Mtqp4CUepk0).
-
 Now it is up to you! Do anything with this project, try to implement an easter egg similar to this in your other websites!
 
-Check out these crazy examples!
-
-- CTF Example
-- Mission Impossible
-- Hack Clubber?
-- !pwned
-- Spinning Portfolio
-
-Check out what other Hack Clubbers have built!
-
-- Tanishq - Src Code
-- Aaryan - Src Code
-- JackTDC - Src Code
-
-Now that you have finished building it, you should share your beautiful creation with other people! Remember, it's as easy as giving them your URL!
+Now that you have finished building it, you should share your beautiful creation with other people! [Put it online](/guides/place-to-code/#put-your-page-online) and send them the link.
 
 You probably know the best ways to get in touch with your friends and family, but if you want to share your project with the worldwide Hack Club community there is no better place to do that than on Slack.
 

@@ -8,7 +8,7 @@ order: 5
 difficulty: advanced
 time: "3 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/05-pcb.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 This series uses a Raspberry Pi Pico (RP2040) as its controller.
@@ -103,7 +103,7 @@ still need to be connected.
 The USB port of the Pico should hang off the PCB edge slightly so a
 cable can plug in:
 
-![USB overhang](https://stasis.hackclub.com/019d6389-830e-7423-b611-df54d0ae55e3/paste-1775491449889.png)
+![USB overhang](https://cdn.hackclub.com/019d6389-830e-7423-b611-df54d0ae55e3/paste-1775491449889.png)
 
 ## Ground fill (optional)
 
@@ -122,7 +122,7 @@ connection. It's optional but good practice.
 :::tip[Checkpoint]
 The finished board should look something like this:
 
-![Finished board](https://stasis.hackclub.com/019d638a-2280-7df0-8a56-f0db0d094496/paste-1775491491043.png)
+![Finished board](https://cdn.hackclub.com/019d638a-2280-7df0-8a56-f0db0d094496/paste-1775491491043.png)
 :::
 
 ## 3D preview
@@ -134,7 +134,7 @@ footprint properties.
 
 To view your board in 3D, press **Alt+3** or go to **View → 3D Viewer**.
 
-![3D preview](https://stasis.hackclub.com/019d639b-9fe6-7c10-92d5-241a3d449c47/paste-1775492637208.png)
+![3D preview](https://cdn.hackclub.com/019d639b-9fe6-7c10-92d5-241a3d449c47/paste-1775492637208.png)
 
 ## DRC
 

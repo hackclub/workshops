@@ -1,6 +1,6 @@
 ---
 title: "Speech Recognition"
-description: "Create a speech recognition app with JavaScript"
+description: "Create a speech recognition app with JavaScript."
 type: workshop
 authors:
   - { name: "wollygfx", github: "wollygfx" }
@@ -15,10 +15,6 @@ imported: true
 last_checked: 2026-12-19
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, you'll learn how to make a speech recognition app in just 20 minutes! Follow along with me and see how easy it is 🚀
 
 ![Speech recognition app](https://cdn.hackclub.com/01a28ff1-2d01-7cbd-b07b-f8d86979bf61/0image.png)
@@ -32,11 +28,9 @@ This workshop requires a very basic knowledge of HTML and JavaScript. Don’t wo
 
 For this workshop we will use a free, online code editor, such as [vscode.dev](https://vscode.dev). Create a new HTML project to get started.
 
-![Setup](https://cdn.hackclub.com/01a28fe6-ea27-7fb3-aa44-d531409757ba/0image.png)
-
 ## HTML
 
-When your repl spins up, you should be automatically dumped into the `index.html` file. If you don't, navigate to that file in the sidebar on the left.
+Start in the `index.html` file.
 
 The first thing we need to do is create a `div` container with the class `main-container` with 2 more `div` elements inside. The first `div` container will have 3 `button` elements in, and the second one will have a `textarea` element. Put all of this in between the `<body>` `</body>` tags.
 
@@ -269,7 +263,7 @@ Let's break this down:
 
 ### Running the program
 
-Alright, let's test it out! Click the green "Run" button at the top of your repl to run the program. I recommend opening the preview in a new tab. If all goes well, Google Chrome will prompt you to allow microphone access. Give it access to your microphone. Then, speak into your computer!
+Alright, let's test it out! Save, and open your page in a tab of its own in Google Chrome. If all goes well, Google Chrome will prompt you to allow microphone access. Give it access to your microphone. Then, speak into your computer!
 
 If it doesn't work, go through your code line by line and try to see if you can find what went wrong. If you're stuck, ask your club leader.
 

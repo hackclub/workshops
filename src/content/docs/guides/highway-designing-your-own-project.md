@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://highway.hackclub.com/advanced/design-guide"
-license: "MIT"
+license: MIT
 topics: ["Hardware"]
 category: "Start here"
 languages: []

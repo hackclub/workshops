@@ -7,7 +7,7 @@ order: 23
 difficulty: advanced
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/03-pcb-layout.mdx
-license: "No license in the source repo"
+license: none
 build_next: [jolts-guides-tamagotchi-04-footprint-fixes]
 ---
 
@@ -41,7 +41,7 @@ see are M3 mounting holes - press **A** to add your own.
 - KiCad's own drawing tools work well too - a cool, unique border is
   worth the detour though. Try it!
 
-  ![](https://cdn.hackclub.com/019d6fd1-62ad-753b-81ce-07980f6496e3/image.png)
+  ![The drawing tools in KiCad's PCB editor: line, arc, rectangle, circle, polygon and curve](https://cdn.hackclub.com/019d6fd1-62ad-753b-81ce-07980f6496e3/image.png)
 
 ### Place the components
 
@@ -54,5 +54,5 @@ see are M3 mounting holes - press **A** to add your own.
   of the board, and **Ctrl+S** saves - do that often.
 - Here's the result:
 
-  ![](https://cdn.hackclub.com/01a2b488-c020-71f3-8ab1-669f9260f934/hww8o3.png)
+  ![The oval board with all parts placed and a drawing of Orpheus on the silkscreen](https://cdn.hackclub.com/01a2b488-c020-71f3-8ab1-669f9260f934/hww8o3.png)
 

@@ -1,6 +1,6 @@
 ---
 title: "Making a Basic Particle Physics Simulation"
-description: "Creating a basic particle physics simulation and rendering using p5.js"
+description: "Creating a basic particle physics simulation and rendering using p5.js."
 type: jam
 authors:
   - { name: "sahitid", github: "sahitid" }
@@ -12,10 +12,6 @@ time: "30-45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fed-c4ab-74ac-9dc8-44b537ede360/0particle-physics-summary.png"
 imported: true
 ---
-
-:::caution[Some tools have changed]
-It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 In this workshop, you're going to use p5.js, along with 🌟 PHYSICS 🌟, to animate colorful particles. Along the way, you'll learn a little bit about:
 
@@ -29,7 +25,7 @@ When you are done with this workshop, you should end up with something similar t
 
 ![Colourful particles orbiting each other](https://cdn.hackclub.com/01a28fed-c4ab-74ac-9dc8-44b537ede360/0particle-physics-summary.png)
 
-The live demo is offline right now. You can still inspect the [final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/particle-physics/final).
+[Live demo](/demos/particle-physics/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/particle-physics/final).
 
 This workshop should take 30-45 minutes to complete.
 

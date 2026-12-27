@@ -560,7 +560,7 @@ Hello, world!
 
 Oh smokes. Our programming language is working! 🎉 🎉 🎉
 
-![](https://cdn.hackclub.com/01a2b488-32dc-7903-b514-fac60239a6cf/party_orpheus.png)
+![Orpheus in a party hat with confetti all around](https://cdn.hackclub.com/01a2b488-32dc-7903-b514-fac60239a6cf/party_orpheus.png)
 
 Can we run that program that was at the beginning of this journey? Let's add a few more features to our standard library first and try again:
 
@@ -757,7 +757,7 @@ Congrats. You, you just wrote a programming language. That was pretty magical, w
 What happened to interactivity? What if we don't want to run a program from a file? Let's add a REPL (read, evaluate, print, loop) now.
 
 <video controls>
-  <source src="https://cloud-1cma98jhs-hack-club-bot.vercel.app/0screen_recording_2024-04-17_at_12_07_43_pm_adobeexpress.mp4" />
+  <source src="https://cdn.hackclub.com/019c5897-227f-725a-b3a0-19f0e5a29276/screen_recording_2024-04-17_at_12_07_43_pm_adobeexpress.mp4" />
 </video>
 
 :::note
@@ -767,7 +767,7 @@ Orpheus: This reminds me... we should get an easel in the terminal working. Or
 
 It's actually quite easy to do, and we have left a placeholder for it, if you remember in part one!
 
-![](https://cdn.hackclub.com/01a29d45-98bb-7b78-ad1a-23462908f8d8/repl-time.png)
+![Code with a comment, Interactive REPL time, underlined](https://cdn.hackclub.com/01a29d45-98bb-7b78-ad1a-23462908f8d8/repl-time.png)
 
 Let's head on over and fill that sad and empty else-statement now. The obvious first step: let's set up the interpreter and the scope.
 

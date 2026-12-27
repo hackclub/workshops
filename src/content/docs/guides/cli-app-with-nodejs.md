@@ -1,6 +1,6 @@
 ---
 title: "CLI App"
-description: "Craft your own CLI App using Node.js"
+description: "Craft your own CLI App using Node.js."
 type: workshop
 authors:
   - { name: "aaryanporwal", github: "aaryanporwal" }
@@ -14,14 +14,6 @@ time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28fe8-9e56-757e-8e25-86ffdbd40902/0image.png"
 imported: true
 ---
-
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 Ever wondered how commands in terminal (like `cd` or `ls` ) are written?
 
@@ -38,8 +30,6 @@ Because ... who doesn't like jokes?
 
 ![A gif that says no idea](https://cdn.hackclub.com/01a28fe8-81b1-7f16-8710-1b15b9372274/0giphy.gif)
 
-You wanna see how the final app looks? Here's the link to the live demo, and here's the link to the source code.
-
 ## Part 1: The Prerequisites
 
 You need to have a beginner level understanding of how things work in:
@@ -51,27 +41,15 @@ That's it!
 
 ## Part 2: The Setup
 
-You can either do this workshop in your terminal (in MacOS/Linux), Command Prompt (in Windows), or online on Replit.
-Doing this workshop on terminal or command prompt is preferred, but Repl.it works great too! (For this workshop I'll be using repl.it)
-So let's begin 🚀 
-
-Head over to repl.it and follow the steps to spin up your environment:
-
-![Click on start coding](https://cdn.hackclub.com/01a28fe8-8480-7e87-9ab6-188b958668a3/0image.png)
-
-![Select bash from language dropdown and click on create repl](https://cdn.hackclub.com/01a28fe8-8757-7c59-a536-1e9616b9cc9a/0image.png)
-
-Hooray!! Your repl instance is now up! You might see a similar screen:
-
-![repl environment photo](https://cdn.hackclub.com/01a28fe8-8a42-79a5-844a-1443f983d801/0image.png)
+[Set up a Node.js project](/guides/place-to-code/#nodejs), in your browser or on your own computer. Everything happens in a terminal.
 
 ## Part 3: Building the App
 
-1. Add a new file from the left pane, with name: `<your super cool app name>.js` (without the brackets though).
+1. Make a new file called `<your super cool app name>.js` (without the brackets though).
 
-2. In _repl.it_'s terminal (the black sidebar) type `npm init -y` to initialize the project (It'll generate a package.json file).
+2. In the terminal, type `npm init -y` to initialize the project. It makes a `package.json` file.
 
-3. In the first line of your JavaScript file, type: `#!/usr/bin/env node` to tell repl.it (or your OS) that this file is to be run by _**node**_. This line is also called a shebang or a hashbang.
+3. In the first line of your JavaScript file, type: `#!/usr/bin/env node` to tell your computer that this file is to be run by _**node**_. This line is also called a shebang or a hashbang.
 
 4. Now to check if everything is working fine, in your js file, type:
 
@@ -272,13 +250,10 @@ Take a look at the docs [here](https://icanhazdadjoke.com/api) and try to add mo
 
     Check out QOTD - QuoteOfTheDay app that works similar to the above workshop, and uses a REST [API](https://quotes.rest/qod). 
 
-    Source Code for QOTD is here
-
 - Wanna know today's weather 🌧 before heading out, right in your terminal?
 
     Check out Weather-CLI - A simple weather CLI app, which uses [OpenWeather](https://openweathermap.org/). Open weather's API is very powerful and also requires an api key to use. Nowadays a lot of APIs require API keys, this example can help you understand how to use them.
 
-    Source Code for Weather CLI is here
         
 
 ## What You've Learnt

@@ -5,7 +5,7 @@ topics: [Tools]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/tubearchivist.md
-license: "No license in the source repo"
+license: none
 ---
 
 Welcome to the official Tube Archivist Docs. This is an up-to-date documentation of user functionality.

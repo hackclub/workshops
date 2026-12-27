@@ -1,6 +1,6 @@
 ---
 title: "Electronic Die"
-description: "Create an electronic die using a seven segment LED display"
+description: "Create an electronic die using a seven segment LED display."
 type: workshop
 authors:
   - { name: "giridhar7632", github: "giridhar7632" }
@@ -22,12 +22,16 @@ We will learn how the Seven Segment Display Interface for Arduino works.
 
 Here you can find the whole working model.
 
+![The finished circuit: an Arduino Uno wired through seven resistors to a seven segment display, with a push button](https://cdn.hackclub.com/01a2b656-b413-7f48-ac82-f74c2cfc1043/seven-segment-display-1final-circuit-450c.png)
+
 
 ## Setup
 
 We are going to use Tinkercad's interactive circuit builder, which is terrific. It's like building an Arduino circuit in real life. With the expertise you gain from making this circuit online, recreating your circuit with physical components should be a breeze!
 
 Go ahead and create an account in [tinkercad](https://tinkercad.com)
+
+![The Tinkercad home page](https://cdn.hackclub.com/01a2b656-b4f1-7c6c-b6b9-3ded1762d4e3/seven-segment-display-0tinkercad-f970.png)
 
 
 You will be redirected to the `Dashboard`.
@@ -39,6 +43,8 @@ Now click on `Create new Circuit`.
 Just click on the name at the top left and rename your project.
 
 You will see something like this 👇 with all the components on the right side.
+
+![An empty Tinkercad circuit, with the list of components on the right](https://cdn.hackclub.com/01a2b656-b580-7580-92e6-0257c1dec7b8/seven-segment-display-2project-7bab.png)
 
 
 After setting up, let's start tinkering.🚀
@@ -54,16 +60,24 @@ After setting up, let's start tinkering.🚀
 
 The first part we'll use in our project is a seven segment display. A seven segment display is a simple device. It consists of seven LEDs arranged in segments. Hence, the name Seven Segment Display. Each LED Segment is in the shape of a hexagon, and all the seven LEDs are arranged in an "8" like fashion so that it can display digits 0 to 9.
 
+![A seven segment display showing an 8 shape and a dot](https://cdn.hackclub.com/01a2b656-b600-7e1c-b549-ddfec7b0d1f4/seven-segment-display-47-segment-dis-3caf.png)
+
 
 The top five pins are `g`, `f`, `COM`, `a`, and `b`, while the bottom five pins are `e`, `d`, `COM`, `c`, and `dp`. Since it is a common anode display, the COM (common pin) is connected to the Common Collector Voltage.
 
+![The pins of a seven segment display, and which segment each letter from a to g is](https://cdn.hackclub.com/01a2b632-1914-7248-89b8-8772b35802eb/5pin_diag.jpeg)
+
 
 Let us first look at the internal structure of a Common Anode Seven Segment Display, i.e., how the LEDs are connected.
+
+![Eight LEDs that share one common anode pin](https://cdn.hackclub.com/01a2b632-39a7-7f23-9e6b-cd8ef56e37f5/7led_connections.png)
 
 
 We can observe that the anodes of each individual are connected as one (to positive (`+`)), and for turning on the LEDs according to the number to be displayed, the respective cathodes are connected to the negative(`-`) terminal.
 
 To display digits from 0 to 9 on this seven-segment display, you need to activate specific segments for each number. The following table indicates the list of segments you need to turn on to display a particular digit.
+
+![A table of which segments a to g are on for each digit from 0 to 9](https://cdn.hackclub.com/01a2b632-5873-75b5-a46a-d1c064733668/6truthtable.png)
 
 
 This table helps us while we are programming our Arduino.
@@ -72,6 +86,8 @@ This table helps us while we are programming our Arduino.
 
 The other part we will use in our project is an Arduino. The Arduino Uno is an open-source microcontroller board based on the Microchip ATmega328P microcontroller.
 
+![An Arduino Uno with a USB cable](https://cdn.hackclub.com/01a2b632-6eef-7e2b-bab3-c54393fa8eb3/0arduino.png)
+
 
 If you're interested in Arduino, you can learn more from [here](https://en.wikipedia.org/wiki/Arduino_Uno)
 
@@ -79,15 +95,21 @@ If you're interested in Arduino, you can learn more from [here](https://en.wikip
 
 We are going to use a push-button, which we'll click when we need to roll a dice. By pressing, we will obtain a random number between 1 and 6.
 
+![A push button with four legs](https://cdn.hackclub.com/01a2b632-7af3-7a31-9113-1e5d1bfdb301/1pushbtn.png)
+
 
 #### 4) Resistors
 
 In this project, we will use seven resistors having 220ohm resistance.
 
+![A resistor with coloured bands](https://cdn.hackclub.com/01a2b632-9621-7ad3-a622-2e6721864c5a/2resistor.png)
+
 
 ## Building our circuit
 
 You will find the window as it appears like this when you open tinkercad.
+
+![The Tinkercad window with its six areas numbered](https://cdn.hackclub.com/01a2b632-a298-7b46-8e15-1edf082e5a91/3windows.png)
 
 
 **First one**: This is the logo of the tinkercad, which we are using now.
@@ -112,6 +134,8 @@ The next component is our seven segment display. You can get it by typing the na
 
 So far, our workspace will be looking like this.
 
+![The workspace with an Arduino, a push button, seven resistors and a display, not wired yet](https://cdn.hackclub.com/01a2b656-b6a5-72c1-a511-aecf690f578e/seven-segment-display-3components-c0b0.png)
+
 
 Wow! you are doing great.
 
@@ -119,6 +143,8 @@ The resistance of each resistor will be 1 Kohm by default but need only 220 ohms
 Let us see how to set the resistance of the resistor to 220 ohms.
 
 After collecting all the seven resistors, click on each of the seven resistors, and you will find the dialogue box, which appears as shown below.
+
+![A resistor's settings, with Resistance set to 220 ohms](https://cdn.hackclub.com/01a2b656-b75d-7035-b81e-1f03135bdc6f/seven-segment-display-6changing-resistance-e048.png)
 
 
 In the `Resistance` tab, you can set the resistance value of your own, and the tab next to it is the `unit`, which is a dropdown used to set the resistance unit.
@@ -139,8 +165,12 @@ Of the two ports which the resistor has, the port which is facing the Arduino Un
 
 Drag the wire from the end of the resistor to the respective pin and drop it there. Now you will see the connection is established between the resistor and the Arduino UNO board. Repeat the same thing to all the other six resistors, and directly the seven resistors are connected to the Arduino UNO board.
 
+![Seven resistors wired to the Arduino's digital pins](https://cdn.hackclub.com/01a2b632-ce15-774d-a12f-57968307caf5/4ristors_connected.png)
+
 
 Connect terminal 1a of the push button to the ground, which is represented as `gnd` on the digital side of the Arduino. Next, connect the terminal 2a to PIN 12 of the Arduino in the same way.
+
+![The push button wired to the Arduino as well](https://cdn.hackclub.com/01a2b656-b807-7d06-8de9-483d7188fb27/seven-segment-display-5step-1-41c9.png)
 
 
 Now the time has come to connect the seven segment display to the Arduino board. You will find the seven segment display port number when you take your mouse pointer near the respective port. To begin, connect the `g` port of the seven segment display to the other end port of the resistor, connected to the `5` pin of Arduino.
@@ -153,6 +183,8 @@ Now coming to the lower side of the seven-segment display. In the same way, you 
 
 The final circuit, after all the connections, looks like this.
 
+![The finished circuit, with the resistors wired on to the display](https://cdn.hackclub.com/01a2b632-f3d8-771a-9b34-792ca4ac44c6/1final.png)
+
 
 Yay! All the connections are set, and we are free to proceed further to code the Arduino.
 
@@ -160,6 +192,8 @@ Yay! All the connections are set, and we are free to proceed further to code the
 ## Coding our Arduino.
 
 As we saw earlier, the code button was at the right side top corner of our tinkercad. Click on that and toggle from block code to text code. 
+
+![The menu that switches the code editor from Blocks to Text](https://cdn.hackclub.com/01a2b633-06bc-774e-be6c-54e8d1c7dddb/7text_mode.png)
 
 
 We are now set to start coding. By default, in the code window, there will be some code written on it. Go ahead and delete everything in the window.

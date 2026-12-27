@@ -7,10 +7,10 @@ order: 1
 difficulty: advanced
 time: "3 hours"
 source: https://github.com/hackclub/riceathon/blob/main/docs/better-guide/part-1/en-US.md
-license: "No license in the source repo"
+license: none
 ysws: riceathon
 ---
-In this guide, I have chosen to install base Arch Linux. The following guides will assume that you are using Arch, but any Arch derivative should be able to follow the following guides too. If you aren't installing Arch, skip to the next guide [here](../part-2/en-US.md).
+In this guide, I have chosen to install base Arch Linux. The following guides will assume that you are using Arch, but any Arch derivative should be able to follow the following guides too. If you aren't installing Arch, skip to the next guide [here](/guides/riceathon-part-2-en-us/).
 
 > [!IMPORTANT]
 > Note: Commands prefixed with `#` should be run as root, and those prefixed with `$` should be run unprivileged.
@@ -27,8 +27,13 @@ First things first, we need to download the ISO file for Arch Linux. You can dow
 
 Next, scroll down to the mirror lists:
 
+![A list of download mirrors grouped by country, starting with Worldwide](https://cdn.hackclub.com/01a2b62f-bb69-79cc-bc3f-8c7eabdca34a/iso-mirrors.png)
+
 Find your closest mirror, then click it.
 You should be met with a page similar to this:
+
+![A mirror's file list for one release, with the .iso file near the top](https://cdn.hackclub.com/01a2b62f-bc11-79d5-979a-554b4ee85dd3/iso-download.png)
+
 Select `archlinux-202x.xx.xx-x86_64.iso`.
 
 # Preparing an installation medium
@@ -46,7 +51,12 @@ Next, we need to prepare something to boot from. I assume you don't have a CD, a
 Once you have flashed the USB, plug it into your computer and boot into the USB. You can do this by pressing the boot menu key on your computer. This is usually `F12` or `F2`, otherwise you can find your correct key [here](https://www.wikihow.com/Enter-BIOS)
 
 When you boot into the USB you will be greeted with this screen:
+
+![The boot menu, with Arch Linux install medium picked](https://cdn.hackclub.com/01a2b62f-bcca-7d1d-bd44-ba3f6de6dfb5/systemd-boot.png)
+
 Hit `Enter` to continue. You should see something like this:
+
+![A terminal logged in as root, with tips on installing and connecting to Wi-Fi](https://cdn.hackclub.com/01a2b62f-bd7b-7ed7-b9be-8e574b1f30a9/initial-boot.png)
 
 # Installing Arch Linux
 
@@ -322,4 +332,4 @@ Assuming you are using bash, install `bash-completion`:
 
 Yippeee we now have a base system!
 
-Click [here](../part-2/en-US.md) to advance to the next session.
+Click [here](/guides/riceathon-part-2-en-us/) to advance to the next session.

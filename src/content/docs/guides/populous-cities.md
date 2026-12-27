@@ -1,6 +1,6 @@
 ---
 title: "Populous Cities"
-description: "Create a map of 50 most populous cities using React Leaflet"
+description: "Map the 50 most populous cities using React Leaflet."
 type: workshop
 authors:
   - { name: "faisalsayed10", github: "faisalsayed10" }
@@ -40,6 +40,8 @@ Go to this [starter code](https://react.new). Press **`ctrl+s`** / **`cmd+s`** a
 First, delete the `styles.css` file from your project as we won't need much CSS in today's workshop and we'll make use of inline styles and also the default CSS which comes with `leaflet`.
 
 Now let's install the 2 dependencies, namely `leaflet` and `react-leaflet` into your project. To do this, simply search for those dependencies in the left column and install it by selecting it.
+
+![The dependency search, with leaflet and react-leaflet in the results](https://cdn.hackclub.com/01a2b656-b1a7-7bbc-84f1-ab1a6ed3b779/populous-cities-1image-d393.png)
 
 
 
@@ -91,6 +93,8 @@ Explanation: the `MapContainer` component will act as the main container to our 
 Learn more about the [`MapContainer component`](https://react-leaflet.js.org/docs/api-map#mapcontainer).
 
 You'll be able to see a basic map container rendered on the browser!
+
+![The page title above an empty grey map with zoom buttons](https://cdn.hackclub.com/01a2b656-b25b-7b73-a1dc-742c4f02ea18/populous-cities-1image-6ef9.png)
 
 
 Next we’ll add a TileLayer inside our `MapContainer`. It is used to load and display tile layers of the map using a specific tile url.

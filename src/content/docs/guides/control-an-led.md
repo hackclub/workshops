@@ -1,6 +1,6 @@
 ---
 title: "Control an LED!"
-description: "Build an IoT project with Cayenne on your Raspberry Pi"
+description: "Control an LED on your Raspberry Pi over the internet."
 type: workshop
 authors:
   - { name: "1061999", github: "1061999" }

@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/02-lcsc-script.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now that we have the components that we are going to use, let's start

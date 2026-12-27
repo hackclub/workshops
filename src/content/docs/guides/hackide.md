@@ -14,14 +14,6 @@ time: "1 hour"
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different. Cloud9 has closed, so use [GitHub Codespaces](https://github.com/features/codespaces) or [vscode.dev](https://vscode.dev) where it mentions Cloud9.
-:::
-
 In this workshop we will be making a small web based IDE. This is going to be a really cool project that you can show to your friends and other Hack Club members.
 
 This is what it will lool like:
@@ -29,8 +21,6 @@ This is what it will lool like:
 ![Demo GIF](https://cdn.hackclub.com/01a2b499-c76b-7be2-8783-19ebdc96daa3/demogif.gif)
 
 To see a live of demo of what you will be making visit this [link](https://hackideworkshopdemo.vercel.app/) and click on the RUN button to see the magic!
-
-This link is to the final code. If you are stuck at any point then you can take help from this repl.
 
 ## Prerequisites
 
@@ -44,12 +34,7 @@ You just need to have a basic understanding of them to follow along in this work
 
 ## Setup
 
-We will be using Replit in this workshop. It is an online coding tool and is really easy to use.
-
-We will be using HTML,Javascript and CSS in this workshop. To get started go to Replit. This will spin up a coding environment for you!
-<br/>
-
-![Setup Image](https://cdn.hackclub.com/01a2b499-cf94-78c3-bc8b-5a04a842cc12/setup.png)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## Layout
 
@@ -69,15 +54,13 @@ Remember HTML is for defining the structure of your website while CSS is for sty
 
 ## Working with index.html
 
-Your index.html file already has some HTML code written in it make the following changes in it.
+Your `index.html` already has some code in it. Make the following changes.
 
 ### Changing the &lt;title\> tag
 
-The &lt;title\> tag has name _repl.it_, this is the name which will show up on the tab of your browser when you open your website ( for our project it will be seen when we will open it in a new tab )
+The `<title>` tag holds the name that shows on the tab of your browser when you open your website.
 
-![Title Image](https://cdn.hackclub.com/01a2b499-e5a1-70f4-bae0-526a8095a237/title.png)
-
-Change it to **Hack IDE** from **repl.it**.
+Change it to **Hack IDE**.
 
 ```html
 <title>Hack IDE</title>

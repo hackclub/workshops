@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/reference/how-to-import-kicad-libraries.md"
-license: "MIT"
+license: MIT
 ysws: waypoint
 topics: ["PCB", "Hardware"]
 category: "Learn PCB design"
@@ -49,13 +49,13 @@ YourProject/
 
 Keep this exact folder structure so the included 3D assets resolve.
 
-![Project folder with the WaypointCarePackage files in a libraries folder](https://cdn.hackclub.com/01a2b67c-89b2-7f62-82cd-59d25c0f57ab/step2.png)
+![Project folder with the WaypointCarePackage files in a libraries folder](https://cdn.hackclub.com/01a2b5be-24a0-7dab-bb38-5cb366d49246/step2.png)
 
 ## 3. Open the project in KiCad 10.0
 
 Launch KiCad 10.0 and open the project's `.kicad_pro` file.
 
-![KiCad project open in the Project Manager](https://cdn.hackclub.com/01a2b67c-97ae-788b-9c5f-1a83eb033046/step3.png)
+![KiCad project open in the Project Manager](https://cdn.hackclub.com/01a2b5be-386d-759e-8761-63eedf6de6f5/step3.png)
 
 ## 4. Add the symbol library
 
@@ -81,7 +81,7 @@ ${KIPRJMOD}/libraries/WaypointCarePackage.kicad_sym
 
 Click **OK** or **Apply**.
 
-![WaypointCarePackage symbol library added to Project Specific Libraries](https://cdn.hackclub.com/01a2b67c-983d-7550-a8c4-65394ecf16e8/step4.png)
+![WaypointCarePackage symbol library added to Project Specific Libraries](https://cdn.hackclub.com/01a2b5be-3910-772a-b7d3-438cc9bf8e43/step4.png)
 
 ## 5. Add the footprint library
 
@@ -107,7 +107,7 @@ ${KIPRJMOD}/libraries/WaypointCarePackage.pretty
 
 Click **OK** or **Apply**.
 
-![WaypointCarePackage footprint library added to Project Specific Libraries](https://cdn.hackclub.com/01a2b67c-98e6-790b-bac8-c9a5978bcdca/step5.png)
+![WaypointCarePackage footprint library added to Project Specific Libraries](https://cdn.hackclub.com/01a2b5be-39e7-77f9-b16f-bdca5f497c35/step5.png)
 
 You can now use the `WaypointCarePackage` libraries inside your schematic and PCB layout.
 

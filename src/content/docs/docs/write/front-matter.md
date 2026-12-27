@@ -59,6 +59,11 @@ The first topic is the main one. It decides which sidebar group and breadcrumb t
 | `thumbnail` | A picture for the guide's card and banner: a web address, or a path to a file in `public/`. Without one, the card gets a drawing in its topic's color. A `./cover.png` next to the guide only shows once the image upload has run after a merge. | `"https://cdn.hackclub.com/…"` |
 | `video` | A walkthrough, shown above the guide. It has to be a YouTube link or a link to an `.mp4`, `.webm` or `.mov` file. A Vimeo link here shows nothing, so put it in the body instead. | `"https://youtu.be/…"` |
 | `slides` | A slide deck, shown above the guide. Google Slides, Figma, Canva, Pitch and Slides.com links, OneDrive or SharePoint embed links, and PowerPoint files at a web address play in the page. Any other link, such as Keynote, shows as an "Open the slides" link. | `"https://docs.google.com/presentation/…"` |
+| `slides_source` | The same deck where people can copy and edit it, when that's another address. Shows as "Edit your own copy". | `"https://www.figma.com/file/…"` |
+| `slides_pdf` | The deck as a PDF, for when the deck's site is slow or blocked. | `"https://cdn.hackclub.com/…"` |
+| `notes` | Speaker notes, or a sheet to hand out. | `"https://cdn.hackclub.com/…"` |
+| `poster` | A poster to hang up before the workshop. | `"https://cdn.hackclub.com/…"` |
+| `parts` | For a workshop in parts: the slides, notes and video of each part. `part: 2` belongs to the heading `## Part 2: …`. | `[{ part: 1, slides: "https://…" }]` |
 | `build_next` | Up to 3 guide file names, without `.md`, for "What to build next". Leave it out and the site picks guides for you. | `["blink", "keyboard"]` |
 | `finish` | Set it to `false` to hide the "You built it" card at the end. Reference guides do this. | `false` |
 | `license` | The original's licence, if the guide isn't under this repo's. Write `none` if the source has no open licence. | `"CC BY-SA 4.0"` |

@@ -17,7 +17,7 @@ imported: true
 
 Hey there! We'll be using Node.js, TypeScript, and Discord's JS API to create a pyramid bot that looks like this:
 
-![screenshot](https://cdn.hackclub.com/01a2b4aa-a15e-7faa-ab35-dbe5480dab11/a.png)
+![The command /pyramid 5 pyramid, answered by the bot with five lines that each have one more word](https://cdn.hackclub.com/01a2b4aa-a15e-7faa-ab35-dbe5480dab11/a.png)
 
 I'll be assuming you're already familiar with some of the basics of Discord and JavaScript. Let's get started!
 
@@ -343,7 +343,7 @@ client.on('message', (msg) => {
 
 Woohoo 🎉! You've finally finished the Pyramid bot! You can now add some more finishing touches to it if you like it and personalize it!
 
-![screenshot](https://cdn.hackclub.com/01a2b4aa-a15e-7faa-ab35-dbe5480dab11/a.png)
+![The command /pyramid 5 pyramid, answered by the bot with five lines that each have one more word](https://cdn.hackclub.com/01a2b4aa-a15e-7faa-ab35-dbe5480dab11/a.png)
 
 If you have any suggestions or want to share your version of pyramid, open an issue or pull request to [github.com/safinsingh/pyramid](https://github.com/safinsingh/pyramid).
 

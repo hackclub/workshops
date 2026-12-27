@@ -1,6 +1,6 @@
 ---
 title: "Preface"
-description: "Read this before beginning any of the workshops"
+description: "Read this before you begin any of the workshops."
 type: workshop
 authors:
   - { name: "Hack Club staff" }

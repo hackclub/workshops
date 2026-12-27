@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/OnBoard/blob/main/examples/ingredients/capacitive_touch.md"
-license: "No license in the source repo"
+license: none
 ysws: onboard
 topics: ["PCB", "Hardware"]
 category: "Learn PCB design"
@@ -28,7 +28,7 @@ Some microcontrollers (like the ESP32 series) have capacitive touch sensors buil
 
 ## Example Circuit
 
-![](https://cdn.hackclub.com/01a2b487-b87b-74a3-8631-18fa330b76b5/0screenshot_2024-03-04_at_17.09.03.png)
+![Circuit for the TTP233H-HA6 touch chip with a touchpad, two capacitors, VCC, GND and a signal output](https://cdn.hackclub.com/01a2b487-b87b-74a3-8631-18fa330b76b5/0screenshot_2024-03-04_at_17.09.03.png)
 
 _Note: This circuit connects the TOG pin to GND, so it's only on while you're touching it. If you want it to toggle between on and off when you touch it, connect the TOG pin to VCC. AHLB is connected to VCC here, so Q goes low when you touch the pad._
 

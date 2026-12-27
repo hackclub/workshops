@@ -14,14 +14,6 @@ time: "1 hour"
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 This workshop is about making a password cracker. We will be creating a password cracker which will be using the **Brute Force technique** to crack the password of your choice! So, let’s get started.
 
 ## Disclaimer
@@ -38,11 +30,9 @@ The workshop is for anyone familiar with Python!
 
 You don't need to be a Guru in Python, a basic understanding of it is more than enough!
 
-## Source Code
+## Set up
 
-The final source code for the workshop is available here. This is on Replit, you can use repl.it too for making this workshop! 
-
-You can use the final source code to cross-check your source code!
+[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
 
 ## Introduction
 
@@ -58,7 +48,7 @@ Brute Force technique is a technique in which we check all the possible solution
 
 ![brute force poster](https://cdn.hackclub.com/01a28fed-e323-7300-9055-f19a042ace5a/0image.png)
 
-In short, think that we have a list of passwords that we think can be someone’s password, then we try all of these passwords until unless we find the right one. Bizzare right? I know it sounds really inefficient but this solution is being used already with some efficiency improvements to it ( check [Appendix](#Appendix)  )  also thanks to Moore's Law that with increasing computing power the solution is becoming more and more efficient.
+In short, think that we have a list of passwords that we think can be someone’s password, then we try all of these passwords until unless we find the right one. Bizzare right? I know it sounds really inefficient but this solution is being used already with some efficiency improvements to it ( check [Appendix](#appendix)  )  also thanks to Moore's Law that with increasing computing power the solution is becoming more and more efficient.
 
 ![I see GIF](https://cdn.hackclub.com/01a2b488-a7bc-7c2c-8edf-8e2a2ed92c69/giphy.gif)
 
@@ -87,7 +77,7 @@ _We are on purpose using a Wordlist which is very small_ so that the purpose of 
 
 
 
-Now, in reality, Brute Force can be made to yield more accurate result by social engineering the victim ( check [Appendix](#Appendix) ). 
+Now, in reality, Brute Force can be made to yield more accurate result by social engineering the victim ( check [Appendix](#appendix) ). 
 
 ## But I want to be a Hacking God :_:
 

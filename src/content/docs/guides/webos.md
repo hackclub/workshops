@@ -1,6 +1,6 @@
 ---
 title: "Create Your Personal Web-based Operating System"
-description: "What if instead of directing random strangers on the internet to your boring personal website, you could direct them to an entire OS - where through exploring, they get to know you?"
+description: "Build a personal website that looks and works like an operating system."
 type: batch
 authors:
   - { name: "SerenityUX" }
@@ -12,6 +12,16 @@ difficulty: intermediate
 time: "8-10 hours"
 thumbnail: "https://cdn.hackclub.com/019d2a8c-64cf-7623-bb67-25fb4ebb4fa8/2026_03_26_0hg_Kleki%20(1).png"
 imported: true
+parts:
+  - part: 1
+    slides: "https://www.figma.com/proto/GKrLB0EfGWDcErrbrO1Wre/webOSPart1?page-id=0%3A1&node-id=1-14&scaling=contain&starting-point-node-id=1%3A2"
+    slides_source: "https://www.figma.com/file/GKrLB0EfGWDcErrbrO1Wre/webOSPart1?node-id=0%3A1"
+  - part: 2
+    slides: "https://www.figma.com/proto/PTWgxtPTUU5ZdEr8JZtH7X/webOSPart2?page-id=0%3A1&node-id=1-2&scaling=contain&starting-point-node-id=1%3A2"
+    slides_source: "https://www.figma.com/file/PTWgxtPTUU5ZdEr8JZtH7X/webOSPart2?node-id=0%3A1"
+  - part: 3
+    slides: "https://www.figma.com/proto/KxIYo80ojSHmEisOtn6MqC/webOSPart3?page-id=0%3A1&node-id=1-2&scaling=contain&starting-point-node-id=1%3A2"
+    slides_source: "https://www.figma.com/file/KxIYo80ojSHmEisOtn6MqC/webOSPart3?node-id=0%3A1"
 ---
 
 
@@ -302,7 +312,7 @@ Padding is the gap between the photo and the frame. If you had a box with an ite
 
 Also... here's a comedy skit by Shubham at Epoch Bay Area to learn about Margin and Padding
 
-<video src="https://cdn.hackclub.com/019d2abc-8c14-7db5-800a-99c5795b18df/VID_20221230_184903086.mp4" controls="controls" style={{maxWidth: "480px"}}>
+<video src="https://cdn.hackclub.com/019d2abc-8c14-7db5-800a-99c5795b18df/VID_20221230_184903086.mp4" controls="controls" style="max-width: 480px">
 </video>
 
 We'll get more into this later, but right now I would just like to bring our items closer together.
@@ -365,7 +375,7 @@ While we will be writing JavaScript, all code will still remain in the HTML file
 
 ### Defining the "Window"
 
-Alrighty, so you ended off last time with the start of your welcome screen. Hopefully, it looks nothing like mine. As a reminder, here's what mine looked like:
+Alrighty, so you ended off last time with the start of your welcome screen. Hopefully, it looks nothing like mine.
 
 #### What is a window?
 
@@ -1991,9 +2001,7 @@ You didn't know it, but you've been riding a bike with training wheels. It's tim
 
 Today you're going to be building an app for your personalOS and you'll be given pretty little guidance. **YOU GET TO DECIDE THE CONTENT AND FEATURES FOR THIS APP.** You're probably a bit nervous.
 
-Don't worry, I'll be riding alongside you. I also don't know what app I am going to build. Fear not young one, we'll figure it out together. Be brave. You've been so brave up to this point and I am so proud of what you've built. Here's what I built, but I assure you that your final product will be nothing like this:
-
-
+Don't worry, I'll be riding alongside you. I also don't know what app I am going to build. Fear not young one, we'll figure it out together. Be brave. You've been so brave up to this point and I am so proud of what you've built. I built an app of my own, but I assure you that your final product will be nothing like it.
 
 Make sure you have some paper! Let's do this!
 

@@ -7,7 +7,7 @@ order: 24
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/04-footprint-fixes.mdx
-license: "No license in the source repo"
+license: none
 build_next: [jolts-guides-tamagotchi-05-routing]
 ---
 
@@ -71,7 +71,7 @@ reflect that. Confirm with the
 
 - Not working? Delete the buttons and update from schematic again.
 
-  ![](https://cdn.hackclub.com/019d6529-b11d-7d96-830f-c7431f1d8092/image.png)
+  ![A push button footprint with its two GND pads and two signal pads](https://cdn.hackclub.com/019d6529-b11d-7d96-830f-c7431f1d8092/image.png)
 
 ### Fix the XIAO footprint
 
@@ -93,14 +93,14 @@ reflect that. Confirm with the
 
 - Useful diagrams:
 
-  ![](https://cdn.hackclub.com/019e9092-784f-741c-8e92-4dabde84ffb6/image.png)
+  ![The front pinout of the Seeed XIAO ESP32-C3](https://cdn.hackclub.com/019e9092-784f-741c-8e92-4dabde84ffb6/image.png)
 
-  ![](https://cdn.hackclub.com/019e9092-573a-7d08-a428-c32b4c5da3f0/image.png)
+  ![The back pinout of the Seeed XIAO ESP32-C3](https://cdn.hackclub.com/019e9092-573a-7d08-a428-c32b4c5da3f0/image.png)
 
 :::tip[Checkpoint]
 Every pad has a net, the button pads read 1/1 and 2/2 by physical side,
 and the XIAO's BAT pads are through-hole. Save and update the PCB from
 schematic:
 
-![Final result](https://stasis.hackclub.com/019dae24-0e74-7c16-9f29-a181bbd5ce82/image.png)
+![Final result](https://cdn.hackclub.com/019dae24-0e74-7c16-9f29-a181bbd5ce82/image.png)
 :::

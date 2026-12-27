@@ -63,7 +63,7 @@ There are different versions of the Raspberry Pi available. Some of the are:
 
 **Weight:** 45 g
 
-![](https://cdn.hackclub.com/01a2b49a-7263-7bcf-b5cb-2933f7cedb98/pi_3_model_b.png)
+![The Raspberry Pi 3 Model B with a label for every port](https://cdn.hackclub.com/01a2b49a-7263-7bcf-b5cb-2933f7cedb98/pi_3_model_b.png)
 
 ## Pi Zero W specs:
 
@@ -79,7 +79,7 @@ There are different versions of the Raspberry Pi available. Some of the are:
 
 **Weight:** 9 g
 
-![](https://cdn.hackclub.com/01a2b49a-7b22-7d68-93bf-b555f86d900c/pi_closeup.png)
+![The Raspberry Pi Zero W with its GPIO pins](https://cdn.hackclub.com/01a2b49a-7b22-7d68-93bf-b555f86d900c/pi_closeup.png)
 
 # Choosing a Pi model
 
@@ -128,12 +128,6 @@ Setting up a Raspberry Pi is very easy. The steps may differ a little depending 
 1. 5V smartphone charger (2A)
 1. A computer with an SD card slot (or an SD card adapter)
 
-## Video tutorial
-
-_Credits: [Raspberry Pi Foundation](http://www.raspberrypi.org) & MagPi team_
-
-[youtu.be/FoFruCqjDHU](https://youtu.be/FoFruCqjDHU)
-
 ## Prepare the SD card
 
 Use **Raspberry Pi Imager**, the official tool from the Raspberry Pi Foundation, to write the operating system onto your SD card. Download it from [raspberrypi.com/software](https://www.raspberrypi.com/software/) and install it on your computer.
@@ -172,7 +166,7 @@ That’s it! You have set up your Raspberry Pi. Try out the different software a
 
 ## Raspberry Pi GPIO pinout
 
-![](https://cdn.hackclub.com/01a2b49a-8414-7969-b248-ab1f239a32d3/raspberry_pi_pinout.png)
+![The GPIO pinout of the Raspberry Pi](https://cdn.hackclub.com/01a2b49a-8414-7969-b248-ab1f239a32d3/raspberry_pi_pinout.png)
 
 > Credits: [https://pinout.xyz](https://pinout.xyz)
 

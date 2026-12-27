@@ -1,6 +1,6 @@
 ---
 title: "Reverse Workshop: Stressed Ball"
-description: "learn to code like real programmers, by looking everything up"
+description: "Learn to code the way real programmers do, by looking everything up."
 type: workshop
 authors:
   - { name: "leomcelroy", github: "leomcelroy" }

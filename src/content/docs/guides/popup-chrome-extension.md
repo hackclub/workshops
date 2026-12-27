@@ -1,6 +1,6 @@
 ---
 title: "Build a Chrome extension!"
-description: "Hack your way to productivity by building your own bookmarking Chrome extension"
+description: "Hack your way to productivity by building your own bookmarking Chrome extension."
 type: workshop
 authors:
   - { name: "shreyfirst", github: "shreyfirst" }
@@ -15,16 +15,8 @@ imported: true
 last_checked: "2026-12-18"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
 :::note
 Updated for Manifest V3 (current Chrome).
-:::
-
-:::caution[Some tools have changed]
-It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
 In this workshop, you will learn how to:
@@ -42,7 +34,7 @@ You will be making a Chrome extension that allows you to save and access your Zo
 
 **Average time for completion:** You can complete this in <u>15-20 minutes</u>. You will need the following tools:
 
-- Replit online coding platform (no account necessary, but highly recommended)
+- A code editor on your own computer, such as [VS Code](https://code.visualstudio.com)
 - [Bootstrap CSS](https://getbootstrap.com/docs/4.4/getting-started/introduction/)
 - Chrome API
 
@@ -50,7 +42,7 @@ You will be making a Chrome extension that allows you to save and access your Zo
 
 * Link to download the published version: https://chrome.google.com/webstore/detail/zoom-bookmarks/haplbihlmhnffbihdfjhgnickameiphd?hl=en
 
-* You can download/clone this Github repository for the final code, if you want to reference from a master copy: https://github.com/shreyfirst/zoom_bookmarks
+* You can download/clone this Github repository for the final code, if you want to reference from a master copy: https://github.com/shreygups/zoom-bookmarks
 
 ![Demo of what the extension will look like](https://cdn.hackclub.com/01a28fee-a7dd-797d-b365-1b6ebd79d5e4/0image.png)
 
@@ -70,19 +62,7 @@ There are a few parts to this workshop. I highly reccomend doing them in order b
 
 ## Setting up the project
 
-1. Go to Replit.
-
-**The website will look a little like this:** 
-
-![Replit website@2x](https://cdn.hackclub.com/01a28fe9-0eea-7f82-8393-151dcb90a537/0image.png)
-
-2. Click the "Start coding" button on the top right
-
-3. Choose "HTML/CSS/JS"
-
-* This means that we will be coding in different web languages. HTML is like the text files, CSS is similar to the design element, and JS is anything special like animations, etc
-
-4. Once you have a new HTML/CSS/JS Repl, you want to configure it with this file structure: 
+Make a new folder on your computer, open it in your editor with **File > Open Folder**, and make these files in it:
 
 ```
 .
@@ -95,14 +75,12 @@ There are a few parts to this workshop. I highly reccomend doing them in order b
         └── messages.json
 ```
 
-![This is how you can set up your file structure in Replit](https://cdn.hackclub.com/01a28fee-aaa6-715a-ba6f-1615f52b18b6/0screenshot_taken_by_shrey_on_11-06-2020_at_17.11__57_.gif)
-
-You can also see the file structure live here on the final Github repo: https://github.com/shreyfirst/zoom_bookmarks
+You can also see the file structure live here on the final Github repo: https://github.com/shreygups/zoom-bookmarks
 
 **NOTES about the file structure:** 
 
-1. `index.html` can be whatever Replit sets for you. You can <u>delete</u> the other standard Repl files (`style.css` and `script.js`)
-2. `icon.png` can be any **square** PNG graphic that is 48x48px. You can download a sample `icon.png` here:  https://cdn.hackclub.com/rescue?url=https://cloud-mkf1ulf19.vercel.app/0bookmark.png
+1. `index.html` can stay empty for now.
+2. `icon.png` can be any **square** PNG graphic that is 48x48px. You can download a sample `icon.png` here:  https://cdn.hackclub.com/019c258b-20e6-75db-a4a2-eff741e3e205/0bookmark.png
 
 #### Edit your `manifest.json`
 
@@ -149,9 +127,9 @@ Add the following code into your `manifest.json` file:
 
 #### Edit your `messages.json`
 
-Update the file with the contents from this site: https://gist.githubusercontent.com/shreyfirst/51eae0fbb5bb07f37adba84af0582910/raw/f98c1d3333b07b9e9e15d1e1ef9ec51985d9da1b/messages.json
+Update the file with the contents of [`_locales/en/messages.json`](https://github.com/shreygups/zoom-bookmarks/blob/HEAD/_locales/en/messages.json) in my repository.
 
-This is essentially a template file of all the error messages that Chrome could give the user. 
+Chrome uses this folder for translations: each language gets its own `messages.json`, with every text in it. 
 
 ## Frontend
 
@@ -322,11 +300,11 @@ This is pretty similar to the Add Meeting component in terms of what tags are pr
 
 ![Last component](https://cdn.hackclub.com/01a28fee-b229-769b-b608-6b05e9fa3976/0image.png)
 
-Now that you've finished the `index.html` code, we can start to work on the backend. If you need a snip of what the final code I wrote should look like, you can see this link: https://gist.githubusercontent.com/shreyfirst/04ea57ac3bb6db7b0a7db52881256932/raw/41749144bd561a9acca42309960592f4a7dead36/Zoom%2520bookmarks%2520demo
+Now that you've finished the `index.html` code, we can start to work on the backend. If you want to compare, the finished file is `index.html` in [my repository](https://github.com/shreygups/zoom-bookmarks).
 
-**This is what everything should look like in Repl!**
+**This is what everything should look like!**
 
-![Final Repl design of Zoom Bookmarks](https://cdn.hackclub.com/01a28fee-b463-7b20-9f71-018fdb4dede5/0image.png)
+![The finished design of Zoom Bookmarks next to its code](https://cdn.hackclub.com/01a28fee-b463-7b20-9f71-018fdb4dede5/0image.png)
 
 ## Backend
 
@@ -467,17 +445,17 @@ function copy(x, z) {
 // THIS IS WHERE YOU'LL START CODING IN THE NEXT STEP
 ```
 
-Lastly, we need functions to open the link in a new tab and **wait for buttons to be pressed**. This Github Gist will help you create eventListeners for listening to button presses: https://gist.githubusercontent.com/shreyfirst/0da1748f048b931f8e9ac13223a50c0a/raw/e554eda21c75411713bf2ca5df96d5d7bd67d317/Final%2520code
+Lastly, we need functions to open the link in a new tab and **wait for buttons to be pressed**. The rest of the code is long, so open [`action.js`](https://github.com/shreygups/zoom-bookmarks/blob/HEAD/action.js) in my repository and find `function open(x)`. Everything from there on is new.
 
-* Read the comments on the Gist to understand what's happening. Start coding at the end of where you last finished.
+* Read it from top to bottom to understand what's happening, then add it to yours a part at a time. `open(x)` opens a link, `chrome.storage.sync.get(null, ...)` puts your saved bookmarks on the page, and the last part saves a new one.
 
-This goes below everything you've coded so far and above the closing of the eventListener that houses once the page loads. These is a Gist to the final code: https://gist.githubusercontent.com/shreyfirst/d980597b6531fddd8d77cb8e63f6ffb3/raw/0d1b7ddffd7f97810998fe2c93d7a814f889562e/Full%2520code
+It goes below everything you've coded so far, and above the closing of the eventListener that runs once the page loads.
 
 ![GIF of how adding a new item in the app looks like](https://cdn.hackclub.com/01a28fee-b6e6-77c5-86b9-1ae0a5f36ac3/0screenshot_taken_by_shrey_on_11-06-2020_at_17.11__52_.gif)
 
 ##### Key takeaways:
 
-1. The data will not show up using the Chrome APIs because we are currently in the Repl enviornment, not a Chrome enviornment
+1. The data will not show up using the Chrome APIs if you open `index.html` like an ordinary page. They only work once Chrome has loaded it as an extension
 2. We validate what kind of input people can type in by checking if they entered a link or their Zoom ID correctly
 3. On every new open, we give them a `version message` welcoming them or telling them about a new feature.
 
@@ -485,16 +463,11 @@ This goes below everything you've coded so far and above the closing of the even
 
 Chrome allows developers to test out their extensions to see if it works. Follow these steps to test your extension:
 
-1. Download your Repl as a ZIP file.
-
-![Showing where to find the download Repl button](https://cdn.hackclub.com/01a28fee-b9b2-748b-b03b-c89bbd6927a8/0image.png)
-
-1. Unzip your file.
-   1. Depending on if you are on a Windows or Mac (or even possibly a Chromebook), there are different ways to UNZIP a file.
+1. Save all your files.
 2. Go to [chrome://extensions/](chrome://extensions/)
 3. Enable Chrome Developer Mode
 4. Click `load unpacked extension`.
-5. Choose the file directory for your extension
+5. Choose the folder with your extension in it, the one that has `manifest.json`
 6. Now your extension should show up in the extensions pane!
 
 ![GIF of how to do steps 2-5](https://cdn.hackclub.com/01a28fee-bcc1-7bde-babd-c3122c156ec7/0screenshot_taken_by_shrey_on_11-06-2020_at_17.11__12_.gif)
@@ -508,7 +481,7 @@ Chrome allows developers to test out their extensions to see if it works. Follow
 - When you open a Zoom launch window, you may have noticed something: the page stays open forever. At the end of the day after multiple online classes, you have to close all the "join meeting" launch windows and it starts to get busy, right? Try building on your knowledge of Zoom extensions by closing the window automatically
 
   - Demo: https://chrome.google.com/webstore/detail/zoom-bookmarks/haplbihlmhnffbihdfjhgnickameiphd?hl=en
-  - This is the live demo I mentioned at the start of this workshop. If you want the code for this, see this Github repo: https://github.com/shreyfirst/zoom_bookmarks
+  - This is the live demo I mentioned at the start of this workshop. If you want the code for this, see this Github repo: https://github.com/shreygups/zoom-bookmarks
 
   ![Zoom link closer](https://cdn.hackclub.com/01a28fee-bfea-7b30-b878-374f508dbf64/0screenshot_taken_by_shrey_on_11-06-2020_at_18.11__54__2x.png)
 

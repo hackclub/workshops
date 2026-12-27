@@ -1,6 +1,6 @@
 ---
 title: "That Was Easy"
-description: "Website with clickable buttons that make sounds"
+description: "Make a website with buttons that play sounds."
 type: workshop
 authors:
   - { name: "jkwok91", github: "jkwok91" }
@@ -14,11 +14,7 @@ time: "1 hour"
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
-![](https://cdn.hackclub.com/01a28ff2-156c-7bf2-b61a-422340dd8149/2final.png)
+![A page with a large red button that says Easy](https://cdn.hackclub.com/01a28ff2-156c-7bf2-b61a-422340dd8149/2final.png)
 
 This workshop should take around 1 hour.
 
@@ -28,7 +24,7 @@ This workshop should take around 1 hour.
 
 Hey there! Today we're gonna build a replica of the Staples Easy Button that'll make sounds when clicked.
 
-<img src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/that_was_easy/img/clicking_button.gif" width="130" align="right">
+<img src="https://cdn.hackclub.com/01a2b5bd-b023-7479-ae0f-cd3741761581/clicking_button.gif" width="130" align="right" alt="A hand presses a red Easy Button">
 
 Just like in Personal Website, we'll be using HTML to build stuff for your browser.
 
@@ -40,9 +36,7 @@ If this feels like an exorbitant amount of new tools -- you're absolutely right.
 
 ### Getting ready
 
-First let's open an online code editor, such as [vscode.dev](https://vscode.dev), and start a new HTML project
-
-![](https://cdn.hackclub.com/01a29051-13f4-764a-aeef-6a4881bb5b13/3html_repl.png)
+First let's open an online code editor, such as [vscode.dev](https://vscode.dev), and start a new HTML project. It needs three empty files next to each other: `index.html`, `script.js` and `style.css`.
 
 From there, clear the contents of `index.html` and paste in the following
 
@@ -58,7 +52,7 @@ From there, clear the contents of `index.html` and paste in the following
 
 Similar to our HTML file in the [Personal Website workshop](https://hackclub.com/workshops/personal_website), we have a bare template upon which we will build interactions for the user. As you can see, we've named this page "That Was Easy" using the title (`<title>`) tag.
 
-Go ahead and **Run** your repl; you should just see a blank page in the preview.
+Save, and look at your page: it should still be blank.
 
 ### Adding `script.js` to the HTML File
 
@@ -218,9 +212,7 @@ var thatWasEasy
 
 Go ahead and download our "That was easy" audio: [that_was_easy.mp3](https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/main/examples/that-was-easy/final/that_was_easy.mp3). (The workshop's original sound file is no longer online, so this one was recorded with a speech synthesiser. Any short sound file works, so you can record your own too.)
 
-Once you've downloaded the audio file, click on the three dots above the file tree and select the "Upload file" option
-
-![](https://cdn.hackclub.com/01a29051-1dff-72f4-9a7c-15af9b315515/4upload.png)
+Once you've downloaded the audio file, move it into your project's folder, next to `index.html`. In an online editor you can usually drag the file into the list of files.
 
 Next, we'll make a new Audio object with the `that_was_easy.mp3`, and assign it to our variable, by modifying the line we just added:
 
@@ -242,7 +234,7 @@ thatWasEasy.play()
 
 Yay! We've added audio to our webpage.
 
-Now if you **Run** your repl and reload the live preview, you may get to hear your "That was easy!" audio play. If it doesn't play, no need to fret, adding the button click will make it work :)
+Now if you save and reload your page, you may get to hear your "That was easy!" audio play. If it doesn't play, no need to fret, adding the button click will make it work :)
 
 ### Creating Functions
 
@@ -470,7 +462,7 @@ function delegateKeypress(event) {
 }
 ```
 
-And that's it! Run the repl with your new `script.js` and try out the key binding!
+And that's it! Save your new `script.js`, reload the page and try out the key binding!
 
 ## Part VI: Publishing and Sharing
 
@@ -490,7 +482,7 @@ Now that you know how to add sounds to buttons, you can do many things, includin
 
 | That Was Yeezy                                                         |
 | ---------------------------------------------------------------------- |
-| [![](https://cdn.hackclub.com/01a29051-2561-74ef-888e-b7929e91ce28/1example_yeezy.gif)](https://sohuang.github.io/that_was_easy/) |
+| [![A page with two red buttons: easy and yeezy](https://cdn.hackclub.com/01a29051-2561-74ef-888e-b7929e91ce28/1example_yeezy.gif)](https://sohuang.github.io/that_was_easy/) |
 
 **Made by Professionals:**
 

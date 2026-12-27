@@ -1,6 +1,6 @@
 ---
 title: "Robotic Emails"
-description: "Build a mass-emailer with easy templating in Python"
+description: "Build a mass-emailer with easy templating in Python."
 type: workshop
 authors:
   - { name: "rohan-bansal", github: "rohan-bansal" }
@@ -119,7 +119,7 @@ address = os.getenv("EMAIL")
 password = os.getenv("PASSWORD")
 ```
 
-Python doesn't read `.env` files on its own, so install the helper package first with `pip install python-dotenv`. `load_dotenv()` reads the file, and only you can see it.
+python doesn't read `.env` files on its own, so install the helper package first with `pip install python-dotenv`. `load_dotenv()` reads the file, and only you can see it.
 
 Let’s also initialize a connection to the Gmail SMTP mail server with those credentials.
 
@@ -299,9 +299,9 @@ There are many things that can be changed in this program. Go back and see what 
 
 Here are some branches of the project that build upon the code (can also be found on [GitHub](https://github.com/hackclub/hackclub))
 
-- **Switching Mail Servers**: demo and code
+- **Switching Mail Servers**
   - Easily send templated emails from multiple accounts and smtp servers!
-- **Company Sponsor Email**: demo and code
+- **Company Sponsor Email**
   - An example of how far you can go with this project! In retrospect, it has hundreds of usages.
-- **Multiple Messages**: demo and code
+- **Multiple Messages**
   - Multiple presets for emails, select one and send!

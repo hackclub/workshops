@@ -1,6 +1,6 @@
 ---
 title: "Synth"
-description: "Let’s make a synth pad with Tone.js"
+description: "Make a synth pad with Tone.js."
 type: workshop
 authors:
   - { name: "polytroper", github: "polytroper" }
@@ -12,32 +12,20 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28ff1-f3ab-7ce7-a366-51de53aada8c/0demo-6.png"
 imported: true
-last_checked: 2026-12-19
+last_checked: "2026-12-27"
 ---
-
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 Let's make a synth pad, using simple HTML and a fun JavaScript package called Tone.js.
 
 Note to club leaders: This workshop is noisy, so **remind people to bring headphones!** Bring some extra pairs if you can.
 
-## My Version
-
-Live Version | Source Code
-
 ![Dragging across the Synth](https://cdn.hackclub.com/01a28ff1-e7c8-7422-b5db-77c9a150a2f7/0color_synth.gif)
 
 ## Getting Started
 
-Open up a new HTML project in an online code editor, such as [vscode.dev](https://vscode.dev).
+You only need one file, `index.html`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer.
 
-Delete _everything_. You should be left with a blank `index.html` file and that's it:
+Then delete _everything_ inside `index.html`. We'll build it back up from nothing.
 
 ![Our starter project](https://cdn.hackclub.com/01a28ff1-ea7c-7d4b-83ae-fbb7ff5debe9/3new_project.png)
 
@@ -108,11 +96,13 @@ Now if you run the page, you should get a big black rectangle. Which is pretty e
 
 ## JavaScript
 
-Let's make some noise using Tone.js. Search for "Tone" in the Packages tab and click the Plus icon. Repl.it will insert a snippet of code into your file that tells a browser to load Tone.js with this page.
+Let's make some noise using Tone.js. Add this line just before the closing `</html>` tag. It tells the browser to load Tone.js with this page:
 
-![Click packages and install tone in Replit](https://cdn.hackclub.com/01a28ff1-ed22-7709-88b4-daacdf55dd8e/2import_tone.gif)
+```html
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.9/Tone.js"></script>
+```
 
-Let's add some code to make Tone do something simple. Try putting this into your `script` section:
+Let's add some code to make Tone do something simple. Put this right below it:
 
 ```html
 <script>

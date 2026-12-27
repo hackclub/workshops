@@ -7,7 +7,8 @@ order: 1
 difficulty: intermediate
 time: "6 hours total"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/usb-hub/index.md
-license: "No license in the source repo"
+license: none
+ysws: macondo
 finish: false
 build_next: [macondo-docs-en-usb-hub-schematics]
 ---
@@ -37,11 +38,11 @@ After you successfully login click on the `Use Online` button or just head over 
 
 To create a project you go `File -> New -> Project` or you can just use the `Shift + N` shortcut. A new project dialog will pop up and here you can name your project and add a little description if you want.
 
-![img](https://cdn.hackclub.com/01a2b4a4-62c4-77bf-a916-8547b5a5e905/Pasted-20image-2020260214134815.webp)
+![EasyEDA's New Project window with the name Usb_Hub](https://cdn.hackclub.com/01a2b4a4-62c4-77bf-a916-8547b5a5e905/Pasted-20image-2020260214134815.webp)
 
 After you save it, the editor will automatically open that project and this is what it should look like.
 
-![img](https://cdn.hackclub.com/01a2b4a4-6b78-7007-a152-1a31e2706bb9/Pasted-20image-2020260214134843.webp)
+![The empty EasyEDA schematic editor](https://cdn.hackclub.com/01a2b4a4-6b78-7007-a152-1a31e2706bb9/Pasted-20image-2020260214134843.webp)
 
 On the left sidebar you'll see your project name and then a `Schematic1` and `PCB` under it, these are the files which we will be working on and editing to create our USB Hub!
 
@@ -81,7 +82,7 @@ Think of this as a cleaner way to connect things. Instead of drawing a long wire
 
 Now on the right side you have the property sidebar, it basically shows you the property of whatever component is selected, by default if nothing is selected it shows you the properties of the page.
 
-![img](https://cdn.hackclub.com/01a2b4a4-72c7-7a23-9daa-05053a22c978/Pasted-20image-2020260214134939.webp)
+![EasyEDA's property panel for the page](https://cdn.hackclub.com/01a2b4a4-72c7-7a23-9daa-05053a22c978/Pasted-20image-2020260214134939.webp)
 
 ## PCB Editor
 
@@ -118,7 +119,7 @@ Similar to a copper area, but more general purpose. It fills a defined space wit
 
 On the right sidebar, you'll see a long list of layers. At first glance, it can look a little intimidating. There are a lot of them, and the names might not immediately make sense.
 
-![img](https://cdn.hackclub.com/01a2b4a4-7b6f-768e-8f34-d048e8392791/Pasted-20image-2020260214135110.webp)
+![EasyEDA's list of layers](https://cdn.hackclub.com/01a2b4a4-7b6f-768e-8f34-d048e8392791/Pasted-20image-2020260214135110.webp)
 
 But don't worry. For most beginner boards, you only really need to focus on five layers: the **Top Layer**, **Bottom Layer**, **Top Silkscreen**, **Bottom Silkscreen**, and the **Board Outline Layer**. And which you'll learn more about in the follow section which talks about the anatomy of a PCB
 
@@ -132,7 +133,7 @@ On top of the solder mask, there is the silkscreen layer. This is where text and
 
 Here's a quick illustration to help you picture how these layers are stacked together:
 
-![img](https://cdn.hackclub.com/01a2b4a4-8232-705d-afba-ad8451a8ac1f/Pasted-20image-2020260214135131.webp)
+![The layers of a board: substrate in the middle, copper on both sides, solder mask over the copper, and silkscreen on top](https://cdn.hackclub.com/01a2b4a4-8232-705d-afba-ad8451a8ac1f/Pasted-20image-2020260214135131.webp)
 
 ---
 

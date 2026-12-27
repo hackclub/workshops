@@ -5,7 +5,7 @@ topics: [Games]
 difficulty: intermediate
 time: "4 hours"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/minecraft-modding.md
-license: "No license in the source repo"
+license: none
 ---
 By [@KaiDevrim](https://github.com/KaiDevrim)
 
@@ -20,7 +20,7 @@ New to modding? You are in exactly the right place. This walkthrough takes you f
 
 Learning to mod Minecraft is a very simple process and can help anyone learn programming. Minecraft uses the Java language which albeit old, is still very popular and learning it is still useful. This Minecraft modding workshop will go from setting up IntelliJ IDEA to making an item, creative inventory tab, and a block. This tutorial works whether you play vanilla Minecraft, run modpacks like RLCraft or All the Mods through CurseForge, tinker with Prism Launcher or MultiMC, or got into the game through TLauncher. Your finished mod runs in any Forge, Fabric, or NeoForge setup, and the Forge dev environment installs a working Minecraft client locally so you can test your mod for free. The result will look something like this:
 
-![The end result with an inventory tab and a few items](https://cdn.hackclub.com/01a2b67b-f5b4-7014-82af-362ccb73633f/image.png)
+![The end result with an inventory tab and a few items](https://cdn.hackclub.com/019c258d-27d0-79e3-ace6-77b0df3f2760/image.png)
 
 Here is the [final code](https://github.com/MatthewStanciu/MinecraftModWorkshop/tree/master). This workshop should take about an hour and a half to complete.
 

@@ -1,6 +1,6 @@
 ---
 title: "Discord poll bot in Rust"
-description: "Make a Discord polling bot in Rust using the Serenity library"
+description: "Make a Discord polling bot in Rust using the Serenity library."
 type: workshop
 authors:
   - { name: "anirudhb", github: "anirudhb" }
@@ -13,18 +13,6 @@ time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe9-e06f-7622-b2c7-e8f1c71f8ba3/0poll-bot-example.gif"
 imported: true
 ---
-
-:::note[Set up without Replit]
-The original steps use Replit. You can do the same on your own computer:
-
-1. Install [Rust](https://rustup.rs) and run `cargo new discord-bot`.
-2. Skip the wrapper `main.rs` that only runs `cargo run`.
-3. Run the bot with `cargo run`.
-
-Where the text says to add a secret, put `NAME=value` lines in a file called `.env` and keep that file out of Git. Load it before running, for example with `set -a; . ./.env; set +a` in a Unix shell.
-
-Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
-:::
 
 Discord bots are cool, right? Haven't you ever wanted to make your own?
 
@@ -46,41 +34,34 @@ Here's a demo of the polling bot in action:
 
 ![Polling bot demo](https://cdn.hackclub.com/01a28fe9-e06f-7622-b2c7-e8f1c71f8ba3/0poll-bot-example.gif)
 
-The full code can be viewed [here](https://repl.it/@anirudhb/Rust-discord-bot-finished). Alternatively, you can open the below section for a full listing.
+You can open the section below for the full code.
 
 <details>
 <summary>Full code</summary>
-
-`main.rs`:
-```rust
-fn main() { std::process::Command::new("cargo").arg("run").status().unwrap(); }
-```
 
 `Cargo.toml`:
 ```toml
 [package]
 name = "polling-bot"
 version = "0.1.0"
-authors = ["runner"]
-edition = "2018"
+edition = "2021"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-serenity = "0.9.1"
-tokio = { version = "^0.2.23", features = ["macros"] }
-
-[[bin]]
-name = "polling-bot"
-path = "real_main.rs"
+serenity = "0.12"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+dotenvy = "0.15"
 ```
 
-`real_main.rs`:
+`src/main.rs`:
 ```rust
+#![allow(deprecated)]
+
 use serenity::async_trait;
 use serenity::framework::standard::{
   macros::{command, group},
-  Args, CommandResult, StandardFramework,
+  Args, CommandResult, Configuration, StandardFramework,
 };
 use serenity::model::{
   channel::{Message, Reaction},
@@ -90,6 +71,7 @@ use serenity::prelude::*;
 use std::collections::HashMap;
 use std::sync::Arc;
 use tokio::sync::Mutex;
+use serenity::builder::EditMessage;
 use serenity::model::channel::ReactionType;
 use serenity::model::id::{MessageId, ChannelId};
 
@@ -104,7 +86,7 @@ macro_rules! perform_reaction {
     use ReactionEvent::*;
     // Discard if it's our own reaction.
     if let Reaction(r) = $reaction_event {
-      if r.user_id == Some($ctx.cache.current_user_id().await) {
+      if r.user_id == Some($ctx.cache.current_user().id) {
         println!("Reaction added by self, ignoring");
         return;
       }
@@ -174,7 +156,7 @@ macro_rules! perform_reaction {
 
     let content = render_message(&poll);
     key.0
-      .edit_message(&$ctx.http, key.1, |edit| edit.content(&content))
+      .edit_message(&$ctx.http, key.1, EditMessage::new().content(content))
       .await
       .expect("Failed to edit message");
 
@@ -300,13 +282,17 @@ async fn poll(ctx: &Context, msg: &Message, mut args: Args) -> CommandResult {
 
 #[tokio::main]
 async fn main() {
+  dotenvy::dotenv().ok();
   let token = std::env::var("DISCORD_TOKEN").expect("Expected DISCORD_TOKEN to be set!");
 
-  let framework = StandardFramework::new()
-    .configure(|c| c.case_insensitivity(true))
-    .group(&GENERAL_GROUP);
+  let framework = StandardFramework::new().group(&GENERAL_GROUP);
+  framework.configure(Configuration::new().prefix("~").case_insensitivity(true));
 
-  let mut client = Client::builder(&token)
+  let intents = GatewayIntents::GUILD_MESSAGES
+    | GatewayIntents::GUILD_MESSAGE_REACTIONS
+    | GatewayIntents::MESSAGE_CONTENT;
+
+  let mut client = Client::builder(&token, intents)
     .event_handler(Handler)
     .framework(framework)
     .type_map_insert::<PollsKey>(Arc::new(Mutex::new(PollsMap::new())))
@@ -323,48 +309,17 @@ async fn main() {
 
 ## Getting started
 
-We're going to host our Discord bot on [repl.it](https://repl.it).
+[Install Rust](/guides/place-to-code/#rust) on your own computer, then make a project for the bot:
 
-To get started, [create an account](https://repl.it/signup). I personally recommend you sign in with your GitHub account if you have one, but email is fine too.
-
-Now let's create a new Rust project by going to https://repl.it/languages/rust:
-
-![Initial Rust project](https://cdn.hackclub.com/01a28fe9-e330-7bb3-b1c2-b6285b47a761/0image.png)
-
-## Adding the library and setting up a basic bot
-
-Right now, our Rust program isn't a Cargo project. Cargo is Rust's package manager. Without it, we wouldn't be able to easily depend on libraries. So since our program isn't a Cargo project, it won't be able to use the `serenity` library!
-
-Let's fix that by running `cargo init --name polling-bot` in the terminal. This command initializes a new Cargo project for us. You can replace `polling-bot` with whatever you want your program to be named. This should create two new files on the side: `.gitignore` and `Cargo.toml`, which we'll be using to add the Serenity library:
-
-![New files created by cargo init](https://cdn.hackclub.com/01a28fe9-e75e-7670-929d-247375313f8d/0image.png)
-
-P.S. Here's a hint when working with Repl.it: If you ever get a `disk quota exceeded` error just delete the `target` directory and try again. Additionally, delete the `target` directory when you're done playing around with your bot or else it'll take up a bunch of space!
-
-Next, create a new file called `real_main.rs` and put this code in it:
-```rust
-fn main() {
-  // todo
-}
+```sh
+cargo new polling-bot
 ```
 
-Replace the contents of `main.rs` with this:
-```rust
-fn main() { std::process::Command::new("cargo").arg("run").status().unwrap(); }
-```
+You can replace `polling-bot` with whatever you want your program to be named. Open the new folder in your editor. All your code goes in `src/main.rs`, and `Cargo.toml` is where we'll add the Serenity library.
 
-<details>
-<summary>Magic?!?!?!?</summary>
+The bot is online for as long as your program runs. To keep it online after you close your laptop, run it on a server that never sleeps, such as [Nest](/guides/nest/), Hack Club's free one.
 
-This line seems kinda magic but it's just running `cargo run` from a Rust program. Repl.it is kind of weird in this way since it doesn't _natively_ support Cargo projects but it mostly works if we do this. If you're running this code locally, you can skip this and the `real_main.rs` and just write all your code in `main.rs`.
-
-</details>
-
-This is kind of a hack but it's necessary to make sure that the environment variables are passed through correctly. You'll be doing all your coding in `real_main.rs`.
-
-One last thing: Update the path to the source file in `Cargo.toml`, changing `main.rs` to `real_main.rs`. Your Cargo.toml should look like this:
-
-![Cargo.toml after fixing source filename](https://cdn.hackclub.com/01a28fe9-ea7b-7933-999c-321e935d843b/0image.png)
+## Setting up a basic bot
 
 ### What is Serenity?
 
@@ -392,21 +347,28 @@ Alright, now that we've setup our bot, copy the bot's token by clicking the "Cop
 
 ![Polling Bot, bot section- Copy button next to Token field](https://cdn.hackclub.com/01a28fe9-f4c3-761f-9de7-412435883f40/0inkedscreenshot_2020-11-19_discord_developer_portal_____api_docs_for_bots_and_developers_3__li.jpg)
 
-Great, you've copied your token!
+Great, you've copied your token! If Discord doesn't show it, click "Reset Token" to get a new one.
 
-Let's put it into Repl.it. Create a new `.env` file in Repl.it. The `.env` file is a special file that allows you to store secrets, such as your Discord bot's token, for example.
+While you're on this page, scroll down to "Privileged Gateway Intents" and turn on "Message Content Intent". Without it, your bot can't read the commands that people type.
+
+Create a new file called `.env`, next to `Cargo.toml`, and add `.env` to your `.gitignore`. The `.env` file is a special file that allows you to store secrets, such as your Discord bot's token, for example.
 
 Inside the `.env` file, add a new line that looks like `DISCORD_TOKEN=<token>`. Replace `<token>` with the token that you previously copied. It should look like this (I've redacted my token):
 
 ![.env file with DISCORD_TOKEN variable set to your token](https://cdn.hackclub.com/01a28fe9-f6e6-7272-b2e8-94366621ebaf/0inkedscreenshot_2020-11-19_fluffyprevailingmarketing_li.jpg)
 
-Now, let's add the Serenity library! In Rust, projects manage their dependencies using `Cargo.toml`, so that's where we need to add Serenity. Head over to `Cargo.toml` and add this line under your `[dependencies]` section: `serenity = "0.9.1"`. At the time of writing, the latest version of Serenity is 0.9.1, but you can replace it with the latest version which can be found [here](https://crates.io/crates/serenity).
+Now, let's add the Serenity library! In Rust, projects manage their dependencies using `Cargo.toml`, so that's where we need to add Serenity. Head over to `Cargo.toml` and add this line under your `[dependencies]` section: `serenity = "0.12"`. This workshop is written for version 0.12, and newer ones work differently.
 
-We'll also need another helper library, `tokio`. Add `tokio = { version = "^0.2.23", features = ["macros"] }` to your `Cargo.toml` as well. This library just helps us out with some async stuff, but you don't need to worry too much about it for now. Don't use the latest version of Tokio (0.3 or later) as this will cause incompatibilities with Serenity!
+We'll also need two helper libraries. `tokio` helps us out with some async stuff, but you don't need to worry too much about it for now. `dotenvy` reads your token from the `.env` file.
 
-Your `Cargo.toml` should now look like this:
+The `[dependencies]` section of your `Cargo.toml` should now look like this:
 
-![Cargo.toml with Serenity dependency](https://cdn.hackclub.com/01a28fe9-fa1a-7149-af72-c5fbe1035595/0image.png)
+```toml title="Cargo.toml"
+[dependencies]
+serenity = "0.12"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+dotenvy = "0.15"
+```
 
 ### Inviting your bot to a server
 
@@ -436,12 +398,14 @@ Paste it into your browser and invite your bot to a server for testing! (Prefera
 
 Now, let's add a basic Discord bot template. At this point, you should have invited your bot to a server for testing.
 
-Delete the contents of `real_main.rs` and replace it with this:
+Delete the contents of `src/main.rs` and replace it with this:
 ```rust
+#![allow(deprecated)]
+
 use serenity::async_trait;
 use serenity::framework::standard::{
   macros::{command, group},
-  Args, CommandResult, StandardFramework,
+  Args, CommandResult, Configuration, StandardFramework,
 };
 use serenity::model::{
   channel::{Message, Reaction},
@@ -471,13 +435,17 @@ async fn ping(ctx: &Context, msg: &Message, mut _args: Args) -> CommandResult {
 
 #[tokio::main]
 async fn main() {
+    dotenvy::dotenv().ok();
     let token = std::env::var("DISCORD_TOKEN").expect("Expected DISCORD_TOKEN to be set!");
 
-    let framework = StandardFramework::new()
-      .configure(|c| c.case_insensitivity(true))
-      .group(&GENERAL_GROUP);
+    let framework = StandardFramework::new().group(&GENERAL_GROUP);
+    framework.configure(Configuration::new().prefix("~").case_insensitivity(true));
 
-    let mut client = Client::builder(&token)
+    let intents = GatewayIntents::GUILD_MESSAGES
+      | GatewayIntents::GUILD_MESSAGE_REACTIONS
+      | GatewayIntents::MESSAGE_CONTENT;
+
+    let mut client = Client::builder(&token, intents)
       .event_handler(Handler)
       .framework(framework)
       .await
@@ -497,10 +465,12 @@ By the way, I highly recommend having the [Serenity](https://docs.rs/serenity) d
 <summary>Technical details</summary>
 
 ```rust
+#![allow(deprecated)]
+
 use serenity::async_trait;
 use serenity::framework::standard::{
   macros::{command, group},
-  Args, CommandResult, StandardFramework,
+  Args, CommandResult, Configuration, StandardFramework,
 };
 use serenity::model::{
   channel::{Message, Reaction},
@@ -508,7 +478,7 @@ use serenity::model::{
 };
 use serenity::prelude::*;
 ```
-These are just some imports that we need.
+These are just some imports that we need. The first line hides a lot of warnings: Serenity plans to move the command framework we're using to another library, [Poise](https://docs.rs/poise). It works fine in this version.
 
 ```rust
 struct Handler;
@@ -547,23 +517,27 @@ This is the `ping` command. We just take the command's message, get the channel 
 ```rust
 #[tokio::main]
 async fn main() {
+  dotenvy::dotenv().ok();
   let token = std::env::var("DISCORD_TOKEN").expect("Expected DISCORD_TOKEN to be set!");
 ```
 This is the start of the main function. We mark it with the `#[tokio::main]` annotation to make it into an `async fn` which it is not by default.
 
-Then, we retrieve the token from the `DISCORD_TOKEN` environment variable and panic if it's not set.
+Then, `dotenvy` reads our `.env` file, and we retrieve the token from the `DISCORD_TOKEN` environment variable and panic if it's not set.
 
 ```rust
 
-  let framework = StandardFramework::new()
-    .configure(|c| c.case_insensitivity(true))
-    .group(&GENERAL_GROUP);
+  let framework = StandardFramework::new().group(&GENERAL_GROUP);
+  framework.configure(Configuration::new().prefix("~").case_insensitivity(true));
 ```
-Here we setup the Serenity standard command framework. We configure it to allow case insensitivity, so that commands can be typed like `~poll`, `~pOlL`, `~poLL` or any other combination. Then we also add the `General` group of commands which includes the `ping` command we defined above.
+Here we setup the Serenity standard command framework. We configure it to look for commands that start with `~`, and to allow case insensitivity, so that commands can be typed like `~poll`, `~pOlL`, `~poLL` or any other combination. Then we also add the `General` group of commands which includes the `ping` command we defined above.
 
 ```rust
 
-  let mut client = Client::builder(&token)
+  let intents = GatewayIntents::GUILD_MESSAGES
+    | GatewayIntents::GUILD_MESSAGE_REACTIONS
+    | GatewayIntents::MESSAGE_CONTENT;
+
+  let mut client = Client::builder(&token, intents)
     .event_handler(Handler)
     .framework(framework)
     .await
@@ -574,7 +548,7 @@ Here we setup the Serenity standard command framework. We configure it to allow 
   }
 }
 ```
-Now we setup our Discord bot client with the token we got earlier, our event handler (which prints the bot's username once the ready event is received), and our command framework.
+Now we setup our Discord bot client with the token we got earlier, our event handler (which prints the bot's username once the ready event is received), and our command framework. The intents tell Discord what we want to hear about: messages, what's in them, and reactions.
 
 Then, we start the bot, and if there's an error after running it, we print the error.
 
@@ -600,7 +574,7 @@ use tokio::sync::Mutex;
 
 This just imports some things we'll be using soon.
 
-Now let's start adding the types for polls. Add this code before `struct General` in `real_main.rs`:
+Now let's start adding the types for polls. Add this code before `struct General` in `src/main.rs`:
 ```rust
 struct PollsKey;
 
@@ -635,7 +609,7 @@ Now that we've defined our type key and the type value, let's actually add that 
 async fn main() {
   // -- snip --
 
-  let mut client = Client::builder(&token)
+  let mut client = Client::builder(&token, intents)
     .event_handler(Handler)
     .framework(framework)
     .type_map_insert::<PollsKey>(Arc::new(Mutex::new(PollsMap::new()))) // new!
@@ -653,8 +627,9 @@ Now, let's finally create the `poll` command!
 
 Let's define the `poll` command.
 
-Before we do anything else, we'll need to add two new imports:
+Before we do anything else, we'll need to add three new imports:
 ```rust
+use serenity::builder::EditMessage;
 use serenity::model::channel::ReactionType;
 use serenity::model::id::{MessageId, ChannelId};
 ```
@@ -721,7 +696,7 @@ Next, we're going to get the question, which will be the first argument:
 ```rust
   let question = args.single_quoted::<String>()?;
 ```
-The [`single_quoted`](https://docs.rs/serenity/0.9.1/serenity/framework/standard/struct.Args.html#method.single_quoted) function returns one argument (delimited by quotes, if there are spaces in it) of the given type. Since we give it type `String`, this accepts anything. For what the `?` operator means, you can read the above section.
+The [`single_quoted`](https://docs.rs/serenity/0.12.5/serenity/framework/standard/struct.Args.html#method.single_quoted) function returns one argument (delimited by quotes, if there are spaces in it) of the given type. Since we give it type `String`, this accepts anything. For what the `?` operator means, you can read the above section.
 
 Now let's get all the answers that the user provided:
 ```rust
@@ -902,41 +877,34 @@ Give yourself a pat on the back, we're halfway done!!
 
 If you want to, feel free to run your program now and try out the `poll` command (prefix is `~`). It won't work yet but the message should be printed.
 
-The full code at this point can be viewed [here](https://repl.it/@anirudhb/Rust-discord-bot-checkpoint-1). Alternatively, you can open the below section for a full listing.
+You can open the section below for the full code at this point.
 
 <details>
 <summary>Full code at this point</summary>
-
-`main.rs`:
-```rust
-fn main() { std::process::Command::new("cargo").arg("run").status().unwrap(); }
-```
 
 `Cargo.toml`:
 ```toml
 [package]
 name = "polling-bot"
 version = "0.1.0"
-authors = ["runner"]
-edition = "2018"
+edition = "2021"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-serenity = "0.9.1"
-tokio = { version = "^0.2.23", features = ["macros"] }
-
-[[bin]]
-name = "polling-bot"
-path = "real_main.rs"
+serenity = "0.12"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+dotenvy = "0.15"
 ```
 
-`real_main.rs`:
+`src/main.rs`:
 ```rust
+#![allow(deprecated)]
+
 use serenity::async_trait;
 use serenity::framework::standard::{
   macros::{command, group},
-  Args, CommandResult, StandardFramework,
+  Args, CommandResult, Configuration, StandardFramework,
 };
 use serenity::model::{
   channel::{Message, Reaction},
@@ -946,6 +914,7 @@ use serenity::prelude::*;
 use std::collections::HashMap;
 use std::sync::Arc;
 use tokio::sync::Mutex;
+use serenity::builder::EditMessage;
 use serenity::model::channel::ReactionType;
 use serenity::model::id::{MessageId, ChannelId};
 
@@ -1042,13 +1011,17 @@ async fn poll(ctx: &Context, msg: &Message, mut args: Args) -> CommandResult {
 
 #[tokio::main]
 async fn main() {
+  dotenvy::dotenv().ok();
   let token = std::env::var("DISCORD_TOKEN").expect("Expected DISCORD_TOKEN to be set!");
 
-  let framework = StandardFramework::new()
-    .configure(|c| c.case_insensitivity(true))
-    .group(&GENERAL_GROUP);
+  let framework = StandardFramework::new().group(&GENERAL_GROUP);
+  framework.configure(Configuration::new().prefix("~").case_insensitivity(true));
 
-  let mut client = Client::builder(&token)
+  let intents = GatewayIntents::GUILD_MESSAGES
+    | GatewayIntents::GUILD_MESSAGE_REACTIONS
+    | GatewayIntents::MESSAGE_CONTENT;
+
+  let mut client = Client::builder(&token, intents)
     .event_handler(Handler)
     .framework(framework)
     .type_map_insert::<PollsKey>(Arc::new(Mutex::new(PollsMap::new())))
@@ -1072,9 +1045,9 @@ Alright, take a quick break and relax a little before we jump into coding the re
 Now that we have our bot sending properly-formatted messages, the next step is to make it actually react when someone adds a reaction.
 
 Discord sends us 3 reaction related events which we will need to handle:
-1. [reaction_add](https://docs.rs/serenity/0.9.1/serenity/prelude/trait.EventHandler.html#method.reaction_add), which gives us a [`Reaction`](https://docs.rs/serenity/0.9.1/serenity/model/channel/struct.Reaction.html) struct containing the channel and message ID of the reaction, as well as the emoji,
-2. [reaction_remove](https://docs.rs/serenity/0.9.1/serenity/prelude/trait.EventHandler.html#method.reaction_remove), with similar parameters to reaction_add and
-3. [reaction_remove_all](https://docs.rs/serenity/0.9.1/serenity/prelude/trait.EventHandler.html#method.reaction_remove_all), which doesn't give us an emoji but gives us the channel and message ID. (Emoji doesn't make sense here since every reaction is removed.)
+1. [reaction_add](https://docs.rs/serenity/0.12.5/serenity/prelude/trait.EventHandler.html#method.reaction_add), which gives us a [`Reaction`](https://docs.rs/serenity/0.12.5/serenity/model/channel/struct.Reaction.html) struct containing the channel and message ID of the reaction, as well as the emoji,
+2. [reaction_remove](https://docs.rs/serenity/0.12.5/serenity/prelude/trait.EventHandler.html#method.reaction_remove), with similar parameters to reaction_add and
+3. [reaction_remove_all](https://docs.rs/serenity/0.12.5/serenity/prelude/trait.EventHandler.html#method.reaction_remove_all), which doesn't give us an emoji but gives us the channel and message ID. (Emoji doesn't make sense here since every reaction is removed.)
 
 Note that there will probably be a lot of common code shared between these events: for each one we will have to (1) validate the message it is referring to, (2) retrieve the corresponding poll object and (3) perform the action indicated by the event. Therefore, we are going to implement this using macros to reduce code duplication!
 
@@ -1119,7 +1092,7 @@ We use the variants of this enum a lot so bring it into top-level scope temporar
 ```rust
     // Discard if it's our own reaction.
     if let Reaction(r) = $reaction_event {
-      if r.user_id == Some($ctx.cache.current_user_id().await) {
+      if r.user_id == Some($ctx.cache.current_user().id) {
         println!("Reaction added by self, ignoring");
         return;
       }
@@ -1280,7 +1253,7 @@ Now that we've let the body update the poll appropriately, we need to update the
 
     let content = render_message(&poll);
     key.0
-      .edit_message(&$ctx.http, key.1, |edit| edit.content(&content))
+      .edit_message(&$ctx.http, key.1, EditMessage::new().content(content))
       .await
       .expect("Failed to edit message");
 
@@ -1336,7 +1309,7 @@ And for `reaction_remove_all`, we just iterate through each vote count and set i
 
 **YAY!! We did it!! You're finally done with your bot!**
 
-Let's go ahead and try out all of this new stuff by hitting the run button. You should be able to add and remove reactions, having the message update as you do so. Additionally, if you try removing all reactions, it should update properly as well.
+Let's go ahead and try out all of this new stuff by running the bot again. You should be able to add and remove reactions, having the message update as you do so. Additionally, if you try removing all reactions, it should update properly as well.
 
 ![You did it! Congratulations! GIF](https://cdn.hackclub.com/01a2b487-f7f1-7995-8c4c-22ff93254ba5/giphy.gif)
 
@@ -1345,9 +1318,9 @@ The full code is in the [Demo](#demo) section.
 ## Going further
 
 There are many ways to improve and hack on this project further. Here are 3 examples of possible hacks you could do:
-* Showing who voted for what ([code](https://repl.it/@anirudhb/Rust-discord-bot-hack-1))
-* Reaction roulette - your vote only has a 20% chance of counting! (This is kind of annoying, and on purpose :-) ([code](https://repl.it/@anirudhb/Rust-discord-bot-hack-2))
-* Modifying polls after they are created ([code](https://repl.it/@anirudhb/Rust-discord-bot-hack-3))
+* Showing who voted for what
+* Reaction roulette - your vote only has a 20% chance of counting! (This is kind of annoying, and on purpose :-)
+* Modifying polls after they are created
 
 Here are some links if you'd like to learn more about writing Discord bots with Serenity:
 * [Serenity docs](https://docs.rs/serenity)

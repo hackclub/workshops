@@ -8,7 +8,7 @@ order: 2
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/keeb/02-kicad-setup.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 This series uses a Raspberry Pi Pico (RP2040) as its controller.

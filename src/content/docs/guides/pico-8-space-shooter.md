@@ -33,7 +33,7 @@ Controls: Arrow keys, Z, X, C
 
 ## What is PICO-8?
 
-![](https://cdn.hackclub.com/019cfcc3-746d-7116-a537-1831a9130cb7/jelpi_demo.gif)
+![A PICO-8 platform game with mountains in the background](https://cdn.hackclub.com/019cfcc3-746d-7116-a537-1831a9130cb7/jelpi_demo.gif)
 
 ### Context
 
@@ -59,7 +59,7 @@ Press Escape to toggle between the game and the editor. Inside the editor, the t
 
 ## Draw Your Sprites
 
-![](https://cdn.hackclub.com/019cfcc5-1cbb-7879-a8b7-1e2bade2a322/sprite-editor.png)
+![The sprite editor with labels for the drawing canvas, the sprite sheet and its page number](https://cdn.hackclub.com/019cfcc5-1cbb-7879-a8b7-1e2bade2a322/sprite-editor.png)
 
 ### Context
 

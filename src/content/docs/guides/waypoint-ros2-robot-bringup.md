@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/guides/robot-bringup.md"
-license: "MIT"
+license: MIT
 ysws: waypoint
 topics: ["Hardware"]
 category: "Robotics"

@@ -1,6 +1,6 @@
 ---
 title: "Handwriting Recognition"
-description: "An introduction to machine learning with TensorFlow and Keras"
+description: "Meet machine learning by teaching a computer to read handwritten numbers, with TensorFlow and Keras."
 type: workshop
 authors:
   - { name: "rpalakkal", github: "rpalakkal" }

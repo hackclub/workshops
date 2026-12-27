@@ -12,7 +12,7 @@ languages: ["GML"]
 difficulty: beginner
 time: "2-3 hours"
 last_checked: "2026-12-19"
-license: "MIT"
+license: MIT
 source: "https://github.com/purestellenium/phantom"
 ---
 

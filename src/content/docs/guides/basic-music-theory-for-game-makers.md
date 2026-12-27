@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Kibb" }
 source: "https://shredder.hackclub.com/guides/music/theory"
-license: "none"
+license: none
 ysws: shredder
 topics: [Games]
 category: "Music and sound"
@@ -74,9 +74,15 @@ In short: **start with the root chord of a scale, move away from it, then come b
 
 **C major:** CM > Am > FM > GM > CM. See how it comes back to CM? Now we can loop the CM > Am > FM > GM part.
 
+/guides/basic-music-theory-for-game-makers/c-major-loop.mp3
+
 **A minor:** Am > GM > CM > Dm > Am. See how it comes back to Am? Now we can loop the Am > GM > CM > Dm part.
 
+/guides/basic-music-theory-for-game-makers/a-minor-loop.mp3
+
 Chord progressions usually have 4 chord changes (with many exceptions). You can try a different number in your song! Here's one with 6:
+
+/guides/basic-music-theory-for-game-makers/six-chords.mp3
 
 A chord progression usually repeats every 2, 4 or 8 measures. Changing this isn't recommended.
 
@@ -100,9 +106,13 @@ Now that you know the basics, let's put them together into something that sounds
 
 Chords are usually the base of a song. Start with the root chord, add a few more chords after it, then loop that!
 
+/guides/basic-music-theory-for-game-makers/chords.mp3
+
 ### 2\. Bass
 
 Bass is a really important part of music. It's rhythmic, low in pitch, and usually just the bottom note of the chord that's playing. For a simple bass loop, use the bottom note of each chord with a simple, steady rhythm.
+
+/guides/basic-music-theory-for-game-makers/bass.mp3
 
 Try playing with the rhythm, and adding different notes right before the chord changes!
 
@@ -120,14 +130,22 @@ Melodies don't have many rules, but here are two things that help:
 
 **Repeating melody:**
 
+/guides/basic-music-theory-for-game-makers/repeating-melody.mp3
+
 **Complex melody:**
+
+/guides/basic-music-theory-for-game-makers/complex-melody.mp3
 
 ### 4\. How they sound together
 
 Here's what all of these parts sound like together:
 
+/guides/basic-music-theory-for-game-makers/all-together.mp3
+
 Now you know the basics of songs! There's a lot to experiment with, so try new things. One thing this guide doesn't cover is drums. If you try them, make something that follows the bass or has an intentional rhythm, to drive the song forward.
 
 With a few instrument changes and some drums, the loop above turned into this:
+
+/guides/basic-music-theory-for-game-makers/finished-song.mp3
 
 Next up: making your own song in the [BeepBox guide](https://shredder.hackclub.com/guides/music/beepbox).

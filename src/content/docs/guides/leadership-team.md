@@ -1,6 +1,6 @@
 ---
 title: "Leadership Team"
-description: "How to form a team to lead your club"
+description: "Form a team to lead your club."
 type: workshop
 authors:
   - { name: "Hack Club staff" }

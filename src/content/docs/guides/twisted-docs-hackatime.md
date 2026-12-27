@@ -6,7 +6,7 @@ category: "Software"
 difficulty: beginner
 time: "15 minutes"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Software/hackatime.md
-license: "No license in the source repo"
+license: none
 ysws: twisted
 ---
 

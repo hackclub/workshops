@@ -1,13 +1,13 @@
 ---
 title: "Archive YouTube videos with Tube Archivist"
-description: "Home of the documentation, additional installation instructions and user guide. Recommended reading for all interested in the project."
+description: "Run your own searchable archive of YouTube videos and channels with Tube Archivist and Docker."
 type: guide
 authors:
   - { name: "Ad-archer", github: "AD-Archer" }
 credits:
   - { name: "CloudFALL", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/stern-docs" }
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/tubearchivist.md"
-license: "none"
+license: none
 ysws: cloudfall
 topics: [Web]
 category: "Servers and self-hosting"
@@ -16,99 +16,104 @@ time: "45-60 minutes"
 imported: true
 ---
 
-
 :::note[First written for CloudFALL]
 CloudFALL was a Hack Club program that has ended, so its points, tiers and prizes no longer apply. The guide itself still works.
 :::
 
-Welcome to the official Tube Archivist Docs. This is an up-to-date documentation of user functionality.
+[Tube Archivist](https://www.tubearchivist.com/) downloads the YouTube videos you choose, keeps them on your own computer or server, and gives you a page to search and watch them. In this guide you start it with Docker and add your first channel.
 
-## Getting Started
+Only download videos you have permission to keep, such as your own.
 
-1. [Subscribe](https://docs.tubearchivist.com/channels/#channels-overview) to some of your favourite YouTube channels.
-2. [Scan](https://docs.tubearchivist.com/downloads/#rescan-subscriptions) subscriptions to add the latest videos to the download queue.
-3. [Add](https://docs.tubearchivist.com/downloads/#add-to-download-queue) additional videos, channels or playlist - ignore the ones you don't want to download.
-4. [Download](https://docs.tubearchivist.com/downloads/#download-queue) and let **Tube Archivist** do it's thing.
-5. Sit back and enjoy your archived and indexed collection!
+**What you need**
 
-## Setting up Tube Archivist with Docker
+- A computer or server with [Docker](https://docs.docker.com/get-started/get-docker/) that has Docker Compose. New to Docker? Read [Docker for beginners](https://docs.tubearchivist.com/installation/docker-for-beginners/) first.
+- About 2 GB of free memory for a small archive, or 4 GB for a larger one.
+- Enough disk space for the videos.
 
-### Overview  
+## 1. Get the compose file
 
-**Tube Archivist** depends on three containers:
+Tube Archivist is made of three containers that work together:
 
-1. The **Tube Archivist** container running the main application
-2. Redis for queue and cache storage
-3. ElasticSearch for your index.
+| Container | What it does |
+| --------- | ------------ |
+| `tubearchivist` | The app itself: the page you open, and the downloads |
+| `archivist-redis` | Remembers the queue and the app's messages |
+| `archivist-es` | Elasticsearch, which stores the details of every video and makes them searchable |
 
-> [!NOTE]
-> All environment variables are documented at [installation/Environment Variables](https://docs.tubearchivist.com/installation/env-vars/).
+The project has one file that describes all three. Make a folder for it and download it:
 
-> [!NOTE]
-> Also see [installation/Docker for Beginners](https://docs.tubearchivist.com/installation/docker-for-beginners/) explaining some core concepts of docker and docker compose.
+```sh
+mkdir tubearchivist
+cd tubearchivist
+curl -O https://raw.githubusercontent.com/tubearchivist/tubearchivist/master/docker-compose.yml
+```
 
-**Tube Archivist** requires Docker. Please make sure that Docker is installed and running on your computer before continuing.  
+## 2. Change the settings
 
-Also see:  
+Open `docker-compose.yml` in an editor and change these lines:
 
-- [faq/How do I install this natively?](https://docs.tubearchivist.com/faq/#how-do-i-install-this-natively)
-- [faq/Where is the .exe/.rpm/.pkg/.msi/&lt;insert installer here&gt;?](https://docs.tubearchivist.com/faq/#where-is-the-exerpmpkgmsiinsert-installer-here).
+| Setting | What to fill in |
+| ------- | --------------- |
+| `TA_HOST` | The address you'll type in your browser. Use `http://localhost:8000` on your own computer, or `http://` with your server's IP address and `:8000` |
+| `TA_USERNAME` and `TA_PASSWORD` | The name and password you want to log in with |
+| `ELASTIC_PASSWORD` | A long random password. It's in the file **twice**, and both have to be the same |
+| `TZ` | Your time zone, such as `Europe/Berlin` |
 
-For minimal system requirements, the **Tube Archivist** stack needs around 2GB of available memory for a small testing setup and around 4GB of available memory for a mid to large sized installation. Minimum requirements for CPU are usually expected to be dual core with 4 threads, with better performance coming from quad core and higher, and more available threads.
+:::caution[Change the passwords]
+The file comes with example passwords that everyone can read. Change them before you start the containers.
+:::
 
-> [!NOTE]
-> For **arm64**: **Tube Archivist** is built as a multi-architecture (multi-arch) container, same for Redis. Elasticsearch should use the official image for arm64 support. Other architectures are not supported.
+On an arm64 computer, such as a Raspberry Pi, also replace the image `bbilly1/tubearchivist-es` with the official Elasticsearch image. The comment next to that line says which version to use.
 
+## 3. Start it
 
-Save the [docker-compose.yml](https://github.com/tubearchivist/tubearchivist/blob/master/docker-compose.yml) file from the **Tube Archivist** repository somewhere permanent on your system, keeping it named `docker-compose.yml`. You'll need to refer to it whenever starting this application.
+```sh
+docker compose up -d
+```
 
-### Install **Tube Archivist**
+The first start takes a few minutes, because Docker has to download the images. Check how it's doing with:
 
-> [!NOTE]
-> All you really _need_ to configure is the [`TA_HOST`](https://docs.tubearchivist.com/installation/env-vars/#ta_host) environment variable.
+```sh
+docker compose ps
+```
 
-#### Networking
-The main container serves the interface on port `8000` with Nginx. Nginx is packaged in the container and serves the static files and handles proxy requests to the backend.
+When `tubearchivist` says **healthy**, open the address you chose for `TA_HOST` and log in.
 
-- For port collisions, see [Docker for Beginners/#networking](https://docs.tubearchivist.com/installation/docker-for-beginners/#networking).
-- Alternatively to modify the port, see [Environment Variables/#TA_PORT](https://docs.tubearchivist.com/installation/env-vars/#ta_port)
+## 4. Add your first videos
 
-The React TS based frontend is compiled and served by Nginx from the `static` folder.
+1. [Subscribe](https://docs.tubearchivist.com/channels/#channels-overview) to a channel on the **Channels** page.
+2. [Rescan your subscriptions](https://docs.tubearchivist.com/downloads/#rescan-subscriptions) on the **Downloads** page, which puts the latest videos in the queue.
+3. [Add](https://docs.tubearchivist.com/downloads/#add-to-download-queue) single videos, channels or playlists by their link, and ignore the ones you don't want.
+4. [Start the download](https://docs.tubearchivist.com/downloads/#download-queue).
 
-The Python Django based backend is served with `uvicorn` on the container internal port `8080`.
+When a video is done, it shows up on the home page, where you can play it and search for it.
 
-- Only container internal. Nginx handles proxying requests to the backend
-- To modify, see [Environment Variables/#TA_BACKEND_PORT](https://docs.tubearchivist.com/installation/env-vars/#ta_backend_port)
+## Where your files are
 
-#### Volumes
-This container expects two volumes:
+Docker keeps everything in four volumes, so it's still there after a restart:
 
-- `/cache`: That is not really a _cache_ any more now in the classical sense but holds persistent data like artwork and more.
-- `/youtube`: Location for your downloaded video files.
+| Volume | What's in it |
+| ------ | ------------ |
+| `media` | The videos |
+| `cache` | Pictures and other files the app needs. Despite its name, don't delete it |
+| `redis` | The queue and settings |
+| `es` | The details of every video |
 
-### Install **Redis**
+To keep the videos in a normal folder instead, replace `media:/youtube` with a path, such as `/home/you/videos:/youtube`.
 
-> [!CAUTION]
-> **BE AWARE**
-> Sharing the same Redis container between different projects is _not_ supported.
+## Update it
 
-Redis functions as a cache and temporary link between the application and the file system. Redis is used to store and display messages and configuration variables. Redis is also responsible for keeping track of the queues.
+```sh
+docker compose pull
+docker compose up -d
+```
 
-  - Communicate by default over port `6379`
-  - Needs a volume to allow persistence at `/data`.
+Read the [release notes](https://github.com/tubearchivist/tubearchivist/releases) first, because some updates need an extra step.
 
-### Install **ElasticSearch**
-> [!TIP]
-> **Elasticsearch Version**
-> **Tube Archivist** depends on Elasticsearch 8.
+## If something goes wrong
 
-Use `bbilly1/tubearchivist-es` to automatically get the recommended version, or use the official image with the version tag in the `docker-compose.yml` file.
+- **The page doesn't open.** Run `docker compose logs tubearchivist` and read the last lines. Another program may already use port 8000. If so, change `8000:8000` to `8001:8000`, and change the port in `TA_HOST` too.
+- **Elasticsearch keeps restarting.** Look at `docker compose logs archivist-es`. The usual causes are too little memory, or a folder that the container isn't allowed to write to.
+- **The login page rejects everything.** `TA_HOST` has to match the address in your browser exactly, including `http://` and the port.
 
-Use the official Elasticsearch image for **arm64**.
-
-Elasticsearch stores the video metadata and enables searchable functionality for all fields. Elasticsearch is also used to keep track of the download queue.
-
-  - Needs to be accessible over the default port `9200`
-  - Needs a volume to store persistent data linked to `/usr/share/elasticsearch/data`
-
-Follow the [documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html) for additional installation details and options.
+The [official documentation](https://docs.tubearchivist.com/) lists [every setting](https://docs.tubearchivist.com/installation/env-vars/).

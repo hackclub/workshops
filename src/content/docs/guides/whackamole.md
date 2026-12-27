@@ -1,6 +1,6 @@
 ---
 title: "Whackamole!"
-description: "Build a Whackamole game"
+description: "Build your own whack-a-mole game for the browser."
 type: workshop
 authors:
   - { name: "sohamb117", github: "sohamb117" }
@@ -12,22 +12,94 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a29d4e-2270-7a90-b390-224421d629a2/0whackamole_.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 We'll be building the game Whackamole today! It's an extremely popular game where you click the "mole" before the timer runs out. It's a fun game, and pretty easy to build on your own. So today, you'll be doing exactly that: building Whackamole all by yourself.
 
-[Check out the Demo!](https://whackamole-demo.sohamb117.repl.co/)
-[![whackamole demo](https://cdn.hackclub.com/01a29d4e-20ad-743e-9992-e9a75a294fda/0image.png)](https://whackamole-demo.sohamb117.repl.co/)
+[Play the demo!](/demos/whackamole/)
+![whackamole demo](https://cdn.hackclub.com/01a29d4e-20ad-743e-9992-e9a75a294fda/0image.png)
 
 ### How to Build It
 
-We're providing some [starter code](https://replit.com/@sohamb117/Whackamole-Student-Version), but you'll be writing most of this on your own!
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. Copy this starter code into them. You'll be writing most of this on your own!
+
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Whackamole!</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Whackamole!</h1>
+    <p>Score: <span id="score">0</span> · Time left: <span id="time">30</span></p>
+
+    <!-- The mole moves around inside this box -->
+    <div id="game">
+      <button id="mole">🐹</button>
+    </div>
+
+    <!-- Task: link your JS file here -->
+  </body>
+</html>
+```
+
+```css title="style.css"
+body {
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+#game {
+  /* The mole is placed relative to this box */
+  position: relative;
+  width: 320px;
+  height: 320px;
+  margin: 0 auto;
+  background: #7ab55c;
+  border-radius: 16px;
+}
+
+#mole {
+  /* Change left and top in your JS to move the mole */
+  position: absolute;
+  left: 128px;
+  top: 128px;
+  width: 64px;
+  height: 64px;
+  border: 0;
+  background: none;
+  font-size: 48px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* Task: make it look like your own game */
+```
+
+```js title="script.js"
+// Task 1: get the elements you need, with document.getElementById()
+
+// Task 2: make variables for the score and the time that's left
+
+// Task 3: write a relocate function. It runs when the mole is clicked:
+// add 1 to the score, show it, and move the mole to a random place.
+// Hint: Math.random() * 256 is a random number from 0 to 256
+
+// Task 4: write a timer function that takes 1 off the time every second.
+// Hint: look up setInterval()
+
+// Task 5: end the game when the time is 0. Clicking shouldn't count anymore!
+```
 
 Here's a rough guide for how to start.
 
 - Start by going through all the [demos](https://hackclub.github.io/clicker-game-examples/) and clearly understanding them. Think about how you could use them in your own code.
 - Go through your HTML, JS, and CSS files. Read any comments and complete any immediate tasks you notice. **Hint:** One task is to link your JS file in your HTML code. *Check the comments.*
 - Start your JS by adding constants that refer to HTML elements that you'll be using
-- Write the relocate function - it handles what happens when a mole is clicked. Also, remember to add the `onClick` bind in your JS.
+- Write the relocate function - it handles what happens when a mole is clicked. Also, remember to add a `click` event listener in your JS.
 - Write the timer function. This will keep track of the time to make sure that the game ends when time runs out, and that the timer keeps going down. Refer to the examples!
 - Write the game state management. This can work however you want, just make sure that it ends the game when the timer hits 0.
 - Test and customize! Add new functionality, animations, features, and maybe even gameplay mechanics! Or, just change how it looks! Have fun!
@@ -37,9 +109,9 @@ Here's a rough guide for how to start.
 
 Here's all the resources you'll need to make this work, but remember, the internet is always a resource we can use. So if you need help, feel free to Google it! 
 
-*   [Starter Code](https://replit.com/@sohamb117/Whackamole-Student-Version) - Provide this to club members as a starting point for their own work
+*   The starter code above - Provide this to club members as a starting point for their own work
 *   [Code Demos](https://hackclub.github.io/clicker-game-examples/) - These are the demos you'll want club members to use as reference
-*   [Example Project](https://Whackamole-Demo.sohamb117.repl.co) - Showcase this as an example of what we're trying to build
+*   [Example Project](/demos/whackamole/), and [its code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/whackamole/final) - Showcase this as an example of what we're trying to build
 
 
 ### After Building

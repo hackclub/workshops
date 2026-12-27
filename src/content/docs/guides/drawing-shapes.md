@@ -15,28 +15,16 @@ thumbnail: "https://cdn.hackclub.com/01a28fea-4773-7b36-891e-dc1191eb1dd4/0scree
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 I like to draw, you like to draw, so let's create a drawing program with shapes such as circles, squares, and triangles! It will turn out really cool.
 
 <img src="https://cdn.hackclub.com/01a28fea-4773-7b36-891e-dc1191eb1dd4/0screenshot__1391_.png" width="580" alt="Drawing Example">
 
 
-Final demo and code
-
 ## Setting up
 
-We're going to use Replit, a free, online coding editor, to create the project. Get started by visiting Replit.
+[Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
 
-<img src="https://cdn.hackclub.com/01a28fea-49d2-74d9-b3ba-7f75924cb745/0screenshot__1396_.png" width="600" alt="Python Repl">
-
-Once your repl spins up, let's do this!
+Once that's ready, let's do this!
 
 <img src="https://cdn.hackclub.com/01a2b488-0f07-77e8-b9e8-696ef1c9a373/giphy.gif" width="380" alt="Cool Gif">
 

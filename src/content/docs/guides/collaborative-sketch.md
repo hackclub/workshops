@@ -1,6 +1,6 @@
 ---
 title: "Sketch Together"
-description: "Real-time collaborative drawing pad using p5.js"
+description: "Make a drawing pad where people sketch together in real time, using p5.js."
 type: workshop
 authors:
   - { name: "jkwok91", github: "jkwok91" }
@@ -14,10 +14,6 @@ thumbnail: "https://cdn.hackclub.com/01a28fe8-cc89-790d-8fdf-46aadd6238c2/0demo.
 imported: true
 last_checked: "2026-12-19"
 ---
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 | What you'll build       |
 | ----------------------- |
@@ -37,7 +33,7 @@ Draw with one or more friends! In this project we'll be combining HTML, p5.js, F
 
 ### Setting up the Files
 
-As always, we'll go to Repl.it and spin up a new HTML repl
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 Next, clear the contents of `index.html` and put the following in its place:
 
@@ -479,7 +475,7 @@ Congratulations! Your collaborative drawing app is now complete.
 
 ## Part IV: Publishing and Sharing
 
-Make sure you're logged into your Repl.it account and press **Run** with the most recent code.
+Save your files and try it once more. To let other people join, [put your page online](/guides/place-to-code/#put-your-page-online).
 
 Share your URL to the [`#ship`](https://hackclub.slack.com/messages/ship/) channel on Slack, so that everyone can collaborate together!
 

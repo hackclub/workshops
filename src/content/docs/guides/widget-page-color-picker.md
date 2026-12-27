@@ -6,7 +6,7 @@ languages: ["JavaScript", "HTML", "CSS"]
 difficulty: advanced
 time: "2 hours"
 source: https://github.com/hackclub/widget/blob/main/docs/guides/page-color-picker.md
-license: "No license in the source repo"
+license: none
 ---
 Add a popup, content script messages, and browser APIs: pick a color from the current page and copy its hex value.
 

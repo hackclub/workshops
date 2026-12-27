@@ -236,7 +236,7 @@ On Visual Studio Code, open the Explorer panel, then right-click on the empty sp
 
 Before drawing images onto the canvas, you need to load them into p5.js with [loadImage()](https://p5js.org/reference/p5/loadImage/).
 
-Run `loadImage()` in the [setup()](#setupdraw) function: p5.js can crash if you try to load your images 60 times a second in the [draw()](#setupdraw) function!
+Run `loadImage()` in the [setup()](#basic-commands) function: p5.js can crash if you try to load your images 60 times a second in the [draw()](#basic-commands) function!
 
 ```js
 async function setup() {
@@ -251,7 +251,7 @@ Javascript runs its code one line at a time, so if one line of code takes a long
 
 To make a function asynchronous, add `async` in the front of the function. To run an function asynchronously, add `await` before the function.
 
-Now that your images are loaded, you can call the [image()](https://p5js.org/reference/p5/image/) function in the [draw()](#setupdraw) function to insert the pictures into the canvas.
+Now that your images are loaded, you can call the [image()](https://p5js.org/reference/p5/image/) function in the [draw()](#basic-commands) function to insert the pictures into the canvas.
 
 ```js
 // hat and bow
@@ -278,7 +278,7 @@ We'll have the space key turn the background to night and make the snowman sad. 
 
 ![Solution icon](https://cdn.hackclub.com/01a2b495-0f24-7043-aec8-e9f50759e568/solution.png)I need more help!
 
-Make an [if statement](#ifstatement) that checks if `keyIsDown("Space")` is true. If the space key is pressed, [color the background](#background) black. Otherwise, color it blue.
+Make an [if statement](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else) that checks if `keyIsDown("Space")` is true. If the space key is pressed, [color the background](https://p5js.org/reference/p5/background/) black. Otherwise, color it blue.
 
 **Solution:**
 ```js

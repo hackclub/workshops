@@ -21,13 +21,13 @@ You’ll need to guide your workshop participants through every step of the way,
 
 The boba drops guide, designed by Lynn, is a great example of how you can explain the meaning behind different lines of code:
 
-![alt](https://cdn.hackclub.com/019c4751-eb5e-7cb5-b906-d682f9469fa8/picture1.png) ![alt](https://cdn.hackclub.com/019c4751-e996-75d7-be0a-90cc97f84e25/picture2.png)
+![A Boba Drops slide that explains what the lines of an HTML template mean](https://cdn.hackclub.com/019c4751-eb5e-7cb5-b906-d682f9469fa8/picture1.png) ![A Boba Drops slide that explains how to link a CSS file](https://cdn.hackclub.com/019c4751-e996-75d7-be0a-90cc97f84e25/picture2.png)
 
 For CAD and PCB workshops, where the user is likely to use an unfamiliar program to make things, it can be helpful to point to different UI elements, either midway through a step, or at the start of the workshop, to save attendees struggling to find buttons.
 
 Here’s an example, using Fusering, of how you can give a tour of the UI at the start of a workshop.
 
-![alt](https://cdn.hackclub.com/019c4751-e7e0-7edc-acfa-f86f735f76bd/picture3.png) ![alt](https://cdn.hackclub.com/019c4751-e5df-7960-99e2-707b281a18f8/picture4.png)
+![A Fusering slide with arrows to the parts of Onshape's screen](https://cdn.hackclub.com/019c4751-e7e0-7edc-acfa-f86f735f76bd/picture3.png) ![A Fusering slide with three pictures of turning a sketch into 3D](https://cdn.hackclub.com/019c4751-e5df-7960-99e2-707b281a18f8/picture4.png)
 
 When explaining steps, use simple language where possible! If you need to use a technical term, consider explaining it the first time that you use it!
 

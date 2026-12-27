@@ -17,7 +17,7 @@ imported: true
 
 ### Here's a break down on how the home\_page/demo/api works. Checkout the full code [here](https://github.com/hackclub/express)!
 
-Let's explore together the backend of this app. **_In this particular case, something we're gonna break down what we call an API._
+Let's explore together the backend of this app. _In this particular case, something we're gonna break down what we call an API._
 
   
 
@@ -78,7 +78,7 @@ fetch('/messages', {
 });
 ```
 
-This script is executed when the form is submitted. It makes a **POST** request to the backend **/messages endpoint
+This script is executed when the form is submitted. It makes a **POST** request to the backend **/messages** endpoint
 
   
 
@@ -125,7 +125,7 @@ app.post('/messages', async (req, res) => {
 });
 ```
 
-In this code, when making a **POST** request to the **/messages endpoint** the `'app.post'` method (fancy word for built in function) is called and saves the message in a json file.
+In this code, when making a **POST** request to the **/messages** endpoint the `'app.post'` method (fancy word for built in function) is called and saves the message in a json file.
 
   
 
@@ -232,7 +232,7 @@ To start using Node.js in a codespace, navigate to [this repo](https://github.co
 
 Once you've done that, you should have a 'codespace' that looks like this:
 
-![](https://cdn.hackclub.com/01a29d45-9a09-76b1-83d2-b45c79045bf5/codespace.png)
+![The project open in a GitHub codespace](https://cdn.hackclub.com/01a29d45-9a09-76b1-83d2-b45c79045bf5/codespace.png)
 
 Once you are there, navigate to the terminal and run the following command:
 
@@ -242,7 +242,7 @@ node server.js
 
 You should see a blank Hello World! appear!
 
-![](https://cdn.hackclub.com/01a29d45-9aa9-71fa-b394-01a1341c8c27/terminal.gif)
+![A terminal that says Server is running on http://localhost:3000](https://cdn.hackclub.com/01a29d45-9aa9-71fa-b394-01a1341c8c27/terminal.gif)
 
 Congrats! You're now a backend developer!
 
@@ -327,7 +327,7 @@ CRUD stands for:
 -   **Create**
 -   **Read**
 -   **Update**
--   **Delete
+-   **Delete**
 
 For example, when you send a message in Slack, it _creates_ a message that others can _read_. You can later _edit_ or _delete_ it. In a TODO app, you _create_ tasks, _read_ them, _update_ them as done, or _delete_ them.
 
@@ -374,7 +374,7 @@ app.get('/hello_world', (req, res) => {
 
 API stands for _Application Programming Interface_. an API defines how data/information is exchanged between different parts of a program—or even between different programs.
 
-**For this YSWS, you'll use the _Fetch API_ to send requests like GET, POST, PUT, and DELETE from the frontend to your backend server.
+For this YSWS, you'll use the _Fetch API_ to send requests like GET, POST, PUT, and DELETE from the frontend to your backend server.
 
 It might seem tricky at first, but by the end, you'll understand how it all connects!
 

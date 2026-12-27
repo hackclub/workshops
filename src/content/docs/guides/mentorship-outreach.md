@@ -1,6 +1,6 @@
 ---
 title: "Emailing Mentors"
-description: "Reach out to your heroes"
+description: "Write to people you look up to and ask them to mentor your club."
 type: workshop
 authors:
   - { name: "SamNChiet", github: "SamNChiet" }
@@ -47,6 +47,8 @@ The basic structure goes:
 Not too complicated! And as an example...
 
 I'm going to break down an email I wrote to Jason Gregory, the lead programmer at Naughty Dog. I'll split it into six parts based on the list above and talk a little about each one.
+
+![The email: Sam introduces themselves, says what Jason's work meant to them, and asks for an hour of career advice](https://cdn.hackclub.com/01a2b630-6a47-7206-ad3c-131d48180820/unknown.png)
 
 ---
 

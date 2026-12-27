@@ -7,7 +7,7 @@ authors:
 credits:
   - { name: "Waypoint", for: "the original ROS 2 setup reference", url: "https://github.com/hackclub/waypoint" }
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/reference/set-up-ubuntu-for-ros.md"
-license: "MIT"
+license: MIT
 ysws: waypoint
 topics: ["Hardware", "Terminal"]
 category: "Robotics"

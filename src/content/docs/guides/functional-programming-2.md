@@ -15,14 +15,6 @@ imported: true
 last_checked: 2026-12-19
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Welcome to the workshop. This is part 2 of the functional programming with JavaScript series.
 
 In this part, we will learn about Currying in Functional Programming. If you haven’t gone through [part-1](../functional-programming-1/) then I strongly recommend checking it out first.
@@ -45,32 +37,15 @@ You don't need to be a Guru in these topics, a basic understanding of them is mo
 
 ## Workspace
 
-### Fork It :-
+[Set up a Node.js project](/guides/place-to-code/#nodejs), in your browser or on your own computer. Then add Ramda, by running this in the terminal:
 
-I will be using Replit as my workspace for this workshop, You can fork my repl from here.
-
-### Nah! would do it myself (:
-
-Or you can setup your own repl, make sure you create a node.js repl, and install the ramda package ( not rambda, because it too exists! )
-
-### Search Ramda
-
-search for ramda in repl, make sure you don't search rambda ( because it too exists! ).
-
-<br/><br/>
-
-### Install It
-
-Now, install it! Click the Run button to run your program.
-
-<img src="https://cdn.hackclub.com/01a28feb-1945-75da-811e-7267b1afed06/0group_7.png" alt="replt help-2 image" width="" />
-
-If you prefer to work offline, then install ramda via
-
-```vim
+```sh
 npm install ramda
 ```
 
+It's `ramda`, not `rambda`. That one exists too, and it's a different package!
+
+Write your code in `index.js` and run it with `node index.js`.
 
 ## Hello Ramda!
 
@@ -207,7 +182,7 @@ Okay, so because of this magical thing called Currying, we get something else re
 
 ```js
 
-// Run the program in repl
+// Run the program
 
 const inc_5 = curried_sum(5)
 

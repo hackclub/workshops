@@ -1,6 +1,6 @@
 ---
 title: "Rock Paper Scissors"
-description: "Make a simple rock paper scissors game using Python"
+description: "Make a simple rock paper scissors game using Python."
 type: workshop
 authors:
   - { name: "JackTDC", github: "JackTDC" }
@@ -16,15 +16,9 @@ imported: true
 last_checked: 2026-12-19
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Have you ever wondered how to build a game with Python? Have you ever wanted to build your own game but didn't because it was hard? Well, today I'm going to show you how to build one and show you just how simple it can be!
 
 ![homepage](https://cdn.hackclub.com/01a28ff0-64f7-73d9-bc2c-c5198acfdc9d/rps.png)
-
-Here's the live demo and final code.
 
 
 ## Part 1: Prerequisites
@@ -36,14 +30,10 @@ You should have a beginner understanding of:
 
 ### Setting up your code environment
 
-You can use any code editor that runs in your browser, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io). Create a new Python project and a `main.py` file to get started.
-
-You should see something like the following:
-
-![main.py file in Repl.it](https://cdn.hackclub.com/01a28ff0-6777-769d-adc4-e2fa267aa56e/repl.png)
+[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
 
 ## Part 3: Making The Game
-![GIF](https://cdn.hackclub.com/01a28ff0-69bb-790c-b854-51dd5e38300a/coding.gif)
+![A pixel-art person typing on a computer at night](https://cdn.hackclub.com/01a28ff0-69bb-790c-b854-51dd5e38300a/coding.gif)
 
 ### 1) Importing Modules
 First, we'll need to import the `randint` module. To learn more about the randint package click [here][randint].

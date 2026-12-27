@@ -6,7 +6,7 @@ authors:
   - { name: "Nimit Vijayvargee", github: "nimitvijayvargee" }
   - { name: "Aarav J", github: "aaravjhamb" }
 source: "https://github.com/hackclub/mini-midi-magic/blob/main/GUIDE.md"
-license: "MIT"
+license: MIT
 credits:
   - { name: "Hack Club", for: "Original guide text and schematic illustrations", url: "https://github.com/hackclub/mini-midi-magic" }
 ysws: mini-midi-magic

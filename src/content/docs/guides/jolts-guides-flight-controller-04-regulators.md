@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/04-regulators.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now after finishing the battery charger, I am going to start wiring up

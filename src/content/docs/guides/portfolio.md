@@ -1,6 +1,6 @@
 ---
 title: "Portfolio"
-description: "Build your first website"
+description: "Build your first website, a portfolio about you."
 type: workshop
 authors:
   - { name: "jonleung", github: "jonleung" }
@@ -28,7 +28,7 @@ Goals for this workshop:
 
 Your final design looks like this:
 
-> ![](https://cdn.hackclub.com/01a28fee-c40a-722e-8ffe-4d9411ecbf8f/2p_final.png)
+> ![JS Bin with the HTML on the left and the finished page on the right](https://cdn.hackclub.com/01a28fee-c40a-722e-8ffe-4d9411ecbf8f/2p_final.png)
 
 Here is a link to a [live demo][final_output].
 
@@ -57,19 +57,19 @@ programming ecosystem!
 
 ### 1) In a new window, open https://github.com
 
-> ![](https://cdn.hackclub.com/01a28fee-c71b-79fc-b79b-23e2230885a1/7c9_v2_setup_1.png)
+> ![GitHub's home page with the sign-up form](https://cdn.hackclub.com/01a28fee-c71b-79fc-b79b-23e2230885a1/7c9_v2_setup_1.png)
 
 ### 2) Create an account with a valid email
 
-> ![](https://cdn.hackclub.com/01a28fee-ca18-79f7-b9b1-ba1c6a795832/8c9_v2_setup_2.png)
+> ![The sign-up form filled in with a username, email address and password](https://cdn.hackclub.com/01a28fee-ca18-79f7-b9b1-ba1c6a795832/8c9_v2_setup_2.png)
 
 ### 3) Click "Sign up for GitHub"
 
-> ![](https://cdn.hackclub.com/01a28fee-cdc4-7d6e-a65c-c65dc491ceca/9c9_v2_setup_3.png)
+> ![The Sign up for GitHub button circled](https://cdn.hackclub.com/01a28fee-cdc4-7d6e-a65c-c65dc491ceca/9c9_v2_setup_3.png)
 
 ### 4) Ignore everything on the page and click "Finish sign up"
 
-> ![](https://cdn.hackclub.com/01a28fee-d260-7d8e-95c4-64125d37087d/0finish_signup.png)
+> ![An arrow to the Finish sign up button on GitHub's plan page](https://cdn.hackclub.com/01a28fee-d260-7d8e-95c4-64125d37087d/0finish_signup.png)
 
 And now we're done creating a GitHub account!
 
@@ -80,13 +80,13 @@ Now that we have a GitHub account:
 1. Open https://jsbin.com in a new window
 2. Click "Login or Register"
 
-> ![](https://cdn.hackclub.com/01a28fee-d5cd-7e8f-b279-decb79b2b94b/5login_or_register.gif)
+> ![The Login or Register via GitHub menu in JS Bin](https://cdn.hackclub.com/01a28fee-d5cd-7e8f-b279-decb79b2b94b/5login_or_register.gif)
 
 ## 4) Login with GitHub
 
 Now click "Authorize application"
 
-> ![](https://cdn.hackclub.com/01a28fee-d8ee-756f-b47b-b3d2e475a881/2authorize_application.png)
+> ![An arrow to the Authorize application button](https://cdn.hackclub.com/01a28fee-d8ee-756f-b47b-b3d2e475a881/2authorize_application.png)
 
 And we're all set!
 
@@ -97,32 +97,32 @@ code.
 
 Go ahead and close the popup:
 
-> ![](https://cdn.hackclub.com/01a28fee-dc8d-763e-8efa-fb0571ce6398/2close.gif)
+> ![JS Bin with its welcome panel open above the code](https://cdn.hackclub.com/01a28fee-dc8d-763e-8efa-fb0571ce6398/2close.gif)
 
 Then delete everything on the left. We don't need it right now.
 
-> ![](https://cdn.hackclub.com/01a28fee-e030-7f07-8902-5b147ab5e1e5/2delete.gif)
+> ![All the starter code in JS Bin selected](https://cdn.hackclub.com/01a28fee-e030-7f07-8902-5b147ab5e1e5/2delete.gif)
 
 Then write your name in the text box. My name is `Jonathan Leung` so that's
 what I will write:
 
-> ![](https://cdn.hackclub.com/01a28fee-e380-7146-b399-cfc6b29f82ff/2jonathan_leung.gif)
+> ![Typing a name in the HTML box](https://cdn.hackclub.com/01a28fee-e380-7146-b399-cfc6b29f82ff/2jonathan_leung.gif)
 
 Notice that what you write on the left side of the screen is reflected
 on the right.
 
-> ![](https://cdn.hackclub.com/01a28fee-e6da-7991-981e-03d096ee853e/4left.png)
+> ![JS Bin with the note: the left side is where you write the code](https://cdn.hackclub.com/01a28fee-e6da-7991-981e-03d096ee853e/4left.png)
 
 Note that we are writing "HTML" code.
 
-> ![](https://cdn.hackclub.com/01a28fee-ea61-7930-8272-5c90d5e5519a/7right.png)
+> ![JS Bin with the note: the right side is what the website looks like based on the code you wrote](https://cdn.hackclub.com/01a28fee-ea61-7930-8272-5c90d5e5519a/7right.png)
 
 <!-- This is a link to the original image in case any changes
-     want to be made in the future: ![](https://cdn.hackclub.com/01a2b4a9-f1ca-7c95-988a-c55291e9135a/original.png) -->
+     want to be made in the future: ![JS Bin with a name on the left and the same name on the right](https://cdn.hackclub.com/01a2b4a9-f1ca-7c95-988a-c55291e9135a/original.png) -->
 
 Let's look at the final website to figure out what we need to do next:
 
-> ![](https://cdn.hackclub.com/01a2b4a9-f945-7ad0-bd37-5e4bc21a87c0/final_1_highlight_description.png)
+> ![The finished page with an arrow to the sentence under the name](https://cdn.hackclub.com/01a2b4a9-f945-7ad0-bd37-5e4bc21a87c0/final_1_highlight_description.png)
 
 Ah, we also need to add a description! Let's add it!
 
@@ -131,11 +131,11 @@ Ah, we also need to add a description! Let's add it!
 Go ahead and write a short 1 sentence description about yourself. Don't worry
 about getting it perfect, you can always change it later!
 
-> ![](https://cdn.hackclub.com/01a28fee-edc4-76ed-a7f8-299dd1c0e68d/4welcome.gif)
+> ![Typing a sentence under the name](https://cdn.hackclub.com/01a28fee-edc4-76ed-a7f8-299dd1c0e68d/4welcome.gif)
 
 Hmm... It looks funny on the right side:
 
-> ![](https://cdn.hackclub.com/01a28fee-f0f5-712f-b655-f6a674782849/2space.png)
+> ![The code has a new line between the name and the sentence, but the page shows them on one line](https://cdn.hackclub.com/01a28fee-f0f5-712f-b655-f6a674782849/2space.png)
 
 Let's understand why:
 
@@ -165,11 +165,11 @@ put it inside of a heading tag, like so:
 
 Let's try it:
 
-> ![](https://cdn.hackclub.com/01a28fee-f454-710f-8fec-ab0120c95869/6heading.gif)
+> ![Typing an h1 tag around the name, which makes all the text large](https://cdn.hackclub.com/01a28fee-f454-710f-8fec-ab0120c95869/6heading.gif)
 
 And voila! This is our result:
 
-> ![](https://cdn.hackclub.com/01a28fee-f7d6-7753-bab4-1c40d6fcc4a9/4heading_result.png)
+> ![The name shown as a heading, with the sentence in normal text below it](https://cdn.hackclub.com/01a28fee-f7d6-7753-bab4-1c40d6fcc4a9/4heading_result.png)
 
 Hey, look, it's all big and bold!
 
@@ -182,7 +182,7 @@ least important.
 
 If we write out all the tags (don't bother doing this):
 
-> ![](https://cdn.hackclub.com/01a28fee-fa38-7dc9-9197-d2d2521e06e5/3h1_through_h6.png)
+> ![The same name in h1 to h6 tags, each smaller than the last](https://cdn.hackclub.com/01a28fee-fa38-7dc9-9197-d2d2521e06e5/3h1_through_h6.png)
 
 we see that the closer the tag is to h1, the larger the text.
 
@@ -204,15 +204,15 @@ Note that many HTML tags have both an "opening" and "closing tag"
 
 Now we need to put the description in the appropriate tag:
 
-> ![](https://cdn.hackclub.com/01a28fee-fd1c-75d8-83f0-5eae1bd70ce2/3description_next.png)
+> ![The sentence under the heading circled](https://cdn.hackclub.com/01a28fee-fd1c-75d8-83f0-5eae1bd70ce2/3description_next.png)
 
 ## The HTML Paragraph Tag
 
 When you look at a different website, say the Wall Street Journal, we can see
 
-> ![](https://cdn.hackclub.com/01a28fee-ffd8-7716-bd08-5d5989ce9003/5heading_wsj.png)
+> ![A newspaper article with an arrow to its title: this is a heading](https://cdn.hackclub.com/01a28fee-ffd8-7716-bd08-5d5989ce9003/5heading_wsj.png)
 
-> ![](https://cdn.hackclub.com/01a29050-dd64-7d5c-802f-15452d8dff7b/4paragraph_wsj.png)
+> ![A newspaper article with an arrow to its text: this is a paragraph](https://cdn.hackclub.com/01a29050-dd64-7d5c-802f-15452d8dff7b/4paragraph_wsj.png)
 
 We use the `h1` tag for headings.
 
@@ -226,11 +226,11 @@ So I would write:
 
 Like so:
 
-> ![](https://cdn.hackclub.com/01a29050-e9f1-7a45-a87a-9359698ca973/3p.gif)
+> ![The sentence inside a p tag](https://cdn.hackclub.com/01a29050-e9f1-7a45-a87a-9359698ca973/3p.gif)
 
 It doesn't look like much changed but it has!
 
-> ![](https://cdn.hackclub.com/01a28fee-c40a-722e-8ffe-4d9411ecbf8f/2p_final.png)
+> ![JS Bin with the HTML on the left and the finished page on the right](https://cdn.hackclub.com/01a28fee-c40a-722e-8ffe-4d9411ecbf8f/2p_final.png)
 
 ## Adding the image
 
@@ -246,16 +246,16 @@ picture of yourself).
 
 This is a link to my picture:
 
-    https://web.archive.org/web/20251024220247id_/https://cloud-hjaqtb9xx-hack-club-bot.vercel.app/0C6P1T0G.jpg
+    https://cdn.hackclub.com/01a29051-b981-7215-8cae-1d6fcaa474d6/0C6P1T0G.jpg
 
 Feel free to copy and paste that into JS Bin and do the following:
 
-> ![](https://cdn.hackclub.com/01a29050-e11e-7719-b2aa-cd352732f10a/1img.gif)
+> ![An img tag that shows a very large photo](https://cdn.hackclub.com/01a29050-e11e-7719-b2aa-cd352732f10a/1img.gif)
 
 The image is taking a lot of room right now but if we scroll down on the right
 side, we see that our original text is still there:
 
-> ![](https://cdn.hackclub.com/01a29050-e1b2-70b6-8844-48ff30e4cda1/1scroll_down.gif)
+> ![Scrolling down past the large photo to the name and the sentence](https://cdn.hackclub.com/01a29050-e1b2-70b6-8844-48ff30e4cda1/1scroll_down.gif)
 
 Ok. Let's make the picture smaller
 
@@ -287,13 +287,13 @@ For example, in an `<input>` tag:
 - `"text"` is the value of the `type` attribute
 
 ```html
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-lbmvo751w-hack-club-bot.vercel.app/0C6P1T0G.jpg" /> ^^^ "src" is the name of the
+<img src="https://cdn.hackclub.com/01a29051-b981-7215-8cae-1d6fcaa474d6/0C6P1T0G.jpg" /> ^^^ "src" is the name of the
 attribute (think the name of the setting, like temperature)
 ```
 
 ```html
-<img src="https://cdn.hackclub.com/rescue?url=https://cloud-bkqc0919n-hack-club-bot.vercel.app/0C6P1T0G.jpg" /> ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-"https://web.archive.org/web/20251024220247id_/https://cloud-hjaqtb9xx-hack-club-bot.vercel.app/0C6P1T0G.jpg" is the value of the "src" attribute (think
+<img src="https://cdn.hackclub.com/01a29051-b981-7215-8cae-1d6fcaa474d6/0C6P1T0G.jpg" /> ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+"https://cdn.hackclub.com/01a29051-b981-7215-8cae-1d6fcaa474d6/0C6P1T0G.jpg" is the value of the "src" attribute (think
 value of the setting like 350)
 ```
 
@@ -311,7 +311,7 @@ So if we want to change the size of an image, we need to use CSS.
 
 To write CSS code, click "CSS" in the menu:
 
-> ![](https://cdn.hackclub.com/01a29050-e79d-7f74-ae0c-9702f9879378/4css.gif)
+> ![Clicking CSS in JS Bin's menu](https://cdn.hackclub.com/01a29050-e79d-7f74-ae0c-9702f9879378/4css.gif)
 
 Type the the code in the CSS box (don't copy and paste code you want to
 learn because you won't remember it!)
@@ -322,7 +322,7 @@ img {
 }
 ```
 
-> ![](https://cdn.hackclub.com/01a29050-e892-7435-ac47-74378669832c/050_percent.gif)
+> ![Typing a CSS rule that makes the photo smaller](https://cdn.hackclub.com/01a29050-e892-7435-ac47-74378669832c/050_percent.gif)
 
 Cool! The image shrunk!
 
@@ -330,33 +330,33 @@ Cool! The image shrunk!
 
 Let's understand the code.
 
-> ![](https://cdn.hackclub.com/01a29050-f093-73ce-ba27-c6fe60060c1a/7css_img_example.png)
+> ![The CSS rule: img { width: 50%; }](https://cdn.hackclub.com/01a29050-f093-73ce-ba27-c6fe60060c1a/7css_img_example.png)
 
 Read the following as one long sentence:
 
-> ![](https://cdn.hackclub.com/01a29050-ebee-7fcb-aa1a-8d112491d8f6/7img_css_highlight.png) "For every `img` tag on the web page"
+> ![The rule with an arrow to img](https://cdn.hackclub.com/01a29050-ebee-7fcb-aa1a-8d112491d8f6/7img_css_highlight.png) "For every `img` tag on the web page"
 
-> ![](https://cdn.hackclub.com/01a29050-fa43-790d-8de1-8050e2f1813e/6css_curly_braces.png) I want all the style properties inside the curly
+> ![The rule with arrows to its two curly brackets](https://cdn.hackclub.com/01a29050-fa43-790d-8de1-8050e2f1813e/6css_curly_braces.png) I want all the style properties inside the curly
 > brackets to apply:
 
-> ![](https://cdn.hackclub.com/01a29051-019b-7db4-83b7-3fa4d9ee158d/9css_property.png) specifically, I want the width
+> ![The rule with the word width highlighted](https://cdn.hackclub.com/01a29051-019b-7db4-83b7-3fa4d9ee158d/9css_property.png) specifically, I want the width
 
-> ![](https://cdn.hackclub.com/01a29051-09b4-70c5-a853-92288c1c0778/8css_value.png) to be 50% of the width of the page.
+> ![The rule with the value 50% highlighted](https://cdn.hackclub.com/01a29051-09b4-70c5-a853-92288c1c0778/8css_value.png) to be 50% of the width of the page.
 
 **Vocabulary**
 
-> ![](https://cdn.hackclub.com/01a29050-ebee-7fcb-aa1a-8d112491d8f6/7img_css_highlight.png)) `img` is called the selector, it "selects" all
+> ![The rule with an arrow to img](https://cdn.hackclub.com/01a29050-ebee-7fcb-aa1a-8d112491d8f6/7img_css_highlight.png)) `img` is called the selector, it "selects" all
 > of the `img` tags and applies all of the settings inside of the curly braces
 
-> ![](https://cdn.hackclub.com/01a29050-fa43-790d-8de1-8050e2f1813e/6css_curly_braces.png) `{` `}` are called curly braces
+> ![The rule with arrows to its two curly brackets](https://cdn.hackclub.com/01a29050-fa43-790d-8de1-8050e2f1813e/6css_curly_braces.png) `{` `}` are called curly braces
 
 >  the thing on the left side of the semicolon is called the `"property", in this case it is`width`
 
-> ![](https://cdn.hackclub.com/01a29051-09b4-70c5-a853-92288c1c0778/8css_value.png) `50%` is what's known as the `"value"`
+> ![The rule with the value 50% highlighted](https://cdn.hackclub.com/01a29051-09b4-70c5-a853-92288c1c0778/8css_value.png) `50%` is what's known as the `"value"`
 
 ### But what happens if I resize the page?
 
-> ![](https://cdn.hackclub.com/01a29050-f637-743c-8d0c-98363cc9e099/6resize_page.gif)
+> ![The photo shrinks along with the page](https://cdn.hackclub.com/01a29050-f637-743c-8d0c-98363cc9e099/6resize_page.gif)
 
 Hmm... I don't want my image to change sizes if my page changes sizes.
 
@@ -367,11 +367,11 @@ Let's change the units from a percentage to pixels.
 This will now set the width of the image to always be `200px` or 200 pixels
 no matter the size of the page.
 
-> ![](https://cdn.hackclub.com/01a2b4aa-02b4-7479-ba1c-bd6f86805b90/pixels.gif)
+> ![Changing the width to 200px](https://cdn.hackclub.com/01a2b4aa-02b4-7479-ba1c-bd6f86805b90/pixels.gif)
 
 And if we try to resize the page:
 
-> ![](https://cdn.hackclub.com/01a29050-ff2c-7f46-b775-212d21c5737b/5pixels.gif)
+> ![The photo keeps its size when the page is resized](https://cdn.hackclub.com/01a29050-ff2c-7f46-b775-212d21c5737b/5pixels.gif)
 
 nothing happens.
 
@@ -379,11 +379,11 @@ nothing happens.
 
 This is where we want to go:
 
-> ![](https://cdn.hackclub.com/01a29050-ed98-76f6-8673-5d39de30b403/7final.png)
+> ![The goal: a centered page with a round photo, a name, a short text and three icons](https://cdn.hackclub.com/01a29050-ed98-76f6-8673-5d39de30b403/7final.png)
 
 We're here right now:
 
-> ![](https://cdn.hackclub.com/01a29050-f7ff-751c-8861-ecf21befe97e/0current.png)
+> ![The page so far: a square photo, a name and a sentence, all on the left](https://cdn.hackclub.com/01a29050-f7ff-751c-8861-ecf21befe97e/0current.png)
 
 ## Making the image a circle
 
@@ -397,12 +397,12 @@ like, `make image circular in css`
 
 This is the first result I get
 
-> ![](https://cdn.hackclub.com/01a29050-ee52-7518-85e4-aeb0fbf0f685/0rounded_image.png)
+> ![A search result about making rounded images with CSS](https://cdn.hackclub.com/01a29050-ee52-7518-85e4-aeb0fbf0f685/0rounded_image.png)
 
 
 I focus on this line:
 
-> ![](https://cdn.hackclub.com/01a29050-efdc-7e35-b34b-c3ea26115f47/7how_to_circular_highlight.png)
+> ![A CSS rule with an arrow to border-radius: 50%](https://cdn.hackclub.com/01a29050-efdc-7e35-b34b-c3ea26115f47/7how_to_circular_highlight.png)
 
 It seems like I just need to add
 
@@ -412,7 +412,7 @@ border-radius: 50%;
 
 Since I want this to apply my `img` tag, I add here:
 
-> ![](https://cdn.hackclub.com/01a29050-f30d-7099-ad06-f1a16abf03fc/6border_radius.gif)
+> ![Typing border-radius: 50% in the CSS box](https://cdn.hackclub.com/01a29050-f30d-7099-ad06-f1a16abf03fc/6border_radius.gif)
 
 Hey! It works!
 
@@ -429,11 +429,11 @@ future.
 
 This is where we want to go:
 
-> ![](https://cdn.hackclub.com/01a29050-ed98-76f6-8673-5d39de30b403/7final.png)
+> ![The goal: a centered page with a round photo, a name, a short text and three icons](https://cdn.hackclub.com/01a29050-ed98-76f6-8673-5d39de30b403/7final.png)
 
 We're here right now:
 
-> ![](https://cdn.hackclub.com/01a29051-11e6-7265-9c3c-efe6a1551781/5current_2.png)
+> ![The page with a round photo on the left](https://cdn.hackclub.com/01a29051-11e6-7265-9c3c-efe6a1551781/5current_2.png)
 
 Now we have to:
 
@@ -451,15 +451,15 @@ We want to center everything in the entire page.
 
 ### 1. We can add a tag called the `body` tag.
 
-> ![](https://cdn.hackclub.com/01a29050-fe41-7377-a420-130f8c618313/5body.gif)
+> ![Typing a body tag at the top of the HTML](https://cdn.hackclub.com/01a29050-fe41-7377-a420-130f8c618313/5body.gif)
 
 ### 2. Put everything inside of the body tag.
 
-> ![](https://cdn.hackclub.com/01a29051-0c4f-7465-8bce-33b5535c3148/3body_copy.gif)
+> ![Pasting the rest of the HTML inside the body tag](https://cdn.hackclub.com/01a29051-0c4f-7465-8bce-33b5535c3148/3body_copy.gif)
 
 ### 3. Tell the CSS to center everything in the body tag.
 
-> ![](https://cdn.hackclub.com/01a29051-1c25-7b07-b676-7e8bc741d5ba/1center.gif)
+> ![Typing a CSS rule for body that centers the text](https://cdn.hackclub.com/01a29051-1c25-7b07-b676-7e8bc741d5ba/1center.gif)
 
 To go over the vocabulary of what we just did:
 
@@ -479,7 +479,7 @@ body {
 }
 ```
 
-> ![](https://cdn.hackclub.com/01a29050-f9e7-7114-b341-5a4c625484fb/3text-align.png)
+> ![The page with everything centered](https://cdn.hackclub.com/01a29050-f9e7-7114-b341-5a4c625484fb/3text-align.png)
 
 ## Changing the font
 
@@ -489,7 +489,7 @@ We are going to use the font `Arial` (feel free to use another font as well)
 
 Here's what it looks like after the change:
 
-> ![](https://cdn.hackclub.com/01a29051-1896-74a0-a214-1d4531391e6d/1arial.png)
+> ![The centered page in the Arial font](https://cdn.hackclub.com/01a29051-1896-74a0-a214-1d4531391e6d/1arial.png)
 
 To go over the vocabulary of what we just did:
 
@@ -512,7 +512,7 @@ initially gave us.
 
 Let's open up a new tab and open JS Bin.
 
-> ![](https://cdn.hackclub.com/01a29050-f055-72ce-862b-c8296d90a001/0jsbin.gif)
+> ![Opening jsbin.com in a new tab](https://cdn.hackclub.com/01a29050-f055-72ce-862b-c8296d90a001/0jsbin.gif)
 
 For now, I won't explain what all this code means, you can
 
@@ -527,15 +527,15 @@ Let's
 
 ### 1. Copy this starter code into our current project.
 
-> ![](https://cdn.hackclub.com/01a29050-f26f-7ae9-b2eb-f8d61a175136/0copy_template.gif)
+> ![Pasting the starter code above the existing HTML](https://cdn.hackclub.com/01a29050-f26f-7ae9-b2eb-f8d61a175136/0copy_template.gif)
 
 ### 2. Move the code in our `body` tag into their `body` tag.
 
-> ![](https://cdn.hackclub.com/01a29050-f376-7aea-b9c3-03003b7dff51/0body_cut.gif)
+> ![Moving the page's code into the new body tag](https://cdn.hackclub.com/01a29050-f376-7aea-b9c3-03003b7dff51/0body_cut.gif)
 
 ### 3. Delete our old `body tag`.
 
-> ![](https://cdn.hackclub.com/01a29050-fd52-7784-b05f-8e50f62eb63e/1delete_old_body.gif)
+> ![The old body tag selected, ready to be deleted](https://cdn.hackclub.com/01a29050-fd52-7784-b05f-8e50f62eb63e/1delete_old_body.gif)
 
 Huzzah! We did it! We're done!
 
@@ -546,10 +546,10 @@ Now that you're logged in, JS Bin will not "turn off" your website.
 So if you get the output URL, you can share this with everyone on the
 entire internet now and they will be able to see your website!
 
-> ![](https://cdn.hackclub.com/01a29050-fbcb-7257-9b5c-15fa0eda394c/0get_url.gif)
+> ![JS Bin's Share menu with the page's link](https://cdn.hackclub.com/01a29050-fbcb-7257-9b5c-15fa0eda394c/0get_url.gif)
 
 ## Done!
 
 Huzzah, we did it! You can take this URL and share it with your friends now!
 
-> ![](https://cdn.hackclub.com/01a29051-240f-7972-8a1e-f10f4944afd1/0celebrate2.gif)
+> ![Three cheering minions](https://cdn.hackclub.com/01a29051-240f-7972-8a1e-f10f4944afd1/0celebrate2.gif)

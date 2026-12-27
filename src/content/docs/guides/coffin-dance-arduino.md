@@ -1,6 +1,6 @@
 ---
 title: "Meme Songs with Arduino"
-description: "Building an online Arduino application that plays the Coffin Dance"
+description: "Build an online Arduino project that plays the Coffin Dance."
 type: workshop
 authors:
   - { name: "rohan-bansal", github: "rohan-bansal" }
@@ -58,7 +58,9 @@ Let's get started! Head over to [tinkercad](https://www.tinkercad.com) and regis
 
 ## The Physics of Music
 
-Music, in general terms, can be described as sound. Very pleasant, bop-worthy sound! If we were to abstract sound even further, it can be thought of as waves that look like this: 
+Music, in general terms, can be described as sound. Very pleasant, bop-worthy sound! If we were to abstract sound even further, it can be thought of as waves: a line that keeps curving up and down, over and over.
+
+![A sound wave curving up and down](https://cdn.hackclub.com/01a2b5f2-bc04-7f79-a435-c57f2d436ba6/sine-wave.svg)
 
 
 Basic science lesson time! The humps of the wave are called wave crests, and the valley are troughs.  Wavelength is the distance between two adjacent crests on the wave. The important part, though, is the [**frequency**](https://www.wikiwand.com/en/Frequency). This is how many times a wavelength passes a fixed point in a given amount of time--frequency is measured in [hertz](https://www.wikiwand.com/en/Hertz). 
@@ -106,7 +108,7 @@ Next, we need to configure the resistors to the right resistance value. This ens
 
 ![resistor_config](https://cdn.hackclub.com/01a28fe8-bd72-77fa-82b2-9bec2ef22a38/0resistor_config.png) 
 
-You can ignore the name field, as that isn't important to the circuit, just for labeling purposes. Make sure that the dropdown is set to plain [ohms](ynderhost.com/) (symbol for electrical resistance).
+You can ignore the name field, as that isn't important to the circuit, just for labeling purposes. Make sure that the dropdown is set to plain [ohms](https://en.wikipedia.org/wiki/Ohm) (symbol for electrical resistance).
 
 It's time to wire up the circuit! By clicking a port on either the piezo, resistor, or Arduino, you should be able to create a wire. Wire the circuit as below:
 

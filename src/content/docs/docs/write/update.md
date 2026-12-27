@@ -66,21 +66,19 @@ Repeat `--image` and `--alt` for more pictures. The files go in a folder named a
 
 Run `npm run check-pictures` before you push to check every picture.
 
-## Guides written for Replit
+## Guides that depend on a service
 
-Some guides start with a note under the title:
+A guide stops working when the website it depends on closes or changes. It happened to every workshop written for Replit and Glitch, and all of them had to be redone.
+
+So when you update a guide, check each service it names. Can the reader still sign up for free, and do the screens still match? If not, move the guide to something that lasts: files on the reader's own computer, or an editor that runs in the browser, such as [vscode.dev](https://vscode.dev). Follow your version from the first step before you send it, and say in the description what you ran it on.
+
+If a service has closed and nothing can replace it, say so at the top of the guide:
 
 ```md
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
+:::caution[This service has closed]
+The last part of this guide used Example Host, which closed in 2026. Everything up to "Put it online" still works.
 :::
 ```
-
-It means the guide was built around Replit, which has changed a lot since, and nobody has redone it yet. Most of them also have a second note saying the steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens look different.
-
-To redo one, pick a platform and follow the guide on it from the first step, rewriting each step and screenshot to match what you actually see. When it works, delete the Replit note (and the second note, if it's there) and send it as an update pull request in the format above. Say in the description which platform you used.
-
-Writing a new guide that depends on Replit? Add the same note as the first thing under the front matter. On a phone, notes at the top of a guide fold into a single line the reader can open, so they won't push the guide off the first screen.
 
 ## What this doesn't cover
 

@@ -1,6 +1,6 @@
 ---
 title: "Shared Clipboard"
-description: "Sync clipboards across devices using Go"
+description: "Sync clipboards across devices using Go."
 type: workshop
 authors:
   - { name: "quackduck", github: "quackduck" }
@@ -960,7 +960,7 @@ Stuff other Hack Clubbers made after following this workshop:
 - Sam made [clipboard-with-logs.go](https://gist.github.com/sampoder/f3555d873d3d569f7927801d9977d54a)
    - It creates a file that logs the clipboard history with time displayed.
 
-Jason and Khushraj demoed their projects and you can watch [here](https://cdn.hackclub.com/rescue?url=https://cloud-51eavoxvn.vercel.app/0zoom_1.mp4)
+Jason and Khushraj demoed their projects and you can watch [here](https://cdn.hackclub.com/019c258d-fee9-7679-abbd-88d52e15de9c/0zoom_1.mp4)
 
 ## The full source code
 It's pretty long

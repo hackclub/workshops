@@ -1,6 +1,6 @@
 ---
 title: "Image Editor"
-description: "Make your own image editor"
+description: "Make your own image editor that runs in the browser."
 type: workshop
 authors:
   - { name: "wollygfx", github: "wollygfx" }
@@ -15,25 +15,14 @@ imported: true
 last_checked: 2026-12-19
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, you'll learn how to make a very simple image editor using [CSS Filters](https://www.w3.org/TR/filter-effects/) and [Bootstrap](https://getbootstrap.com/docs/4.5/getting-started/introduction/). Follow along with me and see how easy it is!
 
-Here's a live demo and the source code if you want to check it out before we start.
 ![live demo](https://cdn.hackclub.com/01a28fec-2b9b-7209-b533-4f7e13312536/0screen_recording_2020-11-09_at_8.14.57_pm.gif)
 
 ## Set Up
 This workshop requires a basic knowledge of the following languages: HTML, CSS & JS. Don’t worry if you get stuck at some point in the workshop, everything is explained the best way for you to understand!
 
-For this workshop we will use Replit, a free, online code editor. Start a new HTML project there.
-
-![Repl.it](https://cdn.hackclub.com/01a28fe6-ea27-7fb3-aa44-d531409757ba/0image.png)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## HTML
 To begin, we're going to make all the elements that will be in our image editor. The layout will look like this:
@@ -354,7 +343,7 @@ Here's the result:
 
 ![CSS Result](https://cdn.hackclub.com/01a28fec-3b10-7585-ac75-315a1bd406fa/0image.png)
 
-Repl.it should have automatically linked the `style.css` file for you, but if you don't see your changes reflect when you click the green "Run" button at the top, make sure you have this line in the `<head>` in your `index.html` file:
+If your styles don't show up, make sure this line is in the `<head>` of your `index.html`:
 
 ```html
 <link rel="stylesheet" href="style.css">

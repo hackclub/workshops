@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/OnBoard/blob/main/docs/ordering_from_JLCPCB.md"
-license: "No license in the source repo"
+license: none
 ysws: onboard
 topics: ["Tools"]
 category: "Hardware"
@@ -64,7 +64,7 @@ PCB fabs have *A LOT* of settings for board manufacturing, and JLCPCB is no exce
 Choose one of the two assembly options for your PCB, [assembly by JLCPCB](#assembly-by-jlcpcb) is the quickest and easiest.
 
 #### Assembly by JLCPCB
-![](https://cdn.hackclub.com/01a2b49b-3246-774f-bdfc-354cddb02ef5/assembly.png)
+![JLCPCB's PCB Assembly options for a frog-shaped board](https://cdn.hackclub.com/01a2b49b-3246-774f-bdfc-354cddb02ef5/assembly.png)
 
 - **PCBA Type**: Economic. Standard PCBA is very expensive. Some parts, like some connectors and daughter boards, or alternate board thicknesses (outside 0.8 to 1.6 mm) require Standard PCBA.
 - **PCBA Qty**: Instead of soldering parts to all 5 boards, you can choose to get just 2 to save money. They'll ship the other 3 boards without any components on them to you.
@@ -72,7 +72,7 @@ Choose one of the two assembly options for your PCB, [assembly by JLCPCB](#assem
 
 Then on the next screen, upload the `bom.csv` and `positions.csv` (from KiCAD) or `BOM_PCB.csv` and `PickAndPlace.csv` (from EasyEDA).
 
-![](https://cdn.hackclub.com/01a2b49b-3a2e-79f5-8864-21f173574e14/BOM.png)
+![JLCPCB's bill of materials page with the matched parts](https://cdn.hackclub.com/01a2b49b-3a2e-79f5-8864-21f173574e14/BOM.png)
 
 After that you'll be able to select which parts you want JLCPCB to assemble for you.
 
@@ -80,7 +80,7 @@ If parts like the NFC antenna are unselected, that's fine, just go ahead and cli
 
 Then, on the orientation screen, make sure all your assembly components are rotated correctly and touching the right pads[^orient]. If there are many issues, go back and check your input files.
 
-![](https://cdn.hackclub.com/01a2b49b-41ee-7461-8aa5-ed207c1c4bf3/orientation.png)
+![JLCPCB's preview of the parts, with one chip highlighted](https://cdn.hackclub.com/01a2b49b-41ee-7461-8aa5-ed207c1c4bf3/orientation.png)
 
 [^orient]: Recall that components like resistors and ceramic capacitors are symmetrical, but diodes, LEDs, and ICs are not.
 
@@ -103,7 +103,7 @@ After you reach the cart, **click checkout** and fill out the information.
 
  And in the 3rd box, you can select either "Pay after Review" or "Pay Directly", and click "Submit Order".
 
-![](https://cdn.hackclub.com/01a2b49b-5383-7745-8e52-f9978215355a/submit-order.png)
+![JLCPCB's Submit Order step with Pay Directly selected](https://cdn.hackclub.com/01a2b49b-5383-7745-8e52-f9978215355a/submit-order.png)
 
 ### PCB Review
 

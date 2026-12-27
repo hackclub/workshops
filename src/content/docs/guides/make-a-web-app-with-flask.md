@@ -12,7 +12,7 @@ topics: [Web]
 languages: [Python, Flask]
 difficulty: beginner
 time: "2-3 hours"
-license: "MIT"
+license: MIT
 source: "https://github.com/purestellenium/phantom"
 last_checked: 2026-12-19
 ---

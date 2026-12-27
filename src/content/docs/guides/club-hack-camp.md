@@ -46,6 +46,8 @@ With that being said, I know this post will be a long one. A brief disclaimer th
   - [After camp](#after-camp)
 - [Conclusion](#conclusion)
 
+## Overview of Mason Hack Camp
+
 Mason Hack Camp has run for **three** years already — 2017, 2018, and 2019. I was the lead organizer in 2017 and 2018, and stepped back to hand off the organizing reins to the new leadership team in 2019.
 
 Quick bullets:
@@ -236,7 +238,7 @@ There are instances where instructors will do things that require a stern talk. 
 
 ## Sample Schedule
 
-![](https://cdn.hackclub.com/01a29d4e-2846-7e48-b9e8-e3f34d8522b8/0image-20190802-204106.png)
+![A camp day's schedule from check-in at 8:30 AM to check-out at 12:45 PM](https://cdn.hackclub.com/01a29d4e-2846-7e48-b9e8-e3f34d8522b8/0image-20190802-204106.png)
 
 An important distinction is that we always had one outdoor break every single day (O and Y were different groups of students), and instructors would go outside to play games with students (like Sharks & Minnows, Ninja, Tag, etc.).
 

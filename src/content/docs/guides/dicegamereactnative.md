@@ -182,7 +182,7 @@ Now let's discuss about &lt;View\> and &lt;ScrollView\>.
 
 - &lt;ScrollView\> is a scrollable container! All its children are in a scrollable container.
 
-When our device goes in Landscape orientation then our display height becomes really short hence **&lt;ScrollView\> will allow the content to be still accessible via scrolling in Landscape mode. **
+When our device goes in Landscape orientation then our display height becomes really short hence **&lt;ScrollView\> will allow the content to be still accessible via scrolling in Landscape mode.**
 
 ![got it GIF](https://cdn.hackclub.com/01a28fe9-c064-7e1d-be56-9ff690347d77/7gotit.gif)
 

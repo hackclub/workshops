@@ -361,7 +361,7 @@ For inspiration, check out some of the cool games other Hack Clubbers have made!
 
 So you've written a game and want to share it or submit your game to win a Sprig device! It's actually quite easy. First, hit the automatically generated name:
 
-<img width="500" alt="Screen Shot 2023-03-03 at 6 56 26 PM" src="https://cdn.hackclub.com/01a28ff0-7e9c-70b6-ae8f-29a9e963c4c3/0image.png"> 
+<img width="500" alt="The game's name at the top of the Sprig editor" src="https://cdn.hackclub.com/01a28ff0-7e9c-70b6-ae8f-29a9e963c4c3/0image.png"> 
 
 and add a name like so:
 `my_sprig_game`

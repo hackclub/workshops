@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/reference/ros2-message-types.md"
-license: "MIT"
+license: MIT
 ysws: waypoint
 topics: ["Hardware"]
 category: "Robotics"

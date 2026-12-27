@@ -1,6 +1,6 @@
 ---
 title: "Find Bigfoot"
-description: "Simple game to find Bigfoot using HTML, CSS and JS"
+description: "Simple game to find Bigfoot using HTML, CSS and JS."
 type: workshop
 authors:
   - { name: "ad510", github: "ad510" }
@@ -16,10 +16,6 @@ thumbnail: "https://cdn.hackclub.com/01a28fea-a4d2-7064-832e-32c9708f007a/0demo.
 imported: true
 last_checked: 2026-12-19
 ---
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 In this workshop, you will make a game about finding Bigfoot. It will look like this:
 
@@ -48,7 +44,7 @@ Open a new Space on [spaces.hackclub.com](https://spaces.hackclub.com) and open 
 
 1. Go to https://github.com/hackclub/hackclub/tree/master/workshops/find_bigfoot/assets
 2. Click on each image, then right click and **Save Image As** to save it to your computer
-3. Drag all the images you saved into the repl.it sidebar
+3. Put all the images you saved next to your `index.html`
 
 Now you're all set with the images you'll need!
 
@@ -60,12 +56,12 @@ What needs to be in a game about finding Bigfoot? Well, it needs Bigfoot, and it
 
 It is rumored that Bigfoot's natural habitat is a forest in the Pacific Northwest. What happens if you take him out of his natural habitat and stick him on a computer screen? Would he scream? Would he rip up the computer?
 
-Luckily for you, we've done the hard part of wrangling him out of the jungle and putting him in captivity on the Internet, and Bigfoot can be found in your repl.it project :)
+Luckily for you, we've done the hard part of wrangling him out of the jungle and putting him in captivity on the Internet, and Bigfoot is now sitting next to your code :)
 
 So now you have to put an **image** of him into your game, like you did in the [Personal Website](../personal-website/) workshop. To add an image, we use:
 
 ```html
-<img src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/find_bigfoot/[URL]" />
+<img src="[file name]" />
 ```
 
 When you're done, you should see Bigfoot in the live preview, like this:
@@ -79,7 +75,7 @@ And the `index.html` file looks like this:
 <html>
   <head></head>
   <body>
-    <img src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/find_bigfoot/bigfoot.png" />
+    <img src="bigfoot.png" />
   </body>
 </html>
 ```
@@ -119,14 +115,14 @@ The first link takes you [here](http://www.w3schools.com/js/js_popup.asp):
 It looks like when you run `alert("I am an alert box!");` it opens a pop-up box showing the text inside the quotes. So if we put 2 and 2 together, our `img` tag should look like this:
 
 ```html
-<img src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/find_bigfoot/bigfoot.png" onclick="alert("Woohoo, you win! You found Bigfoot!");">
+<img src="bigfoot.png" onclick="alert("Woohoo, you win! You found Bigfoot!");">
 ```
 
 Change your `img` tag to look like that too, then click Bigfoot in the live preview.
 
 Oops, it didn't work! Why could that be?
 
-Another important skill when hacking is knowing how to fix stuff when they go wrong. repl.it gives you a hint: the quotation mark after `alert(` has a red underline.
+Another important skill when hacking is knowing how to fix stuff when they go wrong. Your editor gives you a hint: the quotation mark after `alert(` has a red underline.
 
 Here's what went wrong. We expected the quotation mark after `alert(` to indicate the beginning of the message, but what it actually did was indicate the end of the `onclick` attribute.
 
@@ -142,7 +138,7 @@ At this point, your `<img>` should look like this:
 
 ```html
 <img
-  src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/find_bigfoot/bigfoot.png"
+  src="bigfoot.png"
   onclick="alert('Woohoo, you win! You found Bigfoot!');"
 />
 ```

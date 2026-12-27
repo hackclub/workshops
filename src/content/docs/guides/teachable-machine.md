@@ -1,6 +1,6 @@
 ---
 title: "Teachable Machine"
-description: "Easily get started with machine learning—no coding required"
+description: "Easily get started with machine learning—no coding required."
 type: workshop
 authors:
   - { name: "MatthewStanciu", github: "MatthewStanciu" }
@@ -13,14 +13,6 @@ time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28ff2-09fd-7f00-97a0-181cfae79ff1/0demo-3.png"
 imported: true
 ---
-
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
 
 [Teachable Machine](https://teachablemachine.withgoogle.com) is a website made by Google that allows you to quickly create machine learning models without coding. It’s a fantastic way to learn the fundamental concepts of machine learning and be able to apply them to cool projects without having to understand the complex math is normally required to work with machine learning. In this workshop, we’re building a super simple website that detects whether your camera sees you alone or you with another object (e.g. your phone).
 
@@ -69,12 +61,12 @@ Teachable Machine will host your model on their servers, so you can use it in an
 Now it’s time to add your Teachable Machine model to your own project!
 
 1. Scroll down and copy the code Teachable Machine generated for you
-2. Spin up a new HTML repl at Replit
+2. [Set up a web page](/guides/place-to-code/#a-web-page)
 3. Paste the code in between the `<body>` tags.
 
 **Before you run**: make sure to read through the code you just pasted! It’s fully commented and super easy to understand. It’s important to understand what exactly you’re doing—otherwise, you’ve learned nothing!
 
-Run the repl, then open your website in a new tab by clicking the icon at the top right. Once you click “Start” and give the site access to your webcam, you should see your model!
+Save, then open your page in its own tab. Once you click “Start” and give the site access to your webcam, you should see your model!
 
 ![Person holding a phone with text identifying the state of action](https://cdn.hackclub.com/01a28ff2-054f-7357-bd54-dea66dad3d07/3finalmodel.png)
 
@@ -86,4 +78,4 @@ Congratulations! You’ve just trained a machine learning model directly in your
 
 You can train this model with as many classes as you want! Try and see how far you can take it—you, you + phone, you + water bottle, you + phone + water bottle, etc. Go crazy.
 
-Also, the model as shown in your repl is pretty boring. Try adding some CSS to it and making it look nice!
+Also, the model as shown on your page is pretty boring. Try adding some CSS to it and making it look nice!

@@ -23,7 +23,7 @@ last_checked: 2026-12-18
 
 So what is artificial intelligence and machine learning? And what can you do with them?
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-ckyxamknp-hack-club-bot.vercel.app/0jams_gifs__1_.mp4" controls="controls" style={{maxWidth: "720px"}}></video>
+<video src="https://cdn.hackclub.com/019c5a70-e113-7b45-8323-cbf9c9450990/jams_gifs__1_.mp4" controls="controls" style="max-width: 720px"></video>
 *(here's an example of what you'll create by the end of this jams. Your AI & ML model will be unique to you and serve a completely different purpose!)*
 
 **We're going to be making an AI Companion or Smart Voice Assistant in your browser!**
@@ -43,8 +43,8 @@ This AI project will be completely web-based using HTML, JS, and CSS as well as 
 
 **In this part, we'll start with an introduction into machine learning as well as our Teachable Machine model! By the end of today, you'll have made and trained your own ML model to recognize an audio or visual keyword.**
 
-Live Demo  **(Make sure to input your own API Key if you want it to work!)**
-Sample Code**(Make sure to input your own API Key if you want it to work!)**
+Live Demo **(Make sure to input your own API Key if you want it to work!)**
+Sample Code **(Make sure to input your own API Key if you want it to work!)**
 [Sample Teachable Model](https://teachablemachine.withgoogle.com/models/hiSl8IOc-/)
 
 #### **Outline:**
@@ -73,7 +73,7 @@ We're going to be starting with teachable machine, a web-based tool that allows 
 
 We want to make sure that our AI Companion can recognize an audio or visual keyword! Just like a smart voice assistant:
 
-![](https://cdn.hackclub.com/01a28fe7-6ab7-7d70-8d43-4b38feb9bc93/0image.png)
+![Line drawing of Orpheus the dinosaur peeling the petals off a flower](https://cdn.hackclub.com/01a28fe7-6ab7-7d70-8d43-4b38feb9bc93/0image.png)
 
 Head over to [Teachable Machine](https://teachablemachine.withgoogle.com/train) and create a new project. I'm going to be creating an audio project! Keep in mind that you can use any of the three projects; your keyword could be a key-hand-motion or key-object that is held in front of the camera.
 
@@ -635,7 +635,7 @@ window.onload = () => {
 }
 ```
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-18r0fzw3m-hack-club-bot.vercel.app/0jams_gifs__1_.mp4" controls="controls" style={{maxWidth: "720px"}}></video>
+<video src="https://cdn.hackclub.com/019c5a71-7b07-7e77-957d-05efb6991a6a/jams_gifs__1_.mp4" controls="controls" style="max-width: 720px"></video>
 
 ### Additional Challenge Hacking! (recommended)
 
@@ -666,7 +666,7 @@ In the first part of the Jams, we used Teachable machine to train a model in ord
 
 In the second part of the Jams, we gave Orpheus a voice! Now instead of printing out a message in the console, our AI Companion would speak and say it out loud.
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-18r0fzw3m-hack-club-bot.vercel.app/0jams_gifs__1_.mp4" controls="controls" style={{maxWidth: "720px"}}></video>
+<video src="https://cdn.hackclub.com/019c5a71-7b07-7e77-957d-05efb6991a6a/jams_gifs__1_.mp4" controls="controls" style="max-width: 720px"></video>
 Now in the third part of the Jams, we will allow Orpheus to convert the speech that we say when we talk to it into text.
 
 *Reminder: If you're ever stuck or confused ~~or have a spelling mistake in your code that your IDE isn't catching but continues to break the whole program~~, try asking [AI such as ChatGPT](https://chatgpt.com) to figure it out for you!*
@@ -753,7 +753,7 @@ Here's the edit you just made, if it's not obvious enough.
 
 ### See It In Action!
 
-Now when you refresh the page, you should see the flow come to life:
+Now when you refresh the page, you should see the flow come to life.
 
 Try saying the keyword and Orpheus will say "Hey" back.
 
@@ -830,7 +830,7 @@ In the first part of the Jams, we used Teachable machine to train a model in ord
 
 In the second part of the Jams, we gave Orpheus a voice! Now instead of printing out a message in the console, our AI Companion would speak and say it out loud.
 
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-18r0fzw3m-hack-club-bot.vercel.app/0jams_gifs__1_.mp4" controls="controls" style={{maxWidth: "720px"}}></video>
+<video src="https://cdn.hackclub.com/019c5a71-7b07-7e77-957d-05efb6991a6a/jams_gifs__1_.mp4" controls="controls" style="max-width: 720px"></video>
 In the third part of the Jams, we gave Orpheus the power to convert our speech into text.
 
 Now, in the fourth and final part, we will finally incorporate the OpenAI API to utilize a GPT chat model. Ever heard of ChatGPT? OpenAI built it and invested years and billions of dollars to create the dataset that you will be using for your AI Companion.
@@ -1169,7 +1169,7 @@ html {
 ```
 
 ### Final Demo
-<video src="https://cdn.hackclub.com/rescue?url=https://cloud-ckyxamknp-hack-club-bot.vercel.app/0jams_gifs__1_.mp4" controls="controls" style={{maxWidth: "720px"}}></video>
+<video src="https://cdn.hackclub.com/019c5a70-e113-7b45-8323-cbf9c9450990/jams_gifs__1_.mp4" controls="controls" style="max-width: 720px"></video>
 
 ### Additional Challenge Hacking! (recommended)
 

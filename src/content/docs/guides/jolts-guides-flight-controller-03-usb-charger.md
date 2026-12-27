@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: advanced
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/03-usb-charger.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now let's start wiring up the power components and USB-C. It's always

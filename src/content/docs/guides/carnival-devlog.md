@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://github.com/hackclub/the-carnival/blob/main/src/app/devlog-guide/page.tsx"
-license: "MIT"
+license: MIT
 credits:
   - { name: "Hack Club", for: "Original guide and examples", url: "https://github.com/hackclub/the-carnival" }
 ysws: the-carnival

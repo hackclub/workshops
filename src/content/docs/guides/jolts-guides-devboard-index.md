@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "15 hours total"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/index.mdx
-license: "No license in the source repo"
+license: none
 ---
 Today, we're going to be designing our own dev board, using one of the most
 popular and beginner friendly SoC's, the RP2040. This guide doesn't serve as

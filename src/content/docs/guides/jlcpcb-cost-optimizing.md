@@ -7,7 +7,7 @@ authors:
 credits:
   - { name: "Highway", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/highway" }
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/JLC-cost-optimizing.md"
-license: "MIT"
+license: MIT
 topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner

@@ -1,6 +1,6 @@
 ---
 title: "Minecraft Mod"
-description: "Make your first Minecraft mod using Forge and IntelliJ IDEA"
+description: "Make your first Minecraft mod using Forge and IntelliJ IDEA."
 type: workshop
 authors:
   - { name: "KaiDevrim", github: "KaiDevrim" }
