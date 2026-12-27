@@ -23,8 +23,21 @@
 @supports (transition-timing-function: linear(0, 1)) {
   :root {
     --m-spring-soft: linear(
-      0, 0.006, 0.025 2.8%, 0.101 6.1%, 0.539 18.9%, 0.721 25.3%, 0.849 31.5%, 0.937 38.1%, 0.968 41.8%,
-      0.991 45.7%, 1.006 50.1%, 1.015 55%, 1.017 63.9%, 1.001 85.1%, 1
+      0,
+      0.006,
+      0.025 2.8%,
+      0.101 6.1%,
+      0.539 18.9%,
+      0.721 25.3%,
+      0.849 31.5%,
+      0.937 38.1%,
+      0.968 41.8%,
+      0.991 45.7%,
+      1.006 50.1%,
+      1.015 55%,
+      1.017 63.9%,
+      1.001 85.1%,
+      1
     );
   }
 }
@@ -33,73 +46,167 @@
 /* The header and the sidebar stay put while the page in the middle settles in from a soft blur. React starts these
    (<ViewTransition> in Shell.tsx, PageHead.tsx and GuideLibrary.tsx); a class in brackets is one it was given there. */
 @media (prefers-reduced-motion: no-preference) {
-  header.header { view-transition-name: site-header; }
-  #starlight__sidebar { view-transition-name: site-sidebar; }
+  header.header {
+    view-transition-name: site-header;
+  }
+  #starlight__sidebar {
+    view-transition-name: site-sidebar;
+  }
   /* The theme reveal covers the whole page, header and sidebar included. */
-  :root[data-theme-switching] header.header, :root[data-theme-switching] #starlight__sidebar { view-transition-name: none; }
-  ::view-transition-group(site-header), ::view-transition-group(site-sidebar) { animation-duration: 0s; z-index: 1; }
-  ::view-transition-old(.page) { animation: m-fade-out 160ms var(--m-fluid) both; }
-  ::view-transition-new(.page) { animation: m-settle-in var(--m-morph) var(--m-fluid) both; }
+  :root[data-theme-switching] header.header,
+  :root[data-theme-switching] #starlight__sidebar {
+    view-transition-name: none;
+  }
+  ::view-transition-group(site-header),
+  ::view-transition-group(site-sidebar) {
+    animation-duration: 0s;
+    z-index: 1;
+  }
+  ::view-transition-old(.page) {
+    animation: m-fade-out 160ms var(--m-fluid) both;
+  }
+  ::view-transition-new(.page) {
+    animation: m-settle-in var(--m-morph) var(--m-fluid) both;
+  }
 
   /* A guide's picture flies from the card you clicked into the top of the guide, and back when you
      follow a link home. The browser's own back button doesn't animate: React skips it there, so you land on the same spot. */
-  ::view-transition-group(.cover) { animation-duration: var(--m-morph); animation-timing-function: var(--m-spring-soft); overflow: clip; border-radius: 1rem; }
-  ::view-transition-old(.cover), ::view-transition-new(.cover) { height: 100%; object-fit: cover; animation-duration: var(--m-morph); }
+  ::view-transition-group(.cover) {
+    animation-duration: var(--m-morph);
+    animation-timing-function: var(--m-spring-soft);
+    overflow: clip;
+    border-radius: 1rem;
+  }
+  ::view-transition-old(.cover),
+  ::view-transition-new(.cover) {
+    height: 100%;
+    object-fit: cover;
+    animation-duration: var(--m-morph);
+  }
   /* A click while something still moves goes through to the page. */
-  ::view-transition { pointer-events: none; }
+  ::view-transition {
+    pointer-events: none;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
-  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none; }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none;
+  }
 }
-@keyframes m-fade-out { to { opacity: 0; } }
-@keyframes m-rise-in { from { opacity: 0; transform: translateY(6px); } }
-@keyframes m-settle-in { from { opacity: 0; transform: translateY(10px) scale(0.995); filter: blur(6px); } }
+@keyframes m-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes m-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+@keyframes m-settle-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.995);
+    filter: blur(6px);
+  }
+}
 
 /* ---------- Light and dark ---------- */
 /* With view transitions: the new theme spreads out in a circle from the switch
    (src/scripts/theme-transition.ts sets the centre and the size). */
-:root[data-theme-switching]::view-transition-old(root) { animation: none; }
+:root[data-theme-switching]::view-transition-old(root) {
+  animation: none;
+}
 :root[data-theme-switching]::view-transition-new(root) {
   animation: m-theme-reveal 620ms var(--m-ease-in-out) both;
 }
 @keyframes m-theme-reveal {
-  from { clip-path: circle(0 at var(--theme-x, 100%) var(--theme-y, 0)); }
-  to { clip-path: circle(var(--theme-r, 150vmax) at var(--theme-x, 100%) var(--theme-y, 0)); }
+  from {
+    clip-path: circle(0 at var(--theme-x, 100%) var(--theme-y, 0));
+  }
+  to {
+    clip-path: circle(
+      var(--theme-r, 150vmax) at var(--theme-x, 100%) var(--theme-y, 0)
+    );
+  }
 }
 /* Without them: colours cross-fade for a moment instead of jumping. */
-:root.theme-fade, :root.theme-fade *, :root.theme-fade *::before, :root.theme-fade *::after {
-  transition: background-color var(--m-slow) var(--m-ease), color var(--m-slow) var(--m-ease),
-    border-color var(--m-slow) var(--m-ease), fill var(--m-slow) var(--m-ease), box-shadow var(--m-slow) var(--m-ease) !important;
+:root.theme-fade,
+:root.theme-fade *,
+:root.theme-fade *::before,
+:root.theme-fade *::after {
+  transition:
+    background-color var(--m-slow) var(--m-ease),
+    color var(--m-slow) var(--m-ease),
+    border-color var(--m-slow) var(--m-ease),
+    fill var(--m-slow) var(--m-ease),
+    box-shadow var(--m-slow) var(--m-ease) !important;
 }
 
 /* ---------- Folding groups (sidebar topics, hints in guides) ---------- */
 /* They unfold to their real height with a soft spring, and their rows fade up as they appear. */
-:root { interpolate-size: allow-keywords; }
+:root {
+  interpolate-size: allow-keywords;
+}
 @media (prefers-reduced-motion: no-preference) {
   :is(nav.sidebar, .sl-markdown-content) details::details-content {
     block-size: 0;
     overflow-y: clip;
     opacity: 0;
-    transition: block-size var(--m-morph) var(--m-spring-soft), opacity var(--m-slow) var(--m-fluid),
+    transition:
+      block-size var(--m-morph) var(--m-spring-soft),
+      opacity var(--m-slow) var(--m-fluid),
       content-visibility var(--m-morph) allow-discrete;
   }
-  :is(nav.sidebar, .sl-markdown-content) details[open]::details-content { block-size: auto; opacity: 1; }
-  nav.sidebar details[open] > ul > li { animation: m-rise-in var(--m-slow) var(--m-fluid) both; }
-  nav.sidebar details[open] > ul > li:nth-child(-n + 12) { animation-delay: calc((sibling-index() - 1) * 16ms); }
+  :is(nav.sidebar, .sl-markdown-content) details[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+  }
+  nav.sidebar details[open] > ul > li {
+    animation: m-rise-in var(--m-slow) var(--m-fluid) both;
+  }
+  nav.sidebar details[open] > ul > li:nth-child(-n + 12) {
+    animation-delay: calc((sibling-index() - 1) * 16ms);
+  }
 }
-summary > svg.caret { transition: transform var(--m-slow) var(--m-spring); }
+summary > svg.caret {
+  transition: transform var(--m-slow) var(--m-spring);
+}
 
 /* ---------- Links and buttons in the sidebar ---------- */
-nav.sidebar :is(ul a, summary), .toc a { transition: background-color var(--m-fast) var(--m-fluid), color var(--m-fast) var(--m-fluid), translate var(--m-base) var(--m-spring); }
-nav.sidebar ul a:hover { translate: 2px 0; }
-nav.sidebar ul a:active { translate: 1px 0; }
-nav.sidebar a[data-status]::before, nav.sidebar a[data-program]::after { transition: transform var(--m-base) var(--m-spring), filter var(--m-base) ease, opacity var(--m-base) ease; }
-nav.sidebar a[data-status]:hover::before { transform: scale(1.08) rotate(-4deg); }
+nav.sidebar :is(ul a, summary),
+.toc a {
+  transition:
+    background-color var(--m-fast) var(--m-fluid),
+    color var(--m-fast) var(--m-fluid),
+    translate var(--m-base) var(--m-spring);
+}
+nav.sidebar ul a:hover {
+  translate: 2px 0;
+}
+nav.sidebar ul a:active {
+  translate: 1px 0;
+}
+nav.sidebar a[data-status]::before,
+nav.sidebar a[data-program]::after {
+  transition:
+    transform var(--m-base) var(--m-spring),
+    filter var(--m-base) ease,
+    opacity var(--m-base) ease;
+}
+nav.sidebar a[data-status]:hover::before {
+  transform: scale(1.08) rotate(-4deg);
+}
 
 /* ---------- The guide list ---------- */
 /* Rows and cards rise in, a few at a time, whenever the list changes (src/components/library/GuideLibrary.tsx). */
 @media (prefers-reduced-motion: no-preference) {
-  .library .rows > li, .library .resume > li, .library .cards > li {
+  .library .rows > li,
+  .library .resume > li,
+  .library .cards > li {
     animation: m-settle-in var(--m-slow) var(--m-fluid) both;
     animation-delay: calc(min(var(--i, sibling-index()), 10) * 28ms);
   }

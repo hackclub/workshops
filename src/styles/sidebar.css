@@ -1,26 +1,94 @@
 /* Our additions to the sidebar (src/components/Sidebar.tsx). The basic list is in base/layout.css. */
 /* On wide screens the logo sits at the top of the sidebar. */
-.panel-brand { display: none; }
+.panel-brand {
+  display: none;
+}
 @media (min-width: 50rem) {
-  .panel-brand { display: block; padding: 0.375rem 0.25rem 1.125rem; }
+  .panel-brand {
+    display: block;
+    padding: 0.375rem 0.25rem 1.125rem;
+  }
 }
 /* "Show all" under each topic: quieter than a guide, with an arrow that moves on hover */
-[data-sidebar-list] li.show-all a { display: flex; align-items: center; gap: 0.35rem; padding-inline: var(--nav-pad, 0.625rem); font-size: 0.8125rem; font-weight: 700; color: var(--g-red-text, var(--hc-red)); text-decoration: none; }
+[data-sidebar-list] li.show-all a {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding-inline: var(--nav-pad, 0.625rem);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--g-red-text, var(--hc-red));
+  text-decoration: none;
+}
 /* The arrow is decoration: the empty text after the slash keeps screen readers from reading it out. */
-[data-sidebar-list] li.show-all a::after { content: '\2192' / ''; transition: translate var(--m-base, 200ms) var(--m-ease, ease); }
-[data-sidebar-list] li.show-all a:hover { background: var(--g-fill); }
-[data-sidebar-list] li.show-all a:hover::after { translate: 3px 0; }
+[data-sidebar-list] li.show-all a::after {
+  content: '\2192' / '';
+  transition: translate var(--m-base, 200ms) var(--m-ease, ease);
+}
+[data-sidebar-list] li.show-all a:hover {
+  background: var(--g-fill);
+}
+[data-sidebar-list] li.show-all a:hover::after {
+  translate: 3px 0;
+}
 /* The grid icon: small and quiet, beside the name, and only there while its group is open. */
-[data-sidebar-list] a.grid-link { display: inline-grid; place-items: center; flex: none; box-sizing: border-box; width: 1.6rem; height: 1.6rem; min-height: 0; padding: 0; line-height: 0; margin-inline: 0.15rem auto; border-radius: 0.45rem; color: var(--g-muted); transition: color 0.12s ease, background-color 0.12s ease, scale var(--m-base, 200ms) var(--m-spring, ease), box-shadow 0.15s ease; }
-[data-sidebar-list] a.grid-link:hover { color: #fff; background: var(--hc-red); scale: 1.12; box-shadow: 0 3px 8px rgb(236 55 80 / 0.35); }
-[data-sidebar-list] a.grid-link:active { scale: 0.95; }
-@media (prefers-reduced-motion: reduce) { [data-sidebar-list] a.grid-link:hover { scale: none; } }
-[data-sidebar-list] a.grid-link:focus-visible { outline: 2px solid var(--hc-red); outline-offset: 1px; }
-[data-sidebar-list] details:not([open]) > summary > a.grid-link { display: none; }
+[data-sidebar-list] a.grid-link {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  box-sizing: border-box;
+  width: 1.6rem;
+  height: 1.6rem;
+  min-height: 0;
+  padding: 0;
+  line-height: 0;
+  margin-inline: 0.15rem auto;
+  border-radius: 0.45rem;
+  color: var(--g-muted);
+  transition:
+    color 0.12s ease,
+    background-color 0.12s ease,
+    scale var(--m-base, 200ms) var(--m-spring, ease),
+    box-shadow 0.15s ease;
+}
+[data-sidebar-list] a.grid-link:hover {
+  color: #fff;
+  background: var(--hc-red);
+  scale: 1.12;
+  box-shadow: 0 3px 8px rgb(236 55 80 / 0.35);
+}
+[data-sidebar-list] a.grid-link:active {
+  scale: 0.95;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-sidebar-list] a.grid-link:hover {
+    scale: none;
+  }
+}
+[data-sidebar-list] a.grid-link:focus-visible {
+  outline: 2px solid var(--hc-red);
+  outline-offset: 1px;
+}
+[data-sidebar-list] details:not([open]) > summary > a.grid-link {
+  display: none;
+}
 /* In the phone menu the icon is a 44px target with room on both sides, so a thumb meant for the row's
    toggle doesn't open the tiles instead. The icon itself stays small. */
 @media (max-width: 49.99rem) {
-  [data-sidebar-list] a.grid-link { width: 2.75rem; height: 2.75rem; margin-block: -0.5rem; margin-inline: 0.5rem auto; border-radius: 0.7rem; background: var(--g-fill); }
-  [data-sidebar-list] a.grid-link:active { background: var(--hc-red); color: #fff; }
-  [data-sidebar-list] li.show-all a { min-height: 2.75rem; font-size: 0.9375rem; }
+  [data-sidebar-list] a.grid-link {
+    width: 2.75rem;
+    height: 2.75rem;
+    margin-block: -0.5rem;
+    margin-inline: 0.5rem auto;
+    border-radius: 0.7rem;
+    background: var(--g-fill);
+  }
+  [data-sidebar-list] a.grid-link:active {
+    background: var(--hc-red);
+    color: #fff;
+  }
+  [data-sidebar-list] li.show-all a {
+    min-height: 2.75rem;
+    font-size: 0.9375rem;
+  }
 }

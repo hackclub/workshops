@@ -10,9 +10,9 @@ name: Upload guide images to CDN
 on:
   push:
     branches: [main]
-    paths: ["src/content/**"]
+    paths: ['src/content/**']
   schedule:
-    - cron: "23 4 * * *"
+    - cron: '23 4 * * *'
   workflow_dispatch:
 permissions:
   contents: write

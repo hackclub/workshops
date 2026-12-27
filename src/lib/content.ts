@@ -1,24 +1,29 @@
 // Reads every page of the site from src/content/docs: the guides, the YSWS programs and the docs.
 // This is the only file that knows where the text lives. Everything else asks getCollection() for it, so if the
 // guides move, only this file changes.
-import { execFileSync } from 'node:child_process';
-import { readdirSync, readFileSync } from 'node:fs';
-import path from 'node:path';
-import matter from 'gray-matter';
-import { z } from 'zod';
+import { execFileSync } from 'node:child_process'
+import { readdirSync, readFileSync } from 'node:fs'
+import path from 'node:path'
+import matter from 'gray-matter'
+import { z } from 'zod'
 
-const ROOT = 'src/content/docs';
+const ROOT = 'src/content/docs'
 
 // What someone running a guide as a workshop needs. A guide has one set; a workshop in parts has one for each part.
-const address = z.string().regex(/^(https:\/\/|\/[^/])/, 'needs a full https:// address, or a /path to a file in public/');
+const address = z
+  .string()
+  .regex(
+    /^(https:\/\/|\/[^/])/,
+    'needs a full https:// address, or a /path to a file in public/'
+  )
 const lesson = z.object({
   slides: z.url().optional(), // the deck people present (Figma, Google Slides, Canva, Pitch...), shown above the guide
   slides_source: z.url().optional(), // the same deck where it can be copied and edited, when that is another address
   slides_pdf: address.optional(), // the deck as a PDF, for when the deck's site is slow or blocked
   notes: address.optional(), // speaker notes, or a sheet to hand out
   poster: address.optional(), // a poster to hang up before the workshop
-  video: z.url().optional(), // a walkthrough video, shown above the guide
-});
+  video: z.url().optional() // a walkthrough video, shown above the guide
+})
 
 // Fields every page can have. The rules only guides must follow (difficulty, time, topics, a real ysws slug, a url
 // for links) are checked in src/lib/guides.ts, which fails the build with a clear error.
@@ -28,9 +33,15 @@ const fields = z.object({
   type: z.enum(['guide', 'jam', 'batch', 'workshop', 'link']).optional(),
   author: z.string().optional(), // one name; use authors for more people or a GitHub picture
   // Who wrote it. github shows their GitHub picture and links to their profile.
-  authors: z.array(z.object({ name: z.string(), github: z.string().optional() })).optional(),
+  authors: z
+    .array(z.object({ name: z.string(), github: z.string().optional() }))
+    .optional(),
   // Anyone else to thank: art, photos, testing, the original version.
-  credits: z.array(z.object({ name: z.string(), for: z.string(), url: z.url().optional() })).default([]),
+  credits: z
+    .array(
+      z.object({ name: z.string(), for: z.string(), url: z.url().optional() })
+    )
+    .default([]),
   source: z.url().optional(), // where the guide first lived, like a workshops.hackclub.com page
   ysws: z.string().optional(), // slug of a page in src/content/docs/ysws
   topics: z.array(z.string()).default([]), // the first is the guide's main topic, where the sidebar files it
@@ -49,7 +60,9 @@ const fields = z.object({
   license: z.string().optional(), // the original's licence when it isn't this repo's, like "CC BY-SA 4.0"
   ...lesson.shape,
   // For a workshop in parts: the materials of each part. "part: 2" belongs to the heading "## Part 2: ...".
-  parts: z.array(lesson.extend({ part: z.number().int().positive() })).optional(),
+  parts: z
+    .array(lesson.extend({ part: z.number().int().positive() }))
+    .optional(),
   imported: z.boolean().optional(), // moved here from an older site or repo
   // Set to false on guides that are not a build (reference, tips, process, links): hides the "You built it!" card.
   finish: z.boolean().optional(),
@@ -73,79 +86,118 @@ const fields = z.object({
       // Where finished projects get submitted. Guides for a running program end with a button to it.
       submit: z.url().optional(),
       // The program's Slack channel for questions: "Stuck?" on its guides opens it.
-      help: z.object({ channel: z.string(), id: z.string().regex(/^C[A-Z0-9]{6,}$/) }).optional(),
+      help: z
+        .object({
+          channel: z.string(),
+          id: z.string().regex(/^C[A-Z0-9]{6,}$/)
+        })
+        .optional()
     })
-    .optional(),
-});
+    .optional()
+})
 
-export type Lesson = z.infer<typeof lesson>;
-export type PageData = z.infer<typeof fields>;
+export type Lesson = z.infer<typeof lesson>
+export type PageData = z.infer<typeof fields>
 export type Entry = {
   /** The page's address without slashes at the ends: "guides/blink", "ysws/pixl", "docs/write" or "index". */
-  id: string;
-  data: PageData;
+  id: string
+  data: PageData
   /** The Markdown under the front matter. */
-  body: string;
+  body: string
   /** The file, from the root of the repo. */
-  filePath: string;
-};
+  filePath: string
+}
 
 /** Every Markdown file in a folder, with its front matter checked. src/lib/pages.ts reads its own two folders with it. */
 export function readFolder<T extends z.ZodType>(root: string, schema: T) {
-  type Item = { id: string; data: z.infer<T>; body: string; filePath: string };
-  const problems: string[] = [];
-  const entries = (readdirSync(path.join(/* turbopackIgnore: true */ process.cwd(), root), { recursive: true }) as string[])
-    .map((f) => f.replaceAll('\\', '/'))
-    .filter((f) => /\.mdx?$/.test(f))
+  type Item = { id: string; data: z.infer<T>; body: string; filePath: string }
+  const problems: string[] = []
+  const entries = (
+    readdirSync(path.join(/* turbopackIgnore: true */ process.cwd(), root), {
+      recursive: true
+    }) as string[]
+  )
+    .map(f => f.replaceAll('\\', '/'))
+    .filter(f => /\.mdx?$/.test(f))
     .sort()
     .flatMap((file): Item[] => {
-      const filePath = `${root}/${file}`;
+      const filePath = `${root}/${file}`
       // Normalise Windows line endings, so a CRLF checkout builds the same site.
-      const { data, content } = matter(readFileSync(path.join(/* turbopackIgnore: true */ process.cwd(), filePath), 'utf8').replace(/\r\n?/g, '\n'));
-      const checked = schema.safeParse(data);
+      const { data, content } = matter(
+        readFileSync(
+          path.join(/* turbopackIgnore: true */ process.cwd(), filePath),
+          'utf8'
+        ).replace(/\r\n?/g, '\n')
+      )
+      const checked = schema.safeParse(data)
       if (!checked.success) {
-        problems.push(...checked.error.issues.map((i) => `${filePath}: ${i.path.join('.') || 'front matter'}: ${i.message}`));
-        return [];
+        problems.push(
+          ...checked.error.issues.map(
+            i =>
+              `${filePath}: ${i.path.join('.') || 'front matter'}: ${i.message}`
+          )
+        )
+        return []
       }
-      return [{ id: file.replace(/\.mdx?$/, '').replace(/\/index$/, ''), data: checked.data, body: content, filePath }];
-    });
-  if (problems.length) throw new Error(`Some pages need fixing:\n  ${problems.join('\n  ')}`);
-  return entries;
+      return [
+        {
+          id: file.replace(/\.mdx?$/, '').replace(/\/index$/, ''),
+          data: checked.data,
+          body: content,
+          filePath
+        }
+      ]
+    })
+  if (problems.length)
+    throw new Error(`Some pages need fixing:\n  ${problems.join('\n  ')}`)
+  return entries
 }
-const read = (): Entry[] => readFolder(ROOT, fields);
+const read = (): Entry[] => readFolder(ROOT, fields)
 
-let all: Entry[] | undefined;
-let byId: Map<string, Entry> | undefined;
+let all: Entry[] | undefined
+let byId: Map<string, Entry> | undefined
 
 /** Every page. Read once per build (and on each request in `bun run dev`, so an edit shows after a refresh). */
 export async function getCollection(): Promise<Entry[]> {
-  if (process.env.NODE_ENV === 'development') return read();
-  return (all ??= read());
+  if (process.env.NODE_ENV === 'development') return read()
+  return (all ??= read())
 }
 
 export async function getPage(id: string): Promise<Entry | undefined> {
-  if (process.env.NODE_ENV === 'development') return read().find((e) => e.id === id);
-  byId ??= new Map((await getCollection()).map((e) => [e.id, e]));
-  return byId.get(id);
+  if (process.env.NODE_ENV === 'development')
+    return read().find(e => e.id === id)
+  byId ??= new Map((await getCollection()).map(e => [e.id, e]))
+  return byId.get(id)
 }
 
-let dates: Map<string, string> | undefined;
+let dates: Map<string, string> | undefined
 
 /** When a page last changed, from git. Empty when the build has no git history, or only part of it: a shallow
  *  clone (Vercel's, unless VERCEL_DEEP_CLONE is set) would show the day of its first commit on every page. */
 export function lastUpdated(filePath: string): Date | undefined {
   if (!dates) {
-    dates = new Map();
+    dates = new Map()
     try {
-      if (execFileSync('git', ['rev-parse', '--is-shallow-repository'], { encoding: 'utf8' }).trim() === 'true') return;
-      const log = execFileSync('git', ['log', '--format=t:%cI', '--name-only', '--', 'src/content'], { encoding: 'utf8', maxBuffer: 1 << 28 });
-      let date = '';
+      if (
+        execFileSync('git', ['rev-parse', '--is-shallow-repository'], {
+          encoding: 'utf8'
+        }).trim() === 'true'
+      )
+        return
+      const log = execFileSync(
+        'git',
+        ['log', '--format=t:%cI', '--name-only', '--', 'src/content'],
+        { encoding: 'utf8', maxBuffer: 1 << 28 }
+      )
+      let date = ''
       for (const line of log.split('\n')) {
-        if (line.startsWith('t:')) date = line.slice(2);
-        else if (line && !dates.has(line)) dates.set(line, date);
+        if (line.startsWith('t:')) date = line.slice(2)
+        else if (line && !dates.has(line)) dates.set(line, date)
       }
-    } catch { /* no git here: pages show no date */ }
+    } catch {
+      /* no git here: pages show no date */
+    }
   }
-  const d = dates.get(filePath);
-  return d ? new Date(d) : undefined;
+  const d = dates.get(filePath)
+  return d ? new Date(d) : undefined
 }

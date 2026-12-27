@@ -1,6 +1,6 @@
 name: Something in a guide is wrong or out of date
 description: Tell us what to fix in a guide, if you'd rather not open a pull request yourself.
-title: "Update <guide>: <what is wrong>"
+title: 'Update <guide>: <what is wrong>'
 body:
   - type: markdown
     attributes:
@@ -31,7 +31,7 @@ body:
     attributes:
       label: Where and what happens
       description: Which step, what you expected and what happened instead. Paste any error message.
-      placeholder: "Step 4: npm install fails with ERESOLVE could not resolve..."
+      placeholder: 'Step 4: npm install fails with ERESOLVE could not resolve...'
     validations:
       required: true
   - type: textarea
