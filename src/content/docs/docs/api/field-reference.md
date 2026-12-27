@@ -5,7 +5,7 @@ description: Every field of a guide, program and topic in one table each, with i
 
 You're writing the code that reads a guide, and you keep asking the same two things. Can this field be `null`? And what does it hold when a guide leaves it out? This page is a lookup table for exactly that. For the same fields with longer explanations and an example record, read [What a guide looks like](/docs/api/guides/).
 
-The "Missing today" numbers are counts out of the 167 guides (or 68 programs) that the API had on 27 December 2026. They'll drift. They're here so you can see which fields are rare, and which are the rule.
+The "Missing today" numbers are counts out of the 166 guides (or 68 programs) that the API had on 27 December 2026. They'll drift. They're here so you can see which fields are rare, and which are the rule.
 
 ## Guide fields
 

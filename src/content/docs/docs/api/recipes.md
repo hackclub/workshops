@@ -3,7 +3,7 @@ title: Filtering and sorting recipes
 description: Short, copy-ready JavaScript and Python snippets for the questions people ask the guides API most, from "beginner guides under an hour" to a CSV for a spreadsheet.
 ---
 
-You have 167 guides in a list and you need ten of them for Saturday's workshop. Which ones? The API can't filter for you, since it only serves files, so you download the list once and ask your own questions of it. This page is a pile of those questions, each with a snippet you can paste.
+You have 166 guides in a list and you need ten of them for Saturday's workshop. Which ones? The API can't filter for you, since it only serves files, so you download the list once and ask your own questions of it. This page is a pile of those questions, each with a snippet you can paste.
 
 Every recipe starts from the same place, a `guides` list. Load it once at the top, then use whichever recipe you like. The numbers in the comments are from the day we wrote this, and yours will be a bit different.
 

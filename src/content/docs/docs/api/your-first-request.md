@@ -70,7 +70,7 @@ const stats = await res.json();
 console.log(`${stats.guideCount} guides, ${stats.programCount} programs, ${stats.topicCount} topics`);
 ```
 
-Run it with `node first.mjs`. You should see a line like `167 guides, 68 programs, 11 topics`.
+Run it with `node first.mjs`. You should see a line like `166 guides, 68 programs, 11 topics`.
 
 Two steps happen there. `fetch` makes the request and gives you a response. `res.json()` reads the body of that response and turns the text into an object, so `stats.guideCount` is a number you can use. The `.mjs` ending matters, because it lets the file use `await` at the top.
 
