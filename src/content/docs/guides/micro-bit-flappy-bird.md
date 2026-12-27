@@ -55,7 +55,7 @@ Open [Makecode](https://makecode.microbit.org/) and click on ➕`New Project`.
 
 ![The MakeCode home page with the New Project button](https://cdn.hackclub.com/01a2b630-9d54-7642-84e2-adeffc9b9f31/3setup.png)
 
-![The Create a Project window, asking for a name](https://web.archive.org/web/20250921043620id_/https://cloud-kifx081bh.vercel.app/4name_your_roject.png)
+![The Create a Project window, asking for a name](./micro-bit-flappy-bird-4name-your-roject-d72f.png)
 
 
 Give it a name.
@@ -83,7 +83,7 @@ Try displaying your name. Here's mine: 😊
 basic.showString("Giridhar!")
 ```
 
-![The simulator scrolling the name across its LEDs](https://web.archive.org/web/20250921043622id_/https://cloud-kifx081bh.vercel.app/7name.gif)
+![The simulator scrolling the name across its LEDs](./micro-bit-flappy-bird-7name-4a9d.gif)
 
 
 ## Step 1: Add the Bird to the Game
@@ -112,7 +112,7 @@ We can set the properties of the item using `set()` method. Then we set the `Bli
 
 You can see our bird flying like this: 👇
 
-![The simulator with one LED blinking as the bird](https://web.archive.org/web/20250921043632id_/https://cloud-70aevdanf.vercel.app/0bird.gif)
+![The simulator with one LED blinking as the bird](./micro-bit-flappy-bird-0bird-8476.gif)
 
 
 ## Step 2: Make the Bird fly
@@ -134,7 +134,7 @@ Here, we use `change()` method to change property of the item. We can change the
 
 Now when any of the 2 buttons is pressed, the position of the bird should change by 1 unit(up or down).
 
-![The bird's LED moving up and down as the A and B buttons are pressed](https://web.archive.org/web/20250921043632id_/https://cloud-70aevdanf.vercel.app/1controls.gif)
+![The bird's LED moving up and down as the A and B buttons are pressed](./micro-bit-flappy-bird-1controls-69d0.gif)
 
 
 ## Step 3: Generating obstacles
@@ -174,7 +174,7 @@ for (let index = 0; index <= 4; index++) {
 
 Now with every micro:bit restart you should see different automatically generated vertical obstacles.
 
-![A column of LEDs with one random gap, changing each time the simulator restarts](https://web.archive.org/web/20250921043633id_/https://cloud-70aevdanf.vercel.app/2random_obstacles.gif)
+![A column of LEDs with one random gap, changing each time the simulator restarts](./micro-bit-flappy-bird-2random-obstacles-cb39.gif)
 
 
 Before continuing, make sure that obstacles are generated randomly and that the bird is moving up and down. If it doesn't work as expected, try to cross check your code.
@@ -200,7 +200,7 @@ Here, `basic.pause()` pauses the program for 1000 milliseconds(i.e., 1 second) f
 
 Now obstacles should move towards the left every second.
 
-![A column of LEDs moving from the right side to the left](https://web.archive.org/web/20250921043633id_/https://cloud-70aevdanf.vercel.app/3moving_onstacles.gif)
+![A column of LEDs moving from the right side to the left](./micro-bit-flappy-bird-3moving-onstacles-34ab.gif)
 
 
 ## Step 5: Make obstacles disappear
@@ -224,7 +224,7 @@ basic.forever(() => {
 
 Now you see that when the obstacle reaches the bird it will just disappear.
 
-![A column of LEDs vanishing when it reaches the bird](https://web.archive.org/web/20250921043633id_/https://cloud-70aevdanf.vercel.app/4disappearing_obstacles.gif)
+![A column of LEDs vanishing when it reaches the bird](./micro-bit-flappy-bird-4disappearing-obstacles-348b.gif)
 
 
 ## Step 6: Generate more obstacles
@@ -311,7 +311,7 @@ basic.forever(() => {
 
 Now the game ends when the bird is hit by an obstacle.
 
-![The game ending when a column hits the bird](https://web.archive.org/web/20250921043638id_/https://cloud-70aevdanf.vercel.app/7game_over.gif)
+![The game ending when a column hits the bird](./micro-bit-flappy-bird-7game-over-7610.gif)
 
 
 Our final code should look something like this:

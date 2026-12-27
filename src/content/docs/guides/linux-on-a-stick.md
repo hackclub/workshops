@@ -67,7 +67,7 @@ Next open your program of choice, select the USB drive you intend to use **Be ca
 
 Select the ISO file you downloaded earlier, and make sure to set as much persistent storage as you want under the persistent storage option. **Do not hit the download button in LiLi/UUI** pressing that will redownload the ISO image, and will download an outdated version of it.
 
-![Linux Live USB Creator with the ISO button picked, and a file window open on the downloaded ISO](https://web.archive.org/web/20250822142059id_/https://cloud-p4j5ezs93-hack-club-bot.vercel.app/0nlHHvmJ.png)
+![Linux Live USB Creator with the ISO button picked, and a file window open on the downloaded ISO](./linux-on-a-stick-0nlhhvmj-808c.png)
 
 
 At this moment you will only be able to set 4 GB of storage, but that is normal, and is due to the FAT32 filesystem. We will fix this later. Install the ISO to your flash drive, and find something to do while it loads.
