@@ -26,7 +26,10 @@ const config: NextConfig = {
     // Old guide addresses (src/lib/redirects.mjs). Links people shared years ago keep working.
     ...Object.entries(redirects).map(([source, destination]) => ({
       source,
-      destination: destination.endsWith('/') ? destination : `${destination}/`,
+      destination:
+        destination.endsWith('/') || destination.includes('#')
+          ? destination
+          : `${destination}/`,
       permanent: true
     })),
     // Where guides lived on workshops.hackclub.com and jams.hackclub.com.

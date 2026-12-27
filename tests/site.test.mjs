@@ -48,6 +48,16 @@ test('every redirect to this site leads to a page', () => {
   assert.deepEqual(broken, [])
 })
 
+test('no redirect puts a slash after a #section', () => {
+  const { redirects: served } = JSON.parse(
+    readFileSync('.next/routes-manifest.json', 'utf8')
+  )
+  assert.deepEqual(
+    served.map(r => r.destination).filter(to => /#.*\/$/.test(to)),
+    []
+  )
+})
+
 test('every link and picture on this site exists', () => {
   const broken = new Map()
   for (const page of pages) {
