@@ -27,11 +27,11 @@ To start, import the needed symbols and footprints: [How to Import KiCad Librari
 
 After importing, your project should contain both library files:
 
-![Project folder with the WaypointCarePackage symbol and footprint libraries](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/reference/kicad-library-import/step2.png)
+![Project folder with the WaypointCarePackage symbol and footprint libraries](https://cdn.hackclub.com/01a2b67c-89b2-7f62-82cd-59d25c0f57ab/step2.png)
 
 Now open the schematic editor.
 
-![The Schematic Editor button in KiCad](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/schematic-editor.png)
+![The Schematic Editor button in KiCad](https://cdn.hackclub.com/01a2b67c-77fe-7f26-b86f-06d8bc958626/schematic-editor.png)
 
 The schematic shows which pins connect to each other.
 
@@ -49,13 +49,13 @@ Press `A` and add:
 
 Place them roughly like this:
 
-![Power stage components before wiring](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/power-stage-start.png)
+![Power stage components before wiring](https://cdn.hackclub.com/01a2b67c-774f-7307-b4c0-ecbd7a9c6331/power-stage-start.png)
 
 Press `P` to add power symbols. Place `+BATT`, `+9V`, `+5V`, and `GND`.
 
 Press `W` to draw wires. Wire the barrel jack, switch, buck converter, and power symbols to match the completed section below. The buck input and `EN` pin go to switched `+9V`, the buck negative pins go to `GND`, and the output goes to `+5V`.
 
-![Completed power stage with wires and a labeled power box](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/power-stage-complete.png)
+![Completed power stage with wires and a labeled power box](https://cdn.hackclub.com/01a2b67c-7958-7d70-b6b7-3ceeb1cfd930/power-stage-complete.png)
 
 > [!TIP]
 > It is good practice to put related electrical components together inside a rectangle with text that names what they do.
@@ -73,7 +73,7 @@ Press `A` and add two `WaypointCarePackage:DRV8833_MODULE` symbols and four `Con
 
 Connect each DRV8833 to `+9V` and `GND`. Connect the four motor-output pairs to the four screw terminals, just like this:
 
-![Completed motor-driver schematic section](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/motor-control-complete.png)
+![Completed motor-driver schematic section](https://cdn.hackclub.com/01a2b67c-7d84-7480-b040-7e05c8b9d56e/motor-control-complete.png)
 
 This is where labels are easier than long wires. Press `L` to add net labels for the motor inputs:
 
@@ -94,7 +94,7 @@ The MPU6050 lets the robot sense movement.
 
 Press `A` and add `WaypointCarePackage:MPU6050_MODULE`. Connect `VCC` to `+3.3V`, connect `GND`, and label the I2C pins `SDA` and `SCL`. Mark unused pins with `Q`.
 
-![Completed MPU6050 IMU schematic section](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/imu-complete.png)
+![Completed MPU6050 IMU schematic section](https://cdn.hackclub.com/01a2b67c-7eea-7bcd-abe9-fbc8adada071/imu-complete.png)
 
 ### Raspberry Pi
 
@@ -104,11 +104,11 @@ Press `A` and add `Connector:Raspberry_Pi_4`. This symbol gives you the standard
 
 Use this pinout while you connect the labels:
 
-![Raspberry Pi pinout reference](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/raspberry-pi-pinout.png)
+![Raspberry Pi pinout reference](https://cdn.hackclub.com/01a2b67c-7c3f-7d91-8f96-e78505f0160b/raspberry-pi-pinout.png)
 
 Connect `+5V`, `GND`, and the Pi 3.3V pin. Connect `SDA` to physical pin 3, `SCL` to physical pin 5, and the `D1_IN*` and `D2_IN*` labels to GPIO pins.
 
-![Completed Raspberry Pi schematic section](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/raspberry-pi-complete.png)
+![Completed Raspberry Pi schematic section](https://cdn.hackclub.com/01a2b67c-7b00-7e57-bc81-fe20069062b8/raspberry-pi-complete.png)
 
 ### Bonus Feature And Mounting
 
@@ -118,7 +118,7 @@ Press `A` and add a spare header such as `Connector:Conn_01x10_Pin`. For a small
 
 Here's an example breakout on Orphbot:
 
-![Example spare breakout header](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/extra-breakout-pins-example.png)
+![Example spare breakout header](https://cdn.hackclub.com/01a2b67c-808d-7af0-bb86-3f0e980dcb2d/extra-breakout-pins-example.png)
 
 For a servo header, use this order:
 
@@ -132,7 +132,7 @@ Most Raspberry Pi GPIO pins can do software PWM. GPIO12, GPIO13, GPIO18, and GPI
 
 Add M3 mounting holes with `Mechanical:MountingHole`.
 
-![Example M3 mounting holes in the schematic](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/example-mounting.png)
+![Example M3 mounting holes in the schematic](https://cdn.hackclub.com/01a2b67c-81fd-76b5-a89e-7c0456e5f15b/example-mounting.png)
 
 ### Check And Assign Footprints
 
@@ -140,11 +140,11 @@ Run **Inspect > Electrical Rules Checker**. Fix real errors before moving into t
 
 Footprints are the physical shapes that will appear on the PCB. Open the footprint assignment tool.
 
-![The Assign Footprints button in KiCad](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/assign-footprints-button.png)
+![The Assign Footprints button in KiCad](https://cdn.hackclub.com/01a2b67c-8326-74c7-80ee-6c425b9848c3/assign-footprints-button.png)
 
 Some rows may be blank at first.
 
-![Symbols before footprints are assigned](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/footprints-unassigned.png)
+![Symbols before footprints are assigned](https://cdn.hackclub.com/01a2b67c-844f-7b9f-a6d9-927b92c44608/footprints-unassigned.png)
 
 Use these assignments for the main parts you can find in your kit:
 
@@ -165,7 +165,7 @@ Use these assignments for the main parts you can find in your kit:
 
 These are the ones I picked:
 
-![Footprints assigned for the schematic](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/footprints-filled-out.png)
+![Footprints assigned for the schematic](https://cdn.hackclub.com/01a2b67c-8610-7f01-83f5-42a987ec049b/footprints-filled-out.png)
 
 Apply the changes and save.
 
@@ -173,7 +173,7 @@ Apply the changes and save.
 
 Open the PCB editor.
 
-![The PCB Editor button in KiCad](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/pcb-editor.png)
+![The PCB Editor button in KiCad](https://cdn.hackclub.com/01a2b67c-8738-7ddd-8f1d-cf0b2000ca06/pcb-editor.png)
 
 Press `F8` to update the PCB from the schematic. KiCad will import the footprints. The thin connection lines are the ratsnest, and the gold/copper pads are the places tracks can start or end.
 
@@ -183,7 +183,7 @@ If you want a footprint on the opposite side of the PCB, select it and press `F`
 
 Select the `Edge.Cuts` layer and draw the board outline around your parts. Use the measure tool to check the board size.
 
-![Imported footprints arranged inside a board outline](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/parts-imported-and-outline-added.png)
+![Imported footprints arranged inside a board outline](https://cdn.hackclub.com/01a2b67c-88ad-705b-bd41-7de25d31e6cb/parts-imported-and-outline-added.png)
 
 > [!TIP]
 > Be intentional in your part placements, and dont be afraid to move things around as you work on your design! For example, I have LEDs on my PCB facing downwards to provide my robot with underglow lighting!
@@ -194,11 +194,11 @@ Before routing, check that the parts physically fit together.
 
 Open **View > 3D Viewer**. Rotate around the board and look for parts intersecting each other, connectors blocked by other parts, or modules sitting where they cannot actually be installed.
 
-![3D render of the placed PCB parts](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/3d-render-of-the-parts.png)
+![3D render of the placed PCB parts](https://cdn.hackclub.com/01a2b67c-8d27-7f4e-a195-71bb0bc15eca/3d-render-of-the-parts.png)
 
 If two parts overlap in 3D, move one of them or choose a different footprint height before you route traces.
 
-![3D viewer showing a part-intersection check](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/3d-part-intersection-check.png)
+![3D viewer showing a part-intersection check](https://cdn.hackclub.com/01a2b67c-8b33-7413-9517-ddf7cecdc08b/3d-part-intersection-check.png)
 
 ### Set Trace Widths
 
@@ -206,11 +206,11 @@ Set up trace widths before routing so you can quickly switch between small signa
 
 Open the predefined track-width editor from the PCB editor toolbar.
 
-![Button for editing predefined trace widths](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/edit-predefined-trace-width-button.png)
+![Button for editing predefined trace widths](https://cdn.hackclub.com/01a2b67c-8a22-7ffd-98b7-a17a2c5b9cce/edit-predefined-trace-width-button.png)
 
 Add at least one normal width for GPIO and I2C, plus a larger width for motor and power connections. During routing, pick the width that matches the connection you are drawing.
 
-![Predefined trace-width settings](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/edit-predefined-trace-width-settings.png)
+![Predefined trace-width settings](https://cdn.hackclub.com/01a2b67c-906c-7d5b-a9f1-db62f0e53419/edit-predefined-trace-width-settings.png)
 
 ### Add A GND Pour
 
@@ -218,11 +218,11 @@ A GND copper pour fills empty board space with copper that connects to GND. It c
 
 Click the copper-zone tool.
 
-![Copper-zone creation button](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/copper-zone-creation-button.png)
+![Copper-zone creation button](https://cdn.hackclub.com/01a2b67c-93de-7f59-b9ea-602d7dbd534e/copper-zone-creation-button.png)
 
 Set the net to `GND`, choose both copper layers, and draw the zone around the board area. Press `B` to refill zones after you create or edit traces.
 
-![Copper-zone settings for a GND pour](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/copper-zone-creation-settings.png)
+![Copper-zone settings for a GND pour](https://cdn.hackclub.com/01a2b67c-950a-773d-8a20-79a5f11833b1/copper-zone-creation-settings.png)
 
 ### Route The Board
 
@@ -232,7 +232,7 @@ Press `X`, click a connected pad, follow the ratsnest, and click the destination
 
 Use the wider predefined trace width for power and motor paths. Use the smaller width for GPIO and I2C.
 
-![Completed routing with a GND copper pour](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/complete-routing-and-gnd-pour.png)
+![Completed routing with a GND copper pour](https://cdn.hackclub.com/01a2b67c-939b-7283-9374-e9c7cca18455/complete-routing-and-gnd-pour.png)
 
 ## Polish And Check
 
@@ -240,15 +240,15 @@ Add silkscreen labels for motor outputs, header pins and your name. You can also
 
 Heres examples from my board:
 
-![Top silkscreen art on the PCB](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/pcb-top-silkscreen-art.png)
+![Top silkscreen art on the PCB](https://cdn.hackclub.com/01a2b67c-9704-76b4-b72c-4782c2a3a8c9/pcb-top-silkscreen-art.png)
 
-![Bottom silkscreen art on the PCB](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/pcb-bottom-silkscreen-art.png)
+![Bottom silkscreen art on the PCB](https://cdn.hackclub.com/01a2b67c-95b6-7051-8885-32a05d8dabf6/pcb-bottom-silkscreen-art.png)
 
 Google `KiCad silkscreen art` or `KiCad image converter silkscreen` if you want to get creative; there are tons of tutorials online!
 
 Run **Inspect > Design Rules Checker** and fix real errors. The example below shows checks intentionally ignored for this board and what a clean no-violations result looks like. ***Do not ignore unrouted net errors!***
 
-![DRC ignored checks with no remaining violations](https://raw.githubusercontent.com/hackclub/waypoint/main/website/src/assets/guides/pcb-guide/drc-ignored-tests-and-no-violations.png)
+![DRC ignored checks with no remaining violations](https://cdn.hackclub.com/01a2b67c-9461-7302-940c-07669290f078/drc-ignored-tests-and-no-violations.png)
 
 
 That's it! You now have a routed and ready robot control PCB!

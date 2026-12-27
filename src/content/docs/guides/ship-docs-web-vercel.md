@@ -88,7 +88,7 @@ Click **Deploy** and watch Vercel build your project. Once complete, you'll get 
 https://project-name.vercel.app
 ```
 
-![Successful deployment screen with URL](https://raw.githubusercontent.com/hackclub/ship/main/public/docs/web/images/vercel-deploy-success.png)
+![Successful deployment screen with URL](https://cdn.hackclub.com/01a2b67b-e92d-78ec-b418-0251b4104f70/vercel-deploy-success.png)
 
 Done. Your site is now live.
 

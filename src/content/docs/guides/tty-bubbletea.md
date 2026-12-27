@@ -41,7 +41,7 @@ In this guide, we will be focusing on building a simple TODO application!
 
 Before we get started, I'll run you through a quick introduction to The Elm Architecture, just so we are on the same page. 
 
-![Elm Architecture Diagram](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/bubbletea/elm-architecture.png)
+![Elm Architecture Diagram](https://cdn.hackclub.com/01a2b67c-4c10-7390-8338-0cc32e885f9e/elm-architecture.png)
 
 This basic diagram explains the Elm Architecture as it is. The **App** produces the view that will be displayed. The **Display**, in-turn, sends any updates in the form of messages, back to the **App**, which makes the **App** update the View as required.
 
@@ -57,7 +57,7 @@ We'll now set up the basic Go project.
 
 1. Create a folder named todo-app. Go inside and open the terminal to this folder. 
 2. Now run the following commands inside the folder.
-![Create the go project named todo-app](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/bubbletea/creation.png)
+![Create the go project named todo-app](https://cdn.hackclub.com/01a2b67c-4d4a-78b8-8094-8e945b564ab8/creation.png)
 3. Assuming that these commands gave no errors, now create a file named 'main.go' inside the folder. 
 4. Inside the main.go file, write the following code.
 ```go
@@ -75,7 +75,7 @@ func main(){
 ```
 
 5. Now, in the terminal, run:
-![](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/bubbletea/imports.png)
+![](https://cdn.hackclub.com/01a2b67c-4ea4-77e6-837a-3e81ce7e236a/imports.png)
 If you followed everything correctly, there should be no errors!
 
 ## Part 1: The Structure
@@ -205,7 +205,7 @@ func main() {
 This just asks Bubble Tea to run the program, using the `initialMethod()` function we defined earlier, as our starting state. 
 
 You can run your application now. If you did everything correctly, you should see the following terminal output:
-![](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/bubbletea/01-view.png)
+![](https://cdn.hackclub.com/01a2b67c-4fc4-72ae-8e40-4cd34264e942/01-view.png)
 
 ## Part 3: The Updates!
 Now, let's move on, and do something with our keys! I mean, let's add some keyboard commands. It's as simple as adding more switch-cases to the Update method. Here we go:
@@ -244,7 +244,7 @@ func (m model) Update(msg tea.Msg) (tea.Model, tea.Cmd) {
 
 Now, we've added some commands. If you press the up and down arrow keys on your keyboard, you can actually see a little cursor appear in front of the tasks, which we implemented in the previous step!  
 
-![](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/bubbletea/02-updates.png)
+![](https://cdn.hackclub.com/01a2b67c-5112-75f1-b5cf-d4eeb9075847/02-updates.png)
 If you press the spacebar on any task, you can see that it'll be marked/unmarked. And when you press 'd' on any task, you can delete that task from the list! 
 
 Moving on, let's add the input box.
@@ -337,7 +337,7 @@ func (m model) View() tea.View {
 }
 ```
 Run your app and try it now! You'll be able to see a text input appear at the very top, which you can enter, leave and type in!
-![](https://raw.githubusercontent.com/hackclub/tty/main/guides/images/bubbletea/03-final.png)
+![](https://cdn.hackclub.com/01a2b67c-5380-7ba6-80c0-e0540e970d90/03-final.png)
 But right now, the text input doesn't do very much. It just sits there.
 So let's change that, by making it so that pressing enter will add a new TODO. 
 

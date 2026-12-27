@@ -103,7 +103,7 @@ Breaking down:
 
 After clicking on run, we'll see a beautiful ground rendered.
 
-![Ground rendered](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/vr_worlds/img/0screen_recording_2020-11-16_at_6.36.26_pm.gif)
+![Ground rendered](https://cdn.hackclub.com/01a2b67c-8f69-716b-900a-0beccdff6055/0screen_recording_2020-11-16_at_6.36.26_pm.gif)
 
 But this looks kinda boring, so let's fix this by adding 3d models. There are 2 ways to do this:
 1. Creating 3D models by ourselves.
@@ -119,7 +119,7 @@ Let's break this down:
 
 *Note: A-frame uses a right-handed coordinate system and uses as distance unit the meter (m)*
 
-![Box primitive](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/vr_worlds/img/0box.gif)
+![Box primitive](https://cdn.hackclub.com/01a2b67c-8aa4-7326-a496-aebfe595ef3f/0box.gif)
 
 Now, we can use the box we just created as a parent and then create a bunch of child primitives.
 ```html
@@ -138,7 +138,7 @@ Let's break this down:
 2. Then we created 2 blue boxes with half of the height of the 2 black boxes, and then we moved these boxes within the y coordinate.
 3. Finally, we created another box with the width of the parent child and the height of the black boxes, then I moved it within the y and z coordinates.
 
-![Rendered chair](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/vr_worlds/img/0chaor.gif)
+![Rendered chair](https://cdn.hackclub.com/01a2b67c-8c68-7298-95f2-97569569dbf4/0chaor.gif)
 
 With this method you can make almost whatever you want, it's just about imagination. Now, I'll show you how to import a 3D Model.
 

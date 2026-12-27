@@ -290,13 +290,13 @@ Designing an entire 3D printer can be extremely difficult, especially for a begi
 Wire routing can be difficult to get down, as you don't want wires getting stuck in the gantry, caught by the bed, etc. My printhead has this little chute that routes wires straight from the Klicky and the hotend to the Big Bunch Of Wires That Are Zip Tied Together (BBOWTAZTT,) which goes smoothly down to the mainboard and splits off into a rat's nest of red and black wires. It actually works quite well for a $1.50 (zip ties) solution. For a flying gantry, however, I'd recommend getting an actual wire chain.
 
 My lil chute: (printhead mounts right in front of the section analysis)  
-![chute](https://hc-cdn.hel1.your-objectstorage.com/s/v3/f82e0bb9a6d1804c3ed4815643d2e2b251dcc1fe_screen_shot_2025-06-06_at_11.13.51_am.png)
+![chute](https://cdn.hackclub.com/01a2b67c-c4b6-710f-b3f3-a977930a759f/f82e0bb9a6d1804c3ed4815643d2e2b251dcc1fe_screen_shot_2025-06-06_at_11.13.51_am.png)
 
 When i tried a one-screw setup  
-![img](https://hc-cdn.hel1.your-objectstorage.com/s/v3/f98c083ec2269ffe7c159d353498b47956183ed7_screenshot_2025-02-22_143522.png)
+![img](https://cdn.hackclub.com/01a2b67c-f5a7-73fa-90d3-3cf9bc81bca5/f98c083ec2269ffe7c159d353498b47956183ed7_screenshot_2025-02-22_143522.png)
 
 Big printer, small bed  
-![raa](https://hc-cdn.hel1.your-objectstorage.com/s/v3/c5beb8d4fe4e04ff0a58194a03bc22a99109f588_image.png)
+![raa](https://cdn.hackclub.com/01a2b67c-9d9b-7ff2-ba97-253178e37c62/c5beb8d4fe4e04ff0a58194a03bc22a99109f588_image.png)
 
 In the end, however, I'm quite proud of my own design. The printhead is really clean, and in general, it looks more professional than I'd thought it would. One thing though, my motor mounts are pretty unstable. It's not really a big deal when the motors are the ones actually turning, but when moving the belts by hand, you can tell the mounts bend a lot. So just make sure that mounts for stable parts are really really secure and can't bend anywhere.
 

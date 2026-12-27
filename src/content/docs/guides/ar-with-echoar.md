@@ -261,7 +261,7 @@ You should then see this screen.
 
 Then click Create New Design. Here I created a simple box model. You can make anything you want.
 
-![Example TinkerCAD Model](https://web.archive.org/web/20250921043639im_/https://cloud-7a0hegen9.vercel.app/0unknown.png)
+![Example TinkerCAD Model](https://cdn.hackclub.com/01a2b67b-f4bd-78f3-a25f-b40523b55603/0unknown.png)
 
 After you're done with your model click the export button on the top right.
 
@@ -277,7 +277,7 @@ Now that you have downloaded your model, you can upload your model to EchoAR by 
 
 Voila!! You finished! If you are a little confused with something, please feel free to dm me on the HackClub Slack, `@aadit`.
 
-![Congratulations image](https://web.archive.org/web/20250921043639im_/https://cloud-dyfldjz20.vercel.app/0unknown.png)
+![Congratulations image](https://cdn.hackclub.com/01a2b67c-037b-7ed3-a32a-ed403698ed3b/0unknown.png)
 
 ## Hacking
 
