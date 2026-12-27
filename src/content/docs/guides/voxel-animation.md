@@ -13,8 +13,8 @@ thumbnail: "https://cdn.hackclub.com/01a28ff3-0379-752d-b1b5-bfab643b8421/0lofi.
 imported: true
 slides: "https://www.figma.com/proto/ImHTihOiCSxpcpS2AC7zYy/Voxel-Animation---Slides"
 slides_source: "https://www.figma.com/file/ImHTihOiCSxpcpS2AC7zYy/Voxel-Animation---Slides"
-slides_pdf: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d37/voxel_animation_-_slides__1.pdf"
-notes: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d38/three.js_ultimate_geometry_guide__1.pdf"
+slides_pdf: "https://cdn.hackclub.com/01a2b69c-a720-7f6c-b577-8dd32de85a40/voxel_animation_-_slides__1.pdf"
+notes: "https://cdn.hackclub.com/01a2b69c-a8e9-74d3-9242-18533714fdbb/three.js_ultimate_geometry_guide__1.pdf"
 last_checked: "2026-12-27"
 ---
 
