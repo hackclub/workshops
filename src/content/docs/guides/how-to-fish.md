@@ -33,7 +33,7 @@ We will need a few dependencies. Of course, we need the **fish shell** to run th
 
 We will also need a terminal (emulator), which should already be installed. On Windows, this should the terminal you installed fish through, either Cygwin, MSYS2, or WSL. On mac, this should be the Terminal app. For those on other operating systems, you probably already know what your terminal is.
 
-Finally, we need a CSV file to parse. I've taken a sample CSV file from the site samplelib.com, which you can open and download here:
+Finally, we need a CSV file to parse. I've taken a sample CSV file from the site samplelib.com, which you can open and download as `beginner-sample.csv` from [the original guide](https://bashed.hackclub.com/guides/how-to-fish).
 
 ## Basic Concepts
 :::tip
@@ -211,7 +211,7 @@ csv2json [OPTIONS] [FILE ...]
 
 
 
-Once you're done (or if you're stuck), here's my solution:
+Once you're done (or if you're stuck), my solution is `exercise-1.fish` in [the original guide](https://bashed.hackclub.com/guides/how-to-fish).
 
 ## Reading a File
 
@@ -558,7 +558,7 @@ id
     
 ```
 
-Once you're done (or if you're stuck), here's my solution:
+Once you're done (or if you're stuck), my solution is `exercise-5.fish` in [the original guide](https://bashed.hackclub.com/guides/how-to-fish).
 
 ## Converting to JSON
 

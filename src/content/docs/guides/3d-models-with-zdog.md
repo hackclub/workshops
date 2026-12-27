@@ -220,7 +220,7 @@ new Zdog.Box({
 4. As mentioned before, the stroke property helps the shape to look a little rounded.
 5. The translate property moves the square -18 within the z-axis. You can interpret this as if you were giving a shape a depth, so the shape is moved backwards.
 
-When running these few lines, we will get this:
+Reload the page and you get a red square with rounded corners.
 
 That looks perfect! Now I will create the letter h, so I am gonna need 3 more boxes:
 

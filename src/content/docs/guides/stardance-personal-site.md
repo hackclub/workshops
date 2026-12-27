@@ -131,6 +131,20 @@ Lets get to coding now and get some work done in setting up in our structure for
 When you open any editor, im using VS code here, an html file is saved with .html and “index.html” is the default name servers look for while opening the site.  
 For VS Code, you can press `!` and you will see something like this appear in your file:
 
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+</body>
+</html>
+```
+
 Here are some more HTML tags:
 
 -   `<p>....</p>` is use to start a new paragraph.

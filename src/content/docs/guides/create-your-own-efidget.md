@@ -260,16 +260,15 @@ We also have to add the footprint of the LED (which you already downloaded [here
 
 Your "Footprints" folder should have these 2 files in it. 
 
-Next, we gotta assign footprints to our symbols. KiCAD knows what components you're using electrically, but it doesn't know the exact part. The symbol for all buttons is the same, but since a tiny Arduino button is physically different than an arcade-style button, we have to led KiCAD know what's actually goint to show up on our PCB. 
+Next, we gotta assign footprints to our symbols. KiCAD knows what components you're using electrically, but it doesn't know the exact part. The symbol for all buttons is the same, but since a tiny Arduino button is physically different than an arcade-style button, we have to let KiCAD know what's actually going to show up on our PCB. 
 
-  
+This video goes through assigning your footprints:
 
+https://www.youtube.com/watch?v=WDGZ1q_8jkM
 
-This video will go through assigning your footprints. 
+This one teaches you all about PCB routing, and how to polish off your PCB. Stay till the end for a super sick outro:
 
-This video'll teach you all about PCB routing and how you can polish off your PCB
-
-stay till the end for a super sick outro
+https://www.youtube.com/watch?v=MFTP7uMzt1s
 
 ![Search results for an LED on GrabCAD](https://cdn.hackclub.com/01a2b488-b124-7697-b335-5393f4ac40f0/step3.4.gif)
 

@@ -246,8 +246,8 @@ The fun doesn't stop here. Here are some ways you can take this project even fur
 
 ### Demos
 
-- In this version, you can first specify the number of elements (**nth value**) and the output will generate the Golden Spiral until that value only.
-- If you just wanted to generate the sequence instead of generating the Golden Spiral, you can refer to this version.
-- Ever wanted to count the number of Prime numbers in the Fibonacci Sequence? Here's a demo which can fetch that for you!
+- Ask for the number of elements (**nth value**) first, and draw the Golden Spiral up to that value only.
+- Print just the sequence, without the Golden Spiral.
+- Count how many of the numbers in the Fibonacci Sequence are prime.
 
 Happy Hacking ♥

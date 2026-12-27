@@ -27,8 +27,13 @@ First things first, we need to download the ISO file for Arch Linux. You can dow
 
 Next, scroll down to the mirror lists:
 
+![A list of download mirrors grouped by country, starting with Worldwide](https://raw.githubusercontent.com/hackclub/riceathon/main/docs/better-guide/part-1/iso-mirrors.png)
+
 Find your closest mirror, then click it.
 You should be met with a page similar to this:
+
+![A mirror's file list for one release, with the .iso file near the top](https://raw.githubusercontent.com/hackclub/riceathon/main/docs/better-guide/part-1/iso-download.png)
+
 Select `archlinux-202x.xx.xx-x86_64.iso`.
 
 # Preparing an installation medium
@@ -46,7 +51,12 @@ Next, we need to prepare something to boot from. I assume you don't have a CD, a
 Once you have flashed the USB, plug it into your computer and boot into the USB. You can do this by pressing the boot menu key on your computer. This is usually `F12` or `F2`, otherwise you can find your correct key [here](https://www.wikihow.com/Enter-BIOS)
 
 When you boot into the USB you will be greeted with this screen:
+
+![The boot menu, with Arch Linux install medium picked](https://raw.githubusercontent.com/hackclub/riceathon/main/docs/better-guide/part-1/systemd-boot.png)
+
 Hit `Enter` to continue. You should see something like this:
+
+![A terminal logged in as root, with tips on installing and connecting to Wi-Fi](https://raw.githubusercontent.com/hackclub/riceathon/main/docs/better-guide/part-1/initial-boot.png)
 
 # Installing Arch Linux
 
