@@ -7,7 +7,7 @@
 //   bun run update-guide blink --image ~/Desktop/wiring.jpg --alt "the LED wired to pin 13"
 //
 // It only touches the front matter of that one guide, and it never adds the same person twice.
-// Pictures go in a folder named after the guide (src/content/docs/guides/blink/), made smaller if they're
+// Pictures go in a folder named after the guide (src/content/docs/guides/dodge/), made smaller if they're
 // big, and it prints the Markdown line for each one. After the pull request is merged, the image upload
 // workflow moves them to the Hack Club CDN and swaps in the CDN link.
 import {

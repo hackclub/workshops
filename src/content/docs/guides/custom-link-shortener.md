@@ -210,7 +210,7 @@ Start your server with `node index.js` and open `http://localhost:3000`. You sho
 
 1. Open `http://localhost:3000/new` and you should see your link creation form! Make a link, then try it.
 2. After you change your code, stop the server with <kbd>Ctrl</kbd>+<kbd>C</kbd> and start it again.
-3. Right now it only works on your computer. To share it, run it on a server, such as [Nest](/guides/nest/), Hack Club's free one. Anyone who finds your form can make links there, so read "Extending the shortener" first.
+3. Right now it only works on your computer. To share it, run it on a server, such as [Nest](/guides/nest-systemd/), Hack Club's free one. Anyone who finds your form can make links there, so read "Extending the shortener" first.
 4. Anytime you enter a link that has already been used, it will override it!
 
 ## Extending the shortener

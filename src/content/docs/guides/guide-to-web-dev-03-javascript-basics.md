@@ -227,4 +227,4 @@ button.addEventListener("click", () => {
 - Add a second button and its own counter. Give it a new id.
 - Change the text in `greet` and call it again from the console.
 - Add a paragraph with `id="status"`, then update it with `document.querySelector("#status").textContent` when the button is clicked.
-- Next, learn [Git & GitHub](/guides/guide-to-web-dev-04-git-and-github/) to save and share your code, then [Deploying a Site](/guides/guide-to-web-dev-05-deploying-a-site/) to publish it.
+- Next, learn [Git and GitHub](/guides/stardance-github-repository/) to save and share your code, then [Deploying web apps with Vercel](/guides/ship-docs-web-vercel/) to publish it.

@@ -588,7 +588,7 @@ Enter different names on separate tabs and send messages as if you're having a c
 
 CONGRATULATIONS ON MAKING IT! YOU'VE SUCCESSFULLY MADE A WEB CHAT.
 
-Except... Let's actually test the application with some friends. If they're on the same Wi-Fi, they can open `http://` followed by your computer's local IP address and `:8080`. To let anyone in, run your server somewhere online, such as [Nest](/guides/nest/), Hack Club's free server. Send them the URL and then PARTY!
+Except... Let's actually test the application with some friends. If they're on the same Wi-Fi, they can open `http://` followed by your computer's local IP address and `:8080`. To let anyone in, run your server somewhere online, such as [Nest](/guides/nest-systemd/), Hack Club's free server. Send them the URL and then PARTY!
  
 ![Dumbledore and Snape partying](https://cdn.hackclub.com/01a2b496-8fcc-7928-b0af-bfd5692ddf2d/3dumbledoreparty.gif)
 

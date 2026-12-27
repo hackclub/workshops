@@ -164,7 +164,7 @@ For a project like a portfolio or an item shop, split the page into three parts:
 
 Get this layout roughly right before you fuss over the details. You should be able to point at the header, grid, and footer in your page.
 
-Next, check out [CSS Basics](/guides/guide-to-web-dev-02-css-basics/) to style this structure. If you want a longer project that builds a personal page from scratch, try the [Personal Website workshop](/guides/personal-website/). After you have a site, [Deploying a Site](/guides/guide-to-web-dev-05-deploying-a-site/) explains how to put it online.
+Next, check out [CSS Basics](/guides/guide-to-web-dev-02-css-basics/) to style this structure. If you want a longer project that builds a personal page from scratch, try the [two-file website](/guides/pixl-130-first-site/). After you have a site, [Deploying web apps with Vercel](/guides/ship-docs-web-vercel/) explains how to put it online.
 
 ---
 

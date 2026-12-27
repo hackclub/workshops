@@ -14,7 +14,7 @@ imported: true
 license: "CC BY-SA 4.0"
 ---
 
-The (generally) best way to run your apps 24/7 in the background on nest is through the use of systemd. It runs as PID 1 and is the first thing that starts in any nest container. For more information check out https://wiki.archlinux.org/title/Systemd (one of the best systemd docs in my opinion). If you're overwhelmed by this guide or want a simpler option, you may want to check out [PM2](/guides/nest-pm2/) as an alternative.
+The (generally) best way to run your apps 24/7 in the background on nest is through the use of systemd. It runs as PID 1 and is the first thing that starts in any nest container. For more information check out https://wiki.archlinux.org/title/Systemd (one of the best systemd docs in my opinion).
 
 ### Tutorial
 

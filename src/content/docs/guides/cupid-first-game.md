@@ -73,7 +73,6 @@ In `love.graphics.rectangle("fill", 384, 284, 32, 32)`, the four numbers are `x`
 
 > **Try it:** Change the square to yellow (high red and green, zero blue) and make it `80` by `80`. Run the game to see the updated color, then put the numbers back before moving on.
 
-::: checkpoint
 
 ## Step 2: Move the square
 
@@ -122,7 +121,6 @@ Now hit [[F5]], click the game window, and try out the arrow keys. You can move 
 
 > **Try it:** Set `speed` to `600`, then down to `50`, running the game each time to feel the difference. Put it back at `200` (or whatever's most comfortable for you) when you're done.
 
-::: checkpoint
 
 ## Step 3: Draw a sprite
 
@@ -185,7 +183,6 @@ Run the game with [[F5]] and your sprite should appear in the center of the purp
 
 > **If it doesn't work:** `Could not open file sprites/player.png` means the name, folder, or capitalization doesn't match. Check the file panel to make sure your file is lowercase `player.png` inside `sprites`.
 
-::: checkpoint
 
 ## Step 4: Add walls
 
@@ -244,7 +241,6 @@ Run the game and walk into a wall. You'll pass right through, since drawing a bo
 
 > **Try it:** Add an eleventh wall somewhere in the room. Make sure there's a comma after the closing `}` of the wall before it.
 
-::: checkpoint
 
 ## Step 5: Stop at walls
 
@@ -296,7 +292,6 @@ Press [[F5]] and walk into a wall. It blocks you! Hold two arrow keys diagonally
 
 Look closely against a wall and you'll notice a tiny purple gap. Each frame moves ~3 pixels, so stopping 2 pixels short unfortunately cancels the next step. If you want to see this in bigger detial, feel free to temporarily set `speed` to `1000`.
 
-::: checkpoint
 
 ## Step 6: Switch to cupid.lua
 
@@ -330,7 +325,6 @@ Hit [[F5]] and test moving around with [[W]] [[A]] [[S]] [[D]] or the arrow keys
 
 > **Why?** Why write `hitsWall` first? So `cupid.move` isn't a black box. Knowing how box overlap and per-axis sliding work makes it easier to build custom physics later, like pushing crates or one-way platforms :D
 
-::: checkpoint
 
 ## Step 7: Collect coins
 
@@ -464,7 +458,6 @@ Run the game and chase the coin around the room. Every pickup bumps your score a
 
 > **Try it:** Make each coin worth `10` points instead of `1`.
 
-::: checkpoint
 
 ## Step 8: Animate the coin
 
@@ -556,7 +549,6 @@ end
 
 > **Try it:** Open `sprites/coin.png`, set the speed to `4` fps and run the game, then try `16` fps. You don't need to edit `main.lua` at all, because `cupid.sprite` reads the fps right out of the PNG.
 
-::: checkpoint
 
 ## Step 9: Add bouncing slimes
 
@@ -723,7 +715,6 @@ Try running the game and dodging the slimes while grabbing coins. If you lose al
 
 > **Try it:** Make the slimes faster than `120`, or change `love.load` to start with one slime (or four) instead of two.
 
-::: checkpoint
 
 ## Step 10: Title and game over screens
 
@@ -898,7 +889,6 @@ end
 
 Hit [[F5]], click the game, and press [[Space]] to play through a full round! You have a complete playable game now, and the last two steps add audio and a saved high score.
 
-::: checkpoint
 
 ## Step 11: Sound effects and music
 
@@ -1011,7 +1001,6 @@ Run the game, click the game window, and try a round with the sound on!
 
 > **If it doesn't work:** Browsers block audio until you click inside the game window, so click the canvas if everything stays quiet. If LÖVE complains about a missing `.wav` file, reopen your `.sfx` or `.song` file and save it so the editor writes the `.wav`.
 
-::: checkpoint
 
 ## Step 12: Save the high score
 
@@ -1147,7 +1136,6 @@ end
 
 Play a round, grab a few coins, try to survive as long as you can, and press [[F5]] to restart the whole game. When it reloads, you'll notice your best score is still sitting there on the title screen! On Cupid, saves are stored in each player's browser, so everyone who plays your game keeps their own high score. You can use this save stuff like progression, stats, etc. permanently!
 
-::: checkpoint
 
 ## Next steps
 

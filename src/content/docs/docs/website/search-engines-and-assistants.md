@@ -3,7 +3,7 @@ title: Search engines and assistants
 description: What the site gives Google, other search engines and programs that read the web, and where each piece comes from.
 ---
 
-Somebody types "hack club arduino blink" into a search box. Or they ask an assistant for a beginner Hack Club guide. Either way, the site only helps if the thing reading it can understand what a page is. So we give them a few things to read, and none of them need any work from a guide writer.
+Somebody types "hack club p5.js game" into a search box. Or they ask an assistant for a beginner Hack Club guide. Either way, the site only helps if the thing reading it can understand what a page is. So we give them a few things to read, and none of them need any work from a guide writer.
 
 ## For search engines
 
@@ -22,7 +22,7 @@ A page also gets a `keywords` meta tag that includes "Hack Club", so people who 
 
 - `/llms.txt` is a short map of the site: what it is, the topics, every program and every guide with its description.
 - `/llms-full.txt` is all the docs in one file, so a program can read how the site and the API work in one request.
-- Every guide, program and docs page has a Markdown copy at its own address plus `.md`, like `/guides/blink.md`. It leaves out the menus and the page around it, which is what most tools want.
+- Every guide, program and docs page has a Markdown copy at its own address plus `.md`, like `/guides/dodge.md`. It leaves out the menus and the page around it, which is what most tools want.
 - A page links to its Markdown copy in the head with `rel="alternate"`, and a guide also links to its JSON from the [API](/docs/api/).
 
 The Markdown copies come from `src/app/md/`, and `llms.txt`, `llms-full.txt` and `robots.txt` from the files with those names in `src/app/`. They read the same content as the site, so nothing here goes stale.

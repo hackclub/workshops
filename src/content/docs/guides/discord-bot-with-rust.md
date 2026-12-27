@@ -317,7 +317,7 @@ cargo new polling-bot
 
 You can replace `polling-bot` with whatever you want your program to be named. Open the new folder in your editor. All your code goes in `src/main.rs`, and `Cargo.toml` is where we'll add the Serenity library.
 
-The bot is online for as long as your program runs. To keep it online after you close your laptop, run it on a server that never sleeps, such as [Nest](/guides/nest/), Hack Club's free one.
+The bot is online for as long as your program runs. To keep it online after you close your laptop, run it on a server that never sleeps, such as [Nest](/guides/nest-systemd/), Hack Club's free one.
 
 ## Setting up a basic bot
 

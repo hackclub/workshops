@@ -3,7 +3,7 @@ import { oldAddresses } from './src/lib/old-addresses.mjs'
 import { redirects } from './src/lib/redirects.mjs'
 
 const config: NextConfig = {
-  trailingSlash: true, // the addresses the guides already have: /guides/blink/
+  trailingSlash: true, // the addresses the guides already have: /guides/dodge/
   poweredByHeader: false,
   agentRules: false, // no AGENTS.md written into the repo by `bun run dev`
   outputFileTracingExcludes: { '*': ['public/**', 'src/content/**'] }, // every page is made at build time, so a server needs none of it
@@ -59,7 +59,7 @@ const config: NextConfig = {
       permanent: false
     }
   ],
-  // A page's Markdown: /guides/blink.md next to /guides/blink/ (src/app/md).
+  // A page's Markdown: /guides/dodge.md next to /guides/dodge/ (src/app/md).
   rewrites: async () => [
     { source: '/:path*.md', destination: '/md/:path*.md' },
     // The API of workshops.hackclub.com, for the sites that read it.

@@ -15,7 +15,6 @@ build_next: [macondo-docs-en-usb-hub-schematics]
 # USB Hub Guide
 Made by [@Rudy](https://github.com/Outdatedcandy92)
 
-For another USB hub walkthrough, see [Build a USB Hub](/guides/usb-hub/), a separate beginner-friendly batch guide.
 
 **By the end of this guided project you'll have designed your own custom USB hub and ordered it as a real, assembled circuit board.** No prior PCB experience needed. This first page is the gentle on-ramp: you'll set up your free EasyEDA account, create a project, and get comfortable with the two editors you'll live in (the Schematic editor and the PCB editor). The hands-on building starts in the next page, so treat this one as your map of the workspace.
 

@@ -5,7 +5,7 @@ description: Every field of a guide, program and topic in one table each, with i
 
 You're writing the code that reads a guide, and you keep asking the same two things. Can this field be `null`? And what does it hold when a guide leaves it out? This page is a lookup table for exactly that. For the same fields with longer explanations and an example record, read [What a guide looks like](/docs/api/guides/).
 
-The "Missing today" numbers are counts out of the 573 guides (or 68 programs) that the API had on 27 December 2026. They'll drift. They're here so you can see which fields are rare, and which are the rule.
+The "Missing today" numbers are counts out of the 167 guides (or 68 programs) that the API had on 27 December 2026. They'll drift. They're here so you can see which fields are rare, and which are the rule.
 
 ## Guide fields
 
@@ -16,40 +16,40 @@ The "Missing today" numbers are counts out of the 573 guides (or 68 programs) th
 | `description` | string | `""` | `description` | none |
 | `type` | string | `"guide"` | `type` | none |
 | `url` | string | never empty | built from the slug | none |
-| `external` | string or null | `null` | `url`, for link guides only | 573, so all of them |
-| `authors` | array | holds Hack Club | `authors`, or `author` | none (199 credit only Hack Club) |
-| `credits` | array | `[]` | `credits` | 505 |
+| `external` | string or null | `null` | `url`, for link guides only | 167, so all of them |
+| `authors` | array | holds Hack Club | `authors`, or `author` | none (54 credit only Hack Club) |
+| `credits` | array | `[]` | `credits` | 147 |
 | `topics` | string array | `[]` | `topics` | none |
-| `languages` | string array | `[]` | `languages` | 189 |
-| `tags` | string array | `[]` | `tags` | 510 |
+| `languages` | string array | `[]` | `languages` | 40 |
+| `tags` | string array | `[]` | `tags` | 154 |
 | `difficulty` | string or null | `null` | `difficulty` | none |
 | `time` | string or null | `null` | `time` | none |
 | `minutes` | number or null | `null` | worked out from `time` | none |
-| `ysws` | string or null | `null` | `ysws` | 352 |
-| `program` | object or null | `null` | looked up from `ysws` | 352 |
-| `source` | string or null | `null` | `source` | 2 |
-| `license` | string or null | `null` | `license` | 155 |
-| `lastChecked` | string or null | `null` | `last_checked` | 469 |
-| `unverified` | boolean | `true` when `lastChecked` is `null` | worked out | 469 are `true` |
+| `ysws` | string or null | `null` | `ysws` | 92 |
+| `program` | object or null | `null` | looked up from `ysws` | 92 |
+| `source` | string or null | `null` | `source` | 1 |
+| `license` | string or null | `null` | `license` | 44 |
+| `lastChecked` | string or null | `null` | `last_checked` | 133 |
+| `unverified` | boolean | `true` when `lastChecked` is `null` | worked out | 133 are `true` |
 | `outdated` | boolean | `false` | worked out from `lastChecked` | none are `true` |
-| `thumbnail` | string or null | `null` | `thumbnail` | 439 |
+| `thumbnail` | string or null | `null` | `thumbnail` | 126 |
 | `cover` | string | never empty | `thumbnail`, or a drawn picture | none |
-| `slides` | string or null | `null` | `slides` | 555 |
-| `slidesSource` | string or null | `null` | `slides_source` | 558 |
-| `slidesPdf` | string or null | `null` | `slides_pdf` | 557 |
-| `notes` | string or null | `null` | `notes` | 568 |
-| `poster` | string or null | `null` | `poster` | 567 |
-| `video` | string or null | `null` | `video` | 567 |
-| `parts` | array | `[]` | `parts` | 569 |
-| `translations` | array | `[]` | the files in `src/content/translations/` | 539 |
-| `buildNext` | string array | `[]` | `build_next`, with `guides/` added | 545 |
-| `finish` | boolean | `true`, or `false` for a link guide | `finish` | 259 are `false` |
+| `slides` | string or null | `null` | `slides` | 165 |
+| `slidesSource` | string or null | `null` | `slides_source` | 165 |
+| `slidesPdf` | string or null | `null` | `slides_pdf` | 166 |
+| `notes` | string or null | `null` | `notes` | 167 |
+| `poster` | string or null | `null` | `poster` | 167 |
+| `video` | string or null | `null` | `video` | 167 |
+| `parts` | array | `[]` | `parts` | 167 |
+| `translations` | array | `[]` | the files in `src/content/translations/` | 155 |
+| `buildNext` | string array | `[]` | `build_next`, with `guides/` added | 161 |
+| `finish` | boolean | `true`, or `false` for a link guide | `finish` | 81 are `false` |
 
 A few things in that table need a second look.
 
 `authors` is the one array that's never empty. A guide that names nobody gets a single author, Hack Club, with the GitHub username `hackclub`. That's the site's choice, not the writer's, so it can't tell you who really wrote a guide with no author line.
 
-`languages` is empty for a third of the guides, because many hardware and CAD guides don't name one. Don't treat an empty list as a mistake.
+`languages` is empty for 40 guides, because many hardware and CAD guides don't name one. Don't treat an empty list as a mistake.
 
 `time` is the writer's words, and `minutes` is the number the site could read from them, so they can disagree. A range like `"2-3 hours"` gives its lower end, 120. A link guide can leave out both.
 
@@ -77,8 +77,8 @@ When it isn't `null`, it's a short record with `slug`, `name`, `status`, `url`, 
 | `color` | string | a color picked for it | none |
 | `submit` | string or null | `null` | 66 |
 | `help` | object or null | `null` | 52 |
-| `guideCount` | number | `0` | 14 programs have no guides |
-| `guideSlugs` | string array | `[]` | the same 14 |
+| `guideCount` | number | `0` | 43 programs have no guides |
+| `guideSlugs` | string array | `[]` | the same 43 |
 
 `color` always has a value, even for a program whose page doesn't set one. The site picks one from Hack Club's palette by the program's name.
 

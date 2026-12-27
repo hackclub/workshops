@@ -3,7 +3,7 @@ title: How the API is built
 description: Where the JSON API comes from, how its routes work, which headers are set, and how to add one.
 ---
 
-Someone asks for `/api/v1/guides/javascript-snake.json`, and a file comes back. There's no server working it out when they ask. So where did the file come from? It was written when the site was built, the same way every other page was. This page is about the code that writes it. If you want to use the API, the [API docs](/docs/api/) are what you need.
+Someone asks for `/api/v1/guides/atari-breakout.json`, and a file comes back. There's no server working it out when they ask. So where did the file come from? It was written when the site was built, the same way every other page was. This page is about the code that writes it. If you want to use the API, the [API docs](/docs/api/) are what you need.
 
 ## One catalog, many slices
 

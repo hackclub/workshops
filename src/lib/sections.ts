@@ -17,8 +17,7 @@ export const MIN_CATEGORY = 3 // a subcategory the rules found with fewer guides
 // so they are left out of their topic's other sections.
 export const GITHUB_SECTION = 'Git and GitHub'
 export const GITHUB_GUIDES = new Set([
-  'guides/guide-to-web-dev-04-git-and-github',
-  'guides/a-guide-to-git-commits',
+  'guides/stardance-good-git-commits',
   'guides/markdown-files',
   'guides/stardance-github-repository'
 ])

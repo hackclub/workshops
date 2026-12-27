@@ -107,4 +107,4 @@ This calculation represents the cumulative total of purchases including sales ta
 
 ![Example BOM exported as a CSV file](https://cdn.hackclub.com/01a2b4a0-c01f-7dde-98de-a69fca165e5a/3479c9e12046945013728171f0a0e4d705464fd1_image.webp)
 
-For the next step, see the [ordering guide](/guides/ordering-your-pcb/) and the [JLCPCB cost guide](/guides/jlcpcb-cost-optimizing/).
+For the next step, see the [ordering guide](/guides/ordering-your-pcb/).
