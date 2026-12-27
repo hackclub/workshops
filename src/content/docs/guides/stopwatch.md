@@ -13,6 +13,7 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/019e030c-274a-7d90-b0f6-7f7bcde68e32/unknown__1___1_.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 
 I bet you have used a stopwatch many times be it racing or just for fun! Have you wondered how cool would it be if we built our own stopwatch? Well today, we will together build a simple but sweet stopwatch!

@@ -12,6 +12,7 @@ difficulty: beginner
 time: "30 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29d4d-ea64-746a-8ac9-be369aae826e/0screenshot_2023-04-15_at_1.17.54_pm.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 Ever wanted your own private, portable thunderstorm?
 

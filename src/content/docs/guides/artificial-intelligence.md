@@ -73,7 +73,7 @@ We're going to be starting with teachable machine, a web-based tool that allows 
 
 We want to make sure that our AI Companion can recognize an audio or visual keyword! Just like a smart voice assistant:
 
-![](https://cdn.hackclub.com/01a28fe7-6ab7-7d70-8d43-4b38feb9bc93/0image.png)
+![Line drawing of Orpheus the dinosaur peeling the petals off a flower](https://cdn.hackclub.com/01a28fe7-6ab7-7d70-8d43-4b38feb9bc93/0image.png)
 
 Head over to [Teachable Machine](https://teachablemachine.withgoogle.com/train) and create a new project. I'm going to be creating an audio project! Keep in mind that you can use any of the three projects; your keyword could be a key-hand-motion or key-object that is held in front of the camera.
 

@@ -93,19 +93,19 @@ I do feel the need to note that after completing this project, I found that [som
 
 I made the case in TinkerCAD. While it isn't great for complex stuff, it _is_ great for simple geometric shapes, and you can't get more geometric than Minecraft blocks. Each pixel is an 8\*8\*8 mm cube, and each face is a millimeter lower than the frame and the pattern. 
 
-![image](https://cdn.hackclub.com/01a294f2-832b-7d3a-93ca-10a601a727b0/8933d638-a7f1-47eb-bdf2-4f4c081aec3c.png)
+![A flat panel made of brown and black blocks, like Minecraft](https://cdn.hackclub.com/01a294f2-832b-7d3a-93ca-10a601a727b0/8933d638-a7f1-47eb-bdf2-4f4c081aec3c.png)
 > A face of the Jukebox broken down into pixels.
 
 I ended up breaking it into 4 parts, the main body (4 of the 6 faces), the side panel (which has the hole for the speaker and for the Pi's power cable), the top panel (with the hole for the disc to go in), and the actual slot that holds the disc. The body and panels fit together in a sort of jigsaw way.
 
-![image](https://cdn.hackclub.com/01a294f2-83d3-7474-b600-4cfbfbb7d7d7/c2484dcc-140f-4df3-9322-a24319113c50.png)
+![The parts of the jukebox: body, side panel, top panel and disc slot](https://cdn.hackclub.com/01a294f2-83d3-7474-b600-4cfbfbb7d7d7/c2484dcc-140f-4df3-9322-a24319113c50.png)
 > All 4 pieces of the case.
 
 I printed them on my Ender 3 V2 with PrusaSlicer at 15% infill and 0.28 mm layer height (except for the main body, which I printed at 0.2 mm to make sure it was _exactly_ 128 mm, this is likely unneccesary). I printed the top panel flat on the bed, and I printed the side panel upright to make sure the texture of the pattern didn't look weird once it was all together. Despite Prusa insisting on it, supports are not needed for a 1 mm overhang, and if there were supports there, they'd be impossible to remove. Because of that, I unfortunately had to disable auto supports and manually paint them on in the places they were actually needed, which was a pain in the butt.
 
 I printed out all the pieces before I realized that they didn't fit together right, and I hadn't included tolerances into the design. I added tolerances of 0.2 mm to the top panel, side panel, and slot, and it fit together properly with the original body piece. 
 
-![image](https://cdn.hackclub.com/01a294f2-849e-769a-93d7-756474d67e76/613a23d1-f3eb-434b-8734-2ab73c9b854e.png)
+![The finished 3D-printed jukebox in blue and black](https://cdn.hackclub.com/01a294f2-849e-769a-93d7-756474d67e76/613a23d1-f3eb-434b-8734-2ab73c9b854e.png)
 > The pre-paint jukebox!
 
 After that I just had to paint it! I used acrylic paint, which was a pain because I'm not good at painting. Spray paint would've been better, but acrylic worked. 

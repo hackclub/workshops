@@ -12,6 +12,7 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/019e0318-622d-7769-92fd-4895761ee556/unknown-6__1_.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 In this workshop, you're going to build a typing test website with HTML, CSS, and JavaScript! Here's what it'll look like:
 

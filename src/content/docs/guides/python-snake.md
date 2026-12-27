@@ -16,14 +16,6 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 :::caution[Terminal requirements]
 This game uses `curses` to draw in a terminal, so it cannot run in a browser-only editor. `curses` is included with Python on macOS and most Linux systems. On Windows, install its compatibility package with `python -m pip install windows-curses`.
 :::

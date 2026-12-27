@@ -7,28 +7,81 @@ difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/syncthing.md
 license: none
+ysws: cloudfall
 ---
 
-Syncthing is a peer-to-peer file synchronization utility, designed to sync files between devices on a local network or between remote devices over the Internet. It runs on Windows, macOS, Linux, Android, iOS, *BSD and illumos. The software is free and open source, and its version 1.0 was released in 2019 after 5 years in beta.
+[Syncthing](https://syncthing.net/) keeps a folder the same on two or more of your devices. Change a file on your laptop, and it changes on your desktop too. There is no company in the middle and no account to make: your devices talk straight to each other, and everything they send is encrypted.
 
-The Syncthing server runs in the background as a daemon and provides a graphical user interface to the user for configuring the shared folders and devices. The interface is accessed in a web browser using the localhost address http://127.0.0.1:8384. Data security and safety are built into its design with all Syncthing data transfers encrypted using TLS.
+By the end of this guide you'll have one folder that stays in sync between two devices.
 
-## Technology
+**What you need**
 
-Syncthing is written in Go and implements its own, likewise free Block Exchange Protocol.
+- Two devices that can both be on at the same time. Windows, macOS, Linux and Android all work.
+- About 30 minutes.
 
-Syncthing is a BYO cloud model, running on user-provided hardware. It supports IPv6 and, for those on IPv4 networks, NAT punching and relays. Connecting a device requires explicit approval (except where the Introducer feature is used), which increases the security of the mesh. All data, whether transferred directly between devices or via relays, is encrypted using TLS.
+## 1. Install it on both devices
 
-Conflicts are handled by renaming the older file with a "sync-conflict" suffix (along with time stamp), enabling the user to decide how to manage two or more files of the same name that have been changed between syncing. GUI wrappers can use these files to offer the user a method of resolving conflicts without having to resort to manual file handling.
+| Device | How to install it |
+| ------ | ----------------- |
+| Windows | Get it from the [downloads page](https://syncthing.net/downloads/), which also links to an installer that starts Syncthing for you |
+| macOS | `brew install syncthing`, or the app on the [downloads page](https://syncthing.net/downloads/) |
+| Debian or Ubuntu | `sudo apt install syncthing` |
+| Fedora | `sudo dnf install syncthing` |
+| Android | Syncthing-Fork, from [F-Droid](https://f-droid.org/). The official app is no longer updated |
+| iPhone or iPad | Möbius Sync, a paid app made by someone else |
 
-Efficient syncing is achieved via compression of metadata and all transfer data, block re-use, and lightweight scanning for changed files once a full hash has been computed and saved. Syncthing offers send-only and receive-only folder types, in which updates from remote devices are not processed, various types of file versioning (trash can, simple or staggered versioning, and handing versioning to an external program or script), and file/path ignore patterns. Two different SHA256 hash implementations are currently supported, the faster of which is used dynamically after a brief benchmark on startup. Moving and renaming files and folders is handled efficiently, without re-downloading existing data.
+## 2. Start it
 
-## Configuration and management
+On a computer, run this in a terminal:
 
-Syncthing provides a web-based interface for configuring and monitoring the status, via a web browser either locally (localhost at default port 8384) or remotely (and supports access via proxy server). The interface allows users to choose and manage the folders for sharing and also the devices part of the synchronization. Every computer in Syncthing has a unique Device ID which is used for adding new devices to the syncing network with approval.
+```sh
+syncthing
+```
 
-Syncthing is currently directly available for Windows, macOS, Linux, FreeBSD, OpenBSD and illumos platforms. Some platforms no longer have provided prebuilt versions and must be manually compiled. There are also community-contributed Syncthing wrapper programs such as SyncTrayzor for Windows (which runs as a taskbar tray utility), Syncthing-Fork for Android and Möbius Sync for iOS. An official Android client was available on the Google Play Store until 2024. 
+Your browser opens [http://127.0.0.1:8384](http://127.0.0.1:8384), which is Syncthing's control page. Only your own computer can open that address. Keep the terminal open, because closing it stops Syncthing.
 
-For more advanced users, it is also possible to edit the Syncthing configuration file directly without using the interface or to use Syncthing using a command-line interface. Links to Docker images are also provided on the community contributions page, as well as links to supported configuration management solutions such as Puppet, Ansible and others.
+Do the same on the second device.
 
-Official documentation: [docs.syncthing.net](https://docs.syncthing.net/).
+## 3. Introduce the devices to each other
+
+Every device has its own **device ID**, a long code that is safe to share with the people you sync with.
+
+1. On the second device, choose **Actions**, then **Show ID**, and copy the code. It also shows a QR code for phones.
+2. On the first device, choose **Add Remote Device** and paste the code. Give the device a name you'll recognise, and save.
+3. Within a minute, the second device asks whether you want to add the first one. Accept it.
+
+Both pages now show the other device as **Connected**. Nothing is shared yet.
+
+## 4. Share a folder
+
+1. On the first device, choose **Add Folder**. Type a label, such as `Notes`, and the path of the folder you want to sync.
+2. Open the **Sharing** tab and tick the other device. Save.
+3. The second device asks whether you want to add the folder. Accept it and choose where it should live.
+
+Put a file in the folder on one device. When both pages say **Up to Date**, look in the folder on the other device: the file is there.
+
+## 5. Keep it running
+
+Syncthing only syncs while it runs on both devices. On most Linux systems you can start it each time you log in:
+
+```sh
+systemctl --user enable --now syncthing.service
+```
+
+On macOS with Homebrew, use `brew services start syncthing`. For Windows, see [starting Syncthing automatically](https://docs.syncthing.net/users/autostart.html).
+
+:::tip[Running it on a server]
+A small server or Raspberry Pi that is always on makes a good third device, because your laptop and phone can then sync at different times. Keep the control page private: reach it through an SSH tunnel with `ssh -L 9090:127.0.0.1:8384 you@your-server`, then open `http://127.0.0.1:9090`.
+:::
+
+## Syncing is not a backup
+
+If you delete a file on one device, Syncthing deletes it on the others too. To be able to get files back, open the folder's settings, go to **File Versioning**, and choose **Trash Can File Versioning**. Keep a real backup of anything you can't afford to lose.
+
+## If something goes wrong
+
+- **The devices stay disconnected.** Check that both are on, that Syncthing runs on both, and that each one has added the other. A firewall may have to allow port 22000.
+- **There is a file with `sync-conflict` in its name.** You changed the same file on two devices before they could sync. Syncthing kept both versions, so compare them and delete the one you don't need.
+- **Some files never arrive.** Click the folder on the control page: it lists the files it couldn't sync, and why. Often another program has the file open, or the name contains a character that Windows doesn't allow.
+
+The [official documentation](https://docs.syncthing.net/) covers every setting.

@@ -13,6 +13,7 @@ difficulty: beginner
 time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fec-4841-72c5-83f1-9bb71dcbc668/0javascript_snake_cover.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 
 Snake is addicting. We've all played the game on those tiny flip phones and as programmers, wondered the internal logic of them. But it turns out that creating one is a super easy thing to do! This workshop exists to teach you how to create your own **customizable** snake game that works smooth and looks good! **Are you excited???**

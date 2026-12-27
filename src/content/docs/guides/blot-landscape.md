@@ -81,22 +81,22 @@ This is an explainer on how to create art like the image above in the [Blot edit
 
 To try and create realistic terrain, we should first look at the real thing. Here's a map of some hills in Canada:
 
-<img src="https://cdn.hackclub.com/01a2b487-8c8d-7050-813c-3bbea0c1f0ba/0image.png" width="512"/>
+<img alt="Shaded map of green hills and lakes in Canada" src="https://cdn.hackclub.com/01a2b487-8c8d-7050-813c-3bbea0c1f0ba/0image.png" width="512"/>
 Notice that, although the terrain is complex, it looks somewhat random. There's also seemingly random detail at both large and small scales, from massive hills to small bumps.
 
 To replicate this in code, a technique is used called Fractal Noise. A reasonable first step would be to start out with pure randomness.
 
 Here's an image made up of large pixels of completely random brightness:
 
-<img src="https://cdn.hackclub.com/01a2b487-8d32-7eef-bc07-cc6d6128c746/0test.png" width="512"/>
+<img alt="A grid of large squares, each with a random shade of grey" src="https://cdn.hackclub.com/01a2b487-8d32-7eef-bc07-cc6d6128c746/0test.png" width="512"/>
 
 Real terrain, of course, isn't made up of large squares. To get closer to the real thing, we can blur this image to make it smoother.
 
-<img src="https://cdn.hackclub.com/01a2b487-8dcd-738b-9462-8406f4ef993d/0test1.png" width="512"/>
+<img alt="The same random noise after a blur, as soft grey clouds" src="https://cdn.hackclub.com/01a2b487-8dcd-738b-9462-8406f4ef993d/0test1.png" width="512"/>
 
 This is much closer, but it's missing an essential aspect: Detail. Hills on a large scale resemble our image, but that resemblance breaks when we look closer. Conveniently though, the detail at both large and small scales looks pretty similar. So to capture this, we can try adding together our random noise on different scales. Each time, we decrease the amplitude of the noise and the blur radius ("Sigma"), while increasing the frequency.
 
-<img src="https://cdn.hackclub.com/01a2b487-9012-798d-9dda-76d4cf105803/0untitled_drawing__5_.png" width="512"/>
+<img alt="Three octaves of noise, each finer and weaker than the last, added up into one final height map" src="https://cdn.hackclub.com/01a2b487-9012-798d-9dda-76d4cf105803/0untitled_drawing__5_.png" width="512"/>
 
 That looks a lot closer! As a note, the amount we change the frequency, amplitude, and blur with respect to each octave is arbitrary, and tweaking those functions can lead to interesting variations of our noise. The name of this technique is: _Fractal Noise_.
 
@@ -154,7 +154,7 @@ You may notice that there's a straight line between the start and end of each pa
 
 If all goes well, you should see many rough lines, that look something like this:
 
-<img src="https://cdn.hackclub.com/01a2b487-91ff-7e82-8334-edc279e45a07/0image.png" width="512"/>
+<img alt="Many rough, wavy lines stacked on top of each other" src="https://cdn.hackclub.com/01a2b487-91ff-7e82-8334-edc279e45a07/0image.png" width="512"/>
 
 To give the appearance that we're looking at this from the side, we can divide the y value by 2 or 3 in each `goTo` command. This will shrink the terrain vertically, but leave the hill height the same.
 
@@ -170,7 +170,7 @@ const sea_level =
 
 Of course, for this code, you'd need to set actual values to all the variables mentioned. By now, you'll probably have something that looks like this:
 
-<img src="https://cdn.hackclub.com/01a2b487-939e-70e9-acb9-af2a362fe425/0image.png" width="512"/>
+<img alt="Stacked lines that form mountains, with some lines showing through" src="https://cdn.hackclub.com/01a2b487-939e-70e9-acb9-af2a362fe425/0image.png" width="512"/>
 
 Most of the hard work is done by now! But, you might be noticing a big problem with how this all looks, especially with high enough mountains. We can see through the terrain in some places! Because we're just 2D drawing lines that _look_ 3D, paths in "front" of others won't block paths that are "behind". To solve this, we need something called **occlusion**.
 
@@ -199,7 +199,7 @@ Now, for each point, we can check if we're below the previous maximum y value, w
 
 Once that's implemented, the image will look more like this:
 
-<img src="https://cdn.hackclub.com/01a2b487-961a-7a30-a11a-aa2059e9b624/0image.png" width="512"/>
+<img alt="The mountains after hidden lines are removed" src="https://cdn.hackclub.com/01a2b487-961a-7a30-a11a-aa2059e9b624/0image.png" width="512"/>
 
 If you compare that to the image before occlusion, you'll see the difference. Now, we're almost done! The image still looks a bit too much like just noise, and we can go farther to make it look like real islands.
 
@@ -223,7 +223,7 @@ t.goTo([x, y])
 
 Then, we should only call this if `Math.random() > tree_prob && height * (y + perspective_offset) > tree_line`. We multiply by `(y + perspective_offset)` to cancel out the division back in the `getHeight` function, and ignore perspective. With all this done, you'll have a nice looking landscape, generated 100% from code. Great job!
 
-<img src="https://cdn.hackclub.com/01a2b487-96c8-71d4-aa4c-d177fc0eae46/0image.png" width="512"/>
+<img alt="The finished landscape with layered hills and tiny trees" src="https://cdn.hackclub.com/01a2b487-96c8-71d4-aa4c-d177fc0eae46/0image.png" width="512"/>
 
 ## More experimentation
 

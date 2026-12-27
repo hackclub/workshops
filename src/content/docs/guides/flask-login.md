@@ -12,6 +12,7 @@ difficulty: intermediate
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a29d47-d794-7d3d-b076-338b9ec0f3e2/0screen-capture.gif"
 imported: true
+last_checked: "2026-12-27"
 ---
 Open a website, say [GitHub](https://github.com). Okay, now sign in. What just happened? What did the code do? How does "Logging In" work? To find out, let's build a login system ourselves!
 

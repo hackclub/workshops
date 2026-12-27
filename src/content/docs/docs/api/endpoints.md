@@ -25,9 +25,9 @@ A list comes wrapped like this, with the items in an array named after what they
 
 ```json
 {
-  "apiVersion": "1.0.0",
+  "apiVersion": "1.1.0",
   "generatedAt": "2026-12-20T19:24:00.174Z",
-  "count": 370,
+  "count": 573,
   "guides": [ ... ]
 }
 ```
@@ -38,21 +38,21 @@ A list comes wrapped like this, with the items in an array named after what they
 
 ```json
 {
-  "apiVersion": "1.0.0",
+  "apiVersion": "1.1.0",
   "generatedAt": "2026-12-20T19:24:00.174Z",
-  "guideCount": 370,
-  "programCount": 55,
-  "topicCount": 14,
-  "linkCount": 4,
-  "unverifiedGuideCount": 288,
+  "guideCount": 573,
+  "programCount": 68,
+  "topicCount": 11,
+  "linkCount": 0,
+  "unverifiedGuideCount": 469,
   "outdatedGuideCount": 0,
-  "byType": { "guide": 219, "workshop": 122, "jam": 18, "link": 4, "batch": 7 },
-  "byDifficulty": { "beginner": 289, "intermediate": 66, "advanced": 11 },
-  "byProgramStatus": { "running": 27, "ended": 25, "upcoming": 3 }
+  "byType": { "guide": 392, "workshop": 152, "jam": 22, "batch": 7 },
+  "byDifficulty": { "beginner": 390, "intermediate": 146, "advanced": 37 },
+  "byProgramStatus": { "running": 30, "ended": 35, "upcoming": 3 }
 }
 ```
 
-`byDifficulty` only counts guides that have a difficulty, so it adds up to 366, not 370. The four link guides are left out. `byType` counts them, under `link`.
+`byDifficulty` only counts guides that have a difficulty. A link guide doesn't need one, so when the site has link guides, `byDifficulty` adds up to less than `guideCount`. `byType` counts them under `link`.
 
 `catalog.json` has `apiVersion`, `generatedAt`, then `stats` (the same counts), `guides`, `programs` and `topics`. It leaves out the search index.
 

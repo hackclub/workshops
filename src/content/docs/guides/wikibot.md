@@ -11,6 +11,7 @@ languages: ["JavaScript"]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+last_checked: "2026-12-27"
 ---
 A few months ago, I'd started making chatbots on [Telegram](https://t.me)—I'd seen APIs for WhatsApp but they were unofficial and there was a chance for getting your number blocked 📱 ❌
 

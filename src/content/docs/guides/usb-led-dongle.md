@@ -27,11 +27,11 @@ Here is mine, yours will look different!
 
 #### The Final PCB:
 
-![](https://cdn.hackclub.com/01a2b496-1197-7591-929b-268f49ffa6a5/Pasted-20image-2020260825211226.png)
+![A 3D view of the finished board with nine LEDs and a USB plug](https://cdn.hackclub.com/01a2b496-1197-7591-929b-268f49ffa6a5/Pasted-20image-2020260825211226.png)
 
 #### The Final Product!
 
-![](https://cdn.hackclub.com/01a2b496-1a36-7694-be1f-95cc0be5bbb7/Pasted-20image-2020260826173235.png)
+![The board inside its 3D-printed case](https://cdn.hackclub.com/01a2b496-1a36-7694-be1f-95cc0be5bbb7/Pasted-20image-2020260826173235.png)
 
 We'll be using KiCAD, to create a new project click:  
 **File -> New Project -> [Name your project] & save it**
@@ -46,7 +46,7 @@ Press "a" to open your symbol library, which contains the icons that represent e
 
 In the search bar, type "USB\_A" and select the first option. This is the symbol for a USB Type-A trace plug. We'll be using USB Type-A for this guide, as it is the simplest to work with, but Micro USB is also a good option!
 
-![](https://cdn.hackclub.com/01a2b496-240e-73ea-bbdc-34797939d0d7/Pasted-20image-2020260825090024.png)
+![The USB Type-A symbol in the empty schematic](https://cdn.hackclub.com/01a2b496-240e-73ea-bbdc-34797939d0d7/Pasted-20image-2020260825090024.png)
 
 Press "p" to open the Power Symbol Library (pressing "a" opens the entire symbol library, which includes power symbols, but is slower). Search for `VBUS`.
 
@@ -54,7 +54,7 @@ Press "w" or click on the node to start drawing wires connecting the VBUS pin on
 
 Here we are defining that the VBUS pin is connected to the VBUS net. This net will power the rest of the board!
 
-![](https://cdn.hackclub.com/01a2b496-302a-7940-b714-ada38c6113b3/Pasted-20image-2020260825090639.png)
+![The VBUS symbol connected to the USB plug](https://cdn.hackclub.com/01a2b496-302a-7940-b714-ada38c6113b3/Pasted-20image-2020260825090639.png)
 
 Next we are going to connect Pins 4&5 on the USB\_A symbol (Shield & GND), to a ground symbol. Press "p" and type "GND".
 
@@ -63,7 +63,7 @@ Ground is the **common** reference point of a circuit. We call it 0 V, and the v
 
 GND is a net name, meaning anything connected to the GND symbol will be connected to the ground net.
 
-![](https://cdn.hackclub.com/01a2b496-3acb-7294-a0ca-3ddcc8a1705e/Pasted-20image-2020260825121833.png)
+![The GND symbol connected to the USB plug](https://cdn.hackclub.com/01a2b496-3acb-7294-a0ca-3ddcc8a1705e/Pasted-20image-2020260825121833.png)
 
 Next, it's time to add our microcontroller (a.k.a. MCU)! We'll be using the **CH552G** as it can communicate directly with a computer's USB port (no converter needed!), masquerade as a USB device (keyboard/mouse/etc), all while being easy-to-use and cost efficient!
 
@@ -79,9 +79,9 @@ This MCU isn't native to KiCAD's libraries, so we'll be importing the symbol and
 
 Place the CH552G MCU, and wire GND to our GND net. Based on the datasheet, we know VCC expects a 5V input, so we'll be connecting it to VBUS.
 
-![](https://cdn.hackclub.com/01a2b496-44b9-781b-9b7e-05bd6eedef09/Pasted-20image-2020260825142624.png)
+![The CH552G microcontroller connected to GND and VBUS](https://cdn.hackclub.com/01a2b496-44b9-781b-9b7e-05bd6eedef09/Pasted-20image-2020260825142624.png)
 
-![](https://cdn.hackclub.com/01a2b496-4ed8-7dd9-8e29-ce230252b4b8/Pasted-20image-2020260825142917.png)
+![A decoupling capacitor on the VCC pin](https://cdn.hackclub.com/01a2b496-4ed8-7dd9-8e29-ce230252b4b8/Pasted-20image-2020260825142917.png)
 
 I've added a **decoupling capacitor**, connecting one end to the VBUS rail, and the other to GND. Within the symbol library, type "C" and choose `Unpolarized capacitor`. To edit the value, click on the capacitor then press "e", then edit the value field.
 
@@ -89,7 +89,7 @@ Decoupling caps filter out high frequency noise and can supply stored power sudd
 
 Let's do the same for +3v3! The +3v3 pin outputs 3.3V from the microcontroller, we won't be using it here, but it still needs a decoupling capacitor to stay stable.
 
-![](https://cdn.hackclub.com/01a2b496-5847-71e9-88f7-47b99a7df665/Pasted-20image-2020260825143325.png)
+![A second decoupling capacitor on the 3.3V pin](https://cdn.hackclub.com/01a2b496-5847-71e9-88f7-47b99a7df665/Pasted-20image-2020260825143325.png)
 
 Next we are going to connect our USB data lines to our MCU, this will be how our computer communicates with our microcontroller. Instead of using a wire to connect them, this time I'll use a `Net Label`, it connects items to a net (same as VBUS or GND, but for a custom net).
 
@@ -97,13 +97,13 @@ Press "L" to create a net label, and create one each for D+ and D-. (electricall
 
 It's crucial that D+ and D- are connected to P3.6 and P3.7 respectively, as those are the pins on our microcontroller that interact with USB data.
 
-![](https://cdn.hackclub.com/01a2b496-60d8-7fd2-af85-21787975a719/Pasted-20image-2020260825143552.png)
+![The D+ and D- pins of the microcontroller connected to the USB plug](https://cdn.hackclub.com/01a2b496-60d8-7fd2-af85-21787975a719/Pasted-20image-2020260825143552.png)
 
 Next we are adding a button to the D+ to enter the bootloader (i.e programming mode). Otherwise, our board doesn't know whether to communicate with the laptop for flashing new code versus running code.
 
 When the button is pushed down, D+ is pulled up through a 10k resistor to enter the bootloader (as specified in the datasheet).
 
-![](https://cdn.hackclub.com/01a2b496-6881-7285-8f32-7b3fc69ef0de/Pasted-20image-2020260825143812.png)
+![A button and a 10k resistor on the D+ line](https://cdn.hackclub.com/01a2b496-6881-7285-8f32-7b3fc69ef0de/Pasted-20image-2020260825143812.png)
 
 Now it's time to add the LEDs!  
 I've used net labels again, and used each of my extra pins to drive an LED.
@@ -112,7 +112,7 @@ For each LED I've placed a 330Ω resistor in series to limit the current going i
 
 > Here's where you could get especially creative, you can use these pins for so much more than just LEDs! I'm sticking with LEDs for simplicity and fun :)
 
-![](https://cdn.hackclub.com/01a2b496-7060-7417-9964-d2dfe52c0a5b/Pasted-20image-2020260825210401.png)
+![The finished schematic with nine LEDs and their resistors](https://cdn.hackclub.com/01a2b496-7060-7417-9964-d2dfe52c0a5b/Pasted-20image-2020260825210401.png)
 
 ### Assigning Footprints
 
@@ -135,11 +135,11 @@ For each item, search then select the correct footprint.
 ## Laying out the PCB
 
 Hop into the PCB editor by pressing:  
-![](https://cdn.hackclub.com/01a2b496-79a2-75cd-94f1-77ead1f35002/Pasted-20image-2020260825181456.png)
+![The PCB Editor button in KiCad](https://cdn.hackclub.com/01a2b496-79a2-75cd-94f1-77ead1f35002/Pasted-20image-2020260825181456.png)
 
 Here is where we turn the circuit we've defined in our schematic into a physical board by laying out our footprints!
 
-![](https://cdn.hackclub.com/01a2b496-8233-7ea8-958c-a22fb212f6c0/Pasted-20image-2020260825181655.png)
+![The empty PCB Editor](https://cdn.hackclub.com/01a2b496-8233-7ea8-958c-a22fb212f6c0/Pasted-20image-2020260825181655.png)
 
 ### Increasing the board thickness
 
@@ -169,11 +169,11 @@ We are going to update our board thickness to 2.0mm, this ensures that the board
 **File -> Board Stackup -> Physical Stack up -> Update Dielectric1 to 1.91mm**  
 This will make the overall board thickness add up to 2.0mm
 
-![](https://cdn.hackclub.com/01a2b496-8914-7880-b3b6-4cf37402e8ae/Pasted-20image-2020260825202140.png)
+![The Physical Stackup page with a total board thickness of 2 mm](https://cdn.hackclub.com/01a2b496-8914-7880-b3b6-4cf37402e8ae/Pasted-20image-2020260825202140.png)
 
 Now, back to our layout! It's currently looking empty so let's click "F8" to bring the footprints into the editor.
 
-![](https://cdn.hackclub.com/01a2b496-9281-72bc-94f3-b53c7cda44d6/Pasted-20image-2020260825181843.png)
+![All the footprints in one pile after the import](https://cdn.hackclub.com/01a2b496-9281-72bc-94f3-b53c7cda44d6/Pasted-20image-2020260825181843.png)
 
 Here is where you can go wild with your layout! I've seen everything from banana-shaped boards to multiple boards stacked atop one another.
 
@@ -186,14 +186,14 @@ But before you get started, **here are some rules of thumb**:
 While you layout components, it's useful to see what they would look like in real life. To do so, press Alt+3 to open the 3D viewer!
 
 Here's my final layout:  
-![](https://cdn.hackclub.com/01a2b496-9af7-7eac-83da-f405aa97c5c6/Pasted-20image-2020260825191955.png)
+![The parts placed in the shape of a USB stick](https://cdn.hackclub.com/01a2b496-9af7-7eac-83da-f405aa97c5c6/Pasted-20image-2020260825191955.png)
 
 The `Edge.Cuts` layer is where the board outline is defined!  
 There are some minimal drawing tools on the right, but for more complex outlines it is *much* easier to create it in an alternative software (e.g. Figma) and upload it as DXF or SVG file.
 
 Follow the outline for the USB-A footprint on the `F.Fab` layer **this is crucial to ensure your board fits within the port!**
 
-![](https://cdn.hackclub.com/01a2b496-a2b1-7f08-98a3-685236730292/Pasted-20image-2020260825192018.png)
+![The outline of the board drawn around the parts](https://cdn.hackclub.com/01a2b496-a2b1-7f08-98a3-685236730292/Pasted-20image-2020260825192018.png)
 
 ### Routing
 
@@ -211,14 +211,14 @@ This isn't critical for such a short connection, but it is a good habit!
 
 Rather than routing GND as a bunch of individual traces, you draw a zone using the zone tool on the right bar. Select the layers you want the pour to fill: F.Cu (top) and/or B.Cu (bottom).
 
-![](https://cdn.hackclub.com/01a2b496-a9c2-715b-87b2-275189d02fb4/Pasted-20image-2020260825200522.png)
+![The board with copper zones on both layers](https://cdn.hackclub.com/01a2b496-a9c2-715b-87b2-275189d02fb4/Pasted-20image-2020260825200522.png)
 
 #### Differential Pair
 
 You may have noticed that I have two ratsnests left! Those are special, as they carry data to and from the device (often a laptop) it's connected to. Data is sent on both traces, and must arrive at the receiving end at the same time to avoid a mismatch; therefore, the length of the traces must be the same.
 
 Select a D+/D- pad, and then press "6", this will force traces to be the same length, and it'll route both traces at once.  
-![](https://cdn.hackclub.com/01a2b496-b370-7583-9464-95ca5a96cb53/Pasted-20image-2020260825201719.png)
+![The board with all its traces and zones](https://cdn.hackclub.com/01a2b496-b370-7583-9464-95ca5a96cb53/Pasted-20image-2020260825201719.png)
 
 ### Final Checks!
 
@@ -226,13 +226,13 @@ Run `Design Rules Checker` to check for errors, it'll flag things like unrouted 
 
 Make sure you address them all!
 
-![](https://cdn.hackclub.com/01a2b496-bc73-7a5b-9eca-5be48c2669e9/Pasted-20image-2020260825201834.png)
+![The Design Rules Checker without any errors](https://cdn.hackclub.com/01a2b496-bc73-7a5b-9eca-5be48c2669e9/Pasted-20image-2020260825201834.png)
 
 ## The Finished PCB!
 
 You made it to the end of the PCB portion of this guide!
 
-![](https://cdn.hackclub.com/01a2b496-c3d9-7fd3-8d22-97f6e19fe87d/Pasted-20image-2020260825211209.png)
+![A 3D view of the finished board](https://cdn.hackclub.com/01a2b496-c3d9-7fd3-8d22-97f6e19fe87d/Pasted-20image-2020260825211209.png)
 
 Although... the board is looking a little bare. Let's give it a case!
 
@@ -246,29 +246,29 @@ This guide uses Fusion 360 for 3D modelling. Feel free to use other software you
 
 To begin, create a new project, we'll be making a `Part Design`. Here's what it looks like:
 
-![](https://cdn.hackclub.com/01a2b496-cc56-7817-baa6-7c0613545820/Pasted-20image-2020260826120030.png)
+![An empty Fusion project](https://cdn.hackclub.com/01a2b496-cc56-7817-baa6-7c0613545820/Pasted-20image-2020260826120030.png)
 
 Make a new sketch. The plane you click is the one the sketch will be placed on.
 
 In KiCAD's PCB editor we'll export our board outline **File --> Plot** with the following settings:
 
-![](https://cdn.hackclub.com/01a2b496-d45c-7632-89ec-8c1818c05568/Pasted-20image-2020260826165651.png)
+![KiCad's Plot window with the DXF format and the Edge.Cuts layer](https://cdn.hackclub.com/01a2b496-d45c-7632-89ec-8c1818c05568/Pasted-20image-2020260826165651.png)
 
 We are exporting the Edge.Cuts layer in millimeters. Press "Plot" to export the DXF.
 
 In Fusion 360, under `Insert` select `Insert DXF`  
-![](https://cdn.hackclub.com/01a2b496-db41-7b37-8991-9c0182bf95c3/Pasted-20image-2020260826170839.png)
+![The board outline as a sketch in Fusion](https://cdn.hackclub.com/01a2b496-db41-7b37-8991-9c0182bf95c3/Pasted-20image-2020260826170839.png)
 
 Press "e" to begin extruding and select your sketch. Here I've given the model a height of 0.4mm as my board is 1.6mm in total thickness. This may vary depending on your board thickness.
 
 This model is the bare minimum! It's just enough so that the board fits snugly, and needs adhesive to be attached.
 
-![](https://cdn.hackclub.com/01a2b496-e58c-7e51-ac0e-f724b9df5915/Pasted-20image-2020260826173307.png)
+![A flat base in the shape of the board](https://cdn.hackclub.com/01a2b496-e58c-7e51-ac0e-f724b9df5915/Pasted-20image-2020260826173307.png)
 
 **File --> Export --> Choose `STEP Files (*.step)` --> Export**, repeat this for `.f3d` and add these to your repository!
 
 You can make something much cooler than the above, here's what I ended up with:  
-![](https://cdn.hackclub.com/01a2b496-ef13-7a9d-9e92-9529e338fdce/Pasted-20image-2020260826172506.png)
+![A case with raised walls around the board](https://cdn.hackclub.com/01a2b496-ef13-7a9d-9e92-9529e338fdce/Pasted-20image-2020260826172506.png)
 
 ## The Finished CAD
 
@@ -276,31 +276,31 @@ The last thing we need to do in terms of hardware is **create a final assembly!*
 
 Let's start off by importing our PCB into Fusion 360! In KiCAD's PCB Editor go to **File --> Export --> STEP**. Then in Fusion 360, in a new `Part Design` under **File --> Upload your STEP file.**
 
-![](https://cdn.hackclub.com/01a2b496-f872-7351-9ca3-392b355865cc/image-12.png)
+![The board imported into Fusion as a 3D model](https://cdn.hackclub.com/01a2b496-f872-7351-9ca3-392b355865cc/image-12.png)
 
 Looks good; However, as you can see from the left hand bar, there are tons of unpositioned individual components. Meaning when you move the PCB, the components won't move with it.
 
 To solve this, we are going to make all the components' positions rigid relative to each other.
 
 **Select everything --> Assemble --> Rigid Group**  
-![](https://cdn.hackclub.com/01a2b496-ff64-73cb-92f3-561c8732a440/image-7.png)
+![Fusion's Assemble menu with Rigid Group](https://cdn.hackclub.com/01a2b496-ff64-73cb-92f3-561c8732a440/image-7.png)
 
 Now let's assemble our project, we'll do so by creating a `New Project` and selecting `Assembly Design` (instead of Part Design like we did previously)
 
 Open up the data panel and insert each model into the design.  
-![](https://cdn.hackclub.com/01a2b497-06be-7924-a7c1-7de48cf23d5c/image-9.png)
+![Fusion's data panel with the board and the case](https://cdn.hackclub.com/01a2b497-06be-7924-a7c1-7de48cf23d5c/image-9.png)
 
 > I had to rotate my PCB first by pressing "m" to enter "MOVE/COPY" mode. This board could have also been rotated while inserting it into the design. Otherwise the components would end up joined at a 90 degree angle.
 
 Under relationships, choose `Constrain Components`. We'll be using the default constraint type, "Align".
 
-![](https://cdn.hackclub.com/01a2b497-0e31-70ea-a6d4-3accef304e1a/image-10.png)
+![Aligning the board with the case in Fusion](https://cdn.hackclub.com/01a2b497-0e31-70ea-a6d4-3accef304e1a/image-10.png)
 
 On each component, select a face/edge/point that sits flush with the corresponding face/edge point on the other component. This may take a few tries to get right!  
-![](https://cdn.hackclub.com/01a2b497-181a-7187-880d-374be0a8f679/image-11.png)  
+![The board placed inside its case](https://cdn.hackclub.com/01a2b497-181a-7187-880d-374be0a8f679/image-11.png)  
 This is what it looks like with the PCB inside -- and **now we're done with the hardware design!**
 
-![](https://cdn.hackclub.com/01a2b496-1a36-7694-be1f-95cc0be5bbb7/Pasted-20image-2020260826173235.png)
+![The board inside its 3D-printed case](https://cdn.hackclub.com/01a2b496-1a36-7694-be1f-95cc0be5bbb7/Pasted-20image-2020260826173235.png)
 
 ## Programming Your Board
 
@@ -314,19 +314,19 @@ Install the [Arduino IDE](https://www.arduino.cc/en/software/). In **File --> Pr
 
 This is to add the CH55xduino as a Board Manager (board managers allow your computer to communicate with a board that doesn't come preinstalled), as it isn't one of Arduino's defaults.
 
-![](https://cdn.hackclub.com/01a2b497-22b0-7d4a-9fac-440c87219e1a/image-1.png)
+![Arduino's Preferences window with the CH55xduino link under Additional Boards Manager URLs](https://cdn.hackclub.com/01a2b497-22b0-7d4a-9fac-440c87219e1a/image-1.png)
 
 Go to **Tools --> Board:"" --> Boards Manager --> Find CH55xduino by typing "ch" --> Click Install**
 
 Here we are installing the CH55xduino board manager.  
-![](https://cdn.hackclub.com/01a2b497-2ad2-7fe0-b856-b10ee911037c/image.png)
+![Arduino's Boards Manager with CH55xDuino](https://cdn.hackclub.com/01a2b497-2ad2-7fe0-b856-b10ee911037c/image.png)
 
 Now you should find a new entry CH55x Boards in the list at **Tools --> Board --> CH55x Boards**
 
 Choose CH552 Board from the list  
-![](https://cdn.hackclub.com/01a2b497-334b-7342-82c3-c0a9a67f00c1/image-4.png)  
+![Arduino's Tools menu with the CH552 board selected](https://cdn.hackclub.com/01a2b497-334b-7342-82c3-c0a9a67f00c1/image-4.png)  
 Open the standard Blink example from **File -->Examples -->01. Basics -->Blink.** This will give you some basic code to make an LED flash!  
-![](https://cdn.hackclub.com/01a2b497-39e3-7eb4-9a58-a97f4cbbbd75/image-2.png)
+![Arduino's File menu with Examples, 01.Basics and Blink](https://cdn.hackclub.com/01a2b497-39e3-7eb4-9a58-a97f4cbbbd75/image-2.png)
 
 Change the pin number in Blink example. For example, if you have an LED you want to blink on P3.0, you will write pin 30. Here I'm using P1.1, pin 11.
 

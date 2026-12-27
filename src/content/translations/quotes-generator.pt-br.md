@@ -266,7 +266,7 @@ Sempre que o botão for clicado, a função `getCitacoes()` será chamada, retor
 
 Uau! Você acabou de escrever um código incrível!
 
-![Fantástico!](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/quotes_generator/Https://media.giphy.com/media/OK27wINdQS5YQ/giphy.gif)
+![Fantástico!](https://cdn.hackclub.com/01a2b5ca-4809-7583-9ffe-052b0bd6e58f/giphy.gif)
 
 Código Final:
 

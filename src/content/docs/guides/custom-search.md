@@ -12,6 +12,7 @@ difficulty: intermediate
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a29d47-d155-72da-b1f6-6ac2627fa134/0demo.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 
 Let's build a search engine! You type something in, and it finds the most relevant pages out of the seven million on Wikipedia. Here's one that looks a lot like something you know (make yours your own!):

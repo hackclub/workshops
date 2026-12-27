@@ -7,6 +7,7 @@ difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/sprig/blob/main/docs/UPLOAD.md
 license: MIT
+ysws: sprig
 ---
 
 So you have it, resting on your desk in front of you, in all of its spriggy glory: the handheld Sprig console!

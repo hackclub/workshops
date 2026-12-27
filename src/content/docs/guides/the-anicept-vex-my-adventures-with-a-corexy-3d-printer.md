@@ -95,7 +95,7 @@ Here's a very simple BOM and explanation to get you on your feet:
 I personally love the Klicky probe. The way it works is it's a tiny micro switch with a dock at the back of the printer. The printhead moves back to the dock and picks it up with magnets, which also convey the voltage + and - (for an LED) and signal for button presses. The micro switch sticks out from the printhead and acts as a Z-probe and as the Z-limit switch. The printhead then docks the Klicky, so that the nozzle isn't blocked anymore, and goes on to printing. It's only 7 bucks as compared to the BLTouch's $30-$40 price mark, making it pretty great for its price. I was able to mount it quite discreetly on the printhead and made a cute lil dock for it at the back of the printer.
 
 The reason a lot of people choose BLTouch instead is that it's plug and play with most mainboards, unlike the Klicky which needs some fancy wiring, and instead of having to dock it, you just fasten it to the printhead and it automatically pushes out a little probing stick every time you need to probe. It's very very handy, but beware: knockoffs abound. If you get a BLTouch, you _must_ get one that says "BLTouch" on the side. Not "3DTouch," "BLTouch"!! People have done tests, and 3DTouches are the least accurate, most worthless probes you can buy. The list of authorized sellers and legitimate BLTouches is at their website, [https://antclabs.com/](https://antclabs.com/). I almost fell for a 3DTouch, and it cost me a lot of design work when I realized they were so bad. Proof:  
-![image](https://cdn.hackclub.com/01a294f2-ae54-72b1-9585-ad5a578aeb2d/86b0304b-b777-44cf-989e-7bc04ac06a2e.png)
+![A bar chart that compares the accuracy of three bed probes](https://cdn.hackclub.com/01a294f2-ae54-72b1-9585-ad5a578aeb2d/86b0304b-b777-44cf-989e-7bc04ac06a2e.png)
 
 In my own CoreXY design, I failed to put two 5015 blower fans for the part cooling. This rookie mistake is costing me now, due to a lack of cooling with dual 4010 blowers. I'll still be able to print PETG well, but PLA may suffer. Dual 5015s are more than enough for any printer.
 
@@ -183,7 +183,7 @@ For a one-motor, three-screw setup, your BOM might look like this instead:
 If both come out at the same price, I'd go with three motors and three screws. Far more reliable, and easier to design.
 
 Here's my belted Z-axis (two screw, not 3) if it gives you an idea of how it works:    
-![image](https://cdn.hackclub.com/01a294f2-af18-7c5f-a111-b57b3bf8f7d3/4897effb-94c3-497b-a71a-ba9155c3d3f1.png)
+![A 3D model of two lead screws driven by one belt](https://cdn.hackclub.com/01a294f2-af18-7c5f-a111-b57b3bf8f7d3/4897effb-94c3-497b-a71a-ba9155c3d3f1.png)
 
 ### Electronics
 
@@ -293,7 +293,7 @@ My lil chute: (printhead mounts right in front of the section analysis)
 ![chute](https://cdn.hackclub.com/019c2583-16fd-790c-bd54-06bbd75a1301/f82e0bb9a6d1804c3ed4815643d2e2b251dcc1fe_screen_shot_2025-06-06_at_11.13.51_am.png)
 
 When i tried a one-screw setup  
-![img](https://cdn.hackclub.com/019c5acb-c2ac-73e1-8dfb-143cdd53b9a0/f98c083ec2269ffe7c159d353498b47956183ed7_screenshot_2025-02-22_143522.png)
+![A 3D model of the printer's frame](https://cdn.hackclub.com/019c5acb-c2ac-73e1-8dfb-143cdd53b9a0/f98c083ec2269ffe7c159d353498b47956183ed7_screenshot_2025-02-22_143522.png)
 
 Big printer, small bed  
 ![raa](https://cdn.hackclub.com/019c5ac8-2863-7118-9156-e26c3ab3a284/c5beb8d4fe4e04ff0a58194a03bc22a99109f588_image.png)
@@ -336,7 +336,7 @@ After you're done installing Klipper, you can start tuning your newly powered pr
 Sometimes, getting started can be quite challenging. The Vex was a pain in the neck to get working, due to sad design considerations and unforeseen issues. For instance, the motors somehow were skipping like crazy with even _mid-ranged_ accels. My first semi-successful benchy was incredibly short, for the simple yet evasive reason that the Z axis motor wasn't getting enough amps to provide the necessary torque. But I promise you: the effort pays off. It's always really cool to see your first successful benchy peel off the plate.
 
 You know a guide is good when the author is funny: (ellis's 3dp guide)  
-![image](https://cdn.hackclub.com/01a294f2-b17f-7a3c-8c6d-be2267052a7a/cbfcd245-3786-48fd-9436-2c3f442c3bef.png)
+![A line from a 3D printing guide: Send help. I'm going insane.](https://cdn.hackclub.com/01a294f2-b17f-7a3c-8c6d-be2267052a7a/cbfcd245-3786-48fd-9436-2c3f442c3bef.png)
 
 
 ## The End
@@ -344,4 +344,4 @@ Wow! Three steps, a ton of work, and a bucketful of blood, sweat, and tears late
 
 ~ anicetus
 
-![image](https://cdn.hackclub.com/01a294f2-b21e-7823-af15-8a4e7868cf00/f8660b92-98d5-4486-a890-b0d06d332357.png)
+![A 3D model of the printhead with the VEX logo](https://cdn.hackclub.com/01a294f2-b21e-7823-af15-8a4e7868cf00/f8660b92-98d5-4486-a890-b0d06d332357.png)

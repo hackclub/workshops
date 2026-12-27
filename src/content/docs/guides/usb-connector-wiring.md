@@ -52,6 +52,6 @@ If you're only using the USB-C port for power input, without any other potential
 
 To tell the USB-C port on the other end that you want 5V, we connect 5.1 kiloohm resistors between the CC pins and ground, one resistor for each CC pin. How much current you can draw (default USB power, 1.5A or 3A) depends on what the port on the other end advertises, so don't assume you'll get 3A.
 
-![](https://cdn.hackclub.com/01a2b495-fc5b-7ce0-b13c-ddb64d07267e/0image.png)
+![A USB-C connector with 5.1k resistors on CC1 and CC2, and a 100 uF capacitor](https://cdn.hackclub.com/01a2b495-fc5b-7ce0-b13c-ddb64d07267e/0image.png)
 
 The diagram shows a 100uF capacitor on the power line. USB 2.0 limits the capacitance a device presents when plugged in to 10uF, unless it limits the inrush current.

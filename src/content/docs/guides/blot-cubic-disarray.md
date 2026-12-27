@@ -133,4 +133,4 @@ for (let x = 0; x < size; x++) {
 
 And, you're done! The final result should look something like this in the editor:
 
-<img src="https://cdn.hackclub.com/01a2b487-7e19-7085-8e48-17b9c7375f35/0image.png" width="512"/>
+<img alt="A grid of squares that are neat at the top and more and more scattered towards the bottom" src="https://cdn.hackclub.com/01a2b487-7e19-7085-8e48-17b9c7375f35/0image.png" width="512"/>

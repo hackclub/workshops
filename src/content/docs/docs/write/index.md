@@ -36,7 +36,7 @@ Each one has a row on [the front matter page](/docs/write/front-matter/), with t
 
 ## Nothing to write about
 
-Some older guides carry a note saying they were written for Replit, and that we'd like someone to redo them for another platform. Any of those is a good place to start, and [Update a guide](/docs/write/update/#guides-written-for-replit) says how.
+Pick an older guide and follow it from the first step. If a step no longer matches what you see, that's your contribution: [Update a guide](/docs/write/update/) says how to send the fix. Guides with no "checked" date are the best place to start.
 
 ## Adding a program
 

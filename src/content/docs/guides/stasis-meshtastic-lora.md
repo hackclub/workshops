@@ -28,7 +28,7 @@ Go to https://www.kicad.org/download/ and install the version for your OS. After
 
 After that finishes, you should be on a screen that looks like this: 
 
-<img width="1919" height="1144" alt="image" src="https://cdn.hackclub.com/01a294f2-acb1-7e22-a52a-2bc1dcfdc17c/536174dc-1196-41cc-aec2-be0c0d904739.png" />
+<img width="1919" height="1144" alt="The KiCad start window with the new project" src="https://cdn.hackclub.com/01a294f2-acb1-7e22-a52a-2bc1dcfdc17c/536174dc-1196-41cc-aec2-be0c0d904739.png" />
 
 # The Schematic
 
@@ -40,7 +40,7 @@ The first step to designing a circuit board is the schematic. A schematic is ess
 
 First, click **Schematic Editor** on the main project page. Hit the **A** key to open the symbol chooser. Search "esp32-s3" and select the **ESP32-S3-WROOM-1**.
 
-<img width="858" height="664" alt="image" src="https://cdn.hackclub.com/01a294f2-ad23-7ea9-bf1d-167bd368f13d/7c6b7388-1b3c-4758-83cc-29ade888a8ab.png" />
+<img width="858" height="664" alt="The Choose Symbol window with ESP32-S3-WROOM-1 selected" src="https://cdn.hackclub.com/01a294f2-ad23-7ea9-bf1d-167bd368f13d/7c6b7388-1b3c-4758-83cc-29ade888a8ab.png" />
 
 Place it in the middle. Next, search for the **SX1262** radio chip and place it to the left of the ESP32.
 
@@ -56,7 +56,7 @@ Connect the GND pins to a GND power symbol. **Note on the SHIELD pins:** Do not 
 
 Connect **VBUS** to a **+5V** power symbol. Place two **5.1k ohm** resistors (R_Small) on the **CC1** and **CC2** pins and connect the other ends to GND. This ensures your USB-C charger provides the correct 5V.
 
-<img width="673" height="628" alt="image" src="https://cdn.hackclub.com/01a294f2-adb0-7ed5-af23-a4b4ae5e80aa/99c1a9f8-6084-4f3c-9005-e5e7b9c8f0ad.png" />
+<img width="673" height="628" alt="The USB-C connector with 5.1k resistors on CC1 and CC2" src="https://cdn.hackclub.com/01a294f2-adb0-7ed5-af23-a4b4ae5e80aa/99c1a9f8-6084-4f3c-9005-e5e7b9c8f0ad.png" />
 
 ## SX1262 Power & RF
 

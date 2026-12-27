@@ -12,7 +12,7 @@ authors:
 
 Um dos mitos mais comuns sobre programação entre as pessoas que estão aprendendo a programar pela primeira vez é que a programação consiste principalmente em sentar-se em uma sala escura o dia todo escrevendo ~~Algoritmos~~ em uma janela de terminal preta com texto verde, resolvendo complexas equações matemáticas, e geralmente sendo um gênio. Você vai esmagar este mito nesta oficina fazendo uma pintura louca e colorida em seu navegador, em apenas 20 minutos.
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/splatter_paint/img/final-demo.png)
+![Padrões coloridos de pontos e linhas em uma tela](https://cdn.hackclub.com/01a28ff1-5243-764b-9668-cd79d0fd5dd3/1final-demo.png)
 
 ## Para começar
 
@@ -96,7 +96,7 @@ function onMouseMove(event) {
 ```
 Em vez de usar os sistemas de cor hexadecimais ou RGB mais comuns, a Paper.js usa o sistema de cor HSB, que usa ângulos em uma roda de cor para descrever a cor. No sistema de cores HSB, 0 = 0° = vermelho, e `360*n`° também é vermelho.
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/splatter_paint/img/hsb-color-wheel.png)
+![Roda de cores em que cada cor tem um valor em graus](https://cdn.hackclub.com/01a28ff1-54f4-74a1-9baf-1ef6fff59783/0hsb-color-wheel.png)
 
 (Se você estiver interessado em saber mais sobre o sistema de cores HSB, confira [esta fantástica explicação](https://learnui.design/blog/the-hsb-color-system-practicioners-primer.html))
 
@@ -142,23 +142,23 @@ canvas {
 ```
 Se você executar seu projeto novamente, você notará que seus círculos vermelhos estão agora preenchendo toda a tela. Woohoo!
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/splatter_paint/img/red-circles.jpg)
+![Padrão aleatório formado por círculos vermelhos](https://cdn.hackclub.com/01a28ff1-5720-794f-a70b-c9bf618a75d6/6red-circles.jpg)
 
 ## Fazendo respingos
 
 Estamos chegando a algum lugar, mas isso ainda não está parecendo respingos.
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/splatter_paint/img/real-splatter-paint.jpg)
+![Tinta colorida respingada em uma tela](https://cdn.hackclub.com/01a28ff1-5981-758e-8f6f-a7b75385662b/5real-splatter-paint.jpg)
 
 Parte do que torna a pintura tão divertida de criar e olhar é a aleatoriedade caótica de tudo na tela. Portanto, se você quiser que seu site seja o mais próximo possível de tinta respingada, a melhor maneira de fazer isso é introduzir alguma aleatoriedade.
 
 Mude o radius (raio) dos seus círculos de `10` para `Math.round(Math.random() * 25) + 5`. Isto torna o raio um número aleatório entre 5 e 30. Em seguida, execute o projeto novamente.
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/splatter_paint/img/random-radius.jpg)
+![Círculos grandes de tamanhos variados em uma tela](https://cdn.hackclub.com/01a28ff1-5c3b-776c-9337-7cebe365896a/4random-radius.jpg)
 
 Nada mal, mas é como se estivessem amassados juntos, não é mesmo? Talvez possamos tornar cada círculo único, deixando cada círculo com uma cor diferente do último. Tente mudar a tonalidade de `0` para `event.count * 3`. Execute o projeto e veja o que acontece.
 
-![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/splatter_paint/img/rainbow-colors.jpg)
+![Círculos de vários tamanhos em cores de arco-íris](https://cdn.hackclub.com/01a28ff1-5e85-704d-9fa2-96d6cb3d8c55/3rainbow-colors.jpg)
 
 O `event.count * 3` cria um efeito arco-íris ao definir a hue (tonalidade) em cada círculo para o número total de vezes que um círculo foi desenhado multiplicado por 3, o que salta ao redor da roda colorida HSB. E fica muito bonito!
 

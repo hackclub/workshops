@@ -106,7 +106,7 @@ drawTurtles(turtles)
 
 You should get something like the screenshot below:
 
-<img
+<img alt="A single root as one line that runs down the page"
   src="https://cdn.hackclub.com/01a2b487-ab49-7750-ab24-d82dc5192c8c/0random_walk.png"
   width="300"
 />
@@ -184,7 +184,7 @@ If you're interested, here's a [visualization of smoothstep in Desmos](https://w
 
 The above edits should produce something like:
 
-<img
+<img alt="The root with two edges that narrow towards the tip"
   src="https://cdn.hackclub.com/01a2b487-ad0b-7ec9-bb31-600f8cceed4c/0thickness.png"
   width="400"
 />
@@ -247,7 +247,7 @@ function gaussianRandom(mean = 0, stdev = 1) {
 
 The shape of the branch should now be (subtly) different:
 
-<img
+<img alt="The root with a slightly more natural width"
   src="https://cdn.hackclub.com/01a2b487-ae12-7923-bbb1-f5e3ce6812d2/0normal_dist.png"
   width="300"
 />
@@ -295,7 +295,7 @@ function makeBranch(turtle, length, startingT) {
 
 This should produce something like:
 
-<img
+<img alt="The root splitting into two branches"
   src="https://cdn.hackclub.com/01a2b487-af6c-70af-9568-a6de6847342e/0branches.png"
   width="300"
 />
@@ -383,7 +383,7 @@ function thicken(turtle, startingTime) {
 
 You should now be able to produce something like the screenshot below:
 
-<img
+<img alt="Finished roots with shading and several branches"
   src="https://cdn.hackclub.com/01a2b487-b1c2-7c9b-821f-fb58b11ffb82/0final_roots.png"
   width="400"
 />

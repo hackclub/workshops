@@ -149,10 +149,10 @@ Your to-do:
 The `<div>` tag is a container tag for grouping elements. It helps us create a layour, group and organize our elements.
 
 For examples, this gives:  
-![img](https://cdn.hackclub.com/019eb2fe-4991-7674-8980-192409e36cf1/image.png)
+![HTML code with a div that says: Hii, im learning web dev](https://cdn.hackclub.com/019eb2fe-4991-7674-8980-192409e36cf1/image.png)
 
 `output`:  
-![img2](https://cdn.hackclub.com/019eb2fe-b125-7af7-a119-e83e2bd6af1e/image.png)
+![The text Hii, im learning web dev in a light purple box](https://cdn.hackclub.com/019eb2fe-b125-7af7-a119-e83e2bd6af1e/image.png)
 
 We havent covered css yet, so I’ll give a short introduction about the used properties.  
 `code`:  
@@ -170,7 +170,7 @@ Now, there’s two ways to use the div tag while styling CSS:
 1.  `class`:  
     we use class when we want to style one or many elements similarly. It starts with a .`classname` { css properties }  
     eg:  
-    ![img](https://cdn.hackclub.com/019eb310-8854-77e9-b3e1-9403a4889b7a/image.png)
+    ![HTML code with a div of the class intro inside a div of the class panel](https://cdn.hackclub.com/019eb310-8854-77e9-b3e1-9403a4889b7a/image.png)
 
 and here’s the `css`  
 ![css code](https://cdn.hackclub.com/019eb314-bd92-7286-94ea-08f09a228703/image.png)
@@ -323,7 +323,7 @@ Then,
 -   Under Build and deployment, choose **Deploy from a branch**, its usually `main`.
 -   Select folder, `/root` if index.html is in the main folder and click save.
 -   Refresh after 2 minutes and you should have your link to the deployed site.  
-    ![img](https://cdn.hackclub.com/019eb2ee-b61f-79ba-a7d8-270b941570f2/image.png)  
+    ![GitHub Pages settings with the main branch and the /root folder selected](https://cdn.hackclub.com/019eb2ee-b61f-79ba-a7d8-270b941570f2/image.png)  
     Apart from Github Pages, you can also use the free tiers of Netlify and Vercel.
 
 

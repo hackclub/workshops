@@ -353,7 +353,7 @@ plt.show()
 
 #Source: https://matplotlib.org/gallery/shapes_and_collections/ellipse_demo.html
 ```
-**![](https://cdn.hackclub.com/01a28fef-6409-7bd6-ae16-3ce4449bc307/0image_from_ios.jpg)**
+**![A graph with random colored ellipses](https://cdn.hackclub.com/01a28fef-6409-7bd6-ae16-3ce4449bc307/0image_from_ios.jpg)**
 
 ---
 
@@ -385,4 +385,4 @@ plt.title('Interest in Tik Tok over time');
 ```
 Need help adding the Google trends data? [Click here!](https://www.wevideo.com/view/1850050637)
 
-**![](https://cdn.hackclub.com/01a28fef-6677-7230-9019-2a53a379bd33/0image_from_ios.jpg)**
+**![A line graph of the interest in TikTok over a year](https://cdn.hackclub.com/01a28fef-6677-7230-9019-2a53a379bd33/0image_from_ios.jpg)**

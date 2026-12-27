@@ -13,6 +13,7 @@ difficulty: intermediate
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a29d49-ff5e-7f1d-be18-544a56df9a5c/0demo-4.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 Sound visualization is one of the coolest things that modern-day web development tools have made accessible. There’s something surreal and indescribably satisfying about _seeing_ the sounds around you on your screen and somehow understanding what you’re seeing.
 

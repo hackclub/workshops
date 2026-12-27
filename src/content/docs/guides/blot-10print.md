@@ -80,13 +80,13 @@ A Blot is a small drawing robot that can be programed from a browser. You send i
 
 
 
-<img src="https://cdn.hackclub.com/01a2b487-617e-7e9e-a4e1-8e32c300bcf9/0image.png" width="512"/>
+<img alt="The Blot machine drawing a pattern on lined paper" src="https://cdn.hackclub.com/01a2b487-617e-7e9e-a4e1-8e32c300bcf9/0image.png" width="512"/>
 
 Here are some examples of art people have made with Blot:
 
-<img src="https://cdn.hackclub.com/01a2b487-641c-7762-bd40-16b6d67f48d0/landscape.png" width="512"/>
+<img alt="Blot art: layered mountains made of wavy lines with tiny trees" src="https://cdn.hackclub.com/01a2b487-641c-7762-bd40-16b6d67f48d0/landscape.png" width="512"/>
 
-<img src="https://cdn.hackclub.com/01a2b487-722f-789b-80f2-a5b732e47fe4/roots.png" width="512"/>
+<img alt="Blot art: branching roots that hang downwards" src="https://cdn.hackclub.com/01a2b487-722f-789b-80f2-a5b732e47fe4/roots.png" width="512"/>
 
 
 
@@ -102,7 +102,7 @@ On a high level, here's our strategy:
 
 This looks like:
 
-<img src="https://cdn.hackclub.com/01a2b487-674e-7d71-a7e3-55a1588e65d8/0image.png" width="512"/>
+<img alt="A grid that is drawn row by row: at each cell, flip a coin to draw a forward slash or a backslash" src="https://cdn.hackclub.com/01a2b487-674e-7d71-a7e3-55a1588e65d8/0image.png" width="512"/>
 
 So, let's start making something! Boot up the editor at [blot.hackclub.com/editor](https://blot.hackclub.com/editor). On the left side of the screen, you write code. On the other side, you can see a preview of what you're building. At any point, press "**Run Code**" at the top to see what you've made so far.
 
@@ -161,7 +161,7 @@ Raise the pen, but this time, start out a bit to the right of `x, y`. Lower the 
 
 Visually, this looks like:
 
-<img src="https://cdn.hackclub.com/01a2b487-6981-7d4a-a0a1-6129c20e1bb4/0image.png" width="512"/>
+<img alt="An arrow from [x, y] to [x + width, y + height]" src="https://cdn.hackclub.com/01a2b487-6981-7d4a-a0a1-6129c20e1bb4/0image.png" width="512"/>
 
 We've finished the drawing function, but we still need to call it. To run some code repeatedly, we use a `for` loop. We move across each row, left to right. At each grid cell, we call the `draw` function to draw the random slash. Once we hit the end of a row, we return to the start.
 
@@ -196,7 +196,7 @@ And, lastly, let's draw this to the screen! This is done simply by calling the f
 
 And, you're done! If all went well, you should be seeing something like the below art:
 
-<img src="https://cdn.hackclub.com/01a2b487-6d32-7ee7-87c5-b630e8fcaa9b/0image.png" width="512"/>
+<img alt="The finished 10 PRINT drawing, a maze of diagonal lines" src="https://cdn.hackclub.com/01a2b487-6d32-7ee7-87c5-b630e8fcaa9b/0image.png" width="512"/>
 
 Great job! You can still go farther with this, if you want.
 

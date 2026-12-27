@@ -101,7 +101,7 @@ function onMouseMove(event) {
 
 En lugar de usar los sistemas de color hexadecimal o RGB más comunes, Paper.js usa el sistema de color HSB, que usa ángulos en una rueda de color para describir el color. En el sistema de color HSB, 0 = 0° = rojo, y `360*n`° también es rojo.
 
-![Rueda de color en la que a cada color se le asigna un valor de grado](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/splatter_paint/img/hsb-color-wheel.PNG)
+![Rueda de color en la que a cada color se le asigna un valor de grado](https://cdn.hackclub.com/01a28ff1-54f4-74a1-9baf-1ef6fff59783/0hsb-color-wheel.png)
 
 (Si estás interesado en obtener más información sobre el sistema de color HSB, consulta [esta fantástica explicación](https://learnui.design/blog/the-hsb-color-system-practicioners-primer.html))
 

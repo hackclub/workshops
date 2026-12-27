@@ -47,7 +47,7 @@ By the end of today's session, we'll be making our first project in Sprig: a [So
 
 ### 1. What's Sprig?
 
-![](https://cdn.hackclub.com/01a2b495-c11b-700d-add4-34d036c16bc9/sprig-front.jpeg)
+![A Sprig console held in two hands](https://cdn.hackclub.com/01a2b495-c11b-700d-add4-34d036c16bc9/sprig-front.jpeg)
 
 Sprig is a game editor, game engine and handheld gaming console all built by Hack Club. To learn more about how these were made, take a look at [Sprig's GitHub](https://github.com/hackclub/sprig)!
 
@@ -89,22 +89,22 @@ You'll want to register with Sprig to save your work! Otherwise, logging out of 
 
 In the login page, enter your email. A login code will be sent.
 
-![](https://cdn.hackclub.com/01a28ff1-8df7-7d54-bc19-cccfa16c05ac/0log_in___sprig.png)
+![The Log In to Sprig form](https://cdn.hackclub.com/01a28ff1-8df7-7d54-bc19-cccfa16c05ac/0log_in___sprig.png)
 
 Use the code sent to you to log in (can't find it... check spam folders?).
 
-![](https://cdn.hackclub.com/01a28ff1-90cf-7499-b0a4-3d28f4400a5c/0your_games___sprig.png)
+![The Your Games page of a new Sprig account](https://cdn.hackclub.com/01a28ff1-90cf-7499-b0a4-3d28f4400a5c/0your_games___sprig.png)
 
 Congrats! You’re now logged in. To access your saved games, use the same email to log in.
 
 ### 3. Build Your First Game!
 Click on the gallery up top.
 
-![](https://cdn.hackclub.com/01a28ff1-93ac-7012-9d10-43f3d33afd69/0gallery___sprig.png)
+![The Sprig gallery](https://cdn.hackclub.com/01a28ff1-93ac-7012-9d10-43f3d33afd69/0gallery___sprig.png)
 
 We’ll be following Sprig’s [Getting Started tutorial](https://sprig.hackclub.com/gallery/getting_started). Open it from the gallery if it does not appear in the editor.
 
-![](https://cdn.hackclub.com/01a28ff1-963d-7462-91a5-f1647c4010f0/0getting_started___sprig.png)
+![The Getting Started tutorial in the Sprig editor](https://cdn.hackclub.com/01a28ff1-963d-7462-91a5-f1647c4010f0/0getting_started___sprig.png)
 
 In the **Help** screen, you can find both a toolkit of Sprig functions and the **Getting Started** tutorial. Follow it to build your first Sokoban puzzle.
 
@@ -113,7 +113,7 @@ Click **Remix** in the top-right corner before editing so the game is saved to y
 ### 4. Wrap-up!
 Congratulations! By finishing this session, you just made your first game in Sprig!  
 
-![](https://cdn.hackclub.com/01a28ff1-994b-717e-97e0-1eff6d6b09d0/0image.png)
+![A cheering minion with the text Time to celebrate](https://cdn.hackclub.com/01a28ff1-994b-717e-97e0-1eff6d6b09d0/0image.png)
 The next three parts build on this puzzle and guide you through creating and customizing a maze game.
 
 ## Part 2: Maze Game (Part 1/3): Characters, Enemies and Maps.
@@ -127,7 +127,7 @@ Here's some ideas to encourage this:
 ### Get Started
 Last session, you built a push block game in Sprig (if you haven't, check out part 1 of this jam!). Let's build off that experience and make something even more awesome!
 
-![](https://cdn.hackclub.com/01a28ff1-9c35-7a3a-a947-2f467f53ad3c/0sprig.gif)
+![A level with a blue watering can, green plants and a yellow flower](https://cdn.hackclub.com/01a28ff1-9c35-7a3a-a947-2f467f53ad3c/0sprig.gif)
 *This is a sample of what your base game might look like! I made mine about a watering can who needs to get to a flower, but your game's story, levels, sprites, etc. will be your very own :)*
 
 Today, we'll be learning to make a maze game in Sprig! By the end of this jam, you'll have created your very own maze game from scratch! Next session we'll be adding custom game mechanics and getting ready to share your game with the world! (how exciting is that??)
@@ -147,7 +147,7 @@ Open the [maze game starter tutorial](https://sprig.hackclub.com/gallery/maze_ga
 ### Wrap-up!
 Congratulations!! By finishing this tutorial, you just made your own game from scratch!
 
-![](https://cdn.hackclub.com/01a28ff1-9f2c-7f2e-a849-44736678e13a/0screenshot_2023-07-26_at_15.27.47.png)
+![A cat in a party hat with the text Congratulations, that was a-MAZE-ing](https://cdn.hackclub.com/01a28ff1-9f2c-7f2e-a849-44736678e13a/0screenshot_2023-07-26_at_15.27.47.png)
 Next session, we'll be adding custom game mechanics to our game! Take a look at the game mechanics list in part 3 for some examples of what you can make.
 
 ## Part 3: Maze Game (Part 2/3): Adding Gameplay Mechanics

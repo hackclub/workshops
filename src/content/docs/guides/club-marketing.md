@@ -108,7 +108,7 @@ The goal is that every single person in the school knows what Hack Club is, even
 
 Make sure these posters are colorful, clear, but concise. Good graphics/pictures will make the design more noticeable and memorable! You can make your own posters on a great website called Canva.
 
-![](https://cdn.hackclub.com/01a29d47-cedd-73b0-b558-892fac4941d7/0untitled.png)
+![A red Hack Club poster that says A place for Makers, with the meeting time and a link](https://cdn.hackclub.com/01a29d47-cedd-73b0-b558-892fac4941d7/0untitled.png)
 
 #### Swag
 

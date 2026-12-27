@@ -13,7 +13,7 @@ difficulty: beginner
 time: "40 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29051-0646-7cc6-90cd-029d8894ddba/0mars.jpg"
 imported: true
-last_checked: "2026-12-19"
+last_checked: "2026-12-27"
 ---
 
 Build an API explorer that gets images from Curiosity, a NASA Mars rover, such as this one!

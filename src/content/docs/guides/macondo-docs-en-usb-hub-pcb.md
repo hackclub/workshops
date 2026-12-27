@@ -8,6 +8,7 @@ difficulty: advanced
 time: "3 hours"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/usb-hub/pcb.md
 license: none
+ysws: macondo
 build_next: [macondo-docs-en-usb-hub-ordering]
 ---
 # PCB
@@ -32,7 +33,7 @@ When the PCB editor opens, you're going to be greeted by what looks like total c
 
 And then you'll notice a bunch of thin blue lines crisscrossing the screen. Those are called ratlines. Think of them as little reminders saying, "Hey, this pad still needs to connect to that pad." They don't represent real copper yet. They're just showing you the connections that exist in your schematic but haven't been physically routed on the board.
 
-![img](https://cdn.hackclub.com/01a2b4a4-a1a8-7133-a51e-653c7e068865/Pasted-20image-2020260214202209.webp)
+![The board's parts placed apart, joined by thin ratlines](https://cdn.hackclub.com/01a2b4a4-a1a8-7133-a51e-653c7e068865/Pasted-20image-2020260214202209.webp)
 
 Before you start dragging parts around, here's a small tip that will make your life much easier.
 
@@ -65,7 +66,7 @@ First, create the shape you want in a drawing program or find an image online. F
 
 For my example, I'm using this cat outline that I found online.
 
-![img](https://cdn.hackclub.com/01a2b4a4-a90d-7e8d-b511-1c75f81e1ff0/Pasted-20image-2020260319164729.webp)
+![A simple outline drawing of a sitting cat](https://cdn.hackclub.com/01a2b4a4-a90d-7e8d-b511-1c75f81e1ff0/Pasted-20image-2020260319164729.webp)
 
 Next, I'll head to a website that can convert images to DXF. I'm using [Convertio](https://convertio.co/jpg-dxf/). I'll upload my cat image and download it as a DXF file.
 
@@ -73,10 +74,10 @@ Next, I'll head to a website that can convert images to DXF. I'm using [Converti
 
 Once you have the DXF file, go back to the EasyEDA PCB editor and select **File → Import → DXF**.
 
-![img](https://cdn.hackclub.com/01a2b4a4-af57-78f2-afe4-6a58f79a201c/Pasted-20image-2020260319164749.webp)
+![EasyEDA's File menu with Import and DXF selected](https://cdn.hackclub.com/01a2b4a4-af57-78f2-afe4-6a58f79a201c/Pasted-20image-2020260319164749.webp)
 A dialog will pop up. Here, you need to do two main things. First, set the **Import Layer** to **Board Outline Layer**.
 
-![img](https://cdn.hackclub.com/01a2b4a4-b6de-770f-8371-8486bd3456ea/Pasted-20image-2020260319164813.webp)
+![EasyEDA's Import DXF window with Board Outline Layer selected](https://cdn.hackclub.com/01a2b4a4-b6de-770f-8371-8486bd3456ea/Pasted-20image-2020260319164813.webp)
 
 Second, adjust the **Scaling Ratio** so that the imported shape is under 100×100 mm.
 
@@ -94,13 +95,13 @@ In my case, the DXF imported with two sets of outlines, so I just selected one a
 
 You're all done! You've successfully imported a custom shape as your board outline 🎉
 
-![img](https://cdn.hackclub.com/01a2b4a4-be2c-72f0-b62c-06605ab5e5f3/Pasted-20image-2020260319164909.webp)
+![A blue board in the shape of a cat](https://cdn.hackclub.com/01a2b4a4-be2c-72f0-b62c-06605ab5e5f3/Pasted-20image-2020260319164909.webp)
 
 ---
 
 Personally, I'm aiming for something that looks a bit like this…
 
-![img](https://cdn.hackclub.com/01a2b4a4-c670-7d3e-b018-f38fe2f7cdcc/Pasted-20image-2020260214202856.webp)
+![A sketch of the board: upstream USB port on the right, downstream ports on the left and bottom, and a hole for a keychain at the top](https://cdn.hackclub.com/01a2b4a4-c670-7d3e-b018-f38fe2f7cdcc/Pasted-20image-2020260214202856.webp)
 
 To make that happen, we need to define the shape of the board.
 
@@ -174,7 +175,7 @@ Next, I'll place the decoupling capacitors for the USB hub IC. Keep in mind that
 
 Once again, make sure nothing is overlapping. Take a moment to adjust the silkscreen designators, and space the capacitors just a little away from the IC so there's room to route traces later.
 
-![img](https://cdn.hackclub.com/01a2b4a4-cda9-74fb-8c67-6e13c9bec21d/Pasted-20image-2020260215120020.webp)
+![The capacitors close to the chip before, and spaced out after](https://cdn.hackclub.com/01a2b4a4-cda9-74fb-8c67-6e13c9bec21d/Pasted-20image-2020260215120020.webp)
 
 Now I'll start placing the downstream ports. Be logical with their positions, keeping them where the ratlines stay mostly straight and don't cross over other connectors' ratlines.
 
@@ -184,7 +185,7 @@ Now I'll start placing the downstream ports. Be logical with their positions, ke
 
 Here's an example. Right now my USB-A ports are laid out like this, and you can see the ratlines overlapping. If I swap the positions of these two connectors, the ratlines become much cleaner.
 
-![img](https://cdn.hackclub.com/01a2b4a4-d735-732a-aeeb-66e212c3161c/Pasted-20image-2020260215121419.webp)
+![Ratlines that cross before two connectors are swapped, and don't cross after](https://cdn.hackclub.com/01a2b4a4-d735-732a-aeeb-66e212c3161c/Pasted-20image-2020260215121419.webp)
 
 Notice how I'm running short on space and one of my USB connectors is hanging off the board. I can fix this by extending the board outline and making it a bit bigger. Like I mentioned earlier, the board outline isn't fixed, and it's normal to adjust it as the design progresses.
 
@@ -200,7 +201,7 @@ Now I'll go back to the schematic and bring in the supporting pull down resistor
 
 In the end, your board should look something like this. Every power pin should have a decoupling capacitor nearby, and the USB-C connectors should have the correct pull down or pull up resistors in place.
 
-![img](https://cdn.hackclub.com/01a2b4a4-df70-7f0f-b611-005b06a5fb3f/Pasted-20image-2020260215122404.webp)
+![The board with its connectors, chip, capacitors and resistors in place](https://cdn.hackclub.com/01a2b4a4-df70-7f0f-b611-005b06a5fb3f/Pasted-20image-2020260215122404.webp)
 
 ---
 ### Routing 
@@ -213,7 +214,7 @@ Now we move on to the fun and satisfying part: routing! To start, you can use th
 
 I'll start by connecting all the passive components to their USB connector for now. This gives me something like this. I'm not worrying about the data pins or connecting all the 5V traces just yet.
 
-![img](https://cdn.hackclub.com/01a2b4a4-e75b-7302-baa8-5896b35bc979/Pasted-20image-2020260215122639.webp)
+![The first short traces between the chip and its capacitors](https://cdn.hackclub.com/01a2b4a4-e75b-7302-baa8-5896b35bc979/Pasted-20image-2020260215122639.webp)
 
 Now let's focus on routing the data pins. USB data pins are routed as a differential pair, which is basically two wires, one positive and one negative, running side by side. This setup lets the signals travel faster and resist noise better.
 
@@ -233,7 +234,7 @@ Now I'll exit differential routing and switch back to single routing by selectin
 
 Now I'll repeat this step for the rest of the USB connectors, wiring their differential data pins in the same way.
 
-![img](https://cdn.hackclub.com/01a2b4a4-ee99-78dc-b46f-b846e958d70c/Pasted-20image-2020260215123419.webp)
+![The data traces routed to the USB connectors](https://cdn.hackclub.com/01a2b4a4-ee99-78dc-b46f-b846e958d70c/Pasted-20image-2020260215123419.webp)
 
 Now you might run into a situation with a USB-C connector where you can't connect the data pins directly. Don't worry. Our PCB has two layers, so we can switch to the back layer and then back up to the front layer to make the connection. This is done using a **via**, which you can place by pressing **Alt + V** while routing.
 
@@ -245,7 +246,7 @@ There we go, the connections are complete.
 
 Next, I'll route all the remaining differential pairs, and we end up with something like this.
 
-![img](https://cdn.hackclub.com/01a2b4a4-f524-7c16-af28-a52eecb23eed/Pasted-20image-2020260215123655.webp)
+![All the differential pairs routed](https://cdn.hackclub.com/01a2b4a4-f524-7c16-af28-a52eecb23eed/Pasted-20image-2020260215123655.webp)
 
 Now all that's left is routing the 5V and ground lines. Before we start, let's turn the GND ratlines back on.
 
@@ -277,7 +278,7 @@ Go back to the top layer, route a trace from a ground pad, extend it a bit away 
 
 Now just repeat this for all the ground pads on the top layer. Eventually, you'll end up with something like this. Try to place one via per pad whenever possible, and avoid sharing the same via between multiple components.
 
-![img](https://cdn.hackclub.com/01a2b4a4-fcd1-7b75-801b-520fef754fa3/Pasted-20image-2020260215124643.webp)
+![The board filled with a red copper zone, with vias near the pads](https://cdn.hackclub.com/01a2b4a4-fcd1-7b75-801b-520fef754fa3/Pasted-20image-2020260215124643.webp)
 
 For the USB-C connectors, you can simply connect the ground pads directly to the shield holes.
 
@@ -334,14 +335,14 @@ When you place it, you will need to enter a radius. That value depends on the sc
 
 At a minimum, I suggest adding at least two mounting holes, but if you have the space, four is even better. For placement, spread them out and choose strategic positions. In my case, these spots would make the most sense if I were adding mounting holes.
 
-![img](https://cdn.hackclub.com/01a2b4a5-0577-7268-b380-75df47728faa/Pasted-20image-2020260216132008.webp)
+![Four good places for mounting holes, near the edges of the board](https://cdn.hackclub.com/01a2b4a5-0577-7268-b380-75df47728faa/Pasted-20image-2020260216132008.webp)
 
 ---
 ### Silkscreen
 
 Now what is a PCB without some funky, cool silkscreen on it? As mentioned earlier, silkscreen is the layer printed on top of the solder mask. It is used for reference designators like C1 and C2, along with all the yellow markings you see on the board.
 
-![img](https://cdn.hackclub.com/01a2b4a5-0dc4-70c1-9c1f-500510080466/Pasted-20image-2020260216132138.webp)
+![The board with arrows to its yellow silkscreen](https://cdn.hackclub.com/01a2b4a5-0dc4-70c1-9c1f-500510080466/Pasted-20image-2020260216132138.webp)
 
 But you can also add your own text and illustrations to give it a little personality.
 
@@ -381,7 +382,7 @@ You'll notice that everything you add looks reversed. That's because it's the ba
 
 Now I'll follow the same steps I used for the top layer and add some designs to the bottom. Once I'm done, I end up with something pretty cool like this.
 
-![img](https://cdn.hackclub.com/01a2b4a5-1408-7165-801b-738317c9e682/Pasted-20image-2020260216190933.webp)
+![The back of the board with the text USB Hub Rev 1.0.0 and a drawing of a surfing dinosaur](https://cdn.hackclub.com/01a2b4a5-1408-7165-801b-738317c9e682/Pasted-20image-2020260216190933.webp)
 
 <video controls muted playsinline>
   <source src="https://fallout.hackclub.com/docs-assets/guided-projects/usb-hub/20260217-0009-59.5174061.mp4" type="video/mp4">
@@ -414,6 +415,6 @@ Remember to always rebuild your zones by pressing Shift+B.
 
 Notice how much cleaner our board looks now!
 
-![img](https://cdn.hackclub.com/01a2b4a5-1a7b-738e-a841-e621e294fd68/Pasted-20image-2020260216191609.webp)
+![The slot in the corner of the board before and after its edges were rounded](https://cdn.hackclub.com/01a2b4a5-1a7b-738e-a841-e621e294fd68/Pasted-20image-2020260216191609.webp)
 
 ---

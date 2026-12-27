@@ -37,7 +37,7 @@ See also: [SparkFun’s article](https://learn.sparkfun.com/tutorials/pcb-basics
 
 Here are some PCBs made by hack clubbers:
 
-![](https://cdn.hackclub.com/01a29d45-a52a-73d8-a02a-d93ccf172f92/pcb-examples.png)
+![Boards made by Hack Clubbers, such as a cat, a butterfly, a fox and a game console](https://cdn.hackclub.com/01a29d45-a52a-73d8-a02a-d93ccf172f92/pcb-examples.png)
 
 ### KiCad Quick Start
 
@@ -55,7 +55,7 @@ Open up the app, and you will be presented with a small popup; click apply. And 
 
 You first need to create a new project: Go to File > New Project and create it. It should look like this:
 
-![](https://cdn.hackclub.com/01a29d45-a614-7633-9bed-c37233264125/start.png)
+![The KiCad start window with a new project](https://cdn.hackclub.com/01a29d45-a614-7633-9bed-c37233264125/start.png)
 
 If it looks like that, congrats - you’ve just started your first PCB project!
 
@@ -98,11 +98,11 @@ The PCB is expected to have a custom outline / cool silkscreen, unless it is int
 
 Here are examples of PCBs that would be approved:
 
-![](https://cdn.hackclub.com/01a29d45-a6b2-78f1-a928-50dd082bb70e/pcb-examples-good.png)
+![Five boards that would be approved, with their own shapes and artwork](https://cdn.hackclub.com/01a29d45-a6b2-78f1-a928-50dd082bb70e/pcb-examples-good.png)
 
 And here are examples of PCBs that would be rejected / require changes before resubmitting:
 
-![](https://cdn.hackclub.com/01a29d45-a786-76cb-8f99-ea59af4d4117/pcb-examples-bad.png)
+![Three boards that would be sent back, with plain shapes or little artwork](https://cdn.hackclub.com/01a29d45-a786-76cb-8f99-ea59af4d4117/pcb-examples-bad.png)
 
 Please be creative! Make something you’d actually want to look at / put on display / use as a keychain or badge.
 

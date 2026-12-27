@@ -13,6 +13,7 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a2b494-fc81-749f-8513-93013577881c/image_from_ios.jpg"
 imported: true
+last_checked: "2026-12-27"
 ---
 
 One of the most popular effects of modern web experience is **the parallax effect**. We are going to build a basic project to understand how the parallax effect works.

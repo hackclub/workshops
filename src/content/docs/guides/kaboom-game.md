@@ -14,6 +14,7 @@ imported: true
 slides: "https://www.figma.com/proto/fUIpjYIAnybmQXUOr8rEPn/KaboomJam?node-id=1-2&scaling=contain&page-id=0%3A1"
 slides_source: "https://www.figma.com/file/fUIpjYIAnybmQXUOr8rEPn/KaboomJam?node-id=0%3A1"
 slides_pdf: "https://cdn.hackclub.com/019c5a67-6860-704b-a9a0-a4e9c69b009c/kaboomjam__1_.pdf"
+last_checked: "2026-12-27"
 ---
 
 Hello!! In this Jam, you will be designing and building a web game. When you're all done, it'll look a bit like this:

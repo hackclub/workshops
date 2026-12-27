@@ -23,7 +23,7 @@ license: "CC BY-SA 4.0, code MIT"
 
 <p align="center">
   <br />
-  <img width="375" src="https://cdn.hackclub.com/019c1b70-326c-79eb-9d2d-2eb4fb7fdaad/image.png" />
+  <img alt="A happy computer that speaks in ones and zeros" width="375" src="https://cdn.hackclub.com/019c1b70-326c-79eb-9d2d-2eb4fb7fdaad/image.png" />
 </p>
 
 This may sound counterintuitive, but computers aren't very smart. I know you may be shaking your head, insisting that my statement can't possibly be true, but I promise you that literally everything your computer is doing can be represented with just two values: **0** and **1**.
@@ -44,7 +44,7 @@ Then you're often [writing assembly directly](https://www.youtube.com/watch?v=rX
 
 <p align="center">
   <br />
-  <img width="460" height="300" src="https://cdn.hackclub.com/019c1b80-8c78-7a7c-97ee-108395e49d70/image.png">
+  <img alt="RollerCoaster Tycoon, a game with a theme park and a large roller coaster" width="460" height="300" src="https://cdn.hackclub.com/019c1b80-8c78-7a7c-97ee-108395e49d70/image.png">
   <br />
   <span>
     <em>
@@ -67,7 +67,7 @@ I hope this guide helps you to demystify some of the lowest layers, and turn it 
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/table-of-contents.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -75,7 +75,7 @@ I hope this guide helps you to demystify some of the lowest layers, and turn it 
 
 <p align="center">
   <br />
-  <img height="300" src="https://cdn.hackclub.com/019c2056-9fd0-790d-ac31-0e30362e9e12/image.png">
+  <img alt="A drawing of a computer chip" height="300" src="https://cdn.hackclub.com/019c2056-9fd0-790d-ac31-0e30362e9e12/image.png">
 </p>
 <br />
 
@@ -96,7 +96,7 @@ You hand it numbers, and it's put to work crunching the data however you'd like.
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/introduction.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -108,7 +108,7 @@ In the physical world, these binary numbers map to electrical circuits. To simpl
 
 <p align="center">
   <br />
-  <img width="375" src="https://cdn.hackclub.com/019c205a-722c-71e4-8d98-0d93f00feff2/image.png">
+  <img alt="A drawing of a box on a conveyor belt" width="375" src="https://cdn.hackclub.com/019c205a-722c-71e4-8d98-0d93f00feff2/image.png">
 </p>
 <br />
 
@@ -131,7 +131,7 @@ This is important to us because for every clock tick, the CPU reads one instruct
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/cpu/map.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -139,7 +139,7 @@ This is important to us because for every clock tick, the CPU reads one instruct
 
 <p align="center">
   <br />
-  <img width="375" src="https://cdn.hackclub.com/019c2059-35f0-7d6d-a528-69f1b2852d13/image.png">
+  <img alt="A person who says add r12, 4, and a computer that thinks of it in ones and zeros" width="375" src="https://cdn.hackclub.com/019c2059-35f0-7d6d-a528-69f1b2852d13/image.png">
   <br />
 </p>
 
@@ -211,7 +211,7 @@ Then this all gets executed. The CPU sends the number `4` and the number stored 
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/cpu/instruction-cycle.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -225,7 +225,7 @@ When we ask the CPU to do something, we do that by way of an **instruction**. We
 
 <p align="center">
   <br />
-  <img height="250" src="https://cdn.hackclub.com/019c2057-5454-73bf-8ab8-f9986f81b105/image.png">
+  <img alt="The cycle: fetch, decode, execute, and back to fetch" height="250" src="https://cdn.hackclub.com/019c2057-5454-73bf-8ab8-f9986f81b105/image.png">
 </p>
 
 ### Fetch
@@ -234,7 +234,7 @@ In the first phase, the CPU must fetch the instruction data from **memory**, so 
 
 <p align="center">
   <br />
-  <img height="400" src="https://cdn.hackclub.com/019c2058-0655-7f71-ba4e-97afe2da09c9/image.png">
+  <img alt="A drawing of warehouse shelves full of boxes" height="400" src="https://cdn.hackclub.com/019c2058-0655-7f71-ba4e-97afe2da09c9/image.png">
 </p>
 <br />
 
@@ -246,7 +246,7 @@ Our box racks _(memory)_ has quite a bit of room to store our things - enough to
 
 <p align="center">
   <br />
-  <img height="250" src="https://cdn.hackclub.com/019c2058-8210-7a48-a101-92b8f19d56be/image.png">
+  <img alt="A drawing of a cabinet with twelve empty cubbyholes" height="250" src="https://cdn.hackclub.com/019c2058-8210-7a48-a101-92b8f19d56be/image.png">
 </p>
 
 Registers are where the CPU can store small pieces of data so that it can keep interacting with them. For example, let's say we need to add two numbers together.
@@ -306,7 +306,7 @@ If the instruction is arithmetic (like adding or subtracting) or logical (like c
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/cpu/communicating.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>
 
@@ -324,7 +324,7 @@ What do we mean by an abstraction? Well, an abstraction is a layer above somethi
 
 <p align="center">
   <br />
-  <img height="300" src="https://cdn.hackclub.com/019c2054-f9c7-70f2-84b1-3d9ccfd9f55f/image.png">
+  <img alt="A drawing of a steering wheel with gears around it" height="300" src="https://cdn.hackclub.com/019c2054-f9c7-70f2-84b1-3d9ccfd9f55f/image.png">
 </p>
 <br />
 
@@ -342,7 +342,7 @@ It's like if you were an American and you were giving your Icelandic friend a ca
 
 <p align="center">
   <br />
-  <img src="https://cdn.hackclub.com/019c2055-f375-73ab-b8de-f1b53b518aa8/image.png">
+  <img alt="The same cake recipe in cups and in grams, with arrows between them" src="https://cdn.hackclub.com/019c2055-f375-73ab-b8de-f1b53b518aa8/image.png">
 </p>
 <br />
 
@@ -373,6 +373,6 @@ All programming languages are some level of abstraction above machine code. But,
 <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/cpu/cpu.md">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png">
-    <img align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
+    <img alt="A blue Back button" align="left" width="70" src="https://cdn.hackclub.com/019c1b78-0beb-7c82-9479-51e12c90a5b4/image.png" />
   </picture>
 </a>

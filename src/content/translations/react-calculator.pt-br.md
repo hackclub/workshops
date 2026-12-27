@@ -10,7 +10,7 @@ authors:
 
 Hoje, construiremos uma calculadora com React simples, mas muito divertida.
 
-![Calculadora Simples](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/react_calculator/img/calc-completa.PNG)
+![Calculadora Simples](https://cdn.hackclub.com/01a28fef-c44d-71c6-85a4-6f77117f63b0/0image.png)
 
 Esse é o [código final](https://codesandbox.io/s/calculadora-final-2potg).
 
@@ -224,7 +224,7 @@ Explicação: No interior do `calc-wrapper`, primeiro adicionamos um `Botao` com
 
 Sua visualização deve estar parecida com isto:
 
-![Preview output do código escrito até agora](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/react_calculator/img/primeiralinha.PNG)
+![Preview output do código escrito até agora](https://cdn.hackclub.com/01a28fef-c6bc-7c37-9492-a7ee4b0c4eac/0image.png)
 
 Excelente! Perguntando-se como eles adquiriram cores diferentes, mesmo que fossem o mesmo componente? É por isso que criamos as funções `ehNum()` e `ehIgual()`. Eles verificam qual é o valor das crianças e dão o `nome da classe` de acordo! Não é legal?
 
@@ -286,7 +286,7 @@ export default function App() {
 
 Agora, sua janela de preview deve estar assim:
 
-![Preview!](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/react_calculator/img/calc-completa.PNG)
+![Preview!](https://cdn.hackclub.com/01a28fef-c92c-71f7-90db-436252a38837/0image.png)
 
 Agora acabamos a UI de nossa calculadora! Agora tudo o que resta é fazer as funções apropriadas para que nossa calculadora funcione, bem como passar as `props` apropriadas para os `Botoes`!
 
@@ -453,7 +453,7 @@ return (
 
 Com isso, terminamos de construir nossa calculadora!! 🥳🥳
 
-![calculadora funcional](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/react_calculator/img/final.gif)
+![calculadora funcional](https://cdn.hackclub.com/01a28fef-ce75-7d33-b3d8-515a4a96a2d7/0final_preview.gif)
 
 ## Parte 4: O Fim
 

@@ -33,7 +33,7 @@ You should have a beginner understanding of:
 [Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
 
 ## Part 3: Making The Game
-![GIF](https://cdn.hackclub.com/01a28ff0-69bb-790c-b854-51dd5e38300a/coding.gif)
+![A pixel-art person typing on a computer at night](https://cdn.hackclub.com/01a28ff0-69bb-790c-b854-51dd5e38300a/coding.gif)
 
 ### 1) Importing Modules
 First, we'll need to import the `randint` module. To learn more about the randint package click [here][randint].

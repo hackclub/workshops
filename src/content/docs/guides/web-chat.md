@@ -12,6 +12,7 @@ difficulty: advanced
 time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/01a29d4e-6e91-7227-a4a1-9434e4be4b1b/2cover.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 
 Today, most of us use tons of messaging apps. Whether it's Slack, Whatsapp, Telegram, Hangouts, Discord, Facebook, Instagram, Messenger, Snapchat, Signal, Twitter, or iMessage, different friend circles will use different apps. 

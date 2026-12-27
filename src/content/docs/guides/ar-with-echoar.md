@@ -12,6 +12,7 @@ difficulty: beginner
 time: "30 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29d4e-44b2-71bb-8cfd-11b4ab9b626e/0unknown.png"
 imported: true
+last_checked: "2026-12-27"
 ---
 In this workshop, we will talk about how to display 3D Models and show them in AR (Augmented Reality) inside an HTML webpage. You can turn a model around on any screen, and put it on your own desk with a phone.
 
