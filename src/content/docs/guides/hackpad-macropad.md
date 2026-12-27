@@ -1,0 +1,172 @@
+---
+title: How to Make Your Own Macropad
+description: Design a three-key macropad in KiCad, model its case and set up its firmware.
+type: guide
+authors:
+  - { name: Hack Club, github: hackclub }
+source: https://github.com/hackclub/hackpad/blob/main/website/src/pages/hackpad/SimpleTutorial.mdx
+license: MIT
+ysws: hackpad
+topics: ["Hardware"]
+tags: ["xiao rp2040", "qmk"]
+category: "Keyboards and macropads"
+order: 10
+languages: []
+difficulty: beginner
+time: 5-8 hours
+last_checked: 2026-12-19
+---
+
+Hey there! Want to make your own macropad but have no clue where to start? Right this way!
+
+In this guide, we'll go over how to make a simple 3-key macropad as an example, step-by step.
+
+_For a full submission, you will have to edit it to be your own (add extra keys? a knob? up to you!)_
+
+This process is going to be broken into 3 parts, each with its own sub-parts:
+
+1. PCB Design
+    1. Drawing the schematic
+    2. Routing the PCB
+    3. Defining the edges
+2. Case Design
+    1. Creating the bottom
+    2. Creating the plate
+    3. Adding mounting holes
+3. Firmware Setup
+
+If anything is unclear, 9 times out of 10 you can usually google it; that being said, PLEASE send what you're stuck on in #hackpad!
+
+There's also [this](https://hackpad.hackclub.com/resources) giant wall of resources to reference!
+
+<!-- **I also go through all these steps in [this YouTube video](https://youtu.be/IsD3lDX75ZI), so you can follow along if you're stuck!** -->
+
+First, we're going to start with...
+
+## Designing your PCB
+
+For this guide we're going to be using [KiCad](https://www.kicad.org/), which is an open source PCB designer tool.
+
+To start, we're going to have to import the necessary footprints. For this guide, there's a KiCAD library made by Hack Club in the [resources](https://hackpad.hackclub.com/resources) section - it's called the care package!
+
+Once that's downloaded, you should end up with a file called `kicad_care_package.zip` - unzip that and you'll end up with a bunch of files like this:
+
+![The unzipped kicad_care_package folder with footprints and symbols](https://cdn.hackclub.com/019c2587-9e6a-79ed-98ee-1d57b00f515a/image.png)
+
+The `.sym` files are symbol libraries, while the `.pretty` folder contains the footprint libraries. You'll have to search up how to install them - I find YouTube works best!
+
+### Drawing the schematic
+
+The **schematic** of a PCB is what defines all the different connections of your PCB, so we're going to start with it first!
+
+First, open KiCad up KiCad and create a new project, then click on the "Schematic Editor" button:
+![Screenshot of button](https://cdn.hackclub.com/01a28fe5-5357-7b55-877f-f7922f1f1947/schematicbutton.png)
+
+This should open up the schematic editor. Once you're in, press the A key on your keyboard. This should open up a menu where you can add add components. Search for the following and add them:
+
+- MOUDLE-SEEEDUINO-XIAO (This will be our microcontroller! I know the name is funny - this was from the manufacturer)
+- SW_Push (this will be our switch! copy this 3 times)
+
+After, your schematic should look something like this:
+<img alt="The XIAO and three switches on the schematic, not wired yet" src="https://cdn.hackclub.com/019c295f-e6e4-7a8e-97c0-81cb64e25e92/image.png" style="max-height: 300px" />
+
+Next, we need to actually wire these components together! To do so, press the W key on your keyboard. This should make a green wire start to appear. Connect all your switches to pins 11, 10, and 9 of the microcontroller:
+<img alt="The three switches wired to the XIAO and to ground" src="https://cdn.hackclub.com/019c2961-c885-70b4-a4fa-c23be6fde671/image.png" style="max-height: 300px" />
+(to get the GND symbol, press P and search for it!)
+
+Once all the components are connected, we can start assigning _footprints_ to the symbols we have here. Footprints are what gets physically drawn on the PCB. To do this, click the "run footprint assignment tool" in the top right.
+
+<img alt="The Run footprint assignment tool button in KiCad" src="https://cdn.hackclub.com/01a2b488-96f0-7835-9c6a-4a577e2517b7/footprintassign.png" style="max-height: 200px" />
+
+This should open up a window where you can assign different footprints to your components! Assign them based on the image below:
+<img alt="The Assign Footprints window with a Cherry MX footprint for every switch" src="https://cdn.hackclub.com/019c296a-4155-7baa-8aa2-7e1389ebc367/image.png" />
+
+Once you're done, you can hit apply & save schematic. We're now officially done with the schematic! Onto making the physical PCB itself:
+
+### Route the PCB
+
+Go back to KiCad project page, and hit the "PCB editor" button. Once the PCB editor is open, hit the "Update PCB from schematic" button in the top right:
+<img alt="The Update PCB from schematic button in the PCB editor" src="https://cdn.hackclub.com/01a2b488-a0cf-76ad-9ce1-95a3128926eb/updatepcb.png" />
+
+It should have dumped all the components on the page. Right click the XIAO, and click "flip side". This should flip the footprint to the other side - this means when soldering, we will be assembling the macropad on the *bottom*
+
+After that, arrange all the components like so:
+<img alt="Three switches in a column, with the XIAO behind the top one" src="https://cdn.hackclub.com/01a2b488-a9e1-71b4-ae96-2c4c21c5e425/pcblayout.png" style="max-height: 400px"/>
+
+Now it's time to route the PCB! Hit X on your keyboard and hit any golden pad with a blue line. It should dim the entire screen and show you where to go. Route the PCB like so:
+
+<img alt="The board with every trace routed" src="https://cdn.hackclub.com/01a2b488-b539-77bf-bd02-738d352a71ff/routedpcb.png" style="max-height: 400px"/>
+
+(to get the blue lines, change the layer on the right from F.cu to B.cu)
+
+Our PCB is almost done, but we need one final step; we need to actually define the size of the board! Head on over to Edge.cuts, and draw a rectangle outline our board:
+<img alt="A board outline drawn on the Edge.Cuts layer" src="https://cdn.hackclub.com/01a2b488-bfc2-7c6d-bfe5-87178e118dcb/edgecuts.png" style="max-height: 400px" />
+
+You can measure how long your pcb ends up being by using the "measure" tool!
+
+(PS: You can hit the 3D viewer button in the top right for a cool view of your pcb!)
+
+If everything was done correctly, you are now officially done the PCB! Onto case design:
+
+## Create your case
+
+This guide uses [Fusion360](https://www.autodesk.com/products/fusion-360/personal) for designing the case. You can use other software, but it may be harder to follow along!
+
+Before we start designing, it's useful to familiarize yourself with the different types of [keyboard mounts](https://www.monsgeek.com/blog/comprehensive-guide-to-keyboard-mounting-styles/).
+For this guide, we'll be using a sandwich-mount style.
+
+To start, make a new sketch. Draw a rectangle with the same dimensions as our PCB from earlier, plus 0.4mm on each side to account for printing tolerances:
+<img alt="A sketch of a rectangle of 57.4 by 19 mm" src="https://cdn.hackclub.com/01a2b488-d922-754d-832f-3bc6798bbdee/sketch1.png" style="max-width: 24rem" />
+
+(I didn't quite do that here - it's supposed to be 19.4mm and 57.8mm!)
+
+Next, draw a larger rectangle with a 10mm margin:
+<img alt="A larger rectangle with a 10 mm margin around the first one" src="https://cdn.hackclub.com/01a2b488-e407-77de-8dfe-006c655c6607/sketchmarg.png" style="max-width: 24rem" />
+
+Next, we're going to draw the accomodating holes for it:
+<img alt="Four holes of 2.9 mm added to the corners of the sketch" src="https://cdn.hackclub.com/01a2b488-f8f8-7b7e-a50d-b351c030464c/sketchhole.png" style="max-width: 24rem" />
+
+Extrude the base of the case by 3mm:
+<img alt="Extruding the base of the case by 3 mm" src="https://cdn.hackclub.com/01a2b489-0af9-795d-88f3-7ab3ade642ca/extrudebase.png" style="max-width: 24rem" />
+
+Extrude the sides by 10mm (it should be 13mm tall in total!):
+<img alt="Extruding the walls of the case by 10 mm" src="https://cdn.hackclub.com/01a2b489-12f6-77cf-8e13-d84167341ee4/extrudewall.png" style="max-width: 24rem" />
+
+That's the bottom half of the plate done. Next, we're going to make the plate. Head on over to [ai03's plate generator](https://kbplate.ai03.com/)
+and paste in the following data:
+
+```
+["","",""],
+```
+
+That should generate a plate. Hit download DXF, and then import that into Fusion 360 - make sure that the plate is centered!
+<img alt="The case seen from above, with the plate's points on the sketch" src="https://cdn.hackclub.com/01a2b489-2531-74eb-886f-51ea0e06e7e4/platesketch.png" style="max-width: 24rem" />
+
+Extrude the plate by 3mm:
+<img alt="The plate with three square openings for the switches" src="https://cdn.hackclub.com/01a2b489-2f1f-7975-8628-bcb2d7f04386/extrudeplate.png" style="max-width: 24rem" />
+
+Lastly, add a USB cutout:
+<img alt="Cutting the USB opening in the side of the case" src="https://cdn.hackclub.com/01a2b489-387f-7b2c-b028-4c6053ac8e8f/usbcutout.png" style="max-width: 24rem" />
+
+Congrats!! You are now done your case
+
+## Build your firmware
+
+This tutorial uses the [QMK firmware](https://qmk.fm/) project as firmware! You can find out how to port your keyboard here: \
+[QMK Porting Guide](https://docs.qmk.fm/porting_your_keyboard_to_qmk)
+
+# Next steps
+
+We just made a pretty cool macropad, but obviously there's a lot of cooler stuff out there - that's up to you to figure out!
+
+The biggest tip I have for that is to simply look at other PCB designs and reverse engineer it from there. For example, my own macropad design is actually in the repository
+[here](https://github.com/hackclub/hackpad/tree/clean/extras/orpheuspad)! It has:
+
+- 2x neopixel/SK6812 MINI-E LEDs
+- 1 0.91 128x32 OLED
+- 1 rotary encoder/knob
+- 4 switches (5 if you include the rotary encoder!) - this is done in a [matrix](https://docs.qmk.fm/how_a_matrix_works), so it's a good point to check!
+
+Everything is fully open source, so you can try and reverse engineer from there. This process applies to practically everything else
+
+Adapted from [Hackpad's macropad tutorial](https://github.com/hackclub/hackpad/blob/main/website/src/pages/hackpad/SimpleTutorial.mdx), copyright (c) 2024-2025 Hack Club. The source [MIT License](/licenses/hackpad-MIT.txt) is included here.
