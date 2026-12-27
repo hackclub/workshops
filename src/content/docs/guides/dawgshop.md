@@ -104,9 +104,7 @@ Our focus for this workshop is the the basics of JavaScript + jQuery. Let's fini
 
 Note: All of this must be enclosed by the `<body>` tag. The closing tag, `</body>`, should be after your script tags.
 
-**[Let's go](https://youtu.be/AYD4dZqCpdU?t=17)**
-
-_Please ~~don't~~ turn up that hard to our workshop_
+**Let's go!**
 
 1. To enclose our content, we'll create a `<div>` tag
 

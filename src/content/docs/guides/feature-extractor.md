@@ -290,7 +290,7 @@ Here are a few ideas 💡
 
 - A gesture controlled game, right in the browser 🎮
 - A mood tracker - leave the tab open all day, and train it with different face expressions 🤔
-- Build your own **[hotdog or not](https://www.youtube.com/watch?v=pqTntG1RXSY)** app 🌭
+- Build your own **hotdog or not** app 🌭
 - Build an app which only lets you message others with gestures 💬
 
 ## 👨‍🏫 what else is there?

@@ -128,12 +128,6 @@ Setting up a Raspberry Pi is very easy. The steps may differ a little depending 
 1. 5V smartphone charger (2A)
 1. A computer with an SD card slot (or an SD card adapter)
 
-## Video tutorial
-
-_Credits: [Raspberry Pi Foundation](http://www.raspberrypi.org) & MagPi team_
-
-[youtu.be/FoFruCqjDHU](https://youtu.be/FoFruCqjDHU)
-
 ## Prepare the SD card
 
 Use **Raspberry Pi Imager**, the official tool from the Raspberry Pi Foundation, to write the operating system onto your SD card. Download it from [raspberrypi.com/software](https://www.raspberrypi.com/software/) and install it on your computer.
