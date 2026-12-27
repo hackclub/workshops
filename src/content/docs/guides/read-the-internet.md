@@ -115,6 +115,8 @@ Some tables can be really large, like the ones used on the COVID data website, b
 
 We're going to use BeautifulSoup to find an HTML table element. We want to find a specific table by ID `sortable_table_world` as seen in the picture. 
 
+![The world table on the page, with its table element picked out in the browser's inspector](https://web.archive.org/web/20250921043623id_/https://cloud-p5pdve0kf.vercel.app/1inspect_element.png)
+
 
 The code below finds the first table that matches that ID by using the `find()` function from the BeautifulSoup library. We are looking for a very specific table as shown in the picture below. We pass in `'table'` to specify we want an HTML table and pass in a dictionary that specifiies we want the table with the ID `sortable_table_world`. 
 

@@ -243,9 +243,6 @@ The fun doesn't stop here. Here are some ways you can take this project even fur
 
 - Instead of printing the whole graph, you can just print the number on the **n\***th\* place.
 - It is also possible to the Fibonacci graph in a backward direction. Meaning that we start from infinity and then head over to one and finally zero. This is a bit hypothetical but it would be pretty cool to get answers from the generator like **infinite + x/n**.
-
-### Demos
-
 - Ask for the number of elements (**nth value**) first, and draw the Golden Spiral up to that value only.
 - Print just the sequence, without the Golden Spiral.
 - Count how many of the numbers in the Fibonacci Sequence are prime.

@@ -253,7 +253,7 @@ form.addEventListener("submit", (event) => {
 })
 ```
 
-Try submitting a gift and your website should look like this!
+Try submitting a gift. It should appear in the list right away!
 
 Okay, everything *mostly* works, but it doesn't look great. let's style this a little bit using CSS (or Cascading Style Sheets). It lets us change how our website looks!
 

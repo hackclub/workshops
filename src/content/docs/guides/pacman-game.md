@@ -132,6 +132,8 @@ tiles = [
 
 For reference, this is what the above sample code will look like, once we implement the correct functions to draw it on:
 
+![The maze drawn in blue lines on a black background](https://web.archive.org/web/20220331110035id_/https://cloud-k9b5z9yni.vercel.app/2maze.png)
+
 
 ## Drawing our maze
 

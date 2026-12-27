@@ -19,6 +19,8 @@ imported: true
 
 Welcome! Using Python, with the help of the turtle library, we can create stunning visuals. First, I'm going to present to you the basics of the Python turtle library. Then I’ll share with you how to draw shapes like triangles, stars, and hexagons. Finally, you’ll create your own graphics.
 
+![A spiral of six colours growing out of the middle of a black window](https://web.archive.org/web/20250921043622id_/https://cloud-36kk4uh0h.vercel.app/turtle_benzene_ring.gif)
+
 
 ## Hello, Turtle!
 
@@ -70,6 +72,8 @@ forward(100)
 ```
 
 Click on Run Button. The output of this program will look like this:
+
+![The turtle drawing a square](https://web.archive.org/web/20250921043622id_/https://cloud-36kk4uh0h.vercel.app/square.gif)
 
 
 The instructions in your program tell the "turtle" how to move. The turtle draws a line behind it as it moves. This program draws a square. The steps given to the program are:
@@ -231,6 +235,8 @@ pencil.forward(100)
 turtle.done()
 ```
 
+![The turtle drawing a triangle](https://web.archive.org/web/20250921043622id_/https://cloud-36kk4uh0h.vercel.app/triangle.gif)
+
 
 **Star**<br />
 
@@ -245,6 +251,8 @@ for i in range(50):
 
 turtle.done()
 ```
+
+![The turtle drawing a star](https://web.archive.org/web/20250921043622id_/https://cloud-36kk4uh0h.vercel.app/star.gif)
 
 
 **Hexagon**<br />
@@ -263,6 +271,8 @@ for i in range(num_sides):
 
 turtle.done()
 ```
+
+![The turtle drawing a hexagon](https://web.archive.org/web/20250921043622id_/https://cloud-36kk4uh0h.vercel.app/hexagon.gif)
 
 
 ## Rainbow Benzene

@@ -253,7 +253,7 @@ do {
 ```
 A ```do while``` loop in JavaScript initially runs the ```do``` block, and runs it over and over again until the ```while``` is evaluated false. We use the built-in ```Math.random()``` library to generate a random number from 0-1. We multiply it by our block count to get a number from 0-```blocksX```. ```blocksX``` isn't included, so we don't have to subtract 1. 
 
-The ```while``` means that the ```do``` part repeats until the snake's food is not equivalent to the snake's head because we don't want food spawning there. The two ampersands in the middle (&&) simply mean that left and right conditions have to be true for the whole statement to be true. So if they are both true that means that the food is in fact on the head and the loop repeats. Heres some reference to logical operators:
+The ```while``` means that the ```do``` part repeats until the snake's food is not equivalent to the snake's head because we don't want food spawning there. The two ampersands in the middle (&&) simply mean that left and right conditions have to be true for the whole statement to be true. So if they are both true that means that the food is in fact on the head and the loop repeats. MDN explains the others in [its page on expressions and operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators#logical_operators).
 
 
 Finally, we add 
@@ -329,7 +329,7 @@ This is our ```main()``` function. First it calls ```moveSnake()``` to move the 
 ```javascript
 let repeat = window.setInterval(main, interval);
 ```
-This line starts an interval on the ```window``` object. It repeats the function specified in its first argument and takes a duration in the second argument. Arguments in JavaScript are variables passed to a function. They can be used in a function when otherwise the variable would not be available. The ```repeat``` variable is used to clear the interval too, as seen above. Every ```interval``` miliseconds, ```main()``` will repeat automatically! Here's a small reference:
+This line starts an interval on the ```window``` object. It repeats the function specified in its first argument and takes a duration in the second argument. Arguments in JavaScript are variables passed to a function. They can be used in a function when otherwise the variable would not be available. The ```repeat``` variable is used to clear the interval too, as seen above. Every ```interval``` miliseconds, ```main()``` will repeat automatically!
 
 
 Let's create our ```moveSnake()``` function now. This function moves our snake in ```moveDirection```. Its right here and you should add it after the last bracket of ```main()```:
@@ -356,7 +356,7 @@ This function looks daunting, but trust me, it's not. For example, the first ```
 
 To move the snake, we first need to add the current head object into the body. Then we make a new head, and remove the last body object to make the snake move. ```snakeCoords.B.unshift({ x: snakeCoords.H.x, y: snakeCoords.H.y });``` uses an array's [unshift](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/unshift) method to add an element to the beginning. We create a new object with the snake head's coordinates and add that. Next, we use a ```if/else/else if``` statement to change the head's coordinates in the corresponding direction. If the snake moves up, the canvas coordinates decrease. Therefore we decrease the coords by ```pixelsPerBlock``` meaning one block. 
 
-Finally we use an array's [pop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop) method to remove the last object. Check out these different array methods:
+Finally we use an array's [pop](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/pop) method to remove the last object. MDN has [a list of all the array methods](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#instance_methods).
 
 
 That function is now done, so code this this new function after the closing bracket of the ```moveSnake()``` function:

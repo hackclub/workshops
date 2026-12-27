@@ -511,6 +511,8 @@ createBoard()
 
 You might notice that the cards are not random. So we have to shuffle the `cardArray` every time before creating the board, using the `sort()` method. The [sort()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) method sorts the elements of an array in place and returns the sorted array.
 
+![The memory game with its fruit pairs in the same order twice, not shuffled](https://web.archive.org/web/20250921043632id_/https://cloud-g7cpynxc4.vercel.app/1screenshot_2020-11-11_105448.png)
+
 
 Add the following piece of code just after the `cardArray`, before the constants we created.
 

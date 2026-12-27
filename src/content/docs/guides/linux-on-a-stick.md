@@ -72,6 +72,8 @@ At this moment you will only be able to set 4 GB of storage, but that is normal,
 
 Your config should look something like this:
 
+![Linux Live USB Creator with the USB drive, the ISO and 4090 MB of persistence picked](https://web.archive.org/web/20250822141107id_/https://cloud-3bvdxvlx1-hack-club-bot.vercel.app/00uL8YKH.jpg)
+
 
 Please note: If you are using Unetbootin on Windows, the program will appear unresponsive, and Windows will tell you this. The installation should keep going, unless the program actually did crash. Just be patient, wait at least 20 minutes and the installation should finish.
 
@@ -96,6 +98,8 @@ The first thing to do is boot into Linux from a different drive, then plug in yo
 
 After you unmount, right click again, and click resize. Then resize the partition on your persistent USB drive to the smallest possible size. Also make sure the partition has 0 MiB preceding it, so your new storage partition can use all of the free space.
 
+![The resize window in GParted, with 0 MiB before the partition and the size set to the smallest](https://web.archive.org/web/20250822142257id_/https://cloud-gfib5x5y3-hack-club-bot.vercel.app/0blYp32b.png)
+
 
 Now all we have to do is create a new casper-rw partition instead of a file! We will do this by right clicking on the unallocated space and creating a new partition. Set the file system to ext4, and then label it as `casper-rw`.
 
@@ -110,6 +114,8 @@ Once the setup finishes open a terminal (Ctrl + Alt + T) and type the following 
 `df . -h`
 
 You will see something like this:
+
+![A terminal running df . -h, with 13G under Avail](https://web.archive.org/web/20250822145417id_/https://cloud-4pq4bp0xq-hack-club-bot.vercel.app/0syLOs0h.jpg)
 
 
 Check that under the `Avail` column you see a value similar to the available space of the USB. If you still see 4 GB or similar, repeat the partitioning step.

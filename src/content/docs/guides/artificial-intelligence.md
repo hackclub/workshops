@@ -753,7 +753,7 @@ Here's the edit you just made, if it's not obvious enough.
 
 ### See It In Action!
 
-Now when you refresh the page, you should see the flow come to life:
+Now when you refresh the page, you should see the flow come to life.
 
 Try saying the keyword and Orpheus will say "Hey" back.
 
