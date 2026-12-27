@@ -140,8 +140,6 @@ Explicação: Dentro de nossa função `async`, adicionamos um bloco `try`/`catc
 
 O bloco `catch` irá simplesmente capturar um erro (se houver) e então registrá-lo no console.
 
-![Exemplo de try catch](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-citacoes/img/trycatch.PNG)
-
 Nossa função `async` está completa e agora podemos usar os dados que obtivemos da solicitação da API.
 
 Agora, se dermos uma olhada no valor armazenado dentro de nosso estado, notaremos que é um grande array inteiro consistindo de centenas de objetos contendo aspas!
