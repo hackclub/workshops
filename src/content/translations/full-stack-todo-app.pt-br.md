@@ -16,8 +16,6 @@ Vamos construir algo semelhante a isso. 👇
 
 ![App de Tarefas Final](https://cdn.hackclub.com/019c258c-156e-7069-bf45-453ad59a823c/0todo_app.png)
 
-Confira a [demo ao vivo](https://app-de-tarefas-inicial.vitorvavolizza.repl.co/) e o [código-fonte](https://repl.it/@VitorVavolizza/app-de-tarefas-final#src/App.js).
-
 Este workshop deve levar cerca de uma hora para ser concluído.
 
 ## Pré-requisitos
@@ -29,15 +27,11 @@ Este workshop deve levar cerca de uma hora para ser concluído.
 
 ## Ambiente de Programação
 
-Usaremos o [Repl.it](https://repl.it) para construir nosso projeto. O [Repl.it](https://repl.it) é um editor de código online onde você pode programar em diferentes linguagens sem nenhuma instalação.
+Você precisa do [Node.js](/guides/place-to-code/#nodejs) (em inglês) no seu próprio computador. Crie o projeto com Vite e copie os estilos como explica a [versão em inglês](/guides/full-stack-todo-app/#coding-environment). Lá também estão os ícones do Font Awesome que vamos usar.
 
-Dê um Fork nesse projeto inicial [aqui](https://repl.it/@hcbjcentro/app-de-tarefas-inicial#src/App.js).
+Quando `npm run dev` mostrar o título da página, está pronto para prosseguir.
 
-Ele contém `create-react-app` e `firebase` instalados. Ele também contém todos os estilos necessários para que possamos nos concentrar apenas no React e no Firebase.
-
-Após a instalação, pressione o botão `Run` na parte superior. Se seu projeto estiver assim, está pronto para prosseguir.
-
-![projeto inicial](https://cdn.hackclub.com/019c258b-bca4-73b7-af7b-1b4412c57bfa/0todo-starter-template.png)
+Os arquivos com componentes terminam em `.jsx`: crie `Input.jsx`, por exemplo, sempre que este workshop disser `Input.js`.
 
 ## Criação de um projeto Firebase
 
@@ -84,15 +78,16 @@ Essas são as credenciais do seu aplicativo. Este código ajudará seu projeto a
 
 Certifique-se de copiar a configuração do Firebase do seu aplicativo da web (objeto `firebaseConfig`).
 
-Vá para seu projeto no Repl.it e crie um novo componente, `Firebase.js` dentro da pasta `src`.
+Vá para seu projeto e crie um novo arquivo, `Firebase.js`, dentro da pasta `src`.
 
 No componente `Firebase.js`, importe o módulo `firebase`, que já está instalado, e cole os dados que você copiou do Firebase. Seu arquivo `Firebase.js` ficará assim com **suas chaves de API**.
 
 ```jsx
-import firebase from 'firebase'; // <–– importando firebase
+import firebase from 'firebase/compat/app'; // <–– importando firebase
+import 'firebase/compat/database'; // <–– e o banco de dados
 
 var firebaseConfig = {
-  apiKey: 'AIzaSyCFg0consEutzxGmXo5zxcibJ2-ZUkGRps',
+  apiKey: 'SUA_CHAVE_DE_API',
   authDomain: 'todo-app-9f5a0.firebaseapp.com',
   databaseURL: 'https://todo-app-9f5a0.firebaseio.com',
   projectId: 'todo-app-9f5a0',
@@ -550,7 +545,7 @@ function completarTarefa() {
 
 O código acima atualiza o `feita` no banco de dados.
 
-Clique em `Run` e verifique se está funcionando.
+Vá para o navegador e verifique se está funcionando.
 
 
 Além disso, vamos adicionar um estilo para as tarefas feitas antes de nossa função `completarTarefa()`.
@@ -666,7 +661,7 @@ export default Tarefa
 ```
 
 
-É isso aí, pessoal! Concluímos nosso App de Tarefas. Verifique o código final [aqui](https://repl.it/@VitorVavolizza/app-de-tarefas-final#src/App.js). ✌
+É isso aí, pessoal! Concluímos nosso App de Tarefas. ✌
 
 
 ## Hackeando
@@ -681,14 +676,9 @@ Estes são alguns exemplos para inspirar seu projeto.
 
 * **Exemplo-1**: Um App de Tarefas onde você pode editar a tarefa adicionada, usando [Material UI](https://material-ui.com/) para componentes de estilo.
 
-     [Demo](https://todo-list-app.hcbjcentro.repl.co/). [Código-fonte](https://repl.it/@hcbjcentro/Todo-List-App#src/App.js).
     
 * **Exemplo-2**: Formulário de contato usando React e Firebase.
 
-     [Demo](https://contact-form.hcbjcentro.repl.co/). [Código-fonte](https://repl.it/@hcbjcentro/Contact-form#src/App.js).
-
 * **Exemplo-3**: aplicativo de Lista telefônica (mais entradas para o banco de dados)
-
-     [Demo](https://phonebook.hcbjcentro.repl.co/). [Código-fonte](https://repl.it/@hcbjcentro/phonebook#build/index.html).
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

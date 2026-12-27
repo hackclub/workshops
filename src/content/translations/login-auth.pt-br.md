@@ -16,13 +16,6 @@ Seu resultado final será algo assim 👇
 
 ![live gif](https://cdn.hackclub.com/01a2b5c9-d9b3-7a6e-a1c2-63fa0a274527/logingif0.gif)
 
-[Dá uma olhada na versão final!](https://tela-login-segura.biel42.repl.co/)
-
-Você pode testar o site de demonstração usando as seguintes credenciais:
-
-- Email: `login@autenticado.com`
-- Senha: `senha123`
-
 ### Começando 🚀
 
 Para começar, você precisará ter conhecimento básico de:
@@ -115,19 +108,13 @@ Em seguida, clique em `Adicionar usuário` e adicione um `e-mail` e uma `senha` 
 
 ##  Projetando uma página web 🖊️
 
-Primeiro, você precisa criar um ambiente de desenvolvimento. Sugiro que você use [Repl.it](https://repl.it), pois ele define tudo para você com apenas um clique.
-
-Para começar, vá para [https://repl.it/languages/html](https://repl.it/languages/html).
-
-Você verá algo parecido com isso 👇
-
-<a href="https://repl.it/languages/html" target="_blank"><img src="https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/login_auth/../login-seguro/img/firebase-13.png" alt="página do Repl" ></a>
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 ### Hora de Codar </>
 
 #### HTML
 
-Quando você der uma olhada no arquivo `index.html` em sua repl, você verá a tag `<html>` que é a raiz do arquivo HTML. Dentro da tag `<html>`, você verá a tag `<body>`. Este é o corpo principal do arquivo HTML e contém todo o conteúdo da nossa página web.
+Quando você der uma olhada no arquivo `index.html`, você verá a tag `<html>` que é a raiz do arquivo HTML. Dentro da tag `<html>`, você verá a tag `<body>`. Este é o corpo principal do arquivo HTML e contém todo o conteúdo da nossa página web.
 
 Você também encontrará linhas como:
 
@@ -209,11 +196,11 @@ Como você pode ver, ambas as divisões (`<div>`) estão sendo exibidas na mesma
 
 Para isso, você precisa usar o JavaScript. Mas antes de continuar, se lembra de ter salvo algumas linhas de código JavaScript do Firebase? Elas devem ser algo parecido com isto:
 ```html
-<script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script>
   // Your web app's Firebase configuration
   var firebaseConfig = {
-    apiKey: 'AIzaSyAVNeXl4cBro95I3dFWMaiT2rI88sqyBtc',
+    apiKey: 'SUA_CHAVE_DE_API',
     authDomain: 'loginauth-12.firebaseapp.com',
     databaseURL: 'https://loginauth-12.firebaseio.com',
     projectId: 'loginauth-12',
@@ -229,24 +216,24 @@ Para isso, você precisa usar o JavaScript. Mas antes de continuar, se lembra de
 Se liga que essa parte é **importante**, veja a primeira linha do código:
 
 ```html
-<script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 ```
 
-essa linha retorna um erro, pois só carrega a biblioteca do Firebase. Então, para isso, acrescente a linha abaixo em cima da primeira linha.
+Essa linha só carrega a parte principal do Firebase. Também precisamos da parte que faz o login, então acrescente a linha abaixo logo depois da primeira linha.
 
 ```html
-<script src="https://www.gstatic.com/firebasejs/4.8.1/firebase.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 ```
 
 Depois de adicionar essa linha, seu código deve ficar asssim: 
 
 ```html
-<script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-app.js"></script>
-<script src="https://www.gstatic.com/firebasejs/4.8.1/firebase.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
 <script>
   // Configuração do seu aplicativo no Firebase
   var firebaseConfig = {
-    apiKey: 'AIzaSyAVNeXl4cBro95I3dFWMaiT2rI88sqyBtc',
+    apiKey: 'SUA_CHAVE_DE_API',
     authDomain: 'loginauth-12.firebaseapp.com',
     databaseURL: 'https://loginauth-12.firebaseio.com',
     projectId: 'loginauth-12',
@@ -283,12 +270,12 @@ Aqui está seu código HTML final:
       <h3>AEEEEEEE! Você entrou com sucesso usando o Firebase 🎉🎉🎉</h3>
       <button onclick="sair()">Sair</button>
     </div>
-    <script src="https://www.gstatic.com/firebasejs/7.19.1/firebase-app.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/4.8.1/firebase.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
     <script>
       // Configuração do seu aplicativo no Firebase
       var firebaseConfig = {
-        apiKey: 'AIzaSyAVNeXl4cBro95I3dFWMaiT2rI88sqyBtc',
+        apiKey: 'SUA_CHAVE_DE_API',
         authDomain: 'loginauth-12.firebaseapp.com',
         databaseURL: 'https://loginauth-12.firebaseio.com',
         projectId: 'loginauth-12',
@@ -306,7 +293,7 @@ Aqui está seu código HTML final:
 
 #### JavaScript
 
-O javaScript está no arquivo `script.js` presente no seu repl logo abaixo do arquivo `index.html`. O JavaScript se trata da lógica da sua página web.
+O javaScript está no arquivo `script.js` ao lado do arquivo `index.html`. O JavaScript se trata da lógica da sua página web.
 
 Aqui você só tem que escrever uma pequena quantidade de código JavaScript porque o Firebase tem alguns métodos pré-definidos para autenticação. Dá uma olhada na [Documentação Firebase sobre autenticação web](https://firebase.google.com/docs/auth/web/start) para mais informações.
 
@@ -518,15 +505,13 @@ body {
 }
 ```
 
-Desta forma, você pode adicionar estilos às suas divs, ids e a página web inteira. Inspecione meu [arquivo CSS](https://repl.it/@biel42/tela-login-segura#style.css) para entender melhor.
+Desta forma, você pode adicionar estilos às suas divs, ids e a página web inteira.
 
 Você pode selecionar cores diferentes usando um [selecionador de cores](https://www.google.com/search?q=color+picker) para dar a sua página da web um visual colorido e legal.
 
 Se você precisar de ajuda com relação às várias palavras-chave usadas no CSS, você pode consultar a [documentação CSS (em inglês)](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference). `Dica: no canto superior direito existe um selecionador de idioma`
 
 Boaaaa 🎊! Você concluiu!!
-
-Dê uma olhada no [código final](https://repl.it/@biel42/tela-login-segura).
 
 ## Uhuuuuuuuuuuuu!🎉
 
@@ -547,21 +532,19 @@ Aqui estão alguns exemplos 👇
 - Recurso de `Login anônimo` para que um usuário possa visitar a página sem fazer login.
 
 
-### ⭐ Exemplos com código
+### ⭐ Como fazer cada um
 
 #### Criar conta
 
 Neste recurso, você pode digitar um e-mail e senha de sua escolha e clicar em `criar uma conta`.
 
-- [Exemplo Live](https://login-criar-usuario.biel42.repl.co/)
-- [Código](https://repl.it/@biel42/login-criar-usuario)
+O método é [`createUserWithEmailAndPassword`](https://firebase.google.com/docs/auth/web/password-auth#create_a_password-based_account).
 
 #### Verificação por e-mail
 
 Neste recurso, você pode enviar um e-mail de verificação para verificar sua conta após o login.
 
-- [Exemplo live](https://login-com-verificacao-email.biel42.repl.co/)
-- [Código](https://repl.it/@biel42/login-com-verificacao-email)
+O método é [`sendEmailVerification`](https://firebase.google.com/docs/auth/web/manage-users#send_a_user_a_verification_email).
 
 #### Login Anônimo
 
@@ -571,7 +554,6 @@ Neste recurso, você pode entrar anonimamente sem digitar um e-mail ou senha.
 `Authentication  > Sign-in method > Anônimo`
 ![firebase anonimo](https://cdn.hackclub.com/01a2b5c9-e6f6-7d91-a95a-deccaa764ecb/firebase-17.png)
 
-- [Exemplo live](https://login-anonimo.biel42.repl.co/)
-- [Código](https://repl.it/@biel42/login-anonimo)
+O método é [`signInAnonymously`](https://firebase.google.com/docs/auth/web/anonymous-auth).
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

@@ -10,17 +10,13 @@ authors:
 
 En este taller, ¡construiremos un clicker game! Al finalizar, tendrás un juego como este y aprenderás React en el camino.
 
-[Demo en vivo](https://finished-clicker-game.jasonantwiappah.repl.co/)
-<br>
-[Código final](https://repl.it/@JasonAntwiAppah/finished-clicker-game#src/App.js) 
+[Demo en vivo](/demos/clicker-game/) · [Código final](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/final)
 
 ![Captura de pantalla de una página con fondo rojo y un número en el centro](https://cdn.hackclub.com/019c258d-94a1-7cff-bd6a-a2ffb8345271/0clicker.gif)
 
 ## Empezando
 
-Usaremos [Repl.it](http://repl.it) para escribir nuestro código. Abre la [plantilla de inicio aquí](https://replit.com/@davidballezaa/clicker-game-starter-spanish) y da clic en el botón de 'Fork' (está en la parte superior de tu pantalla). Ahora da clic en 'Run' y deberías ver algo como esto. No te preocupes si ves advertencias en la consola - lo arreglaremos más tarde.
-
-![Captura de pantalla del clicker game abierto en el editor de repl.it](https://cdn.hackclub.com/019c258d-9455-7aff-84ca-3d0eb815656b/0untitled.png)
+Abre el [proyecto inicial en StackBlitz](https://stackblitz.com/github/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/starter), que lo ejecuta todo en tu navegador, y da clic en **Fork** para guardar tu propia copia. Usa [Vite](https://vite.dev) en lugar de Create React App, así que algunos archivos se llaman distinto de los que ves aquí: `App.js` es `App.jsx`, `index.js` es `main.jsx`, y no hay `serviceWorker.js`.
 
 Si ves una pantalla roja con texto blanco en el centro, ¡estás listo para continuar! Por ahora, nuestro juego no hace demasiado - si le damos clic a la pantalla o presionamos cualquier tecla, no pasa nada.  
 
@@ -28,7 +24,7 @@ Si ves una pantalla roja con texto blanco en el centro, ¡estás listo para cont
 
 Ahora echemos un vistazo a los archivos que tenemos. 
 
-- En la raíz de nuestro repl, tenemos `package.json` y `yarn.lock` - estos 2 archivos contienen todos los paquetes que nuestro proyecto necesita para funcionar, incluyendo a React.
+- En la raíz de nuestro proyecto, tenemos `package.json` y `yarn.lock` - estos 2 archivos contienen todos los paquetes que nuestro proyecto necesita para funcionar, incluyendo a React.
 - Luego, la carpeta `public` incluye el archivo HTML en el que nuestro juego será renderizado, favicons (los pequeños íconos en la parte superior de cada pestaña de tu navegador) y otros archivos que no hurgaremos por ahora.
 - Ahora inspeccionemos los archivos dentro de `src`. `serviceWorker.js` nos da acceso a un "service worker", que nos sirve para usar funcionalidades como notificaciones push y soporte offline, pero podemos dejar este archivo a un lado porque no usaremos ninguna de esas funcionalidades en este taller. Si quieres aprender más de service workers, da clic en este link del [sitio de Fundamentos Web de Google](https://developers.google.com/web/fundamentals/primers/service-workers).
 - `App.css` e `index.css` son archivos CSS - ahí, podemos cambiar el estilo de nuestra página. La mayoría de nuestros estilos se encuentran en `App.css`.
@@ -82,7 +78,7 @@ setVariable("diferente valor")
 console.log(variable) // imprime "diferente valor"
 ```
 
-Es totalmente normal si eso no tuvo nada de sentido. Veamos otro ejemplo antes de usar este hook en nuestro código. Si así lo deseas, puedes correr este ejemplo en tu repl - solo asegúrate de deshacer los cambios cuando acabes.
+Es totalmente normal si eso no tuvo nada de sentido. Veamos otro ejemplo antes de usar este hook en nuestro código. Si así lo deseas, puedes correr este ejemplo en tu proyecto - solo asegúrate de deshacer los cambios cuando acabes.
 
 <details>
 
@@ -163,13 +159,13 @@ document.addEventListener("keydown", () => {setCount(0)}, false);
 
 Básicamente, esto usará nuestra función `setCount` para asignar `count` a 0 cada vez que el navegador detecte que una tecla ha sido presionada. ¡Cercioremos que todo funciona!
 
-Si corres tu repl, ¡deberías de ver todo funcionando!
+Si miras la vista previa, ¡deberías de ver todo funcionando!
 
 ## Yyyyy... ¡Acabamos!
 
 ¡Hurra! ¡Todo funciona! Aquí hay algunas ideas que puedes usar para cambiar tu juego:
 
 - Cambia el color de fondo cada que des clic o cuando llegues a cierto puntaje (pista: ¡mira el ejemplo de arriba!)
-- Agrega sonidos cada que des clic (checa el [hook `use-sound` aquí](https://github.com/joshwcomeau/use-sound), y échale un vistazo a [este ejemplo](https://repl.it/@JasonAntwiAppah/finished-clicker-game-with-sound))
+- Agrega sonidos cada que des clic (checa el [hook `use-sound` aquí](https://github.com/joshwcomeau/use-sound))
 - Crea una [calculadora de clics por segundo (CPS)](https://cpstest.org/)
 - Edita `App.css` para cambiar completamente el estilo y darle a tu juego una temática, como [este juego de cookie clicker](https://orteil.dashnet.org/cookieclicker/)

@@ -56,7 +56,7 @@ Tip de JSX: cuando estás pasando un valor string (texto) como prop, puedes usar
 
 Hasta ahora, solo hemos estado hablando de React. [Next.js](https://nextjs.org) es un framework para hacer más fácil la construcción de sitios web basados en React. Se encarga de la configuración necesaria para el uso de múltiples páginas, empezar un servidor y de varias otras cuestiones complejas. [Un montón](https://nextjs.org/showcase/) de grandes compañías lo usan—incluso está presente en partes de GitHub.
 
-Has estado leyendo por tiempo suficiente; abramos tu entorno de desarrollo. Empieza con una plantilla súper simple en [Glitch](https://glitch.com): ve a [https://glitch.com/~hackclub-next-starter](https://glitch.com/~hackclub-next-starter), da clic en “Remix” y puedes comenzar. Da clic en “Show” para ver el sitio en vivo (tomará un momento en correr por ser la primera vez).
+Has estado leyendo por tiempo suficiente; abramos tu entorno de desarrollo. Necesitas [Node.js](/guides/place-to-code/#nodejs) (en inglés) en tu propia computadora. Crea el proyecto con las opciones que explica la [versión en inglés](/guides/nextjs-starter/#nextjs), ejecuta `npm run dev` y abre `http://localhost:3000` para ver el sitio.
 
 En nuestro proyecto, hay dos archivos importantes:
 

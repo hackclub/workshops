@@ -10,11 +10,7 @@ authors:
 
 Aposto que você já usou um cronômetro muitas vezes, seja para corridas ou apenas para se divertir! Você já se perguntou como seria legal se construíssemos nosso próprio cronômetro? Bem, hoje, vamos construir juntos um cronômetro simples e bonito!
 
-<a href="https://cronometro.biel42.repl.co/" target="_blank">
-<img src="https://cdn.hackclub.com/01a2b5ca-087c-7f12-bb47-8115dac98789/project.png">
-</a>
-
-Aqui está o [código fonte](https://repl.it/@biel42/cronometro#index.html) e a [demonstração ao vivo](https://cronometro.biel42.repl.co/).
+![O cronômetro pronto](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/cronometro/img/project.png)
 
 ## Parte 1:  Pré-requisitos
 
@@ -26,17 +22,9 @@ Você deve ter um conhecimento básico de:
 
 ## Parte 2: Configuração
 
-### Configurando seu ambiente de código no Repl.it
+### Configurando seu ambiente de código
 
-O [Repl.it](https://repl.it) é um editor de código online. Você não precisa usar o Repl.it, mas sugiro que use, uma vez que ele configura tudo para você e não é necessário instalar nada.
-
-Além disso, preparei um código inicial para que você possa começar. Basta ir [aqui](https://repl.it/@biel42/Cronometro-Codigo-Inicial) e seu ambiente de de desenvolvimento irá iniciar em segundos ;)!
-
-Você deve ver algo como parecido com isto:
-
-![Starter Code](https://cdn.hackclub.com/01a2b5ca-0524-777c-99f3-326db6a00479/0image.png)
-
-Clique no botão **FORK** na parte superior para começar a editar!
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três. O código inicial está na [versão em inglês](/guides/stopwatch/#1-starter-code).
 
 ## Parte 3: Construindo o projeto
 
@@ -63,7 +51,7 @@ Dentro da div `principal`, adicionaremos uma tag `<p>` com uma classe de `tempo`
 </p>
 ```
 
-Se você clicar **RUN**, verá que construímos um layout básico do nosso cronômetro!
+Se você abrir a página, verá que construímos um layout básico do nosso cronômetro!
 
 ![Layout Básico](https://cdn.hackclub.com/01a2b5ca-05b8-7a05-a589-d89a551e0d49/1image.png)
 
@@ -100,7 +88,7 @@ Este é nosso código até agora:
 ```
 
 
-E isto é o que você verá quando clicar em **RUN**.
+E isto é o que você verá quando atualizar a página.
 
 ![Saída esperada após escriver todo o código html](https://cdn.hackclub.com/01a2b5ca-0670-754c-8671-3bdd52df6491/2image.png)
 
@@ -229,7 +217,7 @@ function iniciar() {
 }
 ```
 
-Agora se você clicar em **RUN** e depois se pressionar o botão `INICIAR`, nada acontece porque não chamamos essa função.
+Agora se você atualizar a página e pressionar o botão `INICIAR`, nada acontece porque não chamamos essa função.
 
 Para isso, voltaremos ao nosso arquivo `index.html`. Adicionaremos um atributo `onclick` a nossos botões para chamar nossas funções.
 
@@ -323,7 +311,7 @@ function minutos() {
 }
 ```
 
-Agora de **RUN** no projeto, clique no botão INICIAR e voilà! 
+Agora atualize a página, clique no botão INICIAR e voilà! 
 
 Agora, temos apenas 2 últimas funções para implementar e estamos prontos! Elas são a função `parar()` e a função `resetar()`.
 
@@ -445,25 +433,11 @@ Aqui está o projeto finalizado:
 
 ## Parte 4: Final
 
-Se você ainda não criou uma conta no repl.it, faz lá, rapidão para salvar essa maravilhosa peça de arte que você acabou de criar!
-
 Aqui estão algumas coisas que você pode fazer:
 
 1. Tente acrescentar horas em nosso cronômetro.
 2. Tente mudar o botão INICIAR para exibir RESUMIR/VOLTAR sempre que alguém clicar em PARAR.
 3. Faça os milissegundos como 3 dígitos em vez de 2!
 4. Tente adicionar voltas em nosso cronômetro que serão exibidas quando alguém clicar em PARAR.
-
-Aqui estão mais alguns exemplos para você:
-
-1. [Cronômetro com horas](https://repl.it/@FaisalSayed1/Stopwatch-with-hours).
-2. [Cronômetro com 3 dígitos milissegundos](https://repl.it/@FaisalSayed1/Stopwatch-with-3-digit-milliseconds).
-3. [Cronômetro com botão de INICIAR dinâmico](https://repl.it/@FaisalSayed1/Stopwatch-with-dynamic-start-button).
-
-Construído por Hack Clubbers:
-
-1. [Adrian](https://stopwatch.loboadrian.repl.co/)
-2. [Tanishq](https://rundowncompassionatepassword.tanishqsoni.repl.co/)
-3. [Eric Zhu](https://frivolousshimmeringblock.ericzhu7.repl.co/)
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

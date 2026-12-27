@@ -14,8 +14,6 @@ Aqui está como ficará a versão final:
 
 ![app final](https://cdn.hackclub.com/01a2b5ca-dbad-7cfd-95e9-c13f74f3a2e9/final.PNG)
 
-O [código fonte](https://repl.it/@hcbjcentro/app-do-tempo) e a [demo](https://app-do-tempo.hcbjcentro.repl.co/) estão aqui.
-
 Ao final deste workshop, você terá aprendido como usar as APIs da web, e você poderá expandi-lás ainda mais criativamente em projetos futuros. Você também aprenderá alguns fundamentos do JavaScript, bem como alguns bons truques de CSS para fazer belos designs.
 
 ## 1. Pré-requisitos
@@ -24,15 +22,9 @@ Conhecimento básico de HTML, CSS e Javascript/JSON.
 
 Se você não conhece nenhum dos conceitos acima, não se preocupe! Este workshop irá guiá-lo através desses conceitos.
 
-## 2. Montagem do projeto no Repl.it
+## 2. Montagem do projeto
 
-Vamos usar o [Repl.it](https://repl.it) para este workshop. O Repl.it é um poderoso editor de código colaborativo on-line.
-
-Comece criando um [novo projeto HTML/CSS no repl.it](https://repl.it/languages/html).
-
-Você deve ver três arquivos: `index.html`, `style.css`, e `script.js`.
-
-![tela no repl.it](https://cdn.hackclub.com/01a2b5ca-e3b5-7536-9117-ed7200e8d83c/inicio.PNG)
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 ## 3. Criando o esqueleto do app
 
@@ -584,7 +576,7 @@ function mostrarTempo(detalhes) {
 
 Uhuuu! Terminamos de programar nosso aplicativo meteorológico e ele está pronto para ser usado.
 
-Para ver o resultado, clique no botão verde `Run` no topo do seu projeto.
+Para ver o resultado, atualize a página.
 
 ![app](https://cdn.hackclub.com/01a2b5ca-ef65-7b76-9157-ecc91f1ffd37/run.gif)
 
@@ -600,11 +592,11 @@ Aqui estão algumas coisas que você deve considerar para melhorar seu conhecime
 
 - Adicione uma `seta para a direita` dos [ícones do font-awesome](https://fontawesome.com/v4.7.0/icons/) que quando clicada mostra os detalhes em vez de pressionar `Enter`. (Algumas práticas básicas de JS)
 
-## Exemplos de Projetos Hackeados
+## Ideias
 
-1. [Projeto](https://app-do-tempo-1.hcbjcentro.repl.co/) incluindo outros detalhes do API como umidade, pressão, etc.
+1. Mostre outros detalhes da API, como umidade, pressão, etc.
 
-2. [Projeto](https://app-do-tempo-2.hcbjcentro.repl.co/) com alguns ícones baseados no tipo de clima do local.
+2. Adicione ícones baseados no tipo de clima do local.
 
 Por último, mas não menos importante, seja o mais criativo e dinâmico quanto possível. Isto é apenas um começo e tenho certeza de que após este workshop você criará projetos impressionantes.
 

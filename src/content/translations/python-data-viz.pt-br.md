@@ -108,7 +108,7 @@ Esta linha mostrará o gráfico e os pontos que traçamos, basicamente dando ao 
 * *`plt.show()` -> mostra a saída do gráfico.*
 * *`plt.plot(x, y)` -> insere os pontos.*
 
-Clique no botão Run próximo ao topo de sua janela.
+Execute o programa com `python main.py` no terminal.
 
 **Você deve ver algo parecido com isto...**
 
@@ -137,7 +137,7 @@ plt.show()
 
 O código acima nomeia cada uma das barras (define os eixos x e y), cria valores aleatórios de Y usando `` `random.randint ()` ``, insere nossos pontos e mostra o gráfico!
 
-Ao clicar no botão Run novamente, você verá algo assim:
+Ao executar o programa novamente, você verá algo assim:
 
 **![gráfico de barras](https://cdn.hackclub.com/019c258d-4362-7660-87ae-2cce016c4720/0image_from_ios.jpg)**
 

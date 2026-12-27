@@ -15,28 +15,13 @@ Ele ficará parecido com este site:
 
 ![](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/personal_website/img/dino_site.png)
 
-Aqui está a [demonstração ao vivo][final_live_demo] e [código final][final_code] (veja `index.html` e `style.css`).
-
 Este workshop deve levar cerca de 45 minutos.
-
-[final_live_demo]:https://Website-Pessoal.hcbjcentro.repl.co
-[final_code]:https://website-pessoal.hcbjcentro.repl.co/
 
 ## Parte I: Configuração
 
-### Preparando-se para iniciar no Repl.it
+### Preparando-se para programar
 
-O [Repl.it](https://repl.it) é um editor de código online. É similar ao Google Docs, mas tem algumas características importantes que o tornam muito melhor para digitação de código do que um editor de texto regular.
-
-Para começar, vá para [https://repl.it/languages/html](https://repl.it/languages/html). 
-
-Clique no botão "Sign Up" no canto superior direito.
-
-![Campos para fazer login](https://cdn.hackclub.com/019c5a96-1cc7-7c0c-bbc6-b5f74ec4b60c/image.png)
-
-Seu ambiente de codificação será gerado em apenas alguns segundos!
-
-![Texto dentro de um editor de código](https://cdn.hackclub.com/019c5a96-2809-7c9d-bdf1-5c13da7e2d01/image.png)
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 ## Parte II: O arquivo HTML
 
@@ -46,9 +31,7 @@ HTML significa Hypertext Markup Language (Linguagem de marcação de hipertexto)
 
 Você deve ter o arquivo `index.html` aberto, e um monte de texto com símbolos `<` & `>`. Isso é HTML!
 
-![Texto dentro de um editor de código](https://cdn.hackclub.com/019c5a96-21ee-7304-b834-3362d818fc21/image.png)
-
-O Repl.it nos dá algum código para começar, mas vamos começar do zero. Vá em frente e apague tudo no arquivo `index.html` e então **digite** o seguinte: 
+Talvez já exista algum código, mas vamos começar do zero. Vá em frente e apague tudo no arquivo `index.html` e então **digite** o seguinte: 
 
 ```html
 <!DOCTYPE html>
@@ -73,7 +56,7 @@ O `<!DOCTYPE html>` diz ao navegador qual versão do HTML deve esperar. Por ser 
 
 ### 2) Pré-visualização da página
 
-Vamos conferir como é o nosso arquivo HTML na visualização ao vivo! Para fazer isso, clique no botão **Run** acima do editor ou pressione <kbd>Ctrl</kbd> + <kbd>Enter</kbd> (<kbd>Command</kbd> + <kbd>Enter</kbd> em Mac).
+Vamos conferir como é o nosso arquivo HTML! Salve o arquivo e abra-o no navegador, ou olhe a visualização se você usa um editor online.
 
 ![Um botão verde](https://cdn.hackclub.com/019c5a96-2464-760a-ac12-40b9c786561f/image.png)
 
@@ -153,7 +136,7 @@ Vá em frente e adicione isso ao seu `index.html` agora. Coloquei minha foto ant
 
 ![dinossauro lendo um livro](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/personal_website/img/no_css.PNG)
 
-Lembre-se, você precisa dar **Run** em seu programa toda vez que quiser ver seu website atualizado.
+Lembre-se, você precisa atualizar a página toda vez que quiser ver seu website atualizado.
 
 Embora nosso website tenha um pouco de texto e exista na _internet_, ainda não terminamos. Nossa página na internet é totalmente funcional, mas precisa de um pouco de ajuda no departamento de "estilo". Não se preocupe. O CSS permitirá que você manipule o estilo de sua página para todas as suas necessidades.
 
@@ -239,7 +222,7 @@ body {
 }
 ```
 
-Agora certifique-se de apertar **Run** para obter a versão mais recente de seu site. 
+Agora certifique-se de atualizar a página para obter a versão mais recente de seu site. 
 
 Ah, é realmente bonito de se ver.
 
@@ -247,13 +230,7 @@ Ah, é realmente bonito de se ver.
 
 ## Parte IV: Publicação
 
-Basta clicar no nome atual e depois em `name`.
-
-![Botão Editar para alterar o nome de um projeto](https://cdn.hackclub.com/019c5a96-1ce5-7dc3-94a2-f6528bad2182/image.png)
-
-Assim que estiver satisfeito com o nome que lhe deu, pressione <kbd>Enter</kbd> para confirmar suas alterações.
-
-E assim seu site agora está publicado no domínio `NOMEDOPROJETO.NOMEDOUSUARIO.repl.co` na internet para todos os seus amigos verem!
+Seu site está pronto para todos verem. [Coloque sua página online](/guides/place-to-code/#put-your-page-online) (em inglês) e compartilhe o link com seus amigos. É grátis!
 
 ![Duas pessoas cantando e se movendo de um lado para o outro dentro de um carro](https://raw.githubusercontent.com/hackclub/hackclub/main/workshops/personal_website/img/celebrate_rush_hour.gif)
 

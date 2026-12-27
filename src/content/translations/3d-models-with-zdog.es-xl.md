@@ -12,15 +12,13 @@ En algún punto todos hemos querido crear modelos en 3D, y aunque suene complica
 
 ![Ejemplos](https://cdn.hackclub.com/019c258b-0c84-777d-8a7a-ffab6e9c0a46/0large.gif)
 
-Aquí hay un [demo en vivo](https://repl.it/@wollygfx/Hack-Club-logo) de lo que vamos a hacer, también puedes encontrar el código final ahí. de lo que vamos a hacer, tambien puedes encontrar el codigo final ahi.
-
 ![Hack Club logo 3D](https://cdn.hackclub.com/019c258d-0e86-76a1-9f41-1806570834bb/0screen_recording_2020-10-21_at_7.00.53_am.gif)
 
 ## Configuración
 
 Este taller requiere de unos conocimientos básicos en los siguientes lenguajes de programación: HTML y JavaScript. ¡No te preocupes si te quedas atascado en algún punto del taller, todo está explicado de la mejor manera posible!
 
-Para este taller utilizaremos [Repl.it](https://repl.it), clic [aquí](https://repl.it/languages/html) para crear un entorno de programación para este taller.
+Necesitas tres archivos: `index.html`, `style.css` y `script.js`. [Prepara una página web](/guides/place-to-code/#a-web-page) (en inglés), en el navegador o en tu propia computadora, para tener los tres.
 
 ![Configuración](https://cdn.hackclub.com/019c258b-2182-7a94-b4a7-fe309517c8e0/0image.png)
 
@@ -118,7 +116,7 @@ ws.updateRenderGraph()
 
 Este código actualiza y renderiza la clase de nivel superior **Zdog.illustration** que declaramos en la primera variable, así que asegúrate de colocar el nombre correcto de la variable para que funcione.
 
-Ahora, dale clic al botón **Run** para ver que pasa…
+Ahora, actualiza la página para ver que pasa…
 
 ![Imagen renderizada](https://cdn.hackclub.com/019c258b-07cc-7a0e-b74b-e62767f59104/0image.png)
 
@@ -150,7 +148,7 @@ Explicación:
 4. `requestAnimationFrame(animatemodel)` esto es como un bucle, básicamente hace que la figura rote todo el tiempo creando fotogramas.
 5. `animateModel()` llama la función que acabamos de crear.
 
-Ahora, dale clic al botón **Run** de nuevo
+Ahora, actualiza la página de nuevo
 
 ![Modelo animado](https://cdn.hackclub.com/019c258b-0a13-7aff-94c2-81114c996c31/0screen_recording_2020-10-03_at_7.31.47_pm.gif)
 
@@ -166,7 +164,7 @@ Si quieres intentar crear modelos 3D complejos, necesitaras utilizar muchas figu
 
 Crear múltiples figuras es muy fácil, es tan simple como crear varias figuras y juntarlas hasta obtener lo que quieras. Sin embargo, la parte difícil es colocar las figuras en el lugar correcto para que nuestra figura se vea bien. Podemos hacer esto utilizando la propiedad `"translate"`. ¡Miremos como funciona!
 
-Para este ejemplo, crearé el logo de Hack Club, ¡pero tú puedes crear lo que quieras! Clic [aquí](https://repl.it/@wollygfx/Hack-Club-logo) para ver el código final.
+Para este ejemplo, crearé el logo de Hack Club, ¡pero tú puedes crear lo que quieras!
 
 Primero, vamos a cambiar la clase (class) del elemento `<canvas>` que creamos en nuestro documento HTML. La reemplazaremos por `hackclub`, esa será su nueva clase. Así debería verse ahora:
 
@@ -213,7 +211,7 @@ new Zdog.Box({
 4. Como mencioné previamente, la propiedad `stroke`  nos permite darle a la figura un efecto redondeado.
 5. La propiedad `translate` mueve la figura -18 dentro de la coordenada z. La coordenada z es la coordenada para la tercera dimensión; puedes interpretar esto como si estuviéramos moviendo la figura hacia atrás dentro de un espacio virtual.
 
-Cuando damos clic al botón **Run**, obtendremos esto:
+Cuando actualizamos la página, obtendremos esto:
 
 ![Cuadrado rojo](https://s2.gifyu.com/images/hc-rotate.gif)
 

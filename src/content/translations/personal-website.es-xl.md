@@ -14,22 +14,13 @@ Se verá algo similar a esto:
 
 ![dinosaurio leyendo un libro](https://cdn.hackclub.com/019c5ac3-f695-7564-9125-68e949665463/dino_site.png)
 
-Aquí se encuentra el [demo en vivo][final_live_demo] y el [código final][final_code] (mirar `index.html` y `style.css`).
-
 Este taller debería durar aproximadamente unos 45 minutos.
-
-[final_live_demo]: https://website--prophetorpheus.repl.co
-[final_code]: https://repl.it/@prophetorpheus/website
 
 ## Parte I: Configuración
 
-### Preparándose para "repl it" en Repl.it
+### Preparándose para programar
 
-[Repl.it](https://repl.it) es un editor de código en línea. Es similar a Google Docs, pero tiene algunas características importantes que lo hacen mucho mejor para escribir código que un editor de texto normal.
-
-Para empezar, ve a [https://repl.it/languages/html](https://repl.it/languages/html). ¡Tu entorno de codificación se activará en solo unos segundos!
-
-![Texto dentro de un editor de código](https://cdn.hackclub.com/019c5ac3-f6b2-7ae9-9d9d-d86410d974ba/html_repl.png)
+Necesitas tres archivos: `index.html`, `style.css` y `script.js`. [Prepara una página web](/guides/place-to-code/#a-web-page) (en inglés), en el navegador o en tu propia computadora, para tener los tres.
 
 ## Parte II: El archivo HTML
 
@@ -39,9 +30,7 @@ HTML son las siglas de Hypertext Markup Language (Lenguaje de Marcado de Hiperte
 
 Deberías tener abierto el archivo `index.html` y un montón de texto con símbolos `<` & `>` . ¡Eso es HTML!
 
-![Texto dentro de un editor de código](https://cdn.hackclub.com/019c5ac3-f6b2-7ae9-9d9d-d86410d974ba/html_repl.png)
-
-Repl.it nos da un poco de código para empezar, pero nosotros vamos a comenzar desde cero. Continúa y elimina todo en el archivo `index.html` y luego **escribe** adentro el siguiente código. **NO COPIES Y PEGUES.**
+Quizá ya haya un poco de código, pero nosotros vamos a comenzar desde cero. Continúa y elimina todo en el archivo `index.html` y luego **escribe** adentro el siguiente código. **NO COPIES Y PEGUES.**
 
 ```html
 <!DOCTYPE html>
@@ -65,11 +54,7 @@ HTML funciona almacenando información dentro de etiquetas. `<html></html>` es u
 
 ### 2) Previsualizando la Página
 
-¡Veamos cómo se ve nuestro archivo HTML en una vista previa en vivo! Para hacer esto, da clic en el botón **Run**  encima del editor o presiona <kbd>Ctrl</kbd> + <kbd>Enter</kbd> (<kbd>Command</kbd> + <kbd>Enter</kbd> en Mac).
-
-![Un botón verde y un botón gris uno al lado del otro.](https://cdn.hackclub.com/019c5ac4-f21f-7156-b4d7-42850d50e991/run.png)
-
-A partir de ahí, la vista previa en vivo a la derecha del editor debería mostrar cómo se ve tu sitio web. Si deseas verlo en una nueva pestaña, la URL que se encuentra arriba de la vista previa del sitio web es la URL activa de tu sitio web.
+¡Veamos cómo se ve nuestro archivo HTML! Guarda el archivo y ábrelo en tu navegador, o mira la vista previa si usas un editor en línea. Actualiza la página cada vez que cambies tu código.
 
 ![Imagen de la URL de un sitio web](https://cdn.hackclub.com/019c5ac3-f5fd-7fba-a239-1bfebaa3e0d4/url.png)
 
@@ -237,29 +222,13 @@ body {
 }
 ```
 
-Ahora asegúrate de **Correr** tu programa para obtener la versión más reciente de tu sitio web. Ah, es realmente hermoso de contemplar.
+Ahora asegúrate de actualizar la página para obtener la versión más reciente de tu sitio web. Ah, es realmente hermoso de contemplar.
 
 ![Niños celebrando](https://cdn.hackclub.com/019c5ac3-f62a-7708-a4c1-59c8ba6222b9/celebrate_harry_potter.gif)
 
 ## Parte IV: Publicación
 
-Para poder guardar tu sitio web y ser capaz de volver a él en el futuro, deberás crear una cuenta en Repl.it.
-
-Para crear una cuenta, da clic en el mensaje de registro (sign up) en la esquina superior derecha.
-
-![Campos de entrada para iniciar sesión](https://cdn.hackclub.com/019c5ac3-f5cd-79f4-a034-25ee45e2108d/signup.png)
-
-Una vez que hayas completado los campos (o te hayas registrado con otra cuenta), continúa y da clic en el enlace que te enviaron por correo electrónico.
-
-![Correo electrónico de confirmación solicitando verificación por correo electrónico](https://cdn.hackclub.com/019c5a9a-55bb-7a7a-b82e-7d1253f02fdb/email.png)
-
-Ahora que tienes tu cuenta configurada, todo lo que necesitas hacer para cambiar el nombre de tu repl es dar clic en el lápiz que se encuentra al lado.
-
-![Botón editar para cambiar el nombre de un proyecto](https://cdn.hackclub.com/019c5ac3-f613-773f-a44e-5bfe95d0fa3c/edit_name.png)
-
-Una vez que estés contento con el nombre que le has dado, presiona <kbd>Enter</kbd> para confirmar tus cambios (o <kbd>Escape</kbd> para cancelar el cambio de nombre)
-
-Y así nada más, ¡tu sitio web se encuentra ahora publicado en el dominio `NOMBREDEPROYECTO--NOMBREDEUSUARIO.repl.co` (son dos guiones antes de tu nombre de usuario) en Internet para que todos tus amigos lo vean!
+Tu sitio web ya está listo para que todos lo vean. [Pon tu página en línea](/guides/place-to-code/#put-your-page-online) (en inglés) y comparte el enlace con tus amigos. ¡Es gratis!
 
 ![Dos personas cantando y moviéndose de lado a lado en un coche.](https://cdn.hackclub.com/019c5a9a-54cd-708f-bc2b-fa3346127e44/celebrate_rush_hour.gif)
 

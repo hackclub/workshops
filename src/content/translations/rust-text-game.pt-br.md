@@ -23,17 +23,18 @@ Então, nesse caso, esse workshop é para você! Não importa se você é um ini
 
 Você pode ver uma demonstração de um exemplo que preparamos no [asciinema.org](https://asciinema.org/a/8ZB2tvI4NlNkCpKdkY7Wrn8KC).
 
-O código completo pode ser visto [no GitHub](https://github.com/hackropolis/stickerquest) e no [repl.it](https://repl.it/@hackropolis/stickerquest).
+O código completo pode ser visto [no GitHub](https://github.com/hackropolis/stickerquest).
 
 ## Parte 1: Configuração 🔰
 
-A fim de agilizar o processo, utilizaremos o [repl.it](https://repl.it).
-
 ### Preparando seu projeto
 
-Usar o repl.it é vantajoso no sentido de que você não precisa de nada além de um navegador para usá-lo. Você pode criar uma conta [aqui](https://repl.it/signup) e criar um novo projeto Rust indo para [https://repl.it/languages/rust](https://repl.it/languages/rust).
+[Instale o Rust](/guides/place-to-code/#rust) (em inglês) no seu próprio computador. Depois, abra um terminal e crie o projeto:
 
-Depois de fazer isso, execute `cargo init --name app-texto-rust` na aba do Shell.
+```sh
+cargo new app-texto-rust
+cd app-texto-rust
+```
 
 ## Parte 2: Estrutura de arquivos e o gerente de pacotes de carga 🏗
 
@@ -134,8 +135,6 @@ cargo build
 ```
 
 Se você tiver sorte o suficiente, agora você deve ver um pedaço de texto alegre dizendo `Hello World!`
-
-**Lembrete:** Se você estiver usando o repl.it, você também pode simplesmente clicar no botão "Run" (Executar)!
 
 ## Parte 4: Escrevendo o jogo ✍
 
@@ -410,7 +409,7 @@ Aqui estão algumas dicas (em inglês):
 - [The Rust Programming Language - Patterns and Matching](https://doc.rust-lang.org/book/ch18-00-patterns.html)
 - [Are we game yet?](https://arewegameyet.rs)
 
-Você também pode conferir [este remix](https://repl.it/@hcbjcentro/StickerQuest-PT-BR) do código fonte deste workshop caso você fique preso, que implementa algumas das ideias apresentadas:
+Você também pode conferir [o código-fonte](https://github.com/hackropolis/stickerquest) deste workshop caso você fique preso.
 
 ### Parte 6: Leitura adicional 📖
 

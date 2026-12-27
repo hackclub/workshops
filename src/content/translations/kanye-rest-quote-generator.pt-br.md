@@ -24,7 +24,11 @@ O Flask é uma framework para Python. Com ele, você pode construir com muita fa
 
 ## Começando
 
-Vamos usar o [repl.it](https://repl.it), um editor de código online gratuito para esse workshop. Para começar, visite o projeto inicial [aqui](https://repl.it/@hcbjcentro/kanyerest). Seu ambiente de codificação vai girar em poucos segundos!
+[Prepare o Python](/guides/place-to-code/#python) (em inglês) e crie uma pasta para o projeto, com `main.py`, `templates/index.html` e `static/style.css`. Depois [adicione os pacotes](/guides/place-to-code/#add-a-package):
+
+```sh
+python -m pip install flask requests
+```
 
 ### Mas onde estão os dados?
 
@@ -261,7 +265,7 @@ h1 {
 }
 ```
 
-Para ver o que você fez, clique no botão verde "Run" na parte superior do seu projeto.
+Para ver o que você fez, execute `python main.py` no terminal e abra o endereço que ele mostra.
 
 Viva!!! Você conseguiu!!!!
 
@@ -271,8 +275,8 @@ Viva!!! Você conseguiu!!!!
 
 Confira o que outros Hack Clubbers fizeram!
 
-- [Khushraj Rathod](https://repl.it/@hcbjcentro/gerador-de-piadas) usou a API de piadas de pai para fazer um gerador de piadas de pai
-- [Jason Antwi-Appah](https://repl.it/@hcbjcentro/sugestao-de-comidas) usou uma API de alimentos para construir um aplicativo de sugestão de alimentos
+- Khushraj Rathod usou a API de piadas de pai para fazer um gerador de piadas de pai
+- Jason Antwi-Appah usou uma API de alimentos para construir um aplicativo de sugestão de alimentos
 
 Confira [esta](https://apilist.fun) lista de outras APIs legais com as quais você poderia construir coisas.
 

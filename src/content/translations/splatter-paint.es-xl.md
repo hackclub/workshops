@@ -14,13 +14,9 @@ Uno de los mitos más comunes sobre la codificación entre las personas que est�
 
 ![Patrones de colores de puntos y líneas en un lienzo](https://cdn.hackclub.com/019c5ac3-fa87-7edc-a0e5-93df14920e14/final-demo.png)
 
-[Código Final](https://repl.it/@TechBug2012/splatter-paint#index.html)
-<br/>
-[Demo Final](https://splatter-paint.techbug2012.repl.co)
-
 ## Empezando
 
-Comienza creando un nuevo proyecto HTML en repl.it yendo a [repl.it/languages/html](https://repl.it/languages/html).
+Necesitas tres archivos: `index.html`, `style.css` y `script.js`. [Prepara una página web](/guides/place-to-code/#a-web-page) (en inglés), en el navegador o en tu propia computadora, para tener los tres.
 
 Vamos a utilizar una biblioteca llamada [Paper.js](http://paperjs.org), lo que facilita la creación de efectos visuales geniales en un [canvas HTML](https://www.w3schools.com/html/html5_canvas.asp).
 
@@ -77,7 +73,7 @@ var path = new Path.Circle({
 })
 ```
 
-Si ejecutas tu repl ahora y mueves el mouse, verás... nada. De hecho, estás dibujando círculos, pero los círculos son actualmente transparentes. Entonces, démosles un poco de color. En el fragmento de código anterior, aún en la función `onMouseMove`, añade:
+Si actualizas la página ahora y mueves el mouse, verás... nada. De hecho, estás dibujando círculos, pero los círculos son actualmente transparentes. Entonces, démosles un poco de color. En el fragmento de código anterior, aún en la función `onMouseMove`, añade:
 
 ```js
 path.fillColor = {
@@ -109,7 +105,7 @@ En lugar de usar los sistemas de color hexadecimal o RGB más comunes, Paper.js 
 
 (Si estás interesado en obtener más información sobre el sistema de color HSB, consulta [esta fantástica explicación](https://learnui.design/blog/the-hsb-color-system-practicioners-primer.html))
 
-Con esto en mente, intenta ejecutar tu repl ahora. Porque pusiste el `hue` en 0, ¡ahora estás dibujando círculos rojos! Pero tus círculos solo aparecen en la esquina superior izquierda de la pantalla. Esto se debe a que el ancho y la altura de su lienzo están configurados actualmente en los valores predeterminados de Paper.js. (300px por 150px).
+Con esto en mente, intenta actualizar la página ahora. Porque pusiste el `hue` en 0, ¡ahora estás dibujando círculos rojos! Pero tus círculos solo aparecen en la esquina superior izquierda de la pantalla. Esto se debe a que el ancho y la altura de su lienzo están configurados actualmente en los valores predeterminados de Paper.js. (300px por 150px).
 
 Hagamos que tu lienzo ocupe toda la pantalla. En tu archivo `style.css`, agrega lo siguiente:
 
@@ -120,7 +116,7 @@ canvas {
 }
 ```
 
-Corre tu repl de nuevo.
+Actualiza la página.
 
 Casi llegamos. El CSS que acabas de escribir establece el ancho y la altura del lienzo al 100% del elemento principal. En tu archivo `index.html` , `<body>` es el elemento padre del `<canvas>` porque creaste el lienzo entre las etiquetas `<body>`.
 `<body>` es actualmente tan grande como su propio elemento padre, `<html>`, que no ocupa la pantalla del todo. Con esto en mente, agrega lo siguiente a tu archivo CSS:
@@ -151,7 +147,7 @@ canvas {
 }
 ```
 
-Si corres tu repl de nuevo, deberías notar que tus círculos rojos ahora están llenando toda la pantalla. Woohoo!
+Si actualizas la página, deberías notar que tus círculos rojos ahora están llenando toda la pantalla. Woohoo!
 
 ![Patrón aleatorio formado por círculos rojos](https://cdn.hackclub.com/019c5ac3-f88b-7045-b926-e2da30aa32bd/red-circles.jpg)
 
@@ -163,17 +159,17 @@ Estamos llegando a alguna parte, pero esto todavía no se ve muy salpicado.
 
 Parte de lo que hace que la salpicadura de pintura sea tan divertida de crear y mirar es la caótica aleatoriedad de todo en el lienzo. Por lo tanto, si deseas que tu sitio web esté lo más cerca posible de la salpicadura de pintura, la mejor manera de hacerlo es introducir algo de aleatoriedad.
 
-Cambia el radio de tus círculos de `10` a `Math.round(Math.random() * 25) + 5`. Esto hace que el radio sea un número aleatorio entre 5 y 30. Luego corre el repl de nuevo.
+Cambia el radio de tus círculos de `10` a `Math.round(Math.random() * 25) + 5`. Esto hace que el radio sea un número aleatorio entre 5 y 30. Luego actualiza la página.
 
 ![Círculos con radios grandes que forman un patrón aleatorio sobre un lienzo.](https://cdn.hackclub.com/019c5ac3-f84a-796c-9abf-7d25fc959915/random-radius.jpg)
 
-No está mal, pero se siente un poco aplastado, ¿no? Tal vez podamos hacer que cada círculo sea único haciéndolo de un color diferente al anterior. Intenta cambiar el tono de `0` a `event.count * 3`. Corre el repl y mira lo que sucede.
+No está mal, pero se siente un poco aplastado, ¿no? Tal vez podamos hacer que cada círculo sea único haciéndolo de un color diferente al anterior. Intenta cambiar el tono de `0` a `event.count * 3`. Actualiza la página y mira lo que sucede.
 
 ![Surtido arcoiris de círculos de varios tamaños sobre un lienzo](https://cdn.hackclub.com/019c5ac3-f858-73b2-92b3-d7407247ff79/rainbow-colors.jpg)
 
 `event.count * 3` crea un efecto de arcoíris al establecer el tono en cada círculo en el número total de veces que se ha dibujado un círculo multiplicado por 3, lo que salta alrededor de la rueda de colores HSB. ¡Y luce genial!
 
-Enhorabuena, ahora puedes esparcir círculos de colores por toda la pantalla. Si aún no lo has hecho, abre tu repl en una nueva pestaña y disfruta de un lienzo más grande en el que volverse loco.
+Enhorabuena, ahora puedes esparcir círculos de colores por toda la pantalla. Si usas un editor en línea, abre la vista previa en una nueva pestaña y disfruta de un lienzo más grande en el que volverse loco.
 
 ## Hacking
 
@@ -185,11 +181,5 @@ Tu viaje está lejos de terminar. Hay un sinfín de direcciones en las que puede
 4. ¿Quién dice que tienes que dibujar círculos? Intenta dibujar una mezcla aleatoria de círculos, óvalos de longitudes y anchos aleatorios y otras formas.
 5. La aleatoriedad es divertida, pero la aleatoriedad controlada es aún más divertida. Echa un vistazo a los [documentos de Paper.js sobre eventos de mouse](https://paperjs.org/reference/mouseevent/). ¿Cómo se pueden utilizar las propiedades de MouseEvent para jugar con el radio? (esto es lo que se me ocurrió: intenta establecer el radio a `event.delta.length` y ve qué sucede)
 6. Si deseas lastimarte los ojos y los oídos, intenta usar la librería [Tone.js](https://tonejs.github.io) para reproducir un sonido de sintetizador de una frecuencia aleatoria cada vez que se crea un nuevo círculo.
-
-A continuación, se muestran algunos proyectos de ejemplo que se han derivado de este proyecto:
-
-- [https://welllitvelvetyoperation.techbug2012.repl.co](https://welllitvelvetyoperation.techbug2012.repl.co)
-- [https://splatter-paint-crazy.techbug2012.repl.co](https://splatter-paint-crazy.techbug2012.repl.co) (**ADVERTENCIA: COLORES DESLUMBRANTES**)
-- [https://wlhc-paperjs-demo-custom1.glitch.me](https://wlhc-paperjs-demo-custom1.glitch.me)
 
 Ahora, tu tarea es pasar el resto de la reunión haciendo que este proyecto sea increíblemente genial y totalmente único.

@@ -16,29 +16,18 @@ Para obtener los datos, necesitaremos una base de datos masiva de Hack Clubbers.
 
 Cuando consultamos ese endpoint, obtenemos un array de objetos JSON con la información de los Hack Clubbers:
 
-```
+```json
 {
-  "id": "recOdZms0k16sfKB8",
+  "id": "cldn0zy950000ll1kwgvhnqlm",
   "username": "sampoder",
-  "avatar": "https://dl.airtable.com/.attachmentThumbnails/f6b8ebb05997ec8e5f17410ae338ba7e/8267718d",
-  "webring": [
-    "recwVYLZVDjBVbO0w",
-    "recY0GDaua5hyJRyk",
-    "recpnOXPx5gPZzfqc",
-    "recMVSvrnWJjAfpVw",
-    "recoVFgJY4md62oGZ",
-    "recVrVJNGjlUj5E54",
-    "recrnD6YZioRmwSQt",
-    "recp3nz4WcaiGla4H"
-  ],
-  "css": "https://deadspryintelligence.sampoder.repl.co/style.css",
-  "audio": "https://dl.airtable.com/.attachments/d6ddca0c63dff2e05ef91673697461d9/cceb30f2/everything_is_awesome____--_the_lego_movie_--_tegan_and_sara_feat._the_lonely_island.mp3",
-  "streakCount": 101,
-  "updatesCount":137,
-  "displayStreak": true,
-  "slack": "USNPNJXNX",
+  "slackID": "USNPNJXNX",
+  "avatar": "https://scrapbook.hackclub.com/api/cachet/users/USNPNJXNX.png",
+  "streakCount": 0,
+  "maxStreaks": 6,
+  "website": "https://sampoder.com/",
   "github": "https://github.com/sampoder",
-  "website": "https://sampoder.com/"
+  "webring": [],
+  "pronouns": "he/him/his"
 }
 ```
 
@@ -46,9 +35,9 @@ De este objeto, podemos obtener su nombre de usuario en Scrapbook (que podemos u
 
 ### Empezando
 
-Para ayudarte, hemos preparado una [plantilla de código](https://replit.com/@davidballezaa/fetchahackclubberstarterspanish). Ábrela con Repl.it (Google Docs para programar) y luego da clic en fork para poder empezar a codear.
+Necesitas [Node.js](/guides/place-to-code/#nodejs) (en inglés) en tu propia computadora. Crea el proyecto y sus dos archivos, `pages/index.js` y `styles/Home.module.css`, con los pasos y el código de la [versión en inglés](/guides/fetch-a-hack-clubber/#getting-started).
 
-Da clic en `Run ➤` y verás cómo se verá nuestra interfaz. Por ahora, sólo está introduciendo a [@sampoder](https://github.com/sampoder)
+Ejecuta `npm run dev`, abre `http://localhost:3000` y verás cómo se verá nuestra interfaz. Por ahora, sólo está introduciendo a [@sampoder](https://github.com/sampoder)
 
 <img src="https://cdn.hackclub.com/019c258b-768f-7e34-a81a-1d5ba8907cf5/screenshot_2020-09-24_at_10.49.25_pm.png" width="450" alt="Proyecto inicial">
 
@@ -56,7 +45,7 @@ A continuación abre `pages/index.js`, aquí es donde estaremos escribiendo todo
 
 Échale un vistazo al código, una explicación breve es:
 
-* Estamos importando unas cuantas cosas hasta arriba. Tenemos `next/head` que nos permite agregar metadatos a nuestro head. Importamos nuestro CSS de `../styles/Home.module.css` para estilizar la aplicación web. Importamos `isomorphic-unfetch`, que es una utilidad que nos ayuda a obtener data de APIs web.
+* Estamos importando unas cuantas cosas hasta arriba. Tenemos `next/head` que nos permite agregar metadatos a nuestro head. Importamos nuestro CSS de `../styles/Home.module.css` para estilizar la aplicación web.
 
 * Luego dentro de la función llamada `Home` (que es nuestro default export), retornamos todos los elementos de nuestro sitio.
 
@@ -64,7 +53,6 @@ A continuación abre `pages/index.js`, aquí es donde estaremos escribiendo todo
   
   * Para estilizar elementos, le agregamos una clase con el pedazo de código `className={styles.card}`.
   
-> Nota rápida: Nos gustaría dar crédito a todos lo que contribuyeron a `create-next-app` ya que la plantilla de inicio que estás usando se basó en su proyecto. Gracias por su esfuerzo.
 
 ### Obteniendo la data
 
@@ -98,7 +86,7 @@ export async function getServerSideProps() {
 }
 ```
 
-Abre el sitio en una nueva pestaña (o recarga) y luego checa la consola en repl.it. Deberías de ver un gran array de objetos JSON con los usuarios (que está tristemente cortado). ¡Esos son nuestros Hack Clubbers!
+Abre el sitio en una nueva pestaña (o recarga) y luego checa tu terminal: este código corre en el servidor, así que ahí aparecen sus mensajes. Deberías de ver un gran array de objetos JSON con los usuarios (que está tristemente cortado). ¡Esos son nuestros Hack Clubbers!
 
 Ahora que ya tenemos a toda nuestra gente, ¡necesitamos elegir uno! Podemos usar matemáticas en Javascript para lograrlo, pero no te asustes, nuestra computadora hará todos los cálculos necesarios mientras nosotros nos relajamos :D
 
@@ -152,7 +140,7 @@ En Next.js podemos usar cualquier variable en nuestra página si la ponemos entr
 
 Empezemos cambiando `sampoder` a `{props.user.username}` en nuestra etiqueta `h1`. Prueba recargando la página, deberías de ver un nombre de usuario aleatorio por cada vez que la recargas. ¿Puedes hacer lo mismo cambiando la fuente de nuestra imagen para el avatar? La variable es `{props.user.avatar}`.
 
-Ahora necesitamos cambiar los links para que usen nuestras variables. Esto es un poco más retador, necesitamos reemplazar `{"https://hackclub.slack.com/team/USNPNJXNX"}` con `{"https://hackclub.slack.com/team/" + props.user.slack}` para que el link de Slack funcione. Sabiendo que el nombre de usuario de Scrapbook es `props.user.scrapbook`, ¿puedes hacer lo mismo para el link de Scrapbook?
+Ahora necesitamos cambiar los links para que usen nuestras variables. Esto es un poco más retador, necesitamos reemplazar `{"https://hackclub.slack.com/team/USNPNJXNX"}` con `{"https://hackclub.slack.com/team/" + props.user.slackID}` para que el link de Slack funcione. Sabiendo que el nombre de usuario de Scrapbook es `props.user.username`, ¿puedes hacer lo mismo para el link de Scrapbook?
 
 Hasta este momento, tu código dentro de `main` se debería ver así:
 
@@ -163,7 +151,7 @@ Hasta este momento, tu código dentro de `main` se debería ver así:
 </h1>
 <div className={styles.grid}>
   <a
-    href={"https://hackclub.slack.com/team/" + props.user.slack}
+    href={"https://hackclub.slack.com/team/" + props.user.slackID}
     className={styles.card}
   >
     <h3>Mándale mensaje en Slack &rarr;</h3>
@@ -222,14 +210,14 @@ Igual y te diste cuenta que algunas veces obtenemos un bot o un usuario inactivo
 
 Cambiemos esto filtrando a los usuarios.
 
-¿Cómo podemos determinar si un usuario es activo? La manera más fácil es checar si han publicado en Scrapbook. Cada objeto de usuario tiene un campo llamado `updatesCount` que nos dice cuántas publicaciones han hecho. 
+¿Cómo podemos determinar si un usuario es activo? La manera más fácil es checar si han publicado en Scrapbook. Cada objeto de usuario tiene un campo llamado `maxStreaks` que nos dice su racha más larga de días con publicaciones. Es `0` o `null` si nunca han publicado.
 
 Para filtrar en Javascript podemos usar `.filter`: le damos un array, algunos criterios y nos retorna un nuevo array con los elementos que cumplieron con los criterios.
 
 En nuestro caso necesitamos agregar este (↓) código justo abajo de la línea donde obtuvimos nuestros usuarios.
 
 ```javascript
-users = users.filter(u => u.updatesCount != 0)
+users = users.filter(u => u.maxStreaks > 0)
 ```
 
 Recarga la página, ¡ya no deberíamos obtener gente inactiva ni bots!
@@ -244,8 +232,8 @@ Un gran dato conlleva una gran oportunidad. Hay mucho que podemos hacer con esto
 
 Si no sabes qué hacer, aquí hay algunos ejemplos de siguientes pasos:
 
-* Usando el CSS personalizado de Scrapbook, ¡[esta versión del proyecto](https://meet-hackclub.vercel.app) hace cada perfil más personal!
-* ¿Quieres obtener un usuario específico? Sam Poder construyó una versión que te permite hacerlo si agregas un nombre de usuario a la URL, [prueba obteniendo a Sam aquí](https://meet-hackclub.vercel.app/sampoder). 
-* ¿Qué otros datos podemos conseguir? Podemos obtener una publicación del Scrapbook de alguien, ¡tal como [Sam hizo aquí](https://meet-hackclub.vercel.app/post-ver)!
+* Algunas personas tienen su propio estilo de Scrapbook, en `cssURL`. ¿Puedes usarlo para hacer cada perfil más personal?
+* ¿Quieres obtener un usuario específico? Permite elegirlo agregando un nombre de usuario a la URL. `https://scrapbook.hackclub.com/api/users/sampoder` te da una sola persona.
+* ¿Qué otros datos podemos conseguir? ¡Esa última dirección también tiene sus publicaciones!
 
 ¿Estás haciendo algo cool? ¡Asombroso! ¡Compártelo en [#ship](https://hackclub.slack.com/archives/C0M8PUPU6/) en Slack y taggea a [@sampoder](https://hackclub.slack.com/archives/DT08DHJKF/)!

@@ -15,13 +15,9 @@ La razón por la que te estoy mostrando esto, ¡es porque tú vas a crear tu pro
 
 ![Impresionado g.i.f](https://cdn.hackclub.com/01a2b487-4833-705c-9d87-8d48d12ec689/giphy.gif)
 
-[Demo final y código](https://repl.it/@ShiveshSingh/Mtbrunoplot)
-
 ## Empezando
 
-Para este taller, estaremos usando [Repl.it](https://repl.it), un editor de código online, gratuito, para escribir nuestro código. Para comenzar, [clic aquí para visitar el proyecto base](https://repl.it/@ShiveshSingh/3DHeatmapWorkshop). Una vez que cargue, cliquea el botón "Fork repl" (Bifurcar Repl) para comenzar a programar.
-
-Una vez que tu proyecto haya cargado, deberías notar un archivo en blanco llamado `main.py`, y un archivo llamado `mountain.csv`, el cual contiene algunos datos. Si ves estos dos archivos, ¡estás listo para continuar con el siguiente paso!
+[Prepara Python](/guides/place-to-code/#python) (en inglés) en tu propia computadora y crea un archivo llamado `main.py`. Descarga los datos y las librerías como explica la [versión en inglés](/guides/3d-mountain/#getting-started), y guarda `mountain.csv` en la misma carpeta que `main.py`.
 
 ---
 
@@ -199,12 +195,9 @@ Ahora que has explorado cómo hacer una montaña 3D básica, las posibilidades s
 
 - Ejemplo 1, usando datos de Kaggle para crear un volcán en 3D.
   - [Demo imagen](https://cdn.hackclub.com/019c258d-ef6f-72d4-ab9a-b95e3ffc462c/0volcano.gif)
-  - [Código](https://repl.it/@ShiveshSingh/Volcano-3D-Heatmap)
 - Ejemplo 2, utilizando un arreglo o matriz y una función coseno para hacer una gráfica de superficie.
   - [Demo imagen](https://cdn.hackclub.com/019c258c-64fb-75a2-b87a-12bc7cf63b83/0screenshot_2021-01-10_at_15.24.00.png)
-  - [Código](https://repl.it/@ShiveshSingh/Surface-Plot-3D#main.py)
 - Ejemplo 3, utilizando bucles, una lista y una función seno para hacer una gráfica de isolínea.
-  - [Demo imagen](https://cdn.hackclub.com/01a2b5be-4cd6-7e83-b57d-47d5a928047f/1screenshot_2021-01-10_at_15.25.30.png)
-  - [Código](https://repl.it/@ShiveshSingh/3D-Contour-Plot#main.py)
+  - [Demo imagen](https://web.archive.org/web/20250921043640id_/https://cloud-iwpkargvc.vercel.app/1screenshot_2021-01-10_at_15.25.30.png)
 
 ¡Feliz hackeo!
