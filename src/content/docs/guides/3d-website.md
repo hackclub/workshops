@@ -10,8 +10,10 @@ languages: ["HTML", "CSS", "JavaScript"]
 difficulty: beginner
 time: "90 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fe7-3bbc-742f-afe3-3fcaecd786d0/0slide_16_9_-_1thumbnail.png"
-slides: "https://www.figma.com/proto/mxwZ1xrkPSWKDvU3VTX9Au/Hackaccino-Slides?page-id=0%3A1&node-id=1-2&viewport=-7853%2C490%2C0.74&t=V1iwVSMKcxtlBxPL-1&scaling=contain&content-scaling=fixed"
 imported: true
+slides: "https://www.figma.com/proto/mxwZ1xrkPSWKDvU3VTX9Au/Hackaccino-Slides?page-id=0%3A1&node-id=1-2&scaling=contain&content-scaling=fixed"
+slides_source: "https://www.figma.com/design/mxwZ1xrkPSWKDvU3VTX9Au/Hackaccino-Slides?node-id=1-2"
+slides_pdf: "https://cdn.hackclub.com/019c58aa-05ad-73f2-b7b2-7229e367846e/hackaccino_slides.pdf"
 ---
 
 :::note[Replit]

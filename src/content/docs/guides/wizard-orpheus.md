@@ -10,8 +10,10 @@ languages: ["JavaScript"]
 difficulty: beginner
 time: "60 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28ff3-6f00-7ec6-95d1-b518310d3989/00rugmerchant__1_.png"
-slides: "https://www.figma.com/proto/NbF4B2LzkN1GSYEEuSFkpp/AI-Orpheus?page-id=0%3A1&type=design&node-id=1-2&viewport=411%2C392%2C0.3&t=lAQeAkJIJzYIFPzn-1&scaling=scale-down-width&mode=design"
 imported: true
+slides: "https://www.figma.com/proto/NbF4B2LzkN1GSYEEuSFkpp/AI-Orpheus?page-id=0%3A1&node-id=1-2&scaling=scale-down-width"
+slides_pdf: "https://cdn.hackclub.com/019c5898-ced0-7e06-88df-605ca2bbbf09/ai_orpheus_compressed__1_.pdf"
+notes: "https://github.com/hackclub/wizard-orpheus/blob/main/README.md"
 ---
 
 In this workshop, you will make your own AI Game in 40 lines of code using Wizard Orpheus! [Wizard Orpheus](https://github.com/hackclub/wizard-orpheus) is a JavaScript library that makes it easy peasy to build AI apps in JavaScript with minimal prior knowledge!

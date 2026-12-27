@@ -11,8 +11,9 @@ languages: ["GLSL", "C"]
 difficulty: advanced
 time: "60 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28feb-7904-706c-a845-d166c5bd85fe/00render-min.gif"
-slides: "https://www.figma.com/proto/KTFep6bY1tTuoI72RPVKrJ/GLSL-Fractals?page-id=0%3A1&type=design&node-id=103-2&viewport=140%2C-1561%2C0.36&t=0Ze2BaKYdvrRsYn5-1&scaling=contain"
 imported: true
+slides: "https://www.figma.com/proto/KTFep6bY1tTuoI72RPVKrJ/GLSL-Fractals?page-id=0%3A1&node-id=103-2&scaling=contain"
+slides_source: "https://www.figma.com/file/KTFep6bY1tTuoI72RPVKrJ/GLSL-Fractals"
 ---
 
 :::note[Replit]

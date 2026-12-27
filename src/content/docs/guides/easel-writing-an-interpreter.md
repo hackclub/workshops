@@ -757,7 +757,7 @@ Congrats. You, you just wrote a programming language. That was pretty magical, w
 What happened to interactivity? What if we don't want to run a program from a file? Let's add a REPL (read, evaluate, print, loop) now.
 
 <video controls>
-  <source src="https://cloud-1cma98jhs-hack-club-bot.vercel.app/0screen_recording_2024-04-17_at_12_07_43_pm_adobeexpress.mp4" />
+  <source src="https://cdn.hackclub.com/019c5897-227f-725a-b3a0-19f0e5a29276/screen_recording_2024-04-17_at_12_07_43_pm_adobeexpress.mp4" />
 </video>
 
 :::note

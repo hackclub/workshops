@@ -51,7 +51,7 @@ There are many tutorials on how to install libraries! Google is your best friend
 
 @Cyao in the slack did make an awesome tutorial though! Here it is:
 <video width="100%" controls>
-  <source src="https://cloud-547suu6q6-hack-club-bot.vercel.app/0r.mp4" type="video/mp4" />
+  <source src="https://cdn.hackclub.com/019c2508-1f0c-7443-a1b5-c3a61de5fb75/r.mp4" type="video/mp4" />
   Your browser does not support the video tag.
 </video>
 

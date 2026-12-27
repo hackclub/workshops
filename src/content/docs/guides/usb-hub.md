@@ -22,7 +22,7 @@ This two-port design uses a CoreChips SL2.1A USB hub IC and has no programmable 
 
 ## Part 1: Get familiar with PCBs + Make a blueprint!
 
-_Want to just see the result? See the [Schematic](https://cdn.hackclub.com/rescue?url=https://cloud-1we5i4we0-hack-club-bot.vercel.app/1schematic_schematic-usb-hub-2-port-jam_2023-08-10.pdf) and the [EasyEDA source](https://cdn.hackclub.com/rescue?url=https://cloud-1we5i4we0-hack-club-bot.vercel.app/0sch_schematic-usb-hub-2-port-jam_2023-08-10.json)._
+_Want to just see the result? See the [Schematic](https://cdn.hackclub.com/019c5905-46a2-79fb-afbc-eedd81da4e38/schematic_schematic-usb-hub-2-port-jam_2023-08-10.pdf) and the [EasyEDA source](https://cdn.hackclub.com/019c5905-431c-7e64-9fb7-3f92de721486/sch_schematic-usb-hub-2-port-jam_2023-08-10.json)._
 
 # Putting the "scheme" in schematic
 
@@ -73,7 +73,7 @@ Let's find the spec for the CoreChips SL2.1A. A spec is kinda like a README for 
 
 Go to [lcsc.com](https://lcsc.com) and search for `C192893`. Click on the part and scroll down to the `Datasheet` section. Click on the link to download the datasheet.
 
-_Just in case, [here's a link to the spec sheet for the SL2.1A](https://cdn.hackclub.com/rescue?url=https://cloud-fa5e1sjdd-hack-club-bot.vercel.app/01811151645_corechips-sl2-1a_c192893.pdf)._
+_Just in case, [here's a link to the spec sheet for the SL2.1A](https://cdn.hackclub.com/019c5a65-fd43-7f16-8478-818b02df6e51/1811151645_corechips-sl2-1a_c192893.pdf)._
 
 Now let's open it up and just start reading through the table of contents to find where <i>whoops</i> wait it's all in Chinese.
 
@@ -208,7 +208,7 @@ Now let's move into the PCB editor to make our board.
 
 ## Part 2: Turn your blueprint into a board and order it!
 
-_If you haven't built a schematic yet, do so in Part 1 above. You can also start with the [schematic PDF](https://cdn.hackclub.com/rescue?url=https://cloud-1we5i4we0-hack-club-bot.vercel.app/1schematic_schematic-usb-hub-2-port-jam_2023-08-10.pdf) and download the [EasyEDA schematic source JSON](https://cdn.hackclub.com/rescue?url=https://cloud-1we5i4we0-hack-club-bot.vercel.app/0sch_schematic-usb-hub-2-port-jam_2023-08-10.json)._ 
+_If you haven't built a schematic yet, do so in Part 1 above. You can also start with the [schematic PDF](https://cdn.hackclub.com/019c5905-46a2-79fb-afbc-eedd81da4e38/schematic_schematic-usb-hub-2-port-jam_2023-08-10.pdf) and download the [EasyEDA schematic source JSON](https://cdn.hackclub.com/019c5905-431c-7e64-9fb7-3f92de721486/sch_schematic-usb-hub-2-port-jam_2023-08-10.json)._ 
 
 # Building the board!
 

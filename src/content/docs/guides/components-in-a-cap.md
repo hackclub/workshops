@@ -11,7 +11,9 @@ languages: []
 difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28fe9-0903-72f4-a362-1958d8960333/00componentsinhat__1_.png"
-slides: "https://www.figma.com/proto/5kXADOfqHzoV6kaA9xNl1T/components-jam?page-id=154%3A341&type=design&node-id=154-343&viewport=-11%2C1340%2C0.07&t=2LfA5bNVMXiFqIyP-1&scaling=contain&mode=design"
+slides: "https://www.figma.com/proto/5kXADOfqHzoV6kaA9xNl1T/components-jam?page-id=154%3A341&node-id=154-343&scaling=contain"
+slides_source: "https://www.figma.com/file/5kXADOfqHzoV6kaA9xNl1T/components-jam?node-id=154%3A341"
+slides_pdf: "https://cdn.hackclub.com/019c5898-c904-784d-9513-a9e29f2f1f89/0components-jam_compressed__1_.pdf"
 video: "https://www.youtube.com/embed/bumzyz2advg?si=oLItGZB1qI2EQN1m"
 imported: true
 ---

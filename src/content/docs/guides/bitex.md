@@ -88,7 +88,7 @@ In Manifest V3, `action` replaces both `browser_action` and `page_action`, so th
 
 Next, the `action` will need the `default_title`, `default_icon` and the `default_popup` values for our extension to work. (Although these values are optional but for our case, we need them.)
 
-**NOTE:** You can download the icon which I used [here](https://cdn.hackclub.com/rescue?url=https://cloud-ixdoyae2t.vercel.app/0image.png).
+**NOTE:** You can download the icon which I used [here](https://cdn.hackclub.com/019c258b-fd5b-7c5a-b872-dfca660c5f6c/0image.png).
 
 The popup fetches prices from CoinGecko, so declare that API host in `host_permissions`. Chrome asks users to grant access to this host when they install the extension.
 
@@ -110,7 +110,7 @@ Let's start building the UI for our extension. Building an extension's UI is no 
 </body>
 ```
 
-**NOTE:** Download `bitcoin.png` from [here](https://cdn.hackclub.com/rescue?url=https://cloud-94v45750t.vercel.app/0image.png) and simply drag and drop it into your repl!
+**NOTE:** Download `bitcoin.png` from [here](https://cdn.hackclub.com/019c258c-0209-7e41-8e0b-42ca4fe71ba5/0image.png) and simply drag and drop it into your repl!
 
 ![demo on how to drag and drop files in repl.it](https://cdn.hackclub.com/01a28fe8-1662-7175-8713-69871dd2f65f/01.gif)
 

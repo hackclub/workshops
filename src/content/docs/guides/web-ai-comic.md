@@ -10,8 +10,12 @@ languages: ["ChatGPT", "HTMl", "CSS", "StableDiffusion"]
 difficulty: beginner
 time: "60 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29d4e-1e5a-7070-8d54-1169f9b8d7cd/00000thumbnail__2___1_-2_70_50.webp"
-slides: "https://www.figma.com/proto/vPvkTekK6hzED7fowx0aBf/ComicBookAi?type=design&node-id=1-2&t=Qgq1JvXvHyxwNwAo-0&scaling=contain&page-id=0%3A1"
 imported: true
+slides: "https://www.figma.com/proto/vPvkTekK6hzED7fowx0aBf/ComicBookAi?node-id=1-2&scaling=contain&page-id=0%3A1"
+slides_source: "https://www.figma.com/file/vPvkTekK6hzED7fowx0aBf/ComicBookAi?node-id=11%3A182"
+slides_pdf: "https://cdn.hackclub.com/019c5a6a-2ccd-731c-8af5-03ffd893ca7a/comicbookai.pdf"
+notes: "https://hackmd.io/l3VKBJluTM2tdP40TDFCIw"
+poster: "https://cdn.hackclub.com/019c5a6a-3435-7b12-b04b-a216478feb4b/build_your_own_comic_book_with_ai.pdf"
 ---
 
 :::note[Set up without Replit]

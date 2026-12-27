@@ -12,6 +12,35 @@ time: "5 hours"
 thumbnail: "https://cdn.hackclub.com/019d2aa3-7ee7-73e0-9120-3612498d8ee4/2026_03_26_0i5_Kleki%20(1).png"
 video: "https://cdn.hackclub.com/019d2aa3-e91b-7db5-93c7-faf676655e41/DEMO.mov"
 imported: true
+parts:
+  - part: 1
+    slides: "https://docs.google.com/presentation/d/e/2PACX-1vQVB77QMGHL9rb9U_GC1ZJDIOv42UWwoKfk7Il-cd0qo098dYOIQHNxJmFjCCeoTJ5mGYr5oAkkRqvR/pub?start=true&loop=false&delayms=30000"
+    slides_source: "https://docs.google.com/presentation/d/1Vr1id4Q2w1oz3aTjogHqKPceZ-94JW8d6SFVkeYbPZk/edit?usp=sharing"
+    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/1.pdf"
+  - part: 2
+    slides: "https://docs.google.com/presentation/d/e/2PACX-1vRW3b88SHrTuJbhvA4mc6eLQwTFVRUvQ5TihV-RMyS2CmJ65OOOe04AbEvDz6-SAZuDivct97Shcut_/pub?start=true&loop=false&delayms=30000"
+    slides_source: "https://docs.google.com/presentation/d/1lsLhOlWDG8-TqOrePhdvSv6wSeo_Yy8gXMchTDO8NFc/edit?usp=sharing"
+    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/2.pdf"
+  - part: 3
+    slides: "https://docs.google.com/presentation/d/e/2PACX-1vRzBt1oDLSe8ypZVy82HSZqRk22NMIPNeSD5CU9odXhqz9wRBKllo2oIMpujmgS4ZUukBIvsJ6Fdx5X/pub?start=true&loop=false&delayms=30000"
+    slides_source: "https://docs.google.com/presentation/d/13dTQ7iSx2wbZs541FnZ0gt3nSn_y_ao5FyoquPoJzcU/edit?usp=sharing"
+    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/3.pdf"
+  - part: 4
+    slides: "https://docs.google.com/presentation/d/e/2PACX-1vQaN2SI3I-VU8xkmmHZW-GFCfbKcBb41hES5A1X8GHNVzX8FuFgqmHGg8qByI9aHbXSI-zo9w7pN0mM/pub?start=true&loop=false&delayms=30000"
+    slides_source: "https://docs.google.com/presentation/d/1Sk-eSM5_Zws0qJZhbt3SCYFH5sa1oJqrVOW7JmYgkm4/edit?usp=sharing"
+    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/4.pdf"
+  - part: 5
+    slides: "https://docs.google.com/presentation/d/e/2PACX-1vQpdcyvms7hpq8kA6UP_7bqGD0eN5IlTr_jZwuOufzI14TBCN-Xk-rQ3VvESoTlA0GEiZS4DPb6CZ8-/pub?start=true&loop=false&delayms=30000"
+    slides_source: "https://docs.google.com/presentation/d/1WRlCvMdoDzEGJVhwT4rmlttOnyMA7LoUupTkIt_aJk8/edit?usp=sharing"
+    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/5.pdf"
+  - part: 6
+    slides: "https://docs.google.com/presentation/d/e/2PACX-1vQ-LWou5utq3u1FvZzBGJjP5fDLWCXAn8Oec_uJWN-FLuItkunRTNN-RLrgo1PMcw74ciulutWJn2RN/pub?start=true&loop=false&delayms=30000"
+    slides_source: "https://docs.google.com/presentation/d/1zMGHjS1sUSZEhI7SAlY4shvY8p1a34Q124KN_rJQ2lM/edit?usp=sharing"
+    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/6.pdf"
+  - part: 7
+    slides: "https://docs.google.com/presentation/d/e/2PACX-1vQEpKgVJrdNELwuw0aKsybsVr3wqiwLfYXtCyF4UG6DgZNNvDQRQx21ArDxOezNMvz70wOvyul5jQkc/pub?start=true&loop=false&delayms=30000"
+    slides_source: "https://docs.google.com/presentation/d/1RaRz1FgwdmI8gWgqsin43zvOVKRINS00O1hmpGoY6EA/edit?usp=sharing"
+    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/7.pdf"
 ---
 
 
@@ -139,7 +168,7 @@ First, go to the left side of the codespaces environment, where all your project
 
 Pssst, here’s a quick screenshare if you missed any of that:
 
-<video src="https://web.archive.org/web/20260102021738id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/129d6de090147b0813e4fb4f8b8fe516fe43e984_screen_recording_2025-06-06_at_3.40.17___pm.mov.mp4" width="100%" controls></video>
+<video src="https://cdn.hackclub.com/019c2582-88a8-7f50-a8e8-0b78053f7cee/129d6de090147b0813e4fb4f8b8fe516fe43e984_screen_recording_2025-06-06_at_3.40.17___pm.mov.mp4" width="100%" controls></video>
 
 Yay!! You have an HTML file! Let’s start adding some elements to it. First, add the following code inside of the `<body>...</body>` tags:
 
@@ -299,7 +328,7 @@ Now, all we have to do is call the handle function whenever the button is presse
 
 Now, press the **Live Server** button at the bottom toolbar. And now, in your site, type in the number of hertz in a note (aka the frequency) into your textbox. For example, to play the note A in the middle of your piano, you use the frequency of 440 Hz. So type that into your textbox, and hit the button. You should hear that note played coming out of your browser for one second! Now, change the number so it’s higher, maybe 600 or so. Hit the button again. Is the tone that got played higher-pitched than the last one? It should be! Here's what mine looks like:
 
-<video src="https://web.archive.org/web/20260102021740id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/020eee5f6f011c8875ac2adc5f3fabae75093591_part1.mp4" width="100%" controls></video>
+<video src="https://cdn.hackclub.com/019c2582-9c9c-74cd-8041-d298473a8d7e/020eee5f6f011c8875ac2adc5f3fabae75093591_part1.mp4" width="100%" controls></video>
 
 <br />
 <br />
@@ -371,7 +400,7 @@ Yay!! You’ve done it! If you add a note name into your textbox (or whatever yo
 
 Here's my result:
 
-<video src="https://web.archive.org/web/20260102021730id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/31ed37a81aea5cafc7c37b593612265685a3e102_scale1.mp4" width="100%" controls></video>
+<video src="https://cdn.hackclub.com/019c2582-828a-7e39-a662-6ad3bacb932f/31ed37a81aea5cafc7c37b593612265685a3e102_scale1.mp4" width="100%" controls></video>
 
 <br />
 
@@ -573,7 +602,7 @@ Now, let’s add drawWave to our handle function, so that when we press our subm
 
 You should have a working web app that plays both music and art when you press a button!! Here's my result:
 
-<video src="https://web.archive.org/web/20260102021745id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/16a23c6547279ae957baa2712b7e4e0e796ec602_drawscale.mp4" width="100%" controls></video>
+<video src="https://cdn.hackclub.com/019c2582-939a-792b-b035-b72171cb8de5/16a23c6547279ae957baa2712b7e4e0e796ec602_drawscale.mp4" width="100%" controls></video>
 
 <br />
 
@@ -693,7 +722,7 @@ Now, this code means that every 2 seconds, frequency will play a new note and dr
 
 But if we run our code, we run into a few issues…
 
-<video src="https://web.archive.org/web/20260102021736id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/306036ad306181fa751fc2a42a53ad363686ea17_notesissue.mp4" width="100%" controls></video>
+<video src="https://cdn.hackclub.com/019c2582-7d90-7585-8e7b-4f3bf2ec9b31/306036ad306181fa751fc2a42a53ad363686ea17_notesissue.mp4" width="100%" controls></video>
 
 <br />
 
@@ -740,7 +769,7 @@ gainNode.gain.setValueAtTime(0, audioCtx.currentTime + 0.9);
 
 Now, if you type in multiple note names into the text box, and run your code, you should see all of those notes be played and be drawn on your canvas, and you should hear them all too! Here's my example:
 
-<video src="https://web.archive.org/web/20260102021737id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/2e25f09c3bdbe0660d0a11b4de41499b83536169_4waves.mp4" width="100%" controls></video>
+<video src="https://cdn.hackclub.com/019c2582-7853-78b1-af6b-2c60f91b3028/2e25f09c3bdbe0660d0a11b4de41499b83536169_4waves.mp4" width="100%" controls></video>
 
 <br />
 
@@ -821,7 +850,7 @@ Finally, to make sure that we’re ending the interval after the correct amount 
 
 Now, if we press our button after inputting a lot more notes, like 4 or 5…
 
-<video src="https://web.archive.org/web/20260102021742id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/246c5f953ebfca718787658e6fbcef7bcb869725_spacedout.mp4" width="100%" controls></video>
+<video src="https://cdn.hackclub.com/019c2582-7ff7-75fb-a716-ac1af73ad2a1/246c5f953ebfca718787658e6fbcef7bcb869725_spacedout.mp4" width="100%" controls></video>
 
 <br />
 
@@ -900,7 +929,7 @@ Answer:
 
 Yay!! If you run your code now, while adjusting the color picker, you should notice something… 
 
-<video src="https://web.archive.org/web/20260102021724id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/c7ba76ec303f75c9dccab2cb0fcca713aedd807f_color.mp4" width="100%" controls></video>
+<video src="https://cdn.hackclub.com/019c2583-aae8-7877-ab93-842130077a04/c7ba76ec303f75c9dccab2cb0fcca713aedd807f_color.mp4" width="100%" controls></video>
 
 <br />
 
@@ -1034,7 +1063,7 @@ Now, to clean up your code, go ahead and get rid of the amplitude value wherever
 
 If you run your code…
 
-<video src="https://web.archive.org/web/20260102021746id_/https://hc-cdn.hel1.your-objectstorage.com/s/v3/5d78eec3ceb31ab8560ad174ff87640fc512c881_realvolume.mp4" width="100%" controls></video>
+<video src="https://cdn.hackclub.com/019c2583-ab7a-743b-bf73-b5d0b544094e/5d78eec3ceb31ab8560ad174ff87640fc512c881_realvolume.mp4" width="100%" controls></video>
 
 <br />
 

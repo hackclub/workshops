@@ -96,7 +96,7 @@ This `function` has three arguments.
   We will add parallax for multiple layers. That is the reason we made a function to recall it for different layers. Then we will get the element(layer) required using `querySelector`. You can use any JavaScript DOM selector as your wish. Then translate the `Y-offset` of the element using CSS `transform: translateY();` to change the speed of that layer.
   The positive value into `translateY()` translates downwards and negative value translates upwards. Discover more about `translateY()` [here](https://developer.mozilla.org/en-US/docs/web/css/transform-function/translateY).
 
-<a href="https://cdn.hackclub.com/rescue?url=https://cloud-7jtog4dbv.vercel.app/screenshot_2020-09-22_184214.png"><img src="https://cdn.hackclub.com/01a28fed-c108-7df3-a883-da18b9d251e8/screenshot_2020-09-22_184214.png" alt="translateY() example" height="250px" width="auto"/></a>
+<a href="https://cdn.hackclub.com/019c258b-76ff-7d9f-a330-e9132361ec9a/screenshot_2020-09-22_184214.png"><img src="https://cdn.hackclub.com/01a28fed-c108-7df3-a883-da18b9d251e8/screenshot_2020-09-22_184214.png" alt="translateY() example" height="250px" width="auto"/></a>
 
 ## addEventListener
 

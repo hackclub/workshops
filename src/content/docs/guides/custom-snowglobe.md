@@ -10,9 +10,13 @@ languages: ["HTML", "JavaScript", "CSS"]
 difficulty: intermediate
 time: "60 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fe9-61fb-7bb4-b545-a4118981e052/0snowglobe.gif"
-slides: "https://www.figma.com/proto/irzmIKLAgp2DC0Op6LL46d/Snowglobe?type=design&node-id=1-3&t=R9P5nSfR6B0jP1bd-1&scaling=contain&page-id=0%3A1&mode=design"
 imported: true
 last_checked: 2026-12-21
+slides: "https://www.figma.com/proto/irzmIKLAgp2DC0Op6LL46d/Snowglobe?node-id=1-3&scaling=contain&page-id=0%3A1"
+slides_source: "https://www.figma.com/file/irzmIKLAgp2DC0Op6LL46d/Snowglobe"
+slides_pdf: "https://cdn.hackclub.com/019c5a68-41b3-717e-9702-c4880a45d761/snowglobe-compressed.pdf"
+notes: "https://cdn.hackclub.com/019c5a66-ff83-7ecc-9dda-0b1dd23d7f27/presentation_notes.pdf"
+poster: "https://cdn.hackclub.com/019c5a66-bb8e-7e0a-ae8d-fdd7f23af68c/poster.pdf"
 ---
 
 :::note[Replit]
@@ -23,7 +27,7 @@ This guide uses Replit, and we are looking for people who would like to redo it 
 It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
 :::
 
-> For the Code Snippets PDF, [click here.](https://cdn.hackclub.com/rescue?url=https://cloud-gdufd98x3-hack-club-bot.vercel.app/0code_snippets.pdf)
+> For the Code Snippets PDF, [click here.](https://cdn.hackclub.com/019c5a67-38ee-7655-a802-1abb87386621/code_snippets.pdf)
 
 # Introduction
 Winter is objectively the best season of the year. Hot cocoa, pine trees, family tradition, sledding, and, most importantly, snow, are all favourites from this cozy season. However, winter doesn't last forever, and snow melts, much to the dismay of every five-year-old with a snowman. But, we humans have made a solution... snowglobes!
@@ -214,7 +218,7 @@ Finally, we'll add the function to handle shaking activation!
 ```
 
 ### ↕ Choices, choices
-Now, time to tie it all together! tsParticles can load particle configuration in a number of ways, but one of the easiest is to load it from a `.json` file. Go ahead and download [this default snow configuration](https://cdn.hackclub.com/rescue?url=https://cloud-66d7j3kh5-hack-club-bot.vercel.app/0particles.json) and place it in your website root as `particles.json`. You can customize these values later.
+Now, time to tie it all together! tsParticles can load particle configuration in a number of ways, but one of the easiest is to load it from a `.json` file. Go ahead and download [this default snow configuration](https://cdn.hackclub.com/019c5a6e-c4b8-7252-862d-5cf22d8157cc/particles.json) and place it in your website root as `particles.json`. You can customize these values later.
 
 Under the `calculateAcceleration()` function, add the command `tsParticles.load()`, which allows us to load the configuration. This command takes two inputs, element ID and configuration. Our element ID is the ID of the element where we want the particles to appear, and our configuration is the path to our config file, `particles.json`.
 
@@ -366,7 +370,7 @@ At this point, you have a cool snowglobe that's custom to you. Now, you can make
 
 In order to do this, we'll use a web technology called a Progressive Web App (Or, PWA for short.) PWA uses a combination of smaller web technologies, like web manifests that declare your site and its content and service workers that allow your site to cache content and run in the background. All in all, it creates a neat little package for a web app.
 
-To start, download [these assets](https://cdn.hackclub.com/rescue?url=https://cloud-osijhtm8u-hack-club-bot.vercel.app/0pwa.zip) and unzip them into the root of your project. If you want, you can generate these assets with a custom icon and color scheme using a tool like [Real Favicon Generator](https://realfavicongenerator.net/), my personal favourite. Now, add the following HTML to the end of your head:
+To start, download [these assets](https://cdn.hackclub.com/019c5a6f-5f75-7b1c-bea4-c507e60f514d/pwa.zip) and unzip them into the root of your project. If you want, you can generate these assets with a custom icon and color scheme using a tool like [Real Favicon Generator](https://realfavicongenerator.net/), my personal favourite. Now, add the following HTML to the end of your head:
 
 ```html
   <!-- PWA Stuff -->

@@ -453,7 +453,7 @@ function addTask() {
 }
 ```
 Here is how it will be:
-[video link](https://cdn.hackclub.com/rescue?url=https://cloud-8908hvpn1-hack-club-bot.vercel.app/0video.mp4)
+[video link](https://cdn.hackclub.com/019c5893-e9fc-78a0-8270-9f3071c0df5f/video.mp4)
 
 ## Conclusion
 The Pomodoro App was built using HTML, CSS, and JavaScript. HTML was used to create the structure of the app, defining elements like the timer display, control buttons, settings for work and break durations, and a task list. CSS was applied to style the app, including fonts from Google Fonts, setting the background color and layout of the app, styling the timer display, buttons, and input fields. JavaScript provided the interactivity, implementing functionalities such as starting, stopping, and resetting the timer, updating the timer display dynamically, and adding tasks to the task list. Together, these technologies enabled the creation of a fully functional Pomodoro App that helps users manage their work time effectively.

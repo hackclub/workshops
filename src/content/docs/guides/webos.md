@@ -12,6 +12,16 @@ difficulty: intermediate
 time: "8-10 hours"
 thumbnail: "https://cdn.hackclub.com/019d2a8c-64cf-7623-bb67-25fb4ebb4fa8/2026_03_26_0hg_Kleki%20(1).png"
 imported: true
+parts:
+  - part: 1
+    slides: "https://www.figma.com/proto/GKrLB0EfGWDcErrbrO1Wre/webOSPart1?page-id=0%3A1&node-id=1-14&scaling=contain&starting-point-node-id=1%3A2"
+    slides_source: "https://www.figma.com/file/GKrLB0EfGWDcErrbrO1Wre/webOSPart1?node-id=0%3A1"
+  - part: 2
+    slides: "https://www.figma.com/proto/PTWgxtPTUU5ZdEr8JZtH7X/webOSPart2?page-id=0%3A1&node-id=1-2&scaling=contain&starting-point-node-id=1%3A2"
+    slides_source: "https://www.figma.com/file/PTWgxtPTUU5ZdEr8JZtH7X/webOSPart2?node-id=0%3A1"
+  - part: 3
+    slides: "https://www.figma.com/proto/KxIYo80ojSHmEisOtn6MqC/webOSPart3?page-id=0%3A1&node-id=1-2&scaling=contain&starting-point-node-id=1%3A2"
+    slides_source: "https://www.figma.com/file/KxIYo80ojSHmEisOtn6MqC/webOSPart3?node-id=0%3A1"
 ---
 
 

@@ -102,7 +102,7 @@ You can also see the file structure live here on the final Github repo: https://
 **NOTES about the file structure:** 
 
 1. `index.html` can be whatever Replit sets for you. You can <u>delete</u> the other standard Repl files (`style.css` and `script.js`)
-2. `icon.png` can be any **square** PNG graphic that is 48x48px. You can download a sample `icon.png` here:  https://cdn.hackclub.com/rescue?url=https://cloud-mkf1ulf19.vercel.app/0bookmark.png
+2. `icon.png` can be any **square** PNG graphic that is 48x48px. You can download a sample `icon.png` here:  https://cdn.hackclub.com/019c258b-20e6-75db-a4a2-eff741e3e205/0bookmark.png
 
 #### Edit your `manifest.json`
 
