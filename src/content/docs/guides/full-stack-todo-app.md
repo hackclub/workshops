@@ -177,7 +177,7 @@ Finally, hit `Create Project`.
 
 
 
-🎉 Bingo!!! Your Firebase project will be created. You should see something like this.  
+🎉 Bingo!!! Your Firebase project will be created.  
 
 
 
@@ -232,7 +232,7 @@ Open the Firebase project console. Click on the `Realtime Database` in the `Deve
 
 
 
-You will see something like this. 👇 Click on the `Create Database` button.
+Click on the `Create Database` button.
 
 
 

@@ -262,7 +262,7 @@ You **cannot** model new geometry in an Assembly. You need a Part Studio for tha
 
 ![CAD-context](https://cdn.hackclub.com/01a297aa-52b3-7cf0-ad89-ac82042f985a/CAD-context.webp)
 
-This should leave you with something like this.
+This opens a new part studio where you can see the screen and the PCB while you draw the walls.
 
 ### Step 2: Making the Walls
 

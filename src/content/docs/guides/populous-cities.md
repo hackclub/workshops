@@ -41,6 +41,8 @@ First, delete the `styles.css` file from your project as we won't need much CSS 
 
 Now let's install the 2 dependencies, namely `leaflet` and `react-leaflet` into your project. To do this, simply search for those dependencies in the left column and install it by selecting it.
 
+![The dependency search, with leaflet and react-leaflet in the results](https://web.archive.org/web/20250921043622id_/https://cloud-j0qh8nov4.vercel.app/1image.png)
+
 
 
 Let’s edit `App.js` by removing unnecessary lines of code and importing modules from `react-leaflet` that we just installed.

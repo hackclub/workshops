@@ -46,6 +46,8 @@ The Hack Club CDN API only accepts an array of URLs and not direct file uploads.
 2. Expose the file server to the internet using [ngrok](https://ngrok.com/)
 3. Send the URL of the ngrok instance to the API
 
+![How an upload works: the program asks the CDN for a file URL, the CDN fetches the file through ngrok, and the CDN answers with the hosted URL](https://web.archive.org/web/20250921043622id_/https://cloud-hrkhc4qna.vercel.app/0cdn-workflow.png)
+
 
 To make it possible to reuse our program in other programs, we'll be creating a [Library](https://en.wikipedia.org/wiki/Library_(computing)) (we'll call this `mod.ts`) and a [CLI](https://en.wikipedia.org/wiki/Command-line_interface) (we'll call this `hcload.ts`) for it.
 

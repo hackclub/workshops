@@ -35,12 +35,16 @@ If you don't have the hardware, don't worry we'll use a simulator in this worksh
 
 A micro:bit is a tiny piece of hardware with many features. It a pocket-sized computer which performs according to your instructions written in form of `program`. A micro USB cable is used to transfer the `program` from computer to micro:bit.
 
+![A micro:bit plugged into a laptop with a USB cable](https://web.archive.org/web/20250921043620id_/https://cloud-kifx081bh.vercel.app/1microbit.jpg)
+
 
 You can use different programming languages to program your micro:bit. You can use [Makecode](https://makecode.microbit.org/) to program in code blocks or JavaScript. You can also use [Python](https://python.microbit.org/v/2) to program a micro:bit.
 
 On the front face, it has 25 LEDs which we will use to display our game. And on the back face, it have some awesome pre-built sensors.
 
 These are the main parts of a micro:bit 👇
+
+![The front and back of a micro:bit with its parts labelled: buttons, LEDs, pins, USB, battery socket, processor and speaker](https://web.archive.org/web/20250921043621id_/https://cloud-kifx081bh.vercel.app/2microbitparts.jpg)
 
 
 Learn more about micro:bit [here](https://microbit.org/get-started/user-guide/overview/).
@@ -49,11 +53,17 @@ Learn more about micro:bit [here](https://microbit.org/get-started/user-guide/ov
 
 Open [Makecode](https://makecode.microbit.org/) and click on ➕`New Project`.
 
+![The MakeCode home page with the New Project button](https://web.archive.org/web/20250921043621id_/https://cloud-kifx081bh.vercel.app/3setup.png)
+
+![The Create a Project window, asking for a name](https://web.archive.org/web/20250921043620id_/https://cloud-kifx081bh.vercel.app/4name_your_roject.png)
+
 
 Give it a name.
 
 
 You should see something like this. 
+
+![The MakeCode editor: a micro:bit simulator on the left, block categories in the middle and the workspace on the right](https://web.archive.org/web/20250921043620id_/https://cloud-kifx081bh.vercel.app/5preview.png)
 
 
 Once you finish setting up, let's get going 🚀
@@ -61,6 +71,8 @@ Once you finish setting up, let's get going 🚀
 ## JavaScript
 
 By default, MakeCode open's a project with code blocks. At top of the window, switch to JavaScript.
+
+![The switch at the top of the editor, with JavaScript picked](https://web.archive.org/web/20250921043623id_/https://cloud-kifx081bh.vercel.app/6javascript.png)
 
 
 The MakeCode programming environment uses JavaScript along with the Static [TypeScript](https://www.typescriptlang.org/) language. Don't worry about TypeScript. It is super similar to JavaScript. We will use many of the micro:bit’s built-in JavaScript functions. For example, the `showString()` function displays a string on the LED screen. It will scroll to the left if it’s bigger than the screen.
@@ -98,6 +110,8 @@ We can set the properties of the item using `set()` method. Then we set the `Bli
 
 You can see our bird flying like this: 👇
 
+![The simulator with one LED blinking as the bird](https://web.archive.org/web/20250921043632id_/https://cloud-70aevdanf.vercel.app/0bird.gif)
+
 
 ## Step 2: Make the Bird fly
 
@@ -117,6 +131,8 @@ input.onButtonPressed(Button.B, function () {
 Here, we use `change()` method to change property of the item. We can change the `Y` coordinate of the LED sprite using `change()` method.
 
 Now when any of the 2 buttons is pressed, the position of the bird should change by 1 unit(up or down).
+
+![The bird's LED moving up and down as the A and B buttons are pressed](https://web.archive.org/web/20250921043632id_/https://cloud-70aevdanf.vercel.app/1controls.gif)
 
 
 ## Step 3: Generating obstacles
@@ -156,6 +172,8 @@ for (let index = 0; index <= 4; index++) {
 
 Now with every micro:bit restart you should see different automatically generated vertical obstacles.
 
+![A column of LEDs with one random gap, changing each time the simulator restarts](https://web.archive.org/web/20250921043633id_/https://cloud-70aevdanf.vercel.app/2random_obstacles.gif)
+
 
 Before continuing, make sure that obstacles are generated randomly and that the bird is moving up and down. If it doesn't work as expected, try to cross check your code.
 
@@ -180,6 +198,8 @@ Here, `basic.pause()` pauses the program for 1000 milliseconds(i.e., 1 second) f
 
 Now obstacles should move towards the left every second.
 
+![A column of LEDs moving from the right side to the left](https://web.archive.org/web/20250921043633id_/https://cloud-70aevdanf.vercel.app/3moving_onstacles.gif)
+
 
 ## Step 5: Make obstacles disappear
 
@@ -201,6 +221,8 @@ basic.forever(() => {
 ```
 
 Now you see that when the obstacle reaches the bird it will just disappear.
+
+![A column of LEDs vanishing when it reaches the bird](https://web.archive.org/web/20250921043633id_/https://cloud-70aevdanf.vercel.app/4disappearing_obstacles.gif)
 
 
 ## Step 6: Generate more obstacles
@@ -225,6 +247,8 @@ basic.forever(() => {
 ```
 
 Now our screen is full of moving obstacles like this: 👇
+
+![Many columns filling the screen at once](https://web.archive.org/web/20250921043633id_/https://cloud-70aevdanf.vercel.app/5multiple_obs.gif)
 
 
 Let's create some spaces between generated obstacles. Create a new variable `ticks` to count how many iterations the forever loop has done and execute obstacle creation only `if` ticks is divisible by `3`. The space between the obstacles depends on the number you use. Try add different numbers insted of `3` and observe the patterns generated. 😇
@@ -251,6 +275,8 @@ basic.forever(() => {
 ```
 
 Now you can see obstacles created with a space of `2` blocks between them and moving towards the left.
+
+![Columns moving left with two empty columns between them](https://web.archive.org/web/20250921043634id_/https://cloud-70aevdanf.vercel.app/6crashing_obstacles.gif)
 
 
 ## Step 7: Game Over
@@ -282,6 +308,8 @@ basic.forever(() => {
 ```
 
 Now the game ends when the bird is hit by an obstacle.
+
+![The game ending when a column hits the bird](https://web.archive.org/web/20250921043638id_/https://cloud-70aevdanf.vercel.app/7game_over.gif)
 
 
 Our final code should look something like this:
