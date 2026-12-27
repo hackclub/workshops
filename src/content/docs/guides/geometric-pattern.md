@@ -625,7 +625,7 @@ gVal = (gVal + 7) % 256
 bVal = (bVal + 3) % 256
 ```
 
-JavaScript `%` operator does something stupid, in that it mods negative numbers incorrectly. We can get around this by recognizing that subtracting 2 and modding is the same as adding 254 and modding.
+javascript `%` operator does something stupid, in that it mods negative numbers incorrectly. We can get around this by recognizing that subtracting 2 and modding is the same as adding 254 and modding.
 
 ```js
 rVal = (rVal + 254) % 256

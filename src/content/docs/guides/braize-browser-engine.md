@@ -21,7 +21,7 @@ Want to build a browser engine? Sick. Also: do **not** try to build Chrome first
 Browser engines are scary because real ones are huge. But the tiny version is pretty understandable:
 
 ```
-HTML text
+html text
   -> DOM tree
   -> CSS rules
   -> styled nodes

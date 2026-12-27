@@ -119,7 +119,7 @@ address = os.getenv("EMAIL")
 password = os.getenv("PASSWORD")
 ```
 
-Python doesn't read `.env` files on its own, so install the helper package first with `pip install python-dotenv`. `load_dotenv()` reads the file, and only you can see it.
+python doesn't read `.env` files on its own, so install the helper package first with `pip install python-dotenv`. `load_dotenv()` reads the file, and only you can see it.
 
 Let’s also initialize a connection to the Gmail SMTP mail server with those credentials.
 
