@@ -281,9 +281,9 @@ that was all the setup you needed before writing any code. make sure your folder
 
 ## Starting with HTML
 
-### make sure your index.html looks like this:
+### your index.html
 
-if this structure looks confusing, don’t worry. most of it is standard HTML boilerplate that every webpage starts with:
+the whole file is just below. if its structure looks confusing, don’t worry. most of it is standard HTML boilerplate that every webpage starts with:
 
 `<!doctype html>` tells the browser to use modern HTML  
 `<html lang="en">` is the root of the page and sets the language  

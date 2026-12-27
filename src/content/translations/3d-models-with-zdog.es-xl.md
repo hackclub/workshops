@@ -211,9 +211,7 @@ new Zdog.Box({
 4. Como mencioné previamente, la propiedad `stroke`  nos permite darle a la figura un efecto redondeado.
 5. La propiedad `translate` mueve la figura -18 dentro de la coordenada z. La coordenada z es la coordenada para la tercera dimensión; puedes interpretar esto como si estuviéramos moviendo la figura hacia atrás dentro de un espacio virtual.
 
-Cuando actualizamos la página, obtendremos esto:
-
-![Cuadrado rojo](https://s2.gifyu.com/images/hc-rotate.gif)
+Cuando actualizamos la página, obtendremos un cuadrado rojo con las esquinas redondeadas.
 
 ¡Esto se ve muy bien! Ahora crearemos la letra "h", para esto necesitaremos otras 3 figuras:
 

@@ -32,6 +32,8 @@ mkdir -p ~/dotfiles
 
 Create a GitHub repository:
 
+![The green New button next to Top repositories on GitHub's home page](https://raw.githubusercontent.com/hackclub/riceathon/main/docs/better-guide/part-3/github-repo.png)
+
 ```sh
 cd ~/dotfiles
 git init
@@ -63,6 +65,8 @@ If you want inspiration, you can visit [r/unixporn](https://www.reddit.com/r/uni
 This guide will walk you through ricing a program that was installed in part 2, waybar :3
 
 Our end result should look somewhat like this!
+
+![A thin dark bar with the workspaces on the left, the date in the middle and system status on the right](https://raw.githubusercontent.com/hackclub/riceathon/main/docs/better-guide/part-3/waybar.png)
 
 ## Fonts
 

@@ -375,7 +375,7 @@ While we will be writing JavaScript, all code will still remain in the HTML file
 
 ### Defining the "Window"
 
-Alrighty, so you ended off last time with the start of your welcome screen. Hopefully, it looks nothing like mine. As a reminder, here's what mine looked like:
+Alrighty, so you ended off last time with the start of your welcome screen. Hopefully, it looks nothing like mine.
 
 #### What is a window?
 
@@ -2001,9 +2001,7 @@ You didn't know it, but you've been riding a bike with training wheels. It's tim
 
 Today you're going to be building an app for your personalOS and you'll be given pretty little guidance. **YOU GET TO DECIDE THE CONTENT AND FEATURES FOR THIS APP.** You're probably a bit nervous.
 
-Don't worry, I'll be riding alongside you. I also don't know what app I am going to build. Fear not young one, we'll figure it out together. Be brave. You've been so brave up to this point and I am so proud of what you've built. Here's what I built, but I assure you that your final product will be nothing like this:
-
-
+Don't worry, I'll be riding alongside you. I also don't know what app I am going to build. Fear not young one, we'll figure it out together. Be brave. You've been so brave up to this point and I am so proud of what you've built. I built an app of my own, but I assure you that your final product will be nothing like it.
 
 Make sure you have some paper! Let's do this!
 
