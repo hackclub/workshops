@@ -46,6 +46,8 @@ With that being said, I know this post will be a long one. A brief disclaimer th
   - [After camp](#after-camp)
 - [Conclusion](#conclusion)
 
+## Overview of Mason Hack Camp
+
 Mason Hack Camp has run for **three** years already — 2017, 2018, and 2019. I was the lead organizer in 2017 and 2018, and stepped back to hand off the organizing reins to the new leadership team in 2019.
 
 Quick bullets:

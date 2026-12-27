@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/hackpad/blob/main/website/src/pages/hackpad/OtherParts.mdx"
-license: "MIT"
+license: MIT
 ysws: hackpad
 topics: ["Hardware"]
 tags: ["xiao rp2040"]

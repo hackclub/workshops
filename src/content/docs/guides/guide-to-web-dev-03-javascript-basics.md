@@ -8,7 +8,7 @@ languages: [JavaScript]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/03-javascript-basics.md
-license: "No license in the source repo"
+license: none
 ---
 JavaScript makes a page interactive. It can respond to clicks, change content, fetch data, and more. HTML and CSS show the page. JavaScript makes the page do things.
 
@@ -18,7 +18,7 @@ A page with a button that counts clicks. Each click changes the button's text. Y
 
 ## What you need
 
-- The same kind of folder and code editor you used in [CSS Basics](#02-css-basics.md).
+- The same kind of folder and code editor you used in [CSS Basics](/guides/guide-to-web-dev-02-css-basics/).
 - A web browser.
 - A page with a button that has the id `my-button`. Step 1 shows how to make it.
 

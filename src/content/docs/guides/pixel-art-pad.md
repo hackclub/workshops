@@ -1,6 +1,6 @@
 ---
 title: "Pixel Art Pad"
-description: "Build a pixel art pad using HTML and Java"
+description: "Build a pixel art pad using HTML and Java."
 type: workshop
 authors:
   - { name: "hackyguru", github: "hackyguru" }

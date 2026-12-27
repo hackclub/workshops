@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: advanced
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/13-firmware.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now you can either write your firmware through STM32CubeMX/VSCode or use

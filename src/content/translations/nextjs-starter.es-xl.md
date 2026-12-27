@@ -304,4 +304,4 @@ Alócate—¡prueba cambiando la fuente, colores y todo lo demás!
 
 ## Conclusión
 
-Durante este taller, pasaste de no saber qué era JSX a escribir una aplicación web interactiva de dos páginas con él. ¡Buen trabajo! Este solo es el punto de partida—puedes seguir agregando cosas a esta app, pero también puedes mirar el taller [Next.js Dashboard](/nextjs_dashboard) para seguir aprendiendo.
+Durante este taller, pasaste de no saber qué era JSX a escribir una aplicación web interactiva de dos páginas con él. ¡Buen trabajo! Este solo es el punto de partida—puedes seguir agregando cosas a esta app, pero también puedes mirar el taller [Next.js Dashboard](/guides/nextjs-dashboard) para seguir aprendiendo.

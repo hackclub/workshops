@@ -1,6 +1,6 @@
 ---
 title: "Craps Simulator"
-description: "Enter a parallel universe where gambling is legal and make a gambling simulator in C#"
+description: "Enter a parallel universe where gambling is legal and make a gambling simulator in C#."
 type: workshop
 authors:
   - { name: "JakeGerber", github: "JakeGerber" }

@@ -1,6 +1,6 @@
 ---
 title: "Memory Game"
-description: "Create your own memory game using JavaScript"
+description: "Create your own memory game using JavaScript."
 type: workshop
 authors:
   - { name: "giridhar7632", github: "giridhar7632" }

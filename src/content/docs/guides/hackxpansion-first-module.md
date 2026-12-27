@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "KOEGlike", github: "KOEGlike" }
 source: "https://github.com/hackclub/hackxpansion/blob/main/website/src/lib/content/docs/quickstart/first-card.md"
-license: "GPL-3.0"
+license: GPL-3.0
 ysws: hackxpansion
 topics: ["PCB", "Hardware"]
 category: "Boards to build"

@@ -5,7 +5,7 @@ topics: [Hardware]
 difficulty: intermediate
 time: "4 hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/split-keyboard.md
-license: "No license in the source repo"
+license: none
 ysws: twisted
 ---
 

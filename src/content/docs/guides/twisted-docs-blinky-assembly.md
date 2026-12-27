@@ -8,7 +8,7 @@ tags: ["555 timer"]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Resources/blinky-assembly.md
-license: "No license in the source repo"
+license: none
 ysws: twisted
 ---
 

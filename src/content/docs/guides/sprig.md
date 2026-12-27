@@ -70,7 +70,7 @@ Sprig also has an open-source DIY handheld. Check the [Sprig hardware repository
 
 ### 2. Let’s explore the world of Sprig
 
-<video src="https://cdn.hackclub.com/019c5a94-c3a8-77ce-9bf4-06c514df952d/untitled.mp4" controls="controls" style={{maxWidth: "720px"}}></video>
+<video src="https://cdn.hackclub.com/019c5a94-c3a8-77ce-9bf4-06c514df952d/untitled.mp4" controls="controls" style="max-width: 720px"></video>
 
 This video shows you around the world of sprig.
 

@@ -1,6 +1,6 @@
 ---
 title: "Tunes on JS"
-description: "Make a piano for your web browser with Tone.js"
+description: "Make a piano for your web browser with Tone.js."
 type: workshop
 authors:
   - { name: "sampoder", github: "sampoder" }

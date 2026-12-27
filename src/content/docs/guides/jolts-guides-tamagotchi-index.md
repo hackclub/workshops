@@ -8,7 +8,7 @@ order: 20
 difficulty: advanced
 time: "15 hours total"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/index.mdx
-license: "No license in the source repo"
+license: none
 build_next: [jolts-guides-tamagotchi-01-getting-started]
 finish: false
 ---

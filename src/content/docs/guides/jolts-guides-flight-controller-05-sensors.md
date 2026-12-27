@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/flight-controller/05-sensors.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now that we've got power out of the way, it's time to route the sensors

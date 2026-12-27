@@ -1,6 +1,6 @@
 ---
 title: "Reverse Workshop: Generative Art"
-description: "use a toolbox of examples to compose dynamic art pieces"
+description: "Use a toolbox of examples to compose moving art."
 type: workshop
 authors:
   - { name: "leomcelroy", github: "leomcelroy" }

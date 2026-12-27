@@ -1,6 +1,6 @@
 ---
 title: "Smart Calculator"
-description: "Build a human-like calculator that responds to text prompts using Python"
+description: "Build a human-like calculator that responds to text prompts using Python."
 type: workshop
 authors:
   - { name: "iamsid47", github: "iamsid47" }

@@ -1,6 +1,6 @@
 ---
 title: "Git and GitHub"
-description: "Introduction to using Git and GitHub"
+description: "Learn to save your work with Git and share it on GitHub."
 type: workshop
 authors:
   - { name: "notbrian", github: "notbrian" }

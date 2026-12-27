@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: intermediate
 time: "30 minutes"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/03-crystal.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now to make our USB and other peripherals actually work properly, we need

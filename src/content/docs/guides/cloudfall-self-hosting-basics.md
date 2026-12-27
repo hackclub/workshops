@@ -6,7 +6,7 @@ authors:
   - name: "Archer"
     github: "AD-Archer"
 source: "https://sterndocs.hackclub.com/cloudfall/self-hosting-basics"
-license: "No license in the source repo"
+license: none
 ysws: cloudfall
 topics: ["Web"]
 category: "Servers and self-hosting"

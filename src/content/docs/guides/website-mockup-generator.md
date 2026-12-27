@@ -1,6 +1,6 @@
 ---
 title: "Website Mockup Generator"
-description: "Build a website mockup generator with HTML, CSS, and JS"
+description: "Build a website mockup generator with HTML, CSS, and JS."
 type: workshop
 authors:
   - { name: "hackyguru", github: "hackyguru" }

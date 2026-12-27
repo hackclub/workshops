@@ -1,11 +1,11 @@
 ---
 title: "Tribute"
-description: "A short guide to creating webpages"
+description: "Make a fan page about something you love."
 type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
 source: "https://tribute.athena.hackclub.com/"
-license: "none"
+license: none
 topics: [Web]
 category: "Websites and CSS"
 difficulty: beginner

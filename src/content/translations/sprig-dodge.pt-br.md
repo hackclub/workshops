@@ -5,12 +5,6 @@ lang: "pt-BR"
 source: "https://workshops.hackclub.com/sprig_dodge/pt-br/"
 ---
 
----
-title: 'Jogo dos desvios no Sprig'
-description: 'Desvie dos objetos que estão caindo. Aprenda a fazer com Sprig!'  
-author: '@SamDev-7, @LucasHT22'
----
-
 Neste workshop, construiremos um jogo de desvio usando [Sprig](https://sprig.hackclub.com). O jogador terá que desviar dos obstáculos que caem para marcar pontos. Sprig é um mecanismo de jogo JavaScript que facilita a criação de jogos para iniciantes e experts, tudo no seu navegador.
 
 Conhecimento básico de JavaScript é recomendado para este workshop.

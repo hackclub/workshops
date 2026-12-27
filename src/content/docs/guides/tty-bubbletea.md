@@ -1,11 +1,11 @@
 ---
 title: "Making your first TUI with Bubble Tea"
-description: "A todo app in your terminal using Go and Bubble Tea"
+description: "A todo app in your terminal using Go and Bubble Tea."
 type: guide
 authors:
   - { name: "readsack", github: "readsack" }
 source: "https://github.com/hackclub/tty/blob/main/guides/bubbletea.mdx"
-license: "MIT"
+license: MIT
 ysws: tty
 topics: [Terminal]
 category: "Terminal apps"

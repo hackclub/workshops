@@ -1,6 +1,6 @@
 ---
 title: "Dashboard"
-description: "Personal dashboard with news and weather"
+description: "Build a personal dashboard with news and weather."
 type: workshop
 authors:
   - { name: "shamdasani", github: "shamdasani" }

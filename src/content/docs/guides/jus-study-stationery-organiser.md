@@ -3,7 +3,7 @@ title: Design a Stationery Organiser in CAD
 description: Jus'STUDY's CAD tutorial for a stationery organiser.
 type: guide
 source: "https://github.com/hackclub/YSWS-jus-study/blob/master/client/docs/hw/stationary-organiser.mdx"
-license: none
+license: AGPL-3.0
 ysws: jus-study
 topics: [CAD]
 category: "Things to design"

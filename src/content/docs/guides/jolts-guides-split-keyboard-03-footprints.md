@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/split-keyboard/03-footprints.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now it's time to assign some footprints! First, open the footprint

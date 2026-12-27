@@ -159,7 +159,7 @@ First, the CPU goes and fetches the instruction. In machine code, this could end
 00000001 00001100 00000100
 ```
 
-Which, in [base 10](#number-systems) (how we normally talk about numbers!), is:
+Which, in [base 10](/guides/some-assembly-required-math/#decimal-base-10) (how we normally talk about numbers!), is:
 
 ```
 1 12 4

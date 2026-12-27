@@ -1,12 +1,12 @@
 ---
 title: "Split Keyboard"
-description: "Make your own split keyboard"
+description: "Make your own split keyboard, from the PCB to the case."
 type: guide
 authors:
   - { name: "koeg" }
   - { name: "Aarav J", github: "aaravjhamb" }
 source: "https://github.com/hackclub/forge/blob/main/guides/split-keyboard/guide.md"
-license: "none"
+license: none
 ysws: forge
 topics: [Hardware]
 tags: ["xiao nrf52840", "zmk"]

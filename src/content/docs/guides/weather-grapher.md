@@ -1,6 +1,6 @@
 ---
 title: "Weather Grapher"
-description: "Graph the average temperature in any major city by using a Web API"
+description: "Graph the average temperature in any major city by using a Web API."
 type: workshop
 authors:
   - { name: "shayanhalder", github: "shayanhalder" }

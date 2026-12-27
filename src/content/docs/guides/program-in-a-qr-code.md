@@ -25,7 +25,7 @@ recommend is to use the  [Data URI Scheme](https://developer.mozilla.org/en-US/d
 "application/octet-stream" media types respectively). This does reduce the total size of your program from 3kB to 2kB, a pretty substantial reduction, but it allows your users to simply scan your QR code and have you program
 either automatically opened or downloaded without any additional steps!
 
-To make your QR code, first get a [Data URI](#datauri). Then, use [this QR code generator](https://www.dcode.fr/qr-code) to generate your QR code (paste your data URI as the data to write in the QR code). Download your QR code and make sure it works as intended on the [tryout page!](https://saycheese.hackclub.com/tryout.html).
+To make your QR code, first get a [Data URI](#using-a-data-uri-generator). Then, use [this QR code generator](https://www.dcode.fr/qr-code) to generate your QR code (paste your data URI as the data to write in the QR code). Download your QR code and make sure it works as intended on the [tryout page!](https://saycheese.hackclub.com/tryout.html).
 
 ## Assembly
 

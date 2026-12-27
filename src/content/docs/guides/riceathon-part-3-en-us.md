@@ -7,7 +7,7 @@ order: 3
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/riceathon/blob/main/docs/better-guide/part-3/en-US.md
-license: "No license in the source repo"
+license: none
 ysws: riceathon
 ---
 What even is ricing?

@@ -91,22 +91,30 @@ type WeatherData = {
   description: string;
 };
 
+type WttrResponse = {
+  current_condition: {
+    temp_C: string;
+    windspeedKmph: string;
+    weatherDesc: { value: string }[];
+  }[];
+};
+
 export default function Command() {
   const [weather, setWeather] = useState<WeatherData | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    fetch("https://goweather.xyz/weather/berlin")
+    fetch("https://wttr.in/berlin?format=j1")
       .then((res) => {
         if (!res.ok) throw new Error("Network response was not ok");
         return res.json();
       })
       .then((data) => {
-        const weatherData = data as { temperature: string; wind: string; description: string };
+        const now = (data as WttrResponse).current_condition[0];
         setWeather({
-          temperature: weatherData.temperature,
-          wind: weatherData.wind,
-          description: weatherData.description,
+          temperature: `${now.temp_C} °C`,
+          wind: `${now.windspeedKmph} km/h`,
+          description: now.weatherDesc[0].value,
         });
       })
       .catch((e) => setError(e.message));
@@ -128,9 +136,9 @@ export default function Command() {
 }
 ```
 
-We're using Typescript, so we first define what type of data we expect from `goweather.xyz`.
+We're using TypeScript, so we first define the data we want to show (`WeatherData`) and the part of the reply from [wttr.in](https://wttr.in), a free weather service, that we use (`WttrResponse`).
 
-`useState` allows us to save values that allow other elements to respond to it's changes. Notice how we put `{weather.description}` or `if (weather)` but never explicitly write code to update it after we get the weather data? React handles that for us because `weather` is a state.
+`useState` allows us to save values that allow other elements to respond to its changes. Notice how we put `{weather.description}` or `if (weather)` but never explicitly write code to update it after we get the weather data? React handles that for us because `weather` is a state.
 
 `useEffect` is used to run code as a result of another action. In our case, we want our code to run when our command is loaded. Notice at the end, we put `}, []);`. The empty array tells React to run it on load.
 
@@ -150,7 +158,7 @@ There are so many other possibilities. Raycast provides a ton of UI elements, an
 
 First, if you want your extension to support Windows, grab a Windows friend/laptop and test it on there.
 
-Then, this to your `package.json`
+Then, add this to your `package.json`
 ```json
 "platforms": [
   "macOS",

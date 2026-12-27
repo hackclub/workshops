@@ -1,6 +1,6 @@
 ---
 title: "Kahoot Clone — Kuizzy"
-description: "Make a Kahoot clone with SweetAlert, WebSockets, and Node.js"
+description: "Make a Kahoot clone with SweetAlert, WebSockets, and Node.js."
 type: workshop
 authors:
   - { name: "khrj", github: "khrj" }

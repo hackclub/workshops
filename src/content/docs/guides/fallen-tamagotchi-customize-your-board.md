@@ -1,11 +1,11 @@
 ---
 title: "Tamagotchi: Customize your board"
-description: "Tamagotchi guide: Customize your board."
+description: "Add your own name and art to your Tamagotchi board, then look at it in 3D."
 type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/guides/tamagotchi/finish.mdx"
-license: "No license in the source repo"
+license: none
 ysws: fallen
 topics: ["Hardware"]
 tags: ["xiao esp32-c3"]

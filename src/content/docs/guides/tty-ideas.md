@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "cloudglides", github: "cloudglides" }
 source: "https://github.com/hackclub/tty/blob/main/guides/ideas.mdx"
-license: "MIT"
+license: MIT
 ysws: tty
 topics: [Terminal]
 category: "Terminal apps"

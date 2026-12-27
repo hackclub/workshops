@@ -1,6 +1,6 @@
 ---
 title: "JavaScript Clock"
-description: "Build a clock using HTML, CSS, & JavaScript"
+description: "Build a clock using HTML, CSS, & JavaScript."
 type: workshop
 authors:
   - { name: "faisalsayed10", github: "faisalsayed10" }

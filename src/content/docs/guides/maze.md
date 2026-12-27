@@ -1,6 +1,6 @@
 ---
 title: "Maze"
-description: "A \"Scary Maze Game\" clone"
+description: "Make your own version of the Scary Maze Game."
 type: workshop
 authors:
   - { name: "Hack Club staff" }
@@ -66,7 +66,7 @@ function setup() {
   createCanvas(400, 400);                 // create a canvas
 
   maze = createSprite(200, 200);          // create a sprite in the center
-  mazeImg = loadImage('https://surrogate.hackedu.us/i.imgur.com/ImtI8zi.png');    // load an image
+  mazeImg = loadImage('https://i.imgur.com/ImtI8zi.png');    // load an image
   maze.addImage(mazeImg);                 // make the sprite have an image
 }
 

@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/stasis/blob/main/app/starter-projects/content/meshtastic-lora.mdx"
-license: "No license in the source repo"
+license: none
 ysws: stasis
 topics: ["PCB", "Hardware"]
 category: "Boards to build"

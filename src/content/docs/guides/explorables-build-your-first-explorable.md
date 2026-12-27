@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://explorables.hackclub.com/tutorial"
-license: "MIT"
+license: MIT
 ysws: explorables
 topics: ["Web"]
 category: "Websites and CSS"

@@ -1,6 +1,6 @@
 ---
 title: "Synth"
-description: "Let’s make a synth pad with Tone.js"
+description: "Make a synth pad with Tone.js."
 type: workshop
 authors:
   - { name: "polytroper", github: "polytroper" }

@@ -7,7 +7,7 @@ authors:
 credits:
   - { name: "CloudFALL", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/stern-docs" }
 source: "https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/tubearchivist.md"
-license: "none"
+license: none
 ysws: cloudfall
 topics: [Web]
 category: "Servers and self-hosting"

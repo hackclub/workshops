@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Kibb"
 source: "https://shredder.hackclub.com/guides/music/beepbox"
-license: "No license in the source repo"
+license: none
 ysws: shredder
 topics: ["Games", "Tools"]
 category: "Music and sound"

@@ -1,6 +1,6 @@
 ---
 title: "Build a USB hub (jam)"
-description: "Ever have a keyboard, mouse, and more to plug in but only one free USB port to use? You probably fixed it with a USB hub– but how do they work? In this jam you'll build your own from scratch."
+description: "Design your own USB hub from scratch and learn how one works."
 type: batch
 authors:
   - { name: "maxwofford", github: "maxwofford" }
@@ -64,10 +64,7 @@ Now that we've got a great big pile of parts in our sandbox, the next step is to
 
 We've got a whole list of parts to hook up now. Let's start with the USB-A male connector to the CoreChips SL2.1A. But what do we need to wire together?
 
-<h2>~~*Connect it together*~~ <ins>Read the spec</ins>!</h2>
-<div style={{display: "none"}}>
-### Read the spec!
-</div>
+### ~~Connect it together~~ Read the spec!
 
 Let's find the spec for the CoreChips SL2.1A. A spec is kinda like a README for a part. Every part has one, and it's a great place to start when you're trying to figure out how to use a part.
 

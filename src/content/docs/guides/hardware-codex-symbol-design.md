@@ -7,7 +7,7 @@ authors:
 credits:
   - { name: "Hardware Codex", for: "Hack Club hardware docs, the source of this guide", url: "https://github.com/qcoral/hardware-docs" }
 source: "https://github.com/qcoral/hardware-docs/blob/main/site/src/content/docs/user-contrib-guides/symbol-design.md"
-license: "MIT"
+license: MIT
 topics: ["PCB", "Hardware"]
 category: "Learn PCB design"
 difficulty: beginner

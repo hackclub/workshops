@@ -6,7 +6,7 @@ category: "Software"
 difficulty: beginner
 time: "45 minutes"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/04-git-and-github.md
-license: "No license in the source repo"
+license: none
 ---
 Git tracks changes to your code over time. GitHub hosts your Git projects online so others (and future you) can see and collaborate on them.
 
@@ -57,4 +57,4 @@ git checkout main
 git merge my-feature
 ```
 
-And finally: [Deploying a Site](#05-deploying-a-site.md) to put your project online.
+And finally: [Deploying a Site](/guides/guide-to-web-dev-05-deploying-a-site/) to put your project online.

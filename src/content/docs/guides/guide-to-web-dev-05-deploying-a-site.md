@@ -9,7 +9,7 @@ authors:
 difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/05-deploying-a-site.md
-license: "No license in the source repo"
+license: none
 ---
 Once your site works locally, "deploying" just means putting the files somewhere the public internet can reach. *Deploying* is the process of putting your code into the environment where people can see it. *Hosting* means keeping those files on a server that is always on.
 
@@ -72,7 +72,7 @@ Pick one option. Both are free and give you a live URL.
 
 ### Option 1: GitHub Pages (great for plain static sites)
 
-1. In the repository, go to **Settings → Pages** (see [Git & GitHub](#04-git-and-github.md) if you need help with the repository).
+1. In the repository, go to **Settings → Pages** (see [Git & GitHub](/guides/guide-to-web-dev-04-git-and-github/) if you need help with the repository).
 2. Under "Build and deployment", choose the branch (usually `main`) and folder (usually `/` or `/docs`).
 3. GitHub gives you a URL like `https://you.github.io/your-repo/`.
 

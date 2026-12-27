@@ -6,7 +6,7 @@ category: "Use AI in your apps"
 difficulty: beginner
 time: "15 minutes"
 source: https://github.com/hackclub/ai-docs/blob/main/guide/using-with-vercel-ai-sdk.md
-license: "No license in the source repo"
+license: none
 ---
 This guide will show you how to use Hack Club AI with the Vercel AI SDK.
 

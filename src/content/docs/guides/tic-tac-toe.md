@@ -1,6 +1,6 @@
 ---
 title: "Tic Tac Toe"
-description: "Make the Classic Tic Tac Toe Game in Python"
+description: "Make the Classic Tic Tac Toe Game in Python."
 type: workshop
 authors:
   - { name: "Prithul0218", github: "Prithul0218" }

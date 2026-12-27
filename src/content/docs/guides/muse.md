@@ -1,6 +1,6 @@
 ---
 title: "Jamming with Muse"
-description: "Compose music with code"
+description: "Compose music with code."
 type: workshop
 authors:
   - { name: "leomcelroy", github: "leomcelroy" }

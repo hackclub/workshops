@@ -7,7 +7,7 @@ order: 4
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/usb-hub/ordering.md
-license: "No license in the source repo"
+license: none
 ---
 # Ordering
 

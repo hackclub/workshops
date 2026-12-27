@@ -1,6 +1,6 @@
 ---
 title: "Web Chat"
-description: "Make a personal chat server for you and your friends with WebSockets and Deno"
+description: "Make a personal chat server for you and your friends with WebSockets and Deno."
 type: workshop
 authors:
   - { name: "khrj", github: "khrj" }

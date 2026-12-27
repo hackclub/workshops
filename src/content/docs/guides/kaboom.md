@@ -1,6 +1,6 @@
 ---
 title: "Making games with KABOOM!"
-description: "Learn how to use the Javascript-based game development framework by making a Platformer game"
+description: "Learn how to use the Javascript-based game development framework by making a Platformer game."
 type: workshop
 authors:
   - { name: "sampoder", github: "sampoder" }

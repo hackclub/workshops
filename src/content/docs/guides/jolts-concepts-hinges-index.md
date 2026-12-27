@@ -6,7 +6,7 @@ category: "3D printing"
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/concepts/hinges/index.mdx
-license: "No license in the source repo"
+license: none
 ---
 There are a quite a few different types of hinges but I will go over the main types that you would use when you are using 3d printed hinges
 

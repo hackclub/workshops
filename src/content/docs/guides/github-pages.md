@@ -1,6 +1,6 @@
 ---
 title: "GitHub Pages"
-description: "Launch your website with GitHub's free hosting"
+description: "Launch your website with GitHub's free hosting."
 type: workshop
 authors:
   - { name: "sethtrei", github: "sethtrei" }

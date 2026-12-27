@@ -259,12 +259,12 @@ clearInterval(timer); // stops the timer
 ```js
 const jokeBox = document.querySelector("#joke");
 
-fetch("https://official-joke-api.appspot.com/random_joke")
+fetch("https://v2.jokeapi.dev/joke/Any?safe-mode&type=twopart")
     .then(function (response) {
         return response.json(); // turn the reply into usable data
     })
     .then(function (data) {
-        jokeBox.textContent = data.setup + " ... " + data.punchline;
+        jokeBox.textContent = data.setup + " ... " + data.delivery;
     });
 ```
 
@@ -280,10 +280,10 @@ Fetching takes a moment, so the `.then()` blocks run after the data arrives. Pai
 const button = document.querySelector("#jokeButton");
 
 button.addEventListener("click", function () {
-    fetch("https://official-joke-api.appspot.com/random_joke")
+    fetch("https://v2.jokeapi.dev/joke/Any?safe-mode&type=twopart")
         .then((response) => response.json())
         .then((data) => {
-            jokeBox.textContent = data.setup + " ... " + data.punchline;
+            jokeBox.textContent = data.setup + " ... " + data.delivery;
         });
 });
 ```

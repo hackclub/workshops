@@ -1,12 +1,12 @@
 ---
 title: "Create Your Own Comic Book with AI"
-description: "In this jam, we'll be using ChatGPT to generate the text of a children's comic, and use Stable Diffusion to create pictures for the comic. Both ChatGPT and Stable Diffusion are completely free. Lastly, we'll walk through deploying your comic as a website (yes, with a live URL :)) so you can share it with your friends 🌎"
+description: "Write and draw a comic with the help of AI, then put it online as a website."
 type: jam
 authors:
   - { name: "ganning127", github: "ganning127" }
 source: "https://jams.hackclub.com/jam/web-ai-comic"
 topics: [AI, Web]
-languages: ["ChatGPT", "HTMl", "CSS", "StableDiffusion"]
+languages: ["HTML", "CSS"]
 difficulty: beginner
 time: "60 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29d4e-1e5a-7070-8d54-1169f9b8d7cd/00000thumbnail__2___1_-2_70_50.webp"

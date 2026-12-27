@@ -5,7 +5,7 @@ topics: [Hardware, CAD]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/devboard/06-footprints.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 Now that we've finished out schematic, we need to start working on the

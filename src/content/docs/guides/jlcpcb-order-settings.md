@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "Hack Club" }
 source: "https://github.com/hackclub/OnBoard/blob/main/docs/ordering_from_JLCPCB.md"
-license: "No license in the source repo"
+license: none
 ysws: onboard
 topics: ["Tools"]
 category: "Hardware"

@@ -9,8 +9,6 @@ authors:
 
 ## Μέρος 1: Build Your Welcome Screen
 
-<div style={{"font-family": "Helvetica, Noto Sans, sans-serif"}}>
-
 ![Capybara OS demo](https://cdn.hackclub.com/019c5a94-8354-7d42-83ee-67f911116e75/screenrecording.gif)
 
 *(Υ.Γ. Αυτό εδώ είναι ένα δείγμα του πως μπορεί να φαίνεται το λειτουργικό σου σύστημα στο τέλος αυτής της σειράς μαθημάτων, εκτός από ΌΧΙ αυτό που θα βγάλεις θα είναι σχετικά με εσένα και θα είναι προσαρμοσμένο για εσένα. Επιπλέον, το δικό σου θα έχει εντελώς διαφορετικές εφαρμογές.)*
@@ -271,7 +269,7 @@ Padding είναι το κενό μεταξύ της εικόνας σου απ�
 
 Επιπλέον,… Υπάρχει ένα κομικό σκετσάκι από τον Shubham στο Epoch Bay Area για να μάθεις το Margin και Padding
 
-<video src="https://cdn.hackclub.com/019c5a94-f8a4-74fb-ab3b-86efdb1767c2/vid_20221230_184903086.mp4" controls="controls" style={{maxWidth: "480px"}}>
+<video src="https://cdn.hackclub.com/019c5a94-f8a4-74fb-ab3b-86efdb1767c2/vid_20221230_184903086.mp4" controls="controls" style="max-width: 480px">
 </video>
 
 Θα δούμε αυτό αργότερα, αλλά τώρα απλά θέλω να φέρω τα αντικείμενά μας ποιό κοντά.

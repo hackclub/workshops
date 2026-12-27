@@ -1,6 +1,6 @@
 ---
 title: "Sketch Together"
-description: "Real-time collaborative drawing pad using p5.js"
+description: "Make a drawing pad where people sketch together in real time, using p5.js."
 type: workshop
 authors:
   - { name: "jkwok91", github: "jkwok91" }

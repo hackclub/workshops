@@ -7,7 +7,7 @@ authors:
 credits:
   - { name: "Stasis", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/stasis" }
 source: "https://github.com/hackclub/stasis/blob/main/app/starter-projects/content/bluetooth.mdx"
-license: "none"
+license: none
 ysws: stasis
 topics: ["Hardware"]
 languages: ["C++"]

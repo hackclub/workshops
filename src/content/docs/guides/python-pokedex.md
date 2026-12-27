@@ -1,6 +1,6 @@
 ---
 title: "Pokedex with Python"
-description: "Create a Pokemon Simulator with Python"
+description: "Create a Pokemon Simulator with Python."
 type: workshop
 authors:
   - { name: "ryanchou-dev", github: "ryanchou-dev" }

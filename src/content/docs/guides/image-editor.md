@@ -1,6 +1,6 @@
 ---
 title: "Image Editor"
-description: "Make your own image editor"
+description: "Make your own image editor that runs in the browser."
 type: workshop
 authors:
   - { name: "wollygfx", github: "wollygfx" }

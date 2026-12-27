@@ -1,6 +1,6 @@
 ---
 title: "Todo App"
-description: "Create a full-stack To-do App using React and Firebase"
+description: "Create a full-stack To-do App using React and Firebase."
 type: workshop
 authors:
   - { name: "giridhar7632", github: "giridhar7632" }

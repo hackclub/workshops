@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/reference/how-to-import-kicad-libraries.md"
-license: "MIT"
+license: MIT
 ysws: waypoint
 topics: ["PCB", "Hardware"]
 category: "Learn PCB design"

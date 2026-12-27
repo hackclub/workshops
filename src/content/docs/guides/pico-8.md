@@ -1,6 +1,6 @@
 ---
 title: "Pico-8"
-description: "Learn game development through the Pico-8 fantasy console"
+description: "Learn game development with the PICO-8 fantasy console."
 type: workshop
 authors:
   - { name: "Jetmate", github: "Jetmate" }

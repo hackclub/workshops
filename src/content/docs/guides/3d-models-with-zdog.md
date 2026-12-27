@@ -1,6 +1,6 @@
 ---
 title: "Animated 3D Models"
-description: "Make animated 3D models using a simple JavaScript library"
+description: "Make animated 3D models using a simple JavaScript library."
 type: workshop
 authors:
   - { name: "wollygfx", github: "wollygfx" }

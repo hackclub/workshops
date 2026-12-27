@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://torque.hackclub.com/docs/projects/what-is-a-good-project"
-license: "No license in the source repo"
+license: none
 ysws: torque
 topics: ["Hardware"]
 category: "Start here"

@@ -1,6 +1,6 @@
 ---
 title: "Speech Recognition"
-description: "Create a speech recognition app with JavaScript"
+description: "Create a speech recognition app with JavaScript."
 type: workshop
 authors:
   - { name: "wollygfx", github: "wollygfx" }

@@ -1,6 +1,6 @@
 ---
 title: "micro:bit Flappy Bird"
-description: "Create a basic Flappy Bird Game using BBC micro:bit"
+description: "Create a basic Flappy Bird Game using BBC micro:bit."
 type: workshop
 authors:
   - { name: "giridhar7632", github: "giridhar7632" }
@@ -205,7 +205,7 @@ Now you see that when the obstacle reaches the bird it will just disappear.
 
 ## Step 6: Generate more obstacles
 
-At the moment, our code generates just one vertical obstacle at a time. We need to put [obstacle generation code](#step-3:-generating-obstacles) into the `forever` loop so that it keeps generating more and more obstacles.
+At the moment, our code generates just one vertical obstacle at a time. We need to put [obstacle generation code](#step-3-generating-obstacles) into the `forever` loop so that it keeps generating more and more obstacles.
 
 ```js
 let emptyObstacleY = 0

@@ -1,6 +1,6 @@
 ---
 title: "Chrome Extension"
-description: "Chrome extension for an editable notepad"
+description: "Make a Chrome extension with a notepad you can edit."
 type: workshop
 authors:
   - { name: "shmishtopher", github: "shmishtopher" }

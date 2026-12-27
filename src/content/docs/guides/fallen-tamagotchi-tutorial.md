@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/fallen/blob/main/platform/app/frontend/docs/tamagotchi.mdx"
-license: "No license in the source repo"
+license: none
 ysws: fallen
 topics: ["Hardware"]
 tags: ["xiao esp32-c3"]

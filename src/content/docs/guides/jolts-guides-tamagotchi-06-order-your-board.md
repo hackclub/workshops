@@ -7,7 +7,7 @@ order: 26
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/06-order-your-board.mdx
-license: "No license in the source repo"
+license: none
 build_next: [jolts-guides-tamagotchi-07-enclosure]
 ---
 

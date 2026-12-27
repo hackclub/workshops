@@ -1,6 +1,6 @@
 ---
 title: "Electronic Die"
-description: "Create an electronic die using a seven segment LED display"
+description: "Create an electronic die using a seven segment LED display."
 type: workshop
 authors:
   - { name: "giridhar7632", github: "giridhar7632" }

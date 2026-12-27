@@ -1,6 +1,6 @@
 ---
 title: "Linux on a Stick"
-description: "Portable Linux system"
+description: "Put a Linux system on a USB stick and carry it with you."
 type: workshop
 authors:
   - { name: "retiform", github: "retiform" }

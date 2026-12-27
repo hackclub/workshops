@@ -1,6 +1,6 @@
 ---
 title: "Making a Basic Particle Physics Simulation"
-description: "Creating a basic particle physics simulation and rendering using p5.js"
+description: "Creating a basic particle physics simulation and rendering using p5.js."
 type: jam
 authors:
   - { name: "sahitid", github: "sahitid" }

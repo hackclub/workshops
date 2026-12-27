@@ -6,7 +6,7 @@ authors:
   - { name: "kat", github: "ikealoverkat" }
   - { name: "kaylee", github: "kaylz-d" }
 source: "https://github.com/hackclub/storyboard/blob/v3/src/lib/docs/quickstart.md"
-license: "none"
+license: none
 ysws: storyboard
 topics: [Games]
 category: "Visual novels"

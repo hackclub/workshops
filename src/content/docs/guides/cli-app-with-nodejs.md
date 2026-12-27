@@ -1,6 +1,6 @@
 ---
 title: "CLI App"
-description: "Craft your own CLI App using Node.js"
+description: "Craft your own CLI App using Node.js."
 type: workshop
 authors:
   - { name: "aaryanporwal", github: "aaryanporwal" }

@@ -1,6 +1,6 @@
 ---
 title: "ASCII Hangman"
-description: "Make a simple hangman game using Java"
+description: "Make a simple hangman game using Java."
 type: workshop
 authors:
   - { name: "rpalakkal", github: "rpalakkal" }

@@ -7,7 +7,7 @@ order: 27
 difficulty: intermediate
 time: "2 hours"
 source: https://github.com/hackclub/jolts/blob/main/content/guides/tamagotchi/07-enclosure.mdx
-license: "No license in the source repo"
+license: none
 ---
 
 This enclosure is designed around the Seeed XIAO ESP32-C3 Tamagotchi PCB.

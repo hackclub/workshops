@@ -7,7 +7,7 @@ order: 2
 difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/riceathon/blob/main/docs/better-guide/part-2/en-US.md
-license: "No license in the source repo"
+license: none
 ysws: riceathon
 ---
 In this guide, I have chosen to install base Arch Linux. The following guide will assume that you are using Arch, but any Arch derivative should be able to follow the following guides too.
@@ -234,4 +234,4 @@ I use waypaper!
 
 Waypaper docs can be found [here](https://anufrievroman.gitbook.io/waypaper/configuration)
 
-Now that we have a more complete system, reboot and [continue to part 3](../part-3/en-US.md) for the actual ricing!
+Now that we have a more complete system, reboot and [continue to part 3](/guides/riceathon-part-3-en-us/) for the actual ricing!

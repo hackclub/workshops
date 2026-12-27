@@ -1,6 +1,6 @@
 ---
 title: "Rickroll"
-description: "Use the Nexmo API to call your phone and rickroll you"
+description: "Use the Nexmo API to call a phone and rickroll whoever picks up."
 type: workshop
 authors:
   - { name: "MatthewStanciu", github: "MatthewStanciu" }

@@ -1,6 +1,6 @@
 ---
 title: "Emailing Mentors"
-description: "Reach out to your heroes"
+description: "Write to people you look up to and ask them to mentor your club."
 type: workshop
 authors:
   - { name: "SamNChiet", github: "SamNChiet" }

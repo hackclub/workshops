@@ -1,6 +1,6 @@
 ---
 title: "Sound Galaxy"
-description: "Visualize sound by making particles move in a galaxy"
+description: "Visualize sound by making particles move in a galaxy."
 type: workshop
 authors:
   - { name: "MatthewStanciu", github: "MatthewStanciu" }

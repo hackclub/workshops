@@ -1,6 +1,6 @@
 ---
 title: "Pac-Man Game"
-description: "Simple Pac-Man Game using Python"
+description: "Simple Pac-Man Game using Python."
 type: workshop
 authors:
   - { name: "YashKalbande", github: "YashKalbande" }
@@ -25,9 +25,9 @@ This project uses Python's `turtle` graphics and the external `freegames` packag
 
 [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) is a famous video game featuring a yellow character roaming around a maze collecting different things along the way. In this workshop, you'll learn how to create your own Pac-Man game using the [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) [Freegames](https://pypi.org/project/freegames/) library.
 
-Here's a demo of what we'll be making.
-
-* **NOTE:** If you ever get lost, feel free to open the Repl above and see where the code is being placed. All the code explained in this workshop is in order of first line to last line :) Happy hacking and good luck!
+:::note
+If you ever get lost, the code in this workshop is in order, from the first line to the last. Happy hacking and good luck!
+:::
 
 We're going to be coding this using a principle called [modular programming](https://en.wikipedia.org/wiki/Modular_programming). This means we're going to be writing different functions that we will call at the end. A function is written by putting the function name, what parameters it needs, and then what happens with the parameters. Here's an example function:
 

@@ -1,12 +1,12 @@
 ---
 title: "Design an RP2040 devboard"
-description: "A guide on how to make your own RP2040 Devboard"
+description: "Design your own RP2040 devboard, from the schematic to the finished PCB."
 type: guide
 authors:
   - { name: "Kai Pereira" }
   - { name: "Aarav J", github: "aaravjhamb" }
 source: "https://github.com/hackclub/forge/blob/main/guides/devboard/guide.md"
-license: "none"
+license: none
 ysws: forge
 topics: ["PCB", "Hardware"]
 category: "Boards to build"

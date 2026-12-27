@@ -5,7 +5,7 @@ type: guide
 authors:
   - { name: "breynard", github: "breynard0" }
 source: "https://github.com/hackclub/folktale/blob/main/guide/5-gamedev.md"
-license: "none"
+license: none
 ysws: folktale
 topics: ["Games"]
 category: "Games in the terminal"

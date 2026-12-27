@@ -1,6 +1,6 @@
 ---
 title: "Populous Cities"
-description: "Create a map of 50 most populous cities using React Leaflet"
+description: "Map the 50 most populous cities using React Leaflet."
 type: workshop
 authors:
   - { name: "faisalsayed10", github: "faisalsayed10" }

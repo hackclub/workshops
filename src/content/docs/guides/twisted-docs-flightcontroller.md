@@ -5,7 +5,7 @@ topics: [Hardware]
 difficulty: advanced
 time: "15+ hours"
 source: https://github.com/hackclub/twisted-docs/blob/main/content/Hardware/Starter Projects/flightcontroller.md
-license: "No license in the source repo"
+license: none
 ysws: twisted
 ---
 

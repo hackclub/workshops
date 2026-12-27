@@ -1,6 +1,6 @@
 ---
 title: "Web Scraper"
-description: "Build a simple web scraping application with Typescript, Axios, and Cheerio"
+description: "Build a simple web scraping application with Typescript, Axios, and Cheerio."
 type: workshop
 authors:
   - { name: "CaelinSutch", github: "CaelinSutch" }

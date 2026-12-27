@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://playground.hackclub.com/guide"
-license: "none"
+license: none
 ysws: playground
 topics: ["Games"]
 category: "Game engines"

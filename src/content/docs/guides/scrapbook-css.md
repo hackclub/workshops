@@ -1,6 +1,6 @@
 ---
 title: "Amazing Scrapbook CSS"
-description: "Customize your Scrapbook through simple CSS"
+description: "Customize your Scrapbook through simple CSS."
 type: workshop
 authors:
   - { name: "sampoder", github: "sampoder" }

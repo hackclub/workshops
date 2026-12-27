@@ -1,6 +1,6 @@
 ---
 title: "Splatter Paint in Your Browser"
-description: "Crazy colorful splatter paint in your browser with Paper.js"
+description: "Crazy colorful splatter paint in your browser with Paper.js."
 type: jam
 authors:
   - { name: "sahitid", github: "sahitid" }

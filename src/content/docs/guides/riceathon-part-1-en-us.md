@@ -7,10 +7,10 @@ order: 1
 difficulty: advanced
 time: "3 hours"
 source: https://github.com/hackclub/riceathon/blob/main/docs/better-guide/part-1/en-US.md
-license: "No license in the source repo"
+license: none
 ysws: riceathon
 ---
-In this guide, I have chosen to install base Arch Linux. The following guides will assume that you are using Arch, but any Arch derivative should be able to follow the following guides too. If you aren't installing Arch, skip to the next guide [here](../part-2/en-US.md).
+In this guide, I have chosen to install base Arch Linux. The following guides will assume that you are using Arch, but any Arch derivative should be able to follow the following guides too. If you aren't installing Arch, skip to the next guide [here](/guides/riceathon-part-2-en-us/).
 
 > [!IMPORTANT]
 > Note: Commands prefixed with `#` should be run as root, and those prefixed with `$` should be run unprivileged.
@@ -322,4 +322,4 @@ Assuming you are using bash, install `bash-completion`:
 
 Yippeee we now have a base system!
 
-Click [here](../part-2/en-US.md) to advance to the next session.
+Click [here](/guides/riceathon-part-2-en-us/) to advance to the next session.

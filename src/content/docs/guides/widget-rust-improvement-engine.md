@@ -7,7 +7,7 @@ tags: ["JavaScript", "Chrome extension", "browser extension"]
 difficulty: beginner
 time: "1 hour"
 source: https://github.com/hackclub/widget/blob/main/docs/guides/rust-improvement-engine.md
-license: "No license in the source repo"
+license: none
 ---
 Build a content script that changes text on a page: every "Rust" becomes "Blazing Fast".
 

@@ -1,6 +1,6 @@
 ---
 title: "Quotes Generator"
-description: "Build a random quotes generator with ReactJS"
+description: "Build a random quotes generator with ReactJS."
 type: workshop
 authors:
   - { name: "faisalsayed10", github: "faisalsayed10" }

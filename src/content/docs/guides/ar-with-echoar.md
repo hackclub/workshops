@@ -1,6 +1,6 @@
 ---
 title: "3D models in augmented reality"
-description: "Show 3D models on your page, and put them in your room with a phone"
+description: "Show 3D models on your page, and put them in your room with a phone."
 type: workshop
 authors:
   - { name: "aaditgupta21", github: "aaditgupta21" }

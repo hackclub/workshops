@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://github.com/hackclub/sprig/blob/main/docs/GROWING_A_SPRIG.md"
-license: "MIT"
+license: MIT
 ysws: sprig
 topics: ["Hardware"]
 tags: ["raspberry pi pico", "rp2040"]

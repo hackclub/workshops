@@ -6,7 +6,7 @@ category: "Meetings and events"
 difficulty: beginner
 time: "15 minutes"
 source: https://github.com/hackclub/slash-z-guide/blob/main/guide/2_scheduled_meetings.md
-license: "No license in the source repo"
+license: none
 finish: false
 ---
 ## Calendar Add-on
@@ -43,6 +43,4 @@ Now it'll work!
 
 ![Now it'll work!](https://cdn.hackclub.com/01a2b495-4642-760e-86da-e56f07a89789/2screen_shot_2021-02-23_at_11.05.02_am.png)
 
-<style>div.card img { max-width: 500px; }</style>
-
-> <icon:share size="26" color="#ec3750" /> **Note:** When you're sharing the meeting link with participants, make sure you share the `hack.af/z-join` link for scheduled meetings. This link won't change for the event, but if you share a `hackclub.zoom.us` link, it might change if you restart the call.
+> **Note:** When you're sharing the meeting link with participants, make sure you share the `hack.af/z-join` link for scheduled meetings. This link won't change for the event, but if you share a `hackclub.zoom.us` link, it might change if you restart the call.

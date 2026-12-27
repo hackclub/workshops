@@ -5,7 +5,7 @@ type: guide
 authors:
   - name: "Hack Club"
 source: "https://stardance.hackclub.com/missions/wario-ware/guide"
-license: "No license in the source repo"
+license: none
 ysws: stardance
 topics: ["Games"]
 category: "Game engines"
@@ -890,7 +890,7 @@ Go inside and zip/compress all the files together. You can do this by holding sh
 
 ### Putting it on itch.io
 
-Go to [itch.io](itch.io). Make an account. Go to the arrow on the left and click “Upload new project.”
+Go to [itch.io](https://itch.io). Make an account. Go to the arrow on the left and click “Upload new project.”
 
 ![](https://cdn.hackclub.com/019e75d8-e23a-7100-86b3-b3bee97757c3/23.png)
 

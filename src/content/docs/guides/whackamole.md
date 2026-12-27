@@ -1,6 +1,6 @@
 ---
 title: "Whackamole!"
-description: "Build a Whackamole game"
+description: "Build your own whack-a-mole game for the browser."
 type: workshop
 authors:
   - { name: "sohamb117", github: "sohamb117" }

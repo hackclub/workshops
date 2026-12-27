@@ -1,6 +1,6 @@
 ---
 title: "Platformer"
-description: "Simple side-scrolling platformer game"
+description: "Make a simple side-scrolling platformer game."
 type: workshop
 authors:
   - { name: "jkwok91", github: "jkwok91" }

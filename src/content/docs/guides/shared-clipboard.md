@@ -1,6 +1,6 @@
 ---
 title: "Shared Clipboard"
-description: "Sync clipboards across devices using Go"
+description: "Sync clipboards across devices using Go."
 type: workshop
 authors:
   - { name: "quackduck", github: "quackduck" }
