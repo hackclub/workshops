@@ -19,7 +19,7 @@ imported: true
 
 Welcome! Using Python, with the help of the turtle library, we can create stunning visuals. First, I'm going to present to you the basics of the Python turtle library. Then I’ll share with you how to draw shapes like triangles, stars, and hexagons. Finally, you’ll create your own graphics.
 
-![A spiral of six colours growing out of the middle of a black window](./python-turtle-turtle-benzene-ring-ee18.gif)
+![A spiral of six colours growing out of the middle of a black window](https://cdn.hackclub.com/01a2b656-b2ee-7f04-9eea-d0e879b7a732/python-turtle-turtle-benzene-ring-ee18.gif)
 
 
 ## Hello, Turtle!
