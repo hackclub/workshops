@@ -111,7 +111,7 @@ Here's all the resources you'll need to make this work, but remember, the intern
 
 *   The starter code above - Provide this to club members as a starting point for their own work
 *   [Code Demos](https://hackclub.github.io/clicker-game-examples/) - These are the demos you'll want club members to use as reference
-*   [Example Project](/demos/whackamole/), and [its code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/whackamole/final) - Showcase this as an example of what we're trying to build
+*   [Example Project](/demos/whackamole/), and [its code](https://github.com/hackclub/workshops/tree/main/examples/whackamole/final) - Showcase this as an example of what we're trying to build
 
 
 ### After Building

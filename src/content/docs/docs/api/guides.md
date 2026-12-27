@@ -15,7 +15,7 @@ This is a real record, from [`/api/v1/guides/javascript-snake.json`](/api/v1/gui
   "title": "JavaScript Snake",
   "description": "A snake game made with HTML, CSS, and JavaScript!",
   "type": "workshop",
-  "url": "https://guides.dino.icu/guides/javascript-snake/",
+  "url": "https://workshops.hackclub.com/guides/javascript-snake/",
   "external": null,
   "authors": [{ "name": "GurshanBrar", "github": "GurshanBrar" }],
   "credits": [],
@@ -98,7 +98,7 @@ A card can also open another site, and that record looks a little different: its
   "slug": "guides/example-link",
   "title": "A guide on another site",
   "type": "link",
-  "url": "https://guides.dino.icu/guides/example-link/",
+  "url": "https://workshops.hackclub.com/guides/example-link/",
   "external": "https://example.com/guide",
   "difficulty": null,
   "time": null,
@@ -113,7 +113,7 @@ Three things to take from it. `external` is where the card really goes, so link 
 
 **`unverified` and `outdated`.** `unverified: true` is the normal state for most guides today. It only means nobody has put a `lastChecked` date on the guide. It says nothing about whether the guide works. `outdated: true` means a date exists and it's more than a year old, and it's the better signal that a guide needs a look.
 
-**`thumbnail` and `cover`.** A guide can have a picture of its own, and most don't. When `thumbnail` is `null`, `cover` is a drawing the site makes for the guide's topic, like `https://guides.dino.icu/covers/shipfinity-onshape.svg`. `cover` is never empty, so use it when you need something to show.
+**`thumbnail` and `cover`.** A guide can have a picture of its own, and most don't. When `thumbnail` is `null`, `cover` is a drawing the site makes for the guide's topic, like `https://workshops.hackclub.com/covers/shipfinity-onshape.svg`. `cover` is never empty, so use it when you need something to show.
 
 **`buildNext`.** It lists the guides an author picked for "What to build next", with `guides/` added to each name. Most guides leave it to the site. The site's own suggestions on a guide's page aren't in the API, so an empty `buildNext` doesn't mean the page has no suggestions.
 

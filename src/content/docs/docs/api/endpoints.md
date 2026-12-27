@@ -5,7 +5,7 @@ description: Every address in the guides API and what each one returns.
 
 You know the API has guides in it, but which address do you actually ask for? That depends on what you're doing, so this page lists every address, what comes back, and which one to pick.
 
-Every address starts with `https://guides.dino.icu`. [`/api/v1/index.json`](/api/v1/index.json) lists all of them, so a program can find them without being told. It has the version, a link to the OpenAPI document, an `endpoints` object with each address (the ones that take a slug show a `{slug}` in it) and a `legacy` object with the older three.
+Every address starts with `https://workshops.hackclub.com`. [`/api/v1/index.json`](/api/v1/index.json) lists all of them, so a program can find them without being told. It has the version, a link to the OpenAPI document, an `endpoints` object with each address (the ones that take a slug show a `{slug}` in it) and a `legacy` object with the older three.
 
 ## Lists
 

@@ -23,7 +23,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 
 const FILE = 'seen.json';
 
-const res = await fetch('https://guides.dino.icu/api/v1/guides.json');
+const res = await fetch('https://workshops.hackclub.com/api/v1/guides.json');
 if (!res.ok) throw new Error(`The API answered ${res.status}`);
 const { generatedAt, guides } = await res.json();
 
@@ -73,7 +73,7 @@ Save, and run the script again. You should see something like this:
 
 ```txt
 1 new, 1 checked again, 1 gone
-+ Making 3D Worlds in HTML (beginner, 90 minutes) https://guides.dino.icu/guides/3d-website/
++ Making 3D Worlds in HTML (beginner, 90 minutes) https://workshops.hackclub.com/guides/3d-website/
 ~ Arduino Uno Rev3 Reference: checked 2026-12-19
 - guides/old-guide
 ```

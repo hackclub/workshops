@@ -1,0 +1,31 @@
+# Once a week, checks each program's status against the Hack Club events API (see
+# scripts/sync-program-status.mjs). Changes go into a pull request, never straight to main,
+# so a person reviews them before they reach the site.
+name: Sync program status
+on:
+  schedule:
+    - cron: '0 12 * * 1' # Mondays, 12:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Check statuses against the events API
+        run: node scripts/sync-program-status.mjs --write
+      - name: Open a pull request if anything changed
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: sync-program-status
+          commit-message: 'Update program statuses from the events API'
+          title: 'Update program statuses from the events API'
+          body: |
+            The weekly check (`scripts/sync-program-status.mjs`) found programs whose status differs from the Hack Club events API. Please check each change before merging. Programs the API doesn't list were left alone.
+          labels: automated
+          delete-branch: true

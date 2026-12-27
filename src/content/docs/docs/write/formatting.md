@@ -23,7 +23,7 @@ Leave an empty line between paragraphs. Use `**bold**` for a word the reader mus
 
 ```md
 Open `index.html` and add **one line** at the top.
-Run `npm install` once.
+Run `bun install` once.
 ```
 
 ## Lists
@@ -137,4 +137,4 @@ A `#` heading, since `##` does the job. Raw HTML like `<div>` or `<img>`, becaus
 
 ## What this doesn't cover
 
-This is the small set of Markdown a guide needs. The full language has more, and we haven't tried all of it here. If you use something unusual, check how it looks with `npm run dev` before you open the pull request.
+This is the small set of Markdown a guide needs. The full language has more, and we haven't tried all of it here. If you use something unusual, check how it looks with `bun run dev` before you open the pull request.

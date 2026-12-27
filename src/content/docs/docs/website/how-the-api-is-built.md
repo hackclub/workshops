@@ -55,7 +55,7 @@ Most of the time you don't need one, since the lists already carry every field. 
 2. Add it to `single` in `src/app/api/v1/[...path]/route.ts`, or to `folders` if there's one file per guide, program or topic. A new folder also goes in `generateStaticParams()`.
 3. Add its address to `endpoints` in the same file, and to `paths` in `src/lib/openapi.ts`, with a schema if it returns a new shape.
 4. Describe it in [What you can get](/docs/api/endpoints/), and in [Fields at a glance](/docs/api/field-reference/) if it has new fields.
-5. Open its address with `npm run dev`, then run `npm run build` and look in `.next/server/app/api/v1/` for the new file.
+5. Open its address with `bun run dev`, then run `bun run build` and look in `.next/server/app/api/v1/` for the new file.
 
 ## What this doesn't cover
 

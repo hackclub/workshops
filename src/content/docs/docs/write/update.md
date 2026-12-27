@@ -9,7 +9,7 @@ You're following a guide, and step 4 tells you to click a button that doesn't ex
 
 One guide and one kind of change per pull request. A typo fix and a rewrite of step 5 are two pull requests.
 
-Title it `Update <guide file name>: <what you changed>`, like `Update blink: use the new Arduino IDE screenshots`. For the body, use the [update template](https://github.com/fazin-ahamed/hackclub-guides/blob/main/.github/PULL_REQUEST_TEMPLATE/update-guide.md). It asks which guide, what changed, why, and how you checked.
+Title it `Update <guide file name>: <what you changed>`, like `Update blink: use the new Arduino IDE screenshots`. For the body, use the [update template](https://github.com/hackclub/workshops/blob/main/.github/PULL_REQUEST_TEMPLATE/update-guide.md). It asks which guide, what changed, why, and how you checked.
 
 In the front matter, set `last_checked` to today's date and add yourself to `credits` with what you did. Leave `authors` and `source` alone. They credit the people who wrote the guide first.
 
@@ -20,22 +20,22 @@ This suits a typo, a broken link or one wrong line.
 1. On the guide, press **Edit** under the title. GitHub opens the file and makes you a copy (a fork).
 2. Make the change. Set `last_checked:` near the top to today's date, like `last_checked: 2026-12-20`. If the guide has no such line, add one right above the closing `---`.
 3. Press **Commit changes**, then **Propose changes**.
-4. On the next page, paste the [update template](https://github.com/fazin-ahamed/hackclub-guides/blob/main/.github/PULL_REQUEST_TEMPLATE/update-guide.md) into the description, fill it in, give the pull request a title in the format above and press **Create pull request**.
+4. On the next page, paste the [update template](https://github.com/hackclub/workshops/blob/main/.github/PULL_REQUEST_TEMPLATE/update-guide.md) into the description, fill it in, give the pull request a title in the format above and press **Create pull request**.
 
 ## Bigger change on your computer
 
 Use this when you need to run the guide's code, add pictures or rewrite steps.
 
-1. Fork [the repo](https://github.com/fazin-ahamed/hackclub-guides), clone your fork and run `npm install` once.
+1. Fork [the repo](https://github.com/hackclub/workshops), clone your fork and run `bun install` once.
 2. Make a branch, like `git switch -c update-blink`.
 3. Run the update script with the guide's file name, without `.md`:
 
    ```sh
-   npm run update-guide -- blink --name "Your Name" --for "updating it for Arduino IDE 2" --github your-username
+   bun run update-guide blink --name "Your Name" --for "updating it for Arduino IDE 2" --github your-username
    ```
 
    It sets `last_checked` to today, adds you to `credits` and prints a link for the pull request. Leave out `--name` and `--for` if you only want the date changed. To add pictures too, see [On your computer](#on-your-computer) below.
-4. Make your change and check it with `npm run dev`, at `http://localhost:4321/guides/blink/`.
+4. Make your change and check it with `bun run dev`, at `http://localhost:4321/guides/blink/`.
 5. Commit and push, then open the link the script printed, filling in your username and branch name. It opens a pull request with the update template already in the description.
 
 ## Add pictures
@@ -59,12 +59,12 @@ That's all. Once the pull request is merged, the picture is copied to the Hack C
 The update script copies the picture next to the guide, shrinks a big photo and prints the line to paste:
 
 ```sh
-npm run update-guide -- blink --image ~/Desktop/wiring.jpg --alt "the LED wired to pin 13"
+bun run update-guide blink --image ~/Desktop/wiring.jpg --alt "the LED wired to pin 13"
 ```
 
 Repeat `--image` and `--alt` for more pictures. The files go in a folder named after the guide, `src/content/docs/guides/blink/`. After the pull request is merged, they move to the Hack Club CDN by themselves.
 
-Run `npm run check-pictures` before you push to check every picture.
+Run `bun run check-pictures` before you push to check every picture.
 
 ## Guides that depend on a service
 
@@ -86,7 +86,7 @@ An update keeps the guide doing the same thing. If your change would make the re
 
 ## Can't fix it?
 
-You don't have to. [Tell us what's wrong](https://github.com/fazin-ahamed/hackclub-guides/issues/new?template=guide-update.yml), or press **Report a problem** on the guide, which fills in the guide's address for you. You can drag screenshots into its **Pictures** box, and someone else can pick it up.
+You don't have to. [Tell us what's wrong](https://github.com/hackclub/workshops/issues/new?template=guide-update.yml), or press **Report a problem** on the guide, which fills in the guide's address for you. You can drag screenshots into its **Pictures** box, and someone else can pick it up.
 
 :::tip[Adding a whole new guide?]
 That's a different path, with its own template and script. Start at [Write a guide](/docs/write/).

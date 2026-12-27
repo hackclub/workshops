@@ -25,7 +25,7 @@ Say a program wants every guide to say what age it's for, and writers should be 
 
 ## Check it
 
-Put the field on one guide and run the site. Open the guide, and then open its record at `/api/v1/guides/<name>.json` to see the value. Look at one guide that doesn't have the field, and make sure the page and the record are fine without it. Run `npm run check`, `npm run build` and `npm test` last, since the build is where a schema mistake shows up on every guide at once.
+Put the field on one guide and run the site. Open the guide, and then open its record at `/api/v1/guides/<name>.json` to see the value. Look at one guide that doesn't have the field, and make sure the page and the record are fine without it. Run `bun run check`, `bun run build` and `bun run test` last, since the build is where a schema mistake shows up on every guide at once.
 
 ## Keep old clients working
 

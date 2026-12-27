@@ -10,7 +10,7 @@ Every recipe starts from the same place, a `guides` list. Load it once at the to
 ## Load the list
 
 ```js
-const res = await fetch('https://guides.dino.icu/api/v1/guides.json');
+const res = await fetch('https://workshops.hackclub.com/api/v1/guides.json');
 const { guides } = await res.json();
 ```
 
@@ -18,7 +18,7 @@ const { guides } = await res.json();
 import json
 from urllib.request import urlopen
 
-with urlopen("https://guides.dino.icu/api/v1/guides.json") as response:
+with urlopen("https://workshops.hackclub.com/api/v1/guides.json") as response:
     guides = json.load(response)["guides"]
 ```
 

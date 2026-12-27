@@ -25,7 +25,7 @@ You should have a beginner understanding of:
 - CSS
 - JavaScript
 
-[Live demo](/demos/pomodoro-app/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/pomodoro-app/final)
+[Live demo](/demos/pomodoro-app/) · [Final code](https://github.com/hackclub/workshops/tree/main/examples/pomodoro-app/final)
 
 # Setting up Your Coding Environment with VS Code
 

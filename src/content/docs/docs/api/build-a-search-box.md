@@ -32,7 +32,7 @@ Add a script at the bottom of the file. It downloads the index once, when the pa
 
 ```html title="search.html"
 <script type="module">
-  const res = await fetch('https://guides.dino.icu/api/v1/search-index.json');
+  const res = await fetch('https://workshops.hackclub.com/api/v1/search-index.json');
   const { guides } = await res.json();
   document.querySelector('#count').textContent = `${guides.length} guides loaded`;
 </script>
@@ -48,7 +48,7 @@ Now the part that does the searching. Replace the script with this one:
 
 ```html title="search.html"
 <script type="module">
-  const res = await fetch('https://guides.dino.icu/api/v1/search-index.json');
+  const res = await fetch('https://workshops.hackclub.com/api/v1/search-index.json');
   const { guides } = await res.json();
 
   // One lower-case string per guide, so each search is a quick text match.

@@ -22,13 +22,13 @@ This workshop was first written for repl.it, and its original repls are no longe
 
 In this workshop, we'll be building a clicker game! By the end of this workshop, you'll have your own game like this one and learn more about React along the way.
 
-[Live demo](/demos/clicker-game/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/final)
+[Live demo](/demos/clicker-game/) · [Final code](https://github.com/hackclub/workshops/tree/main/examples/clicker-game/final)
 
 ![A screenshot of a page with a red background and a number in the center](https://cdn.hackclub.com/01a28fe8-a0ac-74a2-a312-b4626f4d412d/0clicker.gif)
 
 ## Getting started
 
-Open the [starter project in StackBlitz](https://stackblitz.com/github/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/starter). It installs everything and starts the game in a preview on the right. Press **Fork** at the top to save your own copy (you'll need a free StackBlitz account to keep it). If you'd rather work on your own computer, download the [starter folder](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/starter) and run `npm install` and then `npm run dev` in it.
+Open the [starter project in StackBlitz](https://stackblitz.com/github/hackclub/workshops/tree/main/examples/clicker-game/starter). It installs everything and starts the game in a preview on the right. Press **Fork** at the top to save your own copy (you'll need a free StackBlitz account to keep it). If you'd rather work on your own computer, download the [starter folder](https://github.com/hackclub/workshops/tree/main/examples/clicker-game/starter) and run `npm install` and then `npm run dev` in it.
 
 If you see a red screen with some white text in the center, you're good to go! Right now, the game doesn't really do a whole lot - if we click the screen or press any keys, nothing happens.  
 

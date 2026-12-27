@@ -1,0 +1,3 @@
+/* The order of the layers. It has to be read first, so it is a file of its own (a build puts imports before other rules).
+   Anything outside a layer, which is all of our own styles, wins over anything in one (the base styles from Starlight). */
+@layer starlight.base, starlight.reset, starlight.core, starlight.content, starlight.components, starlight.components.icon, starlight.components.aside, starlight.utils;

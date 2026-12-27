@@ -20,7 +20,7 @@ A script that downloads the guide list, picks a random beginner guide that takes
 Make a file called `post-guide.mjs`:
 
 ```js title="post-guide.mjs"
-const res = await fetch('https://guides.dino.icu/api/v1/guides.json');
+const res = await fetch('https://workshops.hackclub.com/api/v1/guides.json');
 const { guides } = await res.json();
 
 const options = guides.filter(
