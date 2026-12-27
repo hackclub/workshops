@@ -289,7 +289,7 @@ ax.set_title("Enredo do Chicken Little") #adiciona um título
 ax.legend() #adiciona legenda ao gráfico
 ```
 
-\*\* PS. Se você nunca assistiu [Chicken Little](https://youtu.be/PPuk2JQgMkU), deve fazer isso o mais rápido possível, pois está perdendo uma obra-prima animada.
+PS. Se você nunca assistiu [Chicken Little](https://youtu.be/PPuk2JQgMkU), deve fazer isso o mais rápido possível, pois está perdendo uma obra-prima animada.
 
 ![Chicken Little!](https://cdn.hackclub.com/019c258d-46dd-75ca-a312-2215ae72bc74/0file_from_ios.gif)
 # Compartilhe seu projeto!
