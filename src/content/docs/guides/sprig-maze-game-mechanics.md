@@ -207,7 +207,7 @@ oninput("w", () => {
 </details>
 
 ### Traps
-![](https://cdn.hackclub.com/01a29d4b-f1e3-7ced-b87e-a0e27ee8e93c/0screen_recording_2023-07-13_at_11.24.59.gif)
+![A Sprig maze with fire traps in the corridors around a green goal](https://cdn.hackclub.com/01a29d4b-f1e3-7ced-b87e-a0e27ee8e93c/0screen_recording_2023-07-13_at_11.24.59.gif)
 
 Add spots on the map which reset the level if the player steps on them!
 

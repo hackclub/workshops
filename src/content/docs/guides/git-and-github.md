@@ -325,7 +325,7 @@ Congrats, now you're a Git (6) God!
 - The .git file stores all the location data for your workspace.
 - This allows you to use git inside your folder.
 
-![`git init`](https://cdn.hackclub.com/01a28feb-57d3-7a4d-ac02-58a39dd7750a/2git_init.gif)
+![Running git init in a terminal](https://cdn.hackclub.com/01a28feb-57d3-7a4d-ac02-58a39dd7750a/2git_init.gif)
 
 2. Type: `git remote add [remote-name] [link to repo]`.
 
