@@ -12,7 +12,7 @@ difficulty: beginner
 time: "1-2 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe8-06d1-77cd-82bd-804fe686c3dd/0slide1.jpg"
 slides: "https://pwcps-my.sharepoint.com/:p:/g/personal/caufieke27_pwcs-edu_org/Eb48dNb9N6FHoj95PwX8UQUBIeBCbS1FI1i_lgegCg6G2A?e=ebhK2E"
-slides_pdf: "https://web.archive.org/web/20250115183859id_/https://bakebuild.hackclub.com/pdf/How%20to%20Make%20a%20Cookie%20Cutter.pdf"
+slides_pdf: "https://cdn.hackclub.com/01a2b5be-83c5-7213-9e48-5cd88143ae54/How-20to-20Make-20a-20Cookie-20Cutter.pdf"
 poster: "https://www.canva.com/design/DAGb737ZwOI/7qWOZRPtR2-LGJq5qYp_oA/view"
 video: "https://youtu.be/-7EXgKwnPW8"
 imported: true

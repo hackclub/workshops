@@ -123,19 +123,19 @@ document.addEventListener('DOMContentLoaded', () => {
   const cardArray = [
     {
       name: '1',
-      img: 'https://web.archive.org/web/20250921043635id_/https://cloud-5ystxzer7.vercel.app/11.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-b905-7994-b05a-40d6fb5100d4/11.png'
     },
     {
       name: '2',
-      img: 'https://web.archive.org/web/20250921043638id_/https://cloud-5ystxzer7.vercel.app/22.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-c74a-7fdf-a364-8035993321b7/22.png'
     },
     {
       name: '3',
-      img: 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/33.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-d78c-7e0b-858d-8c71b1ed9aeb/33.png'
     },
     {
       name: '4',
-      img: 'https://web.archive.org/web/20250921043636id_/https://cloud-5ystxzer7.vercel.app/44.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-ea66-7569-a9cc-84ff3aad8c95/44.png'
     },
     {
       name: '5',
@@ -147,19 +147,19 @@ document.addEventListener('DOMContentLoaded', () => {
     },
     {
       name: '1',
-      img: 'https://web.archive.org/web/20250921043635id_/https://cloud-5ystxzer7.vercel.app/11.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-b905-7994-b05a-40d6fb5100d4/11.png'
     },
     {
       name: '2',
-      img: 'https://web.archive.org/web/20250921043638id_/https://cloud-5ystxzer7.vercel.app/22.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-c74a-7fdf-a364-8035993321b7/22.png'
     },
     {
       name: '3',
-      img: 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/33.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-d78c-7e0b-858d-8c71b1ed9aeb/33.png'
     },
     {
       name: '4',
-      img: 'https://web.archive.org/web/20250921043636id_/https://cloud-5ystxzer7.vercel.app/44.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-ea66-7569-a9cc-84ff3aad8c95/44.png'
     },
     {
       name: '5',

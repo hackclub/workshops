@@ -72,7 +72,7 @@ Follow these steps:
 #### Repl.it basics
 
 <video muted autoplay loop controls>
-    <source src="https://web.archive.org/web/20250921043640im_/https://cloud-qiwsf0afg.vercel.app/0repl.it_basics.mp4" type="video/mp4">
+    <source src="https://cdn.hackclub.com/01a2b5bf-6a44-7433-86a4-ea757993225c/0repl.it_basics.mp4" type="video/mp4">
     <ul>To add a file, click "Add file" in the top left and give it a name</ul>
     <ul>To write code, simply start typing in the code editor in the center of the screen</ul>
     <ul>To run code, click Run and refresh your page preview</ul>

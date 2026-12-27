@@ -13,7 +13,7 @@ time: "100 minutes"
 thumbnail: "https://cdn.hackclub.com/019d2a83-a7c4-7bfd-a973-828dde0cbf11/Screenshot%202025-08-14%20at%209.16.19%E2%80%AFPM%20(1).png"
 slides: "https://www.figma.com/deck/j0xld5JL1PLVmndZPV6YSi"
 slides_source: "https://www.figma.com/slides/j0xld5JL1PLVmndZPV6YSi/Godot-Platformer-Guide--Jumpstart-?node-id=1-42"
-slides_pdf: "https://drive.google.com/uc?export=download&id=1bbt2VDOZMVd7H8hwsGAknGL2x7eW59PF"
+slides_pdf: "https://cdn.hackclub.com/01a2b5be-52f0-766c-9267-980b5cfc12cc/uc"
 video: "https://www.youtube.com/embed/G7iZHazD4wo"
 imported: true
 ---

@@ -212,7 +212,7 @@ Now that you've explored how to make a basic 3D mountain, the possibilities are 
   - [Demo img](https://cdn.hackclub.com/019c258c-64fb-75a2-b87a-12bc7cf63b83/0screenshot_2021-01-10_at_15.24.00.png)
   - [Code](https://repl.it/@ShiveshSingh/Surface-Plot-3D#main.py)
 - Example 3, using Loops, List, and Sin function to make the contour plot.
-  - [Demo img](https://web.archive.org/web/20250921043640id_/https://cloud-iwpkargvc.vercel.app/1screenshot_2021-01-10_at_15.25.30.png)
+  - [Demo img](https://cdn.hackclub.com/01a2b5be-4cd6-7e83-b57d-47d5a928047f/1screenshot_2021-01-10_at_15.25.30.png)
   - [Code](https://repl.it/@ShiveshSingh/3D-Contour-Plot#main.py)
 
 Happy hacking!

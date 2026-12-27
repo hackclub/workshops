@@ -16,31 +16,31 @@ parts:
   - part: 1
     slides: "https://docs.google.com/presentation/d/e/2PACX-1vQVB77QMGHL9rb9U_GC1ZJDIOv42UWwoKfk7Il-cd0qo098dYOIQHNxJmFjCCeoTJ5mGYr5oAkkRqvR/pub?start=true&loop=false&delayms=30000"
     slides_source: "https://docs.google.com/presentation/d/1Vr1id4Q2w1oz3aTjogHqKPceZ-94JW8d6SFVkeYbPZk/edit?usp=sharing"
-    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/1.pdf"
+    slides_pdf: "https://cdn.hackclub.com/01a2b5be-4305-767c-8e6f-a5b07937352d/1.pdf"
   - part: 2
     slides: "https://docs.google.com/presentation/d/e/2PACX-1vRW3b88SHrTuJbhvA4mc6eLQwTFVRUvQ5TihV-RMyS2CmJ65OOOe04AbEvDz6-SAZuDivct97Shcut_/pub?start=true&loop=false&delayms=30000"
     slides_source: "https://docs.google.com/presentation/d/1lsLhOlWDG8-TqOrePhdvSv6wSeo_Yy8gXMchTDO8NFc/edit?usp=sharing"
-    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/2.pdf"
+    slides_pdf: "https://cdn.hackclub.com/01a2b5be-4b28-7df3-af7a-6d5712c4eb5b/2.pdf"
   - part: 3
     slides: "https://docs.google.com/presentation/d/e/2PACX-1vRzBt1oDLSe8ypZVy82HSZqRk22NMIPNeSD5CU9odXhqz9wRBKllo2oIMpujmgS4ZUukBIvsJ6Fdx5X/pub?start=true&loop=false&delayms=30000"
     slides_source: "https://docs.google.com/presentation/d/13dTQ7iSx2wbZs541FnZ0gt3nSn_y_ao5FyoquPoJzcU/edit?usp=sharing"
-    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/3.pdf"
+    slides_pdf: "https://cdn.hackclub.com/01a2b5be-53bb-7d2a-b932-ca487f668c80/3.pdf"
   - part: 4
     slides: "https://docs.google.com/presentation/d/e/2PACX-1vQaN2SI3I-VU8xkmmHZW-GFCfbKcBb41hES5A1X8GHNVzX8FuFgqmHGg8qByI9aHbXSI-zo9w7pN0mM/pub?start=true&loop=false&delayms=30000"
     slides_source: "https://docs.google.com/presentation/d/1Sk-eSM5_Zws0qJZhbt3SCYFH5sa1oJqrVOW7JmYgkm4/edit?usp=sharing"
-    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/4.pdf"
+    slides_pdf: "https://cdn.hackclub.com/01a2b5be-5d1a-72d8-b8f9-c9b823b26cc7/4.pdf"
   - part: 5
     slides: "https://docs.google.com/presentation/d/e/2PACX-1vQpdcyvms7hpq8kA6UP_7bqGD0eN5IlTr_jZwuOufzI14TBCN-Xk-rQ3VvESoTlA0GEiZS4DPb6CZ8-/pub?start=true&loop=false&delayms=30000"
     slides_source: "https://docs.google.com/presentation/d/1WRlCvMdoDzEGJVhwT4rmlttOnyMA7LoUupTkIt_aJk8/edit?usp=sharing"
-    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/5.pdf"
+    slides_pdf: "https://cdn.hackclub.com/01a2b5be-644f-7b83-82c9-fec77c5f3814/5.pdf"
   - part: 6
     slides: "https://docs.google.com/presentation/d/e/2PACX-1vQ-LWou5utq3u1FvZzBGJjP5fDLWCXAn8Oec_uJWN-FLuItkunRTNN-RLrgo1PMcw74ciulutWJn2RN/pub?start=true&loop=false&delayms=30000"
     slides_source: "https://docs.google.com/presentation/d/1zMGHjS1sUSZEhI7SAlY4shvY8p1a34Q124KN_rJQ2lM/edit?usp=sharing"
-    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/6.pdf"
+    slides_pdf: "https://cdn.hackclub.com/01a2b5be-6ba7-7e6a-ac7a-516f9c3543d8/6.pdf"
   - part: 7
     slides: "https://docs.google.com/presentation/d/e/2PACX-1vQEpKgVJrdNELwuw0aKsybsVr3wqiwLfYXtCyF4UG6DgZNNvDQRQx21ArDxOezNMvz70wOvyul5jQkc/pub?start=true&loop=false&delayms=30000"
     slides_source: "https://docs.google.com/presentation/d/1RaRz1FgwdmI8gWgqsin43zvOVKRINS00O1hmpGoY6EA/edit?usp=sharing"
-    slides_pdf: "https://raw.githubusercontent.com/hackclub/jams/main/public/assets/oscillartfiles/7.pdf"
+    slides_pdf: "https://cdn.hackclub.com/01a2b5be-7301-7a72-8f22-b03e2ab84929/7.pdf"
 ---
 
 

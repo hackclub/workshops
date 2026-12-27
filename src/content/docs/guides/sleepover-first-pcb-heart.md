@@ -22,7 +22,7 @@ A PCB is a foundational component in electronics, designed as a board (usually w
 
 You can use a breadboard to prototype; however, with a PCB, the components are soldered onto the board instead of having wires everywhere. The copper traces act like tiny wires that connect components together so electricity flows through the correct path in a complete circuit. You may consider the components as buildings, the traces as roads, and electric current as cars traveling between them. The point is, it is a clean, compact, and reliable way for electrical components to work. 
 
-![What is High Speed PCB Design_-97613.jpg](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/What_is_High_Speed_PCB_Design_-97613.jpg)
+![What is High Speed PCB Design_-97613.jpg](https://cdn.hackclub.com/01a2b5bd-74c5-79d4-878d-6c01672b9d7f/What_is_High_Speed_PCB_Design_-97613.jpg)
 
 ## **Types of PCB**
 
@@ -54,7 +54,7 @@ To design your PCB, you’ll need to install KiCad, a free and open-source PCB d
 
 P.S. There is no functional difference across the locations mentioned. For North America, you could get either the GitHub or MIT one. 
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/image.png)
+![image.png](https://cdn.hackclub.com/01a2b5bd-75c9-7601-a9a1-eca83cf793a1/image.png)
 
 ## Step Two: Creating Schematic
 
@@ -94,7 +94,7 @@ R
 Resistor
 Keywords: R res resistor
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/b46dd394-39d5-426a-8245-58c4acc5bbad.png)
+![image.png](https://cdn.hackclub.com/01a2b5bd-7712-7852-9fd0-cc280acf36f8/b46dd394-39d5-426a-8245-58c4acc5bbad.png)
 
 R_Variable
 Variable resistor
@@ -120,7 +120,7 @@ SW_Push
 Push button switch, generic, two pins
 Keywords: switch normally-open pushbutton push-button
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/f7983228-009f-44fc-9e8f-b1712f5c99e3.png)
+![image.png](https://cdn.hackclub.com/01a2b5bd-78b8-7446-ae13-ef40c9ce6935/f7983228-009f-44fc-9e8f-b1712f5c99e3.png)
 
 Now we need to add the battery. To do so, look up BT and add it to your schematic diagram. 
 
@@ -239,7 +239,7 @@ Now we’ll be drawing the shape for how we want the PCB to be manufactured. It�
 
 First, you should make sure that you are on the Edge.Cuts layer. Anything you draw on this layer becomes the physical boundary of your PCB. So now with the drawing tool on the right side bar (using line, arc, shapes) we draw the heart shape. Make sure to connect all the points and so that it is a closed loop. Later, you will place all of your components inside this outline. 
 
-![image.png](https://raw.githubusercontent.com/hackclub/sleepover/main/public/pcb-tutorial/4cfe1cc1-98d2-4baa-bf72-f2314a050dce.png)
+![image.png](https://cdn.hackclub.com/01a2b5bd-93e6-7dd7-9846-3c399d820dec/4cfe1cc1-98d2-4baa-bf72-f2314a050dce.png)
 
 ### Arrange the Components
 

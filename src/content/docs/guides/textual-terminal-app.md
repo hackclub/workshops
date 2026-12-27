@@ -147,7 +147,7 @@ VS Code names the environment `.venv`. On Windows, activate it with `.venv\Scrip
 
 Here's what your app should look like:
 
-![Image of app](https://raw.githubusercontent.com/hackclub/haxmas/main/static/images/c83e3c275d0f57c5_screenshot_2025-12-20_at_23.22.06.avif)
+![Image of app](https://cdn.hackclub.com/01a2b5bd-ab30-741d-a757-1b798d4825c9/c83e3c275d0f57c5_screenshot_2025-12-20_at_23.22.06.avif)
 
 To quit, use `ctrl + q` instead of `ctrl + c`!
 
@@ -205,7 +205,7 @@ You may be noticing similarities to web development. That is because Textual is 
 
 Okay, now try running your app again!
 
-![Image of our app!](https://raw.githubusercontent.com/hackclub/haxmas/main/static/images/ef8837be37a92767_screenshot_2025-12-20_at_23.42.31.avif)
+![Image of our app!](https://cdn.hackclub.com/01a2b5bd-abb7-7967-b2ee-b336db85f3ef/ef8837be37a92767_screenshot_2025-12-20_at_23.42.31.avif)
 
 Okay, starting to look better. Now, we have some sort of calendar! But, it's not great either, since we lack styling. Here's where TCSS comes in!
 
@@ -241,7 +241,7 @@ Next, on our Button selector, we make it take up all available space! Finally, w
 
 Let's try running our app again now!
 
-![Image of a much better looking grid!](https://raw.githubusercontent.com/hackclub/haxmas/main/static/images/e19940be2ca83b4c_screenshot_2025-12-20_at_23.53.34.avif)
+![Image of a much better looking grid!](https://cdn.hackclub.com/01a2b5bd-ac39-7a9a-9123-1846dc00aee2/e19940be2ca83b4c_screenshot_2025-12-20_at_23.53.34.avif)
 
 Hey, that looks better now, and our calendar actually reacts to us opening stuff! If your app isn't working or your CSS is broken, take a look at checkpoint 1.
 
@@ -363,7 +363,7 @@ Here's what we've changed:
 
 Now, let's run our app again and test our code!
 
-![App blocking opening day 10](https://raw.githubusercontent.com/hackclub/haxmas/main/static/images/a7d680debadae539_screenshot_2025-12-21_at_00.32.48.avif)
+![App blocking opening day 10](https://cdn.hackclub.com/01a2b5bd-ace3-7793-909f-29e9bd55391f/a7d680debadae539_screenshot_2025-12-21_at_00.32.48.avif)
 
 Look at that, it actually prevents us from opening any day! You can set your START_DATE to anything. Note that here is the format that the function expects:
 

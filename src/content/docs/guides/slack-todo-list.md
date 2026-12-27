@@ -52,7 +52,7 @@ Follow these steps:
 #### Repl.it basics
 
 <video muted autoplay loop controls>
-    <source src="https://web.archive.org/web/20250921043640im_/https://cloud-qiwsf0afg.vercel.app/0repl.it_basics.mp4" type="video/mp4">
+    <source src="https://cdn.hackclub.com/01a2b5bf-6a44-7433-86a4-ea757993225c/0repl.it_basics.mp4" type="video/mp4">
     <ul>To add a file, click "Add file" in the top left and give it a name</ul>
     <ul>To write code, simply start typing in the code editor in the center of the screen</ul>
     <ul>To run code, click Run and refresh your page preview</ul>
@@ -286,7 +286,7 @@ At the moment, your bot will go offline after an hour due to your repl going to 
 
 - Enter anything for friendly name, set the URL as your repl.it preview URL, and make sure you uncheck any alert contacts.
 
-![Arrows pointing to empty URL field and unchecked alert contacts - Bolt doesn't actually serve any HTTP requests to it and will return 404s, creating useless alerts](https://web.archive.org/web/20250921043639im_/https://cloud-qbitd29kl.vercel.app/0monitordetails.png)
+![Arrows pointing to empty URL field and unchecked alert contacts - Bolt doesn't actually serve any HTTP requests to it and will return 404s, creating useless alerts](https://cdn.hackclub.com/01a2b5bf-2cb5-79bd-8974-8a99a1b22a4d/0monitordetails.png)
 
 - Click "Create Monitor", and you're done!
 

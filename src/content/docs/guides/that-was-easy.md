@@ -28,7 +28,7 @@ This workshop should take around 1 hour.
 
 Hey there! Today we're gonna build a replica of the Staples Easy Button that'll make sounds when clicked.
 
-<img src="https://raw.githubusercontent.com/hackclub/hackclub/73675bb76eba55b236f937bcd5f64e361ccf77c5/workshops/that_was_easy/img/clicking_button.gif" width="130" align="right" alt="A hand presses a red Easy Button">
+<img src="https://cdn.hackclub.com/01a2b5bd-b023-7479-ae0f-cd3741761581/clicking_button.gif" width="130" align="right" alt="A hand presses a red Easy Button">
 
 Just like in Personal Website, we'll be using HTML to build stuff for your browser.
 
