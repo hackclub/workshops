@@ -127,7 +127,7 @@ The site builds this command:
 SELECT * from people WHERE username = 'badlo escobar' AND password = '' OR 1=1 -- ' 
 ```
 
-SQL checks `AND` before `OR`, so this behaves like:
+sql checks `AND` before `OR`, so this behaves like:
 
 ```sql
 (username = 'badlo escobar' AND password = '') OR (1=1)

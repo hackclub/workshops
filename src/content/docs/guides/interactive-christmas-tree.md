@@ -282,7 +282,7 @@ const dateText = document.getElementById("date");
 const star = document.getElementById("star");
 ```
 
-JavaScript can **find and control HTML elements** using their IDs.
+javascript can **find and control HTML elements** using their IDs.
 
 ### Waiting for the DOM
 

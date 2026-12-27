@@ -154,7 +154,7 @@ Here you will also create a login button using the `<button>` tag and assign an 
 
 So here's how your first division should look:
 
-```HTML
+```html
 <div class="main_div" id="login_div">
     <h3>Login Authentication</h3>
     <input type="email" placeholder="Email..." id="email_field">
@@ -171,7 +171,7 @@ In this division, you will create a logout button and assign an onclick function
 
 So here's how your second division looks like:
 
-```HTML
+```html
 <div class="loggedin_div" id="user_div">
     <h3>YAYYY! You successfully logged-in using Firebase.....</h3>
     <button onclick="logout()">Logout</button>
@@ -182,7 +182,7 @@ Add this division just after the first division.
 
 So here is what your HTML code should look like so far:
 
-```HTML
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -513,7 +513,7 @@ You just need to:
 
 Here how you can add styles to your `<body>` tag:
 
-```CSS
+```css
 body {
   background: #000000;
   color: #fff;

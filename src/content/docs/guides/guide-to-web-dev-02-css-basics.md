@@ -196,7 +196,7 @@ Flexbox affects the direct children of `.layout`. The `gap` belongs to the conta
 }
 ```
 
-CSS normally follows the HTML order. Use `justify-content` to distribute items along the main direction (a row by default), and `align-items` to line them up across it. Try `justify-content: space-between` and `align-items: center` and observe which direction each changes.
+css normally follows the HTML order. Use `justify-content` to distribute items along the main direction (a row by default), and `align-items` to line them up across it. Try `justify-content: space-between` and `align-items: center` and observe which direction each changes.
 
 ## Worked example
 

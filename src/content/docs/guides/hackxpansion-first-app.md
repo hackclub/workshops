@@ -349,7 +349,7 @@ AppDescriptor {
 },
 ```
 
-Rust crate names use underscores in code, so a crate named `my-app` in `Cargo.toml` is imported as `my_app`.
+rust crate names use underscores in code, so a crate named `my-app` in `Cargo.toml` is imported as `my_app`.
 
 7. Build the firmware with only your app enabled by running this from the `firmware` folder:
 
