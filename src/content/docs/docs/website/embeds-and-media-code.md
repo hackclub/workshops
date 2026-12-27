@@ -41,7 +41,7 @@ Say a service gives out share links and you want them to play inside guides. Ope
 5. **Add behavior, if needed.** Only if the embed needs script, add it to `media.ts`, and make it wait until the element is near the screen, as the others do.
 6. **Say so.** Update the list in the comment at the top of `embeds.ts` and the [media page](/docs/write/media/), or writers won't know it exists.
 
-Then test it. Paste the link alone on a line in a guide, run `npm run dev` and look. A frame from a new site also needs nothing in `next.config.ts`. Also try it inside a sentence, and as a `slides` or `video` front matter value if it applies.
+Then test it. Paste the link alone on a line in a guide, run `bun run dev` and look. A frame from a new site also needs nothing in `next.config.ts`. Also try it inside a sentence, and as a `slides` or `video` front matter value if it applies.
 
 ## Rules to keep
 

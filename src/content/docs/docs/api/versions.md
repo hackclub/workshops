@@ -20,7 +20,7 @@ The older `/api/guides.json`, `/api/programs.json` and `/api/topics.json` are st
 [`/api/v1/openapi.json`](/api/v1/openapi.json) describes every endpoint and the shape of every response. It's an OpenAPI 3.1 document, and most code generators can read it, so you can get a typed client without writing the types yourself. With `openapi-typescript`, for example:
 
 ```bash
-npx openapi-typescript https://guides.dino.icu/api/v1/openapi.json -o guides-api.d.ts
+npx openapi-typescript https://workshops.hackclub.com/api/v1/openapi.json -o guides-api.d.ts
 ```
 
 That writes a file of TypeScript types. Use the `Guide` type from it for the records you read:
@@ -30,7 +30,7 @@ import type { components } from './guides-api';
 
 type Guide = components['schemas']['Guide'];
 
-const res = await fetch('https://guides.dino.icu/api/v1/guides.json');
+const res = await fetch('https://workshops.hackclub.com/api/v1/guides.json');
 const { guides } = (await res.json()) as { guides: Guide[] };
 
 const quick = guides.filter((g) => g.minutes !== null && g.minutes <= 30);

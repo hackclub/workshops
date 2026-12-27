@@ -1,0 +1,52 @@
+name: Something in a guide is wrong or out of date
+description: Tell us what to fix in a guide, if you'd rather not open a pull request yourself.
+title: "Update <guide>: <what is wrong>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling us. If you can fix it yourself, a pull request is even better: see [Update a guide](https://workshops.hackclub.com/docs/write/update/).
+  - type: input
+    id: guide
+    attributes:
+      label: Guide
+      description: The guide's address.
+      placeholder: https://workshops.hackclub.com/guides/blink/
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's wrong
+      options:
+        - A step no longer works
+        - A tool, library or website has changed
+        - A typo, broken link or broken picture
+        - Something is missing
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where and what happens
+      description: Which step, what you expected and what happened instead. Paste any error message.
+      placeholder: "Step 4: npm install fails with ERESOLVE could not resolve..."
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: How to fix it
+      description: If you know what it should say now, write it here.
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Pictures
+      description: Drag screenshots or photos into this box, like what you see now, or what it should look like. GitHub uploads them for you.
+  - type: checkboxes
+    id: pr
+    attributes:
+      label: Want to fix it yourself?
+      options:
+        - label: I'd like to open the pull request for this

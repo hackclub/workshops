@@ -45,7 +45,7 @@ Add this at the bottom of the file:
 
 ```html title="learn.html"
 <script type="module">
-  const API = 'https://guides.dino.icu/api/v1';
+  const API = 'https://workshops.hackclub.com/api/v1';
   const res = await fetch(`${API}/topics.json`);
   const { topics } = await res.json();
 
@@ -65,7 +65,7 @@ Replace the script with this one:
 
 ```html title="learn.html"
 <script type="module">
-  const API = 'https://guides.dino.icu/api/v1';
+  const API = 'https://workshops.hackclub.com/api/v1';
   const topicBox = document.querySelector('#topic');
   const levelBox = document.querySelector('#level');
   const status = document.querySelector('#status');
@@ -152,7 +152,7 @@ Download the files you need and serve them from your own site. This script saves
 ```js title="copy-api.mjs"
 import { mkdir, writeFile } from 'node:fs/promises';
 
-const API = 'https://guides.dino.icu/api/v1';
+const API = 'https://workshops.hackclub.com/api/v1';
 
 async function get(path) {
   const res = await fetch(`${API}/${path}`);

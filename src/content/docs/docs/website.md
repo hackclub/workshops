@@ -1,6 +1,6 @@
 ---
 title: Website guide
-description: How to run the Hack Club Guides site on your computer, where each part lives, and how to send a code or data change.
+description: How to run the Hack Club Workshops site on your computer, where each part lives, and how to send a code or data change.
 ---
 
 You found something odd on the site. A filter shows nothing, a program says it's running when it ended last month, or you'd like the sidebar to behave differently. Can you fix it yourself? Yes, and there's less to set up than you'd think. The site is a Next.js app, and every page of it is made ahead of time. The guide library and the JSON feeds are made while the site builds, so there's no server or database to run.
@@ -10,13 +10,13 @@ This section is for people changing the site's code or data. If you're writing a
 ## The short version
 
 ```sh
-git clone https://github.com/fazin-ahamed/hackclub-guides.git
-cd hackclub-guides
-npm ci
-npm run dev
+git clone https://github.com/hackclub/workshops.git
+cd workshops
+bun install
+bun run dev
 ```
 
-Open `http://localhost:4321`. Change something, save, and the page updates. Before you open a pull request, run `npm run check` and `npm run build`. [Run it on your computer](/docs/website/run-it-locally/) explains why, and what to do when they complain.
+Open `http://localhost:4321`. Change something, save, and the page updates. Before you open a pull request, run `bun run check` and `bun run build`. [Run it on your computer](/docs/website/run-it-locally/) explains why, and what to do when they complain.
 
 ## Which page do you need?
 
@@ -41,7 +41,7 @@ Writing guides has its own section, and so does using the API from your own code
 ## Before you open a pull request
 
 - [ ] The change is focused, and the description says what a reader or maintainer gets from it.
-- [ ] `npm run check`, `npm run build` and `npm test` all pass.
+- [ ] `bun run check`, `bun run build` and `bun run test` all pass.
 - [ ] A visual change looks right in the light and dark themes and on a narrow screen, and it respects reduced-motion settings.
 - [ ] A content or API change is reflected in the guide or program page and in the API docs.
 - [ ] No credentials, API keys or build output are committed.

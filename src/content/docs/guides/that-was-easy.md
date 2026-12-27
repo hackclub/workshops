@@ -18,7 +18,7 @@ imported: true
 
 This workshop should take around 1 hour.
 
-[Live demo](/demos/that-was-easy/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/that-was-easy/final)
+[Live demo](/demos/that-was-easy/) · [Final code](https://github.com/hackclub/workshops/tree/main/examples/that-was-easy/final)
 
 ---
 
@@ -210,7 +210,7 @@ We'll be storing the Audio object in a variable. A variable in JavaScript is som
 var thatWasEasy
 ```
 
-Go ahead and download our "That was easy" audio: [that_was_easy.mp3](https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/main/examples/that-was-easy/final/that_was_easy.mp3). (The workshop's original sound file is no longer online, so this one was recorded with a speech synthesiser. Any short sound file works, so you can record your own too.)
+Go ahead and download our "That was easy" audio: [that_was_easy.mp3](https://raw.githubusercontent.com/hackclub/workshops/main/examples/that-was-easy/final/that_was_easy.mp3). (The workshop's original sound file is no longer online, so this one was recorded with a speech synthesiser. Any short sound file works, so you can record your own too.)
 
 Once you've downloaded the audio file, move it into your project's folder, next to `index.html`. In an online editor you can usually drag the file into the list of files.
 

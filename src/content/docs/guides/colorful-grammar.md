@@ -15,7 +15,7 @@ imported: true
 
 Converting words to colors is a difficult concept to wrap your head around when you first think about it, but that’s exactly what you’re going to do in this workshop. In just 20 lines of code, you’re going to build a website that allows you to type all over the screen and watch the color of your screen change based on the number of verbs, nouns, adjectives, and adverbs in the text.
 
-[**Live demo**](/demos/colorful-grammar/) · [**Demo code**](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/colorful-grammar/final)
+[**Live demo**](/demos/colorful-grammar/) · [**Demo code**](https://github.com/hackclub/workshops/tree/main/examples/colorful-grammar/final)
 
 ## Getting started
 

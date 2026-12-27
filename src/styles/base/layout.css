@@ -1,0 +1,640 @@
+/* From Starlight 0.43 (https://starlight.astro.build), MIT licence: see LICENSE beside this file. */
+/* Page */
+html:not(:has(.right-sidebar-container)) {
+  --sl-mobile-toc-height: 0rem;
+}
+html:not(:has(.sidebar)) {
+  --sl-content-width: 67.5rem;
+}
+/* Add scroll padding to ensure anchor headings aren't obscured by nav */
+html {
+  /* Additional padding is needed to account for the mobile TOC */
+  scroll-padding-top: calc(1.5rem + var(--sl-nav-height) + var(--sl-mobile-toc-height));
+}
+main {
+  padding: var(--sl-main-pad);
+}
+@media (min-width: 50em) {
+  :where(:root):has(.sidebar) {
+    --sl-content-inline-start: var(--sl-sidebar-width);
+  }
+}
+@media (min-width: 72em) {
+  html {
+    scroll-padding-top: calc(1.5rem + var(--sl-nav-height));
+  }
+}
+
+/* PageFrame */
+@layer starlight.core {
+  .page {
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  :where(header).header {
+    z-index: var(--sl-z-index-navbar);
+    position: fixed;
+    inset-inline-start: 0;
+    inset-block-start: 0;
+    width: 100%;
+    height: var(--sl-nav-height);
+    border-bottom: 1px solid var(--sl-color-hairline-shade);
+    padding: var(--sl-nav-pad-y) var(--sl-nav-pad-x);
+    padding-inline-end: var(--sl-nav-pad-x);
+    background-color: var(--sl-color-bg-nav);
+  }
+
+  :where(:root):has(.sidebar) :where(header).header {
+    padding-inline-end: calc(
+      var(--sl-nav-gap) + var(--sl-nav-pad-x) + var(--sl-menu-button-size)
+    );
+  }
+
+  .sidebar-pane {
+    /* By default, user agents apply some opinionated styles to popovers, which we don’t want. */
+    border: unset;
+    padding: unset;
+    height: unset;
+    color: unset;
+
+    position: fixed;
+    z-index: var(--sl-z-index-menu);
+    inset-block: var(--sl-nav-height) 0;
+    inset-inline-start: 0;
+    width: 100%;
+    background-color: var(--sl-color-black);
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+  }
+
+  .sidebar-content {
+    height: 100%;
+    min-height: max-content;
+    padding: 1rem var(--sl-sidebar-pad-x) 0;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  @media (min-width: 50rem) {
+    .sidebar-content::after {
+      content: '';
+      padding-bottom: 1px;
+    }
+  }
+
+  .main-frame {
+    padding-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height));
+    padding-inline-start: var(--sl-content-inline-start);
+  }
+
+  @media (min-width: 50rem) {
+    :where(:root):has(.sidebar) :where(header).header {
+      padding-inline-end: var(--sl-nav-pad-x);
+    }
+    .sidebar-pane {
+      /* Make the sidebar visible on larger screens instead of deferring to popover state. */
+      display: block;
+      width: var(--sl-sidebar-width);
+      background-color: var(--sl-color-bg-sidebar);
+      border-inline-end: 1px solid var(--sl-color-hairline-shade);
+    }
+  }
+}
+
+/* Header */
+@layer starlight.core {
+  :where(header) .header {
+    display: flex;
+    gap: var(--sl-nav-gap);
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+  }
+
+  :where(header) .title-wrapper {
+    /* Prevent long titles overflowing and covering the search and menu buttons on narrow viewports. */
+    overflow: clip;
+    /* Avoid clipping focus ring around link inside title wrapper. */
+    padding: 0.25rem;
+    margin: -0.25rem;
+    min-width: 0;
+  }
+
+  :where(header) .right-group, :where(header) .social-icons {
+    gap: 1rem;
+    align-items: center;
+  }
+  :where(header) .social-icons::after {
+    content: '';
+    height: 2rem;
+    border-inline-end: 1px solid var(--sl-color-gray-5);
+  }
+
+  @media (min-width: 50rem) {
+    :root:has(.sidebar) {
+      --__sidebar-pad: calc(2 * var(--sl-nav-pad-x));
+    }
+    :root:not(:has(.right-sidebar-container)) {
+      --__toc-width: 0rem;
+    }
+    :where(header) .header {
+      --__sidebar-width: max(0rem, var(--sl-content-inline-start, 0rem) - var(--sl-nav-pad-x));
+      --__main-column-fr: calc(
+        (
+            100% + var(--__sidebar-pad, 0rem) - var(--__toc-width, var(--sl-sidebar-width)) -
+              (2 * var(--__toc-width, var(--sl-nav-pad-x))) - var(--sl-content-inline-start, 0rem) -
+              var(--sl-content-width)
+          ) / 2
+      );
+      display: grid;
+      grid-template-columns:
+        /* 1 (site title): runs up until the main content column’s left edge or the width of the title, whichever is the largest */
+        minmax(
+          calc(var(--__sidebar-width) + max(0rem, var(--__main-column-fr) - var(--sl-nav-gap))),
+          auto
+        )
+        /* 2 (search box): all free space that is available. */
+        1fr
+        /* 3 (right items): use the space that these need. */
+        auto;
+      align-content: center;
+    }
+  }
+}
+
+/* SkipLink */
+@layer starlight.core {
+  a:where(.sl-skip-link) {
+    clip: rect(0, 0, 0, 0);
+    position: fixed;
+    top: 0.75rem;
+    inset-inline-start: 0.75rem;
+  }
+  a:where(.sl-skip-link):focus {
+    clip: unset;
+    z-index: var(--sl-z-index-skiplink);
+    display: block;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: var(--sl-color-text-invert);
+    background-color: var(--sl-color-text-accent);
+    box-shadow: var(--sl-shadow-lg);
+  }
+}
+
+/* SidebarSublist */
+@layer starlight.core {
+  :where([data-sidebar-list]) ul {
+    --sl-sidebar-item-padding-inline: 0.5rem;
+    list-style: none;
+    padding: 0;
+  }
+
+  :where([data-sidebar-list]) li {
+    overflow-wrap: anywhere;
+  }
+
+  :where([data-sidebar-list]) ul ul li {
+    margin-inline-start: var(--sl-sidebar-item-padding-inline);
+    border-inline-start: 1px solid var(--sl-color-hairline-light);
+    padding-inline-start: var(--sl-sidebar-item-padding-inline);
+  }
+
+  :where([data-sidebar-list]) .large {
+    font-size: var(--sl-text-lg);
+    font-weight: 600;
+    color: var(--sl-color-white);
+  }
+
+  :where([data-sidebar-list]) .top-level > li + li {
+    margin-top: 0.75rem;
+  }
+
+  :where([data-sidebar-list]) summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.2em var(--sl-sidebar-item-padding-inline);
+    line-height: 1.4;
+    cursor: pointer;
+    user-select: none;
+  }
+  :where([data-sidebar-list]) summary::marker, :where([data-sidebar-list]) summary::-webkit-details-marker {
+    display: none;
+  }
+
+  :where([data-sidebar-list]) .caret {
+    transition: transform 0.2s ease-in-out;
+    flex-shrink: 0;
+  }
+  [dir='rtl'] .caret {
+    transform: rotateZ(180deg);
+  }
+  :where([data-sidebar-list]) [open] > summary .caret {
+    transform: rotateZ(90deg);
+  }
+
+  :where([data-sidebar-list]) a {
+    display: block;
+    border-radius: 0.25rem;
+    text-decoration: none;
+    color: var(--sl-color-gray-2);
+    padding: 0.3em var(--sl-sidebar-item-padding-inline);
+    line-height: 1.4;
+  }
+
+  :where([data-sidebar-list]) a:hover, :where([data-sidebar-list]) a:focus {
+    color: var(--sl-color-white);
+  }
+
+  :where([data-sidebar-list]) [aria-current='page'], :where([data-sidebar-list]) [aria-current='page']:hover, :where([data-sidebar-list]) [aria-current='page']:focus {
+    font-weight: 600;
+    color: var(--sl-color-text-invert);
+    background-color: var(--sl-color-text-accent);
+  }
+
+  :where([data-sidebar-list]) a > *:not(:last-child), :where([data-sidebar-list]) .group-label > *:not(:last-child) {
+    margin-inline-end: 0.25em;
+  }
+
+  @media (min-width: 50rem) {
+    :where([data-sidebar-list]) .top-level > li + li {
+      margin-top: 0.5rem;
+    }
+    :where([data-sidebar-list]) .large {
+      font-size: var(--sl-text-base);
+    }
+    :where([data-sidebar-list]) a {
+      font-size: var(--sl-text-sm);
+    }
+  }
+}
+
+/* MobileMenuToggle */
+@layer starlight.core {
+  button:where(.sl-menu-button) {
+    position: fixed;
+    top: calc((var(--sl-nav-height) - var(--sl-menu-button-size)) / 2);
+    inset-inline-end: var(--sl-nav-pad-x);
+    z-index: var(--sl-z-index-navbar);
+    border: 0;
+    border-radius: 50%;
+    width: var(--sl-menu-button-size);
+    height: var(--sl-menu-button-size);
+    padding: 0.5rem;
+    background-color: var(--sl-color-white);
+    color: var(--sl-color-black);
+    box-shadow: var(--sl-shadow-md);
+    cursor: pointer;
+  }
+
+  button:where(.sl-menu-button):has(~ :popover-open) {
+    background-color: var(--sl-color-gray-2);
+    box-shadow: none;
+  }
+
+  button:where(.sl-menu-button):has(~ :popover-open) .open-menu {
+    display: none;
+  }
+
+  button:where(.sl-menu-button):not(:has(~ :popover-open)) .close-menu {
+    display: none;
+  }
+
+  [data-theme='light'] button:where(.sl-menu-button) {
+    background-color: var(--sl-color-black);
+    color: var(--sl-color-white);
+  }
+
+  [data-theme='light'] button:where(.sl-menu-button):has(~ :popover-open) {
+    background-color: var(--sl-color-gray-5);
+  }
+}
+
+@layer starlight.core {
+  body:has(#starlight__sidebar:popover-open) {
+    overflow: hidden;
+  }
+
+  @media (min-width: 50rem) {
+    body:has(#starlight__sidebar:popover-open) {
+      overflow: auto;
+    }
+  }
+}
+
+/* MobileMenuFooter */
+@layer starlight.core {
+  :where(.sidebar-content) .social-icons {
+    display: flex;
+    margin-inline-end: auto;
+    gap: 1rem;
+    align-items: center;
+    padding-block: 1rem;
+  }
+  :where(.sidebar-content) .social-icons:empty {
+    display: none;
+  }
+  :where(.sidebar-content) .mobile-preferences {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    border-top: 1px solid var(--sl-color-gray-6);
+    column-gap: 1rem;
+    padding: 0.5rem 0;
+  }
+}
+
+/* PageSidebar */
+@layer starlight.core {
+  :where(.right-sidebar) .right-sidebar-panel {
+    padding: 1rem var(--sl-sidebar-pad-x);
+  }
+  :where(.right-sidebar) .sl-container {
+    width: calc(var(--sl-sidebar-width) - 2 * var(--sl-sidebar-pad-x));
+  }
+  :where(.right-sidebar) .right-sidebar-panel h2 {
+    color: var(--sl-color-white);
+    font-size: var(--sl-text-h5);
+    font-weight: 600;
+    line-height: var(--sl-line-height-headings);
+    margin-bottom: 0.5rem;
+  }
+  :where(.right-sidebar) .right-sidebar-panel :where(a) {
+    display: block;
+    font-size: var(--sl-text-xs);
+    text-decoration: none;
+    color: var(--sl-color-gray-3);
+    overflow-wrap: anywhere;
+  }
+  :where(.right-sidebar) .right-sidebar-panel :where(a):hover {
+    color: var(--sl-color-white);
+  }
+  @media (min-width: 72rem) {
+    :where(.right-sidebar) .sl-container {
+      max-width: calc(
+        (
+          (
+              100vw - var(--sl-sidebar-width) - 2 * var(--sl-content-pad-x) - 2 *
+                var(--sl-sidebar-pad-x)
+            ) * 0.25 /* MAGIC NUMBER 🥲 */
+        )
+      );
+    }
+  }
+}
+
+/* TableOfContentsList */
+@layer starlight.core {
+  :where(.toc, .mobile-toc) ul {
+    padding: 0;
+    list-style: none;
+  }
+  :where(.toc, .mobile-toc) a {
+    --pad-inline: 0.5rem;
+    display: block;
+    border-radius: 0.25rem;
+    padding-block: 0.25rem;
+    padding-inline: calc(1rem * var(--depth) + var(--pad-inline)) var(--pad-inline);
+    line-height: 1.25;
+  }
+  :where(.toc, .mobile-toc) a[aria-current='true'] {
+    color: var(--sl-color-text-accent);
+  }
+  :where(.toc, .mobile-toc) .isMobile a {
+    --pad-inline: 1rem;
+    display: flex;
+    justify-content: space-between;
+    gap: var(--pad-inline);
+    border-top: 1px solid var(--sl-color-gray-6);
+    border-radius: 0;
+    padding-block: 0.5rem;
+    color: var(--sl-color-text);
+    font-size: var(--sl-text-sm);
+    text-decoration: none;
+    outline-offset: var(--sl-outline-offset-inside);
+  }
+  :where(.toc, .mobile-toc) .isMobile:first-child > li:first-child > a {
+    border-top: 0;
+  }
+  :where(.toc, .mobile-toc) .isMobile a[aria-current='true'], :where(.toc, .mobile-toc) .isMobile a[aria-current='true']:hover, :where(.toc, .mobile-toc) .isMobile a[aria-current='true']:focus {
+    color: var(--sl-color-white);
+    background-color: unset;
+  }
+  :where(.toc, .mobile-toc) .isMobile a[aria-current='true']::after {
+    content: '';
+    width: 1rem;
+    background-color: var(--sl-color-text-accent);
+    /* Check mark SVG icon */
+    -webkit-mask-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNCAxNCc+PHBhdGggZD0nTTEwLjkxNCA0LjIwNmEuNTgzLjU4MyAwIDAgMC0uODI4IDBMNS43NCA4LjU1NyAzLjkxNCA2LjcyNmEuNTk2LjU5NiAwIDAgMC0uODI4Ljg1N2wyLjI0IDIuMjRhLjU4My41ODMgMCAwIDAgLjgyOCAwbDQuNzYtNC43NmEuNTgzLjU4MyAwIDAgMCAwLS44NTdaJy8+PC9zdmc+Cg==');
+    mask-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNCAxNCc+PHBhdGggZD0nTTEwLjkxNCA0LjIwNmEuNTgzLjU4MyAwIDAgMC0uODI4IDBMNS43NCA4LjU1NyAzLjkxNCA2LjcyNmEuNTk2LjU5NiAwIDAgMC0uODI4Ljg1N2wyLjI0IDIuMjRhLjU4My41ODMgMCAwIDAgLjgyOCAwbDQuNzYtNC43NmEuNTgzLjU4MyAwIDAgMCAwLS44NTdaJy8+PC9zdmc+Cg==');
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    flex-shrink: 0;
+  }
+}
+
+/* MobileTableOfContents */
+@layer starlight.core {
+  :where(.mobile-toc) nav {
+    position: fixed;
+    z-index: var(--sl-z-index-toc);
+    top: calc(var(--sl-nav-height) - 1px);
+    inset-inline: 0;
+    border-top: 1px solid var(--sl-color-gray-5);
+    background-color: var(--sl-color-bg-nav);
+  }
+  @media (min-width: 50rem) {
+    :where(.mobile-toc) nav {
+      inset-inline-start: var(--sl-content-inline-start, 0);
+    }
+  }
+
+  :where(.mobile-toc) summary {
+    gap: 0.5rem;
+    align-items: center;
+    height: var(--sl-mobile-toc-height);
+    border-bottom: 1px solid var(--sl-color-hairline-shade);
+    padding: 0.5rem 1rem;
+    font-size: var(--sl-text-xs);
+    outline-offset: var(--sl-outline-offset-inside);
+  }
+  :where(.mobile-toc) summary::marker, :where(.mobile-toc) summary::-webkit-details-marker {
+    display: none;
+  }
+
+  :where(.mobile-toc) .toggle {
+    flex-shrink: 0;
+    gap: 1rem;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid var(--sl-color-gray-5);
+    border-radius: 0.5rem;
+    padding-block: 0.5rem;
+    padding-inline-start: 0.75rem;
+    padding-inline-end: 0.5rem;
+    line-height: 1;
+    background-color: var(--sl-color-black);
+    user-select: none;
+    cursor: pointer;
+  }
+  :where(.mobile-toc) details[open] .toggle {
+    color: var(--sl-color-white);
+    border-color: var(--sl-color-accent);
+  }
+  :where(.mobile-toc) details .toggle:hover {
+    color: var(--sl-color-white);
+    border-color: var(--sl-color-gray-2);
+  }
+
+  [dir='rtl'] .caret {
+    transform: rotateZ(180deg);
+  }
+  :where(.mobile-toc) details[open] .caret {
+    transform: rotateZ(90deg);
+  }
+
+  :where(.mobile-toc) .display-current {
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    color: var(--sl-color-white);
+  }
+
+  :where(.mobile-toc) .dropdown {
+    --border-top: 1px;
+    margin-top: calc(-1 * var(--border-top));
+    border: var(--border-top) solid var(--sl-color-gray-6);
+    border-top-color: var(--sl-color-hairline-shade);
+    max-height: calc(85vh - var(--sl-nav-height) - var(--sl-mobile-toc-height));
+    overflow-y: auto;
+    background-color: var(--sl-color-black);
+    box-shadow: var(--sl-shadow-md);
+    overscroll-behavior: contain;
+  }
+}
+
+/* TwoColumnContent */
+@layer starlight.core {
+  .main-pane {
+    isolation: isolate;
+  }
+
+  @media (min-width: 72rem) {
+    .right-sidebar-container {
+      order: 2;
+      position: relative;
+      /* Keep the sidebar at the end of the row if it paints before the main pane is parsed. */
+      margin-inline-start: auto;
+      width: max(
+        var(--sl-sidebar-width),
+        calc(
+          var(--sl-sidebar-width) + (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2
+        )
+      );
+    }
+
+    .right-sidebar {
+      position: fixed;
+      top: 0;
+      border-inline-start: 1px solid var(--sl-color-hairline);
+      padding-top: var(--sl-nav-height);
+      width: 100%;
+      height: 100vh;
+      overflow-y: auto;
+      scrollbar-width: none;
+    }
+
+    .main-pane {
+      width: 100%;
+    }
+
+    :where(:root):has(.sidebar):has(.right-sidebar-container) .main-pane {
+      --sl-content-margin-inline: auto 0;
+
+      order: 1;
+      width: min(
+        calc(100% - var(--sl-sidebar-width)),
+        calc(
+          var(--sl-content-width) + (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2
+        )
+      );
+    }
+  }
+}
+
+/* ContentPanel */
+@layer starlight.core {
+  .content-panel {
+    padding: 1.5rem var(--sl-content-pad-x);
+  }
+  .content-panel + .content-panel {
+    border-top: 1px solid var(--sl-color-hairline);
+  }
+  :where(.content-panel) .sl-container {
+    max-width: var(--sl-content-width);
+  }
+
+  :where(.content-panel) .sl-container > * + * {
+    margin-top: 1.5rem;
+  }
+
+  @media (min-width: 72rem) {
+    :where(.content-panel) .sl-container {
+      margin-inline: var(--sl-content-margin-inline, auto);
+    }
+  }
+}
+
+/* PageTitle */
+@layer starlight.core {
+  :where(.sl-container) > h1 {
+    margin-top: 1rem;
+    font-size: var(--sl-text-h1);
+    line-height: var(--sl-line-height-headings);
+    font-weight: 600;
+    color: var(--sl-color-white);
+  }
+}
+
+/* EditLink */
+@layer starlight.core {
+  :where(.meta) a {
+    gap: 0.5rem;
+    align-items: center;
+    text-decoration: none;
+    color: var(--sl-color-gray-3);
+  }
+  :where(.meta) a:hover {
+    color: var(--sl-color-white);
+  }
+}
+
+/* Footer */
+@layer starlight.core {
+  :where(.content-panel) footer {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  :where(.content-panel) .meta {
+    gap: 0.75rem 3rem;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 3rem;
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-3);
+  }
+  :where(.content-panel) .meta > p:only-child {
+    margin-inline-start: auto;
+  }
+}
+
+/* Icon.astro */
+@layer starlight.components.icon {
+  .sl-icon {
+    font-size: var(--sl-icon-size, 1em);
+    width: 1em;
+    height: 1em;
+    overflow: visible;
+  }
+}

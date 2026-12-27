@@ -14,7 +14,9 @@
     "out/**",
     "build/**",
     "next-env.d.ts",
-    "node_modules/**"
+    "node_modules/**",
+    "public/**",
+    "examples/**"
   ],
   "rules": {
     "nextjs/google-font-display": "warn",

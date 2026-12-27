@@ -1,0 +1,8 @@
+Sample pictures for the design preview. Real guides bring their own.
+
+macropad-pcb.jpg, 3d-printed-case.jpg, keyboard-firmware.jpg, hackpad-kit.jpg
+  From github.com/hackclub/hackpad (MIT License, Copyright (c) 2024-2025 Hack Club).
+
+first-website.jpg, godot-platformer.jpg
+  From the workshops folder of github.com/hackclub/hackclub
+  (personal_website and platformer workshops), CC BY-SA 4.0, Hack Club.

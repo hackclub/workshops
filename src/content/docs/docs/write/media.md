@@ -23,7 +23,7 @@ For pictures side by side, put them on lines right under each other, with no emp
 
 Each picture has to stay under 8 MB. That matters, because a phone photo is often several megabytes, so shrink it first. When you open a pull request, a check fails on a missing picture file, a file over 8 MB, or a `private-user-images.githubusercontent.com` link, which stops working after a few minutes. After the pull request is merged, the pictures move to the Hack Club CDN by themselves, so they load fast. That covers picture files next to the guide and links GitHub gave you for a dragged-in picture. You don't run anything, and the guide's links are changed to the CDN copies for you.
 
-Put the picture next to the guide in `src/content/docs/guides/`, or in a folder named after it, like `src/content/docs/guides/blink/`, and link it as `./board.png` or `./blink/board.png`. And if you can't add files, drag the picture into your pull request's description and use the link GitHub gives you. It moves to the CDN after merge like a file does. [Update a guide](/docs/write/update/#add-pictures) has the steps. On your own computer, `npm run update-guide -- <guide> --image <file>` copies and shrinks a picture for you.
+Put the picture next to the guide in `src/content/docs/guides/`, or in a folder named after it, like `src/content/docs/guides/blink/`, and link it as `./board.png` or `./blink/board.png`. And if you can't add files, drag the picture into your pull request's description and use the link GitHub gives you. It moves to the CDN after merge like a file does. [Update a guide](/docs/write/update/#add-pictures) has the steps. On your own computer, `bun run update-guide <guide> --image <file>` copies and shrinks a picture for you.
 
 ## Short clips
 
@@ -167,7 +167,7 @@ These need a public address. A private Google Doc, a CodePen set to private or a
 
 Pictures and clips go next to the guide, as above. Everything else (a PDF, a model, a zip, an audio file) goes in `public/files/`, which you may need to create, and is linked as `/files/your-file.pdf`. Use letters, numbers, dashes and dots in the name, with no spaces, or the path won't turn into an embed.
 
-What happens if the file isn't in either place? You get a broken link on the live page. So open the guide with `npm run dev` before you send the pull request. A link with words of its own, like `[the parts list](/files/parts.pdf)`, stays an ordinary link.
+What happens if the file isn't in either place? You get a broken link on the live page. So open the guide with `bun run dev` before you send the pull request. A link with words of its own, like `[the parts list](/files/parts.pdf)`, stays an ordinary link.
 
 Keep files small. Anyone who opens the guide pays for them, so a 50 MB audio file or model is a bad idea. Link to it on another site instead.
 

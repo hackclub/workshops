@@ -103,6 +103,6 @@ Try instead: [Sketch Together](/guides/collaborative-sketch/). [Read the origina
 
 ## Workshop wishlist
 
-A list of workshops people wanted. To ask for a guide now, [open an issue](https://github.com/fazin-ahamed/hackclub-guides/issues).
+A list of workshops people wanted. To ask for a guide now, [open an issue](https://github.com/hackclub/workshops/issues).
 
 [Read the original](https://github.com/hackclub/hackclub/tree/main/workshops/wishlist).

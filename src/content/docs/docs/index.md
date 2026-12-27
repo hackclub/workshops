@@ -1,6 +1,6 @@
 ---
 title: Guides docs
-description: How to write a guide for Hack Club Guides, how the site is built, and how to read its JSON API.
+description: How to write a guide for Hack Club Workshops, how the site is built, and how to read its JSON API.
 ---
 
 You've finished a project, and you think somebody else could make it too. Or you spotted a broken step in a guide at midnight and you'd like to fix it before you forget. Or you want the list of guides in your own code. These pages are for all three, and they're split by what you came to do.

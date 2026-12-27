@@ -7,25 +7,25 @@ You built something last weekend, a game or a little circuit or a bot, and a fri
 
 So what does the site check? The build reads the fields and fails with a list if one is missing or wrong. It doesn't read your writing, so that part is up to you and the person who reviews it.
 
-If this is your first time, fork [the repo](https://github.com/fazin-ahamed/hackclub-guides), clone your fork and run `npm install` once.
+If this is your first time, fork [the repo](https://github.com/hackclub/workshops), clone your fork and run `bun install` once.
 
 ## Four ways in
 
 | Way | Good for | How |
 | --- | --- | --- |
-| The script | Most people | Run `npm run new-guide` and answer its questions. It checks each answer and writes the file with the fields filled in. |
+| The script | Most people | Run `bun run new-guide` and answer its questions. It checks each answer and writes the file with the fields filled in. |
 | A template | Writing by hand | Copy the front matter from [the fields page](/docs/write/front-matter/) and the body from a [template](/docs/write/templates/) into a new file. |
 | GitHub.com | Working in the browser with nothing installed | Open `src/content/docs/guides/` on GitHub, choose **Add file**, then **Create new file**. Name it `your-guide.md`, paste in the front matter and body, and open a pull request. You can't preview the page this way, so the build is your only check. |
 | A link | A guide that already lives on another site | Answer `y` to the script's link question, or set `type: link` and `url:` yourself. The guide's card opens that link. |
 
-The script takes flags too, for people who'd rather type one long command. Run `npm run new-guide -- --help` to see them. The one worth knowing is `--template reference`, which starts a guide that explains an idea instead of building something. [Start from a template](/docs/write/templates/) says which one to pick.
+The script takes flags too, for people who'd rather type one long command. Run `bun run new-guide --help` to see them. The one worth knowing is `--template reference`, which starts a guide that explains an idea instead of building something. [Start from a template](/docs/write/templates/) says which one to pick.
 
 ## Idea to pull request
 
 1. Pick a topic. Every guide has a main one, like Web, Hardware or Games, and the script lists them all. Search the library first, though. If a guide like yours already exists, [update that one](/docs/write/update/) instead.
 2. Make the file, with one of the four ways above. A [template](/docs/write/templates/) gives you the sections to fill in.
 3. Write it. Follow the [writing style](/docs/write/style/), [format the text](/docs/write/formatting/) and add pictures and videos as [the media page](/docs/write/media/) says. Put a picture next to the guide, or drag it into your pull request and paste the link GitHub gives you. After merge, both move to the Hack Club CDN by themselves.
-4. Check it. Run `npm run dev` and open `http://localhost:4321/guides/your-guide-name/`.
+4. Check it. Run `bun run dev` and open `http://localhost:4321/guides/your-guide-name/`.
 5. Open the pull request and go through the [checklist](/docs/write/checklist/). The pull request form has the same boxes.
 
 Say the build fails. What now? The log names the file and the field, so you fix that one thing, push again and it runs again.

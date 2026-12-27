@@ -87,7 +87,7 @@ One special case: guides listed in `GITHUB_GUIDES` in `sections.ts` come out of 
 
 To move one guide, set its `category`. To add a subcategory to a topic, open `categories.ts`, find the topic's set, and put the new name in its `order` (the order readers see). Give it a rule too if new guides should land there without naming it.
 
-Then check the result with `npm run dev`.
+Then check the result with `bun run dev`.
 
 ## What this doesn't cover
 

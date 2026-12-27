@@ -15,9 +15,9 @@ imported: true
 ![The finished tier list with the tiers S to F and five programming language logos](https://cdn.hackclub.com/01a2b495-c620-71f7-a0b1-8dd821a4d5f7/Slide-16-9-1.png)
 
 ## Setup
-Open the [starter code in StackBlitz](https://stackblitz.com/github/fazin-ahamed/hackclub-guides/tree/main/examples/tier-list/starter) and press **Fork** to make your own copy. It runs in your browser, so there's nothing to install.
+Open the [starter code in StackBlitz](https://stackblitz.com/github/hackclub/workshops/tree/main/examples/tier-list/starter) and press **Fork** to make your own copy. It runs in your browser, so there's nothing to install.
 
-_Optional_: Create a StackBlitz account to save your work. If you'd rather work on your own computer, download the [starter folder](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/tier-list/starter) and run `npm install` and then `npm run dev` in it.
+_Optional_: Create a StackBlitz account to save your work. If you'd rather work on your own computer, download the [starter folder](https://github.com/hackclub/workshops/tree/main/examples/tier-list/starter) and run `npm install` and then `npm run dev` in it.
 
 The starter already has the tier data in `useTierState.ts` and two helpers in `helpers.ts` for moving items around. `DataCard`, `Tier` and `App` are left for you to build.
 
@@ -286,6 +286,6 @@ Drag a few items between tiers. They should stay where you drop them.
 
 ## Final Code Example
 
-[Live demo](/demos/tier-list/) · [Final code](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/tier-list/final) · [Open the final code in StackBlitz](https://stackblitz.com/github/fazin-ahamed/hackclub-guides/tree/main/examples/tier-list/final)
+[Live demo](/demos/tier-list/) · [Final code](https://github.com/hackclub/workshops/tree/main/examples/tier-list/final) · [Open the final code in StackBlitz](https://stackblitz.com/github/hackclub/workshops/tree/main/examples/tier-list/final)
 
 The original StackBlitz projects from the original jam are no longer online, so the starter and the final code were rebuilt from the steps in this guide.

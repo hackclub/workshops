@@ -27,7 +27,7 @@ Here's a quick test. Can you say what the reader ends up with in one sentence, w
 ## With the script
 
 ```sh
-npm run new-guide -- --template reference
+bun run new-guide --template reference
 ```
 
 Leave the flag out and the script asks "Kind of guide". Press Enter and you get build. It copies the template into `src/content/docs/guides/<your-guide>.md`, under the front matter, and drops the long note at the top of the template. Then you open the file and start writing.

@@ -45,7 +45,7 @@ That list is written by hand. So a new page under `src/content/docs/docs/` is on
 { label: 'Run it on your computer', href: '/docs/website/run-it-locally/' },
 ```
 
-Add it to the group where readers would look for it, or start a new group. Everything is open, so keep a group to a handful of items. And check the page by clicking through to it from the menu, though `npm test` catches a typo in an `href` too.
+Add it to the group where readers would look for it, or start a new group. Everything is open, so keep a group to a handful of items. And check the page by clicking through to it from the menu, though `bun run test` catches a typo in an `href` too.
 
 ## Search
 
@@ -63,7 +63,7 @@ With nothing typed, the bar offers beginner guides, the full list and a chip for
 
 Under the names, a part called "Inside guides" shows up to 5 guides that mention the words in their body, with the matching words highlighted. It comes from Pagefind, an index of the site's text that `scripts/build-search.mjs` makes after the pages. The bar loads `/pagefind/pagefind.js` the first time you open it and skips any guide already listed above.
 
-The index is made when you run `npm run build`, and lands in `public/pagefind/`. Until then the bar quietly leaves that part out. After a build, `npm run dev` uses the index of that build, so a word you added since isn't in it yet.
+The index is made when you run `bun run build`, and lands in `public/pagefind/`. Until then the bar quietly leaves that part out. After a build, `bun run dev` uses the index of that build, so a word you added since isn't in it yet.
 
 A page can opt out of the index with `pagefind: false` in its front matter. Every program page does, and the home page isn't in it either. These docs don't, so a search for a word from this page can find this page.
 

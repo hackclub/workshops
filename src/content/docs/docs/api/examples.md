@@ -8,7 +8,7 @@ You've got the idea, and now you'd like to see it do a real job. These are short
 The JavaScript ones expect this near the top, and they work in a browser console on this site or in a Node 18 or newer module (a file that ends in `.mjs`):
 
 ```js
-const BASE = 'https://guides.dino.icu';
+const BASE = 'https://workshops.hackclub.com';
 ```
 
 ## Quick beginner Python guides
@@ -66,7 +66,7 @@ import json
 from collections import Counter
 from urllib.request import urlopen
 
-with urlopen("https://guides.dino.icu/api/v1/guides.json") as r:
+with urlopen("https://workshops.hackclub.com/api/v1/guides.json") as r:
     guides = json.load(r)["guides"]
 
 languages = Counter(lang for g in guides for lang in g["languages"])
@@ -115,7 +115,7 @@ You've got 90 minutes and you'd like a plan: one beginner guide to start, then m
 import json
 from urllib.request import urlopen
 
-with urlopen("https://guides.dino.icu/api/v1/guides/by-topic/web.json") as r:
+with urlopen("https://workshops.hackclub.com/api/v1/guides/by-topic/web.json") as r:
     guides = json.load(r)["guides"]
 
 budget = 90

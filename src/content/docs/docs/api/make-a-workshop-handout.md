@@ -24,7 +24,7 @@ from urllib.request import urlopen
 
 topic = sys.argv[1] if len(sys.argv) > 1 else "web"
 
-with urlopen(f"https://guides.dino.icu/api/v1/guides/by-topic/{topic}.json") as r:
+with urlopen(f"https://workshops.hackclub.com/api/v1/guides/by-topic/{topic}.json") as r:
     guides = json.load(r)["guides"]
 
 print(f"{len(guides)} guides in {topic}")

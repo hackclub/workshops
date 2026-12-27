@@ -1,0 +1,828 @@
+/*
+ * Hack Club Workshops.
+ *
+ * Built on Hack Club's own design system (@hackclub/tokens and @hackclub/css-base, from
+ * design.hackclub.com): Phantom Sans, the brand red, pill buttons, rounded photo cards.
+ * Layout follows the guide sites Hack Club already runs:
+ *   - every page has a sidebar on the left that folds away (button at the top left of the header)
+ *   - home: a short intro, search, three starter guides, the YSWS programs, then every guide as a list
+ *   - guide pages: the guide in the middle, "On this page" on the right
+ * No gradients and no decoration: the guides' own pictures carry the page.
+ * Written for this repo; nothing here is copied from hackclub.com, Orchard or the workshops site.
+ */
+
+:root {
+  /* Background for buttons with white text: #ec3750 gives 4.02:1, this gives 4.95:1 (WCAG AA needs 4.5:1) */
+  --hc-red-button: #d42c45;
+  --sl-font: var(--hc-font-sans);
+  --sl-font-mono: var(--hc-font-mono);
+  --sl-text-h1: clamp(2rem, 4.5vw, 2.75rem);
+  --sl-nav-height: 3.75rem;
+  --sl-sidebar-width: 17.5rem;
+  --sl-content-width: 46rem;
+
+  /* dark */
+  --g-canvas: var(--hc-ink);
+  --g-paper: #222129;
+  --g-sunken: #1e1d24;
+  --g-ink: var(--hc-cream);
+  --g-soft: rgba(255, 246, 235, 0.78);
+  --g-muted: rgba(255, 246, 235, 0.6);
+  /* Small grey text that has to stay readable on a hover fill too (6.1:1 there, 6.6:1 on the page) */
+  --g-label: rgba(255, 246, 235, 0.6);
+  /* The thin line beside nested lists in the sidebar and "On this page" */
+  --g-guide: rgba(255, 246, 235, 0.13);
+  --g-guide-strong: rgba(255, 246, 235, 0.3);
+  --g-rule: rgba(255, 246, 235, 0.08);
+  --g-rule-strong: rgba(255, 246, 235, 0.16);
+  --g-fill: rgba(255, 246, 235, 0.06);
+  --g-red-text: var(--hc-red-light);
+  --g-warn: #ffb35c;
+  --g-start-bg: #24161b;
+  --g-card-shadow: 0 0 0 1px rgba(255, 246, 235, 0.06), 0 2px 10px rgba(0, 0, 0, 0.35);
+  --g-card-shadow-hover: 0 0 0 1px rgba(255, 246, 235, 0.1), 0 12px 28px rgba(0, 0, 0, 0.5);
+
+  --sl-color-accent-low: rgba(236, 55, 80, 0.16);
+  --sl-color-accent: var(--hc-red);
+  --sl-color-accent-high: #ffb3bf;
+  --sl-color-text-accent: var(--g-red-text);
+  --sl-color-white: var(--g-ink);
+  --sl-color-gray-1: #f4ebe1;
+  --sl-color-gray-2: #d2c9bf;
+  --sl-color-gray-3: #a49d96;
+  --sl-color-gray-4: #6d6862;
+  --sl-color-gray-5: #3d3a40;
+  --sl-color-gray-6: #26252d;
+  --sl-color-black: var(--g-canvas);
+  --sl-color-bg: var(--g-canvas);
+  --sl-color-bg-nav: var(--g-canvas);
+  --sl-color-bg-sidebar: var(--g-canvas);
+  --sl-color-hairline-light: var(--g-rule);
+  --sl-color-hairline: var(--g-rule);
+  --sl-color-hairline-shade: var(--g-rule);
+}
+
+:root[data-theme='light'] {
+  --g-canvas: var(--hc-paper);
+  --g-paper: var(--hc-paper);
+  --g-sunken: #f4f5f8;
+  --g-ink: var(--hc-ink);
+  --g-soft: rgba(23, 23, 29, 0.78);
+  --g-muted: rgba(23, 23, 29, 0.6);
+  --g-label: rgba(23, 23, 29, 0.65); /* 5.5:1 on white, 5.3:1 on a hover fill */
+  --g-guide: rgba(23, 23, 29, 0.12);
+  --g-guide-strong: rgba(23, 23, 29, 0.3);
+  --g-rule: rgba(23, 23, 29, 0.09);
+  --g-rule-strong: rgba(23, 23, 29, 0.16);
+  --g-fill: rgba(23, 23, 29, 0.05);
+  --g-red-text: var(--hc-red-dark);
+  --g-warn: #b45309;
+  --g-start-bg: #fff0f2;
+  --g-card-shadow: 0 0 0 1px rgba(23, 23, 29, 0.07), 0 2px 8px rgba(23, 23, 29, 0.06);
+  --g-card-shadow-hover: 0 0 0 1px rgba(23, 23, 29, 0.08), 0 14px 30px rgba(23, 23, 29, 0.12);
+
+  --sl-color-accent-high: var(--hc-red-dark);
+  --sl-color-gray-1: #2b2a30;
+  --sl-color-gray-2: #3f3d44;
+  --sl-color-gray-3: #6b6670;
+  --sl-color-gray-4: #9a948f;
+  --sl-color-gray-5: #e2e4ea;
+  --sl-color-gray-6: #f4f5f8;
+  --sl-color-gray-7: #fafbfc;
+}
+
+html, body { background: var(--g-canvas); }
+::selection { background: color-mix(in srgb, var(--hc-red) 25%, transparent); }
+:focus-visible { outline: 2px solid var(--hc-red); outline-offset: 2px; }
+
+/* Type: Phantom Sans everywhere, bold headings */
+.sl-markdown-content :is(h1, h2, h3, h4):not(:where(.not-content *)), h1#_top {
+  font-family: var(--hc-font-sans);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+  text-wrap: balance;
+  color: var(--g-ink);
+}
+.sl-markdown-content h2:not(:where(.not-content *)) { font-size: 1.75rem; margin-top: 2.75rem; }
+.sl-markdown-content h3:not(:where(.not-content *)) { font-size: 1.3rem; }
+.sl-markdown-content { font-size: 1.0625rem; line-height: 1.7; }
+.sl-markdown-content :is(p, li):not(:where(.not-content *)) { text-wrap: pretty; }
+.sl-markdown-content a:not(:where(.not-content *)) {
+  color: var(--g-red-text);
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+  text-underline-offset: 0.22em;
+}
+.sl-markdown-content a:hover:not(:where(.not-content *)) { text-decoration-color: currentColor; }
+.sl-markdown-content img:not(:where(.not-content *)) { border-radius: var(--hc-radius-lg); }
+
+/* Header */
+header.header { border-bottom: 1px solid var(--g-rule); background: var(--g-canvas); }
+/* The one search bar is src/components/Search.tsx; the theme switch is src/components/ThemeMenu.tsx. */
+header.header .right-group { gap: 0.25rem; align-items: center; }
+
+/* Pages with a sidebar: the brand sits in the sidebar, so the header only holds search and links. */
+@media (min-width: 50rem) {
+  :where(:root):has(.sidebar) header.header .title-wrapper { display: none; }
+  :where(:root):has(.sidebar) header.header { inset-inline: var(--sl-sidebar-width) 0; width: auto; padding-inline-start: 1.5rem; }
+  :where(:root):has(.sidebar) header.header .header { display: flex; justify-content: space-between; }
+  :where(:root):has(.sidebar) header.header .header > div:has(.find) { flex: 0 1 26rem; }
+  :where(:root):has(.sidebar) .sidebar-pane { inset-block-start: 0; border-inline-end: 1px solid var(--g-rule); }
+}
+
+/* The sidebar folds away on wide screens (button in src/components/SidebarToggle.tsx).
+   Folded, the page uses the full width and the logo moves back into the header. */
+@media (min-width: 50rem) {
+  :root:has(.sidebar)[data-sidebar='hidden'] { --sl-content-inline-start: 0rem; }
+  :root[data-sidebar='hidden'] .sidebar-pane { display: none; }
+  :root:has(.sidebar)[data-sidebar='hidden'] header.header { inset-inline: 0; padding-inline-start: var(--sl-nav-pad-x); }
+  :root:has(.sidebar)[data-sidebar='hidden'] header.header .title-wrapper { display: flex; margin-inline-end: 1rem; }
+}
+
+/* Pages without a sidebar (404) and the home page: a wider middle for the list of guides. */
+:root:not(:has(.sidebar)), :root:has(.hero) { --sl-content-width: 60rem; }
+:root[data-sidebar='hidden']:has(.hero) { --sl-content-width: 68rem; }
+:root:not(:has(.sidebar)) .content-panel, :root:has(.hero) .content-panel + .content-panel { border-top: 0; }
+:root:not(:has(.sidebar)) .content-panel + .content-panel, :root:has(.hero) .content-panel + .content-panel { padding-top: 0; }
+/* A plain page (the docs, a program page) has only a title above its text, so the divider Starlight draws between them is just a stray line. A guide keeps it under its cover and info card. */
+.content-panel:not(:has(.guide-head, .hero)) + .content-panel { border-top: 0; }
+
+/* Sidebar
+   Three kinds of row, told apart by type rather than by boxes:
+     section   START HERE, TOPICS, YSWS PROGRAMS: small grey capitals, with the space above doing the separating
+     group     a topic (ink, semibold) or a sub-group inside one (softer, semibold), each with a quiet chevron
+     link      a guide or a page (regular, soft grey until hovered)
+   Every row is the same height and has the same inline padding, so all labels at one depth start on one line.
+   A section's own list sits flush under its heading. Each list inside a group steps in by --nav-step and gets a
+   thin guide line under the first letter of its parent; the line starts below the parent and stops inside the
+   last child, and the branch that holds the page you're on is drawn a little stronger. */
+nav.sidebar {
+  --nav-pad: 0.625rem;   /* inline padding of every row */
+  --nav-step: 0.875rem;  /* how far each nested level steps in */
+  --nav-row: 2rem;       /* row height */
+  --nav-text: 0.875rem;  /* links and sub-groups */
+  --nav-topic: 0.925rem; /* topics */
+}
+@media (max-width: 49.99rem) {
+  /* The phone menu: bigger text and taller rows for thumbs (44px, the size a fingertip needs) */
+  nav.sidebar { --nav-row: 2.75rem; --nav-text: 1rem; --nav-topic: 1.0625rem; --nav-step: 1rem; }
+}
+.sidebar-pane { background: var(--g-canvas); scrollbar-width: thin; scrollbar-color: var(--g-rule-strong) transparent; }
+/* The "Docs for guides" button at the foot of the sidebar: a red outline pill, opening the docs' own sidebar. */
+nav.sidebar ul a.docs-button {
+  display: inline-flex; align-items: center; justify-content: center; width: 100%; box-sizing: border-box;
+  margin-top: 0.5rem; padding: 0.6rem 1rem; border: 1.5px solid var(--hc-red); border-radius: var(--hc-radius-pill);
+  color: var(--hc-red); font-weight: 600; text-decoration: none;
+}
+nav.sidebar ul a.docs-button:hover { background: var(--hc-red); color: var(--g-canvas); }
+/* "Back to the guides" at the foot of the docs sidebar: the same red outline pill, in place of a group of one link. */
+nav.sidebar a.docs-back {
+  display: flex; align-items: center; justify-content: center; box-sizing: border-box; margin: 1.5rem 0 0; padding: 0.6rem 1rem;
+  border: 1.5px solid var(--hc-red); border-radius: var(--hc-radius-pill); color: var(--hc-red); font-weight: 600; text-decoration: none;
+}
+nav.sidebar a.docs-back:hover { background: var(--hc-red); color: var(--g-canvas); }
+/* A slim rounded thumb with no arrows, instead of the system's grey bar with its arrow at the top. */
+.sidebar-pane::-webkit-scrollbar { width: 8px; }
+.sidebar-pane::-webkit-scrollbar-track { background: transparent; }
+.sidebar-pane::-webkit-scrollbar-button { display: none; }
+.sidebar-pane::-webkit-scrollbar-thumb { background: var(--g-rule-strong); border-radius: 999px; border: 2px solid transparent; background-clip: content-box; }
+.sidebar-pane::-webkit-scrollbar-thumb:hover { background-color: var(--g-muted); background-clip: content-box; }
+.sidebar-content { padding: 0.875rem 0.75rem 1.5rem; }
+nav.sidebar ul.top-level > li + li { margin-top: 1.5rem; }
+nav.sidebar ul ul > li + li { margin-top: 0.125rem; }
+
+/* Rows */
+nav.sidebar :is(ul a, summary) {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: var(--nav-row);
+  padding: 0.3125rem var(--nav-pad);
+  border-radius: var(--hc-radius-sm);
+  line-height: 1.35;
+  text-decoration: none;
+}
+nav.sidebar ul a { color: var(--g-soft); font-size: var(--nav-text); font-weight: 400; }
+/* Links outside the lists (the logo, and the GitHub and Slack links at the foot of the phone menu) keep their old look. */
+nav.sidebar a:not(ul a) { border-radius: var(--hc-radius-sm); padding: 0.3rem 0.6rem; color: var(--g-soft); font-size: 0.925rem; }
+nav.sidebar a:not(ul a):hover { background: var(--g-fill); color: var(--g-ink); }
+nav.sidebar ul a > span:first-child { flex: 1 1 auto; min-width: 0; }
+nav.sidebar :is(ul a, summary):hover { background: var(--g-fill); color: var(--g-ink); }
+nav.sidebar :is(ul a, summary):focus-visible { outline: 2px solid var(--hc-red); outline-offset: -2px; }
+nav.sidebar summary .group-label { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.4rem; min-width: 0; }
+nav.sidebar summary .group-label > * { margin: 0; }
+nav.sidebar summary svg.caret { width: 1rem; height: 1rem; margin-inline-start: auto; color: var(--g-label); }
+nav.sidebar summary:hover svg.caret { color: var(--g-ink); }
+
+/* Section headings */
+nav.sidebar ul.top-level > li > details > summary { min-height: 1.75rem; }
+nav.sidebar ul.top-level > li > details > summary .large {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--g-label);
+}
+nav.sidebar ul.top-level > li > details > summary:hover .large { color: var(--g-ink); }
+/* Topics, then sub-groups and categories inside them */
+nav.sidebar ul ul summary .large { font-size: var(--nav-topic); font-weight: 600; color: var(--g-ink); }
+nav.sidebar ul ul ul summary .large { font-size: var(--nav-text); color: var(--g-soft); }
+nav.sidebar ul ul ul summary:hover .large { color: var(--g-ink); }
+
+
+/* The page you're on: Hack Club red, and a short red mark on the guide line beside it */
+nav.sidebar a[aria-current='page'], nav.sidebar a[aria-current='page']:hover {
+  background: color-mix(in srgb, var(--hc-red) 12%, transparent);
+  color: var(--g-red-text);
+  font-weight: 600;
+}
+/* Program status. No dots: a program that is running shows Hack Club red's on-air mark at the end of its line,
+   one that is coming soon an hourglass, and one that has ended fades back (grey icon, quieter name). */
+nav.sidebar a[data-status] { display: flex; align-items: center; gap: 0.5rem; }
+nav.sidebar a[data-status]:not([data-icon])::before {
+  content: '';
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 0.35rem;
+  background: var(--g-fill);
+}
+/* A program with its own icon shows it on the program's own colour. */
+nav.sidebar a[data-status][data-icon]::before {
+  content: '';
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+  border-radius: 0.35rem;
+  background: var(--icon) center / 85% no-repeat, var(--plate);
+  transition: filter 0.15s ease, opacity 0.15s ease;
+}
+nav.sidebar a:is([data-status='running'], [data-status='upcoming'])::after {
+  content: '';
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin-inline-start: auto;
+  -webkit-mask: var(--ki) center / contain no-repeat;
+  mask: var(--ki) center / contain no-repeat;
+}
+nav.sidebar a[data-status='running']::after { --ki: url('/icons/kubai/live.svg'); background: var(--hc-red); }
+nav.sidebar a[data-status='upcoming']::after { --ki: url('/icons/kubai/upcoming.svg'); background: color-mix(in srgb, var(--hc-orange) 85%, var(--g-ink)); }
+nav.sidebar a[data-status='ended']:not([aria-current='page'], :hover) { color: var(--g-label); }
+nav.sidebar a[data-status='ended']:not([aria-current='page'], :hover, :focus-visible)::before { filter: grayscale(1); opacity: 0.55; }
+/* A guide made for a program carries that program's icon at the end of its line. */
+nav.sidebar a[data-program] { display: flex; align-items: center; gap: 0.5rem; }
+nav.sidebar a[data-program][data-icon]::after {
+  content: '';
+  flex: none;
+  width: 1.2rem;
+  height: 1.2rem;
+  margin-inline-start: auto;
+  border-radius: 0.3rem;
+  background: var(--icon) center / 85% no-repeat, var(--plate);
+}
+/* Nesting. Starlight draws a border on every nested item; that goes, and each nested list draws one line instead. */
+nav.sidebar ul ul li { border-inline-start: 0; margin-inline-start: 0; padding-inline-start: 0; }
+/* A section's own list (the topics, the programs) sits flush under its heading, with no line. */
+nav.sidebar ul.top-level > li > details > ul { margin: 0.125rem 0 0; padding: 0; }
+/* Every list inside a group steps in by one --nav-step... */
+nav.sidebar ul ul ul, nav.sidebar [data-docs] ul.top-level > li > details > ul {
+  position: relative;
+  margin: 0.125rem 0 0.25rem;
+  padding: 0 0 0 var(--nav-step);
+}
+/* ...with a guide line right under the first letter of its parent's name, from just below the parent's row
+   to the middle of its own last row, so it never trails past the last child. */
+nav.sidebar ul ul ul::before, nav.sidebar [data-docs] ul.top-level > li > details > ul::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: calc(var(--nav-pad) - 0.5px);
+  inset-block: 0 calc(var(--nav-row) / 2 - 0.5rem);
+  width: 1px;
+  border-radius: 1px;
+  background: var(--g-guide);
+  transition: background-color var(--m-base, 200ms) var(--m-ease, ease);
+}
+/* The branch that leads to the page you're on is drawn a little stronger, so you can trace where you are. */
+nav.sidebar details:has(a[aria-current='page']) > ul::before { background: var(--g-guide-strong); }
+/* The page you're on gets a short red mark on its line. */
+nav.sidebar ul ul ul > li:has(> a[aria-current='page']), nav.sidebar [data-docs] ul.top-level > li > details > ul > li:has(> a[aria-current='page']) { position: relative; }
+nav.sidebar ul ul ul > li:has(> a[aria-current='page'])::before, nav.sidebar [data-docs] ul.top-level > li > details > ul > li:has(> a[aria-current='page'])::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: calc(var(--nav-pad) - var(--nav-step) - 1px);
+  inset-block: 0.375rem;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--hc-red);
+}
+@media (forced-colors: active) {
+  nav.sidebar ul ul ul::before { background: CanvasText; }
+  nav.sidebar ul ul ul > li:has(> a[aria-current='page'])::before { background: Highlight; }
+}
+.right-sidebar { border-inline-start: 0; }
+.right-sidebar-panel { padding-top: 1.5rem; padding-inline-start: 1.75rem; }
+
+/* On this page: the same rows and guide lines as the sidebar, a size smaller.
+   Starlight indents each heading with padding (1rem per level); here every nested list steps in by --toc-step
+   instead and draws a guide line under its parent heading's first letter. */
+.toc {
+  --toc-pad: 0.5rem;
+  --toc-step: 0.875rem;
+}
+.toc h2 { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--g-label); }
+.toc nav > ul { margin-inline-start: calc(var(--toc-pad) * -1); }
+.toc li + li, .toc ul ul { margin-top: 0.0625rem; }
+.toc a {
+  display: block;
+  padding: 0.3rem var(--toc-pad);
+  border-radius: var(--hc-radius-sm);
+  color: var(--g-label);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  text-decoration: none;
+  text-wrap: pretty;
+}
+.toc a:hover { background: var(--g-fill); color: var(--g-ink); }
+.toc a:focus-visible { outline: 2px solid var(--hc-red); outline-offset: -2px; }
+.toc ul ul { position: relative; padding-inline-start: var(--toc-step); }
+.toc ul ul::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: calc(var(--toc-pad) - 0.5px);
+  /* stops just short of the last heading's bottom, so even a single nested heading gets a proper line */
+  inset-block: 0.0625rem 0.375rem;
+  width: 1px;
+  border-radius: 1px;
+  background: var(--g-guide);
+}
+.toc li:has(> a[aria-current='true']) > ul::before { background: var(--g-guide-strong); }
+.toc a[aria-current='true'], .toc a[aria-current='true']:hover {
+  position: relative;
+  background: color-mix(in srgb, var(--hc-red) 12%, transparent);
+  color: var(--g-red-text);
+  font-weight: 600;
+}
+.toc ul ul a[aria-current='true']::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: calc(var(--toc-pad) - var(--toc-step) - 1px);
+  inset-block: 0.3rem;
+  width: 2px;
+  border-radius: 2px;
+  background: var(--hc-red);
+}
+@media (forced-colors: active) {
+  .toc ul ul::before { background: CanvasText; }
+}
+
+/* Buttons: Hack Club's pills */
+.sl-link-button, .action {
+  border-radius: 999px !important;
+  font-weight: 600;
+  padding: 0.6rem 1.25rem !important;
+  transition: transform 0.15s var(--hc-ease-playful, ease), background 0.15s ease;
+}
+.sl-link-button:hover, .action:hover { transform: translateY(-1px); }
+.sl-link-button:active, .action:active { transform: scale(0.97); }
+.sl-link-button.primary, .action.primary { background: var(--hc-red-button) !important; border: 0 !important; color: #fff !important; }
+.sl-link-button.secondary, .action.secondary { background: transparent !important; border: 1.5px solid var(--g-rule-strong) !important; color: var(--g-ink) !important; }
+.sl-link-button.secondary:hover, .action.secondary:hover { border-color: var(--g-ink) !important; }
+
+/* Code, tables, asides */
+.sl-markdown-content .expressive-code .frame { border-radius: var(--hc-radius-lg); overflow: hidden; }
+.sl-markdown-content code:not(:where(.expressive-code *, .not-content *)) {
+  padding: 0.125em 0.375em;
+  border-radius: 0.3rem;
+  background: var(--g-sunken);
+  font-size: 0.85em;
+}
+/* A wide table scrolls sideways inside its card instead of being cut off on a phone. */
+.sl-markdown-content table:not(:where(.not-content *)) { display: block; max-width: 100%; overflow-x: auto; border-radius: var(--hc-radius-lg); }
+.sl-markdown-content :is(th, td):not(:where(.not-content *)) { border: 0; border-bottom: 1px solid var(--g-rule); }
+.sl-markdown-content th:not(:where(.not-content *)) { background: var(--g-sunken); font-weight: 700; }
+.starlight-aside { border: 0; border-inline-start: 3px solid var(--sl-color-asides-border, var(--hc-blue)); border-radius: 0 var(--hc-radius-lg) var(--hc-radius-lg) 0; }
+
+.pagination-links a, .sl-link-card {
+  border: 1px solid var(--g-rule);
+  border-radius: var(--hc-radius-lg);
+  background: var(--g-paper);
+  box-shadow: none;
+}
+.pagination-links a:hover, .sl-link-card:hover { border-color: var(--g-rule-strong); box-shadow: var(--g-card-shadow-hover); }
+
+.sl-banner { background: var(--g-sunken); color: var(--g-ink); border-bottom: 1px solid var(--g-rule); font-size: 0.875rem; }
+
+/* Guides have their own edit button under the title, so the footer link would repeat it. */
+:root:has(.guide-head) footer .meta a[href*='/edit/'] { display: none; }
+
+/* Kubai icons (icons.kubai.design, MIT) in place of Starlight's own. scripts/kubai-masks.mjs writes them to
+   public/icons/kubai/; here each one is a mask over the icon's box, so it keeps Starlight's size, place,
+   rotation and text colour. Our own icons come from src/components/Icon.tsx instead. */
+:is( .sl-menu-button svg, summary > svg.caret, .pagination-links a > svg, footer .meta a[href*='/edit/'] > svg, .sl-anchor-icon > svg, .starlight-aside__icon ) {
+  background-color: currentColor;
+  -webkit-mask: var(--ki) center / contain no-repeat;
+  mask: var(--ki) center / contain no-repeat;
+}
+:is( .sl-menu-button svg, summary > svg.caret, .pagination-links a > svg, footer .meta a[href*='/edit/'] > svg, .sl-anchor-icon > svg, .starlight-aside__icon ) > * { display: none; }
+.sl-menu-button .open-menu { --ki: url('/icons/kubai/menu.svg'); }
+.sl-menu-button .close-menu { --ki: url('/icons/kubai/x.svg'); }
+summary > svg.caret { --ki: url('/icons/kubai/chevron-right.svg'); }
+.pagination-links a[rel='prev'] > svg { --ki: url('/icons/kubai/arrow-left.svg'); }
+.pagination-links a[rel='next'] > svg { --ki: url('/icons/kubai/arrow-right.svg'); }
+footer .meta a[href*='/edit/'] > svg { --ki: url('/icons/kubai/pencil.svg'); }
+/* Heading links: a quiet # that turns red on hover, in place of Starlight's chain link */
+.sl-anchor-icon > svg { --ki: url('/icons/kubai/hash.svg'); }
+.sl-markdown-content .sl-anchor-link { color: var(--g-muted); transition: color 0.12s ease, opacity 0.12s ease; }
+.sl-markdown-content .sl-anchor-link:hover, .sl-markdown-content .sl-anchor-link:focus-visible { color: var(--g-red-text); }
+/* Asides keep their colours; only the icon changes */
+.starlight-aside--note .starlight-aside__icon { --ki: url('/icons/kubai/info.svg'); }
+.starlight-aside--tip .starlight-aside__icon { --ki: url('/icons/kubai/lightbulb.svg'); }
+.starlight-aside--caution .starlight-aside__icon { --ki: url('/icons/kubai/triangle-alert.svg'); }
+.starlight-aside--danger .starlight-aside__icon { --ki: url('/icons/kubai/octagon-alert.svg'); }
+.starlight-aside__icon { width: 1.15em; height: 1.15em; }
+
+/* Pieces the moved jams and workshops use inside a guide's text. */
+.sl-markdown-content .jam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; align-items: start; }
+.sl-markdown-content .jam-grid > * { margin-top: 0; }
+.sl-markdown-content .jam-grid img { width: 100%; border-radius: 0.75rem; }
+.sl-markdown-content .jam-comment {
+  margin-block: 1.5rem; padding: 0.9rem 1.1rem; border-radius: 1rem; border: 1px solid var(--g-rule);
+  background: var(--g-sunken); font-size: 0.95rem;
+}
+.sl-markdown-content .jam-comment > :first-child { margin-top: 0; }
+.sl-markdown-content .jam-comment-by { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; color: var(--g-muted); }
+/* Folded hints and answers: a quiet box you open when you're stuck */
+.sl-markdown-content details:not(nav details) {
+  margin-block: 1.25rem; padding: 0.15rem 1rem; border-radius: 0.85rem; border: 1.5px solid var(--g-rule-strong);
+  background: var(--sl-color-bg);
+}
+.sl-markdown-content details:not(nav details) > summary {
+  cursor: pointer; padding-block: 0.6rem; font-weight: 700; color: var(--g-ink); list-style-position: inside;
+}
+.sl-markdown-content details:not(nav details)[open] { border-color: color-mix(in srgb, var(--hc-red) 40%, var(--g-rule-strong)); padding-bottom: 0.75rem; }
+.sl-markdown-content details:not(nav details) > summary:hover { color: var(--g-red-text); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation: none !important; }
+}
+
+
+/* ---------- Media in guides (markup from src/lib/embeds.ts, behaviour in src/scripts/media.ts) ---------- */
+.sl-markdown-content :is(figure.media, figure.embed, .gallery) { margin: 1.75rem 0; }
+.sl-markdown-content :is(figure.media, figure.embed, .gallery) + :is(figure.media, figure.embed, .gallery) { margin-top: 1rem; }
+.sl-markdown-content figure.media img, .sl-markdown-content figure.media video { display: block; width: 100%; height: auto; border-radius: 0.75rem; box-shadow: 0 0 0 1px var(--g-rule); background: var(--g-sunken); }
+.sl-markdown-content :is(figure.media, figure.embed) figcaption { margin-top: 0.55rem; font-size: 0.875rem; line-height: 1.45; color: var(--g-muted); }
+.sl-markdown-content figure.embed figcaption a { color: var(--g-muted); }
+.sl-markdown-content img.zoomable { cursor: zoom-in; }
+.sl-markdown-content img.zoomable:focus-visible { outline: 3px solid var(--hc-red); outline-offset: 3px; }
+
+/* Two or more pictures in a row become a gallery */
+.sl-markdown-content .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; align-items: start; }
+.sl-markdown-content .gallery[data-count='3'] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sl-markdown-content .gallery figure.media { margin: 0; }
+/* A tall phone screenshot next to a wide one shouldn't tower over it */
+.sl-markdown-content .gallery figure.media img { width: auto; max-width: 100%; max-height: 24rem; margin-inline: auto; }
+.sl-markdown-content .gallery figcaption { text-align: center; }
+@media (max-width: 30rem) {
+  .sl-markdown-content .gallery[data-count='3'], .sl-markdown-content .gallery[data-count='4'] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Short clips (an .mp4 written like a picture): loop quietly, with a pause button */
+.sl-markdown-content .clip-frame { position: relative; }
+.sl-markdown-content .clip-toggle {
+  position: absolute; right: 0.6rem; bottom: 0.6rem; width: 2.25rem; height: 2.25rem; border: 0; border-radius: 999px;
+  background: rgb(17 20 24 / 0.7); color: #fff; cursor: pointer; display: grid; place-items: center;
+}
+.sl-markdown-content .clip-toggle::before { content: ''; width: 0.7rem; height: 0.8rem; border-inline: 0.22rem solid currentColor; box-sizing: border-box; }
+.sl-markdown-content .clip-frame.is-paused .clip-toggle::before { width: 0; height: 0; border: 0; border-block: 0.45rem solid transparent; border-left: 0.75rem solid currentColor; margin-left: 0.2rem; }
+.sl-markdown-content .clip-toggle:focus-visible { outline: 3px solid var(--hc-red); outline-offset: 2px; }
+
+/* Shared frame for videos and slides */
+.sl-markdown-content .embed-frame { position: relative; overflow: hidden; border-radius: 0.75rem; background: #17171d; box-shadow: 0 0 0 1px var(--g-rule); }
+.sl-markdown-content .embed-frame > :is(iframe, video, .play-video) { display: block; width: 100%; aspect-ratio: 16 / 9; height: auto; border: 0; margin: 0; }
+
+/* YouTube / Vimeo: a picture with a play button until it's pressed */
+.sl-markdown-content .play-video { position: relative; padding: 0; cursor: pointer; background: #17171d; color: #fff; }
+.sl-markdown-content .play-video img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; box-shadow: none; opacity: 0.9; }
+.sl-markdown-content .play-video .play {
+  position: absolute; inset: 0; margin: auto; width: 4.25rem; height: 4.25rem; border-radius: 999px; background: var(--hc-red);
+  box-shadow: 0 0.4rem 1.5rem rgb(0 0 0 / 0.35); transition: transform 0.15s ease;
+}
+.sl-markdown-content .play-video .play::after { content: ''; position: absolute; inset: 0; margin: auto; translate: 0.15rem 0; width: 0; height: 0; border-block: 0.75rem solid transparent; border-left: 1.2rem solid #fff; }
+.sl-markdown-content .play-video:hover .play { transform: scale(1.08); }
+.sl-markdown-content .play-video:focus-visible { outline: 3px solid var(--hc-red); outline-offset: -3px; }
+
+/* File chips: shared by PDFs, 3D models and downloads */
+.sl-markdown-content .file-ext {
+  flex: none; display: grid; place-items: center; min-width: 2.6rem; height: 2.6rem; padding: 0 0.35rem; border-radius: 0.55rem;
+  background: var(--g-ink); color: var(--g-paper); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.04em;
+}
+.sl-markdown-content .embed-pdf .file-ext { background: var(--hc-red); color: #fff; }
+.sl-markdown-content .file-name { flex: 1; min-width: 0; display: flex; flex-direction: column; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
+.sl-markdown-content .file-name small { margin-top: 0.1rem; font-size: 0.8rem; font-weight: 500; color: var(--g-muted); }
+.sl-markdown-content .file-card {
+  display: flex; align-items: center; gap: 0.8rem; padding: 0.7rem 0.8rem; border-radius: 0.85rem; text-decoration: none; color: var(--g-ink);
+  background: var(--g-paper); box-shadow: 0 0 0 1px var(--g-rule); transition: box-shadow 0.15s ease;
+}
+.sl-markdown-content .file-card:hover { box-shadow: 0 0 0 1.5px var(--g-ink); }
+.sl-markdown-content .file-get { flex: none; padding: 0.4rem 0.85rem; border-radius: 999px; background: var(--g-fill); font-size: 0.85rem; font-weight: 700; }
+
+/* PDFs: the pages themselves, drawn into the guide */
+.sl-markdown-content .embed-pdf { border-radius: 0.85rem; background: var(--g-sunken); box-shadow: 0 0 0 1px var(--g-rule); overflow: hidden; }
+.sl-markdown-content .pdf-bar { display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.8rem; background: var(--g-paper); border-bottom: 1px solid var(--g-rule); }
+.sl-markdown-content .pdf-btn {
+  flex: none; padding: 0.4rem 0.8rem; border-radius: 999px; background: var(--g-fill); color: var(--g-ink);
+  font-size: 0.85rem; font-weight: 700; text-decoration: none;
+}
+.sl-markdown-content .pdf-btn:hover { background: var(--g-ink); color: var(--g-paper); }
+.sl-markdown-content .pdf-pages { display: grid; gap: 0.75rem; padding: 0.9rem; min-height: 6rem; }
+.sl-markdown-content .pdf-page { display: block; width: 100%; height: auto; margin: 0; background: #fff; border-radius: 0.25rem; box-shadow: 0 1px 3px rgb(0 0 0 / 0.18); }
+.sl-markdown-content .pdf-page[hidden] { display: none; }
+.sl-markdown-content .pdf-fallback { margin: 0; padding: 1rem 0.25rem; text-align: center; }
+.sl-markdown-content .pdf-more {
+  display: block; width: calc(100% - 1.8rem); margin: 0 0.9rem 0.9rem; padding: 0.6rem; border: 0; border-radius: 0.6rem; cursor: pointer;
+  background: var(--g-paper); box-shadow: 0 0 0 1px var(--g-rule); font: inherit; font-weight: 700; color: var(--g-ink);
+}
+.sl-markdown-content .pdf-more:hover { box-shadow: 0 0 0 1.5px var(--g-ink); }
+@media (max-width: 30rem) {
+  .sl-markdown-content .pdf-bar { flex-wrap: wrap; }
+  .sl-markdown-content .pdf-bar .file-name { flex-basis: calc(100% - 3.5rem); }
+  .sl-markdown-content .pdf-bar .pdf-btn { flex: 1; text-align: center; }
+  .sl-markdown-content .pdf-pages { padding: 0.6rem; }
+}
+
+/* 3D models */
+.sl-markdown-content .embed-model { display: grid; gap: 0.6rem; }
+.sl-markdown-content .model-stage {
+  position: relative; aspect-ratio: 16 / 10; border-radius: 0.85rem; overflow: hidden; cursor: grab; touch-action: pan-y;
+  background: radial-gradient(circle at 50% 40%, var(--g-paper), var(--g-sunken) 70%); box-shadow: 0 0 0 1px var(--g-rule);
+}
+.sl-markdown-content .model-stage.active { touch-action: none; }
+.sl-markdown-content .model-stage:active { cursor: grabbing; }
+.sl-markdown-content .model-stage canvas { display: block; width: 100% !important; height: 100% !important; }
+.sl-markdown-content .model-hint {
+  position: absolute; left: 50%; bottom: 0.7rem; translate: -50% 0; padding: 0.3rem 0.75rem; border-radius: 999px; pointer-events: none;
+  background: var(--g-paper); box-shadow: 0 0 0 1px var(--g-rule); font-size: 0.8rem; font-weight: 600; color: var(--g-muted); white-space: nowrap;
+}
+.sl-markdown-content .model-stage.failed .model-hint { white-space: normal; text-align: center; width: max-content; max-width: 90%; }
+
+/* Audio files: the file's chip and name, then the browser's player */
+.sl-markdown-content .embed-audio { border-radius: 0.85rem; background: var(--g-sunken); box-shadow: 0 0 0 1px var(--g-rule); overflow: hidden; }
+.sl-markdown-content .audio-bar { display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0.8rem; background: var(--g-paper); border-bottom: 1px solid var(--g-rule); }
+.sl-markdown-content .embed-audio .file-ext { background: var(--hc-red); color: #fff; }
+.sl-markdown-content .embed-audio audio { display: block; width: calc(100% - 1.2rem); margin: 0.6rem; }
+
+/* Players and sandboxes that are not 16:9: Spotify, SoundCloud, Google Docs, CodePen, Scratch */
+.sl-markdown-content .embed-player .embed-frame > iframe { aspect-ratio: auto; background: var(--g-paper); }
+.sl-markdown-content .embed-player.embed-short .embed-frame > iframe { height: 152px; }
+.sl-markdown-content .embed-player.embed-tall .embed-frame > iframe { height: 352px; }
+.sl-markdown-content .embed-document .embed-frame > iframe { aspect-ratio: auto; height: 32rem; background: #fff; }
+.sl-markdown-content .embed-code .embed-frame > iframe { aspect-ratio: auto; height: 26rem; background: #fff; }
+.sl-markdown-content .embed-scratch .embed-frame > iframe { aspect-ratio: 485 / 402; background: #fff; }
+
+/* KiCad: a button first, then the viewer once KiCanvas has loaded */
+.sl-markdown-content .embed-kicad { display: grid; gap: 0.6rem; }
+.sl-markdown-content .kicad-stage {
+  position: relative; display: grid; place-content: center; justify-items: center; gap: 0.5rem; min-height: 11rem; border-radius: 0.85rem; overflow: hidden; text-align: center;
+  background: radial-gradient(circle at 50% 40%, var(--g-paper), var(--g-sunken) 70%); box-shadow: 0 0 0 1px var(--g-rule);
+}
+.sl-markdown-content .kicad-stage.ready { display: block; padding: 0; height: 28rem; }
+.sl-markdown-content .kicad-stage kicanvas-embed { display: block; width: 100%; height: 100%; }
+.sl-markdown-content .kicad-stage small { padding-inline: 1rem; font-size: 0.8rem; color: var(--g-muted); }
+.sl-markdown-content .kicad-show {
+  padding: 0.55rem 1.2rem; border: 0; border-radius: 999px; cursor: pointer; background: var(--g-ink); color: var(--g-paper); font: inherit; font-weight: 700;
+}
+.sl-markdown-content .kicad-show:hover:not(:disabled) { background: var(--hc-red); color: #fff; }
+.sl-markdown-content .kicad-show:disabled { opacity: 0.7; cursor: progress; }
+.sl-markdown-content .kicad-show:focus-visible { outline: 3px solid var(--hc-red); outline-offset: 2px; }
+
+/* A small source file's code, folded under its download card */
+.sl-markdown-content .embed-source { display: grid; gap: 0.5rem; }
+.sl-markdown-content .source-view { margin: 0; }
+.sl-markdown-content .source-view pre { max-height: 26rem; overflow: auto; margin: 0.5rem 0 0; padding: 0.8rem 1rem; border-radius: 0.6rem; background: var(--g-sunken); font-size: 0.85rem; line-height: 1.5; }
+.sl-markdown-content .source-view code { white-space: pre; }
+
+/* The picture viewer (opens over the page) */
+dialog.viewer {
+  width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0;
+  background: rgb(12 13 16 / 0.94); color: #fff;
+}
+dialog.viewer::backdrop { background: transparent; }
+dialog.viewer[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.viewer-top { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 0.9rem; min-height: 3.5rem; }
+.viewer-count { font-size: 0.9rem; font-weight: 600; opacity: 0.85; }
+.viewer-stage { display: grid; place-items: center; overflow: auto; padding: 0 3.75rem; }
+.viewer-stage img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 0.4rem; cursor: zoom-in; }
+dialog.viewer.actual .viewer-stage { place-items: start center; }
+dialog.viewer.actual .viewer-stage img { max-width: none; max-height: none; cursor: zoom-out; }
+.viewer-caption { margin: 0; padding: 0.75rem 1rem calc(1rem + env(safe-area-inset-bottom)); text-align: center; font-size: 0.95rem; line-height: 1.45; opacity: 0.9; }
+.viewer-caption:empty { padding-block: 0.5rem; }
+.viewer-btn {
+  display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 999px; cursor: pointer;
+  background: rgb(255 255 255 / 0.12); color: #fff; font-size: 1.6rem; line-height: 1;
+}
+.viewer-btn:hover { background: rgb(255 255 255 / 0.24); }
+.viewer-btn:focus-visible { outline: 3px solid var(--hc-red); outline-offset: 2px; }
+.viewer-close { font-size: 1.1rem; }
+.viewer-prev, .viewer-next { position: absolute; z-index: 1; top: 50%; translate: 0 -50%; }
+.viewer-prev { left: 0.6rem; }
+.viewer-next { right: 0.6rem; }
+.viewer-prev[hidden], .viewer-next[hidden] { display: none; }
+@media (max-width: 40rem) {
+  .viewer-stage { padding: 0 0.5rem; }
+  .viewer-prev, .viewer-next { top: auto; bottom: calc(0.6rem + env(safe-area-inset-bottom)); translate: none; }
+  .viewer-caption { padding-inline: 3.75rem; }
+}
+
+/* "On this page" links and other in-page links glide to their heading instead of jumping.
+   People who ask for reduced motion keep the instant jump. */
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+/* A heading lands below the sticky header, not under it. */
+h2[id], h3[id] { scroll-margin-top: 5rem; }
+
+/* ---------- Guide pages: the text itself ----------
+   A rule and some room above each big heading, so a long guide reads in clear parts.
+   Only on guide pages (they have a .guide-head). */
+:root:has(.guide-head) .sl-markdown-content .sl-heading-wrapper.level-h2:not(:where(.not-content *)) {
+  margin-top: 3.25rem; padding-top: 2rem; border-top: 1px solid var(--g-rule);
+}
+:root:has(.guide-head) .sl-markdown-content h2:not(:where(.not-content *)) { margin-top: 0; font-size: 1.9rem; letter-spacing: -0.015em; }
+:root:has(.guide-head) .sl-markdown-content .sl-heading-wrapper.level-h3:not(:where(.not-content *)) { margin-top: 2.25rem; }
+:root:has(.guide-head) .sl-markdown-content h3:not(:where(.not-content *)) {
+  padding-left: 0.75rem; border-left: 3px solid color-mix(in srgb, var(--hc-red) 55%, transparent);
+}
+
+/* Reading: a slightly larger, calmer text column */
+:root:has(.guide-head) .sl-markdown-content :is(p, li):not(:where(.not-content *)) { color: var(--g-soft); }
+:root:has(.guide-head) .sl-markdown-content :is(strong, b):not(:where(.not-content *)) { color: var(--g-ink); }
+.sl-markdown-content :is(ul, ol):not(:where(.not-content *)) { padding-inline-start: 1.4rem; }
+.sl-markdown-content li:not(:where(.not-content *)) + li { margin-top: 0.35rem; }
+.sl-markdown-content ul:not(:where(.not-content *)) > li::marker { color: var(--hc-red); }
+.sl-markdown-content ol:not(:where(.not-content *)) > li::marker { color: var(--g-red-text); font-weight: 700; }
+/* A task list (- [ ] step): a real box you can tick, no bullet beside it. src/scripts/checklist.ts turns the boxes on. */
+.sl-markdown-content li.task-list-item { list-style: none; margin-inline-start: -1.25rem; padding-block: 0.15rem; }
+.sl-markdown-content li.task-list-item::marker { content: none; }
+.sl-markdown-content li.task-list-item > input[type=checkbox] {
+  width: 1.15rem; height: 1.15rem; margin: 0 0.6rem 0 0; vertical-align: -0.2em; accent-color: var(--hc-red); cursor: pointer;
+}
+.sl-markdown-content li.task-list-item > input[type=checkbox]:disabled { cursor: default; opacity: 0.6; }
+.sl-markdown-content li.task-list-item:has(> input[type=checkbox]:not(:disabled)) { cursor: pointer; }
+.sl-markdown-content li.task-list-item.done { color: var(--g-muted); text-decoration: line-through; text-decoration-color: color-mix(in srgb, currentColor 40%, transparent); }
+
+/* Inline code: a soft chip with a hairline, readable in both themes */
+.sl-markdown-content code:not(:where(.expressive-code *, .not-content *)) {
+  padding: 0.12em 0.4em; border-radius: 0.35rem; font-size: 0.86em;
+  background: color-mix(in srgb, var(--hc-red) 7%, var(--g-sunken)); color: var(--g-ink);
+  box-shadow: inset 0 0 0 1px var(--g-rule);
+}
+.sl-markdown-content a:not(:where(.not-content *)) code { color: inherit; }
+
+/* Code blocks: a card with a soft shadow, the file name as a tab */
+.sl-markdown-content .expressive-code { margin-block: 1.5rem; }
+.sl-markdown-content .expressive-code .frame {
+  box-shadow: 0 0 0 1px var(--g-rule), 0 14px 30px -22px rgb(0 0 0 / 0.5);
+}
+.sl-markdown-content .expressive-code .frame pre { border: 0 !important; }
+
+/* Quotes: a red bar and a tinted panel */
+.sl-markdown-content blockquote:not(:where(.not-content *)) {
+  margin-inline: 0; padding: 0.85rem 1.1rem; border: 0; border-inline-start: 3px solid var(--hc-red);
+  border-radius: 0 var(--hc-radius-lg) var(--hc-radius-lg) 0; background: color-mix(in srgb, var(--hc-red) 5%, var(--g-sunken));
+  color: var(--g-soft); font-style: normal;
+}
+.sl-markdown-content blockquote:not(:where(.not-content *)) > :first-child { margin-top: 0; }
+
+/* Pictures in the text sit on a hairline frame */
+.sl-markdown-content p > img:not(:where(.not-content *)) { box-shadow: 0 0 0 1px var(--g-rule), 0 14px 30px -24px rgb(0 0 0 / 0.5); }
+
+/* Tables: a rounded card */
+.sl-markdown-content table:not(:where(.not-content *)) { box-shadow: 0 0 0 1px var(--g-rule); border-collapse: separate; border-spacing: 0; }
+.sl-markdown-content tr:last-child > td:not(:where(.not-content *)) { border-bottom: 0; }
+
+/* Asides: a tinted card with the coloured bar */
+.starlight-aside { padding: 0.9rem 1.1rem; background: color-mix(in srgb, var(--sl-color-asides-border, var(--hc-blue)) 8%, var(--g-paper)); }
+.starlight-aside__title { font-weight: 700; letter-spacing: 0; }
+
+/* Keyboard keys */
+.sl-markdown-content kbd:not(:where(.not-content *)) {
+  padding: 0.1em 0.45em; border-radius: 0.35rem; border: 1px solid var(--g-rule-strong); border-bottom-width: 2px;
+  background: var(--g-paper); font: 700 0.8em/1.4 var(--__sl-font-mono, monospace); color: var(--g-ink);
+}
+
+
+
+/* A YouTube video in a guide (src/lib/youtube-embed.mjs): 16:9, rounded like the other pictures in a guide */
+.yt-embed { position: relative; aspect-ratio: 16 / 9; margin: 1.5rem 0; border-radius: var(--hc-radius-lg); overflow: hidden; background: #000; }
+.yt-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* Easter-egg toasts (src/scripts/eggs.ts): one line, low in the middle, for a few seconds.
+   It rises a little as it fades in and sinks as it goes; with less motion asked for, it only fades. */
+.toast {
+  position: fixed; z-index: 100; left: 50%; bottom: 1.5rem; translate: -50% 0;
+  display: flex; align-items: center; gap: 0.75rem; padding: 0.7rem 1.25rem 0.7rem 1rem;
+  max-width: calc(100vw - 2rem); flex-wrap: wrap; justify-content: center; text-align: center;
+  font-weight: 600; color: var(--g-canvas); background: var(--g-ink); border-radius: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  animation: toast-in 260ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+.toast img { height: 1.4rem; width: auto; }
+.toast a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; white-space: nowrap; }
+.toast.leaving { animation: toast-out 180ms ease-in both; }
+@keyframes toast-in { from { opacity: 0; transform: translateY(0.75rem); } }
+@keyframes toast-out { to { opacity: 0; transform: translateY(0.5rem); } }
+@media (prefers-reduced-motion: reduce) {
+  @keyframes toast-in { from { opacity: 0; } }
+  @keyframes toast-out { to { opacity: 0; } }
+}
+
+/* A bottom sheet is open on a phone (src/lib/sheet.ts): the page behind it holds still. */
+:root[data-sheet-open] { overflow: hidden; }
+
+/* Sidebar: the link at the end of a long category, opens the home page filtered to the rest. */
+a.show-more { color: var(--hc-red); font-weight: 600; }
+
+/* ---------- Phones ----------
+   Everything below only applies on a phone-sized screen, so the desktop layout stays as it is. */
+@media (max-width: 49.99rem) {
+  /* The phone menu: section names a size up, rows at thumb size (44px), no grey flash on tap */
+  nav.sidebar ul.top-level > li > details > summary { min-height: 2.75rem; }
+  nav.sidebar ul.top-level > li > details > summary .large { font-size: 0.8125rem; }
+  nav.sidebar :is(a, summary) { -webkit-tap-highlight-color: transparent; }
+  nav.sidebar :is(ul a, summary):active { background: var(--g-fill); color: var(--g-ink); }
+  nav.sidebar ul a.docs-button, nav.sidebar a.docs-back { min-height: 2.75rem; }
+  /* GitHub and Slack at the foot of the menu: 44px each, with a gap between them */
+  nav.sidebar a[rel~='me'] { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 2.75rem; min-height: 2.75rem; margin: 0; padding: 0; }
+  nav.sidebar a[rel~='me'] + a[rel~='me'] { margin-inline-start: 0.25rem; }
+  nav.sidebar a[rel~='me']:active { background: var(--g-fill); }
+  /* The logo in the header is a 44px tall link too */
+  header.header a.site-title { min-height: 2.75rem; }
+  /* The menu button in the header, at thumb size, giving a little when pressed */
+  :root { --sl-menu-button-size: 2.75rem; }
+  .sl-menu-button { -webkit-tap-highlight-color: transparent; transition: scale var(--m-base, 200ms) var(--m-spring, ease); }
+  /* Starlight pads the button by 0.5rem for a 1rem icon in a 2rem circle. At 2.75rem that left the icon
+     in the top-left corner, so centre it in the circle and size it to match the search button's icon. */
+  .sl-menu-button { display: grid; place-items: center; padding: 0; box-sizing: border-box; }
+  .sl-menu-button svg { width: 1.25rem; height: 1.25rem; }
+  .sl-menu-button:active { scale: 0.92; }
+}
+
+@media (max-width: 40rem) {
+  :is(a, button, summary, label, [role='option']) { -webkit-tap-highlight-color: transparent; }
+
+  /* "On this page" under the header: the whole bar opens it, and each heading in its list is a 44px row */
+  .mobile-toc summary { cursor: pointer; }
+  .mobile-toc summary:active .toggle { background: var(--g-fill); }
+  .mobile-toc .dropdown { padding-bottom: env(safe-area-inset-bottom); }
+  .mobile-toc .dropdown a { display: flex; align-items: center; min-height: 2.75rem; box-sizing: border-box; font-size: 0.9375rem; }
+  .mobile-toc .dropdown a:active { background: var(--g-fill); }
+  /* Starlight already keeps a heading clear of the header and this bar when you jump to it; the extra
+     margin the desktop needs would leave it far down the screen. */
+  h2[id], h3[id] { scroll-margin-top: 0.75rem; }
+  /* A page whose "On this page" would only list "Overview" (a program page) skips the bar and its space. */
+  .mobile-toc:has(.dropdown > ul > li:only-child > a:only-child) { display: none; }
+  :root:has(.mobile-toc .dropdown > ul > li:only-child > a:only-child) { --sl-mobile-toc-height: 0rem; }
+
+  /* A task list: each step is a 44px row you tap anywhere on to tick (src/scripts/checklist.ts), with a bigger box */
+  .sl-markdown-content li.task-list-item { min-height: 2.75rem; box-sizing: border-box; padding-block: 0.55rem; border-radius: 0.6rem; }
+  .sl-markdown-content li.task-list-item + li.task-list-item { margin-top: 0; }
+  .sl-markdown-content li.task-list-item > input[type=checkbox] { width: 1.35rem; height: 1.35rem; vertical-align: -0.3em; }
+  .sl-markdown-content li.task-list-item:has(> input[type=checkbox]:not(:disabled)):active { background: var(--g-fill); }
+
+  /* The # beside a heading: the icon stays small, the area that takes the tap is 44px */
+  .sl-markdown-content .sl-anchor-link { position: relative; }
+  .sl-markdown-content .sl-anchor-link::after { content: ''; position: absolute; inset: 50% auto auto 50%; width: 2.75rem; height: 2.75rem; translate: -50% -50%; }
+
+  /* Code blocks: a copy button a finger can hit */
+  .expressive-code .copy button { width: 2.75rem !important; height: 2.75rem !important; }
+  /* "Edit page" and the other links in the page footer */
+  footer .meta a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .pagination-links a:active, .sl-link-card:active { background: var(--g-fill); }
+
+  /* A table or code block wider than the screen fades at the edge it can scroll towards
+     (src/scripts/phone.ts marks which edges have more). */
+  .sl-markdown-content [data-more='end'] { mask-image: linear-gradient(to right, #000 calc(100% - 2.5rem), transparent); }
+  .sl-markdown-content [data-more='start'] { mask-image: linear-gradient(to right, transparent, #000 2.5rem); }
+  .sl-markdown-content [data-more='both'] { mask-image: linear-gradient(to right, transparent, #000 2.5rem, #000 calc(100% - 2.5rem), transparent); }
+
+  /* Back to the top of a long page (src/scripts/phone.ts): bottom right, clear of the home bar and notch */
+  .to-top {
+    position: fixed; z-index: 30; right: max(1rem, env(safe-area-inset-right)); bottom: calc(1rem + env(safe-area-inset-bottom));
+    display: grid; place-items: center; width: 3rem; height: 3rem; padding: 0; border: 1px solid var(--g-rule-strong); border-radius: 999px;
+    background: var(--g-paper); color: var(--g-ink); box-shadow: 0 8px 24px rgb(0 0 0 / 0.28); cursor: pointer;
+    opacity: 0; translate: 0 0.75rem; pointer-events: none;
+    transition: opacity var(--m-base, 200ms) ease-out, translate var(--m-base, 200ms) ease-out, scale var(--m-base, 200ms) var(--m-spring, ease);
+  }
+  .to-top.on { opacity: 1; translate: none; pointer-events: auto; }
+  .to-top:active { scale: 0.92; }
+  .to-top:focus-visible { outline: 2px solid var(--hc-red); outline-offset: 2px; }
+  .to-top svg { width: 1.25rem; height: 1.25rem; }
+  /* While a sheet or the menu is open it steps out of the way */
+  :root:is([data-sheet-open], [data-find-open]) .to-top, body:has(#starlight__sidebar:popover-open) .to-top { opacity: 0; pointer-events: none; }
+}
+.to-top { display: none; }
+@media (max-width: 40rem) { .to-top { display: grid; } }
+@media (prefers-reduced-motion: reduce) { .to-top { translate: none; } }

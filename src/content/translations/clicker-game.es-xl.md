@@ -10,13 +10,13 @@ authors:
 
 En este taller, ¡construiremos un clicker game! Al finalizar, tendrás un juego como este y aprenderás React en el camino.
 
-[Demo en vivo](/demos/clicker-game/) · [Código final](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/final)
+[Demo en vivo](/demos/clicker-game/) · [Código final](https://github.com/hackclub/workshops/tree/main/examples/clicker-game/final)
 
 ![Captura de pantalla de una página con fondo rojo y un número en el centro](https://cdn.hackclub.com/019c258d-94a1-7cff-bd6a-a2ffb8345271/0clicker.gif)
 
 ## Empezando
 
-Abre el [proyecto inicial en StackBlitz](https://stackblitz.com/github/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/starter), que lo ejecuta todo en tu navegador, y da clic en **Fork** para guardar tu propia copia. Usa [Vite](https://vite.dev) en lugar de Create React App, así que algunos archivos se llaman distinto de los que ves aquí: `App.js` es `App.jsx`, `index.js` es `main.jsx`, y no hay `serviceWorker.js`.
+Abre el [proyecto inicial en StackBlitz](https://stackblitz.com/github/hackclub/workshops/tree/main/examples/clicker-game/starter), que lo ejecuta todo en tu navegador, y da clic en **Fork** para guardar tu propia copia. Usa [Vite](https://vite.dev) en lugar de Create React App, así que algunos archivos se llaman distinto de los que ves aquí: `App.js` es `App.jsx`, `index.js` es `main.jsx`, y no hay `serviceWorker.js`.
 
 Si ves una pantalla roja con texto blanco en el centro, ¡estás listo para continuar! Por ahora, nuestro juego no hace demasiado - si le damos clic a la pantalla o presionamos cualquier tecla, no pasa nada.  
 

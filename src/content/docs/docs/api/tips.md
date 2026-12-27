@@ -50,16 +50,16 @@ The live host asks caches to hold an API file for five minutes in the browser an
 
 The API has no cookies and no logins, so any program can read it. A web page on another site is a different matter. Imagine you put a `fetch` in your club's page and the console fills with a CORS error. The browser only lets a page read a response from another site when the server sends an `Access-Control-Allow-Origin` header.
 
-The live host, `guides.dino.icu`, sends `Access-Control-Allow-Origin: *` on every API file, so a `fetch` from a page on any site works. You can check what it sends:
+The live host, `workshops.hackclub.com`, sends `Access-Control-Allow-Origin: *` on every API file, so a `fetch` from a page on any site works. You can check what it sends:
 
 ```sh
-curl -sI -H "Origin: https://example.com" https://guides.dino.icu/api/v1/stats.json
+curl -sI -H "Origin: https://example.com" https://workshops.hackclub.com/api/v1/stats.json
 ```
 
 The output should have an `access-control-allow-origin: *` line. If a page still shows an error, read the message in the console: a 404 means the address is wrong, and a network error means the page couldn't reach the site at all.
 
-A page served from the same address as the API, such as a script you run in the console of `guides.dino.icu` itself, never needs the header at all.
+A page served from the same address as the API, such as a script you run in the console of `workshops.hackclub.com` itself, never needs the header at all.
 
 ## What this doesn't cover
 
-There's no status page for the API, and we don't promise an uptime. It's a set of static files on the same host as the site. If the site is up, so is the API. If you find a field that's wrong or an address that's gone, open an issue on the [GitHub repository](https://github.com/fazin-ahamed/hackclub-guides).
+There's no status page for the API, and we don't promise an uptime. It's a set of static files on the same host as the site. If the site is up, so is the API. If you find a field that's wrong or an address that's gone, open an issue on the [GitHub repository](https://github.com/hackclub/workshops).
