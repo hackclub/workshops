@@ -155,4 +155,4 @@ The first run is slow because Rust builds every package you use. The next ones t
 
 ## No way to install things?
 
-On a Chromebook or a locked school computer, [GitHub Codespaces](/guides/codespaces/) gives you a whole computer in a browser tab, with a free allowance each month. Python, Node.js, C#, Java and Rust programs that print text all run there. Turtle drawings don't, because there's no screen for the window to open on.
+On a Chromebook or a locked school computer, [GitHub Codespaces](https://github.com/features/codespaces) gives you a whole computer in a browser tab, with a free allowance each month. Python, Node.js, C#, Java and Rust programs that print text all run there. Turtle drawings don't, because there's no screen for the window to open on.

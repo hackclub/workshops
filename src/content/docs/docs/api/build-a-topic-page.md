@@ -114,7 +114,7 @@ Replace the script with this one:
 </script>
 ```
 
-Reload. The first topic, Web, loads straight away, and you should see a line like "108 of 108 guides" with a list under it. Pick Games and the list changes. Now try the Level box.
+Reload. The first topic, Web, loads straight away, and you should see a line like "56 of 56 guides" with a list under it. Pick Games and the list changes. Now try the Level box.
 
 It already works, because `draw()` reads the Level box every time it runs. Pick Beginner and the count drops, since the filter is the line `!level || g.difficulty === level`. That means "no level picked, or the guide's level matches".
 

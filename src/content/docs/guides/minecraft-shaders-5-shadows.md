@@ -660,4 +660,3 @@ void main() {
 
 That looks about right! In the next chapter, we'll implement **fog**.
 
-Next: [Minecraft shaders 6: fog](/guides/minecraft-shaders-6-fog/)

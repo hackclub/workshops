@@ -21,13 +21,11 @@ export default function Heidi() {
       </p>
       <ul className="actions">
         <li>
-          <Link className="pill main" href="/guides/make-a-game-in-gamemaker/">
+          <Link
+            className="pill main"
+            href="/guides/gamemaker-platformer-heidi-jump/"
+          >
             The Legend of Heidi
-          </Link>
-        </li>
-        <li>
-          <Link className="pill" href="/guides/tribute/">
-            Tribute
           </Link>
         </li>
         <li>

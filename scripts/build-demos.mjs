@@ -8,7 +8,7 @@ const root = new URL('..', import.meta.url).pathname
 const demos = join(root, 'public', 'demos')
 
 // Vite projects: install, then build straight into public/demos/<name>/
-for (const name of ['clicker-game', 'tier-list']) {
+for (const name of ['tier-list']) {
   const dir = join(root, 'examples', name, 'final')
   const out = join(demos, name)
   console.log(`Building ${name}`)
@@ -21,10 +21,7 @@ for (const name of ['clicker-game', 'tier-list']) {
 
 // Plain HTML projects: copy as they are
 for (const name of [
-  'colorful-grammar',
   'geometric-pattern',
-  'particle-physics',
-  'pomodoro-app',
   'that-was-easy',
   'thunderstorm',
   'whackamole'

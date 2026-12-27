@@ -255,4 +255,4 @@ p {
 
 - Change the colors, sizes, and gaps, and reload to see each change.
 - Try the flexbox properties `justify-content`, `align-items`, and `flex-wrap` on `.layout`. They control how the items line up and wrap.
-- Next up: [JavaScript Basics](/guides/guide-to-web-dev-03-javascript-basics/) to make the page interactive. For a complete HTML and CSS project, continue with the [Personal Website workshop](/guides/personal-website/).
+- Next up: [JavaScript Basics](/guides/guide-to-web-dev-03-javascript-basics/) to make the page interactive. For a complete HTML and CSS project, continue with the [two-file website](/guides/pixl-130-first-site/).

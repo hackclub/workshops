@@ -46,7 +46,8 @@ export const responsiveImages = (html: string) =>
         if (!asked && !tall && w < SMALL)
           add('style', `max-width:min(100%,${w}px)`)
         else if (!asked && !tall) shown = COLUMN
-      }
+      } else if (!/\sheight=/i.test(tag))
+        add('style', `aspect-ratio:${w}/${h};height:auto`) // width="50%": keep its shape
     }
     if (!/\ssrcset=/i.test(tag) && canResize(src)) {
       const s = sized(

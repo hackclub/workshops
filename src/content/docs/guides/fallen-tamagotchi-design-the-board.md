@@ -14,7 +14,6 @@ order: 4
 languages: []
 difficulty: intermediate
 time: "1 hour"
-build_next: [fallen-tamagotchi-customize-your-board]
 imported: true
 ---
 

@@ -14,7 +14,7 @@ export async function GET() {
     '',
     `> ${stats.guideCount} free, beginner-friendly guides and workshops from the Hack Club community (hackclub.com), for building projects with code, hardware and CAD. Guides are grouped by topic and by YSWS ("You Ship, We Ship") program. Everything is free to read, and there is a free JSON API with no key.`,
     '',
-    'Every page has a plain Markdown version at its address with `.md` added (for example `/guides/blink.md` next to `/guides/blink/`).',
+    'Every page has a plain Markdown version at its address with `.md` added (for example `/guides/dodge.md` next to `/guides/dodge/`).',
     '',
     '## Start here',
     '',

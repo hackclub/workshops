@@ -64,7 +64,7 @@ The first topic is the main one. It decides which sidebar group and breadcrumb t
 | `notes` | Speaker notes, or a sheet to hand out. | `"https://cdn.hackclub.com/…"` |
 | `poster` | A poster to hang up before the workshop. | `"https://cdn.hackclub.com/…"` |
 | `parts` | For a workshop in parts: the slides, notes and video of each part. `part: 2` belongs to the heading `## Part 2: …`. | `[{ part: 1, slides: "https://…" }]` |
-| `build_next` | Up to 3 guide file names, without `.md`, for "What to build next". Leave it out and the site picks guides for you. | `["blink", "keyboard"]` |
+| `build_next` | Up to 3 guide file names, without `.md`, for "What to build next". Leave it out and the site picks guides for you. | `["dodge", "pico-8-maze"]` |
 | `finish` | Set it to `false` to hide the "You built it" card at the end. Reference guides do this. | `false` |
 | `license` | The original's licence, if the guide isn't under this repo's. Write `none` if the source has no open licence. | `"CC BY-SA 4.0"` |
 | `imported` | Set by the import script on guides it copied in. Leave it off your own. | `true` |

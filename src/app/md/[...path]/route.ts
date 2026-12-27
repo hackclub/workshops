@@ -1,5 +1,5 @@
-// Every guide, program page and docs page as plain Markdown, at its own address plus ".md" (/guides/blink.md next to
-// /guides/blink/; next.config.ts sends those addresses here). Built for people and programs that want the text without
+// Every guide, program page and docs page as plain Markdown, at its own address plus ".md" (/guides/dodge.md next to
+// /guides/dodge/; next.config.ts sends those addresses here). Built for people and programs that want the text without
 // the page around it. Pages link to theirs (src/lib/head.ts), and /llms.txt lists them.
 import { getCollection, getPage } from '../../../lib/content'
 import { markdownOf } from '../../../lib/markdown-source'

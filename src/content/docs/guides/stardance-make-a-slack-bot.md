@@ -217,7 +217,7 @@ const app = new App({
   socketMode: true
 });
 
-app.command("/bot_name-ping", async ({ command, ack, respond }) => {
+app.command("/my-cool-bot-ping", async ({ command, ack, respond }) => {
   const start = Date.now();
   await ack();
   const latency = Date.now() - start;
@@ -287,13 +287,13 @@ Your bot is up. Now let’s extend it with a help command and a couple of API-ba
 ### Help command
 
 ```javascript
-app.command("/bot_name-help", async ({ ack, respond }) => {
+app.command("/my-cool-bot-help", async ({ ack, respond }) => {
   await ack();
   await respond({
     text:
 `Available Commands:
-/bot_name-ping - Check bot latency
-/bot_name-catfact - Get a cat fact`
+/my-cool-bot-ping - Check bot latency
+/my-cool-bot-catfact - Get a cat fact`
   });
 });
 ```
@@ -317,7 +317,7 @@ const axios = require("axios");
 Then add this command:
 
 ```javascript
-app.command("/bot_name-catfact", async ({ ack, respond }) => {
+app.command("/my-cool-bot-catfact", async ({ ack, respond }) => {
   await ack();
 
   try {
@@ -334,7 +334,7 @@ app.command("/bot_name-catfact", async ({ ack, respond }) => {
 ### Joke command (one more example)
 
 ```javascript
-app.command("/bot_name-joke", async ({ ack, respond }) => {
+app.command("/my-cool-bot-joke", async ({ ack, respond }) => {
   await ack();
 
   try {

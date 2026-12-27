@@ -193,7 +193,7 @@ Most people will open your site on a phone, so check it there before you share i
 
 Right now the site only lives on your computer. To share it:
 
-1. Put the folder in a Git repository and push it to GitHub. [Git and GitHub](/guides/guide-to-web-dev-04-git-and-github/) walks you through it.
+1. Put the folder in a Git repository and push it to GitHub. [Git and GitHub](/guides/stardance-github-repository/) walks you through it.
 2. Turn on a free host. GitHub Pages, Cloudflare Pages and Vercel can all serve a folder of HTML and CSS. Follow the host's current instructions, since free plans can change.
 3. Open your new address on your phone and send it to a friend.
 

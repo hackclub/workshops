@@ -337,7 +337,7 @@ Add this to `_ready()` to start the animation when the game starts
 ```gdscript
 func _ready():
 	screen_size = Vector2(DisplayServer.screen_get_size())
-	animated_sprite.play("Walk_Right")
+	animated_sprite.play("Walk")
 ```
 
 And add this line to flip the sprite when it touches a wall so it’s walking in the correct direction.
@@ -395,7 +395,7 @@ func _physics_process(delta: float) -> void:
 		if idle_timer <= 0:
 			is_idling = false
 			speed = 300
-			animated_sprite.play("Walk_Right")
+			animated_sprite.play("Walk")
 		return
 ```
 
@@ -438,7 +438,7 @@ Connect this function to the Area2D's `input_event` signal, so Godot calls it on
 ```gdscript
 func _ready():
 	screen_size = Vector2(DisplayServer.screen_get_size())
-	animated_sprite.play("Walk_Right")
+	animated_sprite.play("Walk")
 	area.input_event.connect(_on_area_input)
 ```
 

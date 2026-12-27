@@ -66,11 +66,11 @@ Put an item's slug in the address to get only that item. The record comes back b
 
 | Address | Example |
 | --- | --- |
-| `/api/v1/guides/{slug}.json` | [`/api/v1/guides/javascript-snake.json`](/api/v1/guides/javascript-snake.json) |
+| `/api/v1/guides/{slug}.json` | [`/api/v1/guides/atari-breakout.json`](/api/v1/guides/atari-breakout.json) |
 | `/api/v1/programs/{slug}.json` | [`/api/v1/programs/embassy.json`](/api/v1/programs/embassy.json) |
 | `/api/v1/topics/{slug}.json` | [`/api/v1/topics/hardware.json`](/api/v1/topics/hardware.json) |
 
-A guide's `slug` in the lists looks like `guides/javascript-snake`. Leave off the `guides/` when you use it in the address. A program's slug is the same as its `ysws` value on a guide, such as `embassy`. A topic's slug is its name in lower case, so `Hardware` is `hardware` and `CAD` is `cad`.
+A guide's `slug` in the lists looks like `guides/atari-breakout`. Leave off the `guides/` when you use it in the address. A program's slug is the same as its `ysws` value on a guide, such as `embassy`. A topic's slug is its name in lower case, so `Hardware` is `hardware` and `CAD` is `cad`.
 
 How do you find a slug you don't know? Open the list that has it, `guides.json` for a guide, and look for the title. Or search it in your own code, with a recipe from [Filtering and sorting recipes](/docs/api/recipes/#words-in-the-title-description-or-tags).
 

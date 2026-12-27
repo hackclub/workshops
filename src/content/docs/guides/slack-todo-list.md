@@ -260,7 +260,7 @@ We're done setting up the bot! Stop it with <kbd>Ctrl</kbd>+<kbd>C</kbd>, run it
 
 ## Keeping it online
 
-At the moment, your bot goes offline when you close the terminal or your laptop. To keep it running, put it on a server that never sleeps. [Nest](/guides/nest/) is Hack Club's free one. Copy your files there, except `node_modules`, run `npm install`, and start the bot the same way.
+At the moment, your bot goes offline when you close the terminal or your laptop. To keep it running, put it on a server that never sleeps. [Nest](/guides/nest-systemd/) is Hack Club's free one. Copy your files there, except `node_modules`, run `npm install`, and start the bot the same way.
 
 ![Dumbledore and Snape partying](https://cdn.hackclub.com/01a2b496-8fcc-7928-b0af-bfd5692ddf2d/3dumbledoreparty.gif)
 

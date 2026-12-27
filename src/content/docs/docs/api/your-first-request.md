@@ -70,7 +70,7 @@ const stats = await res.json();
 console.log(`${stats.guideCount} guides, ${stats.programCount} programs, ${stats.topicCount} topics`);
 ```
 
-Run it with `node first.mjs`. You should see a line like `573 guides, 68 programs, 11 topics`.
+Run it with `node first.mjs`. You should see a line like `167 guides, 68 programs, 11 topics`.
 
 Two steps happen there. `fetch` makes the request and gives you a response. `res.json()` reads the body of that response and turns the text into an object, so `stats.guideCount` is a number you can use. The `.mjs` ending matters, because it lets the file use `await` at the top.
 
@@ -95,7 +95,7 @@ Run it with `python first.py`. It prints the same line as the JavaScript one. In
 So far you've asked for counts. Now ask for a guide. Every guide has an address that ends in its name, and the name is the file name of the guide without the `.md`:
 
 ```js title="one.mjs"
-const res = await fetch('https://workshops.hackclub.com/api/v1/guides/javascript-snake.json');
+const res = await fetch('https://workshops.hackclub.com/api/v1/guides/atari-breakout.json');
 const guide = await res.json();
 console.log(guide.title);
 console.log(guide.difficulty, guide.time);
@@ -105,12 +105,12 @@ console.log(guide.url);
 Run it with `node one.mjs`. You should see:
 
 ```txt
-JavaScript Snake
-beginner 2 hours
-https://workshops.hackclub.com/guides/javascript-snake/
+Atari Breakout
+beginner 45 minutes
+https://workshops.hackclub.com/guides/atari-breakout/
 ```
 
-That's a whole guide record, with its authors, topics, languages and more. [What a guide looks like](/docs/api/guides/) lists all of it. To find out what other names exist, ask for [`guides.json`](/api/v1/guides.json), which has every guide in one list, and read the `slug` of the ones you want. A slug looks like `guides/javascript-snake`, and the address uses what comes after the slash.
+That's a whole guide record, with its authors, topics, languages and more. [What a guide looks like](/docs/api/guides/) lists all of it. To find out what other names exist, ask for [`guides.json`](/api/v1/guides.json), which has every guide in one list, and read the `slug` of the ones you want. A slug looks like `guides/atari-breakout`, and the address uses what comes after the slash.
 
 ## Test it
 

@@ -7,33 +7,33 @@ You've downloaded `guides.json` and you're staring at a wall of braces. What's i
 
 ## An example
 
-This is a real record, from [`/api/v1/guides/javascript-snake.json`](/api/v1/guides/javascript-snake.json). Open the live file to see how it looks today.
+This is a real record, from [`/api/v1/guides/atari-breakout.json`](/api/v1/guides/atari-breakout.json). Open the live file to see how it looks today.
 
 ```json
 {
-  "slug": "guides/javascript-snake",
-  "title": "JavaScript Snake",
-  "description": "A snake game made with HTML, CSS, and JavaScript!",
+  "slug": "guides/atari-breakout",
+  "title": "Atari Breakout",
+  "description": "Build the classic Atari Breakout game using p5.js.",
   "type": "workshop",
-  "url": "https://workshops.hackclub.com/guides/javascript-snake/",
+  "url": "https://workshops.hackclub.com/guides/atari-breakout/",
   "external": null,
-  "authors": [{ "name": "GurshanBrar", "github": "GurshanBrar" }],
+  "authors": [{ "name": "shayanhalder", "github": "shayanhalder" }],
   "credits": [],
   "topics": ["Games", "Web"],
-  "languages": ["JavaScript", "HTML", "CSS"],
+  "languages": ["JavaScript", "HTML"],
   "tags": [],
   "difficulty": "beginner",
-  "time": "2 hours",
-  "minutes": 120,
+  "time": "45 minutes",
+  "minutes": 45,
   "ysws": null,
   "program": null,
-  "source": "https://workshops.hackclub.com/javascript_snake/",
+  "source": "https://workshops.hackclub.com/atari_breakout/",
   "license": "CC BY-SA 4.0",
-  "lastChecked": "2026-12-27",
+  "lastChecked": "2026-12-19",
   "unverified": false,
   "outdated": false,
-  "thumbnail": "https://cdn.hackclub.com/01a28fec-4841-72c5-83f1-9bb71dcbc668/0javascript_snake_cover.png",
-  "cover": "https://cdn.hackclub.com/01a28fec-4841-72c5-83f1-9bb71dcbc668/0javascript_snake_cover.png",
+  "thumbnail": "https://cdn.hackclub.com/01a28fe7-e862-72bd-acee-417cb1a40dc4/0atari_breakout_workshop_cover_image.png",
+  "cover": "https://cdn.hackclub.com/01a28fe7-e862-72bd-acee-417cb1a40dc4/0atari_breakout_workshop_cover_image.png",
   "slides": null,
   "slidesSource": null,
   "slidesPdf": null,
@@ -53,7 +53,7 @@ Every guide in `guides.json`, `catalog.json`, `guides/{slug}.json` and the `by-p
 
 | Field | Type | Meaning |
 | --- | --- | --- |
-| `slug` | string | The page ID, such as `guides/javascript-snake`. For the single-guide address, drop the `guides/`. |
+| `slug` | string | The page ID, such as `guides/atari-breakout`. For the single-guide address, drop the `guides/`. |
 | `title` | string | The title shown on the site. |
 | `description` | string | A one-line summary. It can be an empty string. |
 | `type` | string | `guide`, `workshop`, `jam`, `batch` or `link`. Everything except `link` is a normal guide page. |
@@ -84,7 +84,7 @@ Every guide in `guides.json`, `catalog.json`, `guides/{slug}.json` and the `by-p
 | `video` | string or null | A link to a video of the guide. |
 | `parts` | array | For a workshop in parts: one entry per part, with its number in `part` and the same six fields as above. Empty for every other guide. |
 | `translations` | array | The guide in other languages. Each has a `locale`, such as `pt-br`, and a `url`. Empty when there are none. |
-| `buildNext` | string array | Slugs, like `guides/blink`, of guides the author suggests next. Empty when the author left it to the site to choose. |
+| `buildNext` | string array | Slugs, like `guides/dodge`, of guides the author suggests next. Empty when the author left it to the site to choose. |
 | `finish` | boolean | `false` when the guide has no "You built it" card at the end. Link guides have none. |
 
 Image addresses are full URLs, so you can use them as they are.

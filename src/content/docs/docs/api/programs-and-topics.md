@@ -81,19 +81,19 @@ A topic is every topic any guide uses, so a topic with only one or two guides st
 
 ```json
 {
-  "slug": "guides/godot-platformer",
-  "title": "Jumpstart: Build a Godot Platformer",
-  "description": "Create a platformer game using Godot, beginner-friendly",
-  "url": "https://workshops.hackclub.com/guides/godot-platformer/",
+  "slug": "guides/playground-godot-pet",
+  "title": "Build a Desktop Pet in Godot",
+  "description": "Make a little pet that lives on your desktop: a Godot game with no window frame and no background that walks around your screen and can be dragged.",
+  "url": "https://workshops.hackclub.com/guides/playground-godot-pet/",
   "external": null,
   "topics": ["Games"],
-  "languages": ["GDScript"],
+  "languages": ["Godot"],
   "tags": [],
-  "difficulty": "beginner",
-  "time": "100 minutes",
-  "minutes": 100,
-  "ysws": null,
-  "program": null
+  "difficulty": "intermediate",
+  "time": "3 hours",
+  "minutes": 180,
+  "ysws": "playground",
+  "program": { "slug": "playground", "name": "Playground" }
 }
 ```
 

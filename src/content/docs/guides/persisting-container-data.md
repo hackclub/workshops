@@ -25,7 +25,7 @@ When a container starts, it uses the files and configuration provided by its ima
 
 That's great for keeping things clean, and a problem as soon as your container holds something you care about. Restart a database container and you don't want an empty database. Update your music server and you don't want to lose your playlists. This guide shows how to keep that data safe.
 
-If containers are new to you, read [What is a container?](/guides/what-is-a-container/) first. You'll need [Docker](https://docs.docker.com/get-started/get-docker/) installed to follow along.
+You'll need [Docker](https://docs.docker.com/get-started/get-docker/) installed to follow along.
 
 ## See the problem for yourself
 
@@ -138,7 +138,7 @@ volumes:
   navidrome-data:
 ```
 
-The `:ro` makes the music library read-only inside the container. Replace `1000:1000` with the IDs from `id -u` and `id -g` for an account that can read the music and write to the data volume. A newly created named volume may need its ownership adjusted before a non-root process can write to it. See the [Navidrome setup guide](/guides/navidrome/) for the full configuration and folder permissions.
+The `:ro` makes the music library read-only inside the container. Replace `1000:1000` with the IDs from `id -u` and `id -g` for an account that can read the music and write to the data volume. A newly created named volume may need its ownership adjusted before a non-root process can write to it.
 
 Named volumes also need listing under the top-level `volumes:` key, as `db-data` is here. Run `docker compose up -d` to start it, and `docker compose down` to stop it. `down` keeps your volumes. Only `docker compose down -v` deletes them, so be careful with `-v`.
 
@@ -175,7 +175,5 @@ Stop the app that uses the volume before you back it up, so you don't copy a dat
 
 ## Next steps
 
-- Put this to use with a real app: [Navidrome](/guides/navidrome/), [Jellyfin](/guides/jellyfin/) and [Immich](/guides/immich/) all keep their data in volumes.
-- For an overview of self-hosted services and their trade-offs, see [Self-hosting](/guides/self-hosting/).
-- Learn why moving big files between folders can be slow, and how to fix it, in [Hardlinks and Instant Moves](/guides/hardlinks-and-instant-moves-atomic-moves/).
+- Put this to use with a real app: [Immich](/guides/immich/) and [Syncthing](/guides/stern-docs-syncthing/) keep their data this way.
 - Read Docker's own guide to [persisting container data](https://docs.docker.com/get-started/docker-concepts/running-containers/persisting-container-data/).
