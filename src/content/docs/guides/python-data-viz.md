@@ -296,7 +296,7 @@ You could possibly get something that looks like this...
    ax.set_title("Chicken Little's Plot") #adds a title
    ax.legend() #adds a key of the graph
 ```
-\*\*PS. If you have never watched [Chicken Little](https://youtu.be/PPuk2JQgMkU), you must do that asap, you are missing out on an animated masterpiece.
+PS. If you have never watched [Chicken Little](https://youtu.be/PPuk2JQgMkU), you must do that asap, you are missing out on an animated masterpiece.
 
 ![Chicken Little!](https://cdn.hackclub.com/01a28fef-6170-7bcd-837f-af9127ea2ed2/0file_from_ios.gif)
 # Share Your Project! 

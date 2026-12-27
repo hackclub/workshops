@@ -20,7 +20,7 @@ Ever wished you could have your favorite programs on every computer you use? Wan
 
 Well now you can, with the power of shoving a full Linux distro onto a USB stick/external hard drive!
 
-Disclaimer: USB flash drives have a limited number of times they can be rewritten, and depending on the number cycles your device can handle, installing a full Linux distro may cause it to fail faster if you install and uninstall stuff/get updates a lot. Basically, ** make backups! ** People using external hard drives should be fine, as they are intended to be rewritten a lot.
+Disclaimer: USB flash drives have a limited number of times they can be rewritten, and depending on the number cycles your device can handle, installing a full Linux distro may cause it to fail faster if you install and uninstall stuff/get updates a lot. Basically, **make backups!** People using external hard drives should be fine, as they are intended to be rewritten a lot.
 
 Disclaimer 2: this will only work on computers that allow USB boot, so some Chromebooks, and computers with a BIOS password may not allow you to boot from USB. Also, I am not responsible for people freaking out when they see their computers have completely different OSes on them. (Live USB booting is not permanent and will not store anything on their computer unless make it).
 

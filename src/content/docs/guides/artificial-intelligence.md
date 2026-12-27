@@ -43,8 +43,8 @@ This AI project will be completely web-based using HTML, JS, and CSS as well as 
 
 **In this part, we'll start with an introduction into machine learning as well as our Teachable Machine model! By the end of today, you'll have made and trained your own ML model to recognize an audio or visual keyword.**
 
-Live Demo  **(Make sure to input your own API Key if you want it to work!)**
-Sample Code**(Make sure to input your own API Key if you want it to work!)**
+Live Demo **(Make sure to input your own API Key if you want it to work!)**
+Sample Code **(Make sure to input your own API Key if you want it to work!)**
 [Sample Teachable Model](https://teachablemachine.withgoogle.com/models/hiSl8IOc-/)
 
 #### **Outline:**

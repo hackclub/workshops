@@ -100,7 +100,7 @@ Create a new scene, save it as `res://scenes/main.tscn`, and add the following n
 
 
 
-Set `main.tscn` as the main scene in **Project Settings → General → Application → Run → Main Scene = res://scenes/main.tscn **.
+Set `main.tscn` as the main scene in **Project Settings → General → Application → Run → Main Scene = res://scenes/main.tscn**.
 
 ![Set main.tscn as main scene](https://cdn.hackclub.com/01a2b495-1086-79a0-b031-e11b0efe9980/mainscene.png)
 

@@ -245,7 +245,7 @@ _mint is used to set and create an amount of tokens in the blockchain, you can i
 ## How to share tokens?
 
 * remember steps 13-17? just redo it on your reciever's (the person you want to send the tokens to) metamask
-* IMPORTANT STEP - You can rename the Network name to your coins name and ** ADD YOUR (THE PERSON SENDING THE TOKEN) Quicknode http link (step 9) and paste it in the reciever's NEW RPC URL field.
+* IMPORTANT STEP - You can rename the Network name to your coins name and **ADD YOUR (THE PERSON SENDING THE TOKEN) Quicknode http link** (step 9) and paste it in the reciever's NEW RPC URL field.
 * then go back your dashboard, click on your coin, click on send, paste the recievers address (step 18) to send it to him! Its that easy!!!!
 
   ![sending](https://cdn.hackclub.com/01a29050-db85-7bbd-a42d-17d1182cf776/0how_to_send_tokens.gif)
