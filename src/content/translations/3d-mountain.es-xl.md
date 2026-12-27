@@ -198,6 +198,6 @@ Ahora que has explorado cómo hacer una montaña 3D básica, las posibilidades s
 - Ejemplo 2, utilizando un arreglo o matriz y una función coseno para hacer una gráfica de superficie.
   - [Demo imagen](https://cdn.hackclub.com/019c258c-64fb-75a2-b87a-12bc7cf63b83/0screenshot_2021-01-10_at_15.24.00.png)
 - Ejemplo 3, utilizando bucles, una lista y una función seno para hacer una gráfica de isolínea.
-  - [Demo imagen](https://web.archive.org/web/20250921043640id_/https://cloud-iwpkargvc.vercel.app/1screenshot_2021-01-10_at_15.25.30.png)
+  - [Demo imagen](https://cdn.hackclub.com/01a2b5be-4cd6-7e83-b57d-47d5a928047f/1screenshot_2021-01-10_at_15.25.30.png)
 
 ¡Feliz hackeo!

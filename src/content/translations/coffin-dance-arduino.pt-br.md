@@ -42,7 +42,7 @@ Vamos começar! Vá para o [tinkercad](https://www.tinkercad.com) e registre-se 
 
 A música, em termos gerais, pode ser descrita como som. Um som muito agradável e digno de dançar! Se tivéssemos que abstrair ainda mais o som, ele pode ser pensado como ondas que se parecem com isto: 
 
-![soundwaves](https://www.teachmeaudio.com/application/files/4115/8670/6247/sine-wave.svg)
+![soundwaves](https://cdn.hackclub.com/01a2b5f2-bc04-7f79-a435-c57f2d436ba6/sine-wave.svg)
 
 Hora de aula de ciências básicas! As lombadas da onda são chamadas de cristas de onda, e as depressões são chamadas de vales. O comprimento de onda é a distância entre duas cristas adjacentes na onda. A parte importante, porém, é a [**frequência**](https://www.wikiwand.com/pt/Altura_(m%C3%BAsica)). Isto é quantas vezes um comprimento de onda passa por um ponto fixo em uma determinada quantidade de tempo - a frequência é medida em [hertz](https://www.wikiwand.com/pt/Hertz). 
 

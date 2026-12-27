@@ -284,7 +284,7 @@ export default function App() {
 
 Refresh the page to see the output. You can see random color-schemes on the webpage. When you click the `Change` button the colors will change. 
 
-![The finished generator: five columns of colour, each with its hex code, and a Change button](https://web.archive.org/web/20250921043638id_/https://cloud-hptr7s5bf.vercel.app/0color-schemer.gif)
+![The finished generator: five columns of colour, each with its hex code, and a Change button](https://cdn.hackclub.com/01a2b62f-cdc1-7f0b-8447-5fd89081d2b4/0color-schemer.gif)
 
 
 The `useState()` and `useEffect` are the most used hooks in react. There are other additional hooks and are rarely used.

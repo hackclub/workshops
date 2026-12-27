@@ -11,7 +11,7 @@ Hey friends!
 
 <img src="https://cdn.hackclub.com/01a2b5ca-f353-738e-a88a-830bb3880750/T0266FRGM-USNPNJXNX-1194588c3884-48" width="16"> [Sam](https://github.com/sampoder), Hack Clubber from Singapore, here. This is a rundown of some of the amazing things your fellow Hack Clubbers have been up to since August!
 
-To start, last week, we shared the 6-minute [<img src="https://emoji.slack-edge.com/T0266FRGM/assemble/4f9465eb00175463.png" width="16"> Assemble Documentary](https://www.youtube.com/watch?v=PnK4gzO6S3Q): a film on the 42 hour hackathon in August nearly 200 of you came to. It showcases the magical experience of attending a hackathon, and our hope is that it can help organizers share what’s in store for attendees at their hackathons – please consider checking it out!
+To start, last week, we shared the 6-minute [<img src="https://cdn.hackclub.com/01a2b5f3-253d-78df-9bb8-b7fd681ba022/4f9465eb00175463.png" width="16"> Assemble Documentary](https://www.youtube.com/watch?v=PnK4gzO6S3Q): a film on the 42 hour hackathon in August nearly 200 of you came to. It showcases the magical experience of attending a hackathon, and our hope is that it can help organizers share what’s in store for attendees at their hackathons – please consider checking it out!
 
 <a href="https://www.youtube.com/watch?v=PnK4gzO6S3Q">
   <img src="https://cdn.hackclub.com/01a2b5c9-ca1c-7f92-8052-93845fe9c9a0/192104361-fb7b2dd1-14d5-4297-9aa0-b37cd96dc912.jpg" width="400px" />
@@ -45,7 +45,7 @@ If you've built a website for your club (or just built anything in general!) rec
 
 ## 🍃 Sprig Takes Off
 
-The big news of the month from HQ was the release of <img src="https://emoji.slack-edge.com/T0266FRGM/sprig-dino/6f01fec60b51b343.png" width="16"> [Sprig](https://sprig.hackclub.com), a handheld gaming console where every player is a creator! In total, :sparkles: _**430 consoles**_ :sparkles: are going to be manufactured & shipped out to Hack Clubbers who make games.
+The big news of the month from HQ was the release of <img src="https://cdn.hackclub.com/01a2b5f3-06e6-7d6b-8644-81211f5de1c4/6f01fec60b51b343.png" width="16"> [Sprig](https://sprig.hackclub.com), a handheld gaming console where every player is a creator! In total, :sparkles: _**430 consoles**_ :sparkles: are going to be manufactured & shipped out to Hack Clubbers who make games.
 
 <img src="https://cdn.hackclub.com/01a2b495-c11b-700d-add4-34d036c16bc9/sprig-front.jpeg" width="600px" />
 
