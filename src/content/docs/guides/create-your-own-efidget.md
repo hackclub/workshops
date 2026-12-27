@@ -93,7 +93,7 @@ First, let's add the microcontroller. This is the brains of the operation: it do
 
 A microcontroller is a PCB too! It's got a bunch of components, one of which is a chip (in this case the RP2040 chip), which actually does all the work. Everything else on the microcontroller board is an LED, a button, monitors power, or makes sure the chip doesn't overheat. 
 
-![](https://web.archive.org/web/20261124022226id_/https://www.newark.com/productimages/large/en_US/55AK3428-40.jpg)
+![](https://cdn.hackclub.com/01a2b5be-9278-76eb-977c-a47744481716/55AK3428-40.jpg)
 
 ![](https://cdn.hackclub.com/01a2b488-163c-72ec-8030-a56a4a4d291b/step2.3.gif)
 

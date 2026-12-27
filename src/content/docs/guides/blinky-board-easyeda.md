@@ -410,7 +410,7 @@ Upload your JLCPCB screenshot from earlier
 
 Check your project…. and ship!
 
-![](https://blueprint.hackclub.com/old-cdn/9306e1f8bb9e33f20e757051d90f47fe1f8035e0_image.webp)
+![](https://cdn.hackclub.com/01a2b5be-40ae-7c0e-bef1-3677144cae51/9306e1f8bb9e33f20e757051d90f47fe1f8035e0_image.webp)
 
 You may need to verify your Hack Club identity if you have not already.
 

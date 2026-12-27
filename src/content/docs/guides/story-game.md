@@ -14,7 +14,7 @@ slides: "https://www.figma.com/proto/GzkGDAybZ9hO1AHfWMMvAR/CYOA-New-Jam-Present
 slides_source: "https://www.figma.com/file/GzkGDAybZ9hO1AHfWMMvAR/CYOA-New-Jam-Presentation?node-id=0%3A1"
 slides_pdf: "https://cdn.hackclub.com/019c5a67-6196-73fb-b936-6a33b28a6ad5/cyoa_new_jam_presentation.pdf"
 poster: "https://cdn.hackclub.com/019c5a65-0aee-7186-ba44-5cf0782dcf8d/build_a_choose_your_own_adventure_game_.pdf"
-video: "https://web.archive.org/web/20251205085053id_/https://cloud-9mn1z1s9z-hack-club-bot.vercel.app/0coose_your_own_adventure_game.mp4"
+video: "https://cdn.hackclub.com/01a2b5c0-8b87-7860-8bad-a0691b3b7c80/0coose_your_own_adventure_game.mp4"
 imported: true
 ---
 

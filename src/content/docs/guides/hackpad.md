@@ -86,7 +86,7 @@ Once all the components are connected, we can start assigning **footprints** to 
 
 This should open up a window where you can assign different footprints to your components! Assign them based on the image below:
 
-<img src="https://hackpad.hackclub.com/docs/v2/assignedfootprints.png" className="max-w-200" />
+<img src="https://cdn.hackclub.com/01a2b5be-3b9d-765c-b118-0ff5e2ac026b/assignedfootprints.png" className="max-w-200" />
 
 Once you're done, you can hit apply & save schematic. We're now officially done with the schematic! Onto making the pcb itself:
 

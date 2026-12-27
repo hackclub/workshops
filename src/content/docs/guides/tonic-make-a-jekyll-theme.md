@@ -28,7 +28,7 @@ Have you heard of **GitHub** before?
 
 You really only need to remember two things about GitHub.
 
-![manufacturetocat](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/manufacturetocat.png)
+![manufacturetocat](https://cdn.hackclub.com/01a2b5bd-b0a4-7c23-8c49-69ba02d42b3f/manufacturetocat.png)
 
 First, it lets you _share_ your code with others and second, it lets you keep track of all the _changes_ you've made to your code over time!
 
@@ -40,27 +40,27 @@ We're going to create a **new repository** to store your Jekyll theme in.
 
 We'll be using a _template repository_ called **tonic-starter** as a baseline.
 
-![public template](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/public_template.png)
+![public template](https://cdn.hackclub.com/01a2b5bd-b147-743e-9b1a-81c6c3effc9a/public_template.png)
 
 Let's visit the [tonic-starter](https://github.com/hackclub/tonic-starter) repository now.
 
 Now, click **"Use this template"**, then click **"Create a new repository"**.
 
-![use this template](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/use_this_template.png)
+![use this template](https://cdn.hackclub.com/01a2b5bd-b1dd-7a08-928e-77a22a442de4/use_this_template.png)
 
 Make sure that _you're the owner_, then give your new repository a _fun name_.
 
-![repository name](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/repository_name.png)
+![repository name](https://cdn.hackclub.com/01a2b5bd-b26a-728d-9ea2-740193d32eb9/repository_name.png)
 
 Don't just call it **"my-theme"**, like I've done here!
 
 Make sure the repository is set to **Public** so anyone can see it...
 
-![repository visibility](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/repository_visibility.png)
+![repository visibility](https://cdn.hackclub.com/01a2b5bd-b32d-77c1-ab2a-0d3f5b5ee18a/repository_visibility.png)
 
 Then, click **"Create repository"**!
 
-![create repository](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/create_repository.png)
+![create repository](https://cdn.hackclub.com/01a2b5bd-b3ca-7bdd-b809-c0bd1604aba1/create_repository.png)
 
 Each time you upload changes to GitHub, your repository gains one **commit**.
 
@@ -80,17 +80,17 @@ So, how do you create a codespace?
 
 You'll want to go to your repository and click **"Code"**.
 
-![code button](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/code_button.png)
+![code button](https://cdn.hackclub.com/01a2b5bd-b44e-71a4-9f08-f5a2e821c59d/code_button.png)
 
 Click **"Codespaces"**, then click **"Create codespace on main"**.
 
-![create codespace on main](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/create_codespace_on_main.png)
+![create codespace on main](https://cdn.hackclub.com/01a2b5bd-b501-7606-a89b-b6a4467d9912/create_codespace_on_main.png)
 
 This will open a fresh codespace in a new tab!
 
 It'll take a couple of minutes to set itself up for the first time but as soon as you see something like this, that means it's all done!
 
-![shell prompt](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/shell_prompt.png)
+![shell prompt](https://cdn.hackclub.com/01a2b5bd-b5ae-710c-92de-f5db0c9566e9/shell_prompt.png)
 
 Let's go to your repository and create a codespace now.
 
@@ -114,7 +114,7 @@ To install Jekyll, we'll need to run a couple of commands in your codespace's **
 
 All you need to do is click on the **Terminal** tab in your codespace...
 
-![terminal tab](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/terminal_tab.png)
+![terminal tab](https://cdn.hackclub.com/01a2b5bd-b62a-73d4-b803-ee3a733facce/terminal_tab.png)
 
 ...type in this command, and press **Enter**.
 
@@ -140,21 +140,21 @@ The **--watch** flag will allow you to see your changes every time you refresh t
 
 If you're crafty, you'll have seen this popup in the bottom right corner.
 
-![application is available](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/application_is_available.png)
+![application is available](https://cdn.hackclub.com/01a2b5bd-b718-7309-a929-dee19825c538/application_is_available.png)
 
 If you missed that, there's another way to see what the popup is talking about.
 
 Click on the **Ports** tab, and find the port labeled **4000**.
 
-![ports tab](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/ports_tab.png)
+![ports tab](https://cdn.hackclub.com/01a2b5bd-b7ab-775b-8a5d-64e5ccf9fb2f/ports_tab.png)
 
 Right-click on the **forwarded address**, then choose **Open in Browser**.
 
-![forwarded address](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/forwarded_address.png)
+![forwarded address](https://cdn.hackclub.com/01a2b5bd-b857-74a6-9a43-2c2bd6f8aecc/forwarded_address.png)
 
 The end result should be...
 
-![tonic starter](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/tonic_starter.png)
+![tonic starter](https://cdn.hackclub.com/01a2b5bd-b8e8-7c76-bcfe-2055cb7561b9/tonic_starter.png)
 
 Well, that's not very exciting, is it?
 
@@ -172,7 +172,7 @@ So, it's important that you learn about it, too!
 
 Markdown is known for its simplicity.
 
-![markdown paragraph](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/markdown_paragraph.png)
+![markdown paragraph](https://cdn.hackclub.com/01a2b5bd-b98c-773d-b6dd-a7dd89f6cc5c/markdown_paragraph.png)
 
 In fact, you don't need any extra symbols to write most of the content on a page!
 
@@ -180,23 +180,23 @@ However, there are a few symbols that you need to know about.
 
 You can make text **bold** by adding two asterisks on either side...
 
-![markdown bold](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/markdown_bold.png)
+![markdown bold](https://cdn.hackclub.com/01a2b5bd-ba14-7dda-b738-c252ffb4b7c8/markdown_bold.png)
 
 ...and make text _italic_ by adding one asterisk on either side.
 
-![markdown italic](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/markdown_italic.png)
+![markdown italic](https://cdn.hackclub.com/01a2b5bd-bab9-7fc6-b17d-688a3b4ae009/markdown_italic.png)
 
 Headings can be added to a page using up to 6 **#**'s before a line of text...
 
-![markdown headings](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/markdown_headings.png)
+![markdown headings](https://cdn.hackclub.com/01a2b5bd-bb69-7f20-885b-524c7bdbe8eb/markdown_headings.png)
 
 ...and links to other pages can be added by combining parentheses and square brackets.
 
-![markdown link](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/markdown_link.png)
+![markdown link](https://cdn.hackclub.com/01a2b5bd-bc36-729a-94cd-73026fc12b6c/markdown_link.png)
 
 Finally, there's the **front matter block**.
 
-![empty front matter block](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/empty_front_matter_block.png)
+![empty front matter block](https://cdn.hackclub.com/01a2b5bd-bccf-768c-b2d3-3546f87c32e7/empty_front_matter_block.png)
 
 You can see one of these in the **index.md** file in your codespace.
 
@@ -214,43 +214,43 @@ Whether you're making something light, dark, or space-themed the **index.md** fi
 
 This is what that file looks like now.
 
-![tonic starter index](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/tonic_starter_index.png)
+![tonic starter index](https://cdn.hackclub.com/01a2b5bd-bd65-71cc-bbc5-ef37a5b1bd88/tonic_starter_index.png)
 
 Let me show you an example of what I'd like you to do to it!
 
 First, update it to use the name of your theme, instead of **tonic-starter**.
 
-![tonic starter index 2](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/tonic_starter_index_2.png)
+![tonic starter index 2](https://cdn.hackclub.com/01a2b5bd-be2e-7d94-9fc5-fec39da49286/tonic_starter_index_2.png)
 
 Then, add a sentence or two describing what your theme is going to look like.
 
-![tonic starter index 3](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/tonic_starter_index_3.png)
+![tonic starter index 3](https://cdn.hackclub.com/01a2b5bd-bfae-746d-bf9b-740102739be8/tonic_starter_index_3.png)
 
 Finally, add the line **title: Home** inside the front matter block!
 
-![tonic starter index 4](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/tonic_starter_index_4.png)
+![tonic starter index 4](https://cdn.hackclub.com/01a2b5bd-c035-7022-9db5-ea85e4ff998c/tonic_starter_index_4.png)
 
 This line won't have any effect for now, but it will be important in a little bit.
 
 Do you see this icon on the left side of the codespace?
 
-![source control icon](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/source_control_icon.png)
+![source control icon](https://cdn.hackclub.com/01a2b5bd-c106-79ca-bf1d-70131e3ce849/source_control_icon.png)
 
 It's the icon for **Source Control** and it allows you to upload the changes you make to your theme!
 
 If you click on it, you should see something like this.
 
-![source control](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/source_control.png)
+![source control](https://cdn.hackclub.com/01a2b5bd-c183-7dd4-bb68-8e16cf0f6432/source_control.png)
 
 You'll want to write a short message describing the changes you made...
 
-![source control with message](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/source_control_with_message.png)
+![source control with message](https://cdn.hackclub.com/01a2b5bd-c218-74a1-9459-cf0feccfd720/source_control_with_message.png)
 
 Then, click **"Commit"**!
 
 The first time you do this, you'll get a warning about staged changes.
 
-![no staged changes](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/no_staged_changes.png)
+![no staged changes](https://cdn.hackclub.com/01a2b5bd-c921-75fa-ad94-e1a874f4ac9a/no_staged_changes.png)
 
 The easiest thing to do is just click **"Always"**.
 
@@ -260,11 +260,11 @@ it'll add **all** of the changes that you made automatically.
 
 Finally, the **"Commit"** button will be replaced with **"Sync Changes"**.
 
-![sync changes](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/sync_changes.png)
+![sync changes](https://cdn.hackclub.com/01a2b5bd-c9a1-7bec-9160-d306f3901370/sync_changes.png)
 
 Click on it, and you'll get another warning.
 
-![pull and push](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/pull_and_push.png)
+![pull and push](https://cdn.hackclub.com/01a2b5bd-ca24-71a0-9ea1-e149cdfafd2c/pull_and_push.png)
 
 This time, click **"OK, Don't Show Again"**.
 
@@ -272,7 +272,7 @@ Now, your commit is pushed and anybody will be able to see the changes you made 
 
 If you look towards the bottom half of the screen...
 
-![source control graph](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/source_control_graph.png)
+![source control graph](https://cdn.hackclub.com/01a2b5bd-cb3b-7ff3-937f-e70c920ea198/source_control_graph.png)
 
 ...you'll see a section labeled **"Graph"**.
 
@@ -296,7 +296,7 @@ I should teach you about the one key part that's already there!
 
 In your codespace, there's a file called `_config.yml`.
 
-![config yml](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/config_yml.png)
+![config yml](https://cdn.hackclub.com/01a2b5bd-cbeb-7603-ba94-f177921a1663/config_yml.png)
 
 Jekyll uses this file to apply settings to your entire theme.
 
@@ -304,7 +304,7 @@ Let's look inside!
 
 The Tonic starter config includes four keys: **title**, **description**, **encoding**, and **exclude**.
 
-![config yml contents](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/config_yml_contents.png)
+![config yml contents](https://cdn.hackclub.com/01a2b5bd-ccc4-7f10-9edf-8fda987799f6/config_yml_contents.png)
 
 **title** and **description** are self-explanatory.
 
@@ -314,13 +314,13 @@ Finally, **exclude** takes a list of files which should not be included when the
 
 If you look in the `_site` folder, you'll notice that the only file inside is **index.html**.
 
-![site contents](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/site_contents.png)
+![site contents](https://cdn.hackclub.com/01a2b5bd-cd5e-71cc-ad37-2dee16780298/site_contents.png)
 
 That means when you bring it online with **jekyll serve**, none of the other files will be accessible.
 
 There's something wrong with your `_config.yml` file right now.
 
-![config yml contents](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/config_yml_contents.png)
+![config yml contents](https://cdn.hackclub.com/01a2b5bd-ccc4-7f10-9edf-8fda987799f6/config_yml_contents.png)
 
 The title still says **"tonic-starter"**, and the description is empty!
 
@@ -336,7 +336,7 @@ Second, you can add your own options to the `_config.yml` file!
 
 For example, you might want to add an option to allow people to use a dark mode provided by your theme.
 
-![enable dark theme](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/enable_dark_theme.png)
+![enable dark theme](https://cdn.hackclub.com/01a2b5bd-cdf1-7fb5-bea7-5d78cebccf1c/enable_dark_theme.png)
 
 This is not part of Jekyll by default - you'd have to write the code to make this happen yourself!
 
@@ -344,7 +344,7 @@ I'll show you how to do that later on.
 
 Lastly, any option in the `_config.yml` file can be **overwritten** by a site that uses it.
 
-![footer](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/footer.png)
+![footer](https://cdn.hackclub.com/01a2b5bd-ce9f-7745-9dc6-79090cb3add5/footer.png)
 
 For example, look at this **footer** option from the **nimmoi** theme, by sporeball.
 
@@ -358,7 +358,7 @@ But what is it, and what is it actually used for?
 
 **HTML** is the language that websites are made of.
 
-![html5](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/html5.png)
+![html5](https://cdn.hackclub.com/01a2b5bd-cf8a-742f-a4ee-5af96d0e9f61/html5.png)
 
 If you think of a website like a building, then HTML is like the foundation!
 
@@ -366,17 +366,17 @@ It may not look that pretty, but you can't build your site without it.
 
 HTML uses _tags_ to place content on a webpage.
 
-![html p](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/html_p.png)
+![html p](https://cdn.hackclub.com/01a2b5bd-d010-711d-b505-58f59a4fb052/html_p.png)
 
 Each tag has an opening part, some content, and a closing part.
 
 Tags are allowed to contain other tags, like this...
 
-![html body](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/html_body.png)
+![html body](https://cdn.hackclub.com/01a2b5bd-d0a6-7cb9-9f88-ba0231a59dc9/html_body.png)
 
 ...and if you build up enough of them, you get a complete page!
 
-![html](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/html.png)
+![html](https://cdn.hackclub.com/01a2b5bd-d17f-75db-9310-d9d957f44957/html.png)
 
 When you write individual pages using **Markdown**, like I showed you earlier...
 
@@ -386,7 +386,7 @@ In order to tell Jekyll how to make that conversion, you use what's called a **l
 
 All of your theme's layouts live in a folder called `_layouts`.
 
-![layouts folder](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/layouts_folder.png)
+![layouts folder](https://cdn.hackclub.com/01a2b5bd-d228-75d2-a577-74c3a0f6bfbf/layouts_folder.png)
 
 The Tonic starter doesn't include this folder, so you'll have to create it yourself.
 
@@ -446,7 +446,7 @@ As you add more features, however, that layout will become more difficult to man
 
 Let's say you wanted to add some navigation to your theme, like in sporeball's theme **lifeblood**.
 
-![lifeblood navigation](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/lifeblood_navigation.png)
+![lifeblood navigation](https://cdn.hackclub.com/01a2b5bd-d344-7576-8ba7-59bdd3f72388/lifeblood_navigation.png)
 
 Wouldn't it be nice if you could split things up and keep all the navigation code in its own file?
 
@@ -456,7 +456,7 @@ Luckily, Jekyll has a feature called **includes** that allows you to do exactly 
 
 All of your theme's includes live in a folder called `_includes`.
 
-![includes folder](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/includes_folder.png)
+![includes folder](https://cdn.hackclub.com/01a2b5bd-d3f9-7c1d-a82a-17c42d7d87db/includes_folder.png)
 
 Similar to layouts, you create an include by adding a **.html** file to this folder and you can have as many of them as you want.
 
@@ -495,11 +495,11 @@ Next, open **default.html** in the `_layouts` folder, and add this code on a new
 
 Now, when you run **jekyll serve**, the page will still look the same...
 
-![my theme](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/my_theme.png)
+![my theme](https://cdn.hackclub.com/01a2b5bd-d4a3-730e-9eb6-d31543d5ccd9/my_theme.png)
 
 ...but the title of the page will change, to match what we put in the include!
 
-![title](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/title.png)
+![title](https://cdn.hackclub.com/01a2b5bd-d56c-7cc7-b736-7015fe5d0bba/title.png)
 
 ## Sass
 
@@ -507,7 +507,7 @@ This task is a difficult one, but I promise it'll be worth it!
 
 You've probably noticed that your theme looks a little... plain.
 
-![my theme](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/my_theme.png)
+![my theme](https://cdn.hackclub.com/01a2b5bd-d4a3-730e-9eb6-d31543d5ccd9/my_theme.png)
 
 Every other website out there has a style that makes it unique...
 
@@ -517,11 +517,11 @@ This is the task where you'll learn to change that.
 
 The language that styles are made of is called **CSS**.
 
-![css](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/css.png)
+![css](https://cdn.hackclub.com/01a2b5bd-d5f3-7f03-8a8e-3375450a5143/css.png)
 
 CSS uses _style rules_ to determine how a webpage should look.
 
-![css rule](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/css_rule.png)
+![css rule](https://cdn.hackclub.com/01a2b5bd-d68b-7d00-afcb-8feb77a9e378/css_rule.png)
 
 Each style rule has a _selector_ and some _properties_ and if you build up enough of them, you can make your website look however you want!
 
@@ -529,7 +529,7 @@ Jekyll supports CSS out of the box, of course but it also supports another langu
 
 **Sass** describes itself as a _"CSS extension language"_.
 
-![sass](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/sass.png)
+![sass](https://cdn.hackclub.com/01a2b5bd-d721-7313-939b-aaea506a4279/sass.png)
 
 It adds a few features on top of CSS to improve the code you're able to write.
 
@@ -577,7 +577,7 @@ Let's make a new folder called **assets**.
 
 Inside, create a new **.scss** file with the _same name as your theme._
 
-![my theme scss](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/my_theme_scss.png)
+![my theme scss](https://cdn.hackclub.com/01a2b5bd-d7bc-7bb1-8356-b27df2a25371/my_theme_scss.png)
 
 This is the code I'd like you to put inside that file.
 
@@ -592,7 +592,7 @@ All it does is import the partial that we added to the `_sass` folder.
 
 From now on, you might see an error coming from this new file.
 
-![scss error](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/scss_error.png)
+![scss error](https://cdn.hackclub.com/01a2b5bd-d863-71e7-946f-5af92c97a7f8/scss_error.png)
 
 Don't worry - this error can be safely ignored!
 
@@ -614,7 +614,7 @@ Be careful - you'll need to change the **"my-theme.css"** part to match what you
 
 Now, if you run **jekyll serve**, you should see something like this!
 
-![styled index md](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/styled_index_md.png)
+![styled index md](https://cdn.hackclub.com/01a2b5bd-d912-7d56-94d0-fe28cb5d86f3/styled_index_md.png)
 
 Doesn't that look a lot nicer?
 
@@ -626,17 +626,17 @@ I'd like you to go back to the **base.scss** file in the `_sass` folder and chan
 
 For each color code, if you click on the square next to it...
 
-![background color](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/background_color.png)
+![background color](https://cdn.hackclub.com/01a2b5bd-d9a7-746f-a51c-57981eaf7eb2/background_color.png)
 
 ...it'll open up a _color picker!_
 
-![color picker](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/color_picker.png)
+![color picker](https://cdn.hackclub.com/01a2b5bd-da2f-7d1a-b91f-6ea4db991fca/color_picker.png)
 
 Pick whichever colors you want - just make sure you can still read the text!
 
 Going forward, the example theme I'll be showing you will be pink!
 
-![pink index md](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/pink_index_md.png)
+![pink index md](https://cdn.hackclub.com/01a2b5bd-db21-7041-b105-3adc2eed989f/pink_index_md.png)
 
 Now that you know the basics of Sass, I'd like to see you do some more with it.
 
@@ -849,7 +849,7 @@ Just go back to your GitHub repository and straight to Settings
 
 In the Pages section, just change 'Deploy from a branch' to 'GitHub Actions'
 
-![github pages workflow](https://raw.githubusercontent.com/hackclub/tonic/main/assets/img/github_pages_workflow.png)
+![github pages workflow](https://cdn.hackclub.com/01a2b5bd-dbec-7d0b-979d-5e0fc354af87/github_pages_workflow.png)
 
 After waiting a bit for your site to deploy...
 

@@ -549,7 +549,7 @@ https://www.metmuseum.org/art/collection/search?showOnly=highlights&sortOrder=as
 
 Let's take a look at a real one
 
-![Cross Guard Sample Image](https://web.archive.org/web/20230620081449id_/https://swordencyclopedia.com/wp-content/uploads/2023/06/Crossguard-Sword-Title-1024x640.jpg)
+![Cross Guard Sample Image](https://cdn.hackclub.com/01a2b5be-4049-7482-9c97-80999335b174/Crossguard-Sword-Title-1024x640.jpg)
 
 (David Mickov, 6-7-2023, "The Different Crossguard Sword Types and Styles From Europe • Sword Encyclopedia," Sword Encyclopedia, https://swordencyclopedia.com/crossguard-sword/)
 

@@ -27,7 +27,7 @@ You'll see three driver chips over and over:
 - **ST7789:** 1.3-2.4" screens, 240x240 or 240x320, often IPS (colours look right from any angle).
 - **ILI9341:** 2.4-2.8" screens, 240x320, often with a resistive touch layer on top.
 
-![A 2.2 inch ILI9340C TFT breakout on a breadboard showing a clock and temperature](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/tft-1.jpg)
+![A 2.2 inch ILI9340C TFT breakout on a breadboard showing a clock and temperature](https://cdn.hackclub.com/01a2b5bd-ad8b-749f-8b3f-82c88af6c3c1/tft-1.jpg)
 *Photo: AaltoFablab, CC BY 2.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Arduino_2,2%22_TFT_display_(20679950896).jpg)*
 
 Look at the pin labels on the left of that board: BL, SCK, MISO, MOSI, CS, RST, D/C, VIN, GND. That's the whole interface.
@@ -36,12 +36,12 @@ Look at the pin labels on the left of that board: BL, SCK, MISO, MOSI, CS, RST, 
 
 Every pixel is three tiny liquid-crystal shutters: red, green and blue. A thin-film transistor (the "TFT") sits behind each one and sets how much light gets through.
 
-![Macro photo of an LCD showing rows of red, green and blue subpixels](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/tft-2.jpg)
+![Macro photo of an LCD showing rows of red, green and blue subpixels](https://cdn.hackclub.com/01a2b5bd-ae18-7016-9ced-82237fc8bd67/tft-2.jpg)
 *Photo: Politelyinsulting, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LCD_subpixels.jpg)*
 
 The crystals don't make light. A white LED backlight shines through from behind. On small TFTs it's usually 1-4 LEDs along one edge, spread out by a plastic light guide.
 
-![An LCD TV with its pixel layer removed, showing LEDs glowing along the top and bottom edges](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/tft-3.jpg)
+![An LCD TV with its pixel layer removed, showing LEDs glowing along the top and bottom edges](https://cdn.hackclub.com/01a2b5bd-aec2-774d-8099-c3619361f278/tft-3.jpg)
 *Photo: RobertKuhlmann, CC BY-SA 3.0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LCD-Hintergrundbeleuchtung_mit_Edge-LEDs.JPG)*
 
 That's a TV, but your 2" screen is built the same way. A 2.8" ILI9341 panel has 4 white LEDs at about 3.2 V that share up to 60 mA. **Never power the backlight straight from a GPIO pin unless the module has a transistor for it.**
@@ -145,7 +145,7 @@ For touch, some resistive touch layers give you 4 raw pads (X+, X-, Y+, Y-) to r
 
 **Bare panels (advanced).** A bare panel's flex cable slides into an FPC connector. Adafruit's EYESPI standard uses 18 pins at 0.5 mm pitch, and KiCad has a matching footprint: `Connector_FFC-FPC:Hirose_FH12-18S-0.5SH_1x18-1MP_P0.50mm_Horizontal`. Use the panel's datasheet, not the driver chip's, and triple-check pin count and pitch.
 
-![A white flex-cable connector on a green circuit board](https://raw.githubusercontent.com/hackclub/halflife/main/public/art/starters/displays/tft-4.jpg)
+![A white flex-cable connector on a green circuit board](https://cdn.hackclub.com/01a2b5bd-af5d-7633-bc81-cae36254bce1/tft-4.jpg)
 *Photo: Evan-Amos, Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nintendo-Game-Boy-Color-Motherboard-screen_conector_flex_(cropped).jpg)*
 
 Bare panels also expose the backlight LEDs directly (LEDA anode, LEDK cathodes). Feed LEDA from 5 V through a resistor and switch LEDK to ground with a `Transistor_FET:AO3400A` N-channel MOSFET. For about 40 mA: (5 V - 3.2 V) / 0.04 A = 45 Ω, so use 47 Ω.
