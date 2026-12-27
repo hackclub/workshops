@@ -22,7 +22,7 @@ We will learn how the Seven Segment Display Interface for Arduino works.
 
 Here you can find the whole working model.
 
-![The finished circuit: an Arduino Uno wired through seven resistors to a seven segment display, with a push button](https://web.archive.org/web/20250921043621id_/https://cloud-9sltbj02f.vercel.app/1final_circuit.png)
+![The finished circuit: an Arduino Uno wired through seven resistors to a seven segment display, with a push button](./seven-segment-display-1final-circuit-450c.png)
 
 
 ## Setup
@@ -31,7 +31,7 @@ We are going to use Tinkercad's interactive circuit builder, which is terrific. 
 
 Go ahead and create an account in [tinkercad](https://tinkercad.com)
 
-![The Tinkercad home page](https://web.archive.org/web/20250921043621id_/https://cloud-9sltbj02f.vercel.app/0tinkercad.png)
+![The Tinkercad home page](./seven-segment-display-0tinkercad-f970.png)
 
 
 You will be redirected to the `Dashboard`.
@@ -44,7 +44,7 @@ Just click on the name at the top left and rename your project.
 
 You will see something like this 👇 with all the components on the right side.
 
-![An empty Tinkercad circuit, with the list of components on the right](https://web.archive.org/web/20250921043621id_/https://cloud-9sltbj02f.vercel.app/2project.png)
+![An empty Tinkercad circuit, with the list of components on the right](./seven-segment-display-2project-7bab.png)
 
 
 After setting up, let's start tinkering.🚀
@@ -60,7 +60,7 @@ After setting up, let's start tinkering.🚀
 
 The first part we'll use in our project is a seven segment display. A seven segment display is a simple device. It consists of seven LEDs arranged in segments. Hence, the name Seven Segment Display. Each LED Segment is in the shape of a hexagon, and all the seven LEDs are arranged in an "8" like fashion so that it can display digits 0 to 9.
 
-![A seven segment display showing an 8 shape and a dot](https://web.archive.org/web/20250921043621id_/https://cloud-9sltbj02f.vercel.app/47_segment_dis.png)
+![A seven segment display showing an 8 shape and a dot](./seven-segment-display-47-segment-dis-3caf.png)
 
 
 The top five pins are `g`, `f`, `COM`, `a`, and `b`, while the bottom five pins are `e`, `d`, `COM`, `c`, and `dp`. Since it is a common anode display, the COM (common pin) is connected to the Common Collector Voltage.
@@ -134,7 +134,7 @@ The next component is our seven segment display. You can get it by typing the na
 
 So far, our workspace will be looking like this.
 
-![The workspace with an Arduino, a push button, seven resistors and a display, not wired yet](https://web.archive.org/web/20250921043633id_/https://cloud-krdvm0bjz.vercel.app/3components.png)
+![The workspace with an Arduino, a push button, seven resistors and a display, not wired yet](./seven-segment-display-3components-c0b0.png)
 
 
 Wow! you are doing great.
@@ -144,7 +144,7 @@ Let us see how to set the resistance of the resistor to 220 ohms.
 
 After collecting all the seven resistors, click on each of the seven resistors, and you will find the dialogue box, which appears as shown below.
 
-![A resistor's settings, with Resistance set to 220 ohms](https://web.archive.org/web/20250921043633id_/https://cloud-krdvm0bjz.vercel.app/6changing_resistance.png)
+![A resistor's settings, with Resistance set to 220 ohms](./seven-segment-display-6changing-resistance-e048.png)
 
 
 In the `Resistance` tab, you can set the resistance value of your own, and the tab next to it is the `unit`, which is a dropdown used to set the resistance unit.
@@ -170,7 +170,7 @@ Drag the wire from the end of the resistor to the respective pin and drop it the
 
 Connect terminal 1a of the push button to the ground, which is represented as `gnd` on the digital side of the Arduino. Next, connect the terminal 2a to PIN 12 of the Arduino in the same way.
 
-![The push button wired to the Arduino as well](https://web.archive.org/web/20250921043634id_/https://cloud-krdvm0bjz.vercel.app/5step-1.png)
+![The push button wired to the Arduino as well](./seven-segment-display-5step-1-41c9.png)
 
 
 Now the time has come to connect the seven segment display to the Arduino board. You will find the seven segment display port number when you take your mouse pointer near the respective port. To begin, connect the `g` port of the seven segment display to the other end port of the resistor, connected to the `5` pin of Arduino.

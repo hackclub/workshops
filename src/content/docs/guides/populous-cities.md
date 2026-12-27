@@ -41,7 +41,7 @@ First, delete the `styles.css` file from your project as we won't need much CSS 
 
 Now let's install the 2 dependencies, namely `leaflet` and `react-leaflet` into your project. To do this, simply search for those dependencies in the left column and install it by selecting it.
 
-![The dependency search, with leaflet and react-leaflet in the results](https://web.archive.org/web/20250921043622id_/https://cloud-j0qh8nov4.vercel.app/1image.png)
+![The dependency search, with leaflet and react-leaflet in the results](./populous-cities-1image-d393.png)
 
 
 
@@ -94,7 +94,7 @@ Learn more about the [`MapContainer component`](https://react-leaflet.js.org/doc
 
 You'll be able to see a basic map container rendered on the browser!
 
-![The page title above an empty grey map with zoom buttons](https://web.archive.org/web/20250921043622id_/https://cloud-6du06y3zt.vercel.app/1image.png)
+![The page title above an empty grey map with zoom buttons](./populous-cities-1image-6ef9.png)
 
 
 Next we’ll add a TileLayer inside our `MapContainer`. It is used to load and display tile layers of the map using a specific tile url.
