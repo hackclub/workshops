@@ -32,7 +32,7 @@ Once you're done verifying your phone number, select Products > Programmable SMS
 
 Feel free to skip steps for adding teammates—you won't need that for now.
 
-You must now take note of some authentication keys you'll need for building the WhatsApp bot 👇
+Your project has an Account SID and an Auth Token. You don't need them for this bot, because it only answers messages. If you want it to send messages on its own later, this is where they are. Never share the token 👇
 
 ![Project dashbaord with authorization tokens highlighted](https://cdn.hackclub.com/01a29d4e-396c-7a78-aa98-e44109f72c7c/5auth_token.png)
 
@@ -44,26 +44,43 @@ The final step—[set up your WhatsApp Sandbox](https://www.twilio.com/console/s
 
 ## 🚀 Getting Started
 
-So that we don't spend too much time on setup, I've created an environment (with repl.it!) you can use within your browser. Head over [here](https://repl.it/@jajoosam/wikibot-start), and wait for a couple of seconds to fork it.
+[Set up a Node.js project](/guides/place-to-code/#nodejs) on your own computer, and add the two packages we need:
 
-Next, open up `server.js` and put in your Account SID and Auth Token, on lines `7` and `8`
-
-```js
-const accountSid = 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' // Account SID
-const authToken = 'XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX' // Auth Token
+```sh
+npm install express twilio
 ```
 
-You can see, this environment already has dependencies installed, and an `express` server set up. We still need to give Twilio a URL to send incoming messages to, though 🔗
+Then create a file called `server.js`:
+
+```js title="server.js"
+const express = require('express')
+const { MessagingResponse } = require('twilio').twiml
+
+const app = express()
+app.use(express.urlencoded({ extended: false }))
+
+// Our webhook handler goes here
+
+app.listen(3000, () => console.log('Listening on port 3000'))
+```
+
+This is an `express` server, and it can read the messages Twilio sends. Run it with `node server.js`. When you change your code, stop it with <kbd>Ctrl</kbd>+<kbd>C</kbd> and run it again.
+
+We still need to give Twilio a URL to send incoming messages to, though 🔗
 
 Let's go back to the [WhatsApp Sandbox](https://www.twilio.com/console/sms/whatsapp/sandbox), and put in a webhook URL for incoming messages.
 
 ![Image of a webhook URL](https://cdn.hackclub.com/01a29d4e-4506-7c8d-9eb5-81db05476ed1/2sandbox_webhook_url.png)
 
-This URL must be what you see on the preview panel of your [repl.it](http://repl.it) project + `/incoming`
+Twilio can't reach your computer directly, so we need a tunnel: a public address that passes everything on to your server. [cloudflared](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/) makes one for free, without an account. Install it, and run this in a second terminal while your server is running:
 
-![Code in a code editor](https://cdn.hackclub.com/01a29d4e-4c96-7f24-8404-a99d1dff2697/3replit_url.png)
+```sh
+cloudflared tunnel --url http://localhost:3000
+```
 
-We can now finally read messages that are sent to the bot. Add a simple `console.log()` in your webhook handler 👇
+It prints an address that ends in `trycloudflare.com`. The webhook URL is that address + `/incoming`. You get a new address every time you start the tunnel, so update it in the sandbox when that happens.
+
+We can now finally read messages that are sent to the bot. Add a webhook handler with a simple `console.log()` 👇
 
 ```js
 app.post('/incoming', (req, res) => {
@@ -71,7 +88,7 @@ app.post('/incoming', (req, res) => {
 })
 ```
 
-When you send a message to your bot, you should be able to see something like this in your repl.it console 👨‍💻
+When you send a message to your bot, you should be able to see something like this in your terminal 👨‍💻
 
 ![Console output of a program running](https://cdn.hackclub.com/01a29d4e-56cb-7534-99c8-927167a43f4a/6app_running.png)
 
@@ -94,53 +111,41 @@ DuckDuckGo has an amazing, free instant answer API. It takes in a query and retu
 
 A few examples 👉 [Wikipedia](https://api.duckduckgo.com/?skip_disambig=1&format=json&pretty=1&q=Wikipedia), [MacBook Pro](https://api.duckduckgo.com/?skip_disambig=1&format=json&pretty=1&q=MacBook%20Pro), [Twilio](https://api.duckduckgo.com/?skip_disambig=1&format=json&pretty=1&q=Twilio)
 
-I spent some time creating a decent parser which usually returns information from this API. Try pasting this code in your [repl.it](http://repl.it) project, and your [console](https://dsh.re/f7477c) should have stuff about Trump in it 😛
+I spent some time creating a decent parser which usually returns information from this API. Try saving this code as `test.js` and run it with `node test.js`. Your terminal should tell you about raccoons 😛
 
-```js
+```js title="test.js"
 const base =
-  'https://api.duckduckgo.com/?skip_disambig=1&format=json&pretty=1&q='
-const query = 'Donald Trump'
+  'https://api.duckduckgo.com/?skip_disambig=1&format=json&q='
 
-request(base + query, (error, response, body) => {
-  body = JSON.parse(body)
-  if (body['Abstract'] == '') {
-    body['Abstract'] = body['RelatedTopics'][0]['Text']
-  }
-  const msg = body['Heading'] + '\n\n' + body['Abstract']
-  console.log(msg)
-})
+async function lookUp(query) {
+  const response = await fetch(base + encodeURIComponent(query))
+  const body = await response.json()
+  const text = body.Abstract || body.RelatedTopics[0]?.Text
+  if (!text) return "Sorry, I couldn't find anything about that."
+  return body.Heading + '\n\n' + text
+}
+
+lookUp('Raccoon').then(console.log)
 ```
 
-Pretty straight forward, right? 😄
+Pretty straight forward, right? 😄 `encodeURIComponent` makes sure that spaces and other special characters survive the trip. If there's no summary, we use the first related topic, and if there isn't one of those either, we say so.
 
 ## 🛠️ Putting it all together
 
-To make our actual bot, all we need to do is get the query from our request—which we can get as `req.body.Body`—and use `twmil` to send across the data we collected in `msg`
+To make our actual bot, copy `base` and the `lookUp` function into `server.js`. All we need to do now is get the query from our request, which we can get as `req.body.Body`, and use `twiml` to send back what `lookUp` found
 
 ```js
-app.post('/incoming', (req, res) => {
+app.post('/incoming', async (req, res) => {
   const twiml = new MessagingResponse()
-  const base =
-    'https://api.duckduckgo.com/?skip_disambig=1&format=json&pretty=1&q='
-  const query = req.body.Body
-
-  request(base + query, (error, response, body) => {
-    body = JSON.parse(body)
-
-    if (body['Abstract'] == '') {
-      body['Abstract'] = body['RelatedTopics'][0]['Text']
-    }
-
-    const msg = twiml.message(body['Heading'] + '\n\n' + body['Abstract'])
-    res.writeHead(200, { 'Content-Type': 'text/xml' })
-    res.end(twiml.toString())
-  })
+  twiml.message(await lookUp(req.body.Body))
+  res.writeHead(200, { 'Content-Type': 'text/xml' })
+  res.end(twiml.toString())
 })
 ```
 
 You now have a fully-functioning WhatsApp bot! Send anything you want to know about your bot 🤖 and you should see it respond super fast 💬 ⚡
 
-Adding welcome messages and a little formatting is quite simple, look at the final [repl](https://repl.it/@jajoosam/wikibot) to see how I did it 👨‍💻
+Adding welcome messages and a little formatting is quite simple, look at [my own bot](https://github.com/jajoosam/wikibot) to see how I did it 👨‍💻
 
 ## 🔗 Sharing the bot
 
@@ -161,9 +166,8 @@ Now that you know how to build a bot on WhatsApp, try sending notifications to y
 Here are some you can play with 👇
 
 - [QOTD API](https://favqs.com/api/qotd) (Gives you a new quote everyday)
-- [Jokes API](https://08ad1pao69.execute-api.us-east-1.amazonaws.com/dev/random_joke) (Warning: jokes are **bad**)
+- [Jokes API](https://icanhazdadjoke.com/api) (Warning: jokes are **bad**)
 - [Chuck Norris](https://api.chucknorris.io/jokes/random) (Jokes on _American Rajinikanth_)
-- [Tronald Dump API](https://api.tronalddump.io/random/quote) (Stupid things Donald Trump has said)
 - [Datamuse API](https://www.datamuse.com/api) (A super cool API to find meaningful/rhyming words with specific criteria)
 
-All code for my WikiBot is on [GitHub](https://github.com/jajoosam/wikibot), feel free to refer to it ✨
+The code for my own WikiBot, which is a little different, is on [GitHub](https://github.com/jajoosam/wikibot), feel free to refer to it ✨

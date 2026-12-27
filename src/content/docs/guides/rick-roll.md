@@ -14,11 +14,7 @@ time: "45 minutes"
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
-_This workshop requires advance preparation by a club leader. If you are a club leader, [click here](https://workshops.hackclub.com/preview/main/rick_roll_leader) to view the preparation steps._
+_This workshop requires advance preparation by a club leader. If you are a club leader, [click here](/guides/rick-roll-leader/) to view the preparation steps._
 
 [![Person with an open mouth, singing](https://cdn.hackclub.com/01a2b495-1874-72bc-b229-07d7df97e3f6/0.jpg)](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
@@ -26,17 +22,21 @@ Rickrolling has been around since the early days of the Internet. But have you e
 
 ## Getting started
 
-Nexmo is a service that provides easy-to-use phone APIs—SMS, voice, etc. If you’ve ever heard of Twilio, it’s a lot like that. We’re going to use the Nexmo Voice API to place a call and play an audio stream of Never Gonna Give You Up.
+Nexmo is a service that provides easy-to-use phone APIs: SMS, voice, and so on. If you've ever heard of Twilio, it's a lot like that. It's called [Vonage](https://developer.vonage.com) these days, so that's the name you'll see in the code. We're going to use its Voice API to place a call and play an audio stream of Never Gonna Give You Up.
 
-Start a new Node.js project in an online code editor, such as [vscode.dev](https://vscode.dev).
+[Set up a Node.js project](/guides/place-to-code/#nodejs) on your own computer, then add the package that talks to Vonage, by running this in the terminal:
+
+```sh
+npm install @vonage/server-sdk
+```
 
 The first thing we need to do is authenticate with the Nexmo API. Your club leader should have created an account for your club and generated an API key, API secret, Application ID, and a private key stored as a file.
 
 We use environment variables to make sensitive details in our code private. Environment variables are essentially “secret” variables: the server knows what they are, but they’re not in the code for anyone to see.
 
-Environment variables are stored in a `.env` file. In order to keep the contents of the file private, `.env` files on repl.it are only visible to you, and are hidden from anyone else who sees your code. We use `process.env.ENV_VARIABLE_NAME` to refer to environment variables in code.
+Environment variables are stored in a `.env` file. In order to keep the contents of the file private, never share it or put it on GitHub. We use `process.env.ENV_VARIABLE_NAME` to refer to environment variables in code.
 
-Let’s create a `.env` file and store the credentials we need for authenticating with Nexmo. Once you’ve created a new `.env.` file, get the API key, API secret, and Application ID from your club leader and add them to the file:
+Let’s create a `.env` file and store the credentials we need for authenticating with Nexmo. Once you’ve created a new `.env` file, get the API key, API secret, and Application ID from your club leader and add them to the file:
 
 ```
 API_KEY=aPIkEyFrOmYouRcLuBLeaDEr
@@ -46,34 +46,32 @@ APP_ID=application-id-from-your-club-leader
 
 ## Setting up Nexmo
 
-Navigate back to the `index.js` file and import the Nexmo npm package:
+Navigate back to the `index.js` file and import the Vonage package:
 
 ```js
-const Nexmo = require('nexmo')
+const { Vonage } = require('@vonage/server-sdk')
 ```
 
-Next, let’s create a new instance of Nexmo and pass in the API credentials we stored in the `.env` file.
+Next, let’s create a new instance of Vonage and pass in the API credentials we stored in the `.env` file.
 
 ```js
-const Nexmo = require('nexmo')
+const { Vonage } = require('@vonage/server-sdk')
 
-const nexmo = new Nexmo({
+const vonage = new Vonage({
   apiKey: process.env.API_KEY,
   apiSecret: process.env.API_SECRET,
   applicationId: process.env.APP_ID,
-  privateKey: 'private.key'
+  privateKey: './private.key'
 })
 ```
 
-We're almost done. The final step before we can start using Nexmo is to upload the private key.
+We're almost done. The last thing Vonage needs is the private key.
 
-Instead of offering a private key in plain text, Nexmo saves private keys in a file called `private.key` that you have to upload to the server your app is being hosted on.
+Instead of offering a private key in plain text, Nexmo saves it in a file called `private.key`.
 
-Obtain the `private.key` file from your club leader and download it to your computer. Then, upload the file to repl.it by clicking on the three dots at the top left of your screen and clicking “Upload file”.
+Obtain the `private.key` file from your club leader and put it in your project folder, next to `index.js`. Like `.env`, it stays off GitHub.
 
-![Dropdown menu for uploading files in repl.it](https://cdn.hackclub.com/01a28ff0-6096-7805-a30d-5f083e5c7045/1upload-file.jpg)
-
-Once your `private.key` file is uploaded, you’re all set to start making calls!
+Once your `private.key` file is there, you’re all set to start making calls!
 
 ## Making a call
 
@@ -118,28 +116,30 @@ const ncco = [
 
 Awesome! Now that we’ve given Nexmo instructions for a call, it’s time to place a call.
 
-Nexmo calls are created with `nexmo.calls.create`. Here’s what creating a call with Nexmo looks like:
+Calls are created with `vonage.voice.createOutboundCall`. Here’s what creating a call with Nexmo looks like:
 
 ```js
-nexmo.calls.create({
+vonage.voice.createOutboundCall({
   to: [{ type: 'phone', number: 'PHONE_NUMBER' }],
   from: { type: 'phone', number: 'NEXMO_PHONE_NUMBER' },
   ncco
 })
+  .then((call) => console.log(call))
+  .catch((error) => console.error(error))
 ```
 
 We’re ready to rickroll! Add the above code block at the bottom of your `index.js` file. Replace `PHONE_NUMBER` with your phone number and `NEXMO_PHONE_NUMBER` with the number your club leader provides you with.
 
-Your entire `script.js` file should now look like this:
+Your entire `index.js` file should now look like this:
 
 ```js
-const Nexmo = require('nexmo')
+const { Vonage } = require('@vonage/server-sdk')
 
-const nexmo = new Nexmo({
+const vonage = new Vonage({
   apiKey: process.env.API_KEY,
   apiSecret: process.env.API_SECRET,
   applicationId: process.env.APP_ID,
-  privateKey: 'private.key'
+  privateKey: './private.key'
 })
 
 const ncco = [
@@ -151,14 +151,16 @@ const ncco = [
   }
 ]
 
-nexmo.calls.create({
+vonage.voice.createOutboundCall({
   to: [{ type: 'phone', number: 'PHONE_NUMBER' }],
   from: { type: 'phone', number: 'NEXMO_PHONE_NUMBER' },
   ncco
 })
+  .then((call) => console.log(call))
+  .catch((error) => console.error(error))
 ```
 
-When you run your repl, you should receive a call from Nexmo, and Never Gonna Give You Up should start playing!
+Run it with `node --env-file=.env index.js`. You should receive a call from Nexmo, and Never Gonna Give You Up should start playing!
 
 ## Hacking
 

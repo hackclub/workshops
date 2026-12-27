@@ -16,10 +16,6 @@ imported: true
 last_checked: 2026-12-19
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Are you a beginner in JavaScript and don't know where to get started? If yes, you're in the right place! Being a beginner in coding and having to learn the fundamentals can be very painful—but the best way to learn is to make fun, simple projects! In this workshop, you'll build an app that uses web APIs to get the weather for any city.
 
 Here's what the final version looks like:
@@ -40,11 +36,7 @@ If you don't know any of the above, don't worry! This workshop will guide you th
 
 We're going to be using an online code editor for this workshop, such as [vscode.dev](https://vscode.dev).
 
-Start by creating a new HTML/CSS project.
-
-You should see three files: `index.html`, `style.css`, and `script.js`.
-
-![repl.it screen](https://cdn.hackclub.com/01a29051-31fe-74d3-9625-ae5bdc78f5fb/0screenshot_from_2020-10-26_14-54-39.png)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## 3. Making a skeleton of the app
 
@@ -206,7 +198,7 @@ If you want to customize the color, you can use W3School's [HTML Color Picker](h
 We will set the display value as `flex` because `flex` enables you to align your items perfectly to the center without using float or positioning.
 Also, we will add `font-size`, `line-height` and `font-family` for styling the text inside our body.
 
-Navigate to the `style.css` file in your repl and add:
+Navigate to the `style.css` file and add:
 
 ```css
 body {
@@ -608,7 +600,7 @@ function showWeather(details) {
 
 Yippee! We have now finished coding our weather app and the App is ready to be used.
 
-To see the result, click the green `Run` button at the top of your repl.
+To see the result, save your files and look at your page.
 
 ![app](https://cdn.hackclub.com/01a28ff3-1d87-7ea3-a84b-903b60a849dc/0repl.gif)
 

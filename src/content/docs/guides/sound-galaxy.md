@@ -20,17 +20,67 @@ Sound visualization is one of the coolest things that modern-day web development
 
 In this workshop, you’re going to create a galaxy out of shimmering particles that expand and move based on microphone input, in less than 50 lines of code.
 
-[Link to demo](https://sound-galaxy--techbug2012.repl.co)
-
 ## Getting started
 
 We’re going to be using [p5.js](https://p5js.org), a JavaScript library for creative coding, to make this project. This project requires two separate p5.js libraries: `p5.js` and `p5.sound.js`.
 
-Get started from the starter project by [clicking here](https://repl.it/@TechBug2012/sound-galaxy-starter). Once your project spins up, navigate to the `index.html` file. Then, just before the end of your `<head>` tag, import these two libraries:
+You need four files: `index.html`, `style.css`, `script.js` and `galaxyManager.js`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer. Leave `script.js` empty for now, and copy these into the others:
+
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Sound galaxy</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <script src="galaxyManager.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+```css title="style.css"
+body {
+  margin: 0;
+  overflow: hidden;
+}
+```
+
+```js title="galaxyManager.js"
+let particles = []
+
+// Make 1024 particles, each at a random place on the screen
+function positionParticles() {
+  for (let i = 0; i < 1024; i++) {
+    let position = createVector(random(width), random(height))
+    particles.push(new Particle(position))
+  }
+}
+
+// Draw every particle
+function drawParticles() {
+  for (let particle of particles) {
+    particle.draw()
+  }
+}
+
+// Update every particle with its own part of the sound, then draw it
+function updateParticles(spectrum) {
+  for (let i = 0; i < particles.length; i++) {
+    let energy = spectrum[i] / 255 // from 0 (silent) to 1 (loud)
+    particles[i].update(energy)
+    particles[i].draw()
+  }
+}
+```
+
+Then, just before the end of your `<head>` tag in `index.html`, import the two p5.js libraries:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/p5@1.0.0/lib/p5.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/p5@1.0.0/lib/addons/p5.sound.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/addons/p5.sound.min.js"></script>
 ```
 
 Great! Now that we’ve imported p5, we’re ready to start writing JavaScript.
@@ -101,12 +151,13 @@ let Particle = function (position) {}
 
 This is how [objects](https://www.w3schools.com/js/js_objects.asp) are created in JavaScript. If we want to create a new Particle, we would use `let particle = new Particle()`.
 
-We want to give the Particle object a standard set of properties that can be changed for each instance of a Particle. For now, let’s start with `position`, `speed`, and `color`—but think of some other properties that your particles can have!
+We want to give the Particle object a standard set of properties that can be changed for each instance of a Particle. For now, let’s start with `position`, `speed`, `diameter`, and `color`—but think of some other properties that your particles can have!
 
 ```js
 let Particle = function (position) {
   this.position = position
   this.speed = createVector(0, 1)
+  this.diameter = 6
   this.color = [random(0, 255), random(0, 255), random(0, 255)]
 }
 ```
@@ -115,9 +166,10 @@ Here, we’re setting:
 
 - `position` to a position given to the Particle when it’s created
 - `speed` to 0 in the x direction and 1 in the y direction
+- `diameter` to 6 pixels
 - `color` to a random [RGB](https://www.w3schools.com/colors/colors_rgb.asp) color.
 
-Now that we've created our Particle object, let’s create a bunch of particles and randomly distribute them across our screen. The starter project you started with comes with a handy `galaxyManager`, which gives you a few functions to easily manage your galaxy with. The `positionParticles()` function creates an array of 1024 particles at random places on your screen. Let's add this function to the bottom of `setup()`.
+Now that we've created our Particle object, let’s create a bunch of particles and randomly distribute them across our screen. The `galaxyManager.js` file you copied gives you a few functions to easily manage your galaxy with. The `positionParticles()` function creates an array of 1024 particles at random places on your screen. Let's add this function to the bottom of `setup()`.
 
 ```js
 function setup() {
@@ -144,16 +196,17 @@ Let’s go back to our `Particle` object and write a [method](https://www.w3scho
 let Particle = function (position) {
   this.position = position
   this.speed = createVector(0, 1)
+  this.diameter = 6
   this.color = [random(0, 255), random(0, 255), random(0, 255)]
 
   this.draw = function () {
-    circle(this.position.x, this.position.y, this.diameter)
     fill(this.color)
+    circle(this.position.x, this.position.y, this.diameter)
   }
 }
 ```
 
-The `draw` method that we just added creates a circle at the `x` and `y` coordinates of the particle and fills it with the color assigned to it. Now, instead of being an abstract idea, a Particle is a randomly-colored circle.
+The `draw` method that we just added picks the color assigned to the particle, and creates a circle in it at the particle's `x` and `y` coordinates. Now, instead of being an abstract idea, a Particle is a randomly-colored circle.
 
 Now, if we wanted to draw a Particle called `awesomeParticle` at the top left corner of the screen, we could do it with `awesomeParticle.draw()`.
 
@@ -167,7 +220,7 @@ function draw() {
 
 `drawParticles()` is another function offered by the galaxy manager that calls the `draw` method on every instantiated particle.
 
-If you run your repl now, you should see this:
+If you open your page now, you should see this:
 
 ![Colorful particles randomly scattered on a white canvas](https://cdn.hackclub.com/01a29d4a-116e-7812-b975-0c6ff8bd1121/1draw.png)
 
@@ -223,6 +276,14 @@ updateParticles(spectrum)
 
 This runs p5’s Fast Fourier Transform algorithm and updates each particle accordingly using another handy function from the galaxy manager.
 
+One last thing. Browsers only let a page use sound after somebody clicks on it. Add this function to the bottom of `script.js`, which p5 runs on every click:
+
+```js
+function mousePressed() {
+  userStartAudio()
+}
+```
+
 Congratulations! You did it! Here’s what your entire `script.js` file should now look like:
 
 ```js
@@ -231,10 +292,11 @@ let fft
 let Particle = function (position) {
   this.position = position
   this.speed = createVector(0, 1)
+  this.diameter = 6
   this.color = [random(0, 255), random(0, 255), random(0, 255)]
   this.draw = function () {
-    circle(this.position.x, this.position.y, this.diameter)
     fill(this.color)
+    circle(this.position.x, this.position.y, this.diameter)
   }
   this.update = function (energy) {
     this.position.y += this.speed.y * energy * 10
@@ -263,16 +325,19 @@ function draw() {
   let spectrum = fft.analyze()
   updateParticles(spectrum)
 }
+
+function mousePressed() {
+  userStartAudio()
+}
 ```
 
-Run your repl now, then **open it in a new window** by clicking the window button at the top right corner. Make sure the page has access to your microphone, then click once on the screen. You should start seeing a shimmering galaxy that you can control with your voice!
+Refresh your page. Make sure the page has access to your microphone, then click once on the screen. You should start seeing a shimmering galaxy that you can control with your voice!
 
 ## Hacking
 
 There are endless ways to make this project completely your own! Go back through your code and look for anything that can be played with. Try changing the default values of your Particles, playing with the numbers in the `update` method, and think of ways you can add to this to make it even better!
 
-Here are some examples of projects that stem from this project but take it even further:
+Here are some ideas that take it even further:
 
-- **Raining particles**: [Demo](https://observant-wild-sunspot.glitch.me) [Code](https://glitch.com/edit/#!/observant-wild-sunspot)
-- **Raining particles 2**: [Demo](https://icy-married-crabapple.glitch.me) [Code](https://glitch.com/edit/#!/icy-married-crabapple)
-- **Using mp3 files as input**: [Demo](https://sound-viz-song-2--techbug2012.repl.co) [Code](https://repl.it/@TechBug2012/sound-viz-song-2)
+- **Raining particles**: make every particle a thin, tall line that falls faster when it's loud.
+- **An mp3 as input**: load a song with `loadSound()` in a `preload()` function, and pass it to `fft.setInput()` in place of the microphone.

@@ -13,21 +13,23 @@ time: "1.5-2 hours"
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different. Glitch no longer hosts projects, so use another host, such as [GitHub Pages](https://pages.github.com), where it mentions Glitch.
-:::
-
 _(Note: this workshop assumes you have the React/Next.js skills explained in the Next.js Starter workshop.)_
 
 For your Next(.js) steps, we’re building a personal dashboard with React & Next.js that shows weather, news headlines, & whatever else you want. Let’s get going!
 
 ![Project preview screenshot](https://cdn.hackclub.com/01a28fec-e539-7af6-93c9-8721dc46fcf6/0project.png)
 
-**See the live demo**
-
 ## Getting started
 
-To get started, create a new Node project on the code editor of your choice, with three dependencies: `next`, `react`, & `react-dom`.
+To get started, install [Node.js](/guides/place-to-code/#nodejs) on your own computer. Then open a terminal in an empty folder and run:
+
+```sh
+npm init -y
+npm install next react react-dom
+npm pkg set scripts.dev="next dev"
+```
+
+Make a folder called `pages` with a file called `index.js` in it, and a folder called `components` next to `pages`. Then start your site with `npm run dev` and open `http://localhost:3000`.
 
 Remember, `pages/index.js` is the most important file. Whatever is returned by `export default () => (…)` gets rendered on your homepage.
 
@@ -55,7 +57,7 @@ Go sign up for an [News API key](https://newsapi.org/). After signing up, you’
 
 ## Fetching the weather
 
-First, let’s make a Weather component. Click ”New File,” then enter `components/weather.js`.
+First, let’s make a Weather component. Make a new file, `components/weather.js`.
 
 Let’s get started: (be sure to replace the key with your Open Weather key)
 
@@ -93,15 +95,12 @@ export default () => (
 
 Check out the preview—our components are working!
 
-We need a way to fetch the weather data from Dark Sky now. Luckily, there’s a handy library called [`isomorphic-unfetch`](https://www.npmjs.com/package/isomorphic-unfetch) to make it easy.
-
-Click “Packages” in the sidebar, then type in `isomorphic-unfetch`. Click and install it. In the terminal in the corner, you can see repl.it installing the library for you.
+We need a way to fetch the weather data from Open Weather now. Luckily, every browser comes with a function for exactly that, called [`fetch`](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch).
 
 Before we can add the fetching itself, we’ll need to show that data is loading. head back to `components/weather.js`:
 
 ```js
 import React, { Component } from 'react'
-import fetch from 'isomorphic-unfetch'
 
 const API_KEY = '…'
 
@@ -129,7 +128,6 @@ Now, when the component “mounts” (is initialized on the page), let’s fetch
 
 ```js
 import React, { Component } from 'react'
-import fetch from 'isomorphic-unfetch'
 
 const API_KEY = '…'
 
@@ -201,7 +199,6 @@ We’ll be using the News API now, with a very similar structure to the Weather 
 
 ```js
 import React, { Component } from 'react'
-import fetch from 'isomorphic-unfetch'
 
 const API_KEY = '…'
 
@@ -273,7 +270,6 @@ We’ve got the basics of our news headlines. Let’s make it look incredible. T
 
 ```js
 import React, { Component } from 'react'
-import fetch from 'isomorphic-unfetch'
 
 const API_KEY = '…'
 

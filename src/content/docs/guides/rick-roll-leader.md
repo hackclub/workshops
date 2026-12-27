@@ -14,11 +14,7 @@ imported: true
 finish: false
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
-The Rickroll workshop uses an API service called Nexmo. If you've heard of Twilio, it's a lot like that. We're using Nexmo for this workshop instead of Twilio because Nexmo doesn't require a credit card to sign up (unlike Twilio), authenticating an entire club with Nexmo is easier than with Twilio, and Nexmo's API is easier to use than Twilio's (at least for the purposes of this workshop).
+The Rickroll workshop uses an API service called Nexmo. It has since been renamed to [Vonage](https://developer.vonage.com), so the pages you see will carry that name and look a little different from the pictures here. Check its current free credit and prices before your meeting. If you've heard of Twilio, it's a lot like that. We're using Nexmo for this workshop instead of Twilio because Nexmo doesn't require a credit card to sign up (unlike Twilio), authenticating an entire club with Nexmo is easier than with Twilio, and Nexmo's API is easier to use than Twilio's (at least for the purposes of this workshop).
 
 The Rickroll workshop assumes club members have API credentials handy so that the workshop stays focused on building and playing around with the API instead of signing up for Nexmo and getting their own API credentials. Your job is to sign up for Nexmo and generate API credentials that you can provide to your club members when you run the workshop. **This takes a bit of time, so make sure you're doing this the night before your meeting at the very latest.**
 
@@ -28,7 +24,7 @@ _Note: you'll be required to provide a valid email address and phone number in o
 
 ![Creating customer journeys through conversations. Engaging experiences that move with your customers. Try it free. Contact Sales.](https://cdn.hackclub.com/01a28ff0-49c0-7699-9fbe-3bb9ecb1d51e/6nexmo.png)
 
-Visit [Nexmo's website](https://nexmo.com) and sign up by clicking on "Try it free".
+Visit [Vonage's developer site](https://developer.vonage.com) and sign up by clicking on "Try it free".
 
 ![Sign up up form with fields for name, email, and password](https://cdn.hackclub.com/01a28ff0-4ced-745a-a124-d7cbf809758c/2signup.png)
 
@@ -68,7 +64,7 @@ Note that during the workshop, your club members will have to format phone numbe
 
 ## Sharing credentials
 
-Now that you have all of the necessary credentials for this workshop, the last thing you need to do is easily share these keys with your club leaders. I recommend writing down the API key, API secret, and App ID, and uploading the `private.key` to a [Notion](https://notion.so) document. Notions sharing links are super long, so you'll have to shorten yours somehow. If link shorteners are blocked in your school, you can fork [@itsmingjie's Airtable-based link shortener](https://github.com/itsmingjie/abls) and host your own version on repl.it.
+Now that you have all of the necessary credentials for this workshop, the last thing you need to do is easily share these keys with your club members. Put the API key, API secret and App ID in a private document only your club can open, with the `private.key` file next to it. Anyone who has them can spend your credit, so take the document down after the meeting.
 
 It's easy to overlook this step, but I highly recommend taking some time right now to make sure your API credentials and private key file are ready to share easily with all of your club members at a moment's notice. You don't want to get stuck in the middle of your meeting because your club members don't have the necessary credentials to complete the workshop.
 
@@ -76,4 +72,4 @@ It's easy to overlook this step, but I highly recommend taking some time right n
 
 That's all you need to do for this workshop! Your club members now have access not only to rickroll themselves, but also [everything else Nexmo's Voice API offers](https://developer.nexmo.com/voice/voice-api/ncco-reference#stream). But keep in mind that this workshop only takes about 10 minutes to complete, and club members may begin looking for more things to hack on. You may want to consider looking into the Nexmo SMS and Conversation APIs and creating separate applications for each one to give your club members access to as many Nexmo capabilities as possible.
 
-[Go to the rickroll workshop](https://workshops.hackclub.com/preview/rick-roll/rick_roll)
+[Go to the rickroll workshop](/guides/rick-roll/)

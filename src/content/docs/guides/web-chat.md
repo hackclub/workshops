@@ -14,22 +14,12 @@ thumbnail: "https://cdn.hackclub.com/01a29d4e-6e91-7227-a4a1-9434e4be4b1b/2cover
 imported: true
 ---
 
-:::note[Set up without Replit]
-The original steps use Replit. You can do the same on your own computer:
-
-1. Install [Deno](https://docs.deno.com/runtime/) 1.x. The imports below are from an old Deno release and do not run unchanged on Deno 2.
-2. Run the server with `deno run --allow-net --allow-read server.ts`, using your server file's name.
-3. Open the address the server listens on in your browser.
-
-Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
-:::
-
 Today, most of us use tons of messaging apps. Whether it's Slack, Whatsapp, Telegram, Hangouts, Discord, Facebook, Instagram, Messenger, Snapchat, Signal, Twitter, or iMessage, different friend circles will use different apps. 
 
 What if we create our *own chat*?!  
 Today, we'll be creating a web chat using [WebSockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) and [Deno](https://deno.land/) (If you've previously used Node.js, check out [this talk](https://www.youtube.com/watch?v=M3BM9TB-8yA) on Deno)
 
-Here's the [final code](https://github.com/khrj/hackclub-workshops/tree/main/showcase/DenoWebsocketChat).
+Here's the [original code](https://github.com/khrj/hackclub-workshops/tree/main/showcase/DenoWebsocketChat). It was written for a very old version of Deno, so its server looks different from the one we'll make.
 
 If you get stuck anywhere in this workshop, feel free to ask me questions! I'm @KhushrajRathod on the [Hack Club Slack](https://hackclub.com/slack/).
 
@@ -41,46 +31,15 @@ You must either:
 OR
 - Know how to Google  
 OR
-- Be willing to learn how to Google (This is not a joke, learning how to use google to get what you want fast is essential while coding. Check out this [workshop](https://workshops.hackclub.com/personal_website/) to make a personal website and level up your google-fu!)
+- Be willing to learn how to Google (This is not a joke, learning how to use google to get what you want fast is essential while coding. Check out this [workshop](/guides/personal-website/) to make a personal website and level up your google-fu!)
 
 ## Part 1: Preparing your environment
-### Preparing repl.it
+### Preparing Deno
 
-Today we'll be using repl.it. Repl.it is an online code editor that we can use so we don't have to download a lot of stuff or resort to _Notepad/TextEdit_. Think of it as Google Docs, but for code (and also much more fun :D).
-
-Follow these steps:
-
-- Open https://repl.it/
-- Click "Sign up"
-
-![Arrow to sign up button on top right](https://cdn.hackclub.com/01a2b495-41b3-7389-88ba-54849d766989/9signup-step1.png)
-
-- Fill in some details
-
-![Arrow to "Username", "Email" and "Password" fields in center of screen](https://cdn.hackclub.com/01a2b495-5383-71c1-905e-dacefc6e187d/0signup-step2.png)
-
-- You now have a Repl.it account! Next, click "New repl"
-
-![Arrow to New repl button on the top left](https://cdn.hackclub.com/01a2b495-6e49-79e2-bf6a-f8d8f119b229/6new-step1.png)
-
-- Search for "Deno" in the search box, click "Deno" and click "Create repl".
-
-
-
-- You now have a Deno repl setup successfully.
-
-#### Repl.it basics
-
-<video muted autoplay loop controls>
-    <source src="https://cdn.hackclub.com/01a2b5bf-6a44-7433-86a4-ea757993225c/0repl.it_basics.mp4" type="video/mp4">
-    <ul>To add a file, click "Add file" in the top left and give it a name</ul>
-    <ul>To write code, simply start typing in the code editor in the center of the screen</ul>
-    <ul>To run code, click Run and refresh your page preview</ul>
-    <ul>To format your code, click "auto-format" in the top-center of the screen</ul>
-    <ul>To reload your page preview, click "Refresh" in the top-center of the screen</ul>
-</video>
-
-- Now, create a new file called `index.html`. This is what everyone will see when they visit your website.
+1. [Install Deno](https://docs.deno.com/runtime/getting_started/installation/) on your own computer.
+2. Make a folder for your chat, and open it in your code editor. If you don't have one yet, get [VS Code](https://code.visualstudio.com).
+3. Create a file called `index.ts`. This will be your server.
+4. Create a new file called `index.html`. This is what everyone will see when they visit your website.
 
 You just finished Part 1!!
 
@@ -112,7 +71,7 @@ The first step to making any UI is to think about how it'll look. Get some paper
 
 ### Adding the HTML
 
-The HTML is the structure of the webpage. We won't be going into too much detail in this section -- to learn more about HTML and CSS, check out [this workshop on making your first website](https://workshops.hackclub.com/personal_website/). Add the following code to your HTML file
+The HTML is the structure of the webpage. We won't be going into too much detail in this section -- to learn more about HTML and CSS, check out [this workshop on making your first website](/guides/personal-website/). Add the following code to your HTML file
 
 ```html
 <!DOCTYPE html>
@@ -278,57 +237,52 @@ Congratulations on making it so far!
 
 ## Programming the server (and frontend Javascript)
 
-> As (at the time of writing) Deno is still in beta @repl.it, you'll want to ignore any errors regarding import, await, and the Deno object.
-
 Let's get started with the server!
 
 - Head over to the `index.ts` file and input the following code
 
-```js
-import { serve } from "https://deno.land/std@0.75.0/http/server.ts"
-
-const server = serve(":8080")
-console.log(`Chat server is running on 8080`)
-
-for await (const req of server) {
-    await req.respond({ status: 200, body: "Server test" })
-}
+```ts title="index.ts"
+Deno.serve({ port: 8080 }, (req) => {
+    return new Response("Server test")
+})
 ```
 
 Explanation:
   - We're creating a http server here so we can serve files and text
-  - The `for await` loop replies to every request (i.e. everytime someone navigates to the server) that is sent to the server
+  - The function runs for every request (i.e. everytime someone navigates to the server) that is sent to the server, and what it returns is the reply
 
-Hit "Run" and you should see "Server test" in the top right of your screen. Next, let's actually serve the frontend we made.
+Run it from your terminal:
 
-```js
-import { serve } from "https://deno.land/std@0.75.0/http/server.ts"
+```sh
+deno run --allow-net --allow-read index.ts
+```
 
-const server = serve(":8080")
-console.log(`Chat server is running on 8080`)
+Deno programs can't do much unless you let them. This one is allowed to use the network and to read files. Open `http://localhost:8080` in your browser and you should see "Server test". Whenever you change `index.ts`, stop the server with <kbd>Ctrl</kbd>+<kbd>C</kbd> and run it again.
 
-for await (const req of server) {
+ Next, let's actually serve the frontend we made.
+
+```ts title="index.ts"
+Deno.serve({ port: 8080 }, (req) => {
+    return serveFile(new URL(req.url).pathname)
+})
+
+async function serveFile(path: string) {
     try {
-        let headers = new Headers()
-        let data
-
-        if (req.url === "/" || req.url === "/index.html") {
-            headers.set("Content-Type", "text/html")
-            data = await Deno.readTextFile("index.html")
-        } else if (req.url === "/styles.css") {
-            headers.set("Content-Type", "text/css")
-            data = await Deno.readTextFile("styles.css")
-        } else if (req.url === "/frontend.js") {
-            headers.set("Content-Type", "text/javascript")
-            data = await Deno.readTextFile("frontend.js")
-        } else {
-            throw 404
+        if (path === "/" || path === "/index.html") {
+            const data = await Deno.readTextFile("index.html")
+            return new Response(data, { headers: { "Content-Type": "text/html" } })
+        } else if (path === "/styles.css") {
+            const data = await Deno.readTextFile("styles.css")
+            return new Response(data, { headers: { "Content-Type": "text/css" } })
+        } else if (path === "/frontend.js") {
+            const data = await Deno.readTextFile("frontend.js")
+            return new Response(data, { headers: { "Content-Type": "text/javascript" } })
         }
-
-        await req.respond({ status: 200, body: data, headers: headers })
-    } catch {
-        await req.respond({ status: 404 })
+    } catch (error) {
+        console.error(error)
     }
+
+    return new Response("Not found", { status: 404 })
 }
 ```
 
@@ -340,49 +294,20 @@ Here's what's happening here:
 
 You should see the UI created earlier. Let's create a websocket that a webpage can connect to:
 
-```js
-import { serve } from "https://deno.land/std@0.75.0/http/server.ts"
-import { acceptWebSocket, WebSocket } from "https://deno.land/std@0.75.0/ws/mod.ts"
-
-const server = serve(":8080")
-console.log(`Chat server is running on 8080`)
-
-for await (const req of server) {
-    try {
-        const { conn, r: bufReader, w: bufWriter, headers } = req
-        let socket = await acceptWebSocket({
-            conn,
-            bufReader,
-            bufWriter,
-            headers,
-        })
-    } catch (error) {
-        try {
-            let headers = new Headers()
-            let data
-
-            if (req.url === "/" || req.url === "/index.html") {
-                headers.set("Content-Type", "text/html")
-                data = await Deno.readTextFile("index.html")
-            } else if (req.url === "/styles.css") {
-                headers.set("Content-Type", "text/css")
-                data = await Deno.readTextFile("styles.css")
-            } else if (req.url === "/frontend.js") {
-                headers.set("Content-Type", "text/javascript")
-                data = await Deno.readTextFile("frontend.js")
-            } else {
-                throw 404
-            }
-
-            await req.respond({ status: 200, body: data, headers: headers })
-        } catch {
-            await req.respond({ status: 404 })
-        }
+```ts title="index.ts"
+Deno.serve({ port: 8080 }, (req) => {
+    if (req.headers.get("upgrade") === "websocket") {
+        const { socket, response } = Deno.upgradeWebSocket(req)
+        return response
     }
-}
+
+    return serveFile(new URL(req.url).pathname)
+})
+
+// serveFile stays the same
 ```
 
-Every time someone vists our page, we'll want to send index.html to them. However, trying to connect to a websocket also counts as a request. For every request that we get, we want to try to parse it as a websocket request. If that fails, then we send the requested file according to the URL. If you hit "Run" now, you should see... no changes. This is because we haven't added any code to connect to our websocket in the frontend yet! 
+Every time someone visits our page, we'll want to send index.html to them. However, trying to connect to a websocket also counts as a request. We can tell them apart by the `upgrade` header: a browser sends it when it wants to turn its request into a websocket. `Deno.upgradeWebSocket` does that, and gives us the `socket` to talk through and a `response` to send back. All other requests get a file. If you run the server and refresh now, you should see... no changes. This is because we haven't added any code to connect to our websocket in the frontend yet! 
 
 Add the following code to `frontend.js`:
 
@@ -390,7 +315,7 @@ Add the following code to `frontend.js`:
 let ws
 
 document.addEventListener("DOMContentLoaded", _ => {
-    ws = new WebSocket(`wss://${window.location.host}`)
+    ws = new WebSocket(`${location.protocol === "https:" ? "wss" : "ws"}://${location.host}`)
     ws.onopen = function (event) {
         console.log("Socket connection is open")
         ws.send(JSON.stringify({
@@ -407,40 +332,33 @@ document.addEventListener("DOMContentLoaded", _ => {
 })
 ```
 
-If you try to run the code you should see... no changes (again 😑). The socket connects to the server but the server doesn't do anything. Add the following code just before `} catch (error) {` in `index.ts`:
+The address starts with `wss` (the secure one) if the page itself is secure, and with `ws` if it isn't, like on your own computer.
 
-```js
-try {
-    handleWs(socket)
-} catch (err) {
-    console.error(`failed to receive frame: ${err}`)
-    if (!socket.isClosed) {
-        await socket.close(1000).catch(console.error)
-    }
-}
+If you try to run the code you should see... no changes (again 😑). The socket connects to the server but the server doesn't do anything. Add the following line just before `return response` in `index.ts`:
+
+```ts
+handleWs(socket)
 ```
 
 At the end of `index.ts`, add:
 
-```js
-async function handleWs(socket: WebSocket) {
-    for await (const event of socket) {
-        if (typeof event === "string") {
-            const parsedEvent = JSON.parse(event)
-            if (parsedEvent.type === "open") {
-                console.log("Connection established with a client.")
-            }
+```ts
+function handleWs(socket: WebSocket) {
+    socket.onmessage = (event) => {
+        const parsedEvent = JSON.parse(event.data)
+        if (parsedEvent.type === "open") {
+            console.log("Connection established with a client.")
         }
     }
 }
 ```
 
 Explanation:
-(from above) Every time someone connects to our websocket, we want to try to handle the websocket, i.e. we want to do something for every request to the websocket. If an error is present, we log the error and close the connection. Here, we're listening for an event of type "open" (which we're sending from `index.html`). If you try running your code now, you should see "Connection established with a client." in your console 🎉🎉
+Every time someone connects to our websocket, we pass it to `handleWs`, which waits for messages. Here, we're listening for an event of type "open" (which we're sending from `frontend.js`). If you try running your code now, you should see "Connection established with a client." in your terminal 🎉🎉
 
-Next, let's store connections to users and send a welcome message to them. We'll create a new array, i.e. a list (add below ``console.log(`Chat server is running on 8080`)``):
+Next, let's store connections to users and send a welcome message to them. We'll create a new array, i.e. a list (add it at the very top of `index.ts`):
 
-```js
+```ts
 let users: WebSocket[] = []
 ```
 
@@ -452,8 +370,8 @@ users.push(socket)
 
 We also want to send them a message when they connect (add below `users.push(socket)`):
 
-```js
-await socket.send(JSON.stringify({
+```ts
+socket.send(JSON.stringify({
     type: "message",
     data: {
         name: "SERVER",
@@ -466,76 +384,52 @@ await socket.send(JSON.stringify({
 <details>
     <summary> This is how your `index.ts` file should look now: </summary>
 
-```js
-import { serve } from "https://deno.land/std@0.75.0/http/server.ts"
-import { acceptWebSocket, WebSocket } from "https://deno.land/std@0.75.0/ws/mod.ts"
-
-const server = serve(":8080")
-console.log(`Chat server is running on 8080`)
-
+```ts title="index.ts"
 let users: WebSocket[] = []
 
-for await (const req of server) {
-    try {
-        const { conn, r: bufReader, w: bufWriter, headers } = req
-        let socket = await acceptWebSocket({
-            conn,
-            bufReader,
-            bufWriter,
-            headers,
-        })
-
-        try {
-            handleWs(socket)
-        } catch (err) {
-            console.error(`failed to receive frame: ${err}`)
-
-            if (!socket.isClosed) {
-                await socket.close(1000).catch(console.error)
-            }
-        }
-
-    } catch (error) {
-        try {
-            let headers = new Headers()
-            let data
-
-            if (req.url === "/" || req.url === "/index.html") {
-                headers.set("Content-Type", "text/html")
-                data = await Deno.readTextFile("index.html")
-            } else if (req.url === "/styles.css") {
-                headers.set("Content-Type", "text/css")
-                data = await Deno.readTextFile("styles.css")
-            } else if (req.url === "/frontend.js") {
-                headers.set("Content-Type", "text/javascript")
-                data = await Deno.readTextFile("frontend.js")
-            } else {
-                throw 404
-            }
-
-            await req.respond({ status: 200, body: data, headers: headers })
-        } catch {
-            await req.respond({ status: 404 })
-        }
+Deno.serve({ port: 8080 }, (req) => {
+    if (req.headers.get("upgrade") === "websocket") {
+        const { socket, response } = Deno.upgradeWebSocket(req)
+        handleWs(socket)
+        return response
     }
+
+    return serveFile(new URL(req.url).pathname)
+})
+
+async function serveFile(path: string) {
+    try {
+        if (path === "/" || path === "/index.html") {
+            const data = await Deno.readTextFile("index.html")
+            return new Response(data, { headers: { "Content-Type": "text/html" } })
+        } else if (path === "/styles.css") {
+            const data = await Deno.readTextFile("styles.css")
+            return new Response(data, { headers: { "Content-Type": "text/css" } })
+        } else if (path === "/frontend.js") {
+            const data = await Deno.readTextFile("frontend.js")
+            return new Response(data, { headers: { "Content-Type": "text/javascript" } })
+        }
+    } catch (error) {
+        console.error(error)
+    }
+
+    return new Response("Not found", { status: 404 })
 }
 
-async function handleWs(socket: WebSocket) {
-    for await (const event of socket) {
-        if (typeof event === "string") {
-            const parsedEvent = JSON.parse(event)
-            if (parsedEvent.type === "open") {
-                console.log("Connection established with a client.")
-                users.push(socket)
+function handleWs(socket: WebSocket) {
+    socket.onmessage = (event) => {
+        const parsedEvent = JSON.parse(event.data)
+        if (parsedEvent.type === "open") {
+            console.log("Connection established with a client.")
+            users.push(socket)
 
-                await socket.send(JSON.stringify({
-                    type: "message",
-                    data: {
-                        name: "SERVER",
-                        message: "Hello, welcome to the webchat!"
-                    }
-                }))
-            }
+            socket.send(JSON.stringify({
+                type: "message",
+                data: {
+                    name: "SERVER",
+                    message: "Hello, welcome to the webchat!"
+                }
+            }))
         }
     }
 }
@@ -554,12 +448,15 @@ After the `ws.onmessage` block in `frontend.js`, add a function to add messages 
 
 ```js
 function addMessages(message) {
-    document.getElementById("messageLog").insertAdjacentHTML(
-        'beforeend',
-        `<p><b>${message.name}</b>: ${message.message}</p>`
-    )
+    const line = document.createElement("p")
+    const name = document.createElement("b")
+    name.textContent = message.name
+    line.append(name, ": " + message.message)
+    document.getElementById("messageLog").append(line)
 }
 ```
+
+We use `textContent` and `append` because they treat everything as plain text. If we put messages into the page as HTML, anybody in the chat could send a message with a `<script>` or a picture in it and run their own code on everyone's screen.
 
 Below the last line inside `ws.onmessage`, add:
 
@@ -574,7 +471,7 @@ addMessages(msg.data)
 let ws
 
 document.addEventListener("DOMContentLoaded", _ => {
-    ws = new WebSocket(`wss://${window.location.host}`)
+    ws = new WebSocket(`${location.protocol === "https:" ? "wss" : "ws"}://${location.host}`)
 
     const name = document.getElementById("name")
     const message = document.getElementById("message")
@@ -592,17 +489,18 @@ document.addEventListener("DOMContentLoaded", _ => {
     }
 
     function addMessages(message) {
-        document.getElementById("messageLog").insertAdjacentHTML(
-            'beforeend',
-            `<p><b>${message.name}</b>: ${message.message}</p>`
-        )
+        const line = document.createElement("p")
+        const name = document.createElement("b")
+        name.textContent = message.name
+        line.append(name, ": " + message.message)
+        document.getElementById("messageLog").append(line)
     }
 })
 ```
 
 </details>
 
-If you hit run now, you should see "SERVER: Hello, welcome to the webchat!". 
+If you run it now, you should see "SERVER: Hello, welcome to the webchat!". 
 
 Great! But there's still one important feature to go: You can't send messages yet. In `frontend.js`, add a new function called `sendMessage`:
 
@@ -639,8 +537,8 @@ Add the following below `ws.onmessage`:
 ```js
 document.getElementById("send").addEventListener("click", sendMessage)
 message.addEventListener("keypress", function (event) {
-    console.log(event)
     if (event.key === "Enter") {
+        event.preventDefault() // don't start a new line
         sendMessage()
     }
 })
@@ -658,17 +556,12 @@ if (parsedEvent.type === "open") {
 
 add the following: 
 
-```js
+```ts
 else if (parsedEvent.type === "message") {
-    console.dir(parsedEvent)
-    users = users.filter(user => {
-        try {
-            user.send(JSON.stringify(parsedEvent))
-            return true
-        } catch { // User closed connection
-            return false
-        }
-    })
+    users = users.filter(user => user.readyState === WebSocket.OPEN)
+    for (const user of users) {
+        user.send(JSON.stringify(parsedEvent))
+    }
     console.log(`There ${users.length === 1 ? "is" : "are"} ${users.length} ${users.length === 1 ? "user" : "users"} online`)
 }
 ```
@@ -678,7 +571,7 @@ Here's what `users.filter()` does:
 - For every user (we stored the connection to each user in the array users, remember?), it will run some code. 
 - Depending on what that code returns (either true or false), it will choose whether to keep the user in the list of users or to remove it
 
-Here, we try to send the message received to every user. If the message cannot be sent (i.e. If the user closed the tab/window), then we return false which removes the user from the list of users.
+Here, we only keep the users whose connection is still open. If the user closed the tab/window, `readyState` has another value and the user is removed from the list. Then we send the message to everyone who's left.
 
 ---
 
@@ -686,7 +579,7 @@ Try running the code and sending the message. You should see your message show u
 
 WE'VE DONE IT! Now let's test the app.
 
-Open this URL in multiple tabs:
+Open `http://localhost:8080` in multiple tabs.
 
 
 
@@ -694,7 +587,7 @@ Enter different names on separate tabs and send messages as if you're having a c
 
 CONGRATULATIONS ON MAKING IT! YOU'VE SUCCESSFULLY MADE A WEB CHAT.
 
-Except... Let's actually test the application. Send the URL from above to some friends and then PARTY!
+Except... Let's actually test the application with some friends. If they're on the same Wi-Fi, they can open `http://` followed by your computer's local IP address and `:8080`. To let anyone in, run your server somewhere online, such as [Nest](/guides/nest/), Hack Club's free server. Send them the URL and then PARTY!
  
 ![Dumbledore and Snape partying](https://cdn.hackclub.com/01a2b496-8fcc-7928-b0af-bfd5692ddf2d/3dumbledoreparty.gif)
 

@@ -15,19 +15,9 @@ thumbnail: "https://cdn.hackclub.com/019e0335-b171-7622-9cc4-209aaadda0f3/unknow
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
-Memory Game, also known as Matching Game, is a simple card game where you need to match pairs by turning over two cards at a time. In this workshop, we are going to build a simple memory game using JavaScript. Take a peek at the final project and the code.
+Memory Game, also known as Matching Game, is a simple card game where you need to match pairs by turning over two cards at a time. In this workshop, we are going to build a simple memory game using JavaScript.
 
 ![Final Project](https://cdn.hackclub.com/01a28fec-8e9e-7398-9356-db9ddafbf365/0memory_game.gif)
-
-Live demo and source code.
 
 ## How to play...
 
@@ -46,15 +36,31 @@ You should have basic knowledge of HTML5, CSS3, and JavaScript. We will use some
 
 ## Setup
 
-Replit is an online code editor. There is no need to install anything, which makes coding simpler.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. Then paste these styles into `style.css`:
 
-Fork the starter repl here. Your development environment will be ready in a few seconds!
+```css title="style.css"
+body {
+  text-align: center;
+  font-family: sans-serif;
+  color: white;
+  background: #17171d;
+}
 
-![Repl](https://cdn.hackclub.com/01a28fec-9462-79b5-9ff4-c00b15da856e/0memory-game-starter.png)
+/* four cards of 100 pixels in each row */
+.board {
+  display: flex;
+  flex-wrap: wrap;
+  width: 400px;
+  margin: 0 auto;
+}
 
-It contains an empty `index.html` file linked with `style.css` and `script.js` files.
+.board img {
+  width: 100px;
+  height: 100px;
+}
+```
 
-We will create a simple 3 x 4 memory card game in this workshop, using images as cards. Public links for the images will be provided along with the code. If you prefer local images, you can download them here. You can also add your images. Please make sure that they are 100 x 100 px to avoid further styling.
+We will create a simple 3 x 4 memory card game in this workshop, using images as cards. Public links for the images will be provided along with the code. You can also add your images. Please make sure that they are 100 x 100 px to avoid further styling.
 
 After setting up, let's get going.
 
@@ -98,11 +104,9 @@ Create a `div` element with a class of `board`. We will create the game board us
 
 </details>
 
-Click the Run button to check your output, whether all the tags are working.
+Save and look at your page to check that all the tags are working. The black background comes from the styles you pasted in earlier, so yours may look a little different from the picture.
 
 ![CSS output](https://cdn.hackclub.com/01a28fec-971c-74e5-962c-a9b6b73c9776/0screenshot_2020-10-31_133838.png)
-
-All the styles are prewritten in the starter template. You will see this kind of output. 👆
 
 We completed the markup of our project. Now flip over to `script.js`, and let's start creating the game.
 
@@ -517,8 +521,6 @@ cardArray.sort(() => 0.5 - Math.random())
 Finally, we finished our memory game.
 
 ![Hooray!!!](https://cdn.hackclub.com/01a28fec-aa91-797c-90c7-b1832d8923e0/0hooray.gif)
-
-Check the final code here.
 
 ![final output](https://cdn.hackclub.com/01a28fec-ae15-7132-b6a4-cc569a500e24/0final-memory-game.gif)
 

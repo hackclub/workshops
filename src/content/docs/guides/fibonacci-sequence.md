@@ -16,14 +16,6 @@ imported: true
 last_checked: 2026-12-19
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, we will walk through how to build **a Fibonacci graph generator!**
 
 ![Fibonacci graph](https://cdn.hackclub.com/01a28fea-7dbf-7fc5-9918-c715c912bd75/0fibonacci-test2.png)
@@ -40,13 +32,9 @@ You may also notice that the "Fibonacci graph" picture at the beginning of this 
 
 Sound interesting? Let's build it with Python!
 
-Final demo and code
-
 ## Getting started
 
-![Create a repl](https://cdn.hackclub.com/01a28fea-8289-73de-befd-3ccd811a08e8/0fibo-repl.png)
-
-We're going to be using Replit, a free, online code editor, to code our project. To get started, visit Replit. Your coding environment will spin up instantly!
+[Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
 
 ## Importing Modules
 

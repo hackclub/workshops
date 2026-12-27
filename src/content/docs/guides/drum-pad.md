@@ -14,14 +14,6 @@ thumbnail: "https://cdn.hackclub.com/01a28fea-5675-7351-9d86-9618b6b10d01/0scree
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Ever wondered how you can play sounds with code? In this workshop, we will be creating a drum pad that plays actual sounds.
 
 ![Am ready GIF](https://cdn.hackclub.com/01a2b488-1973-7cab-bdbc-09941f8732cd/giphy.gif)
@@ -38,9 +30,7 @@ Apart from building the drum pad, you will also be learning about different type
 
 ## Getting started
 
-For this workshop, we're going to be using Replit, a free, online code editor. To begin, go to Replit. Your coding environment will spin up instantly!
-
-You will see that there are already three files: `index.html`, `style.css`, and `script.js`. Navigate to your `index.html` file, and we will work on the structure of our drum pad there. 
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. We'll start with the structure of the drum pad, in `index.html`.
 
 ## HTML
 
@@ -83,7 +73,7 @@ Here, we have a parent `div` tag that nests our button `divs`, and then we label
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>repl.it</title>
+    <title>Drum Pad</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -248,18 +238,18 @@ Navigate back to the `index.html` file, and modify your divs to include these `o
 
 ```html
 <div class="pad">
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/SD0025.mp3')">A</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/SD0010.mp3')">B</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/SD0000.mp3')">C</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/RS.mp3')">D</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/OH25.mp3')">E</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/MA.mp3')">F</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/CY0010.mp3')">G</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/CH.mp3')">H</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/CB.mp3')">I</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/BD0010.mp3')">J</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/BD0000.mp3')">K</div>
-  <div class="box" onclick="play('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/CP.mp3')">L</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/CR78/snare.mp3')">A</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/CR78/kick.mp3')">B</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/CR78/hihat.mp3')">C</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/snare.mp3')">D</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/kick.mp3')">E</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/hihat.mp3')">F</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/tom1.mp3')">G</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/tom2.mp3')">H</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/tom3.mp3')">I</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/Techno/snare.mp3')">J</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/Techno/kick.mp3')">K</div>
+  <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/Techno/hihat.mp3')">L</div>
 </div>
 ```
 
@@ -269,13 +259,13 @@ If you run your code now, you should see a working drum pad!
 
 ## Hacking
 
-Now that you have finished building, you can share your beautiful creation with other people by copy/pasting the link to your repl. Also share it with me on Slack! I'm @emmanuel39hanks.
+Now that you have finished building, [put your drum pad online](/guides/place-to-code/#put-your-page-online) and share the link with your friends and in the Hack Club Slack.
 
 But you're not done yet. There are many ways this project can be expanded on. Here are a few examples:
 
-- **Play an automated beat track:** demo and code
-- **Play the drum pad with your keyboard:** demo and code
-- **A beautifully styled drum pad:** demo and code
+- **Play an automated beat track**
+- **Play the drum pad with your keyboard**
+- **Give it a new look with CSS**
 
 <details>
 

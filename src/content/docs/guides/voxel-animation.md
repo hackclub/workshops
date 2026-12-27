@@ -17,27 +17,17 @@ slides_pdf: "https://cdn.hackclub.com/019c5a69-aa64-716e-807c-367574479c6c/voxel
 notes: "https://cdn.hackclub.com/019c5905-3df5-7fad-9bed-c8e89f42ef09/three.js_ultimate_geometry_guide__1_.pdf"
 ---
 
-:::note[Set up without Replit]
-The original steps use Replit. You can do the same on your own computer:
-
-The starter project for this workshop is no longer available, so you need to create the files yourself. Save the code shown below as `index.html` with its script and style files, then serve the folder with `npx serve`.
-
-Where the text below mentions Replit screens or links, use these steps instead. Old starter and demo links may no longer open.
-:::
-
 ~60+ Minutes, Basic javascript and html knowledge needed
 ![demo_dot_webm](https://cdn.hackclub.com/01a29d4d-ef0c-7dd7-aa6a-a51449459972/0demo.gif)
 
 ( _This is a demo animation. Make your **own** animation, not a copy of it!_ )
-
-The original demo and its source code were hosted on Replit and are offline now. The steps below build the same scene from scratch.
 
 Creating your own lofi animation may seem **tedious and hard** at the start but after setting up the renderer everything after is a breeze ( like literally ).
 You will have so much fun! You **can do it!**
 
 **Table Of Contents - Project Outline**:
 
--   Forking the template, replit fundamentals
+-   Setting up the template
 -   Quick explanation of the template
 -   THREE.JS Basics
 -   Adding a camera, sample cubes and cube animation!
@@ -51,74 +41,101 @@ You will have so much fun! You **can do it!**
 
 ---
 
-## Forking the Template
+## Setting up the Template
 
 This is the first part of your wonderful journey to Three.js!
-The template includes assets that you might use in your lofi animation, everything will be lofi themed so feel free to use them!
+The template has everything you need to start, apart from pictures and music. You'll add your own!
 
-You will fork the template on Replit. The original link to it is no longer available, so ask a mentor for the starter.
+1. Make a folder for your animation, with a folder called `assets` in it. All your pictures, music and 3D models go in there.
+2. Create `index.html` and `script.js` with the code below. If you don't have a code editor yet, [set up a web page](/guides/place-to-code/#a-web-page) helps you choose.
 
-After visiting the link on the right hand side of the screen there is a `FORK` button. Click it!
-After clicking enter your voxel animation name and click `FORK REPL`.
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Lofi Animation</title>
+  </head>
+  <body>
+    <div>
+      <button id="run">Run!</button>
+      <button id="rec-start">Start Recording</button>
+      <button id="rec-stop">Stop Recording</button>
+      <span id="rec-status"></span>
+    </div>
 
-![Fork button](https://cdn.hackclub.com/01a29d4d-dcd3-7b51-ae01-094ed9aa2a10/0image.png)
-![Fork Modal](https://cdn.hackclub.com/01a29d4d-e24f-745c-ba11-8a56599e47c1/0image.png)
+    <!-- Import THREE.JS -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.153.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.153.0/examples/jsm/"
+        }
+      }
+    </script>
 
-Here is a quick GIF of the proccess, if you want to verify! :D
-![replit-fork-dot-gif](https://cdn.hackclub.com/01a29d4d-e57c-731c-b655-dbbe5b0866c6/0replit-fork-dot-gif.gif)
+    <!-- Import CCapture -->
+    <script src="https://unpkg.com/ccapture.js@1.1.0/build/CCapture.all.min.js"></script>
 
-Well now congratulations! You are a **master** of forking projects, here is a celebratory meme for you!
-<img src="https://cdn.hackclub.com/01a29d4d-f32f-7eaf-a840-1944329ed67c/0meme_fork.jpg" width="35%"/>
+    <!-- Your script -->
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
+```
 
-### Explaining Replit
+```js title="script.js"
+const runButton = document.getElementById("run");
+const startRec = document.getElementById("rec-start");
+const stopRec = document.getElementById("rec-stop");
+const statusRec = document.getElementById("rec-status");
+stopRec.disabled = true; // We haven't started a recording yet
 
-After that your project that the animation will live in should be loaded into the same tab.
-It should look like this:
-![Replit](https://cdn.hackclub.com/01a29d4d-e82e-7907-98a5-230a56c435bc/0image.png)
-Bare with me for a bit while I explain the basics for replit, here are the breakdown of the steps shown above:
+// Animate Scene
+let tick = 0;
+function animate() {
+    requestAnimationFrame(animate);
+    // ANIMATE STUFF HERE
+    renderer.render(scene, camera);
+    tick++;
+}
 
-1. Indicates the file manager, there you can see all of your files.
-2. Files opened with an editor below them.
-3. A preview window that will preview your animation, it should automatically reload if it doesn't press `RUN`
-4. Open the preview on another tab
+runButton.addEventListener("click", () => {
+    runButton.disabled = true; // Disables the run button
+    // Executed on run
 
-<details>
-<summary>What is replit?</summary>
+    animate();
+});
 
-	Replit is a web-based independent development environment (IDE). Basically Replit allows you to write code in your browser and instantly deploy it!
-	
-	<div>
-		<img src="https://cdn.hackclub.com/01a29d4d-ff34-754d-af00-bfd82285455d/1meme_magic.jpg" width="40%"/>
-	</div>
+startRec.addEventListener("click", () => {
+    startRec.disabled = true; // Disables the start recording button
+    stopRec.disabled = false; // Enables the stop recording button
+    // Executed on start rec
+});
 
-</details>
+stopRec.addEventListener("click", () => {
+    startRec.disabled = false; // Enables the start recording button
+    stopRec.disabled = true; // Disables the stop recording button
+    // Executed on stop rec
+});
+```
 
-<details>
-<summary>Optional Task | Get used to the replit editor</summary>
+Browsers don't let a page load models and textures from a folder on your computer, so you need a small local server. Install [Node.js](https://nodejs.org), open a terminal in your folder and run:
 
-	Create an `h1`, `h2`, `h3`, with the text being: `Hello, Orpeus!`<br/>
-	You should see the output on the right, preview automatically. Doesn't show? Press `RUN`!<br/>
-	After completion remove the lines.<br/>
+```sh
+npx serve
+```
 
-</details>
+Then open the address it prints. You'll see the buttons, and nothing else yet. Refresh the page every time you change your code.
 
-### Uploading assets
-The process of uploading assets like images is very easy!  
-All you need to do is to drag and drop it into the `assets` folder ot wherever else in your project!
-
-<video controls style={{width: "400px"}}>
-	<source src="https://cdn.hackclub.com/019c5a65-88ae-78cb-9fe4-9743267d8ca1/uploadtoreplit.mp4" type="video/mp4"/>
-</video>
-
-So yea, that's everything about replit, that you will need to know!
-Shall we get started with the template?
+Shall we take a look at the template?
 
 ## Quick explanation of the provided template
 
-Phew I hope forking the project wasn't that hard because we got more to do! :D
+Phew I hope setting up the project wasn't that hard because we got more to do! :D
 Let's start with a quick explanation of what the template provides us with:
 
--   The necessary libraries, such us CCapture or gif worker, so we can record the video
+-   The necessary library, CCapture, so we can record the video
 -   The bare necessary html code to get up and running fast and quick
 -   The assets folder where you can add your own assets to use
 -   Loading THREE.JS
@@ -151,11 +168,6 @@ Here we have the buttons
 
 ```html
 <!-- Import THREE.JS -->
-<script
-    async
-    src="https://unpkg.com/es-module-shims@1.6.3/dist/es-module-shims.js"
-></script>
-
 <script type="importmap">
     {
         "imports": {
@@ -170,21 +182,10 @@ As the comments suggest here we import THREE.JS with its dependencies
 
 ```html
 <!-- Import CCapture -->
-<script src="lib/CCapture.all.min.js"></script>
+<script src="https://unpkg.com/ccapture.js@1.1.0/build/CCapture.all.min.js"></script>
 ```
 
-Here we import the CCapture which is found on the `lib/`
-
-```html
-<!-- Replit badge for fun -->
-<script
-    src="https://replit.com/public/js/replit-badge-v2.js"
-    theme="dark"
-    position="bottom-right"
-></script>
-```
-
-Then we add the `Made with REPLIT` badge in the bottom right corner
+Here we import CCapture
 
 ```html
 <!-- You script -->
@@ -438,7 +439,7 @@ function animate() {
 Here we add a `tick` variable where we keep **track** of the time, this variable gets increased at the end of the function.
 Then we request the frame, and render it.
 
-Now we also need to call the function somewhere, because the function never terminates, a **smart** location to **place** it is at the end of the start function!
+The function never terminates, so a **smart** location to **call** it is at the end of the run function. The template already does that!
 
 Let's make the cube rotate constantly!
 After the `requestAnimationFrame` copy this code:
@@ -490,7 +491,7 @@ Well it is task time everyone!
 ## Add Picture as cube surface
 
 Yes you heard that right! Forget the boring colors, let's add real textures!
-First upload your picture via dragging and dropping it in the `assets/` folder.
+First put your picture in the `assets/` folder.
 I will name mine `cube.jpg`
 
 First we need to create a loader to **load** the image.
@@ -503,12 +504,12 @@ const loader = new THREE.TextureLoader();
 This just creates a loader, now we need to _import_ the images.
 
 In the cube material replace the:
-`color: 0x000000`, with: `map: loader.load('assets/cube.png')`
+`color: 0xff0000`, with: `map: loader.load('assets/cube.jpg')`
 
 i.e.
 
 ```js
-const cubeMaterial = new THREE.MeshBasicMaterial({ map: loader.load('assets/cube.png') });
+const cubeMaterial = new THREE.MeshBasicMaterial({ map: loader.load('assets/cube.jpg') });
 ```
 
 That is **it**! Wasn't that easy?
@@ -520,8 +521,7 @@ Here are some features that you **must have** in your applciation.
 ### Skybox
 
 Well a black void is boring, I hope we can all agree with that!
-A skybox was already in the template in the `assets/skybox.png` :D
-Isn't that handy, you may replace it of course!
+A skybox is just a picture that fills the background. Find one, and save it as `assets/skybox.jpg`. A place I have been using for a while now for skyboxes is [Unsplash](https://unsplash.com), check it out!
 
 Now between the loader and the materials copy this code:
 
@@ -529,13 +529,11 @@ Now between the loader and the materials copy this code:
 scene.background = loader.load("assets/skybox.jpg");
 ```
 
-This will set the background to the `assets/skybox.png`, isn't that **handy**!
-
-**TIP: Make sure if you have time to find your own skybox, as to make your animation unique and to have a touch of your own personality! A place I have been using for a while now for skyboxes is Unsplashed, check it out! If you don't have time, feel free to keep using the default one.**
+This will set the background to the `assets/skybox.jpg`, isn't that **handy**!
 
 ### Background Audio
 
-Now let's add some audio.
+Now let's add some audio. Find some lofi music that you're allowed to use, and save it as `assets/bg.mp3`.
 The audio takes place at the end of the run arrow function, just **before** the animate
 Copy this code into there:
 
@@ -600,10 +598,9 @@ Well the first thing we need to do is add the capturer, so we can use it. Copy t
 ```js
 var capturer = new CCapture({
     format: "webm",
-    workersPath: "/lib/",
     verbose: true,
     framerate: 60,
-}); // Format may be: GIF, WEBM, PNG, JPG
+}); // Format may be: webm, png, jpg
 ```
 
 Feel free to change the video format.
@@ -635,8 +632,6 @@ capturer.stop(); // Stop rhe capturer
 capturer.save(); // Save the recording
 statusRec.innerText = "Saving recording... This *may* take a while"; // Update status
 ```
-
-**WARNING FOR ADVENTURERS: THE CAPTURE FUNCTIONALITY WORKS ONLY WHEN THE PREVIEW IS OUTSIDE REPLIT**.
 
 ## Start of your SOLO adventure
 
@@ -682,7 +677,7 @@ It looks like you wanted to learn more, let's start with 3D models.
 
 ### Creating your own 3D model
 
-I suggest using Goxel 0.10.5, an online tool, for creating a 3D voxel model, because it is easy to use and it is **online**.
+I suggest using [Goxel](https://goxel.xyz), a free tool, for creating a 3D voxel model, because it is easy to use.
 After creating a model follow this guide:
 ![export](https://cdn.hackclub.com/01a29d4d-f1e1-7d71-9e72-67afbc9f997c/0image.png)
 Instructions as show above:
@@ -691,12 +686,11 @@ Instructions as show above:
 2. Click the `export as` dropdown
 3. Click `Wavefront (.obj)`
 
-After clicking export, save and upload the `.obj`
-Then upload it into the `assets/` folder.
+After clicking export, save the `.obj` in the `assets/` folder.
 
 ### Loading the model
 
-Now upload the model loader, copy this line after the texture loader.
+Now add the model loader, copy this line after the texture loader.
 
 ```js
 const modelLoader = new OBJLoader();

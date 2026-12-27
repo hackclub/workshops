@@ -13,21 +13,13 @@ thumbnail: "https://cdn.hackclub.com/01a28fe8-d7af-7777-8545-c217eb390683/0demo.
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Converting words to colors is a difficult concept to wrap your head around when you first think about it, but that’s exactly what you’re going to do in this workshop. In just 20 lines of code, you’re going to build a website that allows you to type all over the screen and watch the color of your screen change based on the number of verbs, nouns, adjectives, and adverbs in the text.
 
 [**Live demo**](/demos/colorful-grammar/) · [**Demo code**](https://github.com/fazin-ahamed/hackclub-guides/tree/main/examples/colorful-grammar/final)
 
 ## Getting started
 
-Create a new Repl.it project at Replit.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 To make things a little easier for us, we’re going to be using [jQuery](https://jquery.com/), a popular JavaScript library that simplifies writing certain common JavaScript tasks. You’ll get to see how jQuery can be really useful throughout this workshop.
 
@@ -51,7 +43,7 @@ In the `<body>` of your `index.html` file, under the line where `script.js`
 <textarea id="sentence" autofocus></textarea>
 ```
 
-This creates a [textarea](https://www.w3schools.com/tags/tag_textarea.asp) element with the id “sentence”, and automatically focuses on it so that you don’t have to click on it to start typing. If you run your repl, you’ll see this textarea in the top left corner.
+This creates a [textarea](https://www.w3schools.com/tags/tag_textarea.asp) element with the id “sentence”, and automatically focuses on it so that you don’t have to click on it to start typing. If you look at your page, you’ll see this textarea in the top left corner.
 
 In order to be able to use this textarea as our writing canvas, we’ll need to do some CSS work. Namely:
 
@@ -79,7 +71,7 @@ textarea {
 }
 ```
 
-When you run your repl, you should see that the textarea appears to have disappeared. But if you click at the top left corner of the preview, you’ll notice that you can still type. The textarea is still there—you’ve just made it invisible.
+Save, and the textarea seems to have disappeared. But if you click at the top left corner of the preview, you’ll notice that you can still type. The textarea is still there—you’ve just made it invisible.
 
 We still need to make the textarea fill the whole screen. Add `width: 100%;` and `height: 100%;` to the `textarea` block in your `style.css` file. While you’re at it, go ahead and also add `font-size: 48px`, which makes the font size bigger.
 
@@ -107,7 +99,7 @@ body {
 
 to your `style.css` file.
 
-When you run your repl, you’ll notice that the textarea fills the whole screen! But if you type too much, it’ll shift a little bit to the right, obscuring some of the text. We can fix this by adding `padding: 0;` to the `textarea` block.
+Save, and the textarea fills the whole screen! But if you type too much, it’ll shift a little bit to the right, obscuring some of the text. We can fix this by adding `padding: 0;` to the `textarea` block.
 
 Now the textarea fills the whole screen without overflowing!
 
@@ -278,7 +270,7 @@ $(document).ready(function () {
 })
 ```
 
-When you run your repl, you should be greeted by a blank red screen. Click on the preview and start typing a bunch of words. You should see the background color change as you type each word!
+Save, and you should be greeted by a blank red screen. Click on it and start typing a bunch of words. You should see the background color change as you type each word!
 
 ## Hacking
 

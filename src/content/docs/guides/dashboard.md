@@ -15,19 +15,11 @@ thumbnail: "https://cdn.hackclub.com/01a28fe9-6e01-7f50-af51-97c29e497053/1demo.
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 What you'll be building:
 
 ![Screenshot of dashboard with news & weather](https://cdn.hackclub.com/01a28fe9-66a4-7bf0-902e-5ff6ebb38b6c/0app.gif)
 
-Links to a live demo and the final code below. This workshop should take around an hour.
+This workshop should take around an hour.
 
 Have you heard of an API? Basically, an API, or an application program interface, is a set of protocols or routines that can help you build a software project. Often, APIs are available to use through companies that allow anyone access to their services. For example, one can make an app to search tweets with a [Twitter API](https://dev.twitter.com/docs), or one could even use the [Spotify API](https://developer.spotify.com/documentation/web-api) to grab the latest music data.
 
@@ -323,7 +315,7 @@ Feel free to change up the styles to your liking!
 
 ## Part V: Publishing, sharing, and improving
 
-To conclude this project, be sure to press **Run** so that the URL gives the most recent website. Now you're ready to share your dashboard at the URL Replit gives you.
+Your dashboard works! Your API keys are in `script.js`, where anyone who opens the page can read them. Show it off on your own screen, or [put it online](/guides/place-to-code/#put-your-page-online) only with free keys you don't mind losing.
 
 Then, make sure to share your project using the `#ship` channel on Slack!
 

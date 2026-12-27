@@ -15,27 +15,15 @@ thumbnail: "https://cdn.hackclub.com/01a28fec-6a96-720d-843b-75042991a217/0scree
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 <img src="https://cdn.hackclub.com/01a28fec-6a96-720d-843b-75042991a217/0screenshot__1420_.png" width="380" alt="Mad Libs Example">
 
 Mad Libs is a fun game to play with friends (KEEP THE RESPONSES PG!), so let's create our own. Don't worry, I'll walk you through it, so you can become the world's second funniest person (I'm the first).
 
 <img src="https://cdn.hackclub.com/01a2b487-c435-71e3-829a-f656a9411655/tenor.gif" width="400" alt="Kirby Gif">
 
-Check out the demo and final code!
+## Setting up
 
-## Repl.it Setup
-
-We're going to use Replit, a free, online code editor, to create the project. Get started by visiting Replit.
-
-<img src="https://cdn.hackclub.com/01a28fe8-0c0d-73ae-968c-c157c66b3a02/0screenshot__1402_.png" width="600" alt="C# Repl">
+We're writing this in C#. [Set up a C# project](/guides/place-to-code/#c) first: it takes a few minutes, and gives you a `Program.cs` file to write your code in.
 
 ## Creating a New Text File
 

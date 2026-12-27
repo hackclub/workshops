@@ -14,10 +14,6 @@ thumbnail: "https://cdn.hackclub.com/01a28fef-f4f5-7eac-9e4f-87fa4387cbc8/0image
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 You probably must have heard about [React](https://react.dev/) more often these days. React is the most popular JavaScript Framework through which you can build  powerful websites easily. Today, we'll be looking at some basics of React and we'll also build a simple mini calendar as we go!
 
 Here's what it will look like:
@@ -34,7 +30,7 @@ You should have some familiarity with HTML and JavaScript as well as programming
 
 ## Part 2: Setup
 
-So far, we've been using repl.it for most of our workshops. But today, I want to introduce you to another online code editor, [CodeSandbox](https://codesandbox.io). For making any React projects, CodeSandbox is the best one out there.
+We'll write this one in [CodeSandbox](https://codesandbox.io), an online code editor that already has React set up.
 
 To get started, go to this [starter code](https://codesandbox.io/s/calendarstartercode-thk00). Press **`ctrl+s`** / **`cmd+s`** and it will automatically fork it for you. Now, we have everything set up so let's get started!
 

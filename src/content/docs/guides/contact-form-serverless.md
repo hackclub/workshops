@@ -15,14 +15,6 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, you will learn how to use:
 
 - [HTTP POST](https://www.w3schools.com/tags/ref_httpmethods.asp) requests
@@ -35,7 +27,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
 **Average time for completion:** You can complete this in <u>15-20 minutes</u>. You will need the following tools:
 
-- Replit online coding platform (no account necessary, but highly recommended)
+- A place to make a web page: [Set up a web page](/guides/place-to-code/#a-web-page) gives you one, in your browser or on your own computer
 - [Github](https://github.com/) account
 - [Netlify](https://netlify.com/) account
 
@@ -46,18 +38,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
 ### First, let's make the form that you want to receive emails with.
 
-1. Go to to Replit and either:
-
-   1. Create an account
-   2. Click the "Start coding" button on the top right
-
-   **The website will look a little like this:** 
-
-   ![Repl.it website)@2x](https://cdn.hackclub.com/01a28fe9-0eea-7f82-8393-151dcb90a537/0image.png)
-
-1. Choose "HTML/CSS/JS"
-
-   1. This means that we will be coding in different web languages. HTML is like the text files, CSS is similar to the design element, and JS is anything special like animations, etc.
+1. [Set up a web page](/guides/place-to-code/#a-web-page). You get an `index.html`, a `style.css` and a `script.js`. HTML is what's on the page, CSS is how it looks, and JS is anything special, like animations. Everything in this part goes in the `<body>` of `index.html`.
 
 2. The first thing we want to do is create an [HTML form](https://www.w3schools.com/html/html_forms.asp). An HTML form is used to collect input from the user and (typically) send it to a specific server to handle that data. In our case, we haven't made our server yet, but we'll be taking the data into our server, then using that data to send an email.
 
@@ -118,7 +99,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
    **After you have this code in, you website should look like this:**
 
-   ![Screenshot of what your Repl dashboard and website should look like](https://cdn.hackclub.com/01a28fe9-126f-773d-834b-64f9bd2710e9/0image.png)
+   ![The form in the editor, with the page next to it](https://cdn.hackclub.com/01a28fe9-126f-773d-834b-64f9bd2710e9/0image.png)
 
    Above I talked a little bit about about [_HTML tag properties_](https://www.w3schools.com/html/html_attributes.asp). People have different words for these, like HTML attributes or properties. I like to call them properties (or props) because it helps when understanding more complex web languages like [React](https://reactjs.org/).
 
@@ -136,7 +117,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
    Try to understand what this line of code is doing. We are SENDING data (b/c it's post) to a PATH called "/hello" -- When there isn't any domain involved in the URL/path, the code assumes it to be the current domain and location of the HTML file.
 
-   Try opening your Replit website using the external link button on the top right. Enter all the data in the form and see what happens.
+   Try opening your page in a tab of its own. Enter all the data in the form and see what happens.
 
    - Once you try it and click submit, you may realize that it takes you to a dead link! Little did you know that it tried sending data to a server that isn't real.
    - Let's dig a little bit deeper and see what that data looks like.
@@ -240,7 +221,7 @@ You will be making an [API](https://en.wikipedia.org/wiki/API) that accepts form
 
       ![GIF of signing in to Netlify, creating a new site from a repo, and looking at the functions tab](https://cdn.hackclub.com/01a28fe9-1d98-7023-8649-6fe8638135c5/0screenshot_taken_by_shrey_on_11-06-2020_at_10.11__30_.gif)
 
-   7. This is exciting! Now I can test the serverless function. I just need to connect my server and my repl.it site together!
+   7. This is exciting! Now I can test the serverless function. I just need to connect my server and my page together!
 
       1. Remember the `x-www-form-urlencoded` item we had originally posted to the blank server when we first made the frontend website? We are going to need that data again here.
 

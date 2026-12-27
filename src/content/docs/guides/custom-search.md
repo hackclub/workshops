@@ -1,6 +1,6 @@
 ---
 title: "Custom Search Engine"
-description: "Build a personalized search engine with Google's Search API"
+description: "Build a search engine of your own, with Wikipedia's free search API"
 type: workshop
 authors:
   - { name: "rajanwastaken", github: "rajanwastaken" }
@@ -13,147 +13,264 @@ time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a29d47-d155-72da-b1f6-6ac2627fa134/0demo.png"
 imported: true
 ---
-Let's use Google to build Google. In this workshop, we're going to use Google's Search API to fetch queries and output the most relevant topics! Here's what the final product will look like (I highly encourage you to customize it to make it your own!)
 
-![Demo](https://cdn.hackclub.com/01a29d47-d155-72da-b1f6-6ac2627fa134/0demo.png)
+Let's build a search engine! You type something in, and it finds the most relevant pages out of the seven million on Wikipedia. Here's one that looks a lot like something you know (make yours your own!):
 
-To build this product, we're going to need:
-- HTML
-- Javascript
-- CSS
+![A search page with a big colourful logo and a search box](https://cdn.hackclub.com/01a29d47-d155-72da-b1f6-6ac2627fa134/0demo.png)
 
-We'll also be delving into Google APIs, so make sure that you have an account set up! We're going to build this product on [repl.it](https://replit.com) because it sets up automatic deployments right from your web browser. 
+We'll use HTML, CSS and JavaScript, and Wikipedia's [search API](https://www.mediawiki.org/wiki/API:Search). An API is a web address made for programs instead of people. This one is free and needs no account or key.
 
-## Get Started
+:::note[What happened to Google?]
+This workshop used to search with Google. Google closed its search API to new projects, and turns it off for everyone on January 1, 2027. The idea stays the same with Wikipedia's.
+:::
 
-Head on over to the [Replit Starter](https://replit.com/@rajnagrwl/search-starter) for this project and click **fork** in the top right corner. This will give you access to the styles and preliminary code to get you started!
+## Get started
 
-![Starter](https://cdn.hackclub.com/01a29d47-d239-7c34-8148-227c1d49209e/0image.png)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. We'll start with the page, in `index.html`.
 
-Once this is ready, head on over to the `index.html` file and add the following between the `<body></body>` tags:
+Add this in the `<body>`, above the `<script>` line:
 
-```html
-<img src="moogle.png" width="525" class="image">
+```html title="index.html"
+<h1>Moogle</h1>
+
+<form id="form">
+  <input type="search" id="search" placeholder="Search for anything" />
+  <button>Search</button>
+</form>
+
+<p id="status"></p>
+<div id="results"></div>
 ```
 
-This will reference the image with it's corresponding styling! Feel free to add your own to make it personalized. Then, we are going to add a search input and button that calls `submit()` when clicked. 
+- The `<form>` holds the search box and its button. Using a form means <kbd>Enter</kbd> works too, for free.
+- `status` is where we'll say how many results there are.
+- `results` is empty. Our code will fill it in.
 
+Now some style, in `style.css`:
 
-```html
-<div class="search">
-  <input type="text" id="search" class="input">
-  <button id="submit" class="searchbtn" onclick="submit()">Search</button>
-</div>
-```
-
-Now, we need to create a section for the content to appear! Add the following right below the `</div>`
-
-```html
-<div id="buttons" class="buttons">
-  <button id="allbutton" class="all" onclick="submit()"></button>
-</div>
-<div id="content"></div>
-```
-
-Finally, let's reference the javascript files to connect the queries to the web!
-
-```html
-<script src="script.js"></script>
-<script id="query" src="query.js"></script>
-```
-
-## The Google API
-
-Awesome—the interface is complete! Now let's fetch some queries. In your `query.js` file, you should see a function that calls `submit()`. Within that function, paste the following code:
-
-```javascript
-document.getElementById('buttons').style.display = 'block';
-document.getElementById('content').innerHTML = '';
-var val = document.getElementById('search').value;
-var newelement = document.createElement('script');
-newelement.src = `https://www.googleapis.com/customsearch/v1?key=API_KEY&cx=003606982592251140240:5xbiwoxb3m0&q=${val}&callback=hndlr`;
-newelement.id = 'mainscript';
-document.body.appendChild(newelement);
-```
-
-Now, we need to set up the Google Search API! To get started, head on over to [Google's Developer Portal](https://developers.google.com/custom-search/v1/overview) and make sure that you are logged in. Once complete, scroll down to `Get a Key` and create a project called `Search`. Once you click `next`, copy your API key and click `Done`. In your query.js file, you will see a variable called `newelement.src`. Where it says `API_KEY`, paste in your API Key and you're good to go!
-
-*Disclaimer: The Google Search API provides 100 search queries per day for free. Additional requests cost $5 per 1000 queries. [Learn more](https://developers.google.com/custom-search/v1/introduction/?apix=true)*
-
-![Portal](https://cdn.hackclub.com/01a29d47-d355-7984-a996-04fcc38a9cdc/0image.png)
-
-So what is this URL and why is it so long?
-
-- `https://www.googleapis.com/customsearch/v1?` lets us know that we are using the Google Custom Search API, the first version of it
-- `key=API_KEY` indicates the user of the API, as well as any limitations. For example, this will associate the number of queries per day with your account
-- `&cx=` associates any searches with a search engine Id
-- `q=${val}` is the actual query that a user inputs, which we will fetch from the `submit()` function in our HTML
-- `callback=hndlr` is used as a parameter that is called after the function is executed
-
-## Formatting Query Results
-
-Now that this is completed, let's format our content. Head over to the `script.js` file and you should see a function called `hndlr(response)`. Inside this function, add the following code:
-
-```javascript
-
-try {
-
-} catch(error) {
-
+```css title="style.css"
+body {
+  max-width: 650px;
+  margin: 60px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+  color: #202124;
 }
 
-```
+h1 {
+  text-align: center;
+  font-size: 72px;
+  margin: 0 0 24px;
+  color: #ec3750;
+}
 
-Essentially, the function will try some code, and if it does not work, will catch & output an error. Within the `try` function, add the following code:
+form {
+  display: flex;
+  gap: 8px;
+}
 
-```javascript
-document.getElementById('content').innerHTML += `
-  <div style="color: grey;">
-    Holy Moly! About ${response.searchInformation.formattedTotalResults} results in ${response.searchInformation.formattedSearchTime} seconds!
-  </div>`
-```
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 1px solid #8492a6;
+  border-radius: 24px;
+}
 
-This fetches the amount of results and the time it took to retreive, just like how you see on Google! Then, to fetch the actual information, add the following to your `try` function:
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  border: 0;
+  border-radius: 24px;
+  background: #ec3750;
+  color: white;
+  cursor: pointer;
+}
 
-```javascript
+#status {
+  color: #5f6368;
+  font-size: 14px;
+}
 
-for (var i = 0; i < response.items.length; i++) { 
-  document.getElementById('content').innerHTML += `
-  <div style="align-items: center;">
-    <br>
-    <a style="color: grey; font-size: 12px; text-decoration: none;" href=${response.items[i].link} target="_blank">${response.items[i].link}</a>
-    <a target="_blank" href=${response.items[i].link} style="text-decoration: none;">
-      <h2 style="margin-top: 2px;">${response.items[i].title}</h2>
-    </a>
-    <div style="margin-top: -8px;">
-      ${response.items[i].htmlSnippet}
-    </div>
-  </div>`;
+.result {
+  margin: 28px 0;
+}
+
+.result a {
+  font-size: 20px;
+  color: #1a0dab;
+}
+
+.result p {
+  margin: 6px 0 0;
+  line-height: 1.5;
 }
 ```
 
-Wahoo! Now, your code will fetch the `link`, `title` and `htmlSnippet` to display for each query. To output any errors, add the following to the `catch` function:
+You should see your page, with a search box that doesn't do anything yet.
 
-```javascript
-document.getElementById('content').innerHTML = 'error!';
+## Listen for a search
+
+In `script.js`, let's find the pieces of the page we need, and run a function when someone searches:
+
+```js title="script.js"
+const form = document.getElementById('form')
+const input = document.getElementById('search')
+const statusText = document.getElementById('status')
+const results = document.getElementById('results')
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault()
+  search(input.value)
+})
 ```
-And just like that, you've successfully fetched your meta data for each query! Now, click 'Run' at the top of your Repl and watch the magic happen!
 
-*If your code outputs an error, feel free to reference the final code!*
+Browsers reload the page when a form is sent. `event.preventDefault()` stops that, so our results have a page to appear on.
 
-## Magic Time!
+## Ask Wikipedia
 
-And that's it! If you click run and head to your replit link, you should see a full functional search engine at your service! Here's a link to [the final code](https://replit.com/@rajnagrwl/search) (excluding the API key) if you need any help!
+Under that, add the function that does the searching:
 
-![Before](https://cdn.hackclub.com/01a29d47-d472-7597-ab35-1a8087d3c321/0image.png)
-![After](https://cdn.hackclub.com/01a29d47-d4ef-77f0-9fba-036d32469834/0image.png)
+```js title="script.js"
+async function search(query) {
+  statusText.textContent = 'Searching...'
+  results.innerHTML = ''
 
-## Next Steps
+  const params = new URLSearchParams({
+    action: 'query',
+    list: 'search',
+    srsearch: query,
+    format: 'json',
+    origin: '*'
+  })
 
-A few key things to note:
-- Please do not share your API Key with anyone!
-- Do not exceed 100 queries per day (i'm still working on a web scraper for unlimited queries)
+  try {
+    const response = await fetch('https://en.wikipedia.org/w/api.php?' + params)
+    const data = await response.json()
+    console.log(data)
+  } catch (error) {
+    statusText.textContent = 'Something went wrong. Are you online?'
+  }
+}
+```
 
-I highly encourage you all to customize this however you want! If CSS is your jam, be sure to send me a cool search engine that you came up with! Be sure to #ship your favourite creations, and share how you just built the next Google.
+So what's in that address?
 
-Happy Hacking!
+- `action=query` and `list=search` say that we want to search.
+- `srsearch` is what the person typed. `URLSearchParams` takes care of spaces and odd characters in it.
+- `format=json` asks for the answer as JSON, which JavaScript can read.
+- `origin=*` tells Wikipedia the request comes from another website. Browsers block the answer without it.
+
+`fetch()` sends the request, and `await` waits for the reply. If anything in the `try` part fails, the `catch` part runs, so people see a message instead of a page that never finishes.
+
+Search for something, then press <kbd>F12</kbd> and open **Console**. The answer is in there! Click the little arrows to look around. The results are in `query`, then `search`, and each one has a `title` and a `snippet`.
+
+## Show the results
+
+Replace `console.log(data)` with this:
+
+```js title="script.js"
+const total = data.query?.searchinfo.totalhits ?? 0
+statusText.textContent = `Holy moly! About ${total.toLocaleString()} results`
+
+for (const page of data.query?.search ?? []) {
+  results.append(makeResult(page))
+}
+```
+
+The `?.` and `??` parts are for searches with nothing in them: Wikipedia's answer has no `query` then, so we fall back to `0` results and an empty list.
+
+`makeResult` doesn't exist yet. It turns one result into something for the page, so add it at the bottom of the file:
+
+```js title="script.js"
+function makeResult(page) {
+  const box = document.createElement('div')
+  box.className = 'result'
+
+  const link = document.createElement('a')
+  link.href = 'https://en.wikipedia.org/wiki/' + encodeURIComponent(page.title)
+  link.textContent = page.title
+
+  const snippet = document.createElement('p')
+  const html = new DOMParser().parseFromString(page.snippet, 'text/html')
+  snippet.textContent = html.body.textContent + '...'
+
+  box.append(link, snippet)
+  return box
+}
+```
+
+For each result we make a box, a link with the page's title, and a paragraph with a piece of its text. The snippet arrives with HTML in it, to highlight the words you searched for. We only want the text, so `DOMParser` reads the HTML and gives us what's inside. Never put HTML from somewhere else straight into your page with `innerHTML`: it could bring code along.
+
+Now search for something!
+
+<details>
+<summary>Stuck? Here's the whole script.js</summary>
+
+```js title="script.js"
+const form = document.getElementById('form')
+const input = document.getElementById('search')
+const statusText = document.getElementById('status')
+const results = document.getElementById('results')
+
+form.addEventListener('submit', (event) => {
+  event.preventDefault()
+  search(input.value)
+})
+
+async function search(query) {
+  statusText.textContent = 'Searching...'
+  results.innerHTML = ''
+
+  const params = new URLSearchParams({
+    action: 'query',
+    list: 'search',
+    srsearch: query,
+    format: 'json',
+    origin: '*'
+  })
+
+  try {
+    const response = await fetch('https://en.wikipedia.org/w/api.php?' + params)
+    const data = await response.json()
+
+    const total = data.query?.searchinfo.totalhits ?? 0
+    statusText.textContent = `Holy moly! About ${total.toLocaleString()} results`
+
+    for (const page of data.query?.search ?? []) {
+      results.append(makeResult(page))
+    }
+  } catch (error) {
+    statusText.textContent = 'Something went wrong. Are you online?'
+  }
+}
+
+function makeResult(page) {
+  const box = document.createElement('div')
+  box.className = 'result'
+
+  const link = document.createElement('a')
+  link.href = 'https://en.wikipedia.org/wiki/' + encodeURIComponent(page.title)
+  link.textContent = page.title
+
+  const snippet = document.createElement('p')
+  const html = new DOMParser().parseFromString(page.snippet, 'text/html')
+  snippet.textContent = html.body.textContent + '...'
+
+  box.append(link, snippet)
+  return box
+}
+```
+
+</details>
+
+## Make it yours
+
+You have a search engine! [Put it online](/guides/place-to-code/#put-your-page-online), then try some of these:
+
+- Give it your own name and logo.
+- Search in another language: change `en` in both addresses, for example to `es` or `hi`.
+- Add a "Next page" button. `sroffset` in the parameters skips results, so `sroffset: 10` starts at the eleventh.
+- Add an "I'm Feeling Lucky" button that goes straight to the first result.
+- Search somewhere else too. [Free APIs](https://github.com/public-apis/public-apis) has a long list of places to ask.

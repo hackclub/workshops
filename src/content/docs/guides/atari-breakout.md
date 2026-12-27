@@ -16,22 +16,11 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, we'll be making the classic Atari Breakout game! This workshop is aimed towards anyone who wants an introduction to basic game development in JavaScript. Game development is one of the best ways to learn coding-- it strengthens your problem solving skills in a rewarding and exciting way!
 
 This is what we'll build by the end of the workshop:       
 
 ![GIF Demo of Atari Breakout Game](https://cdn.hackclub.com/01a28fe7-e0b4-7e03-9787-cbdd0f9bb3d6/0atari_breakout_workshop_gif.gif)    
-
-Live Demo    
-Full Code 
 
 *This workshop will take about 45 minutes to complete.*
 
@@ -41,11 +30,12 @@ You should have a basic understanding of JavaScript to understand this workshop,
 
 Let's begin!   
 
-# Repl.it
-We'll be using Replit to make this project. Head on over to Replit to start coding. It's suggested that you make an account so you don't lose your code. 
+## Setting up
+
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## Loading p5.js  
-To load p5.js into our repl via a CDN, start by copying the following between the `<head></head>` tags in your `index.html` file:    
+To load p5.js from a CDN, start by copying the following between the `<head></head>` tags in your `index.html` file:    
 ```html
 <script src="https://cdn.jsdelivr.net/npm/p5@1.1.9/lib/p5.js"></script>    
 ```     
@@ -454,20 +444,11 @@ Now it's your turn to apply what you know to make this game even more fun! I've 
 ### Bullets and Powerups    
 In this version, a powerup apple ocassionally moves across the screen. You can use the spacebar to shoot bullets at the powerup. If they hit, your paddle and ball size will be doubled for 9 seconds.    
 
-- Code
-- Live Demo
- 
 ### Targets and Trajectory    
 In this version, the trajectory of the ball will randomly change every time it hits a wall, making the game much more challenging. An occasional target region on the paddle will appear, which will act as a powerup. If the player positions the paddle such that the ball lands in the target region, then the paddle's width will be tripled for 8 seconds.   
 
-- Code
-- Live Demo
-
 ### Magnet Paddle
 In this version, the paddle will act as a magnet to the ball. The trajectory of the ball will be constantly adjusted such that it will be impossible for the paddle to miss the ball.    
-
-- Code
-- Live Demo   
 
 I hope that this workshop has provided some insight into basic game development in JavaScript. We've only used a mere fraction of everything p5.js has to offer, and I highly recommend that you try to play around with its other features. Happy hacking!    
 

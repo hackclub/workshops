@@ -15,19 +15,9 @@ imported: true
 last_checked: "2026-12-19"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop you'll learn how to make a chart generator using [Chart.js](https://www.chartjs.org), a free open-source JavaScript library for data visualization. Follow along and see how easy it is!
 
 The examples below use Chart.js 4 and its current scale configuration.
-
-Here you can find a live demo and here, you will find the source code.
 
 ![Chart Generator](https://cdn.hackclub.com/01a28fe8-57cc-7938-9ec3-993fbf14a335/0screen_recording_2020-12-11_at_10.42.35_pm.gif)
 
@@ -35,9 +25,7 @@ Here you can find a live demo and here, you will find the source code.
 
 This workshop requires a very basic knowledge of the following languages: HTML & JS. Don’t worry if you get stuck at some point in the workshop, everything is explained for you to understand!
 
-For this workshop we will use Replit, a free, online code editor. Start a new HTML project there.
-
-![Setup](https://cdn.hackclub.com/01a28fe6-ea27-7fb3-aa44-d531409757ba/0image.png)
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## HTML
 
@@ -90,7 +78,7 @@ Let's break this down:
 - The `justify-content` property defines how the browser distributes space between and around content items along the [main-axis](https://developer.mozilla.org/en-US/docs/Glossary/Main_Axis) of a flex container, and the inline axis of a grid container.
 - In CSS, this is what's known as flexbox. [Learn more about flexbox here!](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
-When you click on the green *Run* button at the top of your repl, you'll see that the elements are perfectly aligned to the center.
+Save and look at your page: the elements are now right in the center.
 
 ![Div aligned to the center](https://cdn.hackclub.com/01a28fe8-5d8d-7c05-b7a9-5f562f8eb459/0image.png)
 

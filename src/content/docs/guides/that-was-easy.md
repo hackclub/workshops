@@ -14,10 +14,6 @@ time: "1 hour"
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 ![](https://cdn.hackclub.com/01a28ff2-156c-7bf2-b61a-422340dd8149/2final.png)
 
 This workshop should take around 1 hour.
@@ -58,7 +54,7 @@ From there, clear the contents of `index.html` and paste in the following
 
 Similar to our HTML file in the [Personal Website workshop](https://hackclub.com/workshops/personal_website), we have a bare template upon which we will build interactions for the user. As you can see, we've named this page "That Was Easy" using the title (`<title>`) tag.
 
-Go ahead and **Run** your repl; you should just see a blank page in the preview.
+Save, and look at your page: it should still be blank.
 
 ### Adding `script.js` to the HTML File
 
@@ -242,7 +238,7 @@ thatWasEasy.play()
 
 Yay! We've added audio to our webpage.
 
-Now if you **Run** your repl and reload the live preview, you may get to hear your "That was easy!" audio play. If it doesn't play, no need to fret, adding the button click will make it work :)
+Now if you save and reload your page, you may get to hear your "That was easy!" audio play. If it doesn't play, no need to fret, adding the button click will make it work :)
 
 ### Creating Functions
 
@@ -470,7 +466,7 @@ function delegateKeypress(event) {
 }
 ```
 
-And that's it! Run the repl with your new `script.js` and try out the key binding!
+And that's it! Save your new `script.js`, reload the page and try out the key binding!
 
 ## Part VI: Publishing and Sharing
 

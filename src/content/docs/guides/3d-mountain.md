@@ -22,13 +22,17 @@ The reason I'm showing you this is because you're going to make your own mountai
 
 ![amaze g.i.f](https://cdn.hackclub.com/01a2b487-4833-705c-9d87-8d48d12ec689/giphy.gif)
 
-[Final demo and code](https://repl.it/@ShiveshSingh/Mtbrunoplot)
-
 ## Getting started
 
-We're going to be using [Repl.it](https://repl.it), a free, online code editor, to write our code. To get started, [click here to visit the starter project](https://repl.it/@ShiveshSingh/3DHeatmapWorkshop). Once it loads, click the "Fork" button to start coding.
+1. [Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`.
+2. Download the [mountain's data](https://raw.githubusercontent.com/plotly/datasets/master/api_docs/mt_bruno_elevation.csv) (right-click the page, then **Save As**) and save it as `mountain.csv`, in the same folder.
+3. Add the packages we'll use. [Add a package](/guides/place-to-code/#add-a-package) shows how to open a terminal in your folder, then run:
 
-Once your fork loads, you should notice a blank file called `main.py` and a file called `mountain.csv`, which contains some data. If you see this, you're ready to move on to the next step!
+```sh
+python -m pip install pandas numpy matplotlib
+```
+
+Run your code with `python main.py` in that terminal. If you have both files and the packages, you're ready to move on to the next step!
 
 ---
 
@@ -51,10 +55,10 @@ from mpl_toolkits.mplot3d import Axes3D
 Once you've imported these libraries, add a blank line, then add:
 
 ```python
-DataFrame = pd.read_csv('mountain.csv')
+DataFrame = pd.read_csv('mountain.csv', index_col=0)
 ```
 
-Here, we're creating a variable called `DataFrame`, which will use `pandas` to read the `mountain.csv` file.
+Here, we're creating a variable called `DataFrame`, which will use `pandas` to read the `mountain.csv` file. The first column only numbers the rows, so `index_col=0` tells `pandas` it isn't part of the mountain.
 
 Under that line, add:
 
@@ -84,7 +88,7 @@ DataFrame.columns = ['X', 'Y', 'Z']
 
 Your `DataFrame` contains three columns without labels, so we need to assign labels to the columns. `DataFrame.columns` assigns the first column to `X`, the second to `Y`, the third to `Z`. In our 3D graph, this will correspond to latitude, longitude, and altitude.
 
-Fun fact: we have exactly 552 coordinates.
+Fun fact: we have exactly 600 coordinates.
 
 Under that, add:
 
@@ -115,10 +119,10 @@ Here, we're using `plt.figure()` to create a figure window and assigning it to a
 Next, add:
 
 ```python
-ax = fig.gca(projection='3d')
+ax = fig.add_subplot(projection='3d')
 ```
 
-`fig.gca()` with the argument `projection=3d` returns the three-dimensional axes associated with the figure window. This is stored in a variable called `ax`.
+`fig.add_subplot()` with the argument `projection='3d'` adds three-dimensional axes to the figure window. This is stored in a variable called `ax`.
 
 Next, add:
 
@@ -167,7 +171,7 @@ import matplotlib.pyplot as plt
 
 from mpl_toolkits.mplot3d import Axes3D
 
-DataFrame = pd.read_csv('mountain.csv')
+DataFrame = pd.read_csv('mountain.csv', index_col=0)
 
 DataFrame = DataFrame.unstack()
 
@@ -181,7 +185,7 @@ DataFrame['X'] = DataFrame['X'].cat.codes
 
 fig = plt.figure()
 
-ax = fig.gca(projection='3d')
+ax = fig.add_subplot(projection='3d')
 
 ax.plot_trisurf(DataFrame['X'], DataFrame['Y'], DataFrame['Z'], cmap=plt.cm.jet, linewidth=0.2)
 
@@ -206,13 +210,10 @@ Congrats!!! You've completed the workshop! Pretty simple, right?
 Now that you've explored how to make a basic 3D mountain, the possibilities are endless. Real data scientists use Python, along with the tools you used in this workshop, to make complex data visualizations. Here are a few examples I came up with that you can try—but try finding some interesting things you can do in addition to these!
 
 - Example 1, using a CSV from Kaggle to make a 3D Volcano.
-  - [Demo img](https://cdn.hackclub.com/019c258d-ef6f-72d4-ab9a-b95e3ffc462c/0volcano.gif)
-  - [Code](https://repl.it/@ShiveshSingh/Volcano-3D-Heatmap)
+  - [See how it looks](https://cdn.hackclub.com/019c258d-ef6f-72d4-ab9a-b95e3ffc462c/0volcano.gif)
 - Example 2, using Array, and Cos function to make a Surface plot.
-  - [Demo img](https://cdn.hackclub.com/019c258c-64fb-75a2-b87a-12bc7cf63b83/0screenshot_2021-01-10_at_15.24.00.png)
-  - [Code](https://repl.it/@ShiveshSingh/Surface-Plot-3D#main.py)
+  - [See how it looks](https://cdn.hackclub.com/019c258c-64fb-75a2-b87a-12bc7cf63b83/0screenshot_2021-01-10_at_15.24.00.png)
 - Example 3, using Loops, List, and Sin function to make the contour plot.
-  - [Demo img](https://cdn.hackclub.com/01a2b5be-4cd6-7e83-b57d-47d5a928047f/1screenshot_2021-01-10_at_15.25.30.png)
-  - [Code](https://repl.it/@ShiveshSingh/3D-Contour-Plot#main.py)
+  - [See how it looks](https://cdn.hackclub.com/01a2b5be-4cd6-7e83-b57d-47d5a928047f/1screenshot_2021-01-10_at_15.25.30.png)
 
 Happy hacking!

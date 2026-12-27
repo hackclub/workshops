@@ -13,10 +13,6 @@ time: "2 hours"
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Fractals. You've seen them. They're beautiful:
 
 ![File:Mandelbrot sequence new.gif](https://cdn.hackclub.com/01a2b489-47ed-7bd3-908e-672cc0116b4e/Mandelbrot_sequence_new.gif)
@@ -25,7 +21,7 @@ What kind of crazy black magic lets computers draw these things?? It must be lik
 
 WRONG. Fractal renderers are _ridiculously_ simple—and to prove it, you're going to write one.
 
-**Click here to get started.**
+You need one file, `index.html`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer.
 
 _You should start with this simple HTML document:_
 

@@ -16,26 +16,14 @@ thumbnail: "https://cdn.hackclub.com/01a28feb-c757-729d-abbf-8c0d55adef6a/0scree
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 ![screenshot of extension 1: hangman with gallows](https://cdn.hackclub.com/01a28feb-c757-729d-abbf-8c0d55adef6a/0screen_shot_2020-11-18_at_5.48.30_pm.png)
 
 All of us have played hangman before, the classic game where one person tries to guess someone else’s word. You can play it anywhere and it’s extremely simple, making it one of the best childhood games. It is actually fairly simple to make it in Java and should be a fun little project. 
 
-Here is the final code on repl.it.
-
 A basic understanding of Java and general concepts like conditionals and loops will make this workshop easier, but anyone who is willing to learn along the way can join along!
 
 ## Part 1: Getting Started
-Ok, let's start coding! Today, we will be using repl.it, a super convenient online code editor. Start up your Java program by going to Replit. Your coding environment will spin up in a few seconds!
-
-![replit java starter code](https://cdn.hackclub.com/01a28feb-c995-7294-bc5c-ba2d61d4f6b4/0screen_shot_2020-11-17_at_11.46.44_am.png)
+Let's start coding! [Set up a Java project](/guides/place-to-code/#java) first. It takes a few minutes, and gives you a `Main.java` file and a terminal to run it in.
 
 ## Part 2: The Man Class
 For our hangman game, we will be creating two classes, one of them being a Man class. We could squeeze all the code into a single class, but we find separating the code into two classes to be easier. The Man class will be handling everything related to the hangman, such as the drawing of the hangman, and keeping track of whether it’s dead or alive.
@@ -187,9 +175,9 @@ public static void main(String[] args) {
 
 By running `Man m = new Man()`, we are calling the constructor we previously wrote to create a `Man` object and assigning it to the variable `m`. We can then test the man's functionality using a for loop, and hanging the man until he is dead. 
 
-Repl is set up to run our Main class, so we will need to run a few commands to try out our Man class now. Java is a compiled language, meaning that first our program must be converted to machine code before being run. We can do this by running the Java compiler. First type `javac Man.java` into the console on the right of your screen to compile your Man class. 
+Let's try out our Man class. Java is a compiled language: a program first has to be turned into machine code before it can run, and the Java compiler does that. Type `javac Man.java` into the terminal to compile your Man class.
 
-This will generate a `Man.class` file (it might not show up in the repl file explorer, but don’t worry - it should be there!).
+This makes a `Man.class` file next to your code.
 
 Next type `java Man` and see what happens. You should see all the different stages of the man being hanged before dying. Hopefully your output looks something like this!
 
@@ -199,9 +187,9 @@ Now let’s take this man class and use it in our Main class.
 
 ## Part 4: The Main Class
 
-For the game logic, all of our code will live inside the main method in the Main class (the file should be called `Main.java` in the side panel). When you press the “Run” button in Repl, this is what is being run, just like how we tried out the Man class.
+For the game logic, all of our code will live inside the main method of the Main class, in `Main.java`. Run it with `javac *.java` and then `java Main`, just like how we tried out the Man class.
 
-First off, we want to print a welcome message, just so people know they are playing hangman. This line can go at the top of the main method and replace the Hello World print statement that Repl has already given us.
+First off, we want to print a welcome message, just so people know they are playing hangman. This line can go at the top of the main method and replace the Hello World print statement that is there now.
 
 ```java
 System.out.println("Welcome to the ASCII Version of Hangman!");
@@ -229,7 +217,7 @@ public class Main {
 }
 ```
 
-You can try running the code now to see what we have acheived so far (since this is in the `Main` class, we can just use the Repl run button). 
+You can try running the code now to see what we have acheived so far with `javac *.java` and then `java Main`. 
 
 ![running the prompt word code of main class](https://cdn.hackclub.com/01a28feb-d122-7203-8ead-ff7796955da6/0ezgif-3-5dcd20b53aab.gif)
 

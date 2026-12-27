@@ -15,17 +15,10 @@ thumbnail: "https://cdn.hackclub.com/01a28ff3-2fb5-7d02-81b8-076bcf6fd9c1/0summa
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, you'll build a weather grapher that graphs the average temperature in a city over a date range. We'll use Open-Meteo's geocoding API to turn a city name into coordinates, the Meteostat JSON API to get weather data, and Chart.js to graph it. This workshop should take around 20-30 minutes to complete.
 
 This is what you'll build by the end of this workshop:  
 ![Example Gif With End Result](https://cdn.hackclub.com/01a28ff3-25a2-7a6c-9b4a-94c644755e7c/0end_result.gif)    
-
-Live Demo with Code: Repl  
-Final Product (without code): Live    
 
 ### Prerequisites  
 To complete this workshop you should have a basic understanding of the fundamentals of:  
@@ -43,7 +36,7 @@ If any of these concepts don't sound familiar to you, don't worry! We'll be lear
 Let's begin!
 
 # Getting started  
-We'll be using an online code editor, such as [vscode.dev](https://vscode.dev), to make this project. Create a new HTML project to start coding. It's suggested that you make an account so you don't lose your code. 
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## Loading Bootstrap and Chart.js
 We'll be using Bootstrap to quickly style our interface and give it a clean look. We're simply using a CDN, a content delivery network, to load Bootstrap and the Chart.js library so we can use it later. [*What's a CDN?*](https://www.sitepoint.com/what-is-a-cdn-and-how-does-it-work/)
@@ -130,7 +123,7 @@ We're finally done with the HTML! It's time to tackle the JavaScript.
 Yay! Now that we've finished writing HTML, it's time to start making it work with JavaScript.
 
 ## Setting up the Chart   
-To get started with the Chart.js library, head on over to the documentation [here](https://www.chartjs.org/docs/latest/). You'll see a starter template for us to use. Copy only the `ctx` and `myChart` variables. Then, navigate to the `script.js` file on the left side of your repl and paste those two variables in. This code creates a `Chart` object which we store in the variable `myChart`. The first argument in the constructor must be a drawing context that refers to the HTML canvas element that we want to draw to, which is the `ctx` variable. 
+To get started with the Chart.js library, head on over to the documentation [here](https://www.chartjs.org/docs/latest/). You'll see a starter template for us to use. Copy only the `ctx` and `myChart` variables. Then, navigate to the `script.js` file and paste those two variables in. This code creates a `Chart` object which we store in the variable `myChart`. The first argument in the constructor must be a drawing context that refers to the HTML canvas element that we want to draw to, which is the `ctx` variable. 
 
 Change `myChart` variable to be a `let` variable and the `ctx` to a `const` variable, since we want to avoid using `var` to declare variables because of [ES6 conventions](https://javascript.info/var). The second argument in the constructor is an object with data that specifies how our chart will look like. Because we want our graph to start off empty, do the following:    
 
@@ -404,7 +397,7 @@ function updateChart(inputData, cityName) {
 }
 ```
 
-Now, if you click the green "Run" button at the top of your repl, you should see a graph!
+Now, save and look at your page: you should see a graph!
 
 Congratulations! You just built an awesome weather grapher project while also learning about `fetch()`, `async/await`, and the Chart.js library! 
 
@@ -415,26 +408,14 @@ Now it's your turn to apply what you know to make this project even more awesome
 
 In this version, you can graph the average temperature of multiple cities, not just one.
 
-- Code
-- Live Demo
-
 #### Temperature Conversion
 In this version, you can convert the graph data between Fahrenheit and Celsius.
-
-- Code
-- Live example
 
 #### Bar Chart
 In this version, you can create bar charts of the monthly average temperature by inputting a specific range of months in a given year. 
 
-- Code
-- Live example
-
 #### Average Dataset
 In this version, you can add a dataset to the graph that represents the average temperature of all the cities on the graph.
-
-- Code
-- Live example     
 
 In each of these examples, including this workshop, there is not much input validation. If we enter dates that aren't in chronological order, the program won't work. As an extra exercise, you can try to implement this input validation on your own. Happy hacking! 
 

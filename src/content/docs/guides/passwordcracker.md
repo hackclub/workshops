@@ -14,14 +14,6 @@ time: "1 hour"
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 This workshop is about making a password cracker. We will be creating a password cracker which will be using the **Brute Force technique** to crack the password of your choice! So, let’s get started.
 
 ## Disclaimer
@@ -38,11 +30,9 @@ The workshop is for anyone familiar with Python!
 
 You don't need to be a Guru in Python, a basic understanding of it is more than enough!
 
-## Source Code
+## Set up
 
-The final source code for the workshop is available here. This is on Replit, you can use repl.it too for making this workshop! 
-
-You can use the final source code to cross-check your source code!
+[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
 
 ## Introduction
 

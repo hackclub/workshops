@@ -16,14 +16,6 @@ slides: "https://www.figma.com/proto/KTFep6bY1tTuoI72RPVKrJ/GLSL-Fractals?page-i
 slides_source: "https://www.figma.com/file/KTFep6bY1tTuoI72RPVKrJ/GLSL-Fractals"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 <img src="https://cdn.hackclub.com/01a2b498-6231-705f-9f79-9763743f8b37/Mandlebrot.png" width="500"/>
 
 You may have seen or heard of fractals. Even if you haven't, you've probably seen an hour long video of someone zooming into a picture, revealing more and more detail the farther they go.
@@ -157,7 +149,7 @@ You can see that instead of escaping out into infinity, this point seems to do t
 
 ## Intro to Shadertoy
 
-At long last, its time to take all of our newly gained knowledge and make something out of it. We're going to be using **Shader Toy**, which is kind of like replit for high performance graphics shaders. Shader Toy lets us write **GLSL** shaders that run on the GPU. 
+At long last, its time to take all of our newly gained knowledge and make something out of it. We're going to be using **Shader Toy**, a website for writing high performance graphics shaders and seeing them run right away. Shader Toy lets us write **GLSL** shaders that run on the GPU. 
 
 **GLSL** is the language of WebGL, which is a technology that allows developers to write high performance graphics on the web.
 

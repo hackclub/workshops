@@ -19,14 +19,6 @@ notes: "https://cdn.hackclub.com/019c5a66-ff83-7ecc-9dda-0b1dd23d7f27/presentati
 poster: "https://cdn.hackclub.com/019c5a66-bb8e-7e0a-ae8d-fdd7f23af68c/poster.pdf"
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for Replit (formerly repl.it), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 > For the Code Snippets PDF, [click here.](https://cdn.hackclub.com/019c5a67-38ee-7655-a802-1abb87386621/code_snippets.pdf)
 
 # Introduction
@@ -292,7 +284,7 @@ Adding an image is super simple! If you don't have an image you'd like to use al
 ![Mountains](https://cdn.hackclub.com/01a28fe9-588c-707b-b4a6-87b78eb67472/3mountains.png)
 > For example, this one.
 
-Download the image and add it to the website folder (Err- upload it to your repl!) For simplicity, let's rename the file to `background.jpg` (or `.png`, etc.) Now, go into the CSS for the `#snowglobe` element. Let's change up that background...
+Download the image and put it next to your other files. For simplicity, let's rename the file to `background.jpg` (or `.png`, etc.) Now, go into the CSS for the `#snowglobe` element. Let's change up that background...
 
 ```css
 #snowglobe {
@@ -343,7 +335,7 @@ tsParticles allows you to adjust a `number` value to make more or less particles
 ## Twinkle, Twinkle (Add some music)
 First find some music! Legally, you should use some audio to which you have rights. [Check the internet archive for something to use!](https://archive.org/) 
 
-Anyway, you'll want to download that audio and add it to the website directory (or upload it to your repl.) For simplicity, rename the file to `audio`. Under the `snowglobe` div, go ahead and add a new `audio` element with a single `source` child.
+Anyway, you'll want to download that audio and add it to the website directory. For simplicity, rename the file to `audio`. Under the `snowglobe` div, go ahead and add a new `audio` element with a single `source` child.
 
 ```html
 <audio id="music">

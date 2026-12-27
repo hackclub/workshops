@@ -15,20 +15,10 @@ thumbnail: "https://cdn.hackclub.com/01a2b494-fc81-749f-8513-93013577881c/image_
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 One of the most popular effects of modern web experience is **the parallax effect**. We are going to build a basic project to understand how the parallax effect works.
 To understand this workshop you will need to be familiar with HTML, CSS and JavaScript.
 
 ![Final Result](https://cdn.hackclub.com/01a28fed-bb5f-776a-ae1f-4cc78a4ba67e/ezgif.com-gif-maker__2_.gif)
-
-Here's the source code of the project.
 
 ## Parallax
 
@@ -60,19 +50,43 @@ Practically a parallax is composed of more than one layer in parallel, moving al
 
 ### Setup
 
-We will use Replit to build this project.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
-Repl.it is an online code editor. It's similar to Google Docs, but has some important features that make it much better for typing code than a regular text editor.
-
-Fork this repl and explore! here.
-
-It contains three `div` elements with classes `layer l1`, `layer l2` and `layer l3` added with some basic styles.
+We'll start with three `div` elements, with the classes `layer l1`, `layer l2` and `layer l3`. Put them in the `<body>` of your `index.html`, above the `<script>` line:
 
 ```html
 <div class="layer l1">Faster</div>
 <div class="layer l2">No Effect</div>
 <div class="layer l3">Slower</div>
 ```
+
+And give them some basic styles in `style.css`. The `body` is much taller than the screen, so there's something to scroll:
+
+```css title="style.css"
+body {
+  height: 300vh;
+  margin: 0;
+  overflow-x: hidden;
+  font-family: sans-serif;
+}
+
+.layer {
+  position: absolute;
+  top: 60vh;
+  width: 28%;
+  padding: 40px 0;
+  text-align: center;
+  color: white;
+}
+
+.l1 { left: 4%; background: #ec3750; }
+.l2 { left: 36%; background: #338eda; }
+.l3 { left: 68%; background: #33d6a6; }
+.l4 { top: 100vh; left: 4%; background: #a633d6; }
+.l5 { top: 100vh; left: 68%; background: #ff8c37; }
+```
+
+`l4` and `l5` are for later.
 
 For applying parallax effect, the thing we need to do is select the layer and change it's speed while scrolling. That's it!
 
@@ -124,8 +138,7 @@ In the above code, we added faster speed to `l1` and slower to `l3`. That means 
 
 So finally check the output and scroll.
 
-Your final page looks something like this.
-
+The red box runs ahead of the others, and the green one stays behind.
 
 Try changing the speed to `1`, observe what happens to each layer and think why it happens.
 
@@ -191,14 +204,10 @@ Make use of your creativity and make different parallax effects. Also customise 
 
 ## Inspiration
 
-These are some projects made using parallax-effect.
+Two more effects to try:
 
-- Example-1 demo. source code.<br>
-  Real application of parallax effect.
-- Example-2 demo. source code.<br>
-  _Zoom on scroll_ - In this example, width of elements changes as you scroll.
-- Example-3 demo. source code.<br>
-  _Mouse-move parallax_ - As you move mouse-pointer, the `innerHeight` and the `innerWidth` of the elements changes.
+- _Zoom on scroll_ - In this example, width of elements changes as you scroll.
+- _Mouse-move parallax_ - As you move mouse-pointer, the `innerHeight` and the `innerWidth` of the elements changes.
 
 Check [this article](https://www.awwwards.com/30-great-websites-with-parallax-scrolling.html) for awesome another-level parallax examples
 

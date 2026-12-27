@@ -15,14 +15,6 @@ thumbnail: "https://cdn.hackclub.com/01a28fe9-4820-7a19-971c-990f2284687c/0scree
 imported: true
 ---
 
-:::note[Replit]
-This guide uses Replit, and we are looking for people who would like to redo it for another platform.
-:::
-
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 <img src="https://cdn.hackclub.com/01a28fe9-4820-7a19-971c-990f2284687c/0screenshot__1441_.png" width="380" alt="Craps Simulator Example">
 
 Close your eyes for a few seconds. Don't open them until I tell you.
@@ -40,17 +32,11 @@ Okay, open them. While your eyes were closed, I transported you to a parallel un
 
 <img src="https://cdn.hackclub.com/01a2b487-c124-7053-b564-c27b558f0c2a/200.gif" width="400" alt="Homer Simpson Betting Gif">
 
-Final Code
-
 ## Getting started
 
 First, if you don't know what craps is, I recommend taking a few minutes to [read up about it](https://www.venetian.com/casino/table-games/craps-basic-rules.html). Otherwise, this workshop may be confusing! You don't need to fully understand how to play, you just need to be kind of aware of the rules.
 
-We're going to use Replit, a free, online coding platform, to code the project. Get started by visiting Replit.
-
-<img src="https://cdn.hackclub.com/01a28fe8-0c0d-73ae-968c-c157c66b3a02/0screenshot__1402_.png" width="600" alt="C# Repl">
-
-That's right, we're going to code this project in C#! Don't worry if you've never written C# before—the code is super beginner-friendly, and as long as you've written code in most languages, you'll be able to pick it up pretty easily.
+We're writing this in C#. [Set up a C# project](/guides/place-to-code/#c) first: it takes a few minutes, and gives you a `Program.cs` file to write your code in. Don't worry if you've never written C# before: if you've written code in another language, you'll pick it up as you go.
 
 ## Setting up the project
 
@@ -70,7 +56,7 @@ class MainClass
 }
 ```
 
-When you created your repl, repl.it should have added this code to start with. If you don't see this code, replace whatever's in your `main.cs` file with this. All the code for this project will be written in the `Main` function.
+Replace everything in `Program.cs` with this. All the code for this project goes in the `Main` function.
 
 Now, let's add some initial statements.
 

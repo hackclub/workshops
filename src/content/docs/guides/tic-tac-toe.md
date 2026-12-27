@@ -15,10 +15,6 @@ thumbnail: "https://cdn.hackclub.com/01a28ff2-1e6c-7995-bde5-3a8651f66296/0image
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 Tic Tac Toe is a game that most of us have played when we were bored in class. It's also a classic coding challenge when learning a new programming language. As complicated as it may seem at first, it's actually rather easy to code and takes less than 80 lines.
 
 ![GIF showing Tic Tac Toe game running in a terminal](https://cdn.hackclub.com/01a29051-167a-77fd-8e0b-5964141dfaa4/ezgif.com-gif-maker.gif)
@@ -27,7 +23,7 @@ In this workshop, we will make the Tic Tac Toe game in Python that you can play 
 
 ## Getting started
 
-We are going to use an online code editor, such as [vscode.dev](https://vscode.dev), for this project. Create a new Python project to start coding. It's that easy! Creating an account will ensure you don't lose your code but you can do it after we finish this project. Let's start coding!
+[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
 
 ### Printing the board
 

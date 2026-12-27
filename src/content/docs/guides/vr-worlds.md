@@ -14,13 +14,9 @@ thumbnail: "https://cdn.hackclub.com/01a29051-2f7f-754c-bfc1-998d49f0be79/0image
 imported: true
 ---
 
-:::caution[Some tools have changed]
-It was written for repl.it (now Replit), which has changed a lot since. The steps work in any editor, such as [vscode.dev](https://vscode.dev) or [CodeSandbox](https://codesandbox.io), though some screens will look different.
-:::
-
 In this workshop, you'll learn how to create your own VR World using [A-Frame](https://aframe.io/), a web framework for building 3D/AR/VR experiences.
 
-Here is the live demo and the source code of what we are making:
+Here is what we are making:
 ![VR World](https://cdn.hackclub.com/01a29051-1b20-770a-8455-25894baff6c3/0image.png)
 
 ## Set-up
@@ -88,9 +84,7 @@ This will render a beautifully textured sky.
 
 ![Sky texture](https://cdn.hackclub.com/01a29051-224a-736c-839f-58f5ee010a59/0screen_recording_2020-11-16_at_6.19.29_pm.gif)
 
-Uploading images to Repl.it is very simple, just go to the navigation bar and click on **Upload file**:
-
-![Uploading files to Repl.it](https://cdn.hackclub.com/01a29051-2676-7d72-beb0-118bba1bb27e/0image.png)
+To use your own picture, put it next to your `index.html`.
 
 Now that we have a sky, we'll need a floor too. We can simply do this using the `<a-plane>` component.
 ```html

@@ -232,18 +232,18 @@ Navegue de volta para o arquivo `index.html` e modifique seus divs para incluir 
 
 ```html
 <div class="pad">
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/SD0025.mp3')">A</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/SD0010.mp3')">B</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/SD0000.mp3')">C</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/RS.mp3')">D</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/OH25.mp3')">E</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/MA.mp3')">F</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/CY0010.mp3')">G</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/CH.mp3')">H</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/CB.mp3')">I</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/BD0010.mp3')">J</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/BD0000.mp3')">K</div>
-  <div class="botao" onclick="tocar('https://s3-us-west-2.amazonaws.com/s.cdpn.io/242518/CP.mp3')">L</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/CR78/snare.mp3')">A</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/CR78/kick.mp3')">B</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/CR78/hihat.mp3')">C</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/acoustic-kit/snare.mp3')">D</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/acoustic-kit/kick.mp3')">E</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/acoustic-kit/hihat.mp3')">F</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/acoustic-kit/tom1.mp3')">G</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/acoustic-kit/tom2.mp3')">H</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/acoustic-kit/tom3.mp3')">I</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/Techno/snare.mp3')">J</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/Techno/kick.mp3')">K</div>
+  <div class="botao" onclick="tocar('https://tonejs.github.io/audio/drum-samples/Techno/hihat.mp3')">L</div>
 </div>
 ```
 
