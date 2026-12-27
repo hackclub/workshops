@@ -14,21 +14,21 @@ Mas antes, vamos dar uma olhada em várias barras de navegação na Internet:
 
 Barra de navegação responsiva:
 
-![Barra de navegação](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem1.gif)
+![Barra de navegação](https://cdn.hackclub.com/01a2b5c9-f97b-7fdb-8d45-ad17da78a872/Imagem1.gif)
 
 Barra simples:
 
-![Barra de navegação simples](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem2.gif)
+![Barra de navegação simples](https://cdn.hackclub.com/01a2b5c9-fa86-79df-98c5-597065f1ad00/Imagem2.gif)
 
 Ou talvez essa?
 
-![Barra de navegação não responsiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem3.gif)
+![Barra de navegação não responsiva](https://cdn.hackclub.com/01a2b5c9-fb7d-726a-91c7-f329966c1e91/Imagem3.gif)
 
 E é essa que construíremos hoje!
 
 Vamos dar uma olhada abaixo?
 
-![Barra de navegação responsiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem4.gif)
+![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5c9-fc5b-7c45-abac-d0236e7942e1/Imagem4.gif)
 
 
 ## Parte 1: **Pré-requisitos**
@@ -51,7 +51,7 @@ Para começar, acesse [https://repl.it/languages/html](https://repl.it/languages
 
 Você deve ver algo como o seguinte:
 
-![Barra de navegação responsiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem5.png)
+![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5c9-fd07-7d1d-bee7-d8f2a07cd650/Imagem5.png)
 
 ## Parte 3: **Construindo o projeto**
 
@@ -97,13 +97,13 @@ Explicação: As linhas de botão serão aninhadas dentro de duas tags ``<div>``
 
 Se você executar o código agora, você verá uma lista não ordenada na visualização semelhante a esta:
 
-![Barra de navegação responsiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem6.png)
+![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5c9-fd9d-7e85-9c7f-ca86803b5d40/Imagem6.png)
 
 Umm... Por que nosso botão não renderizou? Isso porque sua largura e altura padrão são de 0 pixels. Precisaremos especificar seu tamanho no CSS.
 
 O código HTML até agora:
 
-![Barra de navegação responsiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem7.png)
+![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5c9-fe38-7689-9dd3-d5c0f2086240/Imagem7.png)
 
 Sem mais delongas, vamos passar para o CSS!
 
@@ -144,7 +144,7 @@ Opa. Muito CSS de uma só vez, certo? Não se preocupe, eu lhe explicarei tudo l
 
 Uma explicação elaborada do justify-content e suas diversas propriedades:
 
-![Barra de navegação responsiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem8.png)
+![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5c9-ff02-7b02-9961-f404b0ec4c38/Imagem8.png)
 
 Créditos da imagem: [css-tricks](https://www.css-tricks.com)
 
@@ -175,7 +175,7 @@ Em seguida, adicionaremos algumas propriedades CSS ao `botão`, `linhas` e `span
 
 Vamos clicar em 'RUN' para testar!
 
-![Barra de navegação responsiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/preview.png)
+![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5c9-ffba-72c0-891d-c304f5c63acc/preview.png)
 
 Aqui, você pode ver a lista na forma de barra de navegação e também pode ver o botão. Note que quando você passar sobre ele, seu cursor mudará para ponteiro.
 
@@ -265,7 +265,7 @@ Todas as margens são removidas e um ``padding`` (padding) de 20px é aplicado. 
 
 Agora, se você clicar em 'RUN' e a largura da janela de visualização for superior a 450px, você verá tudo normal. Já se você tentar encolher a janela de visualização, você verá a barra de navegação sair da tela na vertical.
 
-![Barra de navegação responsiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem10.gif)
+![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5ca-0042-70f6-ab43-cd4e71a6a809/Imagem10.gif)
 
 A seguir, também tornaremos o botão visível pois ele está configurado com ``display:none;``
 
@@ -287,7 +287,7 @@ Explicação: Quando a resolução da tela fica menor que 450px, ajustamos o dis
 
 Isso é tudo que vamos utilizar das `Media Queries`, agora vamos testar. Veremos que o botão aparece no canto e a barra de navegação é deslocada para fora da tela.
 
-![Barra de navegação responsiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem11.gif)
+![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5ca-011e-7df6-a0f8-4b401ade286d/Imagem11.gif)
 
 Fora das media queries, vamos adicionar alguns estilos às classes que nem sequer existem.
 
@@ -380,7 +380,7 @@ botao.addEventListener("click", alternar);
 
 E com isto, terminamos nosso **projeto!** Confira o que você acabou de construir!
 
-![Barra de navegação responsiva](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/barra-responsiva/img/Imagem12.gif)
+![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5ca-01e0-7339-865c-dd68e4960d8a/Imagem12.gif)
 
 ## Parte 4: O Fim
 

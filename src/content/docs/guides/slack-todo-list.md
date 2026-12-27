@@ -97,7 +97,7 @@ Create two more commands, /todolistadd and /todolistremove. Use the same request
 
 - Now, go to "OAuth & Permissions" in the sidebar, scroll down to "Scopes" and add chat:write and chat:write.public as Bot Token Scopes
 
-![Three scopes present, commands, chat:write and chat:write.public](https://web.archive.org/web/20250921043639im_/https://cloud-b17s5cy5p.vercel.app/0scopes.png)
+![Three scopes present, commands, chat:write and chat:write.public](https://cdn.hackclub.com/01a2b5ca-7288-704b-82fe-b0e8819dbb73/0scopes.png)
 
 - Scroll back to the top of "OAuth & Permissions" and click "Add to Workspace". Slack will ask you to authenticate with your workspace, once you're done with that you should be able to see a Bot User OAuth Access Token, copy that -- we'll need this later.
 
@@ -105,7 +105,7 @@ Create two more commands, /todolistadd and /todolistremove. Use the same request
 
 We've finished setting up the Slack API side of our app!
 
-![Minions cheering](https://web.archive.org/web/20250729205326im_/https://cloud-pq5lbfiab.vercel.app/0cheer.gif)
+![Minions cheering](https://cdn.hackclub.com/01a2b5ca-9696-700c-9656-bac242d0597f/0cheer.gif)
 
 ## Part 2: Programming the bot backend
 
@@ -282,7 +282,7 @@ At the moment, your bot will go offline after an hour due to your repl going to 
 
 - Click the dropdown next to monitor type, and click "HTTP(s)"
 
-![Arrow pointing to "HTTP(s)" in monitor type dropdown](https://web.archive.org/web/20250921043639im_/https://cloud-qbitd29kl.vercel.app/1typehttp.png)
+![Arrow pointing to "HTTP(s)" in monitor type dropdown](https://cdn.hackclub.com/01a2b5ca-aa10-78bd-948a-806c81ca2bf4/1typehttp.png)
 
 - Enter anything for friendly name, set the URL as your repl.it preview URL, and make sure you uncheck any alert contacts.
 

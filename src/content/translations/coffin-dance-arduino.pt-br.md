@@ -36,7 +36,7 @@ Vamos usar o circuito interativo do Tinkercad, que é excelente; é como constru
 
 Vamos começar! Vá para o [tinkercad](https://www.tinkercad.com) e registre-se para criar uma conta no canto superior direito. Você deve então ser redirecionado para um painel de controle, no qual você poderá criar um novo diagrama de circuitos. Consulte o GIF abaixo se você estiver tendo problemas:
 
-![createproject](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/meme-do-caixao-arduino/img//novo-circuito.gif)
+![createproject](https://cdn.hackclub.com/01a2b5c9-d903-75f2-8ed9-552a6ad88c8e/novo-circuito.gif)
 
 ## A Física da Música
 

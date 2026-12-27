@@ -8,7 +8,7 @@ authors:
   - { name: "vitorvavolizza", github: "vitorvavolizza" }
 ---
 
-![GIF de cair o queixo](https://media2.giphy.com/media/MuTenSRsJ7TQQ/200.gif)
+![GIF de cair o queixo](https://cdn.hackclub.com/01a2b495-2959-7c04-9f43-80426b2e0292/200.gif)
 
 _^ o que vai acontecer quando as pessoas virem o seu scrapbook_
 

@@ -392,7 +392,7 @@ Além dos comentários no próprio código, há alguns detalhes importantes a se
 
 Parabéns! Você acaba de escrever seu primeiro jogo em Rust. 🎉
 
-![GIF de um personagem de cinema dizendo "Bem-vindo ao clube!" dentro de um clube, do filme "Scott Pilgrim vs. O Mundo"](https://hack.af/welcome)
+![GIF de um personagem de cinema dizendo "Bem-vindo ao clube!" dentro de um clube, do filme "Scott Pilgrim vs. O Mundo"](https://cdn.hackclub.com/01a2b495-1e79-7809-880f-5721618f1224/welcome)
 
 ### Parte 5: Ideias! 💡
 

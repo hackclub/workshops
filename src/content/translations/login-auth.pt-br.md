@@ -14,7 +14,7 @@ Firebase é uma plataforma desenvolvida pela Google para a criação de aplicati
 
 Seu resultado final será algo assim 👇
 
-![live gif](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//logingif0.gif)
+![live gif](https://cdn.hackclub.com/01a2b5c9-d9b3-7a6e-a1c2-63fa0a274527/logingif0.gif)
 
 [Dá uma olhada na versão final!](https://tela-login-segura.biel42.repl.co/)
 
@@ -39,24 +39,24 @@ Primeiro, você precisará  [entrar no Firebase](https://firebase.google.com/) u
 
 Após o login, você verá uma página semelhante a esta:
 
-![Firebase página principal](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-0.png)
+![Firebase página principal](https://cdn.hackclub.com/01a2b5c9-da67-78bc-a50c-e797ffe1f9eb/firebase-0.png)
 
 Na imagem acima, você verá o botão `Ir para o console` no canto superior direito. Clique nele, e você será redirecionado para a seção de console.
 
 
-![Página de projetos](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-1.png)
+![Página de projetos](https://cdn.hackclub.com/01a2b5c9-dbaf-7550-9277-6746dbb42f06/firebase-1.png)
 
 Na seção de console, você verá todos os seus projetos no Firebase e o botão `Criar um projeto`. Clique no botão `Criar um projeto` para criar um novo projeto.
 
-![Criar um projeto](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-2.png)
+![Criar um projeto](https://cdn.hackclub.com/01a2b5c9-dc7c-7040-a73f-c9a793554c34/firebase-2.png)
 
 Aqui você tem que dar um nome ao seu projeto Firebase, tipo `Login-na-web`.
 
 Essa parte é opcional onde você pode utilizar o Google Analytics no seu projeto, mas pra esse workshop, você não precisará dele. Depois de dar um nome ao seu projeto, clique no botão `continuar` para prosseguir.
 
-![Página de analytics](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-3.png)
+![Página de analytics](https://cdn.hackclub.com/01a2b5c9-dd46-7452-9487-575afcd5132a/firebase-3.png)
 
-![Projeto criado](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-4.png)
+![Projeto criado](https://cdn.hackclub.com/01a2b5c9-ddfd-7cc0-9b4f-d702e9d1602c/firebase-4.png)
 
 Agora você deve ver `Seu novo projeto está pronto`.
 
@@ -72,11 +72,11 @@ Na página de principal do console do projeto, você verá 'Comece adicionando F
 2. Android
 3. `</>` (é nessa opção que você deve clicar)
 
-![Project Console](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-5.png)
+![Project Console](https://cdn.hackclub.com/01a2b5c9-de82-72e9-a3c5-13bbbe29993e/firebase-5.png)
 
 Após clicar em `</>` uma nova página aparecerá e te pedirá um nome para seu aplicativo. Para este workshop utilizaremos `login-na-web` como nome do aplicativo.
 
-![Nome do app](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-6.png)
+![Nome do app](https://cdn.hackclub.com/01a2b5c9-df3d-7db9-8279-a80f0c991dd2/firebase-6.png)
 
 Se liga que essa parte é **importante**!
 
@@ -84,11 +84,11 @@ Agora você verá um pouco de código JavaScript. Este código ajuda seu website
 
 Após **salvar** o código, clique em `continuar no console`.
 
-![Chaves da API](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-7.png)
+![Chaves da API](https://cdn.hackclub.com/01a2b5c9-e014-7fda-970e-4e286ff28a59/firebase-7.png)
 
 Depois disso, você precisa adicionar os usuários existentes para que eles possam fazer o login. Para isso você precisa habilitar a autenticação de **Email/Password** na seção Autenticação do seu projeto. Para fazer isso, você precisa clicar na aba `Authentication` no canto superior esquerdo da seção `Desenvolvimento`.
 
-![Página de autenticação](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-8.png)
+![Página de autenticação](https://cdn.hackclub.com/01a2b5c9-e0cd-7133-9454-3b5728bed846/firebase-8.png)
 
 Aqui na página de Autenticação, você verá diferentes abas:
 
@@ -99,19 +99,19 @@ Aqui na página de Autenticação, você verá diferentes abas:
 
 Clique em *Sign-in* method.
 
-![Sign in methods](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-9.png)
+![Sign in methods](https://cdn.hackclub.com/01a2b5c9-e172-719f-a422-72c8ede14852/firebase-9.png)
 
 Aqui você precisa habilitar **Email/Senha** na seção `Provedores de login`. Clique em **Email/Senha**, ative-o e depois salve-o.
 
-![Ativando email/senha](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-10.png)
+![Ativando email/senha](https://cdn.hackclub.com/01a2b5c9-e23c-7c13-9ab9-9d156c7dc325/firebase-10.png)
 
 Após habilitar, você precisará adicionar usuários, então clique na aba `Users`.
 
-![Adicionando usuário](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-11.png)
+![Adicionando usuário](https://cdn.hackclub.com/01a2b5c9-e35f-71fe-b7b2-da69c4f15b24/firebase-11.png)
 
 Em seguida, clique em `Adicionar usuário` e adicione um `e-mail` e uma `senha` para esse usuário. quando você terminar de preencher, clique em `Adicionar usuário`.
 
-![Adicionando um usuário](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-12.png)
+![Adicionando um usuário](https://cdn.hackclub.com/01a2b5c9-e416-759a-bcf8-4590ac79d5f4/firebase-12.png)
 
 ##  Projetando uma página web 🖊️
 
@@ -203,7 +203,7 @@ Portanto, aqui está como seu código HTML deve ser até agora:
 </html>
 ```
 
-![sem JS](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-14.png)
+![sem JS](https://cdn.hackclub.com/01a2b5c9-e4c7-78ac-b178-44e63a6c7a1d/firebase-14.png)
 
 Como você pode ver, ambas as divisões (`<div>`) estão sendo exibidas na mesma página. É necessário exibir a segunda divisão após o login bem sucedido do usuário, pois ela contém o botão de logout.
 
@@ -377,7 +377,7 @@ firebase.auth().onAuthStateChanged(function (usuario) {
 
 Agora, olha como ficou:
 
-![com JS](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-15.png)
+![com JS](https://cdn.hackclub.com/01a2b5c9-e56d-72e9-8aa8-8d1609d12ffe/firebase-15.png)
 
 Agora você precisa trabalhar em ambas as funções que foram atribuídas aos botões HTML (`entrar()` e `sair()`).
 
@@ -487,7 +487,7 @@ function sair() {
 
 Seu site deve se parecer com esse 👇
 
-![live](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//logingif1.gif)
+![live](https://cdn.hackclub.com/01a2b5c9-e5df-798f-bdc3-ded9a883030a/logingif1.gif)
 
 Tente entrar com o e-mail e a senha que você armazenou no Firebase. Se funcionou, então está tudo certo!
 
@@ -569,7 +569,7 @@ Neste recurso, você pode entrar anonimamente sem digitar um e-mail ou senha.
 
 `Dica: você precisa ativar o login como anônimo no firebase`
 `Authentication  > Sign-in method > Anônimo`
-![firebase anonimo](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/login-seguro/img//firebase-17.png)
+![firebase anonimo](https://cdn.hackclub.com/01a2b5c9-e6f6-7d91-a95a-deccaa764ecb/firebase-17.png)
 
 - [Exemplo live](https://login-anonimo.biel42.repl.co/)
 - [Código](https://repl.it/@biel42/login-anonimo)

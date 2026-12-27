@@ -10,7 +10,7 @@ authors:
 
 Você gosta de memes? Já quis fazer seu próprio, mas não sabia que aplicativo instalar? Não se preocupe, porque neste workshop, você criará seu próprio ***Gerador de Memes*** — ou, como gosto de chamar, o *Gênio Meme*.
 
-![Site gerador de memes pronto com um título "Bem-vindo ao Gênio Meme", dois campos de texto representando o texto de cima e o texto de baixo, 2 deslizadores para aumentar ou reduzir o tamanho, campo para upload da imagem do meme, e botão para gerar meme](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-memes/img/meme_site.png)
+![Site gerador de memes pronto com um título "Bem-vindo ao Gênio Meme", dois campos de texto representando o texto de cima e o texto de baixo, 2 deslizadores para aumentar ou reduzir o tamanho, campo para upload da imagem do meme, e botão para gerar meme](https://cdn.hackclub.com/01a2b5c9-e80d-7d5b-914b-cc43115ac9d0/meme_site.png)
 
 Então vamos começar!
 
@@ -30,11 +30,11 @@ Nós estaremos utilizando um editor de código online chamado [repl.it](https://
 
 Para começarmos, vá para [https://repl.it/languages/html](https://repl.it/languages/html). Caso você não tenha cadastro, uma tela parecida com a abaixo aparecerá:
 
-![Página web do repl.it com um botão de cadastro no meio da tela](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-memes/img/replit_signup.png)
+![Página web do repl.it com um botão de cadastro no meio da tela](https://cdn.hackclub.com/01a2b5c9-e8da-7233-86ef-48343a3fa4a8/replit_signup.png)
 
 Clique no botão azul no meio da tela e crie uma conta no repl.it caso ainda não tenha e seu ambiente de desenvolvimento vai aparecer em poucos segundos!
 
-![Doge animado em um foguete](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-memes/img/doge_foguete.gif)
+![Doge animado em um foguete](https://cdn.hackclub.com/01a2b5c9-e992-720b-bbcf-dfefd7b8a5da/doge_foguete.gif)
 
 Se você está tendo problemas para se cadastrar, fale com um líder de seu clube ou com alguém no [Slack do Hack Club](https://hackclub.com/slack), ou na [Comunidade Brasileira do Hack Club][discord]!
 
@@ -54,7 +54,7 @@ Vamos começar fazendo uma estrutura para o nosso site gerador de memes.
 
 * Agora desejamos que nossos memes tenham dois campos de texto: ***Texto de Cima*** e ***Texto de Baixo***, parecido com isso:
 
-    ![Meme de Doge mostrando texto de cima e texto de baixo](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-memes/img/meme_com_texto.png)
+    ![Meme de Doge mostrando texto de cima e texto de baixo](https://cdn.hackclub.com/01a2b5c9-ea4c-78bc-a8f9-957d64e110df/meme_com_texto.png)
 
     Para fazermos isso, utilizaremos duas tags `<textarea>` após nossa tag `<h1>`:
 
@@ -132,7 +132,7 @@ Nosso código HTML até agora:
 
 Agora se você rodar o website clicando no botão verde escrito "Run" no topo da página, você perceberá que os elementos estão um pouco estranhos, parecido com isso:
 
-![Website sem tags div](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-memes/img/website_sem_divs.png)
+![Website sem tags div](https://cdn.hackclub.com/01a2b5c9-eb71-7667-a9d6-99de1f473c2f/website_sem_divs.png)
 
 Para resolver esse problema, temos a tag `<div>` que utilizaremos para separar os elementos diferentes!
 
@@ -177,7 +177,7 @@ Então separe todos os elementos diferentes dentro de tags `<div>`, deixando par
 
 Agora rode o website novamente. Agora ele deve estar parecido com isso:
 
-![website com tags div](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-memes/img/website_com_divs.png)
+![website com tags div](https://cdn.hackclub.com/01a2b5c9-ec23-7adb-bca1-a01c462861f2/website_com_divs.png)
 
 E com isso terminamos a parte do HTML!
 
@@ -441,7 +441,7 @@ Agora, dentro da função `gerarMeme()`:
 
 **_E com isso, terminamos de programar nosso Gênio Meme! Confira o que você construiu clicando no botão "Run" no topo da página._**
 
-![Resultado final](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-memes/img/resultado_final.gif)
+![Resultado final](https://cdn.hackclub.com/01a2b5c9-ecb0-7588-8933-bee1b4fdf9bb/resultado_final.gif)
 
 >Nota: Para salvar o meme gerado, você pode clicar com o botão direito no meme e selecionar "salvar como..."
 
@@ -472,6 +472,6 @@ Aqui vão algumas sugestões do que você pode adicionar:
 
 ### Parte 6: Compartilhando com a Comunidade
 
-![Doge sendo apreciado](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/gerador-de-memes/img/doge_apreciado.gif)
+![Doge sendo apreciado](https://cdn.hackclub.com/01a2b5c9-ee12-7d01-a27f-6331bdfbd308/doge_apreciado.gif)
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

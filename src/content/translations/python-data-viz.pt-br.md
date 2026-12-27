@@ -16,7 +16,7 @@ Neste workshop, você usará Python para criar gráficos básicos e visualizaç�
 
 Esse é um exemplo de algo que você terá programado após o workshop:
 
-**![Exemplo do Workshop](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/data-vis-python/img/exemplo5.PNG)**
+**![Exemplo do Workshop](https://cdn.hackclub.com/01a2b5c9-f292-7669-99b7-e71936880068/exemplo5.png)**
 
 Exemplo do código final: 
 ``` python
@@ -231,7 +231,7 @@ Aqui vai uma dica:
 
 O seu gráfico deve parecer com isso...
 
-**![Exemplo após a segunda etapa](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/data-vis-python/img/exemplo1.PNG)**
+**![Exemplo após a segunda etapa](https://cdn.hackclub.com/01a2b5c9-f355-7e1e-931b-adf14451417e/exemplo1.png)**
 
 Agora podemos inserir algumas linhas, nesta parte personalize como quiser!
 
@@ -249,7 +249,7 @@ ax.plot(x,x**3,label='Ser uma estrela')
 
 Seu gráfico deve se parecer com esse:
 
-**![Depois do passo 5](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/data-vis-python/img/exemplo3.PNG)**
+**![Depois do passo 5](https://cdn.hackclub.com/01a2b5c9-f3e7-70fa-9bc6-5baef06554c1/exemplo3.png)**
 
 ## Passo 6!
 
@@ -266,7 +266,7 @@ Toques finais!
 
 Você deve conseguir algo parecido com isto ...
 
-**![Exemplo Produto Workshop](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/data-vis-python/img/exemplo5.PNG)**
+**![Exemplo Produto Workshop](https://cdn.hackclub.com/01a2b5c9-f292-7669-99b7-e71936880068/exemplo5.png)**
 
 *Se você estiver tendo algum problema, certifique-se de verificar o canto superior direito para verificar se o "kernel" está ligado e configurado para Python 3*
 **![No Kernel Error](https://cdn.hackclub.com/019c258d-4886-7ddd-8537-df8ebc767043/0image_from_ios.jpg)**
@@ -349,7 +349,7 @@ plt.show()
 
 #Fonte: https://matplotlib.org/gallery/shapes_and_collections/ellipse_demo.html
 ```
-**![](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/data-vis-python/img/particulas.PNG)**
+**![](https://cdn.hackclub.com/01a2b5c9-f464-7aa4-a272-c3e44bb477eb/particulas.png)**
 
 **OU** 
 
@@ -381,6 +381,6 @@ plt.title('Interesse no Tik Tok')
 ```
 Quer ajuda para adicionar Google Trends? [Clique aqui!](https://www.wevideo.com/view/1850050637)
 
-**![](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/data-vis-python/img/tiktok.PNG)**
+**![](https://cdn.hackclub.com/01a2b5c9-f4fe-7d72-9162-63104f26ba2a/tiktok.png)**
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

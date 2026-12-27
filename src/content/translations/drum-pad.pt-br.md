@@ -10,7 +10,7 @@ authors:
 
 Você já se perguntou como se reproduz sons com código? Neste workshop, criaremos um drum pad que reproduzirá sons reais.
 
-![Am ready GIF](https://media.giphy.com/media/CjmvTCZf2U3p09Cn0h/giphy.gif)
+![Am ready GIF](https://cdn.hackclub.com/01a2b488-1973-7cab-bdbc-09941f8732cd/giphy.gif)
 
 # Visão geral
 
@@ -249,7 +249,7 @@ Navegue de volta para o arquivo `index.html` e modifique seus divs para incluir 
 
 Se você executar seu código agora, verá seu drum pad funcionando!
 
-![Conseguimos GIF](https://media.giphy.com/media/11sBLVxNs7v6WA/giphy.gif)
+![Conseguimos GIF](https://cdn.hackclub.com/01a2b488-3040-739b-b302-44b3dd2bb5eb/giphy.gif)
 
 ## Hackeando
 

@@ -10,7 +10,7 @@ authors:
 
 O jogo da memória é um jogo de cartas simples em que você precisa combinar pares virando 2 cartas por vez. Neste workshop, vamos construir um jogo de memória simples utilizando JavaScript. Dê uma olhada no projeto final e no código.
 
-![Projeto Final](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-memoria/img//final.gif)
+![Projeto Final](https://cdn.hackclub.com/01a2b5c9-eee2-7b41-9d8e-dcf1943b3d63/final.gif)
 
 [Demonstração ao vivo](https://jogo-da-memoria-final.hcbjcentro.repl.co/) e [Código-fonte](https://repl.it/@hcbjcentro/jogo-da-memoria-final#script.js).
 
@@ -82,7 +82,7 @@ O seu arquivo `index.html` vai parecer com isso no final:
 
 Clique no botão Run para verificar se todas as tags estão funcionando.
 
-![Saída CSS](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-memoria/img//inicio.PNG)
+![Saída CSS](https://cdn.hackclub.com/01a2b5c9-ef89-73b3-8588-1ebc913548b5/inicio.png)
 
 Todos os estilos já estão escritos no projeto inicial no arquivo `style.css`.
 
@@ -105,51 +105,51 @@ document.addEventListener('DOMContentLoaded', () => {
   const arrayDeCartas = [
     {
       name: '1',
-      img: 'https://web.archive.org/web/20250921043635id_/https://cloud-5ystxzer7.vercel.app/11.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-b905-7994-b05a-40d6fb5100d4/11.png'
     },
     {
       name: '2',
-      img: 'https://web.archive.org/web/20250921043638id_/https://cloud-5ystxzer7.vercel.app/22.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-c74a-7fdf-a364-8035993321b7/22.png'
     },
     {
       name: '3',
-      img: 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/33.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-d78c-7e0b-858d-8c71b1ed9aeb/33.png'
     },
     {
       name: '4',
-      img: 'https://web.archive.org/web/20250921043636id_/https://cloud-5ystxzer7.vercel.app/44.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-ea66-7569-a9cc-84ff3aad8c95/44.png'
     },
     {
       name: '5',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/55.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-1bd6-7495-a877-70ecd4f3d89d/55.png'
     },
     {
       name: '6',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/06.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-3f08-7032-a3c8-a7a5a298aaba/06.png'
     },
     {
       name: '1',
-      img: 'https://web.archive.org/web/20250921043635id_/https://cloud-5ystxzer7.vercel.app/11.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-b905-7994-b05a-40d6fb5100d4/11.png'
     },
     {
       name: '2',
-      img: 'https://web.archive.org/web/20250921043638id_/https://cloud-5ystxzer7.vercel.app/22.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-c74a-7fdf-a364-8035993321b7/22.png'
     },
     {
       name: '3',
-      img: 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/33.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-d78c-7e0b-858d-8c71b1ed9aeb/33.png'
     },
     {
       name: '4',
-      img: 'https://web.archive.org/web/20250921043636id_/https://cloud-5ystxzer7.vercel.app/44.png'
+      img: 'https://cdn.hackclub.com/01a2b5be-ea66-7569-a9cc-84ff3aad8c95/44.png'
     },
     {
       name: '5',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/55.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-1bd6-7495-a877-70ecd4f3d89d/55.png'
     },
     {
       name: '6',
-      img: 'https://web.archive.org/web/20250921043639id_/https://cloud-5ystxzer7.vercel.app/06.png'
+      img: 'https://cdn.hackclub.com/01a2b5ca-3f08-7032-a3c8-a7a5a298aaba/06.png'
     }
   ]
 
@@ -173,8 +173,8 @@ Agora temos que criar quatro constantes:
 ```javascript
 const tabuleiro = document.querySelector('.tabuleiro')
 const resultado = document.querySelector('#pontuacao')
-const placeholder = 'https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png'
-const branco = 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/6blank.png'
+const placeholder = 'https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png'
+const branco = 'https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png'
 ```
 
 Agora crie uma função `criarTabuleiro()` e itere sobre os elementos do `arrayDeCartas` usando um loop `for` e adicione as cartas ao nosso tabuleiro.
@@ -225,8 +225,8 @@ A função que criamos, ficará assim:
 ```javascript
 const tabuleiro = document.querySelector('.tabuleiro')
 const resultado = document.querySelector('#pontuacao')
-const placeholder = 'https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png'
-const branco = 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/6blank.png'
+const placeholder = 'https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png'
+const branco = 'https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png'
 
 // Cria tabuleiro do jogo - A 4° linha da função foi
 // comentada porque ainda não criamos a função viraCarta
@@ -251,7 +251,7 @@ Pressione o botão Run e veja o seu tabuleiro do jogo.
 
 Os cartões estão virados para baixo (ou seja, estão mostrando a imagem de placeholder).
 
-![Saída temporária](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-memoria/img//tabuleiro.PNG)
+![Saída temporária](https://cdn.hackclub.com/01a2b5c9-f005-7bc3-90c8-00ec23ce24e9/tabuleiro.png)
 
 ## viraCarta
 
@@ -324,8 +324,8 @@ document.addEventListener('DOMContentLoaded', () => {
   
   const tabuleiro = document.querySelector('.tabuleiro')
   const resultado = document.querySelector('#pontuacao')
-  const placeholder = 'https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png'
-  const branco = 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/6blank.png'
+  const placeholder = 'https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png'
+  const branco = 'https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png'
 
   var cartasClicadas = []
   var cartasClicadasId = []
@@ -360,7 +360,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 Comente a instrução `if` na função `viraCarta` e verifique se as imagens estão mudando ou não. O jogo ficará assim:
 
-![Flip card](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-memoria/img//firstv.gif)
+![Flip card](https://cdn.hackclub.com/01a2b5c9-f0bc-741c-93c2-09bc1a25d030/firstv.gif)
 
 Criamos um tabuleiro de jogo que funciona!
 
@@ -407,7 +407,7 @@ else if (cartasClicadas[0] === cartasClicadas[1]) {
 
 Assim que tivermos uma correspondência, os cartões em branco ainda serão "clicáveis" e isso é uma falha no que diz respeito à experiência do usuário.
 
-![clicável](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-memoria/img//secondv.gif)
+![clicável](https://cdn.hackclub.com/01a2b5c9-f16d-71cc-8df2-8f00f9253c65/secondv.gif)
 
 Portanto, temos que remover o listener do evento "click" dos pares correspondentes. O método [removeEventListener()](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/removeEventListener) remove do EventTarget um listener de evento registrado anteriormente.
 
@@ -452,8 +452,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const tabuleiro = document.querySelector('.tabuleiro')
   const resultado = document.querySelector('#pontuacao')
-  const placeholder = 'https://web.archive.org/web/20250921043640id_/https://cloud-5ystxzer7.vercel.app/7placeholder.png'
-  const branco = 'https://web.archive.org/web/20250921043641id_/https://cloud-5ystxzer7.vercel.app/6blank.png'
+  const placeholder = 'https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png'
+  const branco = 'https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png'
 
   // Cria tabuleiro do jogo
   function criarTabuleiro() {
@@ -512,7 +512,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 Uma coisa você pode estar notando é que as cartas não são aleatórias. Portanto, temos que embaralhar o `arrayDeCartas`, todas as vezes antes de criar o tabuleiro, usando o método `sort()`. O método [sort()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort) classifica os elementos de um array e retorna o array organizado.
 
-![Placa não aleatória](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-memoria/img//shuffle.PNG)
+![Placa não aleatória](https://cdn.hackclub.com/01a2b5c9-f20f-7728-a2b9-fcba297266da/shuffle.png)
 
 Adicione o seguinte trecho de código logo após o `arrayDeCartas`, antes das constantes que criamos.
 
@@ -526,7 +526,7 @@ Ebaaaa! Terminamos nosso jogo da memória.
 
 Você pode checar o código final [aqui](https://repl.it/@hcbjcentro/jogo-da-memoria-final#script.js).
 
-![resultado final](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-memoria/img//final.gif)
+![resultado final](https://cdn.hackclub.com/01a2b5c9-eee2-7b41-9d8e-dcf1943b3d63/final.gif)
 
 ## Hackeando
 
