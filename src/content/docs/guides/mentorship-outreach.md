@@ -48,7 +48,7 @@ Not too complicated! And as an example...
 
 I'm going to break down an email I wrote to Jason Gregory, the lead programmer at Naughty Dog. I'll split it into six parts based on the list above and talk a little about each one.
 
-![The email: Sam introduces themselves, says what Jason's work meant to them, and asks for an hour of career advice](https://web.archive.org/web/20231211232543id_/https://cdn.discordapp.com/attachments/239737791225790464/459533405936156672/unknown.png)
+![The email: Sam introduces themselves, says what Jason's work meant to them, and asks for an hour of career advice](https://cdn.hackclub.com/01a2b630-6a47-7206-ad3c-131d48180820/unknown.png)
 
 ---
 

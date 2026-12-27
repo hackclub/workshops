@@ -146,7 +146,7 @@ Nossa função `async` está completa e agora podemos usar os dados que obtivemo
 
 Agora, se dermos uma olhada no valor armazenado dentro de nosso estado, notaremos que é um grande array inteiro consistindo de centenas de objetos contendo aspas!
 
-![Imagem do estado contendo milhares de citações](https://web.archive.org/web/20230518125300id_/https://cloud-7drh3ecj9.vercel.app/0image.png)
+![Imagem do estado contendo milhares de citações](https://cdn.hackclub.com/01a2b5f2-9ff2-73c5-b39d-d0799e90aa83/0image.png)
 
 **NOTA:** Você pode verificar isso no `React DevTools` do codeSandbox (próximo ao console).
 

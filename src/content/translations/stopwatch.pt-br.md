@@ -10,7 +10,7 @@ authors:
 
 Aposto que você já usou um cronômetro muitas vezes, seja para corridas ou apenas para se divertir! Você já se perguntou como seria legal se construíssemos nosso próprio cronômetro? Bem, hoje, vamos construir juntos um cronômetro simples e bonito!
 
-![O cronômetro pronto](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/cronometro/img/project.png)
+![O cronômetro pronto](https://cdn.hackclub.com/01a2b5ca-087c-7f12-bb47-8115dac98789/project.png)
 
 ## Parte 1:  Pré-requisitos
 

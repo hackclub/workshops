@@ -27,12 +27,12 @@ First things first, we need to download the ISO file for Arch Linux. You can dow
 
 Next, scroll down to the mirror lists:
 
-![A list of download mirrors grouped by country, starting with Worldwide](https://raw.githubusercontent.com/hackclub/riceathon/main/docs/better-guide/part-1/iso-mirrors.png)
+![A list of download mirrors grouped by country, starting with Worldwide](https://cdn.hackclub.com/01a2b62f-bb69-79cc-bc3f-8c7eabdca34a/iso-mirrors.png)
 
 Find your closest mirror, then click it.
 You should be met with a page similar to this:
 
-![A mirror's file list for one release, with the .iso file near the top](https://raw.githubusercontent.com/hackclub/riceathon/main/docs/better-guide/part-1/iso-download.png)
+![A mirror's file list for one release, with the .iso file near the top](https://cdn.hackclub.com/01a2b62f-bc11-79d5-979a-554b4ee85dd3/iso-download.png)
 
 Select `archlinux-202x.xx.xx-x86_64.iso`.
 
@@ -52,11 +52,11 @@ Once you have flashed the USB, plug it into your computer and boot into the USB.
 
 When you boot into the USB you will be greeted with this screen:
 
-![The boot menu, with Arch Linux install medium picked](https://raw.githubusercontent.com/hackclub/riceathon/main/docs/better-guide/part-1/systemd-boot.png)
+![The boot menu, with Arch Linux install medium picked](https://cdn.hackclub.com/01a2b62f-bcca-7d1d-bd44-ba3f6de6dfb5/systemd-boot.png)
 
 Hit `Enter` to continue. You should see something like this:
 
-![A terminal logged in as root, with tips on installing and connecting to Wi-Fi](https://raw.githubusercontent.com/hackclub/riceathon/main/docs/better-guide/part-1/initial-boot.png)
+![A terminal logged in as root, with tips on installing and connecting to Wi-Fi](https://cdn.hackclub.com/01a2b62f-bd7b-7ed7-b9be-8e574b1f30a9/initial-boot.png)
 
 # Installing Arch Linux
 

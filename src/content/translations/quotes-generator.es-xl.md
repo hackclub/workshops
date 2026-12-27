@@ -146,7 +146,7 @@ Nuestra función `async` está completada y ya podemos usar los datos que obtene
 
 Si echamos un vistazo al valor guardado en nuestro estado, ¡notaremos que es un gran array que consiste de cientos de objetos que contienen frases! 
 
-![Imagen del estado que contiene cientos de frases](https://web.archive.org/web/20230518125300id_/https://cloud-7drh3ecj9.vercel.app/0image.png)
+![Imagen del estado que contiene cientos de frases](https://cdn.hackclub.com/01a2b5f2-9ff2-73c5-b39d-d0799e90aa83/0image.png)
 
 **Nota:** Puedes ver esto en las `React DevTools` de codeSandbox (a lado de la consola).
 

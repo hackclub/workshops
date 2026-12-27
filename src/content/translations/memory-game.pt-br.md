@@ -516,7 +516,7 @@ Ebaaaa! Terminamos nosso jogo da memória.
 
 ![Hooray !!!](https://cdn.hackclub.com/019c258d-be00-7966-a35a-2430c5268379/0hooray.gif)
 
-![resultado final](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-memoria/img//final.gif)
+![resultado final](https://cdn.hackclub.com/01a2b5c9-eee2-7b41-9d8e-dcf1943b3d63/final.gif)
 
 ## Hackeando
 

@@ -65,19 +65,19 @@ The first part we'll use in our project is a seven segment display. A seven segm
 
 The top five pins are `g`, `f`, `COM`, `a`, and `b`, while the bottom five pins are `e`, `d`, `COM`, `c`, and `dp`. Since it is a common anode display, the COM (common pin) is connected to the Common Collector Voltage.
 
-![The pins of a seven segment display, and which segment each letter from a to g is](https://web.archive.org/web/20250921043621id_/https://cloud-9sltbj02f.vercel.app/5pin_diag.jpeg)
+![The pins of a seven segment display, and which segment each letter from a to g is](https://cdn.hackclub.com/01a2b632-1914-7248-89b8-8772b35802eb/5pin_diag.jpeg)
 
 
 Let us first look at the internal structure of a Common Anode Seven Segment Display, i.e., how the LEDs are connected.
 
-![Eight LEDs that share one common anode pin](https://web.archive.org/web/20250921043621id_/https://cloud-9sltbj02f.vercel.app/7led_connections.png)
+![Eight LEDs that share one common anode pin](https://cdn.hackclub.com/01a2b632-39a7-7f23-9e6b-cd8ef56e37f5/7led_connections.png)
 
 
 We can observe that the anodes of each individual are connected as one (to positive (`+`)), and for turning on the LEDs according to the number to be displayed, the respective cathodes are connected to the negative(`-`) terminal.
 
 To display digits from 0 to 9 on this seven-segment display, you need to activate specific segments for each number. The following table indicates the list of segments you need to turn on to display a particular digit.
 
-![A table of which segments a to g are on for each digit from 0 to 9](https://web.archive.org/web/20250921043621id_/https://cloud-9sltbj02f.vercel.app/6truthtable.png)
+![A table of which segments a to g are on for each digit from 0 to 9](https://cdn.hackclub.com/01a2b632-5873-75b5-a46a-d1c064733668/6truthtable.png)
 
 
 This table helps us while we are programming our Arduino.
@@ -86,7 +86,7 @@ This table helps us while we are programming our Arduino.
 
 The other part we will use in our project is an Arduino. The Arduino Uno is an open-source microcontroller board based on the Microchip ATmega328P microcontroller.
 
-![An Arduino Uno with a USB cable](https://web.archive.org/web/20250921043632id_/https://cloud-krdvm0bjz.vercel.app/0arduino.png)
+![An Arduino Uno with a USB cable](https://cdn.hackclub.com/01a2b632-6eef-7e2b-bab3-c54393fa8eb3/0arduino.png)
 
 
 If you're interested in Arduino, you can learn more from [here](https://en.wikipedia.org/wiki/Arduino_Uno)
@@ -95,21 +95,21 @@ If you're interested in Arduino, you can learn more from [here](https://en.wikip
 
 We are going to use a push-button, which we'll click when we need to roll a dice. By pressing, we will obtain a random number between 1 and 6.
 
-![A push button with four legs](https://web.archive.org/web/20250921043633id_/https://cloud-krdvm0bjz.vercel.app/1pushbtn.png)
+![A push button with four legs](https://cdn.hackclub.com/01a2b632-7af3-7a31-9113-1e5d1bfdb301/1pushbtn.png)
 
 
 #### 4) Resistors
 
 In this project, we will use seven resistors having 220ohm resistance.
 
-![A resistor with coloured bands](https://web.archive.org/web/20250921043633id_/https://cloud-krdvm0bjz.vercel.app/2resistor.png)
+![A resistor with coloured bands](https://cdn.hackclub.com/01a2b632-9621-7ad3-a622-2e6721864c5a/2resistor.png)
 
 
 ## Building our circuit
 
 You will find the window as it appears like this when you open tinkercad.
 
-![The Tinkercad window with its six areas numbered](https://web.archive.org/web/20250921043628id_/https://cloud-9sltbj02f.vercel.app/3windows.png)
+![The Tinkercad window with its six areas numbered](https://cdn.hackclub.com/01a2b632-a298-7b46-8e15-1edf082e5a91/3windows.png)
 
 
 **First one**: This is the logo of the tinkercad, which we are using now.
@@ -165,7 +165,7 @@ Of the two ports which the resistor has, the port which is facing the Arduino Un
 
 Drag the wire from the end of the resistor to the respective pin and drop it there. Now you will see the connection is established between the resistor and the Arduino UNO board. Repeat the same thing to all the other six resistors, and directly the seven resistors are connected to the Arduino UNO board.
 
-![Seven resistors wired to the Arduino's digital pins](https://web.archive.org/web/20250921043635id_/https://cloud-krdvm0bjz.vercel.app/4ristors_connected.png)
+![Seven resistors wired to the Arduino's digital pins](https://cdn.hackclub.com/01a2b632-ce15-774d-a12f-57968307caf5/4ristors_connected.png)
 
 
 Connect terminal 1a of the push button to the ground, which is represented as `gnd` on the digital side of the Arduino. Next, connect the terminal 2a to PIN 12 of the Arduino in the same way.
@@ -183,7 +183,7 @@ Now coming to the lower side of the seven-segment display. In the same way, you 
 
 The final circuit, after all the connections, looks like this.
 
-![The finished circuit, with the resistors wired on to the display](https://web.archive.org/web/20250921043644id_/https://cloud-6vthzzaru.vercel.app/1final.png)
+![The finished circuit, with the resistors wired on to the display](https://cdn.hackclub.com/01a2b632-f3d8-771a-9b34-792ca4ac44c6/1final.png)
 
 
 Yay! All the connections are set, and we are free to proceed further to code the Arduino.
@@ -193,7 +193,7 @@ Yay! All the connections are set, and we are free to proceed further to code the
 
 As we saw earlier, the code button was at the right side top corner of our tinkercad. Click on that and toggle from block code to text code. 
 
-![The menu that switches the code editor from Blocks to Text](https://web.archive.org/web/20250921043640id_/https://cloud-krdvm0bjz.vercel.app/7text_mode.png)
+![The menu that switches the code editor from Blocks to Text](https://cdn.hackclub.com/01a2b633-06bc-774e-be6c-54e8d1c7dddb/7text_mode.png)
 
 
 We are now set to start coding. By default, in the code window, there will be some code written on it. Go ahead and delete everything in the window.

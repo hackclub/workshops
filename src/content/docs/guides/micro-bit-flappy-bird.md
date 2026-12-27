@@ -35,7 +35,7 @@ If you don't have the hardware, don't worry we'll use a simulator in this worksh
 
 A micro:bit is a tiny piece of hardware with many features. It a pocket-sized computer which performs according to your instructions written in form of `program`. A micro USB cable is used to transfer the `program` from computer to micro:bit.
 
-![A micro:bit plugged into a laptop with a USB cable](https://web.archive.org/web/20250921043620id_/https://cloud-kifx081bh.vercel.app/1microbit.jpg)
+![A micro:bit plugged into a laptop with a USB cable](https://cdn.hackclub.com/01a2b630-768b-739a-88eb-19b303f31c3b/1microbit.jpg)
 
 
 You can use different programming languages to program your micro:bit. You can use [Makecode](https://makecode.microbit.org/) to program in code blocks or JavaScript. You can also use [Python](https://python.microbit.org/v/2) to program a micro:bit.
@@ -44,7 +44,7 @@ On the front face, it has 25 LEDs which we will use to display our game. And on 
 
 These are the main parts of a micro:bit 👇
 
-![The front and back of a micro:bit with its parts labelled: buttons, LEDs, pins, USB, battery socket, processor and speaker](https://web.archive.org/web/20250921043621id_/https://cloud-kifx081bh.vercel.app/2microbitparts.jpg)
+![The front and back of a micro:bit with its parts labelled: buttons, LEDs, pins, USB, battery socket, processor and speaker](https://cdn.hackclub.com/01a2b630-854c-72fb-87b6-76d0a715a0d6/2microbitparts.jpg)
 
 
 Learn more about micro:bit [here](https://microbit.org/get-started/user-guide/overview/).
@@ -53,7 +53,7 @@ Learn more about micro:bit [here](https://microbit.org/get-started/user-guide/ov
 
 Open [Makecode](https://makecode.microbit.org/) and click on ➕`New Project`.
 
-![The MakeCode home page with the New Project button](https://web.archive.org/web/20250921043621id_/https://cloud-kifx081bh.vercel.app/3setup.png)
+![The MakeCode home page with the New Project button](https://cdn.hackclub.com/01a2b630-9d54-7642-84e2-adeffc9b9f31/3setup.png)
 
 ![The Create a Project window, asking for a name](https://web.archive.org/web/20250921043620id_/https://cloud-kifx081bh.vercel.app/4name_your_roject.png)
 
@@ -63,7 +63,7 @@ Give it a name.
 
 You should see something like this. 
 
-![The MakeCode editor: a micro:bit simulator on the left, block categories in the middle and the workspace on the right](https://web.archive.org/web/20250921043620id_/https://cloud-kifx081bh.vercel.app/5preview.png)
+![The MakeCode editor: a micro:bit simulator on the left, block categories in the middle and the workspace on the right](https://cdn.hackclub.com/01a2b630-c6ed-78fa-9a69-cae3d355a600/5preview.png)
 
 
 Once you finish setting up, let's get going 🚀
@@ -72,7 +72,7 @@ Once you finish setting up, let's get going 🚀
 
 By default, MakeCode open's a project with code blocks. At top of the window, switch to JavaScript.
 
-![The switch at the top of the editor, with JavaScript picked](https://web.archive.org/web/20250921043623id_/https://cloud-kifx081bh.vercel.app/6javascript.png)
+![The switch at the top of the editor, with JavaScript picked](https://cdn.hackclub.com/01a2b630-d9a6-7475-931f-914307c09185/6javascript.png)
 
 
 The MakeCode programming environment uses JavaScript along with the Static [TypeScript](https://www.typescriptlang.org/) language. Don't worry about TypeScript. It is super similar to JavaScript. We will use many of the micro:bit’s built-in JavaScript functions. For example, the `showString()` function displays a string on the LED screen. It will scroll to the left if it’s bigger than the screen.
@@ -248,7 +248,7 @@ basic.forever(() => {
 
 Now our screen is full of moving obstacles like this: 👇
 
-![Many columns filling the screen at once](https://web.archive.org/web/20250921043633id_/https://cloud-70aevdanf.vercel.app/5multiple_obs.gif)
+![Many columns filling the screen at once](https://cdn.hackclub.com/01a2b631-1ce0-7478-96e7-1cca0ce63a0b/5multiple_obs.gif)
 
 
 Let's create some spaces between generated obstacles. Create a new variable `ticks` to count how many iterations the forever loop has done and execute obstacle creation only `if` ticks is divisible by `3`. The space between the obstacles depends on the number you use. Try add different numbers insted of `3` and observe the patterns generated. 😇
@@ -276,7 +276,7 @@ basic.forever(() => {
 
 Now you can see obstacles created with a space of `2` blocks between them and moving towards the left.
 
-![Columns moving left with two empty columns between them](https://web.archive.org/web/20250921043634id_/https://cloud-70aevdanf.vercel.app/6crashing_obstacles.gif)
+![Columns moving left with two empty columns between them](https://cdn.hackclub.com/01a2b631-2dcb-7148-bd0e-40c420475250/6crashing_obstacles.gif)
 
 
 ## Step 7: Game Over

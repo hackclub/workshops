@@ -12,7 +12,7 @@ Neste workshop, você aprenderá como criar seu próprio Mundo VR usando a [A-Fr
 
 Aqui está o que vamos fazer:
 
-![VR World](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/mundos-vr/img/DEMO.png)
+![VR World](https://cdn.hackclub.com/01a2b5ca-0a85-7dc3-8f6c-0b338af56390/DEMO.png)
 
 ## Instalação
 

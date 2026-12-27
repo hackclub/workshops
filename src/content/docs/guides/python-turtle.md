@@ -73,7 +73,7 @@ forward(100)
 
 Click on Run Button. The output of this program will look like this:
 
-![The turtle drawing a square](https://web.archive.org/web/20250921043622id_/https://cloud-36kk4uh0h.vercel.app/square.gif)
+![The turtle drawing a square](https://cdn.hackclub.com/01a2b631-5a85-7357-ba41-4056fa919799/square.gif)
 
 
 The instructions in your program tell the "turtle" how to move. The turtle draws a line behind it as it moves. This program draws a square. The steps given to the program are:
@@ -235,7 +235,7 @@ pencil.forward(100)
 turtle.done()
 ```
 
-![The turtle drawing a triangle](https://web.archive.org/web/20250921043622id_/https://cloud-36kk4uh0h.vercel.app/triangle.gif)
+![The turtle drawing a triangle](https://cdn.hackclub.com/01a2b631-7e69-772b-8437-9e60b24b1917/triangle.gif)
 
 
 **Star**<br />
@@ -252,7 +252,7 @@ for i in range(50):
 turtle.done()
 ```
 
-![The turtle drawing a star](https://web.archive.org/web/20250921043622id_/https://cloud-36kk4uh0h.vercel.app/star.gif)
+![The turtle drawing a star](https://cdn.hackclub.com/01a2b631-94b7-7ad7-a74b-a383ad7460f0/star.gif)
 
 
 **Hexagon**<br />
@@ -272,7 +272,7 @@ for i in range(num_sides):
 turtle.done()
 ```
 
-![The turtle drawing a hexagon](https://web.archive.org/web/20250921043622id_/https://cloud-36kk4uh0h.vercel.app/hexagon.gif)
+![The turtle drawing a hexagon](https://cdn.hackclub.com/01a2b631-a6c3-7c9a-a31d-2242642fa7b4/hexagon.gif)
 
 
 ## Rainbow Benzene
