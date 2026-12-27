@@ -12,11 +12,9 @@ _Observação: este workshop requer o Google Chrome ou outro navegador [compatí
 
 Usaremos a [p5.js](https://p5js.org) e a biblioteca p5.speech para tornar o reconhecimento de voz na web algo divertido! Você falará o nome de uma cor em voz alta e a tela será preenchida com essa cor.
 
-[**Demo ao vivo**](https://speak-colors.glitch.me)
-
 ## Configuração
 
-Primeiro, vamos fazer um novo projeto HTML no [repl.it](https://repl.it): [comece um projeto aqui](https://repl.it/languages/html).
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 Em seguida, precisamos importar as bibliotecas p5 e p5.speech. Como são URLs longos, basta substituir o arquivo `index.html`por este:
 

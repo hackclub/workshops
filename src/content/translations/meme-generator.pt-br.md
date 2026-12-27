@@ -14,8 +14,6 @@ Você gosta de memes? Já quis fazer seu próprio, mas não sabia que aplicativo
 
 Então vamos começar!
 
-O código fonte do projeto pode ser encontrado [aqui](https://repl.it/@adrianoapj/gerador-de-memes).
-
 ## Parte 1: Pré-Requisitos
 
 Conhecimento básico de:
@@ -26,17 +24,7 @@ Conhecimento básico de:
 
 ## Parte 2: Configurando o Ambiente
 
-Nós estaremos utilizando um editor de código online chamado [repl.it](https://repl.it) para este workshop.
-
-Para começarmos, vá para [https://repl.it/languages/html](https://repl.it/languages/html). Caso você não tenha cadastro, uma tela parecida com a abaixo aparecerá:
-
-![Página web do repl.it com um botão de cadastro no meio da tela](https://cdn.hackclub.com/01a2b5c9-e8da-7233-86ef-48343a3fa4a8/replit_signup.png)
-
-Clique no botão azul no meio da tela e crie uma conta no repl.it caso ainda não tenha e seu ambiente de desenvolvimento vai aparecer em poucos segundos!
-
-![Doge animado em um foguete](https://cdn.hackclub.com/01a2b5c9-e992-720b-bbcf-dfefd7b8a5da/doge_foguete.gif)
-
-Se você está tendo problemas para se cadastrar, fale com um líder de seu clube ou com alguém no [Slack do Hack Club](https://hackclub.com/slack), ou na [Comunidade Brasileira do Hack Club][discord]!
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 ## Parte 3: Construindo o Projeto
 
@@ -130,7 +118,7 @@ Nosso código HTML até agora:
 </html>
 ```
 
-Agora se você rodar o website clicando no botão verde escrito "Run" no topo da página, você perceberá que os elementos estão um pouco estranhos, parecido com isso:
+Agora se você rodar o website abrindo `index.html` no navegador, você perceberá que os elementos estão um pouco estranhos, parecido com isso:
 
 ![Website sem tags div](https://cdn.hackclub.com/01a2b5c9-eb71-7667-a9d6-99de1f473c2f/website_sem_divs.png)
 
@@ -439,7 +427,7 @@ Agora, dentro da função `gerarMeme()`:
 
 </details>
 
-**_E com isso, terminamos de programar nosso Gênio Meme! Confira o que você construiu clicando no botão "Run" no topo da página._**
+**_E com isso, terminamos de programar nosso Gênio Meme! Confira o que você construiu atualizando a página._**
 
 ![Resultado final](https://cdn.hackclub.com/01a2b5c9-ecb0-7588-8933-bee1b4fdf9bb/resultado_final.gif)
 
@@ -467,8 +455,8 @@ Aqui vão algumas sugestões do que você pode adicionar:
 
 ### Veja o que Outros Hackers do Hack Club fizeram
 
-* [Sam Poder](https://beautiful-languid-passive.glitch.me/) usou a API Unsplash para obter a imagem baseado no texto de baixo!
-* [Khushraj Rathod](https://repl.it/@aaryanporwal/MemeGenie#index.html) construiu um gerador de memes que utiliza a API ImgFlip para obter modelos de memes aleatórios!
+* Sam Poder usou a API Unsplash para obter a imagem baseado no texto de baixo!
+* Khushraj Rathod construiu um gerador de memes que utiliza a API ImgFlip para obter modelos de memes aleatórios!
 
 ### Parte 6: Compartilhando com a Comunidade
 

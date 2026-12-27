@@ -12,8 +12,6 @@ O jogo da memória é um jogo de cartas simples em que você precisa combinar pa
 
 ![Projeto Final](https://cdn.hackclub.com/01a2b5c9-eee2-7b41-9d8e-dcf1943b3d63/final.gif)
 
-[Demonstração ao vivo](https://jogo-da-memoria-final.hcbjcentro.repl.co/) e [Código-fonte](https://repl.it/@hcbjcentro/jogo-da-memoria-final#script.js).
-
 ## Como jogar...
 
 ### Regras
@@ -31,13 +29,7 @@ Conhecimento básico de HTML5, CSS3 e JavaScript. Usaremos algumas funções emb
 
 ## Configuração
 
-O [Repl.it](https://repl.it) é um editor de código online, usaremos ele para escrever nosso código.
-
-Entre no projeto inicial [aqui](https://repl.it/@hcbjcentro/memoria-inicial#index.html) e clique em Fork. Seu ambiente de desenvolvimento estará pronto em alguns segundos!
-
-![Repl](https://cdn.hackclub.com/019c258d-b7d0-74fb-983e-1cbc4a02a552/0memory-game-starter.png)
-
-Ele contém um arquivo `index.html` vazio vinculado aos arquivos `style.css` e `script.js`.
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 Vamos criar um jogo simples de cartão de memória 3 x 4 neste workshop. Usaremos imagens para os cartões. Fornecerei os links públicos para as imagens junto com o código. Se preferir fazer o download, você pode baixá-las [aqui](https://drive.google.com/drive/folders/128S-rB27-86ciSyJvjkfK2NhJeoOmsB3?usp=sharing). Você também pode adicionar suas próprias imagens. Certifique-se de que elas têm 100 x 100 px para evitar aplicar mais estilos.
 
@@ -80,7 +72,7 @@ O seu arquivo `index.html` vai parecer com isso no final:
 </html>
 ```
 
-Clique no botão Run para verificar se todas as tags estão funcionando.
+Atualize a página para verificar se todas as tags estão funcionando.
 
 ![Saída CSS](https://cdn.hackclub.com/01a2b5c9-ef89-73b3-8588-1ebc913548b5/inicio.png)
 
@@ -247,7 +239,7 @@ Depois de definir a função, chame ela com:
 criarTabuleiro()
 ```
 
-Pressione o botão Run e veja o seu tabuleiro do jogo.
+Atualize a página e veja o seu tabuleiro do jogo.
 
 Os cartões estão virados para baixo (ou seja, estão mostrando a imagem de placeholder).
 
@@ -524,9 +516,7 @@ Ebaaaa! Terminamos nosso jogo da memória.
 
 ![Hooray !!!](https://cdn.hackclub.com/019c258d-be00-7966-a35a-2430c5268379/0hooray.gif)
 
-Você pode checar o código final [aqui](https://repl.it/@hcbjcentro/jogo-da-memoria-final#script.js).
-
-![resultado final](https://cdn.hackclub.com/01a2b5c9-eee2-7b41-9d8e-dcf1943b3d63/final.gif)
+![resultado final](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/jogo-da-memoria/img//final.gif)
 
 ## Hackeando
 
@@ -544,11 +534,8 @@ Espero que você tenha amado esse workshop! :) <br>
 
 Aqui estão alguns projetos para inspirar você:
 
-- **Jogo da Memória:** Jogo da Memória totalmente funcional.<br>
-  [Demo](https://jogo-da-memoria-tot-funcional.hcbjcentro.repl.co/) - [Código](https://repl.it/@hcbjcentro/jogo-da-memoria-tot-funcional).
-- **Jogo da Memória usando animações:** As cartas são animadas quando viradas, tornando o jogo 3D. CSS avançado foi utilizado nesse projeto.<br>
-  [Demo](https://memory-card.hcbjcentro.repl.co/) - [Código](https://repl.it/@hcbjcentro/Jogo-da-Memoria#style.css).
-- **Jogo da Memória para 2 jogadores:** Esse jogo da memória pode ser jogado por 2 jogadores.<br>
-  [Demo](https://dois-p-jogo-da-memoria.hcbjcentro.repl.co/) - [Código](https://repl.it/@hcbjcentro/dois-p-jogo-da-memoria).
+- **Jogo da Memória:** Jogo da Memória totalmente funcional.
+- **Jogo da Memória usando animações:** As cartas são animadas quando viradas, tornando o jogo 3D. CSS avançado foi utilizado nesse projeto.
+- **Jogo da Memória para 2 jogadores:** Esse jogo da memória pode ser jogado por 2 jogadores.
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

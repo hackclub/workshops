@@ -16,7 +16,7 @@ Um dos mitos mais comuns sobre programação entre as pessoas que estão aprende
 
 ## Para começar
 
-Comece criando um novo projeto HTML no repl.it, indo para [repl.it/languages/html](https://repl.it/languages/html).
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 Vamos utilizar uma biblioteca chamada [Paper.js](http://paperjs.org), que facilita a criação de imagens diferentes em um [canvas HTML](https://www.w3schools.com/html/html5_canvas.asp).
 
@@ -174,11 +174,5 @@ Sua viagem está longe de ter terminado. Há infinitas direções nas quais voc�
 4. Quem disse que você tem que desenhar círculos? Tente desenhar uma mistura aleatória de círculos, ovais de comprimentos e larguras aleatórias, e outras formas.
 5. Aleatoriedade é diversão, mas aleatoriedade controlada é ainda mais divertida. Dê uma olhada nos [documentos de eventos de mouse da Paper.js](https://paperjs.org/reference/mouseevent/). Como você pode utilizar as propriedades do MouseEvent para brincar com o raio? (eis o que eu descobri: tente definir o raio para `event.delta.length` e veja o que acontece)
 6. Se você quiser ferir seus olhos e ouvidos, tente usar a biblioteca [Tone.js](https://tonejs.github.io) para reproduzir um som de sintetizador de uma freqüência aleatória sempre que um novo círculo for criado.
-
-Aqui estão alguns exemplos de projetos que surgiram a partir deste projeto:
-
-- [https://welllitvelvetyoperation.techbug2012.repl.co](https://welllitvelvetyoperation.techbug2012.repl.co)
-- [https://splatter-paint-crazy.techbug2012.repl.co](https://splatter-paint-crazy.techbug2012.repl.co) (**AVISO: CORES VIBRANTES**)
-- [https://wlhc-paperjs-demo-custom1.glitch.me](https://wlhc-paperjs-demo-custom1.glitch.me)
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

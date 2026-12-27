@@ -16,7 +16,7 @@ Neste workshop, faremos o Jogo da Velha em Python, e você poderá jogar com um 
 
 ## Começando
 
-Vamos usar o [repl.it](http://repl.it) para este projeto. Basta ir para [https://repl.it/languages/python3](https://repl.it/languages/python3) para iniciar o ambiente. É muito fácil! Criar uma conta garantirá que você não perca seu código, mas você pode fazer isso depois que terminarmos este projeto. Vamos começar a programar!
+[Prepare o Python](/guides/place-to-code/#python) (em inglês), no navegador ou no seu próprio computador, e crie um arquivo chamado `main.py`. Vamos começar a programar!
 
 ## Imprimindo o tabuleiro
 
@@ -330,16 +330,16 @@ def JogoDaVelha():
 JogoDaVelha()
 ```
 
-Agora você pode jogar Jogo da Velha com um amigo no terminal! Você pode executar meu código [aqui](https://repl.it/@VitorVavolizza/jogo-da-velha).
+Agora você pode jogar Jogo da Velha com um amigo no terminal!
 
 ## Hackeando
 
 Agora você tem o controle total sobre este código. Vá em frente e mexa com ele para ver se você pode encontrar maneiras de torná-lo mais divertido. Aqui estão algumas ideias:
 
 - Alterne o primeiro jogador entre X e O cada vez que o jogador optar por jogar novamente.
-- Adicione uma opção de jogar de novo. *(dica: use [recursão](https://pt.wikipedia.org/wiki/Recursividade_(ci%C3%AAncia_da_computa%C3%A7%C3%A3o)#:~:text=Em%20ci%C3%AAncia%20da%20computa%C3%A7%C3%A3o%2C%20a,recursivos%20para%20linguagens%20de%20programa%C3%A7%C3%A3o.))* [demo](https://repl.it/@VitorVavolizza/Jogo-da-Velha-Jogue-Novamente).
-- Adicione um recurso de pontuação para registrar a pontuação de cada jogador em vários jogos. [demo](https://repl.it/@VitorVavolizza/Jogo-da-Velha-Pontuacao).
-- Programe um jogador de IA com o algoritmo do minimax. @Prithul0218 e @A.N.M. Noor fizeram isso [aqui](https://repl.it/@VitorVavolizza/Jogo-da-Velha-Minimax)
+- Adicione uma opção de jogar de novo. *(dica: use [recursão](https://pt.wikipedia.org/wiki/Recursividade_(ci%C3%AAncia_da_computa%C3%A7%C3%A3o)#:~:text=Em%20ci%C3%AAncia%20da%20computa%C3%A7%C3%A3o%2C%20a,recursivos%20para%20linguagens%20de%20programa%C3%A7%C3%A3o.))*
+- Adicione um recurso de pontuação para registrar a pontuação de cada jogador em vários jogos.
+- Programe um jogador de IA com o algoritmo do minimax. Prithul e Noor já fizeram isso!
 
 Embora possa parecer um jogo minúsculo com apenas 9 jogadas, há 255.168 jogos possíveis no Jogo da Velha, excluindo resultados iguais. O primeiro jogador ganha em 131.184 destes, o segundo jogador ganha 77.904 jogos e os 46.080 restantes são empates. São muitas formas de ganhar. Certifique-se de ser o primeiro jogador para ter uma chance extra de ganhar ;)
 

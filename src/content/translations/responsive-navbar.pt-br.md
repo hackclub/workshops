@@ -43,15 +43,9 @@ Você deve ter um conhecimento iniciante em:
 
 ## Parte 2: **Configuração**
 
-### **Configurando seu ambiente de código no Repl.it**
+### **Configurando seu ambiente de código**
 
-O Repl.it é um editor de código onlinha. Você não precisa usar o Repl.it, mas sugiro que você o utilize, já que ele configura tudo pra você e não precisa de instalação.
-
-Para começar, acesse [https://repl.it/languages/html](https://repl.it/languages/html). Seu ambiente de programação irá girar em apenas alguns segundos!
-
-Você deve ver algo como o seguinte:
-
-![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5c9-fd07-7d1d-bee7-d8f2a07cd650/Imagem5.png)
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 ## Parte 3: **Construindo o projeto**
 
@@ -173,7 +167,7 @@ Em seguida, adicionaremos algumas propriedades CSS ao `botão`, `linhas` e `span
 
 **Explicação:** O elemento `linhas` tem uma propriedade de cursor definida como `pointer` (ponteiro), assim, sempre que você passar o mouse sobre esse elemento, seu cursor mudará para ponteiro. A seguir, as linhas do botão `(span)` têm uma largura de 30px e uma altura de 4px. Ele também tem uma cor de fundo preta, depois tem uma margem de fundo de 5px e um `border-radius` (raio da borda) de 2px para obter aquele acabamento suave. Também, como acima, temos uma propriedade de transição de 0,5 segundos de duração e cubic-bezier como o tipo de efeito aplicado a ele.
 
-Vamos clicar em 'RUN' para testar!
+Vamos atualizar a página para testar!
 
 ![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5c9-ffba-72c0-891d-c304f5c63acc/preview.png)
 
@@ -263,7 +257,7 @@ Todas as margens são removidas e um ``padding`` (padding) de 20px é aplicado. 
 
 É aplicada uma propriedade de `transform` (transformação) que especifica a posição x do elemento na tela. O elemento está -100% na direção x (que é fora da tela).
 
-Agora, se você clicar em 'RUN' e a largura da janela de visualização for superior a 450px, você verá tudo normal. Já se você tentar encolher a janela de visualização, você verá a barra de navegação sair da tela na vertical.
+Agora, se você atualizar a página e a largura da janela de visualização for superior a 450px, você verá tudo normal. Já se você tentar encolher a janela de visualização, você verá a barra de navegação sair da tela na vertical.
 
 ![Barra de navegação responsiva](https://cdn.hackclub.com/01a2b5ca-0042-70f6-ab43-cd4e71a6a809/Imagem10.gif)
 
@@ -328,8 +322,6 @@ E ainda mais estilos!
 
 Além disso, as próximas três classes são definidas com o objetivo de trazer uma animação ao botão quando ele for clicado. Giraremos a primeira e a terceira linha do botão para que ele pareça um botão de fechamento (X). A linha do meio ficará escondida à medida que a reduzimos para 0. Isto também será alternado usando o JavaScript.
 
-Consulte [aqui](https://repl.it/@VitorVavolizza/barra-de-navegacao#style.css) o código CSS até o momento.
-
 E com dezenas de linhas de código CSS, vamos passar para o JavaScript.
 
 Honestamente, existem apenas cerca de 10 linhas de código. Portanto, aguente firme e não se assuste!
@@ -386,21 +378,11 @@ E com isto, terminamos nosso **projeto!** Confira o que você acabou de construi
 
 Agora eu entrego este projeto a vocês! É totalmente seu agora!
 
-Se você ainda não criou uma conta no [repl.it](https://www.repl.it/), certifique-se de criar para salvar esta maravilhosa criação!
-
-Se você ainda enfrentar dificuldades para se inscrever, assista [esse](https://www.youtube.com/watch?v=Mtqp4CUepk0) video.
-
 Aqui estão algumas coisas que você pode fazer:
 
   1. Tente atualizar todas as barras de navegação que você já construiu referentes a esta oficina!
   2. Tente implementá-la de tal forma que seja sempre uma barra lateral e não no topo!
   3. Tente fazer a barra de navegação saltar de cima ou de baixo, ao invés de vir da esquerda.
   4. Tente pensar em ideias mais originais sobre como você pode melhorar este projeto.
-
-**Alguns outros exemplos pra você!**
-
-  * [Exemplo de barra lateral](https://repl.it/@FaisalSayed1/Responsive-barra-Example-1).
-  * [Barra pulando de cima exemplo 1](https://repl.it/@FaisalSayed1/Responsive-barra-Example-2).
-  * [Barra pulando de cima exemplo 2](https://repl.it/@FaisalSayed1/Responsive-barra-Example-3).
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

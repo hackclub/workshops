@@ -233,7 +233,7 @@ Para terminar, gostaria de deixar alguns perfis de Scrapbook personalizados incr
 - O deus dos perfis de scrapbook: o scrapbook do Caleb é incrível demais para eu descrever. Honestamente, apenas [dê uma olhada](https://scrapbook.hackclub.com/caleb/). - [Código](https://gist.github.com/cjdenio/05d70b36875472a87d665ddb6c25aa1b)
 - Ghoshwolf fez um [scrapbook com tema retrô](https://scrapbook.hackclub.com/ghostwolf). - [Código](https://gist.github.com/TheOnlyGhostwolf/56614e8d810a9599e87551bc327f410e)
 - Yash Karthik fez um [scrapbook roxo, com algumas joias escondidas](https://scrapbook.hackclub.com/yashkarthik95/). - [Código](https://gist.github.com/YashKarthik/7ed6509dfd736fabb1a2b2503e2ee5ab)
-- Eu também tenho [meu próprio](https://scrapbook.hackclub.com/sampoder) perfil personalizado do Scrapbook! O tema está sempre mudando, no momento da escrita é de temática soviética. - [Código](https://scrapbook.hackclub.com/api/css/?url=https%3A%2F%2Fdeadspryintelligence.sampoder.repl.co%2Fstyle.css)
+- Eu também tenho [meu próprio](https://scrapbook.hackclub.com/sampoder) perfil personalizado do Scrapbook! O tema está sempre mudando, no momento da escrita é de temática soviética.
 
 Eu realmente espero que você tenha gostado deste workshop, happy hacking!
 

@@ -20,15 +20,9 @@ _Preview do Drum Pad que iremos criar_
 
 Além de construir o drum pad, você também aprenderá sobre diferentes tipos de eventos, funções, estilos e muito mais com Vanilla JavaScript, HTML e CSS.
 
-[Código final](https://repl.it/@hcbjcentro/drum-pad)
-<br/>
-[Demo](https://drum-pad.hcbjcentro.repl.co/)
-
 ## Começando
 
-Para este workshop, vamos usar o [repl.it](https://repl.it/), um editor de código online gratuito. Para começar, vá para [repl.it/languages/html](https://repl.it/languages/html). Seu ambiente de programação será gerado instantaneamente!
-
-Você verá que já existem três arquivos: `index.html`, `style.css` e `script.js`. Navegue até seu arquivo `index.html`, e trabalharemos na estrutura de nosso drum pad lá.
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três. Navegue até seu arquivo `index.html`, e trabalharemos na estrutura de nosso drum pad lá.
 
 ## HTML
 
@@ -69,7 +63,7 @@ Aqui, temos uma tag pai `div` que aninha nosso botões `divs`, e então rotulamo
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width">
-    <title>repl.it</title>
+    <title>Drum pad</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
 </head>
 <body>
@@ -257,9 +251,9 @@ Agora que você concluiu a construção, pode compartilhar sua bela criação co
 
 Mas você ainda não terminou. Este projeto pode ser expandido de muitas maneiras. Aqui estão alguns exemplos:
 
-- **Toque uma música automatizada:** [demo e código](https://repl.it/@hcbjcentro/drumpadcombatida)
-- **Toque o drum pad com seu teclado:** [demo e código](https://repl.it/@hcbjcentro/drumpadcomteclado)
-- **Faça um drum pad com um estilo diferenciado:** [demo e código](https://repl.it/@hcbjcentro/drumpadbonito)
+- **Toque uma música automatizada**
+- **Toque o drum pad com seu teclado**
+- **Faça um drum pad com um estilo diferenciado**
 
 <summary>Recursos:</summary>
 

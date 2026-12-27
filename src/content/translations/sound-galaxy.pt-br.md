@@ -14,17 +14,67 @@ A visualização de som é uma das coisas mais legais que as ferramentas moderna
 
 Neste workshop, você vai criar uma galáxia a partir de partículas cintilantes que se expandem e se movem com base na entrada do microfone, em menos de 50 linhas de código.
 
-[Link para a demo](https://sound-galaxy--techbug2012.repl.co)
-
 ## Começando
 
 Vamos usar a [p5.js](https://p5js.org), uma biblioteca JavaScript para programação criativa, para fazer este projeto. Ele vai requer duas bibliotecas p5.js separadas: `p5.js` e a `p5.sound.js`.
 
-Comece a partir do projeto inicial [clicando aqui](https://repl.it/@VitorVavolizza/galaxia-inicial) e clique em 'Fork'. Assim que seu projeto iniciar, navegue até o arquivo `index.html`. Então, pouco antes do final de sua tag `<head>`, importe estas duas bibliotecas:
+Você precisa de quatro arquivos: `index.html`, `style.css`, `script.js` e `admGalaxia.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador. Deixe `script.js` vazio por enquanto, e copie isto nos outros:
+
+```html title="index.html"
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <title>Galáxia de som</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <script src="admGalaxia.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+```css title="style.css"
+body {
+  margin: 0;
+  overflow: hidden;
+}
+```
+
+```js title="admGalaxia.js"
+let particulas = []
+
+// Cria 1024 partículas, cada uma em um lugar aleatório da tela
+function posicionaParticulas() {
+  for (let i = 0; i < 1024; i++) {
+    let posicao = createVector(random(width), random(height))
+    particulas.push(new Particula(posicao))
+  }
+}
+
+// Desenha todas as partículas
+function desenhaParticulas() {
+  for (let particula of particulas) {
+    particula.desenha()
+  }
+}
+
+// Atualiza cada partícula com a sua parte do som e a desenha
+function atualizaParticulas(espectro) {
+  for (let i = 0; i < particulas.length; i++) {
+    let energia = espectro[i] / 255 // de 0 (silêncio) a 1 (alto)
+    particulas[i].atualiza(energia)
+    particulas[i].desenha()
+  }
+}
+```
+
+Então, pouco antes do final de sua tag `<head>` no `index.html`, importe as duas bibliotecas da p5.js:
 
 ```html
-<script src = "https://cdn.jsdelivr.net/npm/p5@1.0.0/lib/p5.min.js"> </script>
-<script src = "https://cdn.jsdelivr.net/npm/p5@1.0.0/lib/addons/p5.sound.js"> </script>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/addons/p5.sound.min.js"></script>
 ```
 
 Ótimo! Agora que importamos o p5, estamos prontos para começar a escrever JavaScript.
@@ -101,6 +151,7 @@ Queremos dar ao objeto 'Particula' um conjunto padrão de propriedades que podem
 let Particula = function (posicao) {
   this.posicao = posicao
   this.velocidade = createVector(0, 1)
+  this.diametro = 6
   this.cor = [random(0, 255), random(0, 255), random(0, 255)]
 }
 ```
@@ -108,9 +159,10 @@ Aqui, estamos definindo:
 
 - `posicao` para uma posição dada à partícula quando ela é criada
 - `velocidade` para uma velocidade de 0 no eixo x e 1 no eixo y
+- `diametro` para 6 pixels
 - `cor` para uma cor [RGB](https://www.w3schools.com/colors/colors_rgb.asp) aleatória.
 
-Agora que criamos nosso objeto Particula, vamos criar um monte de partículas e distribuí-las aleatoriamente pela tela. O projeto inicial com o qual você começou vem com um prático `admGalaxia`, que oferece algumas funções para gerenciar facilmente sua galáxia. A função `posicionaParticulas()` cria uma matriz de 1024 partículas em locais aleatórios na tela. Vamos adicionar esta função ao final de `setup()`.
+Agora que criamos nosso objeto Particula, vamos criar um monte de partículas e distribuí-las aleatoriamente pela tela. O arquivo `admGalaxia.js` que você copiou oferece algumas funções para gerenciar facilmente sua galáxia. A função `posicionaParticulas()` cria uma matriz de 1024 partículas em locais aleatórios na tela. Vamos adicionar esta função ao final de `setup()`.
 
 ```js
 function setup() {
@@ -137,11 +189,12 @@ Vamos voltar ao nosso objeto `Particula` e escrever um [método](https://www.w3s
 let Particula = function (posicao) {
   this.posicao = posicao
   this.velocidade = createVector(0, 1)
+  this.diametro = 6
   this.cor = [random(0, 255), random(0, 255), random(0, 255)]
 
   this.desenha = function () {
-    circle(this.posicao.x, this.posicao.y, this.diameter)
     fill(this.cor)
+    circle(this.posicao.x, this.posicao.y, this.diametro)
   }
 }
 ```
@@ -194,7 +247,7 @@ Existem inúmeras maneiras de atualizar uma partícula com base na intensidade d
 
 ```js
 this.atualiza = function (energia) {
-    this.diameter = random(5, 7) + energia * 100
+    this.diametro = random(5, 7) + energia * 100
     this.posicao.y += this.velocidade.y * energia * 10
     if (this.posicao.y > height) {
         this.posicao.y = 0
@@ -215,6 +268,14 @@ atualizaParticulas(espectro)
 
 Isso executa o algoritmo Fast Fourier Transform(Transformada Rápida de Fourier) de p5 e atualiza cada partícula de acordo com outra função útil do gerenciador de galáxias.
 
+Uma última coisa. Os navegadores só deixam uma página usar som depois que alguém clica nela. Adicione esta função ao final do `script.js`; a p5 a executa a cada clique:
+
+```js
+function mousePressed() {
+  userStartAudio()
+}
+```
+
 Parabéns! Você conseguiu! É assim que seu arquivo `script.js` deve ficar:
 
 ```js
@@ -223,15 +284,16 @@ let fft
 let Particula = function (posicao) {
   this.posicao = posicao
   this.velocidade = createVector(0, 1)
+  this.diametro = 6
   this.cor = [random(0, 255), random(0, 255), random(0, 255)]
 
   this.desenha = function () {
-    circle(this.posicao.x, this.posicao.y, this.diameter)
-    fill(this.cor) 
+    fill(this.cor)
+    circle(this.posicao.x, this.posicao.y, this.diametro)
   }
 
   this.atualiza = function (energia) {
-    this.diameter = random(5, 7) + energia * 100
+    this.diametro = random(5, 7) + energia * 100
     this.posicao.y += this.velocidade.y * energia * 10
     if (this.posicao.y > height) {
         this.posicao.y = 0
@@ -257,18 +319,21 @@ function draw() {
   let espectro = fft.analyze()
   atualizaParticulas(espectro)
 }
+
+function mousePressed() {
+  userStartAudio()
+}
 ```
 
-Execute seu projeto agora e, em seguida, **abra-o em uma nova janela** clicando no botão da janela no canto superior direito. Certifique-se de que a página tenha acesso ao seu microfone e clique uma vez na tela. Você deve começar a ver uma galáxia cintilante que pode controlar com sua voz!
+Atualize sua página. Certifique-se de que a página tenha acesso ao seu microfone e clique uma vez na tela. Você deve começar a ver uma galáxia cintilante que pode controlar com sua voz!
 
 ## Hackeando
 
 Existem inúmeras maneiras de tornar este projeto completamente seu! Volte no seu código e procure por qualquer coisa com a qual possa brincar. Tente alterar os valores padrão de suas Partículas, brincando com os números no método `atualiza`, e pense em maneiras de adicionar recursos e torná-lo ainda melhor!
 
-Aqui estão alguns exemplos de projetos que decorrem deste projeto, mas vão ainda mais longe:
+Aqui estão algumas ideias que vão ainda mais longe:
 
-- **Chovendo partículas**: [Demo](https://observant-wild-sunspot.glitch.me) - [Código](https://glitch.com/edit/#!/observant-wild-sunspot)
-- **Chovendo partículas 2**: [Demo](https://icy-married-crabapple.glitch.me) - [Código](https://glitch.com/edit/#!/icy-married-crabapple)
-- **Usando arquivos mp3 como entrada**: [Demo](https://sound-viz-song-2--techbug2012.repl.co) - [Código](https://repl.it/@TechBug2012/sound-viz-song-2)
+- **Chovendo partículas**: transforme cada partícula em uma linha fina e alta que cai mais rápido quando o som é alto.
+- **Um mp3 como entrada**: carregue uma música com `loadSound()` em uma função `preload()`, e passe-a para `fft.setInput()` no lugar do microfone.
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

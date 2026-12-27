@@ -10,16 +10,15 @@ authors:
 
 Neste workshop, você aprenderá como criar seu próprio Mundo VR usando a [A-Frame](https://aframe.io/), uma estrutura web para construir experiências 3D/AR/VR.
 
-Aqui está a [demo ao vivo](https://mundo-vr.hcbjcentro.repl.co) e o [código fonte](https://repl.it/@hcbjcentro/Mundo-VR) de que estamos fazendo:
-![VR World](https://cdn.hackclub.com/01a2b5ca-0a85-7dc3-8f6c-0b338af56390/DEMO.png)
+Aqui está o que vamos fazer:
+
+![VR World](https://raw.githubusercontent.com/hack-club-brasil/v1/main/docs/workshops/mundos-vr/img/DEMO.png)
 
 ## Instalação
 
 Este workshop requer um conhecimento muito básico de HTML. Não se preocupe se você ficar preso em algum ponto do workshop, tudo é explicado da melhor maneira para que você entenda!
 
-Para este workshop usaremos o Repl.it, um editor de código online gratuito. Clique [aqui](https://repl.it/languages/html) para começar um novo projeto HTML no repl.it.
-
-![Configuração](https://cdn.hackclub.com/019c258b-2182-7a94-b4a7-fe309517c8e0/0image.png)
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 ## Configurando a A-frame
 
@@ -83,9 +82,7 @@ Vamos explicar isso em partes:
 
 ![Textura do céu](https://cdn.hackclub.com/019c258c-1d8e-7741-9cdf-4efe02a2d1f6/0screen_recording_2020-11-16_at_6.19.29_pm.gif)
 
-O upload de imagens para o Repl.it é muito simples, basta ir até a barra de navegação e clicar em **Upload file**:
-
-![Carregando arquivos para o Repl.it](https://cdn.hackclub.com/019c258c-1a72-733d-95d6-783babd963a7/0image.png)
+Coloque a imagem na mesma pasta que o seu `index.html`. Se você usa um editor online, arraste-a para a lista de arquivos.
 
 Agora que temos um céu, vamos precisar de um chão também. Podemos fazer isso simplesmente utilizando o componente `<a-plane>`.
 
@@ -98,7 +95,7 @@ Detalhando:
 - Demos a este plano uma `height`(altura) e uma `width`(largura), sinta-se à vontade para torná-lo maior ou menor.
 - Tivemos que girar o componente plano porque, por padrão, ele não é paralelo ao chão.
 
-Depois de importarmos a imagem de um chão e clicarmos em `run`, veremos um belo chão renderizado.
+Depois de importarmos a imagem de um chão e atualizarmos a página, veremos um belo chão renderizado.
 
 ![Chão renderizado](https://cdn.hackclub.com/01a2b5be-1f02-7bdf-a225-4bd6fd7ac666/0screen_recording_2020-11-16_at_6.36.26_pm.gif)
 

@@ -14,15 +14,13 @@ Ao final deste workshop, você poderá fazer modelos em 3D como estes:
 
 ![exemplos](https://cdn.hackclub.com/019c258b-0c84-777d-8a7a-ffab6e9c0a46/0large.gif)
 
-Aqui está uma [demonstração ao vivo](https://repl.it/@hcbjcentro/Modelos-3D) do que vamos fazer, você também pode encontrar o código final lá.
-
 ![Hack Club 3D logo](https://cdn.hackclub.com/019c258d-0e86-76a1-9f41-1806570834bb/0screen_recording_2020-10-21_at_7.00.53_am.gif)
 
 ## Configurando
 
 Este workshop requer um conhecimento básico das seguintes linguagens: HTML & JS. Mas não se preocupe se você ficar preso em algum ponto do workshop, tudo é explicado da melhor maneira para que você possa entender!
 
-Para este workshop usaremos o [Repl.it](https://repl.it), clique [aqui](https://repl.it/languages/html) para criar um ambiente de programação adequado para este workshop.
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 ![Configuração](https://cdn.hackclub.com/019c258b-2182-7a94-b4a7-fe309517c8e0/0image.png)
 
@@ -121,7 +119,7 @@ ws.updateRenderGraph()
 
 Este código atualiza e renderiza nossa ilustração da Zdog que foi declarada na primeira variável, portanto, certifique-se de escrever o nome corretamente.
 
-Agora vamos clicar no botão **Run** para ver o que acontece...
+Agora vamos atualizar a página para ver o que acontece...
 
 ![Render imagem](https://cdn.hackclub.com/01a2b5c9-d65a-7f8a-a7cc-639233596a7f/cubo-cinza.png)
 
@@ -155,7 +153,7 @@ Explicação:
 4. `requestAnimationFrame(animaModelo)` é como um loop, basicamente ele faz o modelo girar cada vez que frames são criados.
 5. `animaModelo()` chama a função.
 
-Agora você pode clicar em run novamente!
+Agora você pode atualizar a página novamente!
 
 ![modelo animado](https://cdn.hackclub.com/01a2b5c9-d702-7d6b-93b8-b4d71da9e154/cubo.gif)
 
@@ -171,7 +169,7 @@ Se você quiser tentar fazer modelos mais complexos, você precisará usar múlt
 
 Fazer múltiplas formas é muito fácil, é tão simples quanto juntar múltiplas formas até conseguir o que você quer. A parte mais difícil disto é colocar tudo onde deve estar, podemos fazer isto usando a propriedade: "translate". Vamos ver como funciona!
 
-Eu quero tentar fazer o logotipo do Hack Club, mas você pode fazer o que quiser! Clique [aqui](https://repl.it/@hcbjcentro/Modelos-3D) para ver o código final.
+Eu quero tentar fazer o logotipo do Hack Club, mas você pode fazer o que quiser!
 
 Primeiro, vamos alterar a classe do nosso canvas no arquivo `index.html` de `modelo` para `hackclub`.
 
