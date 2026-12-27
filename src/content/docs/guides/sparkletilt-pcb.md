@@ -247,7 +247,7 @@ Some footprints, like the Arduino Nano outline, which is not a real component in
 
 0402, 0603, 0805, and 1206 are common sizes of small two-terminal SMD components like resistors, capacitors, and diodes. 0805 is very common and somewhat convenient to place by hand, so we will use **0805** for all our components[^1].
 
-![Surface-mount part sizes, from the largest to the smallest, next to a match head](https://upload.wikimedia.org/wikipedia/commons/3/34/SMT_sizes%2C_based_on_original_by_Zureks.svg "SMT sizes, by Zerodamage, CC BY 3.0, via Wikimedia Commons")
+<a href="https://commons.wikimedia.org/wiki/File:SMT_sizes,_based_on_original_by_Zureks.svg" title="Zerodamage, CC BY 3.0, via Wikimedia Commons"><img src="https://upload.wikimedia.org/wikipedia/commons/3/34/SMT_sizes%2C_based_on_original_by_Zureks.svg" width="256" alt="The common sizes of surface-mount parts drawn next to each other" style="background: #fff" /></a>
 
 To find our first capacitor, go to [jlcpcb.com/parts](https://jlcpcb.com/parts). In this case, we will search for 100nF, our first capacitor.
 
