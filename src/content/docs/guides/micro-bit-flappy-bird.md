@@ -83,6 +83,8 @@ Try displaying your name. Here's mine: 😊
 basic.showString("Giridhar!")
 ```
 
+![The simulator scrolling the name across its LEDs](https://web.archive.org/web/20250921043622id_/https://cloud-kifx081bh.vercel.app/7name.gif)
+
 
 ## Step 1: Add the Bird to the Game
 
