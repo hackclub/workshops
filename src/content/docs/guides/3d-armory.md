@@ -16,12 +16,12 @@ parts:
   - part: 1
     slides: "https://www.figma.com/proto/382ID03pU0oFQhYQRHc86V/Forge-of-Legends-Part-1-Presentation?node-id=1-3&scaling=contain&page-id=0%3A1"
     slides_source: "https://www.figma.com/file/382ID03pU0oFQhYQRHc86V/Forge-of-Legends-Part-1-Presentation?node-id=0-1"
-    slides_pdf: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d15/forge_of_legends_part_1_presentation__2.pdf"
+    slides_pdf: "https://cdn.hackclub.com/01a2b69c-9d2f-76ed-8845-56ec9a777e83/forge_of_legends_part_1_presentation__2.pdf"
     notes: "https://docs.google.com/document/d/1MsnPHKdCjI5Qz-b-30BlTOcyaVMjJLMo8Am--FTmLgA/edit"
   - part: 2
     slides: "https://www.figma.com/proto/tjUONBV4t7nCGpdYqXHfe0/Forge-of-Legends-Part-2-Presentation?node-id=2-14&scaling=contain&page-id=0%3A1"
     slides_source: "https://www.figma.com/file/tjUONBV4t7nCGpdYqXHfe0/Forge-of-Legends-Part-2-Presentation?node-id=0%3A1"
-    slides_pdf: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d16/forge_of_legends_part_2_presentation__1.pdf"
+    slides_pdf: "https://cdn.hackclub.com/01a2b69c-9943-71e5-b639-81eb35522647/forge_of_legends_part_2_presentation__1.pdf"
     notes: "https://docs.google.com/document/d/1MsnPHKdCjI5Qz-b-30BlTOcyaVMjJLMo8Am--FTmLgA/edit"
 ---
 

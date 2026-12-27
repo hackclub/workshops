@@ -12,9 +12,9 @@ time: "2-3 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe5-d5ed-7dcc-a6b1-bfecf67eaf28/story-game.webp"
 slides: "https://www.figma.com/proto/GzkGDAybZ9hO1AHfWMMvAR/CYOA-New-Jam-Presentation?node-id=5-2343&scaling=min-zoom&page-id=0%3A1"
 slides_source: "https://www.figma.com/file/GzkGDAybZ9hO1AHfWMMvAR/CYOA-New-Jam-Presentation?node-id=0%3A1"
-slides_pdf: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d34/cyoa_new_jam_presentation.pdf"
+slides_pdf: "https://cdn.hackclub.com/01a2b69c-a3ef-7b28-bf68-023ffaab0c3c/cyoa_new_jam_presentation.pdf"
 poster: "https://cdn.hackclub.com/019c5a65-0aee-7186-ba44-5cf0782dcf8d/build_a_choose_your_own_adventure_game_.pdf"
-video: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d36/0coose_your_own_adventure_game.mp4"
+video: "https://cdn.hackclub.com/01a2b69c-ad0d-7bf4-835c-ce88a0a98712/0coose_your_own_adventure_game.mp4"
 imported: true
 ---
 

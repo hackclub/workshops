@@ -14,7 +14,7 @@ Hey friends!
 To start, last week, we shared the 6-minute [<img src="https://cdn.hackclub.com/01a2b5f3-253d-78df-9bb8-b7fd681ba022/4f9465eb00175463.png" alt="Assemble's logo, the Golden Gate Bridge on red" width="16"> Assemble Documentary](https://www.youtube.com/watch?v=PnK4gzO6S3Q): a film on the 42 hour hackathon in August nearly 200 of you came to. It showcases the magical experience of attending a hackathon, and our hope is that it can help organizers share what’s in store for attendees at their hackathons – please consider checking it out!
 
 <a href="https://www.youtube.com/watch?v=PnK4gzO6S3Q">
-  <img src="https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/i181/192104361-fb7b2dd1-14d5-4297-9aa0-b37cd96dc912.webp" alt="Watch Hack Club's Assemble documentary" width="400px" />
+  <img src="https://cdn.hackclub.com/01a2b69c-d268-726f-811e-65f08e0ff502/192104361-fb7b2dd1-14d5-4297-9aa0-b37cd96dc912.webp" alt="Watch Hack Club's Assemble documentary" width="400px" />
 </a>
 
 _(FYI: you're receiving this email because you're in [the Hack Club Slack](https://hackclub.com/slack).)_
@@ -23,7 +23,7 @@ _(FYI: you're receiving this email because you're in [the Hack Club Slack](https
 
 Incredible Hack Club meetings are happening in schools across the world this month, like <img src="https://cdn.hackclub.com/01a2b5ca-fb04-7c2d-ace3-3113c7686646/T0266FRGM-U01R8RSGYUV-a44d02c59ce5-48" alt="Linkai's profile picture" width="16"> [Linkai](https://linkaiwu.com/) and <img src="https://cdn.hackclub.com/01a2b5cb-01e5-7711-b173-94cbcd302ab3/T0266FRGM-U01SP5VFYCR-b88d249e662f-48" alt="Tinu's profile picture" width="16"> [Tinu](https://tinu.tech/) had more than a dozen friends at their club in Silver Spring, Maryland this month.
 
-<img src="https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/i184/192078880-2cbc6379-c30b-48e9-8ad3-67fb687069fa.webp" alt="A full classroom at the club meeting in Silver Spring" width="300px" />
+<img src="https://cdn.hackclub.com/01a2b69c-d5b3-79a6-83c8-1f11f8874a0a/192078880-2cbc6379-c30b-48e9-8ad3-67fb687069fa.webp" alt="A full classroom at the club meeting in Silver Spring" width="300px" />
 
 My school's club is about to kick off for the year and I'm excited to get back to making something new every Monday lunch break!
 
@@ -69,7 +69,7 @@ Sprigs are going to start shipping in October; I'm looking forward to receiving 
 
 What excites me the most in Hack Club right now is the return of IRL [high-school hackathons](https://hackclub.com/hackathons)! Hackathons are a big part of how I got into programming and seeing them return in-person is incredible. Last week, for example, <img src="https://cdn.hackclub.com/01a2b5ca-447e-7af9-a93e-0d3eb349272d/T0266FRGM-U026XSMKEDC-a471d7e9c871-512" alt="Maggie's profile picture" width="16"> [Maggie](https://maggieliu.dev/) hosted Leland Hacks:
 
-<img src="https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/i190/192079156-7075dcec-67d2-4db2-ab7c-f4bb9151edcd.webp" alt="Students crowding around the swag table at Leland Hacks" width="600px" />
+<img src="https://cdn.hackclub.com/01a2b69c-d0a4-7e81-8814-008684c498ed/192079156-7075dcec-67d2-4db2-ab7c-f4bb9151edcd.webp" alt="Students crowding around the swag table at Leland Hacks" width="600px" />
 
 _(<img src="https://cdn.hackclub.com/01a2b5ca-447e-7af9-a93e-0d3eb349272d/T0266FRGM-U026XSMKEDC-a471d7e9c871-512" alt="Maggie's profile picture" width="16"> [Maggie](https://maggieliu.dev/) made some of [the most incredible swag designs](https://scrapbook.hackclub.com/maggie) for Leland Hacks! No wonder everyone's swarming the swag table.)_
 
@@ -117,4 +117,4 @@ Sam
 PS: check out some of this incredible art using [Stable Diffusion](https://stability.ai/blog/stable-diffusion-announcement)! <img src="https://cdn.hackclub.com/01a2b5cb-1a84-73f7-9a28-ef6039756cb7/T0266FRGM-U02KYLBLKR9-ad26e488d793-48" alt="Celeste's profile picture" width="16"> [Celeste](https://celeste.exposed/) shipped [github.com/hackclub/simple-stable-diffusion](https://github.com/hackclub/simple-stable-diffusion) to help folks in the community get started with Stable Diffusion, it's a Colab notebook for getting Stable Diffusion running in <10 minutes.
 | | | |
 |---|---|---|
-| <img src="https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/i194/192107881-0ef72008-5594-4488-8cf6-2e28332fb69b.webp" alt="AI art of a person walking into a village with glowing green windows at night" height="300px" /> | <img src="https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/i195/192107883-cd022349-d53b-4cd8-8d3a-25aa28c27d79.webp" alt="AI art of colorful planets and balls swirling around a round window" height="300px" /> | <img src="https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/i196/192107886-d28d5bae-c77d-4059-a180-f4c3c3933c2b.webp" alt="AI art of a golden valley with a lake at sunrise" height="300px" /> |
+| <img src="https://cdn.hackclub.com/01a2b69c-d3ee-7f07-beec-f31298dd7612/192107881-0ef72008-5594-4488-8cf6-2e28332fb69b.webp" alt="AI art of a person walking into a village with glowing green windows at night" height="300px" /> | <img src="https://cdn.hackclub.com/01a2b69c-d77d-76dd-853e-bb59a7c17905/192107883-cd022349-d53b-4cd8-8d3a-25aa28c27d79.webp" alt="AI art of colorful planets and balls swirling around a round window" height="300px" /> | <img src="https://cdn.hackclub.com/01a2b69c-d922-761c-9209-20658c7b2f18/192107886-d28d5bae-c77d-4059-a180-f4c3c3933c2b.webp" alt="AI art of a golden valley with a lake at sunrise" height="300px" /> |
