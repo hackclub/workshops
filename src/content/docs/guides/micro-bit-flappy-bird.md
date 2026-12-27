@@ -55,7 +55,7 @@ Open [Makecode](https://makecode.microbit.org/) and click on ➕`New Project`.
 
 ![The MakeCode home page with the New Project button](https://cdn.hackclub.com/01a2b630-9d54-7642-84e2-adeffc9b9f31/3setup.png)
 
-![The Create a Project window, asking for a name](./micro-bit-flappy-bird-4name-your-roject-d72f.png)
+![The Create a Project window, asking for a name](https://cdn.hackclub.com/01a2b656-a545-7a2c-9aa3-bf71d4cd5167/micro-bit-flappy-bird-4name-your-roject-d72f.png)
 
 
 Give it a name.
@@ -83,7 +83,7 @@ Try displaying your name. Here's mine: 😊
 basic.showString("Giridhar!")
 ```
 
-![The simulator scrolling the name across its LEDs](./micro-bit-flappy-bird-7name-4a9d.gif)
+![The simulator scrolling the name across its LEDs](https://cdn.hackclub.com/01a2b656-a642-7678-80b4-4be00806f01e/micro-bit-flappy-bird-7name-4a9d.gif)
 
 
 ## Step 1: Add the Bird to the Game
@@ -112,7 +112,7 @@ We can set the properties of the item using `set()` method. Then we set the `Bli
 
 You can see our bird flying like this: 👇
 
-![The simulator with one LED blinking as the bird](./micro-bit-flappy-bird-0bird-8476.gif)
+![The simulator with one LED blinking as the bird](https://cdn.hackclub.com/01a2b656-a702-73b5-9c68-6b72779dbeb3/micro-bit-flappy-bird-0bird-8476.gif)
 
 
 ## Step 2: Make the Bird fly
@@ -134,7 +134,7 @@ Here, we use `change()` method to change property of the item. We can change the
 
 Now when any of the 2 buttons is pressed, the position of the bird should change by 1 unit(up or down).
 
-![The bird's LED moving up and down as the A and B buttons are pressed](./micro-bit-flappy-bird-1controls-69d0.gif)
+![The bird's LED moving up and down as the A and B buttons are pressed](https://cdn.hackclub.com/01a2b656-a7c9-7485-8dcb-58576c9944bc/micro-bit-flappy-bird-1controls-69d0.gif)
 
 
 ## Step 3: Generating obstacles
@@ -174,7 +174,7 @@ for (let index = 0; index <= 4; index++) {
 
 Now with every micro:bit restart you should see different automatically generated vertical obstacles.
 
-![A column of LEDs with one random gap, changing each time the simulator restarts](./micro-bit-flappy-bird-2random-obstacles-cb39.gif)
+![A column of LEDs with one random gap, changing each time the simulator restarts](https://cdn.hackclub.com/01a2b656-a880-7366-a61f-6f5c97f5aa1d/micro-bit-flappy-bird-2random-obstacles-cb39.gif)
 
 
 Before continuing, make sure that obstacles are generated randomly and that the bird is moving up and down. If it doesn't work as expected, try to cross check your code.
@@ -200,7 +200,7 @@ Here, `basic.pause()` pauses the program for 1000 milliseconds(i.e., 1 second) f
 
 Now obstacles should move towards the left every second.
 
-![A column of LEDs moving from the right side to the left](./micro-bit-flappy-bird-3moving-onstacles-34ab.gif)
+![A column of LEDs moving from the right side to the left](https://cdn.hackclub.com/01a2b656-a925-77f9-bdf2-6b9e4acf22d9/micro-bit-flappy-bird-3moving-onstacles-34ab.gif)
 
 
 ## Step 5: Make obstacles disappear
@@ -224,7 +224,7 @@ basic.forever(() => {
 
 Now you see that when the obstacle reaches the bird it will just disappear.
 
-![A column of LEDs vanishing when it reaches the bird](./micro-bit-flappy-bird-4disappearing-obstacles-348b.gif)
+![A column of LEDs vanishing when it reaches the bird](https://cdn.hackclub.com/01a2b656-a9b6-7fa0-8665-07c4bddf2dcd/micro-bit-flappy-bird-4disappearing-obstacles-348b.gif)
 
 
 ## Step 6: Generate more obstacles
@@ -311,7 +311,7 @@ basic.forever(() => {
 
 Now the game ends when the bird is hit by an obstacle.
 
-![The game ending when a column hits the bird](./micro-bit-flappy-bird-7game-over-7610.gif)
+![The game ending when a column hits the bird](https://cdn.hackclub.com/01a2b656-aa78-7bc5-a30d-95df0f39e1e0/micro-bit-flappy-bird-7game-over-7610.gif)
 
 
 Our final code should look something like this:

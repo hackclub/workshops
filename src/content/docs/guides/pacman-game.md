@@ -132,7 +132,7 @@ tiles = [
 
 For reference, this is what the above sample code will look like, once we implement the correct functions to draw it on:
 
-![The maze drawn in blue lines on a black background](./pacman-game-2maze-dfe6.png)
+![The maze drawn in blue lines on a black background](https://cdn.hackclub.com/01a2b656-ab2b-7560-98ec-fd35b86a221f/pacman-game-2maze-dfe6.png)
 
 
 ## Drawing our maze
