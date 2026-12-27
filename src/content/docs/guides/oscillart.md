@@ -10,7 +10,7 @@ languages: ["JavaScript"]
 difficulty: intermediate
 time: "5 hours"
 thumbnail: "https://cdn.hackclub.com/019d2aa3-7ee7-73e0-9120-3612498d8ee4/2026_03_26_0i5_Kleki%20(1).png"
-video: "https://cdn.hackclub.com/019d2aa3-e91b-7db5-93c7-faf676655e41/DEMO.mov"
+video: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d19/DEMO.mp4"
 imported: true
 parts:
   - part: 1

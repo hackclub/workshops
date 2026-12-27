@@ -14,7 +14,7 @@ thumbnail: "https://cdn.hackclub.com/01a28fe7-65c1-7c95-bd71-d8e020addff5/00000i
 imported: true
 slides: "https://www.figma.com/proto/eT0znn6hYdESlhCSfmmwBG/Untitled?node-id=1-2&scaling=contain&page-id=0%3A1"
 slides_source: "https://www.figma.com/file/eT0znn6hYdESlhCSfmmwBG/Untitled?node-id=1%3A2"
-slides_pdf: "https://cdn.hackclub.com/019c5a68-6a41-7f47-ab8f-ec634b876df6/ai_trip_itinerary_planner.pdf"
+slides_pdf: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d28/ai_trip_itinerary_planner.pdf"
 ---
 
 :::caution[Keep your provider key on the server]

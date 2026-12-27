@@ -13,7 +13,7 @@ thumbnail: "https://cdn.hackclub.com/01a29d4e-1e5a-7070-8d54-1169f9b8d7cd/00000t
 imported: true
 slides: "https://www.figma.com/proto/vPvkTekK6hzED7fowx0aBf/ComicBookAi?node-id=1-2&scaling=contain&page-id=0%3A1"
 slides_source: "https://www.figma.com/file/vPvkTekK6hzED7fowx0aBf/ComicBookAi?node-id=11%3A182"
-slides_pdf: "https://cdn.hackclub.com/019c5a6a-2ccd-731c-8af5-03ffd893ca7a/comicbookai.pdf"
+slides_pdf: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d39/comicbookai.pdf"
 notes: "https://hackmd.io/l3VKBJluTM2tdP40TDFCIw"
 poster: "https://cdn.hackclub.com/019c5a6a-3435-7b12-b04b-a216478feb4b/build_your_own_comic_book_with_ai.pdf"
 ---

@@ -16,15 +16,15 @@ parts:
   - part: 1
     slides: "https://www.figma.com/proto/mYayY1K4DjZxj8cGsWLdAC/Sprig-%231?page-id=236%3A2&node-id=236-1250&scaling=contain&starting-point-node-id=236%3A1250"
     slides_source: "https://www.figma.com/file/mYayY1K4DjZxj8cGsWLdAC/Sprig-%231?node-id=236%3A2"
-    slides_pdf: "https://cdn.hackclub.com/019c5a63-d429-749a-ace5-40888a898ca3/sprig__1.pdf"
+    slides_pdf: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d10/sprig__1.pdf"
   - part: 2
     slides: "https://www.figma.com/proto/Csn3pewJwcY5zk1mD8TnKS/Sprig-%232?page-id=236%3A2&node-id=236-1250&scaling=contain&starting-point-node-id=236%3A1250"
     slides_source: "https://www.figma.com/file/Csn3pewJwcY5zk1mD8TnKS/Sprig-%232?node-id=236%3A2"
-    slides_pdf: "https://cdn.hackclub.com/019c5a63-93bb-7e49-9757-d965f2585009/sprig__1.pdf"
+    slides_pdf: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d11/sprig__1.pdf"
   - part: 3
     slides: "https://www.figma.com/proto/9BNjIY4eHfIaCEtt5wDRem/Sprig-%232?page-id=236%3A2&node-id=236-1250&scaling=contain&starting-point-node-id=236%3A1250"
     slides_source: "https://www.figma.com/file/9BNjIY4eHfIaCEtt5wDRem/Sprig-%232?node-id=236%3A1250"
-    slides_pdf: "https://cdn.hackclub.com/019c5a63-db64-77ae-ac4f-5b90250b5a40/sprig__2.pdf"
+    slides_pdf: "https://raw.githubusercontent.com/fazin-ahamed/hackclub-guides/09590d2a78fbcd438f5df5797ba00a312b8c64e5/d12/sprig__2.pdf"
   - part: 4
     slides: "https://www.figma.com/proto/gJEGgAKoD7IWe3JlWvyuJy/Sprig-%233?page-id=236%3A2&node-id=236-1250&scaling=contain&starting-point-node-id=236%3A1250"
     slides_source: "https://www.figma.com/file/gJEGgAKoD7IWe3JlWvyuJy/Sprig-%233?node-id=236%3A2"
