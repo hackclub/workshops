@@ -69,6 +69,10 @@ The button doesn't work yet, and there are no API calls. You'll add those next.
 
 You should see the title, placeholder quote, placeholder author, and a "New Quote" button in the preview window.
 
+Your page should look like this:
+
+![The Quotes Generator page with a sample quote, an author name and a New Quote button](quotes-generator-basic-ui.webp)
+
 ## Step 3: Fetch quotes from the API
 
 The API is `https://type.fit/api/quotes`. If you open that link in a browser, you'll see a JSON file full of quotes.

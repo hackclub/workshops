@@ -16,6 +16,8 @@ imported: true
 
 Supercop Orpheus needs your help to save Hack Island. Badlo Escobar, a constant trouble maker, has planted a bomb in the central library's server room. This story-based workshop uses a fictional, intentionally vulnerable login to explain SQL and a web security problem called SQL injection.
 
+![A drawing of Badlo Escobar with wild white hair, saying "I am Badlo Escobar"](help-orpheus-badlo.webp)
+
 :::caution[Use the training site only]
 The login in this workshop is a purpose-built learning demo. Only enter the example input on the linked workshop site; never test SQL injection against a real account, database, or website.
 :::

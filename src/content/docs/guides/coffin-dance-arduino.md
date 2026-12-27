@@ -60,6 +60,8 @@ Let's get started! Head over to [tinkercad](https://www.tinkercad.com) and regis
 
 Music, in general terms, can be described as sound. Very pleasant, bop-worthy sound! If we were to abstract sound even further, it can be thought of as waves: a line that keeps curving up and down, over and over.
 
+![A sound wave curving up and down](https://cdn.hackclub.com/01a2b5f2-bc04-7f79-a435-c57f2d436ba6/sine-wave.svg)
+
 
 Basic science lesson time! The humps of the wave are called wave crests, and the valley are troughs.  Wavelength is the distance between two adjacent crests on the wave. The important part, though, is the [**frequency**](https://www.wikiwand.com/en/Frequency). This is how many times a wavelength passes a fixed point in a given amount of time--frequency is measured in [hertz](https://www.wikiwand.com/en/Hertz). 
 
