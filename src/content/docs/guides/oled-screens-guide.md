@@ -9,7 +9,7 @@ ysws: half-life
 topics: ["PCB", "Hardware"]
 category: "Parts to design with"
 languages: ["Arduino", "Python"]
-difficulty: beginner
+difficulty: intermediate
 time: "5 hours"
 finish: false
 imported: true
@@ -256,8 +256,6 @@ while True:
 It shows the temperature and updates it every second. displayio redraws for you whenever a label changes. Your board will need `adafruit_displayio_ssd1306`, `adafruit_display_text` and `adafruit_ahtx0` from the CircuitPython library bundle in its `lib/` folder.
 
 ## Coding it
-
-Displays week needs firmware, so write yours now and flash it once your board is built.
 
 **Arduino:** [Adafruit_SSD1306](https://github.com/adafruit/Adafruit_SSD1306) with [Adafruit GFX](https://learn.adafruit.com/adafruit-gfx-graphics-library/overview) is the most common pair. For SH1106 screens, or to save RAM, use [U8g2](https://github.com/olikraus/u8g2). Install them all from the Library Manager.
 

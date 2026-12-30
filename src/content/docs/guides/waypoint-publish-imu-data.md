@@ -12,9 +12,10 @@ category: "Robotics"
 order: 7
 languages: ["Python"]
 difficulty: advanced
-time: "3 hours"
+time: "2 hours"
 finish: false
 imported: true
+changed: improved
 ---
 
 Add a node that reads the physical MPU6050 over I2C and publishes `sensor_msgs/msg/Imu` on `imu/data_raw`. In CLI tools you will usually see that resolved as `/imu/data_raw`.
@@ -70,14 +71,14 @@ Node(
 
 The MPU6050 stores each axis as two bytes: a high byte and a low byte. Combine them into one 16-bit number, then convert from unsigned to signed two's-complement form.
 
-The official TDK InvenSense [MPU-6000/MPU-6050 register map](https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Register-Map1.pdf) is the source for the register names, reset defaults, and sensitivity numbers used here. You do not need to read the whole document; locate `WHO_AM_I`, `PWR_MGMT_1`, the accelerometer output registers, the gyroscope output registers, the reset-default accelerometer and gyroscope ranges, and the sensitivity values for +/-2 g and +/-250 deg/s.
+The official TDK InvenSense [MPU-6000/MPU-6050 register map](https://cdn.sparkfun.com/datasheets/Sensors/Accelerometers/RM-MPU-6000A.pdf) is the source for the register names, reset defaults, and sensitivity numbers used here. You do not need to read the whole document; locate `WHO_AM_I`, `PWR_MGMT_1`, the accelerometer output registers, the gyroscope output registers, the reset-default accelerometer and gyroscope ranges, and the sensitivity values for +/-2 g and +/-250 deg/s.
 
 This helper belongs inside `MPU6050Node` at the same indentation level as `publish_sample()`.
 
 ```python
-def read_word_signed(self, register: int) -> int:
-    high = self.bus.read_byte_data(self.address, register)
-    low = self.bus.read_byte_data(self.address, register + 1)
+def read_word_signed(self, sample, register: int) -> int:
+    offset = register - ACCEL_XOUT_H
+    high, low = sample[offset:offset + 2]
     value = (high << 8) | low
     if value >= 0x8000:
         value -= 0x10000
@@ -104,8 +105,9 @@ G_TO_MPS2 = 9.80665
 ACCEL_SCALE_COUNTS_PER_G = 16384.0
 GYRO_SCALE_COUNTS_PER_DEG_S = 131.0
 
-accel_x_mps2 = self.read_word_signed(0x3B) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
-gyro_x_rad_s = math.radians(self.read_word_signed(0x43) / GYRO_SCALE_COUNTS_PER_DEG_S)
+sample = self.bus.read_i2c_block_data(self.address, 0x3B, 14)
+accel_x_mps2 = self.read_word_signed(sample, 0x3B) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
+gyro_x_rad_s = math.radians(self.read_word_signed(sample, 0x43) / GYRO_SCALE_COUNTS_PER_DEG_S)
 ```
 
 Acceleration uses meters per second squared. Gyro uses radians per second. `math.radians()` converts degrees to radians.
@@ -126,7 +128,7 @@ imu_node:
     gyro_bias_z_rad_s: 0.0
 ```
 
-If you want steadier stationary gyro readings, follow the optional [gyro bias calibration extra](https://waypoint.hackclub.com/extras/gyro-bias-calibration/) after bringup works.
+If you want steadier stationary gyro readings, follow the optional [gyro bias calibration extra](/guides/waypoint-gyro-bias-calibration/) after bringup works.
 
 ## Build the Node
 
@@ -168,7 +170,7 @@ The node structure should follow this sequence:
 6. Use a timer to read and publish samples.
 7. Close the I2C bus during shutdown.
 
-Useful constants:
+Put these constants at file level below the imports.
 
 ```python
 ACCEL_XOUT_H = 0x3B
@@ -260,7 +262,7 @@ def initialize_sensor(self) -> None:
             'Run i2cdetect, then check VCC, GND, SDA, SCL, AD0, and solder joints.'
         ) from exc
 
-    if whoami not in (0x68, 0x70, 0x71):
+    if whoami != 0x68:
         raise RuntimeError(f'Unexpected WHO_AM_I value: 0x{whoami:02x}')
 
     self.bus.write_byte_data(self.address, PWR_MGMT_1, 0x00)
@@ -286,25 +288,28 @@ self.timer = self.create_timer(
 
 ## Populate the Message
 
-The timer callback reads all six axes before it builds a message. If one I2C read fails, log at a controlled rate and return without publishing a half-filled sample.
+Read the 14 bytes from `0x3B` through `0x48` in one burst so the sensor can't update between bytes. The two temperature bytes sit between acceleration and gyro data, so we skip them by using the register offsets. If one I2C read fails, log at a controlled rate and return without publishing a half-filled sample.
 
 ```python
 def publish_sample(self) -> None:
     now = self.get_clock().now()
 
     try:
-        accel_x_mps2 = self.read_word_signed(ACCEL_XOUT_H) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
-        accel_y_mps2 = self.read_word_signed(ACCEL_YOUT_H) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
-        accel_z_mps2 = self.read_word_signed(ACCEL_ZOUT_H) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
+        sample = self.bus.read_i2c_block_data(self.address, ACCEL_XOUT_H, 14)
+        if len(sample) != 14:
+            raise OSError('Incomplete MPU6050 sample')
+        accel_x_mps2 = self.read_word_signed(sample, ACCEL_XOUT_H) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
+        accel_y_mps2 = self.read_word_signed(sample, ACCEL_YOUT_H) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
+        accel_z_mps2 = self.read_word_signed(sample, ACCEL_ZOUT_H) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
 
         gyro_x_rad_s = math.radians(
-            self.read_word_signed(GYRO_XOUT_H) / GYRO_SCALE_COUNTS_PER_DEG_S
+            self.read_word_signed(sample, GYRO_XOUT_H) / GYRO_SCALE_COUNTS_PER_DEG_S
         )
         gyro_y_rad_s = math.radians(
-            self.read_word_signed(GYRO_YOUT_H) / GYRO_SCALE_COUNTS_PER_DEG_S
+            self.read_word_signed(sample, GYRO_YOUT_H) / GYRO_SCALE_COUNTS_PER_DEG_S
         )
         gyro_z_rad_s = math.radians(
-            self.read_word_signed(GYRO_ZOUT_H) / GYRO_SCALE_COUNTS_PER_DEG_S
+            self.read_word_signed(sample, GYRO_ZOUT_H) / GYRO_SCALE_COUNTS_PER_DEG_S
         )
     except OSError as exc:
         if (
@@ -370,6 +375,205 @@ def main(args=None):
         if rclpy.ok():
             rclpy.shutdown()
 ```
+
+## Compare Your File
+
+If something doesn't work, compare your file with the whole node.
+
+<details>
+<summary>The whole imu_node.py</summary>
+
+```python
+import math
+
+from sensor_msgs.msg import Imu
+import rclpy
+from rclpy.node import Node
+
+ACCEL_XOUT_H = 0x3B
+ACCEL_YOUT_H = 0x3D
+ACCEL_ZOUT_H = 0x3F
+GYRO_XOUT_H = 0x43
+GYRO_YOUT_H = 0x45
+GYRO_ZOUT_H = 0x47
+PWR_MGMT_1 = 0x6B
+WHO_AM_I = 0x75
+ACCEL_SCALE_COUNTS_PER_G = 16384.0
+GYRO_SCALE_COUNTS_PER_DEG_S = 131.0
+G_TO_MPS2 = 9.80665
+
+
+class MPU6050Node(Node):
+    def __init__(self):
+        super().__init__('imu_node')
+        self.bus = None
+
+        self.declare_parameter('bus', 1)
+        self.declare_parameter('address', 0x68)
+        self.declare_parameter('frame_id', 'imu_link')
+        self.declare_parameter('publish_rate_hz', 20.0)
+        self.declare_parameter('gyro_bias_x_rad_s', 0.0)
+        self.declare_parameter('gyro_bias_y_rad_s', 0.0)
+        self.declare_parameter('gyro_bias_z_rad_s', 0.0)
+
+        self.bus_number = self.read_nonnegative_int('bus')
+        self.address = self.read_i2c_address('address')
+        self.frame_id = str(self.get_parameter('frame_id').value)
+        self.publish_rate_hz = self.read_positive_float('publish_rate_hz')
+        self.gyro_bias_x_rad_s = self.read_finite_float('gyro_bias_x_rad_s')
+        self.gyro_bias_y_rad_s = self.read_finite_float('gyro_bias_y_rad_s')
+        self.gyro_bias_z_rad_s = self.read_finite_float('gyro_bias_z_rad_s')
+
+        self.bus = self.open_bus()
+        self.initialize_sensor()
+
+        self.publisher = self.create_publisher(
+            Imu,
+            'imu/data_raw',
+            10,
+        )
+        self.last_error_log_time = None
+        self.timer = self.create_timer(
+            1.0 / self.publish_rate_hz,
+            self.publish_sample,
+        )
+
+    def read_nonnegative_int(self, name: str) -> int:
+        raw_value = self.get_parameter(name).value
+        value = int(raw_value)
+        if value != raw_value or value < 0:
+            raise ValueError(f'{name} must be a nonnegative integer')
+        return value
+
+    def read_i2c_address(self, name: str) -> int:
+        raw_value = self.get_parameter(name).value
+        value = int(raw_value)
+        if value != raw_value or value < 0x08 or value > 0x77:
+            raise ValueError(f'{name} must be a valid 7-bit I2C address')
+        return value
+
+    def read_positive_float(self, name: str) -> float:
+        value = float(self.get_parameter(name).value)
+        if not math.isfinite(value) or value <= 0.0:
+            raise ValueError(f'{name} must be a positive finite number')
+        return value
+
+    def read_finite_float(self, name: str) -> float:
+        value = float(self.get_parameter(name).value)
+        if not math.isfinite(value):
+            raise ValueError(f'{name} must be finite')
+        return value
+
+    def open_bus(self):
+        try:
+            from smbus2 import SMBus
+        except ImportError:
+            from smbus import SMBus
+        return SMBus(self.bus_number)
+
+    def initialize_sensor(self) -> None:
+        try:
+            whoami = self.bus.read_byte_data(self.address, WHO_AM_I)
+        except OSError as exc:
+            raise RuntimeError(
+                f'MPU6050 did not respond at 0x{self.address:02x} on I2C bus {self.bus_number}. '
+                'Run i2cdetect, then check VCC, GND, SDA, SCL, AD0, and solder joints.'
+            ) from exc
+
+        if whoami != 0x68:
+            raise RuntimeError(f'Unexpected WHO_AM_I value: 0x{whoami:02x}')
+
+        self.bus.write_byte_data(self.address, PWR_MGMT_1, 0x00)
+
+    def read_word_signed(self, sample, register: int) -> int:
+        offset = register - ACCEL_XOUT_H
+        high, low = sample[offset:offset + 2]
+        value = (high << 8) | low
+        if value >= 0x8000:
+            value -= 0x10000
+        return value
+
+    def publish_sample(self) -> None:
+        now = self.get_clock().now()
+
+        try:
+            sample = self.bus.read_i2c_block_data(self.address, ACCEL_XOUT_H, 14)
+            if len(sample) != 14:
+                raise OSError('Incomplete MPU6050 sample')
+            accel_x_mps2 = self.read_word_signed(sample, ACCEL_XOUT_H) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
+            accel_y_mps2 = self.read_word_signed(sample, ACCEL_YOUT_H) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
+            accel_z_mps2 = self.read_word_signed(sample, ACCEL_ZOUT_H) / ACCEL_SCALE_COUNTS_PER_G * G_TO_MPS2
+
+            gyro_x_rad_s = math.radians(
+                self.read_word_signed(sample, GYRO_XOUT_H) / GYRO_SCALE_COUNTS_PER_DEG_S
+            )
+            gyro_y_rad_s = math.radians(
+                self.read_word_signed(sample, GYRO_YOUT_H) / GYRO_SCALE_COUNTS_PER_DEG_S
+            )
+            gyro_z_rad_s = math.radians(
+                self.read_word_signed(sample, GYRO_ZOUT_H) / GYRO_SCALE_COUNTS_PER_DEG_S
+            )
+        except OSError as exc:
+            if (
+                self.last_error_log_time is None
+                or (now - self.last_error_log_time).nanoseconds / 1e9 > 2.0
+            ):
+                self.get_logger().error(f'Failed to read MPU6050 sample: {exc}')
+                self.last_error_log_time = now
+            return
+
+        self.last_error_log_time = None
+
+        message = Imu()
+        message.header.stamp = now.to_msg()
+        message.header.frame_id = self.frame_id
+
+        message.orientation.w = 1.0
+        message.orientation_covariance[0] = -1.0
+
+        message.linear_acceleration.x = accel_x_mps2
+        message.linear_acceleration.y = accel_y_mps2
+        message.linear_acceleration.z = accel_z_mps2
+        message.angular_velocity.x = gyro_x_rad_s - self.gyro_bias_x_rad_s
+        message.angular_velocity.y = gyro_y_rad_s - self.gyro_bias_y_rad_s
+        message.angular_velocity.z = gyro_z_rad_s - self.gyro_bias_z_rad_s
+
+        message.linear_acceleration_covariance[0] = 0.04
+        message.linear_acceleration_covariance[4] = 0.04
+        message.linear_acceleration_covariance[8] = 0.04
+        message.angular_velocity_covariance[0] = 0.02
+        message.angular_velocity_covariance[4] = 0.02
+        message.angular_velocity_covariance[8] = 0.02
+        self.publisher.publish(message)
+
+    def destroy_node(self):
+        try:
+            if self.bus is not None:
+                self.bus.close()
+        finally:
+            super().destroy_node()
+
+
+def main(args=None):
+    rclpy.init(args=args)
+    node = None
+    try:
+        node = MPU6050Node()
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        if node is not None:
+            node.destroy_node()
+        if rclpy.ok():
+            rclpy.shutdown()
+
+
+if __name__ == '__main__':
+    main()
+```
+
+</details>
 
 ## Build and Inspect
 
@@ -438,7 +642,7 @@ return LaunchDescription([
 
 Do not add a fake `map -> odom` transform here, and do not put `simple_auton` in normal bringup.
 
-Start bringup in one terminal:
+Save these checks for the configured Raspberry Pi during [robot bringup](/guides/waypoint-ros2-robot-bringup/). Rebuild the package after editing the launch file. With the wheels off the ground, start bringup in one terminal.
 
 ```bash
 WORKSPACE_NAME="cool_rover_ws"
@@ -463,6 +667,6 @@ timeout 3 ros2 run tf2_ros tf2_echo base_link imu_link
 
 Expected result: `ros2 node list` includes `/motor_driver`, `/open_loop_odom`, and `/imu_node`; the two `tf2_echo` commands print the odometry and IMU transforms before `timeout` exits.
 
-The real I2C scan, stationary readings, axis checks, covariance check, and publish-rate check happen during [Put Your Package on a Robot](https://waypoint.hackclub.com/guides/robot-bringup/).
+The real I2C scan, stationary readings, axis checks, covariance check, and publish-rate check happen during [Put Your Package on a Robot](/guides/waypoint-ros2-robot-bringup/).
 
-Continue to [Add teleop and autonomy](https://waypoint.hackclub.com/guides/ros2-package-guide/autonomy/).
+Continue to [Add teleop and autonomy](/guides/waypoint-add-teleop-and-autonomy/).

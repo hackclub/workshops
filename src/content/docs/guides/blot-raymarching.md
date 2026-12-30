@@ -12,57 +12,11 @@ tags: ["blot"]
 category: "Blot drawings"
 languages: ["JavaScript"]
 difficulty: advanced
-time: "1 hour"
+time: "2 hours"
 finish: false
 imported: true
+changed: improved
 ---
-
-:::note
-This guide uses Blot's old turtle functions, such as `drawTurtles`, which the current [Blot editor](https://blot.hackclub.com/editor) no longer includes. Paste the setup code below at the very top of your program, write the guide's code under it, and keep `drawTurtles` or `renderTurtles` as the last line.
-
-<details>
-<summary>Setup code</summary>
-
-```js
-// Old Blot turtle functions, rebuilt on the current toolkit (bt)
-const rand = bt.rand;
-const randInRange = bt.randInRange;
-const noise = bt.noise;
-const lerp = (a, b, t) => a + (b - a) * t;
-
-class Turtle extends bt.Turtle {
-  constructor(start) {
-    super();
-    if (start) this.jump(start);
-  }
-  get end() { return this.path.at(-1).at(-1); }
-  get ct() { return bt.bounds(this.path).ct; }
-  join(other) { this.path.push(...other.path); return this; }
-  resample(step) { bt.resample(this.path, step); return this; }
-  iteratePath(fn) { bt.iteratePoints(this.path, fn); return this; }
-  interpolate(t) { return [...bt.getPoint(this.path, t)]; }
-  getAngle(t) { return bt.getAngle(this.path, t); }
-  getNormal(t) { return bt.getNormal(this.path, t); }
-  rotate(angle, origin) { bt.rotate(this.path, angle, origin); return this; }
-  translate(offset) { bt.translate(this.path, offset); return this; }
-}
-const createTurtle = (start) => new Turtle(start);
-
-// Draws the turtles, scaled to fit Blot's 125 x 125 mm page
-function drawTurtles(turtles) {
-  const lines = [turtles].flat().flatMap((turtle) => turtle.lines());
-  if (lines.length === 0) return;
-  const { width, height, cc } = bt.bounds(lines);
-  bt.scale(lines, 115 / Math.max(width, height), cc);
-  bt.translate(lines, [62.5, 62.5], cc);
-  setDocDimensions(125, 125);
-  drawLines(lines);
-}
-const renderTurtles = drawTurtles;
-```
-
-</details>
-:::
 
 The goal of this guide will be to simulate 3D environments, with realistic lighting and shadows. By the end, you should have something like this:
 
@@ -104,8 +58,11 @@ We can then do a few more calculations to determine exactly how dark it should b
 
 With the basic algorithm planned, let's start writing code.
 
-First, initialize a turtle:
-`const t = new Turtle()`
+Start with an empty [Blot editor](https://blot.hackclub.com/editor). Put the following blocks in order, starting with our turtle.
+
+```js
+const t = new bt.Turtle()
+```
 
 ### Then, let's start defining some objects.
 
@@ -119,7 +76,7 @@ There are a few basic functions we'll want to use with vectors:
 - Vectors can be scaled by [scalars](<https://en.wikipedia.org/wiki/Scalar_(mathematics)>), which are essentially just ordinary numbers. This is done by multiplying each component of the vector by the scalar, effectively expanding or shrinking it.
 - We also need to know how large a vector is. This is done by just finding the distance between the vector and the point 0, 0, 0.
 - When a vector is normalized, we're scaling it down or up to be a [Unit Vector.](https://en.wikipedia.org/wiki/Unit_vector) We do this when we only care about the direction of a vector, not how large it is. This is done by dividing it by its size.
-- Lastly, we'll want a way to compute the [Dot Product](https://en.wikipedia.org/wiki/Dot_product) of two vectors. This is an operation that takes in 2 vectors and returns a scalar corresponding to how parallel they are. If two vectors are perpendicular, the dot product is zero. If they're parallel, the dot product is 1. This is done by multiplying each of the components of one vector by each component of another, and then adding the results together.
+- Lastly, we'll want a way to compute the [Dot Product](https://en.wikipedia.org/wiki/Dot_product) of two vectors. This is an operation that takes in 2 vectors and returns a scalar corresponding to how parallel they are. If two vectors are perpendicular, the dot product is zero. For unit vectors pointing in the same direction, the dot product is 1. This is done by multiplying each of the components of one vector by each component of another, and then adding the results together.
 
 In code, that class looks like this:
 
@@ -228,7 +185,7 @@ class Plane {
 }
 ```
 
-If you want, you can define more complex objects too. For example, here's a sphere distorted by [noise](https://en.wikipedia.org/wiki/Gradient_noise). It's identical to a sphere, except for the fact that we randomly disturb the SDF with the Haxidraw editor's built-in fractal noise function. We'll also want to offset the noise sample by some constants, to make it asymmetrical.
+If you want, you can define more complex objects too. For example, here's a sphere distorted by [noise](https://en.wikipedia.org/wiki/Gradient_noise). It's identical to a sphere, except for the fact that we randomly disturb the SDF with the Blot editor's built-in fractal noise function. We'll also want to offset the noise sample by some constants, to make it asymmetrical.
 
 ```js
 class NoisySphere {
@@ -244,7 +201,7 @@ class NoisySphere {
       pos.dist(this.pos) -
       this.radius +
       this.noiseAmp *
-        noise([
+        bt.noise([
           pos.x * this.noiseScale + 10,
           pos.y * this.noiseScale - 7,
           pos.z * this.noiseScale + 2
@@ -271,9 +228,9 @@ To hold all these things, we can store them in a world object:
 
 ```js
 class World {
-  constructor(objects, lightsources) {
+  constructor(objects, lightSources) {
     this.objects = objects
-    this.lightsources = lightsources
+    this.lightSources = lightSources
   }
 }
 ```
@@ -286,11 +243,11 @@ First, give it a position and direction. These will both be of the class Vec3, a
 class Ray {
     constructor (pos, dir) {
         this.pos = pos
-        this.dir = dir
+        this.dir = dir.normalized()
     }
 ```
 
-The travel function will move the ray along its direction by a given distance. We do this by adding its direction to its position, scaled by the distance we want to travel.
+We normalize the direction so a step of length 1 moves the ray exactly 1 unit. The travel function will move the ray along its direction by a given distance. We do this by adding its direction to its position, scaled by the distance we want to travel.
 
 ```js
     travel(dist) {
@@ -346,37 +303,26 @@ At the end, we'll return all the important information:
 - Where we hit it
 
 ```js
-        return [closestDist < minDist, hitObj, this.pos]
+        return [closestDist <= minDist, hitObj, this.pos]
     }
 ```
 
 The next function is almost identical to the first. The difference is that here, we're not just looking for hits with any object - we're seeing if it hits a specific one. The point of this function is to check for collisions with light sources, so that we can determine if a given point is in shadow. We also move forwards by a small distance to start with, so that we don't collide with our start object.
 
-The ray marches along, returning false if it collides with something other than the target, and returning true if it's close enough to the target.
+The ray marches along, returning false if it hits an object and true if it reaches the light. At each step, we start with the distance left to the light so we can't overshoot it.
 
 ```js
-    getTarget(target, objects, camera) {
-        let closestDist = Infinity
-        let minDist = 0.05
-        let maxDist = 80
-        let hitObj = null
-        this.travel(0.01)
-        while ((closestDist > minDist) && (this.pos.dist(camera.pos) < maxDist)) {
-            for (let obj in objects) {
-                let dist = objects[obj].SDF(this.pos)
-                if (dist < closestDist) {
-                    closestDist = dist
-                    hitObj = objects[obj]
-                }
+    getTarget(target, objects) {
+        this.travel(0.02)
+        while (this.pos.dist(target) > 0.001) {
+            let closestDist = this.pos.dist(target)
+            for (const obj of objects) {
+                closestDist = Math.min(closestDist, obj.SDF(this.pos))
             }
-            let dist = target.dist(this.pos)
-                if (dist < 0.1) {
-                    return true
-                }
-            this.travel(0.05 * closestDist)
-
+            if (closestDist < 0.001) return false
+            this.travel(closestDist)
         }
-        return false
+        return true
     }
 }
 ```
@@ -464,7 +410,7 @@ Next, the `getShadow` function. This takes a point in 3D space, and shoots it at
 Here's where we actually use `getTarget`. We start by pointing the ray at the light source, plus a random offset within the volume of the light source. Then, we check if it ever reaches that source. If it's a hit, break the loop and return true, otherwise keep iterating through light sources. At the end, if none have been found, return false.
 
 ```js
-        if (ray.getTarget(world.lightSources[i].pos.add(randOffset), world.objects, this)) return true
+        if (ray.getTarget(world.lightSources[i].pos.add(randOffset), world.objects)) return true
       }
       return false
     }
@@ -475,7 +421,7 @@ And that's the camera object!
 
 ### So, how do we draw this to the screen?
 
-This whole time, we haven't done much Haxidraw-specific code at all. To actually draw the output, we'll need a way of representing a pixel as a turtle path. To do this, we can use a process called [dithering.](https://en.wikipedia.org/wiki/Dither) Let's take a closer look at the original image, to see how this is used:
+This whole time, we haven't done much Blot-specific code at all. To actually draw the output, we'll need a way of representing a pixel as a turtle path. To do this, we can use a process called [dithering.](https://en.wikipedia.org/wiki/Dither) Let's take a closer look at the original image, to see how this is used:
 
 <img alt="Close-up of dithering, where darker areas get more crossed lines"
   src="https://cdn.hackclub.com/01a2b487-9ee6-7cd6-932a-99c7b95399e1/0image.png"
@@ -554,7 +500,7 @@ If we hit something, we'll check if there's a shadow at that hit location:
 
 If there was a shadow, we can leave the brightness at zero - no light is hitting it. _(In real life, there's diffuse ambient lighting, but we're not accounting for that)_. If there wasn't a shadow, that doesn't mean the pixel should be 100% bright, though.
 
-If the vector from the light to the hit point and the normal of the surface are parallel, then the hit point is very directly illuminated. On the other hand, if the two vectors are perpendicular, then we shouldn't shade the point very brightly. We can use the dot product to determine exactly how parallel or perpendicular these vectors actually are.
+If the vector from the hit point to the light and the normal of the surface are parallel, then the hit point is very directly illuminated. On the other hand, if the two vectors are perpendicular, then we shouldn't shade the point very brightly. We can use the dot product to determine exactly how parallel or perpendicular these vectors actually are.
 
 <img alt="A light shining on a sphere: a direct hit has a dot product near 1 and is bright, a near miss has a low one and is dark"
   src="https://cdn.hackclub.com/01a2b487-9fbb-7403-a46c-d4ccb28fb353/0untitled_1_.png"
@@ -565,7 +511,7 @@ If the vector from the light to the hit point and the normal of the surface are 
 let norm = computeNormal(rayPos, hitObj)
 ```
 
-Iterate through light sources, adding the brightness from each. The brightness is the normalized dot product between the normal and a vector pointing from the light source to the ray position:
+Iterate through light sources, adding the brightness from each. The brightness is the normalized dot product between the normal and a vector pointing from the ray position to the light source:
 
 ```js
 for (let i in world.lightSources) {
@@ -616,10 +562,15 @@ world.objects = [
   new Plane(new Vec3(0, -3, 0))
 ]
 renderFrame(cam)
-drawTurtles(t)
+// Fit the 3-by-2 view into a 125 mm square page.
+setDocDimensions(125, 125)
+const lines = t.lines()
+bt.scale(lines, 115 / screenWidth, [0, 0])
+bt.translate(lines, [62.5, 62.5])
+drawLines(lines)
 ```
 
-Great job! If all went well, you should have a working 3D renderer for the Haxidraw. It's capable of rendering any shape with a defined SDF, so there are plenty of possibilities to explore. Here are a few scenes I've created with the engine:
+Great job! If all went well, you should have a working 3D renderer for Blot. It's capable of rendering any shape with a defined SDF, so there are plenty of possibilities to explore. Here are a few scenes I've created with the engine:
 
 <img alt="A rough, shaded asteroid drawn with dots"
   src="https://cdn.hackclub.com/01a2b487-a14d-7f29-8d3a-65bf8f4e8ac2/0image.png"

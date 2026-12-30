@@ -9,7 +9,7 @@ ysws: half-life
 topics: ["PCB", "Hardware"]
 category: "Parts to design with"
 languages: ["Arduino", "Python"]
-difficulty: beginner
+difficulty: intermediate
 time: "5 hours"
 finish: false
 imported: true
@@ -62,7 +62,7 @@ These are the parts that go in your schematic and your BOM.
 | 4-in-1 32x8 module ("FC-16") | Scrolling text, clocks | 4x MAX7219 (SMD) | Use `FC16_HW` in MD_Parola. Can draw ~1 A |
 | Bare 8x8 matrix + MAX7219 chip | Your own PCB | MAX7219CNG (DIP-24) or MAX7219CWG (SO-24) | Check the matrix datasheet for pinout |
 | 8x8 or 16x8 HT16K33 backpack | Only 2 pins free, many displays on one bus | HT16K33 | I2C, addresses 0x70-0x77 |
-| NeoPixel matrix (8x8, 16x16, 8x32) | Full colour per pixel | WS2812/SK6812 in each LED | See the NeoPixel tab. 3 bytes of RAM per pixel |
+| NeoPixel matrix (8x8, 16x16, 8x32) | Full colour per pixel | WS2812/SK6812 in each LED | See the [NeoPixel guide](/guides/neopixels-guide/). 3 bytes of RAM per pixel |
 | HUB75 RGB panel (32x16 to 64x32) | Big, bright, full colour | Shift registers on the panel | Needs 12-13 pins, a fast board and 2-4 A at 5 V |
 
 ### On a PCB
@@ -341,7 +341,7 @@ The driver uses MicroPython's `framebuf`, so `pixel`, `line`, `rect` and `scroll
 **The other matrix types:**
 
 - **HT16K33 backpack:** Arduino uses [Adafruit_LED_Backpack](https://github.com/adafruit/Adafruit_LED_Backpack) with Adafruit GFX (`matrix.begin(0x70)`). CircuitPython uses [adafruit_ht16k33](https://docs.circuitpython.org/projects/ht16k33/en/latest/): `matrix[0, 0] = 1`.
-- **NeoPixel matrix:** read the NeoPixel tab first. Then use Adafruit_NeoMatrix and tell it your layout with flags like `NEO_MATRIX_TOP + NEO_MATRIX_LEFT + NEO_MATRIX_ROWS + NEO_MATRIX_ZIGZAG`.
+- **NeoPixel matrix:** read the [NeoPixel guide](/guides/neopixels-guide/) first. Then use Adafruit_NeoMatrix and tell it your layout with flags like `NEO_MATRIX_TOP + NEO_MATRIX_LEFT + NEO_MATRIX_ROWS + NEO_MATRIX_ZIGZAG`.
 - **HUB75 panel:** these have no built-in brightness control, so your board must refresh them nonstop. Use [Adafruit Protomatter](https://learn.adafruit.com/adafruit-protomatter-rgb-matrix-library) on RP2040 or ESP32 (`rgbmatrix` in CircuitPython). **Always use 5 V**, and budget up to 4 A for a 32x32 at full white.
 
 ## Suggested projects

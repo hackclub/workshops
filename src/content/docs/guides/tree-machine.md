@@ -22,7 +22,7 @@ Here’s my tree, for your perusal:
 
 How can a whole tree fit inside a computer, you may ask? The answer is simple: **recursion**.
 
-You need one file, `index.html`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer.
+You need one file, `index.html`. [Set up a web page](/docs/place-to-code/#a-web-page) has the steps, in your browser or on your own computer.
 
 ## Drawing a line
 
@@ -39,7 +39,7 @@ Your file should look like this to start:
   </head>
 
   <!-- Import p5 -->
-  <script src="https://cdn.jsdelivr.net/npm/p5@1.0.0/lib/p5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.10/lib/p5.min.js"></script>
 
   <script>
     function setup() {
@@ -815,7 +815,7 @@ Your final script should look like this:
 
 Trees show up _everywhere_ in programming.
 
-The memory in your computer, the pages on every website, and every HTML element on every page are _all_ arranged in trees.
+The folders in a file system and the HTML elements on a page are two examples of tree structures.
 
 It’s kind of remarkable that when you actually _draw_ a tree, it looks so much like… a tree:
 

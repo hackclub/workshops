@@ -1,6 +1,6 @@
 // The top of a page.
 // Home: the name and one plain sentence about what's here, with the counts worked into it.
-// A guide: a breadcrumb (Guides / topic / program), the title, one line about it and who wrote it. Then its picture,
+// A guide: a breadcrumb (Workshops / topic / program), the title, one line about it and who wrote it. Then its picture,
 // with the facts that decide whether to start (level, time, languages) resting on its lower edge.
 // A program: its logo on its own colour, what it is, whether it runs, and its site.
 import Link from 'next/link'
@@ -22,7 +22,7 @@ import type { Entry } from '../lib/content'
 import { authorsOf, getGuides, getPrograms } from '../lib/guides'
 import { sized } from '../lib/images'
 import { translationsOf, type Translation } from '../lib/pages'
-import { editUrl, reportUrl } from '../lib/site'
+import { editUrl, historyUrl, NAME, reportUrl } from '../lib/site'
 import { sortTopics, topicLabel } from '../lib/topics'
 import { Avatar } from './Avatar'
 import { Icon } from './Icon'
@@ -40,9 +40,10 @@ export async function HomeHead() {
     .join(', ')
   return (
     <div className="hero not-content">
-      <h1 id="_top">Hack Club Workshops</h1>
+      <h1 id="_top">{NAME}</h1>
       <p className="lede">
-        Build real things, one step at a time. {guides.length} guides
+        Build real things, one step at a time.{' '}
+        <Link href="/guides/">{guides.length} guides</Link>
         {some && ` on ${some}${topics.length > 3 ? ' and more' : ''}`}, written
         by Hack Clubbers for Hack Clubbers. Made something worth teaching?{' '}
         <Link href="/docs/write/">Write a guide</Link>.
@@ -66,10 +67,13 @@ export async function GuideHead({
   // the filters spell them (so "JS" and "JavaScript" show once, as JavaScript).
   const card = (await getGuides()).find(g => g.slug === entry.id)!
   const program = card.program
+  const ended = (await getPrograms()).some(
+    p => p.slug === program?.slug && p.status === 'ended'
+  )
   const topic = card.sectionTopic
   const query = `/?topic=${encodeURIComponent(topic)}`
   const crumbs = [
-    { label: 'Guides', href: '/' },
+    { label: 'Workshops', href: '/' },
     ...(topic ? [{ label: topicLabel(topic), href: `${query}#guides` }] : []),
     ...(topic && card.section
       ? [
@@ -212,6 +216,27 @@ export async function GuideHead({
           Report a problem
         </a>
       </div>
+      {(d.changed || program) && (
+        <p className="origin" data-pagefind-ignore="">
+          {program && (
+            <>
+              {ended ? 'First made for' : 'Made for'}{' '}
+              <Link href={`/ysws/${program.slug}/`}>{program.name}</Link>.{' '}
+            </>
+          )}
+          {d.changed && (
+            <>
+              {d.changed === 'rewritten'
+                ? 'This guide was rewritten for this site.'
+                : 'This guide was improved for this site.'}{' '}
+              <a href={d.source ?? historyUrl(entry.filePath)}>
+                {d.source ? 'See the original' : 'See what changed'}
+              </a>
+              .
+            </>
+          )}
+        </p>
+      )}
       {translations.length > 0 && (
         <Languages
           here={translation?.href ?? `/${entry.id}/`}
@@ -294,7 +319,7 @@ export async function ProgramHead({ entry }: { entry: Entry }) {
   return (
     <div className="program-head not-content">
       <nav className="crumbs" aria-label="Breadcrumb">
-        <Link href="/">Guides</Link>
+        <Link href="/">Workshops</Link>
         <span aria-hidden="true">/</span>
         <span>YSWS programs</span>
       </nav>

@@ -21,11 +21,7 @@ We'll have to:
 *  Make app routes that write to and read from a JSON file
 *  Test our webserver with Insomnia
 
-Here's a quick look at what we'll be making:
-
-![final product gif](https://cdn.hackclub.com/01a29d47-d794-7d3d-b076-338b9ec0f3e2/0screen-capture.gif)
-
-This is a simple backend demo, but you can hook this up to ANY frontend you want - and I've provided a demo on how to do that at the bottom.
+This is a local backend demo. Use made-up credentials and keep `registered.json` out of Git. We'll check a password and return the user's data. Keeping someone signed in between requests would also need a session.
 
 This workshop does assume a very basic knowledge of Python and HTTP Requests but I hope I've broken things down so that beginners can understand too. I've also linked sources at the bottom so you can read up on these topics.
 
@@ -41,7 +37,7 @@ We'll work more with Insomnia after writing our code.
 
 ## Getting Started 
 
-[Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`. Then [add a package](/guides/place-to-code/#add-a-package): we need `flask`.
+[Set up Python](/docs/place-to-code/#python) on your own computer and make a file called `main.py`. Then [add a package](/docs/place-to-code/#add-a-package): we need `flask`.
 
 ```sh
 python -m pip install flask
@@ -89,7 +85,7 @@ app.run()
 This runs our newly created app on the default port, 5000. On a Mac, AirPlay may already be using that one. If it is, write `app.run(port=8000)` and use `8000` everywhere this workshop says `5000`.
 
 ## Adding Routes
-Right now, our app is kind of useless. If you run it, it should start a new webserver, but it won't do anything. Let's start by creating our first route.
+Right now, our app is kind of useless. If you run it, it should start a new webserver, but it won't do anything. Let's start by creating our first route. Put every route **above** `app.run()` so Flask knows about it when the server starts.
 
 ```python
 @app.route("/", methods=['GET'])
@@ -126,9 +122,11 @@ Let's define our function now. Here's the code:
 ```python
 @app.route("/register", methods=['POST'])
 def register():
-  username = request.args.get("username")
-  password = request.args.get("password")
-  data = request.args.get('data')
+  username = request.form.get("username")
+  password = request.form.get("password")
+  data = request.form.get('data')
+  if not username or not password or not data:
+    return 'Fill in all three fields.', 400
   users = load()
   if username in users:
     return("User already registered.")
@@ -143,18 +141,12 @@ def register():
 What does this code do? Let's break it down part by part.
 
 ```python
-username = request.args.get("username")
-password = request.args.get("password")
-data = request.args.get('data')
+username = request.form.get("username")
+password = request.form.get("password")
+data = request.form.get('data')
 ```
 
-`request.args.get(ARGUMENT)` is a method from the `request` module in Flask that allows you to get arguments from a webrequest. We're saving the value for the argument `"username"` in the variable `username`. This also applies for `"password"` and `"data"`. Arguments for this route will look something like this:
-
-```
-yourURL/register?username=USERNAME&password=PASSWORD&data=DATA
-```
-
-As you can see, the `?` character specifies that arguments will follow. We separate the arguments using `&`.
+`request.form.get()` reads a field from the body of a form submission. We use it to get `username`, `password` and `data`. Keep passwords out of URLs, which often end up in browser history or server logs.
 
 Now let's take a look at the rest of the route.  
 ```python
@@ -169,7 +161,7 @@ save(users)
 return("Success")
 ```
 
-In this block, we first check if our username is already in the file, to check if the user is registered. If it is, we stop there. We don't want to register somebody twice.
+After checking that the three fields are filled in, we check if our username is already in the file, to check if the user is registered. If it is, we stop there. We don't want to register somebody twice.
 
 If it isn't, we add the user to our dictionary, with their password and data, and save it. You'll notice that we don't store the password itself: `generate_password_hash(password)` turns it into a hash first.
 
@@ -195,55 +187,37 @@ The code then returns `"Success"`.
 
 ## Login Route
 
-We've finished registration, but there's little point to that if the users cannot login. Let's create a GET request for logging in.
+We've finished registration, but there's little point to that if the users cannot login. Let's create a POST request for logging in.
 Let's start by creating the route. 
 ```python
-@app.route("/login", methods=['GET'])
+@app.route("/login", methods=['POST'])
 ```
-This route will be `/login` and we want to use a GET request, which tells the server that we just want to read data, not add it.
+We'll send the username and password in the request body again.
 
 The code in this route is more simple than the code for the other route. 
 ```python
 def login():
-  username = request.args.get("username")
-  password = request.args.get("password")
+  username = request.form.get("username")
+  password = request.form.get("password")
   user = load().get(username)
-  if user and check_password_hash(user["password"], password):
-    return(user["data"])
-  return("Wrong username or password")
+  if user and password and check_password_hash(user["password"], password):
+    return app.response_class(user["data"], mimetype="text/plain")
+  return "Wrong username or password", 401
 ```
 
-Once again, we are taking in arguments with `request.args.get` and saving them in variables. However, since we are trying to log in and GET the value of `data` we aren't passing that in. 
+This time we leave out `data` because that's what we want to get back. `text/plain` tells the browser to display it as text, even if it looks like HTML.
 
 We look the user up in the file. If they're there, `check_password_hash` compares the password we got with the hash we saved. If those match, we reply with the data that belongs to that user. In every other case we say `"Wrong username or password"`. We don't say which of the two is wrong, because that would tell an attacker which usernames exist.
 
 ## Testing the Code
 
-Finally, we'll be using Insomnia to test if our code works.
+Restart the server with Ctrl+C and `python main.py` so it picks up the new routes. Open Insomnia, create a request collection if needed, and add an HTTP request.
 
-*Note: if you don't want to install Insomnia, you can find an online-only tester by googling "api tester online". The following steps will assume you have Insomnia installed, but the steps are pretty similar for most API testers.*
-
-Let's launch Insomnia. It looked like this when this workshop was written. The buttons have moved since, but they're all still there:
-
-![Insomnia](https://cdn.hackclub.com/01a29d47-de4c-79e9-8d86-0a83ca6ce4e4/0image.png)
-
-Click "Create a Request" and enter any request name, it doesn't really matter.
-
-You should see this:
-![Request](https://cdn.hackclub.com/01a29d47-df69-7c8e-b078-e97217ac6af3/0image.png)
-
-In the dropdown menu labeled "GET" by default, click it and set to POST. Insomnia will send a post request now.
-
-Next to that, there's a text field. Since we're testing our POST route, or our `/register` route, we want to set that to `yourURL/register?username=USERNAME&password=PASSWORD&data=DATA`. Replace `yourURL` with `http://localhost:5000`, and replace `USERNAME`, `PASSWORD`, and `DATA` to be any values you want.
-For example, I might put `http://localhost:5000/register?username=soham&password=insecure&data=testing`. 
-Press the purple "Send" button, and then check your `registered.json` file. If everything worked, you should see a new entry in the file. 
-
-Now that we've tested the POST request, we should test the GET request. Set the dropdown back to GET and replace the url with this:
-`yourURL/login?username=USERNAME&password=PASSWORD`
-
-Again, replace the necessary fields and hit "Send". If all goes well, you should see the value for `data` returned back to you. For me, that's `testing`. 
-
-If everything works, your webserver is complete! 
+1. Choose **POST** and enter `http://localhost:5000/register`.
+2. In **Body**, choose **Form URL Encoded**. Add three fields, `username` with `soham`, `password` with `demo-only`, and `data` with `testing`.
+3. Hit **Send**. You should get `Success`. Check `registered.json` and you'll see a password hash there.
+4. Keep **POST**, change the URL to `http://localhost:5000/login` and remove the `data` field. Hit **Send** again. You should get `testing` back!
+5. Change the password and try again. You should get `401` and `Wrong username or password`.
 
 ## Final Look at the Code
 
@@ -275,9 +249,11 @@ def helloworld():
 
 @app.route("/register", methods=['POST'])
 def register():
-  username = request.args.get("username")
-  password = request.args.get("password")
-  data = request.args.get('data')
+  username = request.form.get("username")
+  password = request.form.get("password")
+  data = request.form.get('data')
+  if not username or not password or not data:
+    return 'Fill in all three fields.', 400
   users = load()
   if username in users:
     return("User already registered.")
@@ -288,14 +264,14 @@ def register():
   save(users)
   return("Success")
 
-@app.route("/login", methods=['GET'])
+@app.route("/login", methods=['POST'])
 def login():
-  username = request.args.get("username")
-  password = request.args.get("password")
+  username = request.form.get("username")
+  password = request.form.get("password")
   user = load().get(username)
-  if user and check_password_hash(user["password"], password):
-    return(user["data"])
-  return("Wrong username or password")
+  if user and password and check_password_hash(user["password"], password):
+    return app.response_class(user["data"], mimetype="text/plain")
+  return "Wrong username or password", 401
 
 app.run()
 ```
@@ -303,7 +279,7 @@ app.run()
 To recap, this code
 * Creates a Flask app
 * Creates routes for the app
-* Reads values from arguments
+* Reads values from form fields
 * Hashes passwords
 * Stores the users in a JSON file
 * Returns values as a response to a GET or POST request
@@ -311,16 +287,16 @@ To recap, this code
 What this does NOT have:
 * Password requirements
 * CAPTCHA or any anti-bot measures
-* A safe way to send the password. Here it's part of the address, where it ends up in the browser's history and the server's logs. Real apps send it in the body of a POST request, over HTTPS
+* HTTPS. Keep this demo on localhost. A public login form needs HTTPS to protect credentials in transit.
 
 
 ## Hacks and Further Reading
 
 Here are some things to check out or read. 
 * [Get and Post Requests](https://www.w3schools.com/tags/ref_httpmethods.asp)
-* [Flask Documentation](https://flask.palletsprojects.com/en/1.1.x/)
+* [Flask Documentation](https://flask.palletsprojects.com/en/stable/)
 * [How JSON Works](https://www.tutorialspoint.com/json/json_overview.htm)
-* [Password Hashing and Security](https://thycotic.com/company/blog/2020/05/07/how-do-passwords-work/)
+* [Password Hashing and Security](https://werkzeug.palletsprojects.com/en/stable/utils/#werkzeug.security.generate_password_hash)
 * [Article on How Login Works](https://iam.harvard.edu/resources/behind-login-screen)
 
 Here are some hacks that show what you can do with this:

@@ -24,7 +24,7 @@ Conhecimento básico de:
 
 ## Parte 2: Configurando o Ambiente
 
-Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/docs/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 ## Parte 3: Construindo o Projeto
 
@@ -163,7 +163,7 @@ Então separe todos os elementos diferentes dentro de tags `<div>`, deixando par
 </html>
 ```
 
-Agora rode o website novamente. Agora ele deve estar parecido com isso:
+Salve o arquivo e atualize a página. Confira se cada campo aparece em sua própria linha.
 
 ![website com tags div](https://cdn.hackclub.com/01a2b5c9-ec23-7adb-bca1-a01c462861f2/website_com_divs.png)
 
@@ -203,9 +203,9 @@ E é isso! Esse é todo o CSS que faremos durante este workshop.
 
 Você está indo muito bem! Agora, vamos fazer nosso gerador de memes funcionar de verdade, com a ajuda do JavaScript.
 
-Navegue até o arquivo `script.js` e:
+Abra `script.js`.
 
-* Crie uma função `gerarMeme()` que recebe os parâmetros `img`, `textoCima`, `textoBaixo`, `tamanhoTextoCima`, and `tamanhoTextoBaixo`:
+* Crie uma função `gerarMeme()` que receba os parâmetros `img`, `textoCima`, `textoBaixo`, `tamanhoTextoCima` e `tamanhoTextoBaixo`.
   
   ```javascript
   function gerarMeme(img, textoCima, textoBaixo, tamanhoTextoCima, tamanhoTextoBaixo) {
@@ -215,40 +215,40 @@ Navegue até o arquivo `script.js` e:
   
 Agora, dentro da função `gerarMeme()`:
 
-  -> 1. Primeiro, inicialize um [`Canvas`](https://developer.mozilla.org/pt-BR/docs/Web/API/Canvas_API/Tutorial/Basic_usage), que vai apontar para o elemento `canvas-meme` do nosso código HTML:
+  1. Primeiro, inicialize um [`Canvas`](https://developer.mozilla.org/pt-BR/docs/Web/API/Canvas_API/Tutorial/Basic_usage), que vai apontar para o elemento `canvas-meme` do nosso código HTML:
   
   ```javascript
   const canvas = document.getElementById('canvas-meme');
   ```
 
-  Aqui, nós estamos fazendo algo muito legal: nós estamos selecionando um canvas específico que escrevos no nosso arquivo HTML com o ID `canvas-meme`, e agora vamos modificar ele dentro de nosso código JavaScript!
+  Selecionamos o canvas pelo ID `canvas-meme` que definimos no HTML. Agora podemos desenhar nele com JavaScript!
 
-  -> 2. Agora, vamos obter o [contexto de renderização 2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D) do canvas, e para isso chamaremos a função `getContext()` ao selecionar o elemento `<canvas>` do HTML através de seu ID, e fornecendo `'2d'` como parâmetro. Nosso contexto de renderização 2D vai nos fornecer um monte de métodos para estilizar e desenhar em nosso canvas!
+  2. Agora, vamos obter o [contexto de renderização 2D](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D) do canvas, e para isso chamaremos a função `getContext()` ao selecionar o elemento `<canvas>` do HTML através de seu ID, e fornecendo `'2d'` como parâmetro. Nosso contexto de renderização 2D vai nos fornecer um monte de métodos para estilizar e desenhar em nosso canvas!
 
   ```javascript
   const ctx = canvas.getContext('2d');
   ```
 
-  -> 3. Agora vamos definir as dimensões do canvas como as mesmas da nossa imagem:
+  3. Agora vamos definir as dimensões do canvas como as mesmas da nossa imagem:
 
   ```javascript
   canvas.width = img.width;
   canvas.height = img.height;
   ```
 
-  -> 4. Agora, utilizando nosso `contexto de renderização 2D`, limparemos a área de um retângulo, ao apagar os pixels da área definindo-os para preto transparente:
+  4. Agora, utilizando nosso `contexto de renderização 2D`, limparemos a área de um retângulo, ao apagar os pixels da área definindo-os para preto transparente:
    
   ```javascript
   ctx.clearRect(0, 0, canvas.width, canvas.height);
   ```
 
-  -> 5. Após isso, nós desenharemos a imagem no canvas utilizando a função `drawImage()` disponível através de `context` informando nossa imagem, além das coordenadas X e Y.
+  5. Após isso, nós desenharemos a imagem no canvas utilizando a função `drawImage()` disponível através de `context` informando nossa imagem, além das coordenadas X e Y.
    
   ```javascript
   ctx.drawImage(img, 0, 0); // 0, 0 são nossas coordenadas X e Y
   ```
 
-  -> 6. Depois disso, nós definimos o estilo do nosso texto utilizando três funções: `ctx.fillStyle`, `ctx.strokeStyle` e `ctx.textAlign`:
+  6. Defina a cor de preenchimento, a cor do contorno e o alinhamento do texto com as propriedades `fillStyle`, `strokeStyle` e `textAlign`.
    
   ```javascript
   // Estilo do texto: branco com bordas pretas
@@ -257,7 +257,7 @@ Agora, dentro da função `gerarMeme()`:
   ctx.textAlign = 'center';
   ```
 
-  -> 7. Agora, definiremos o `tamanhoDaFonte`:
+  7. Agora, definiremos o `tamanhoDaFonte`:
 
   ```javascript
   let tamanhoDaFonte = canvas.width * tamanhoTextoCima; // O tamanho da fonte variará a depender dos controles deslizantes
@@ -265,18 +265,18 @@ Agora, dentro da função `gerarMeme()`:
   ctx.lineWidth = tamanhoDaFonte / 20; // lineWidth será o contorno do tamanho, e estamos definindo-o para a vigésima parte do tamanho de nossa fonte.
   ```
 
-  -> 8. Depois disso, para escrever o texto de cima, nós usamos `ctx.fillText` para preencher o texto e `ctx.strokeText` para o contorno:
+  8. Depois disso, para escrever o texto de cima, nós usamos `ctx.fillText` para preencher o texto e `ctx.strokeText` para o contorno:
 
   ```javascript
   // Escreve o texto de cima
   ctx.textBaseline = 'top'; // A propriedade textBaseline especifica a linha de base do texto a ser usada ao escrever o texto.
   textoCima.split('\n').forEach((t, i) => {
-    ctx.fillText(t, canvas.width / 2, i * tamanhoDaFonte, canvas.width); // fillText recebe 3 argumentos: o primeiro é nosso texto, o segundo e terceiro são respectivamente as coordenadas X e Y de onde o texto deve começar a ser escrito.
+    ctx.fillText(t, canvas.width / 2, i * tamanhoDaFonte, canvas.width); // Texto, posição x, posição y e largura máxima.
     ctx.strokeText(t, canvas.width / 2, i * tamanhoDaFonte, canvas.width); // Os argumentos são os mesmos de fillText, mas strokeText desenha o contorno de nosso texto.
   });
   ```
 
-  -> 9. Agora, vamos repetir os mesmos passos, só que para o texto de baixo:
+  9. Agora, vamos repetir os mesmos passos, só que para o texto de baixo:
   
   ```javascript
     // Tamanho da fonte do texto de baixo
@@ -290,7 +290,6 @@ Agora, dentro da função `gerarMeme()`:
       ctx.fillText(t, canvas.width / 2, canvas.height - i * tamanhoDaFonte, canvas.width);
       ctx.strokeText(t, canvas.width / 2, canvas.height - i * tamanhoDaFonte, canvas.width);
     });
-  } // Fim da nossa função gerarMeme()
   ```
 
 * Agora, após a função `gerarMeme()`, adicione um [Window: DOMContentLoaded](https://developer.mozilla.org/pt-BR/docs/Web/API/Window/DOMContentLoaded_event) *event listener* que vai ouvir o evento `DOMContentLoaded`.
@@ -305,7 +304,7 @@ Agora, dentro da função `gerarMeme()`:
   
   Dentro do *EventListener*:
 
-  -> 1. Inicialize as variáveis `textoCimaInput`, `textoBaixoInput`, `tamanhoTextoCimaInput`, `tamanhoTextoBaixoInput`, `imagemInput` e `botaoGerar` utilizando o método `document.getElementById()`:
+  1. Inicialize as variáveis `textoCimaInput`, `textoBaixoInput`, `tamanhoTextoCimaInput`, `tamanhoTextoBaixoInput`, `imagemInput` e `botaoGerar` utilizando o método `document.getElementById()`:
 
     ```javascript
       const textoCimaInput = document.getElementById('texto-cima');
@@ -316,14 +315,14 @@ Agora, dentro da função `gerarMeme()`:
       const botaoGerar = document.getElementById('botao-gerar');
     ```
 
-  -> 2. Depois, vamos definir um texto padrão (ou valor) para `textoCimaInput` e `textoBaixoInput`:
+  2. Depois, vamos definir um texto padrão (ou valor) para `textoCimaInput` e `textoBaixoInput`:
 
     ```javascript
       textoCimaInput.value = 'Texto de\nCima';
       textoBaixoInput.value = 'Texto de\nBaixo';
     ```
 
-  -> 3. Após isso, adicione um *event listener* `click` para `botaoGerar`. O código aí dentro é executado sempre que o botão for clicado.
+  3. Após isso, adicione um *event listener* `click` para `botaoGerar`. O código aí dentro é executado sempre que o botão for clicado.
   
     ```javascript
       botaoGerar.addEventListener('click', () => {
@@ -331,14 +330,18 @@ Agora, dentro da função `gerarMeme()`:
       });
     ```
 
-  -> 4. Dentro do `EventListener` do botão, nós vamos usar a [FileReader API](https://developer.mozilla.org/pt-BR/docs/Web/API/FileReader) para ler o modelo do meme do sistema de arquivos como um [DataURL](http://developer.mozilla.org/pt-BR/docs/Web/API/FileReader/readAsDataURL):
+  4. Dentro da função de clique, confira se o usuário escolheu uma imagem. Depois, use a [API FileReader](https://developer.mozilla.org/pt-BR/docs/Web/API/FileReader) para [ler o arquivo](https://developer.mozilla.org/pt-BR/docs/Web/API/FileReader/readAsDataURL).
   
     ```javascript
+      if (!imagemInput.files.length) {
+        alert('Escolha uma imagem primeiro.');
+        return;
+      }
       const leitor = new FileReader();
       leitor.readAsDataURL(imagemInput.files[0]);
     ```
 
-  -> 5. Agora, após o FileReader finalizar a leitura do modelo nós desejamos gerar uma nova [`Image`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/Image), e a fonte dessa imagem será o resultado do nosso leitor. Após nossa nova imagem ser carregada, nós vamos enviar nossa nova imagem, texto e tamanho de texto para a função `gerarMeme()` para que sejam mostrados em nosso canvas!
+  5. Ao terminar a leitura, o `FileReader` nos dá o endereço da imagem em `leitor.result`. Crie uma [`Image`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/Image) com esse endereço e espere que ela carregue antes de chamar `gerarMeme()`.
 
     ```javascript
       leitor.onload = () => {
@@ -380,7 +383,7 @@ Agora, dentro da função `gerarMeme()`:
     // Escreve o texto de cima
     ctx.textBaseline = 'top'; // A propriedade textBaseline especifica a linha de base do texto a ser usada ao escrever o texto.
     textoCima.split('\n').forEach((t, i) => {
-      ctx.fillText(t, canvas.width / 2, i * tamanhoDaFonte, canvas.width); // fillText recebe 3 argumentos: o primeiro é nosso texto, o segundo e terceiro são respectivamente as coordenadas X e Y de onde o texto deve começar a ser escrito.
+      ctx.fillText(t, canvas.width / 2, i * tamanhoDaFonte, canvas.width); // Texto, posição x, posição y e largura máxima.
       ctx.strokeText(t, canvas.width / 2, i * tamanhoDaFonte, canvas.width); // Os argumentos são os mesmos de fillText, mas strokeText desenha o contorno de nosso texto.
     });
 
@@ -409,6 +412,10 @@ Agora, dentro da função `gerarMeme()`:
     textoBaixoInput.value = 'Texto de\nBaixo';
 
     botaoGerar.addEventListener('click', () => {
+      if (!imagemInput.files.length) {
+        alert('Escolha uma imagem primeiro.');
+        return;
+      }
       const leitor = new FileReader();
       leitor.readAsDataURL(imagemInput.files[0]);
 
@@ -427,7 +434,7 @@ Agora, dentro da função `gerarMeme()`:
 
 </details>
 
-**_E com isso, terminamos de programar nosso Gênio Meme! Confira o que você construiu atualizando a página._**
+**Salve os arquivos, atualize a página, escolha uma foto e clique em Gerar!** Se quiser mudar o texto ou o tamanho da fonte, é só editar os campos e clicar de novo.
 
 ![Resultado final](https://cdn.hackclub.com/01a2b5c9-ecb0-7588-8933-bee1b4fdf9bb/resultado_final.gif)
 
@@ -462,4 +469,4 @@ Aqui vão algumas sugestões do que você pode adicionar:
 
 ![Doge sendo apreciado](https://cdn.hackclub.com/01a2b5c9-ee12-7d01-a27f-6331bdfbd308/doge_apreciado.gif)
 
-Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!
+Compartilhe a imagem que você salvou. Se também quiser mostrar o gerador, [publique a página](/docs/place-to-code/#put-your-page-online).

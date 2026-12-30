@@ -18,11 +18,11 @@ The (generally) best way to run your apps 24/7 in the background on nest is thro
 
 ### Tutorial
 
-We are going to run your project as a systemd service, which are usually located in `/etc/systemd/system/<name>.service`. To create/edit this, file you can either use `nano /etc/systemd/system/<name>.service` or `systemctl edit --full --force <name>.service`. For this guide we will use the latter. If you use nano, you will also need to run `systemctl daemon-reload` after.
+Run these commands inside your Nest container as its administrator. The example uses a system service in `/etc/systemd/system/`. We'll call it `cool-slack-bot.service`. Pick a unique name for yours and use it throughout.
 
-1. Find out how you are running your project **exactly**. If you are running with node, run `which node` and note down the full path you get (for example `/usr/local/bin/node`). For anything else it's the same, just run `which python/bun/etc`.
-1. Create a new systemctl service with `systemctl edit --full --force <name>.service`, make sure name is unique and represents your project (for example: "cool-slack-bot" is good, python is bad). Example: `systemctl edit --full --force cool-slack-bot.service`
-1. Paste this file, and edit it to match your project:
+1. Find out how you are running your project **exactly**. If you are running with node, run `which node` and note down the full path you get (for example `/usr/local/bin/node`). For another runtime, try `which python3` or `which bun`. Run `pwd` in your project folder to get its full path.
+1. Create the service with `systemctl edit --full --force cool-slack-bot.service`.
+1. Paste this file, replace `/root/<project>` with the path from `pwd` throughout, then save and exit. This example runs as the container's root user. On a shared server, set `User=` to an unprivileged account and put the project somewhere it can read.
 
 ```systemd
 [Unit]
@@ -45,5 +45,5 @@ RestartSec=5
 WantedBy=multi-user.target
 ```
 
-1. Enable and start your project using `systemctl enable <name>.service --now`, then check if it's running with `systemctl status <name>.service`.
-1. If you need to view the latest logs for the service, use `journalctl -eu <name>`.
+1. Enable and start your project using `systemctl enable --now cool-slack-bot.service`, then check if it's running with `systemctl status cool-slack-bot.service`.
+1. If you need to view the latest logs for the service, use `journalctl -eu cool-slack-bot.service`.

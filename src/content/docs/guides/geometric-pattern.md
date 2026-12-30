@@ -9,9 +9,10 @@ license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
-time: "1 hour"
+time: "1.5 hours"
 thumbnail: "https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sample1.png"
 imported: true
+changed: improved
 ---
 
 What you'll build
@@ -31,7 +32,7 @@ We'll be creating a cool graphic like the one above, using JavaScript and p5.js.
 
 ## Part I: Set-up
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 From here, clear the contents of `index.html` and put the following in its place
 
@@ -60,7 +61,7 @@ We'll also need to attach our JavaScript file, `script.js`. Add this below the l
 </body>
 ```
 
-Go ahead and **Run** the project (or the shortcut <kbd>Ctrl</kbd>+<kbd>Enter</kbd> / <kbd>Command</kbd>+<kbd>Enter</kbd>). All we have right now is a blank screen but we'll start adding content next.
+Save your files and open the page in your browser. All we have right now is a blank screen but we'll start adding content next.
 
 ### Priming the JS File
 
@@ -72,11 +73,11 @@ function setup() {}
 function draw() {}
 ```
 
-p5.js works by automatically calling two special functions: [`setup()`](http://p5js.org/reference/#/p5/setup) and [`draw()`](http://p5js.org/reference/#p5/draw) to create the visuals on your webpage. We'll be writing our own code in these functions, so that p5.js can then run our code.
+p5.js works by automatically calling two special functions: [`setup()`](https://p5js.org/reference/p5/setup/) and [`draw()`](https://p5js.org/reference/p5/draw/) to create the visuals on your webpage. We'll be writing our own code in these functions, so that p5.js can then run our code.
 
 `setup()` is run only once, at the beginning. `draw()` on the other hand, is run repeatedly after `setup()` finishes, and in this way, provides the basis for any animation or interaction you see in your project.
 
-Let's save and refresh Live Preview.
+Let's save and refresh the page.
 
 It looks like nothing, because our functions do nothing. Let's add something for `setup()` to set up.
 
@@ -86,7 +87,7 @@ function setup() {
 }
 ```
 
-[`createCanvas()`](http://p5js.org/reference/#p5/createCanvas) is a function that takes two arguments (two numbers for width and height, respectively) and creates an [HTML canvas element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas) (i.e., where your pattern will be contained) of that size.
+[`createCanvas()`](https://p5js.org/reference/p5/createCanvas/) is a function that takes two arguments (two numbers for width and height, respectively) and creates an [HTML canvas element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas) (i.e., where your pattern will be contained) of that size.
 
 In this project, we'll be creating a tiling of overlapping circles.
 
@@ -116,13 +117,13 @@ function setup() {
 function draw() {}
 ```
 
-p5.js stores the width of the canvas in a variable named [`width`](http://p5js.org/reference/#/p5/width). By dividing the width by the number of circles, we can calculate the length of the diameter, which we'll store in `circleDiameter`.
+p5.js stores the width of the canvas in a variable named [`width`](https://p5js.org/reference/p5/width/). By dividing the width by the number of circles, we can calculate the length of the diameter, which we'll store in `circleDiameter`.
 
 ## Part II: Drawing on the Canvas
 
 ### Drawing One Circle
 
-p5.js makes drawing circles easy with the function [`circle()`](https://p5js.org/reference/#/p5/circle).
+p5.js makes drawing circles easy with the function [`circle()`](https://p5js.org/reference/p5/circle/).
 
 Let's see the `circle()` function in action by drawing a circle in the middle of the screen:
 
@@ -154,7 +155,7 @@ function draw() {
 
 ![Five overlapping circles in a row](https://cdn.hackclub.com/01a28feb-2f15-785f-bfd0-744eef5da935/04_half_circles.png)
 
-So here we've drawn 4.5 circles. Why is there a half-circle? Check out the documentation for [`circle()`](https://p5js.org/reference/#/p5/circle) and see if you can figure it out.
+So here we've drawn 4.5 circles. Why is there a half-circle? Check out the documentation for [`circle()`](https://p5js.org/reference/p5/circle/) and see if you can figure it out.
 
 Anyway, we can draw 7.5 more, since we've made room for 12 (when we set `NUM_CIRCLES`). Keep going until it looks like this:
 
@@ -164,7 +165,17 @@ Great, now that we've drawn one row of circles in the middle, we have to draw th
 
 Just kidding! There's a construct in programming called a loop, and it repeats a set of instructions as many times as you decide.
 
-**Here's a quick [example loop](https://github.com/hackclub/hackclub/blob/master/workshops/geometric_pattern/loops.md).**
+Here's a tiny example that counts to 5:
+
+```js
+var number = 1
+while (number <= 5) {
+  console.log(number)
+  number = number + 1
+}
+```
+
+As long as `number` is 5 or less, the code between the braces runs again. Each time, `number` grows by 1. Without that last line, it would never stop.
 
 Let's remove all those repetitive lines and add a loop into our `draw()` function. We'll be using a type of loop called a **while-loop**, like so:
 
@@ -270,7 +281,7 @@ function draw() {
 }
 ```
 
-Save and refresh Live Preview to see the change.
+Save and refresh the page to see the change.
 
 ### Offsetting the Circles in the X-Direction
 
@@ -297,7 +308,7 @@ function draw() {
 }
 ```
 
-To differentiate between rows, we should add a line to flip the flag at the bottom of the `y` while-loop, underneath the line that flips `isShifted`. This is because each pass through the `y` while-loop creates a new row, thus it would be appropriate after the creation of each row to flip the flag.
+To differentiate between rows, we should add a line to flip the flag at the bottom of the `y` while-loop, underneath the line that changes `y`. This is because each pass through the `y` while-loop creates a new row, thus it would be appropriate after the creation of each row to flip the flag.
 
 We'll using the negation operator (`!`) to flip from `false` to `true` and vice versa:
 
@@ -400,9 +411,7 @@ function draw() {
 }
 ```
 
-Save and check it out!
-
-Be sure to **Run** your code to see your updated website!
+Save and refresh the page to see your updated website!
 
 ### Reversing Direction
 
@@ -439,13 +448,11 @@ If your page has frozen, you've probably introduced an infinite loop. Close the 
 
 Save to see the changes!
 
-Now we've done some more work, look at your page again.
-
 ## Part III: Adding Color
 
 Black and white is nice, but how about some color? We've previously used CSS to change colors, but this is a special case -- CSS can't modify anything inside of a canvas (the container all our p5 stuff shows up in).
 
-p5.js provides several helpful functions, including: [`color()`](http://p5js.org/reference/#p5/color), [`fill()`](http://p5js.org/reference/#p5/fill), and [`stroke()`](http://p5js.org/reference/#p5/stroke) that help modify graphics inside a canvas.
+p5.js provides several helpful functions, including: [`color()`](https://p5js.org/reference/p5/color/), [`fill()`](https://p5js.org/reference/p5/fill/), and [`stroke()`](https://p5js.org/reference/p5/stroke/) that help modify graphics inside a canvas.
 
 ### Changing Fill
 
@@ -526,34 +533,32 @@ stroke(color(rVal, gVal, bVal))
 
 Now, save and see the gradient effect you've applied throughout the pattern! Yay!
 
-We've got another feature done, so let's **Run** again
-
 ## Part IV: Publishing and Sharing
 
 ### Downloading Your Masterpiece
 
-You can actually download the this cool pattern to your computer, to use as a desktop background or what have you. p5.js provides a function [`saveCanvas()`](https://p5js.org/reference/#p5/saveCanvas) to download the canvas.
+You can actually download this cool pattern to your computer, to use as a desktop background or what have you. p5.js provides a function [`saveCanvas()`](https://p5js.org/reference/p5/saveCanvas/) to download the canvas.
 
 We can attach this function to a key press by using p5's `keyPressed` function. Add this at the bottom of your `script.js`:
 
 ```js
 function keyPressed() {
-  if (keyCode === 115 || keyCode === 83) {
+  if (key === 's' || key === 'S') {
     saveCanvas('geometricPattern', 'png')
+    return false
   }
-  return false
 }
 ```
 
-This code says that if the user presses a key with the `keyCode` 115 or 83 (which both correspond to "s"), `saveCanvas()` should be called and the file should be saved as `geometricPattern.png`.
+The `key` variable tells us which character was typed. Pressing `s` or `S` calls `saveCanvas()` and saves the pattern as `geometricPattern.png`.
 
-The `return false;` at the end of the function tells the browser to ignore any default behavior that might be associated with the pressed key (ex. if you press <kbd>enter</kbd>, the browser thinks that you're trying to submit a form by default -- this prevents that).
+Returning `false` inside the `if` stops the browser's default behavior for this key and leaves other keys alone.
 
 Save, click on your page and press <kbd>s</kbd> to try it.
 
 ### Making It Live
 
-Your pattern is looking dang fantastic! [Put it online](/guides/place-to-code/#put-your-page-online) to share it.
+Your pattern is looking dang fantastic! [Put it online](/docs/place-to-code/#put-your-page-online) to share it.
 
 ## Part V: Animate It
 
@@ -599,7 +604,7 @@ function draw() {
 }
 ```
 
-If we move the three lines that set the initial RGB values to `setup()`, then we will be increment the values indefinitely. If we save and refresh our Live Preview, we'll see that everything is white. What's the deal?
+If we move the three lines that set the initial RGB values to `setup()`, then we will be increment the values indefinitely. If we save and refresh the page, we'll see that everything is white. What's the deal?
 
 Since the max values of RGB are 255, 255, 255 (which makes white), any values above that will be white. The `draw()` function executes so many times per second that you can't see the color change progression.
 
@@ -676,6 +681,13 @@ function draw() {
     bVal = (bVal + 3) % 256
   }
 }
+
+function keyPressed() {
+  if (key === 's' || key === 'S') {
+    saveCanvas('geometricPattern', 'png')
+    return false
+  }
+}
 ```
 
 ![A pattern with purple, dark blue and green bands](https://cdn.hackclub.com/01a28feb-35f5-7f93-ac54-0f06701a47f9/2sample2.gif)
@@ -693,13 +705,11 @@ Ideas:
 - change placement or spacing of circles
   > ![Columns of overlapping circles that change from green to purple](https://cdn.hackclub.com/01a28feb-3abd-7510-93cf-66dff7ee373b/3circle_columns.png)
 - change shapes (p5.js offers easy functions to make triangles, rectangles, and more)
-- p5.js knows where your mouse [x](https://p5js.org/reference/#/p5/mouseX) and [y](https://p5js.org/reference/#/p5/mouseY) coordinates are. You could have the seizure-inducing colors only on mouse over.
+- p5.js knows where your mouse [x](https://p5js.org/reference/p5/mouseX/) and [y](https://p5js.org/reference/p5/mouseY/) coordinates are. You could have the colors change only when the mouse is over the canvas.
 
 ![A pattern of many coloured stripes with rows of stars](https://cdn.hackclub.com/01a28feb-3ce9-7f6c-8f8e-d68c2adf7812/4sample4.png)
 
 **Examples:**
 
 - [Orpheus Remix](http://prophetorpheus.github.io/geometric_pattern/version2.html)
-- Sophie's Internet Party
-- Anthony's Amplitude Simulation (use arrow keys)
 - [Irene's Bouncing Ball](https://strik0za.github.io/geometric_pattern/)

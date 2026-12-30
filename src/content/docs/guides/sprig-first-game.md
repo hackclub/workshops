@@ -13,10 +13,11 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a29d4a-1311-7701-ac8f-66127fe51346/0image.png"
 imported: true
+changed: improved
 ---
 Let's make our first game in Sprig!
 
-[Sprig](https://sprig.hackclub.com/) is a tool developed by Hack Club to help people quickly get started making interesting tile games. It's a tiny game engine embedded in a web-based editor with integrated art and music tools. If you build a game in Sprig and share it in the community gallery you can get a [Sprig Console](https://sprig.hackclub.com)!
+[Sprig](https://sprig.hackclub.com/) is a tool developed by Hack Club to help people quickly get started making interesting tile games. It's a tiny game engine embedded in a web-based editor with integrated art and music tools.
 
 We're going to build a [Sokoban game](https://www.mathsisfun.com/games/sokoban.html). To get started with Sprig, simply open [the Sprig editor](https://sprig.hackclub.com/).
 
@@ -357,38 +358,7 @@ For inspiration, check out some of the cool games other Hack Clubbers have made!
 -   [Penguin Slide](https://sprig.hackclub.com/gallery/penguin_slide)
 -   [Nomis](https://sprig.hackclub.com/gallery/nomis)
 
-## Uploading to the Gallery
-
-So you've written a game and want to share it or submit your game to win a Sprig device! It's actually quite easy. First, hit the automatically generated name:
-
-<img width="500" alt="The game's name at the top of the Sprig editor" src="https://cdn.hackclub.com/01a28ff0-7e9c-70b6-ae8f-29a9e963c4c3/0image.png"> 
-
-and add a name like so:
-`my_sprig_game`
-
-The next step is to download your game file. To do this, select "Download" in the menu. Your game file should be downloaded to your computer.
-
-Once you've downloaded the file, you need to upload it to the Sprig gallery for everyone to see. To do this, you need to [fork](https://github.com/hackclub/sprig/fork) the Sprig repository, which contains all the code for the Sprig editor and gallery.
-
-Start by signing up for a GitHub [account](https://github.com/signup). Once you have an account, go to the Sprig [repository](https://github.com/hackclub/sprig), and click "Fork" in the upper right corner. You'll be redirected to a page that looks like this:
-
-![Fork Sprig](https://cdn.hackclub.com/01a2b495-9c03-7c9c-add8-f74bbcdda710/fork.png)
-
-After you've forked the repo, open the `games` folder inside your fork, and then click on the "Add file" button you'll see in the upper right corner, and then "Upload file":
-
-![Add file to fork](https://cdn.hackclub.com/01a2b495-a3bc-7951-b210-f3b148fd6d75/upload.png)
-
-You can add your game file, and then scroll down to the bottom and click "Commit file".
-
-If you want to add a thumbnail to your game in the gallery, you can! By default, it will be the first map of your game. If you want to change this though, you can. Just take a screenshot of your game in PNG format, go to the `img` folder inside the `games` folder, and then upload the image there. Make sure to name your image file the filename for your game!
-
-![Add thumbnail to fork](https://cdn.hackclub.com/01a2b495-acad-710e-9925-f938cbcbf83c/thumbnail.png)
-
-The last thing to do is open a pull request, which will update the official gallery with your game. On your fork's main page, click on "Contribute", then "Open Pull Request" and "Create Pull Request". Name your pull request with the name of your game, and in the description box, write a description of your game and your coding experience.
-
-![Open pull request in fork](https://cdn.hackclub.com/01a2b495-b60c-78bf-8ee8-ee05b0366bce/contribute.png)
-
-Once you're done, click "Create pull request"! We'll take a look at your game, and once it's approved, your game will appear in the gallery!
+Ready for more? In the [Sokoban tutorial](/guides/sprig-sokoban-tutorial/) you get the same kind of game, but it's broken and you repair it.
 
 ## Everything Together
 

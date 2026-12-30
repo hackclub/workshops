@@ -11,7 +11,7 @@ license: MIT
 topics: ["PCB", "Hardware"]
 category: "Learn PCB design"
 difficulty: beginner
-time: "1 hour"
+time: "15 minutes"
 imported: true
 finish: false
 ---
@@ -46,21 +46,23 @@ ERC can often be triggered by things such as symbols that were designed incorrec
 
 Most ERC warnings (along with many ERC errors) should be pretty self explanatory. Most of them are basically 'Something is connected that shouldn't be' or 'Something that should be connected isn't'. If you think something should be here, DM me ([@Person20020](https://hackclub.enterprise.slack.com/team/U07QNKS5SKA))!
 
-#### Input pin not driven by any Output pins <small>_or_</small>
+#### Input pin not driven by any Output pins
+
+**Follow the wire to the signal source. Check for a missing connection or a symbol with the wrong pin type.**
 
 #### Input Power pin not driven by any Output Power pins
 
-**This is usually caused by a symbol that didn't properly assign the pin electrical types. It can generally be ignored. If there is nothing connected to the pin, this can be solved by adding a `No Connect Flag`.**
+**Check where the power actually comes from. If it comes through a passive connector, KiCad can't see a power output. Add a [`PWR_FLAG`](https://docs.kicad.org/9.0/en/eeschema/eeschema.html) from the `power` library to each externally powered net that needs one, including ground. Run ERC again.**
 
 _The pin electrical types describe what a pin does and allows KiCad try to see if you connected the wrong types of pins together, e.g. to check if you connected two 5v pins together, but both are expecting an input rather than one being an output which supplies the other with power._
 
 #### Pin not connected
 
-**When a pin is not connected to anything, it should be indicated that this is intentional by using `No Connect Flags`. This will stop the error for the pin.**
+**Check the datasheet. Wire up any required pins. Only put a `No Connect Flag` on a pin you can deliberately leave open.**
 
 ## DRC (PCB)
 
-DRC checks for issues in your PCB design. It is much more important to pay attention to these as they are do not give false positives nearly as often as ERC. Again, it is important to understand why you are allowed to ignore an error before you do so that you don't miss something important.
+DRC checks for issues in your PCB design. It is much more important to pay attention to these as they do not give false positives nearly as often as ERC. Again, it is important to understand why you are allowed to ignore an error before you do so that you don't miss something important.
 
 ### **Electrical**
 
@@ -78,7 +80,7 @@ _These are electrical issues with your design that include stuff like shorted tr
 
 #### Clearance violation
 
-**Some pads/tracks are too close together. If this is coming from a footprint you can change your clearance rules in `File->Board Setup->Design Rules/Constraints` and set `Minimum clearance` to 0.1mm (the JLCPCB minimum). Otherwise you can move the things causing the error apart.**
+**Some pads/tracks are too close together. Move them apart. If they're part of a footprint, check the pad spacing against the datasheet and your board manufacturer's limits before changing anything in `File → Board Setup → Design Rules → Constraints`.**
 
 #### Via is not connected or connected on only one layer
 
@@ -90,7 +92,7 @@ _These are electrical issues with your design that include stuff like shorted tr
 
 #### Thermal relief connection to zone incomplete
 
-**There is a pin connecting to a fill zone that does not have the minimum required number of connections. If there is space around the pin, move traces or other things out of the way to give room. If there will not be a large amount of power going through this (such as for Hackpad), you will most likely be fine to decrease the minimum number to one. You can do this in `File->Board Setup->Design Rules/Constraints` in the `Minimum thermal relief spoke count` setting.**
+**There is a pin connecting to a fill zone that does not have the minimum required number of connections. If there is space around the pin, move traces or other things out of the way to give room. Refill the zones with `B` and run DRC again. Check that each pad has enough copper to carry the current it needs.**
 
 ### **Design for Manufacturing**
 
@@ -102,15 +104,15 @@ _You can look at [these manufacturing capabilities](https://jlcpcb.com/capabilit
 
 #### Board edge clearance violation
 
-**Something is too close to the edge of your PCB. This can be either at the outer edge of the PCB or near a cutout (including those in footprints like the SK6812MINI-E). The default KiCad clearance rules give a lot of extra room and will be triggered by some footprints. JLCPCB allows a minimum of 0.2mm of clearance. You can change it in `File->Board Setup->Design Rules/Constraints` and set `Copper to edge clearance`.**
+**Something is too close to the edge of your PCB. This can be either at the outer edge of the PCB or near a cutout (including those in footprints like the SK6812MINI-E). Move the copper inward. Check `Copper to edge clearance` against your manufacturer's limit for the way the board will be cut.**
 
 #### Hole clearance violation
 
-**Something is too close to a hole. Move it away. You can also reduce `Copper to hole clearance` in `File->Board Setup->Design Rules/Constraints` to 0.2mm if needed.**
+**Something is too close to a hole. Move it away. Check `Copper to hole clearance` against your manufacturer's limits for plated and non-plated holes.**
 
 #### Board has malformed outline
 
-**The outline of the PCB (the Edge.Cuts) has a gap, part that sticks out with an unconnected end, or otherwise ambiguous outline. The outline must be one continuous loop.**
+**The outline of the PCB (the Edge.Cuts) has a gap, part that sticks out with an unconnected end, or otherwise ambiguous outline. The outside edge and each cutout must form separate closed loops.**
 ![Edge.Cuts example issues](https://cdn.hackclub.com/01a2b488-b98f-7917-8d46-64faa05f679a/edge-cuts-errors.png)
 
 #### Solder mask aperture bridges items with different nets
@@ -176,7 +178,7 @@ _All of these warnings pertain to the silkscreen, which although helpful, is pur
 
 #### Footprint doesn't match copy in library
 
-**If you edited the footprint this can happen. Select the footprint, then `Right click->Update Footprint...` then click `Update`.**
+**If you edited the footprint this can happen. Compare the changes first. Updating from the library can overwrite your edits. If you want the library version, right-click the footprint, choose `Update Footprint...`, then click `Update`.**
 ![Update PCB button](https://cdn.hackclub.com/01a2b488-e6a9-7a6b-bd55-4bf33afd69a9/update-pcb-button.png)
 
 ## These Words Mean Stuff

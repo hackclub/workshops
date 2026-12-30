@@ -45,7 +45,7 @@ Put the icon and logo in `public/programs/my-program/`. After that, set a guide'
 | `color` | The background the icon and logo sit on, so pick one they're readable against. Without it, the site picks one from Hack Club's palette from the program's name. |
 | `background` | The program's own background picture for the page header, such as `/programs/tty/background.webp`. |
 | `art` | Who made the artwork. It's shown at the bottom of the program's header and returned by the API. |
-| `submit` | Where to submit a project. A guide for a running program ends with a "Submit to" button that goes here. Ended and upcoming programs get no button. |
+| `submit` | The program’s optional submission URL, available through the API. Workshop steps stay independent of program entry requirements. |
 | `help` | The program's Slack help channel, as `channel` (the name) and `id` (the channel ID, which starts with `C`). |
 
 `icon` and `logo` can be a path in `public/` or a full `https://` address. Some programs point at the picture in their own repository. A path that starts with anything else is ignored.

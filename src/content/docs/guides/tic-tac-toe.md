@@ -23,13 +23,13 @@ In this workshop, we will make the Tic Tac Toe game in Python that you can play 
 
 ## Getting started
 
-[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
+[Set up Python](/docs/place-to-code/#python) and make a file called `main.py`.
 
 ### Printing the board
 
 First, we need a board to play the game of course. Let's draw on in the terminal! But wait, you can't really draw in the terminal. What we can do though is print horizontal lines with Hyphen `--` and vertical lines with pipes `|`.
 
-```python
+```text
    |   |   
 ---|---|---
    |   |   
@@ -41,13 +41,13 @@ We are going to start by defining our main function. Let's name it TicTacToe. Yo
 
 ```python
 def TicTacToe():
-	print("   |   |   ")
-	print("---|---|---")
-	print("   |   |   ")
-	print("---|---|---")
-	print("   |   |   ")
+  print("   |   |   ")
+  print("---|---|---")
+  print("   |   |   ")
+  print("---|---|---")
+  print("   |   |   ")
 
-TicTacToe();
+TicTacToe()
 ```
 
 Great! We got our board printed in the terminal. Now we can save the board data in `board`. When a player chooses a  number on the board, we will change the corresponding number in `board` with the players sign - `"X"` or `"O"`.
@@ -89,7 +89,7 @@ We have to take input from the players and keep it as simple as possible. The pl
 Any number outside 1 to 9 is not on the board. We can simply check it by converting the input to an `integer` and checking if it is within a range of 1 to 10. Range can be a bit confusing, it consists of numbers starting from the first number, to the number before the second number. So `range(1, 5)` gives us 1 to 4, `range(50, 100)` gives 50 to 99 and so on.
 
 ```python
-number = input()
+number = int(input())
 
 if number not in range(1, 10):
   print("\nNumber not on board")
@@ -105,9 +105,8 @@ try:
   number  = int(number)
   if number not in range(1, 10):
     print("\nNumber not on board")
-		return
 except ValueError:
-    print("\nThat's not a number. Try again")
+  print("\nThat's not a number. Try again")
 ```
 
 Let's now put it all into a function. We will also need a loop so that we can ask for an input again in case the previous one was invalid. So make a `while` loop and keep it running until you get a valid input from the user. Also, check if the number **is** in the range instead of checking if the number is **not** in the range. Finally, `return` the valid number. It'll look something like this:
@@ -127,13 +126,13 @@ def GetNumber():
       continue
 ```
 
-You can now go ahead and run the function to see if it filters out invalid inputs properly.
+Try calling `GetNumber()` to see if it filters out invalid inputs properly. In your game, put `GetNumber`, `CheckWin` and `Turn` inside `TicTacToe`, lined up with `def PrintBoard():`.
 
 ![Code only taking values 1-9 as input on the terminal](https://cdn.hackclub.com/01a29050-cf2d-71b1-bb77-12630fe25e01/terminal-input.png)
 
 ### The main loop
 
-Now comes the fun part! We are finally going to run the game. 
+Now comes the fun part! Replace the single call to `PrintBoard()` inside `TicTacToe` with this loop. Indent the whole snippet two spaces. Press Ctrl+C to stop it until we add the win check.
 
 ```python
 end = False
@@ -143,15 +142,14 @@ while not end:
   print("Choose a box Player X")
   n = GetNumber()
   board[n - 1] = "X"
-	
 
-	PrintBoard()
+  PrintBoard()
   print("Choose a box Player O")
   n = GetNumber()
   board[n - 1] = "O"
 ```
 
-We need a loop to run the game, as there will be up to 9 turns (one for each box). So let's run a while loop as long as a variable is true. Name it something like `end`. The loop will run as long as `end` is `False`. We can later change `end` to `True` when a player wins or the match is a tie. In our loop, we first print the board and ask for an input from Player 1 or simply Player `X`. Then print the board again but this time with the sign placed into the board. Note that we have to reduce `GetNumber()` by one to for the index of `board[]`. Then we do the same thing for Player `O`.
+We need a loop to run the game, as there will be up to 9 turns (one for each box). We’ll use a variable called `end` to tell us when to stop. The loop will run as long as `end` is `False`. We can later change `end` to `True` when a player wins or the match is a tie. In our loop, we first print the board and ask for an input from Player 1 or simply Player `X`. Then print the board again but this time with the sign placed into the board. Note that we have to reduce `GetNumber()` by one to get the index in `board`. Then we do the same thing for Player `O`.
 
 Both players should now be able to place a sign in turns now. 
 
@@ -174,16 +172,17 @@ More about the magic square algorithm is nicely explained here: [https://stackov
 
 ### Checking for win: The code
 
-So let's write the code for it. It's much easier than you might think. We will first need to add the magic square numbers into a variable. 
+So let's write the code for it. It's much easier than you might think. Put the magic square numbers next to `board` inside `TicTacToe`.
 
 ```python
 MagicSquare = [4, 9, 2, 3, 5, 7, 8, 1, 6]
 ```
 
-Now we can make a function for checking win that takes the player (`"X"` or `"O"`) as input and returns true if the player wins the game. 
+Now we can make a function that takes the player (`"X"` or `"O"`) and returns `True` if that player wins.
 
 ```python
-for x in range(9):
+def CheckWin(player):
+  for x in range(9):
     for y in range(9):
       for z in range(9):
         if x != y and y != z and z != x:
@@ -193,14 +192,15 @@ for x in range(9):
               return True
 ```
 
-While we are at it, we can also do a simple check to see if the match is a tie by counting the number of cross or naughts placed on the board. 
+While we're at it, let's count the occupied boxes to catch a tie. Add this inside `CheckWin` after the win check.
 
 ```python
-for a in range(9):
+  count = 0
+  for a in range(9):
     if board[a] == "X" or board[a] == "O":
       count += 1
 
-		# If all boxes have been occupied by the players, it's a tie
+    # If all boxes have been occupied by the players, it's a tie
     if count == 9:
       print("The game ends in a Tie\n")
       return True
@@ -339,19 +339,17 @@ def TicTacToe():
 TicTacToe()
 ```
 
-You should now be able to play Tic Tac Toe with a friend in the terminal! You can run my code here.
+Run `main.py` again (F5 in IDLE). You should now be able to play Tic Tac Toe with a friend in the terminal!
 
 ## Hacking
 
 Now you have control on this code. Go ahead and tinker with it to see if you can find ways to make it more fun. Here are some ideas:
 
 - Change the first player between X and O each time player chooses to play again.
-- Add a play again option. *(hint: use [recursion](https://www.geeksforgeeks.org/recursion/))* demo.
-- Add a score feature to record each players score across multiple games. demo.
+- Add a play again option.
+- Add a score feature to record each player's score across multiple games.
 - Code an AI second player with the minimax algorithm. I and [@A.N.M. Noor](https://hackclub.slack.com/team/U01BLNA1H9S) made one before.
 
-While it may look like a tiny game with only 9 boxes, there are 255168 possible game of the Tic Tac Toe excluding symmetrical outcomes. The first player wins in 131184 of these, the second player wins 77904 games and the remaining 46080 are drawn. That's a lot of ways to win. Make sure to be the first player for some extra chance of winning. ;)
-
-Make sure to post your game in the `#ship` channel once you are done coding it
+While it may look like a tiny game with only 9 boxes, there are 255168 possible games of Tic Tac Toe, counting rotations and reflections separately. The first player wins in 131184 of these, the second player wins 77904 games and the remaining 46080 are drawn. That's a lot of ways to win. Make sure to be the first player for some extra chance of winning. ;)
 
 Enjoy playing it with your friends and happy hacking! :D

@@ -17,53 +17,6 @@ finish: false
 imported: true
 ---
 
-:::note
-This guide uses Blot's old turtle functions, such as `drawTurtles`, which the current [Blot editor](https://blot.hackclub.com/editor) no longer includes. Paste the setup code below at the very top of your program, write the guide's code under it, and keep `drawTurtles` or `renderTurtles` as the last line.
-
-<details>
-<summary>Setup code</summary>
-
-```js
-// Old Blot turtle functions, rebuilt on the current toolkit (bt)
-const rand = bt.rand;
-const randInRange = bt.randInRange;
-const noise = bt.noise;
-const lerp = (a, b, t) => a + (b - a) * t;
-
-class Turtle extends bt.Turtle {
-  constructor(start) {
-    super();
-    if (start) this.jump(start);
-  }
-  get end() { return this.path.at(-1).at(-1); }
-  get ct() { return bt.bounds(this.path).ct; }
-  join(other) { this.path.push(...other.path); return this; }
-  resample(step) { bt.resample(this.path, step); return this; }
-  iteratePath(fn) { bt.iteratePoints(this.path, fn); return this; }
-  interpolate(t) { return [...bt.getPoint(this.path, t)]; }
-  getAngle(t) { return bt.getAngle(this.path, t); }
-  getNormal(t) { return bt.getNormal(this.path, t); }
-  rotate(angle, origin) { bt.rotate(this.path, angle, origin); return this; }
-  translate(offset) { bt.translate(this.path, offset); return this; }
-}
-const createTurtle = (start) => new Turtle(start);
-
-// Draws the turtles, scaled to fit Blot's 125 x 125 mm page
-function drawTurtles(turtles) {
-  const lines = [turtles].flat().flatMap((turtle) => turtle.lines());
-  if (lines.length === 0) return;
-  const { width, height, cc } = bt.bounds(lines);
-  bt.scale(lines, 115 / Math.max(width, height), cc);
-  bt.translate(lines, [62.5, 62.5], cc);
-  setDocDimensions(125, 125);
-  drawLines(lines);
-}
-const renderTurtles = drawTurtles;
-```
-
-</details>
-:::
-
 ### (Intermediate, ~45 min, by Henry Bass)
 
 <img alt="landscape" src="https://cdn.hackclub.com/01a2b487-8b32-7827-8352-0147b740342d/00image-2.webp" width="512"/>
@@ -103,37 +56,27 @@ That looks a lot closer! As a note, the amount we change the frequency, amplitud
 In fact, the Blot editor actually has a function for fractal noise built in!
 
 ```js
-// y and z are optional
-noise(
-  [
-    x: number,
-    y: number,
-    z: number
-  ],
-  {
-    octaves = 4,
-    falloff = 0.5
-  }
-)
+// The third coordinate and the options are optional.
+bt.noise([1, 2, 3], { octaves: 4, falloff: 0.5 })
 ```
 
-We can sample a fractal noise function at any x and y by calling `noise([x, y])`. By default, this calculates fractal noise with 4 octaves and a 50% decrease in amplitude for each, but you can change this as needed. Now that we have the function, let's turn this into height.
+We can sample a fractal noise function at any x and y by calling `bt.noise([x, y])`. By default, this calculates fractal noise with 4 octaves and a 50% decrease in amplitude for each, but you can change this as needed. Now that we have the function, let's turn this into height.
 
 ## Drawing the noise
 
-First, we can initialize a new Turtle with `const t = new Turtle()`.
+Start with a blank Blot editor and initialize a new turtle with `const t = new bt.Turtle()`.
 
 Then, iterate over all the points within some area, such as 0 < y < 15 and 0 < x < 10, moving by a small value `dx` and `dy` each time.
 
 ```js
-const dx = Some small number
-const dy = Vertical spacing between lines
-const noise_x_scale = How horizontally stretched the noise is
-const noise_y_scale = How vertically stretched the noise is
-const noise_amp = The height scale of the terrain
+const dx = 0.005 // horizontal step
+const dy = 0.26 // vertical spacing between lines
+const noise_x_scale = 0.4
+const noise_y_scale = 0.6
+const noise_amp = 10 // height scale of the terrain
 
 function getHeight(x, y) {
-	return noise(
+	return bt.noise(
 	[x * noise_x_scale, y * noise_y_scale]
 	) * noise_amp
 }
@@ -149,8 +92,18 @@ Using the `t.goTo([x, y])` function in Blot, we can create straight lines. If we
 
 If we just call `t.goTo([x, y])` at every x and y in our loop, we'll get straight lines. Instead, let's add the noise height to this, with `t.goTo([x, y + height])`.
 
-Using `drawTurtles(t)` at the end, we can visualize the path.
-You may notice that there's a straight line between the start and end of each path. This is because the pen is still down when we start a new line, and it can be solved by simply raising the pen if we're going to the first point of a new line.
+Add the following at the end to fit the turtle's path on a 125 mm square page. Keep these lines at the bottom as you go.
+
+```js
+setDocDimensions(125, 125)
+const lines = t.lines()
+const { width, height, cc } = bt.bounds(lines)
+bt.scale(lines, 115 / Math.max(width, height), cc)
+bt.translate(lines, [62.5, 62.5], cc)
+drawLines(lines)
+```
+
+You may notice that there's a straight line between the start and end of each path. This is because the pen is still down when we start a new line, and it can be solved by using `t.jump([x, y + height])` for the first point of each row and `t.goTo([x, y + height])` for the rest.
 
 If all goes well, you should see many rough lines, that look something like this:
 
@@ -191,9 +144,9 @@ Let's define some of those phrases in the context of our code:
 So, we need to remember where the previous lines in the same x column are, to check if our current line is in front. Actually, we only need to store the maximum y value in our column, because there's no need to occlude behind a line when there's another higher one.
 
 We can store these values simply using an array where each index corresponds to some x value we'll stop at:
-`let maxHeights = Array(Math.floor(screen_width/dx)).fill(0)`
+`let maxHeights = Array(Math.ceil(10 / dx)).fill(0)`
 
-Now, for each point, we can check if we're below the previous maximum y value, with `if (height + y/3 > maxHeights[Math.floor(x/dx)])`. If so, simply set our current height to be the new maximum at this `maxHeights` index, and draw. Otherwise, raise the pen.
+Now, for each point, we can check if we're above the previous maximum y value, with `if (height + y/3 > maxHeights[Math.round(x/dx)])`. If so, simply set our current height to be the new maximum at this `maxHeights` index, and draw. Otherwise, raise the pen.
 
 `dx` has to be lowered a lot after this, because otherwise there's a lot of obvious artifacts.
 
@@ -237,7 +190,7 @@ Then, we should only call this if `Math.random() > tree_prob && height * (y + pe
 I've avoided giving away too much code, as it's more fun to work through some of the potential problems yourself, but if you get stuck somewhere along the guide, you can reference this:
 
 ```js
-const t = new Turtle()
+const t = new bt.Turtle()
 
 const dx = 0.005
 const dy = 0.26
@@ -263,7 +216,7 @@ function drawTree(x, y) {
 }
 
 function getHeight(x, y) {
-  let height = noise([x * noise_x_scale, y * noise_y_scale]) * noise_amp
+  let height = bt.noise([x * noise_x_scale, y * noise_y_scale]) * noise_amp
   const sea_level =
     default_wave_height +
     wave_height * Math.sin((x + Math.cos(y * offset_freq)) * wave_freq)
@@ -271,16 +224,16 @@ function getHeight(x, y) {
 }
 
 for (let y = 0; y < 15; y += dy) {
-  for (let x = 0; x < +6; x += dx) {
+  for (let x = 0; x < 6; x += dx) {
     const height = getHeight(x, y)
-    if (height + y / 3 > maxHeights[Math.floor(x / dx)]) {
-      maxHeights[Math.floor(x / dx)] = height + y / 3
+    if (height + y / 3 > maxHeights[Math.round(x / dx)]) {
+      maxHeights[Math.round(x / dx)] = height + y / 3
       if (x == 0) {
         t.up()
       } else {
         t.down()
       }
-      if (Math.random() > 0.75 && height * (y + 9) > +13.0) {
+      if (Math.random() > 0.75 && height * (y + 10) > 13.0) {
         drawTree(x, y / 3 + height)
       }
     } else {
@@ -290,5 +243,10 @@ for (let y = 0; y < 15; y += dy) {
   }
 }
 
-drawTurtles([ t ])
+setDocDimensions(125, 125)
+const lines = t.lines()
+const { width, height, cc } = bt.bounds(lines)
+bt.scale(lines, 115 / Math.max(width, height), cc)
+bt.translate(lines, [62.5, 62.5], cc)
+drawLines(lines)
 ```

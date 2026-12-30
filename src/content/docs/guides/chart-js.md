@@ -12,7 +12,8 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fe8-57cc-7938-9ec3-993fbf14a335/0screen_recording_2020-12-11_at_10.42.35_pm.gif"
 imported: true
-last_checked: "2026-12-19"
+last_checked: 2026-12-30
+changed: improved
 ---
 
 In this workshop you'll learn how to make a chart generator using [Chart.js](https://www.chartjs.org), a free open-source JavaScript library for data visualization. Follow along and see how easy it is!
@@ -25,7 +26,7 @@ The examples below use Chart.js 4 and its current scale configuration.
 
 This workshop requires a very basic knowledge of the following languages: HTML & JS. Don’t worry if you get stuck at some point in the workshop, everything is explained for you to understand!
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## HTML
 
@@ -33,14 +34,14 @@ Alright, the first thing we have to do is to load Chart.js into our HTML documen
 ```html
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js"></script>
 ```
-This allows us to use Chart.js without having to download it. Learn about CDNs [here](https://www.cloudflare.com/es-la/learning/cdn/what-is-a-cdn/).
+This allows us to use Chart.js without having to download it. Learn about CDNs [here](https://www.cloudflare.com/learning/cdn/what-is-a-cdn/).
 
 The next thing we have to do is to create a [canvas](https://www.w3schools.com/html/html5_canvas.asp) element inside of our `body` tag, and give it an **id**. Our chart will be drawn in this canvas.
 ```html
 <canvas id="myChart"></canvas>
 ```
 
-Additionally, we have to create inside of a `div` container, 2 input elements and 3 buttons with the following attributes and values.
+Add a `div` with 2 inputs and 3 buttons just below the canvas. Keep only one canvas, and leave the `script.js` tag after the buttons.
 ```html
 <canvas id="myChart"></canvas>
 <div>
@@ -54,7 +55,7 @@ Additionally, we have to create inside of a `div` container, 2 input elements an
 ```
 Notice that the 2 input elements have the attribute `type` but with different values. The `number` type is used to let the user enter a number, and the `text` type create basic single-line text fields. These inputs also have the attribute `placeholder`, which specifies a short hint that describes the expected value of an input field.
 
-Also, you can see that the `button` elements have the `onclick` attribute. Tthis is actually an [event handler](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Event_handlers). When the button is clicked, the specified function will run.
+Also, you can see that the `button` elements have the `onclick` attribute. This is actually an [event handler](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Event_handlers). When the button is clicked, the specified function will run.
 
 Here's how our HTML document looks so far:
 
@@ -62,7 +63,7 @@ Here's how our HTML document looks so far:
 
 ## CSS
 
-Now that we have our HTML document ready, we should style it a little bit to make it look better. So, go ahead and click on the `style.css` file located in the **Files** tab.
+Now that we have our HTML document ready, we should style it a little bit to make it look better. So, go ahead and click on your `style.css` file.
 
 First, we need to align all the input and button elements to the center.
 
@@ -116,7 +117,7 @@ Cool, our website looks a lot better now!
 
 ## JavaScript
 
-Now, let's move to the fun part of the workshop. Go ahead and click on the `script.js` file located in the **Files tab**. 
+Now, let's move to the fun part of the workshop. Open `script.js` in your editor.
 
 ![Fun gif](https://cdn.hackclub.com/01a28fe8-635d-7538-801d-ba66c46e2c38/0file_from_ios.gif)
 
@@ -140,7 +141,9 @@ Now, we're going to create a chart with some colors and a few cool options that 
 var myChart = new Chart(ctx, {
   type: 'bar',
   data: {
+    labels: [],
     datasets: [{
+      data: [],
       label: '',
       backgroundColor: [
         'rgba(255, 99, 132, 0.2)',
@@ -174,7 +177,7 @@ var myChart = new Chart(ctx, {
 ```
 Let's break this down:
 
-1. In a variable called `chart`, we are creating a new `Chart` object.
+1. In a variable called `myChart`, we are creating a new `Chart` object.
 2. This object has 2 essential elements: the `type` element, which specifies what type of chart we want to be rendered, and the `data` element, which contains a series of datasets and labels that will be used to render the chart.
 3. The `backgroundColor:` and `borderColor:` elements set the background and border color for each bar respectively using [rgba colors](https://www.w3schools.com/css/css_colors_rgb.asp).
 4. The `borderWidth` element sets the width for the border.
@@ -186,7 +189,7 @@ Here's what the code above will render:
 
 ### Types of charts
 
-Chart.js allows us to use up to 7 built-in charts types, and you can even create your own chart type.
+Chart.js has several built-in chart types, and you can even create your own chart type.
 
 Here are some of them:
 
@@ -236,11 +239,11 @@ function addData(chart) {
 ```
 
 - We are creating a function called `addData`. This function will be called whenever the user clicks on the **Add Data** button.
-- Then we are taking the variable `chart` (where the Chart object is in), and using its methods:
-  - The `data` method gets the data array from the object `chart`.
-  - The `labels` method gets the `labels` array from the `data` array.
+- The button passes `myChart` to our function, where we call it `chart`.
+  - The `chart.data` property holds the chart's data object.
+  - `chart.data.labels` is the array of labels.
   - The `push` method adds data to the `labels` array. This data is gotten using the methods `document.getElementById()` and `value`.
-- Then we do the same thing, but this time we'll get the `datasets` array from the `data` array, and using the `forEach()` method we'll call a function that will execute for every `dataset` in our `datasets` array.
+- Then we do the same thing, but this time we'll get the `datasets` array from the `data` object, and using the `forEach()` method we'll call a function that will execute for every `dataset` in our `datasets` array.
 - Finally, we use the `update` method to update the chart once the data is gotten.
 
 Here's the result of the code above:
@@ -281,8 +284,8 @@ This is what the code above does:
 
 1. Convert the canvas to a [data url](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs), and store that url in the variable image.
 2. Create an HTML link element using the method `document.createElement()`
-3. Set the `download` attribute of the `link` element to `my_chart.png`. This is what the downloaded file gets saved as.
-4. Set the `href` attribute of the `link` element to the data url acquired in step 1. This will cause that to be the image that is downloaded when the link is clicked.
+3. Set the `download` attribute of the `tmpLink` element to `my_chart.png`. This is what the downloaded file gets saved as.
+4. Set the `href` attribute of the `tmpLink` element to the data url acquired in step 1. This will cause that to be the image that is downloaded when the link is clicked.
 5. Append the link to the end of the page, so that it is part of the website
 6. Automatically trigger a click event on the link with JavaScript
 7. Remove the link from the website, so it's no longer visible
@@ -299,9 +302,9 @@ Yay! You made it to the end of the workshop!
 
 Now that you know how to use Chart.js, feel free to hack it and use it for your personal projects.
 
-## Live demos
+## Things to try
 
-Check out these charts made by other people using ChartJs:
+Here are some more charts you could build.
 - Pie chart generator
 - Line chart generator with custom animation
 - Fetching data from an external API and representing it with Chart Js

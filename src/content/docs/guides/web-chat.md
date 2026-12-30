@@ -8,14 +8,15 @@ source: "https://workshops.hackclub.com/web_chat/"
 license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["JavaScript", "HTML", "CSS"]
-difficulty: advanced
+difficulty: intermediate
 time: "2 hours"
 thumbnail: "https://cdn.hackclub.com/01a29d4e-6e91-7227-a4a1-9434e4be4b1b/2cover.png"
 imported: true
-last_checked: "2026-12-27"
+last_checked: 2026-12-30
+changed: improved
 ---
 
-Today, most of us use tons of messaging apps. Whether it's Slack, Whatsapp, Telegram, Hangouts, Discord, Facebook, Instagram, Messenger, Snapchat, Signal, Twitter, or iMessage, different friend circles will use different apps. 
+Today, most of us use tons of messaging apps. Whether it's Slack, WhatsApp, Discord or Signal, different friend circles will use different apps.
 
 What if we create our *own chat*?!  
 Today, we'll be creating a web chat using [WebSockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) and [Deno](https://deno.land/) (If you've previously used Node.js, check out [this talk](https://www.youtube.com/watch?v=M3BM9TB-8yA) on Deno)
@@ -53,22 +54,14 @@ The first step to making any UI is to think about how it'll look. Get some paper
 
 - First, we'll need a huge square to contain everything - This is our webpage body
 
-
-
 - We'll need two rectangles, one large and one small - The large one will contain the messages sent and received (the message log) and the smaller one will contain controls and a space to type your message.
-
-
 
 - Inside our smaller rectangle, we'll need 3 things
   - A field to type the user's name
   - A field to type their message
   - A button so they can send their message
 
-
-
 - We won't add stuff to the larger rectangle right now -- that'll happen when someone sends a message. Each message will show the sender's name with their text.
-
-
 
 ### Adding the HTML
 
@@ -346,7 +339,13 @@ At the end of `index.ts`, add:
 ```ts
 function handleWs(socket: WebSocket) {
     socket.onmessage = (event) => {
-        const parsedEvent = JSON.parse(event.data)
+        let parsedEvent
+        try {
+            parsedEvent = JSON.parse(event.data)
+        } catch {
+            return
+        }
+        if (!parsedEvent) return
         if (parsedEvent.type === "open") {
             console.log("Connection established with a client.")
         }
@@ -419,7 +418,13 @@ async function serveFile(path: string) {
 
 function handleWs(socket: WebSocket) {
     socket.onmessage = (event) => {
-        const parsedEvent = JSON.parse(event.data)
+        let parsedEvent
+        try {
+            parsedEvent = JSON.parse(event.data)
+        } catch {
+            return
+        }
+        if (!parsedEvent) return
         if (parsedEvent.type === "open") {
             console.log("Connection established with a client.")
             users.push(socket)
@@ -503,10 +508,14 @@ document.addEventListener("DOMContentLoaded", _ => {
 
 If you run it now, you should see "SERVER: Hello, welcome to the webchat!". 
 
-Great! But there's still one important feature to go: You can't send messages yet. In `frontend.js`, add a new function called `sendMessage`:
+Great! But there's still one important feature to go. You can't send messages yet. In `frontend.js`, put `sendMessage` below `addMessages`, **inside** the `DOMContentLoaded` callback, just before the closing `})`. That way it can read `name` and `message`.
 
 ```js
 function sendMessage() {
+    if (ws.readyState !== WebSocket.OPEN) {
+        alert("Chat is disconnected. Try refreshing the page.")
+        return
+    }
     if (name.value.trim() === "") {
         alert("Please enter your name")
     } else if (message.value.trim() === "") {
@@ -525,7 +534,7 @@ function sendMessage() {
 ```
 
 Explanation: 
-- First we're making sure the user entered their name and message, i.e. their message is not empty or just spaces
+- After checking the connection, we make sure the user entered their name and message, i.e. their message is not empty or just spaces
 - If both are not empty, then we send the message to the server.
 - After sending the message, we clear the message textarea's value so the user can send their next message without having to remove the message manually -- Note that we don't clear the name.
 
@@ -533,12 +542,12 @@ We want to call this function when the user either
 - Clicks on the send button
 - Presses enter on the keyboard
 
-Add the following below `ws.onmessage`:
+Add the following listeners below `sendMessage`, still inside the same `DOMContentLoaded` callback.
 
 ```js
 document.getElementById("send").addEventListener("click", sendMessage)
-message.addEventListener("keypress", function (event) {
-    if (event.key === "Enter") {
+message.addEventListener("keydown", function (event) {
+    if (event.key === "Enter" && !event.isComposing) {
         event.preventDefault() // don't start a new line
         sendMessage()
     }
@@ -559,6 +568,8 @@ add the following:
 
 ```ts
 else if (parsedEvent.type === "message") {
+    if (typeof parsedEvent.data?.name !== "string" ||
+        typeof parsedEvent.data?.message !== "string") return
     users = users.filter(user => user.readyState === WebSocket.OPEN)
     for (const user of users) {
         user.send(JSON.stringify(parsedEvent))
@@ -576,19 +587,152 @@ Here, we only keep the users whose connection is still open. If the user closed 
 
 ---
 
+<details>
+<summary>The whole index.ts</summary>
+
+```ts
+let users: WebSocket[] = []
+
+Deno.serve({ port: 8080 }, (req) => {
+    if (req.headers.get("upgrade") === "websocket") {
+        const { socket, response } = Deno.upgradeWebSocket(req)
+        handleWs(socket)
+        return response
+    }
+
+    return serveFile(new URL(req.url).pathname)
+})
+
+async function serveFile(path: string) {
+    try {
+        if (path === "/" || path === "/index.html") {
+            const data = await Deno.readTextFile("index.html")
+            return new Response(data, { headers: { "Content-Type": "text/html" } })
+        } else if (path === "/styles.css") {
+            const data = await Deno.readTextFile("styles.css")
+            return new Response(data, { headers: { "Content-Type": "text/css" } })
+        } else if (path === "/frontend.js") {
+            const data = await Deno.readTextFile("frontend.js")
+            return new Response(data, { headers: { "Content-Type": "text/javascript" } })
+        }
+    } catch (error) {
+        console.error(error)
+    }
+
+    return new Response("Not found", { status: 404 })
+}
+
+function handleWs(socket: WebSocket) {
+    socket.onmessage = (event) => {
+        let parsedEvent
+        try {
+            parsedEvent = JSON.parse(event.data)
+        } catch {
+            return
+        }
+        if (!parsedEvent) return
+        if (parsedEvent.type === "open") {
+            console.log("Connection established with a client.")
+            users.push(socket)
+
+            socket.send(JSON.stringify({
+                type: "message",
+                data: {
+                    name: "SERVER",
+                    message: "Hello, welcome to the webchat!"
+                }
+            }))
+        } else if (parsedEvent.type === "message") {
+            if (typeof parsedEvent.data?.name !== "string" ||
+                typeof parsedEvent.data?.message !== "string") return
+            users = users.filter(user => user.readyState === WebSocket.OPEN)
+            for (const user of users) {
+                user.send(JSON.stringify(parsedEvent))
+            }
+            console.log(`There ${users.length === 1 ? "is" : "are"} ${users.length} ${users.length === 1 ? "user" : "users"} online`)
+        }
+    }
+}
+```
+
+</details>
+
+<details>
+<summary>The whole frontend.js</summary>
+
+```js
+let ws
+
+document.addEventListener("DOMContentLoaded", _ => {
+    ws = new WebSocket(`${location.protocol === "https:" ? "wss" : "ws"}://${location.host}`)
+
+    const name = document.getElementById("name")
+    const message = document.getElementById("message")
+
+    ws.onopen = function (event) {
+        console.log("Socket connection is open")
+        ws.send(JSON.stringify({ type: "open", data: {} }))
+    }
+
+    ws.onmessage = function (event) {
+        console.log("Message received")
+        const msg = JSON.parse(event.data)
+        console.log(msg.data)
+        addMessages(msg.data)
+    }
+
+    function addMessages(message) {
+        const line = document.createElement("p")
+        const name = document.createElement("b")
+        name.textContent = message.name
+        line.append(name, ": " + message.message)
+        document.getElementById("messageLog").append(line)
+    }
+
+    function sendMessage() {
+        if (ws.readyState !== WebSocket.OPEN) {
+            alert("Chat is disconnected. Try refreshing the page.")
+            return
+        }
+        if (name.value.trim() === "") {
+            alert("Please enter your name")
+        } else if (message.value.trim() === "") {
+            alert("Please enter your message")
+        } else {
+            ws.send(JSON.stringify({
+                type: "message",
+                data: {
+                    name: name.value,
+                    message: message.value
+                }
+            }))
+            message.value = ""
+        }
+    }
+
+    document.getElementById("send").addEventListener("click", sendMessage)
+    message.addEventListener("keydown", function (event) {
+        if (event.key === "Enter" && !event.isComposing) {
+            event.preventDefault() // don't start a new line
+            sendMessage()
+        }
+    })
+})
+```
+
+</details>
+
 Try running the code and sending the message. You should see your message show up in the chat. 
 
 WE'VE DONE IT! Now let's test the app.
 
 Open `http://localhost:8080` in multiple tabs.
 
-
-
 Enter different names on separate tabs and send messages as if you're having a conversation.
 
 CONGRATULATIONS ON MAKING IT! YOU'VE SUCCESSFULLY MADE A WEB CHAT.
 
-Except... Let's actually test the application with some friends. If they're on the same Wi-Fi, they can open `http://` followed by your computer's local IP address and `:8080`. To let anyone in, run your server somewhere online, such as [Nest](/guides/nest-systemd/), Hack Club's free server. Send them the URL and then PARTY!
+Let's test the application with some friends! On a trusted Wi-Fi network, they can open `http://` followed by your computer's local IP address and `:8080` if your firewall allows it. Anyone who can reach the server can join and pick any name, so keep this version local.
  
 ![Dumbledore and Snape partying](https://cdn.hackclub.com/01a2b496-8fcc-7928-b0af-bfd5692ddf2d/3dumbledoreparty.gif)
 
@@ -606,5 +750,3 @@ We've managed to build a basic web chat, now let's build upon it and MAKE IT EXT
 
 - [@faisalsayed10](https://github.com/khrj/hackclub-workshops/tree/main/showcase/DenoWebsocketChat-Fayd-Demo)
 - [@aaryanporwal](https://github.com/khrj/hackclub-workshops/tree/main/showcase/DenoWebsocketChat-Aaryan-Demo)
-
-Did you make something awesome? Share it on [#ship](https://hackclub.slack.com/archives/C0M8PUPU6) in the Hack Club Slack and tag me with [@KhushrajRathod](https://hackclub.slack.com/team/U01C21G88QM)!

@@ -15,6 +15,7 @@ difficulty: intermediate
 time: "3 hours"
 finish: false
 imported: true
+changed: improved
 ---
 
 You’ll build a little pet that lives on your desktop: a Godot game with no window frame and no background, just your sprite. It walks along your screen, turns around at the edges, stops for a rest now and then, and you can pick it up and drag it around.
@@ -29,23 +30,11 @@ Open Godot, click Create New Project, name your game, select the Compatibility r
 
 <video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-afc1-7cf9-85bc-3962b680c9d6/new-project-poster.webp" aria-label="Screen recording: the Create New Project window, with the name My very cool pet, the Compatibility renderer picked, and Create clicked."><source src="/guides/playground-desktop-pet/new-project.mp4" type="video/mp4"></video>
 
-#### Install Godot Hackatime, and set up Hackatime on your machine
+### Optional backup on GitHub
 
-Open the Asset Store tab, search for Wakatime, and install “Godot Super Wakatime” by BartoszB
+You can skip to [building the scene](#build-the-scene) if you only want to work locally. To back up your code on GitHub, install [Git](https://git-scm.com/) and sign in to GitHub.
 
-<video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b0a1-72f3-8293-5a8091641e3b/install-wakatime-poster.webp" aria-label="Screen recording: Godot's Asset Store tab, searching for wakatime and installing Godot Super Wakatime."><source src="/guides/playground-desktop-pet/install-wakatime.mp4" type="video/mp4"></video>
-
-Then enable the plugin. Go to **Project > Project Settings > Plugins**, find “Godot Super Wakatime” in the list, and tick its Enabled checkbox.
-
-![Godot's Project Settings window on the Plugins tab, with Godot Super-Wakatime listed and its Enabled checkbox ticked.](https://cdn.hackclub.com/01a2b4a8-db15-75fd-897e-b9b9fdf2b11a/plugins-tab-enabled.webp)
-
-If needed, set up Hackatime by following [its quick start](https://hackatime.hackclub.com/docs/getting-started/quick-start)
-
-### Make a GitHub Repository
-
-GitHub is a website that allows anyone to share their code, and keep it safe.
-
-open [https://github.com/new](https://github.com/new) to create a new repository, name it, make it public. Don’t add a license or gitignore as this will make the next step harder. You can add one later !
+Create an [empty repository](https://github.com/new) and give it a name. You can keep it private. Leave the README, license and gitignore options unchecked so the first commit comes from your computer.
 
 <video controls muted loop playsinline preload="none" width="600" poster="https://cdn.hackclub.com/01a2b62f-b161-7020-b676-6150d850eeef/github-repo-poster.webp" aria-label="Screen recording: GitHub's new repository page, naming the repository My very cool pet, keeping it public, and creating it."><source src="/guides/playground-desktop-pet/github-repo.mp4" type="video/mp4"></video>
 
@@ -97,7 +86,7 @@ Play your game with <kbd>Cmd B</kbd> on macOS or <kbd>F5</kbd> on Windows and Li
 
 #### In the terminal
 
-Be sure to commit regularly
+If you set up GitHub, save a version whenever you finish a step. Replace the commit message with a description of your change.
 
 ```shell
 git add .
@@ -239,7 +228,6 @@ var direction = Vector2(1,0)
 func _physics_process(delta: float) -> void:
 	var window_position = Vector2(DisplayServer.window_get_position())
 	window_position += direction * speed * delta
-	print(window_position)
 	DisplayServer.window_set_position(Vector2i(window_position))
 ```
 
@@ -293,7 +281,7 @@ func _physics_process(delta: float) -> void:
 Now we can use `clamp` to stop the position going past the edges. Add these two lines in `_physics_process`
 
 ```gdscript
-	print(window_position)
+	window_position += direction * speed * delta
 	window_position.x = clamp(window_position.x, 0, screen_size.x - window_size.x)
 	window_position.y = clamp(window_position.y, 0, screen_size.y - window_size.y)
 	DisplayServer.window_set_position(Vector2i(window_position))
@@ -310,11 +298,9 @@ Just having it stop is boring, so let's make it turn around instead! Add this co
 
 	if window_position.x <= 0 or window_position.x >= screen_size.x - window_size.x:
 		direction.x *= -1
-	if window_position.y <= 0 or window_position.y >= screen_size.y - window_size.y:
-		direction.y *= -1
 ```
 
-If the pet hits the left or right edge, we flip its horizontal direction. If it hits the top or bottom, we flip its vertical direction. Multiplying by -1 turns 1 into -1 and -1 into 1.
+If the pet hits the left or right edge, we flip its horizontal direction. The pet only walks sideways, so we don't need to check the top and bottom. Multiplying by -1 turns 1 into -1 and -1 into 1.
 
 Click play and you should see it move back and forth!
 
@@ -359,20 +345,17 @@ var idle_timer = 0.0
 var is_idling = false
 ```
 
-Add a function that gives the pet a 30% chance of resting and picks a random resting animation
+Add a function that gives the pet a 30% chance of resting
 
 ```gdscript
 func maybe_idle():
 	if randf() < 0.3:
 		is_idling = true
 		idle_timer = randf_range(1.0, 3.0)
-		var r = randi() % 3
-		if r == 0:
-			animated_sprite.play("Idle")
-			speed = 0
+		animated_sprite.play("Idle")
 ```
 
-`randf_range(1.0, 3.0)` means it rests for 1 to 3 seconds. `randi() % 3` gives a random 0, 1 or 2, which we use to choose an animation.
+`randf_range(1.0, 3.0)` means it rests for 1 to 3 seconds.
 
 Call `maybe_idle()` whenever the pet bounces. Update your bounce code from “Bounce off the edges” so it looks like this:
 
@@ -380,9 +363,6 @@ Call `maybe_idle()` whenever the pet bounces. Update your bounce code from “Bo
 	if window_position.x <= 0 or window_position.x >= screen_size.x - window_size.x:
 		direction.x *= -1
 		animated_sprite.flip_h = !animated_sprite.flip_h
-		maybe_idle()
-	if window_position.y <= 0 or window_position.y >= screen_size.y - window_size.y:
-		direction.y *= -1
 		maybe_idle()
 ```
 
@@ -394,7 +374,6 @@ func _physics_process(delta: float) -> void:
 		idle_timer -= delta
 		if idle_timer <= 0:
 			is_idling = false
-			speed = 300
 			animated_sprite.play("Walk")
 		return
 ```
@@ -431,7 +410,7 @@ func _on_area_input(_viewport, event, _shape_idx):
 			is_dragging = false
 ```
 
-When you press the left mouse button, dragging starts and we remember the offset. When you let go, dragging stops and the pet wanders off in a new direction.
+When you press the left mouse button, dragging starts and we remember the offset. When you let go, dragging stops and the pet walks on.
 
 Connect this function to the Area2D's `input_event` signal, so Godot calls it on a click. Add this to `_ready()`:
 
@@ -457,7 +436,78 @@ func _physics_process(delta: float) -> void:
 
 This goes first because dragging should win over everything else. If you're holding the pet, it shouldn't be resting or walking.
 
-Don't forget to commit!
+Something doesn't work? Compare your script with this one.
+
+<details>
+<summary>The whole script</summary>
+
+```gdscript
+extends Node2D
+
+var speed = 300
+var direction = Vector2(1,0)
+var screen_size = Vector2()
+var window_size = Vector2(200, 200)
+
+var idle_timer = 0.0
+var is_idling = false
+
+var is_dragging = false
+var drag_offset = Vector2()
+
+@onready var animated_sprite = $AnimatedSprite2D
+@onready var area = $Area2D
+
+func _ready():
+	screen_size = Vector2(DisplayServer.screen_get_size())
+	animated_sprite.play("Walk")
+	area.input_event.connect(_on_area_input)
+
+func _physics_process(delta: float) -> void:
+	if is_dragging:
+		var mouse_pos = Vector2(DisplayServer.mouse_get_position())
+		var new_win_pos = mouse_pos - drag_offset
+		DisplayServer.window_set_position(Vector2i(new_win_pos))
+		return
+
+	if is_idling:
+		idle_timer -= delta
+		if idle_timer <= 0:
+			is_idling = false
+			animated_sprite.play("Walk")
+		return
+
+	var window_position = Vector2(DisplayServer.window_get_position())
+	window_position += direction * speed * delta
+	window_position.x = clamp(window_position.x, 0, screen_size.x - window_size.x)
+	window_position.y = clamp(window_position.y, 0, screen_size.y - window_size.y)
+	DisplayServer.window_set_position(Vector2i(window_position))
+
+	if window_position.x <= 0 or window_position.x >= screen_size.x - window_size.x:
+		direction.x *= -1
+		animated_sprite.flip_h = !animated_sprite.flip_h
+		maybe_idle()
+
+func maybe_idle():
+	if randf() < 0.3:
+		is_idling = true
+		idle_timer = randf_range(1.0, 3.0)
+		animated_sprite.play("Idle")
+
+func _on_area_input(_viewport, event, _shape_idx):
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+		if event.pressed:
+			is_dragging = true
+			var mouse_pos = Vector2(DisplayServer.mouse_get_position())
+			var win_pos = Vector2(DisplayServer.window_get_position())
+			drag_offset = mouse_pos - win_pos
+		else:
+			is_dragging = false
+```
+
+</details>
+
+If you set up GitHub, commit your changes now.
 
 ```shell
 git add .
@@ -467,7 +517,7 @@ git push
 
 ## Make it your own
 
-Don't stop at the pet from this guide. Change the sprite, the speed, the way it moves and what it does, and try something different. Here are things you can add, each one a small change to the script you already have:
+Don't stop at the pet from this guide. Change the sprite, the speed, the way it moves and what it does, and try something different. Here are things you can add, each one a small change to the script you already have. [Godot desktop pet extras](/guides/playground-godot-pet-extras/) shows you how to do every one of them:
 
 - Click the pet
 - Double click
@@ -496,7 +546,7 @@ Don't stop at the pet from this guide. Change the sprite, the speed, the way it 
 
 If you need ideas or help, ask in the #playground channel on the Hack Club Slack.
 
-## Publish and ship
+## Publish your pet
 
 ### Export your pet and put it on itch.io
 

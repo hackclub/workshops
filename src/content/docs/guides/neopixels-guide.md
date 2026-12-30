@@ -9,7 +9,7 @@ ysws: half-life
 topics: ["PCB", "Hardware"]
 category: "Parts to design with"
 languages: ["Arduino", "Python"]
-difficulty: beginner
+difficulty: intermediate
 time: "5 hours"
 finish: false
 imported: true
@@ -281,8 +281,6 @@ while True:
 When you flash it, copy `neopixel.mpy`, `adafruit_pixelbuf.mpy`, `adafruit_ahtx0.mpy` and the `adafruit_bus_device` folder from the CircuitPython library bundle into `lib`. In Arduino, the `Adafruit AHTX0` library does the same job with `aht.getEvent(&humidity, &temp)`.
 
 ## Coding it
-
-Displays week asks for firmware, so you write it now and flash it once your board is built.
 
 **Arduino:** use [Adafruit_NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) for simplicity, or [FastLED](https://github.com/FastLED/FastLED) for fancy effects and power limiting. Install either from the Library Manager.
 

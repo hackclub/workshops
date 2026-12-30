@@ -1418,3 +1418,80 @@
     translate: 0 100%;
   }
 }
+
+/* The questions at the end of the home page (src/components/Questions.tsx) */
+.questions {
+  margin-top: 4.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--g-rule);
+}
+.questions h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--g-ink);
+}
+.questions dl {
+  margin: 1.5rem 0 0;
+  display: grid;
+  gap: 1.75rem 2.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+}
+.questions dt {
+  font-weight: 700;
+  color: var(--g-ink);
+}
+.questions dd {
+  margin: 0.35rem 0 0;
+  color: var(--g-muted);
+  line-height: 1.55;
+}
+.questions a {
+  color: var(--g-red-text);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
+/* Every guide as a plain list (src/app/(library)/guides/page.tsx) */
+.all-list section + section {
+  margin-top: 2.5rem;
+}
+.all-list h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--g-ink);
+}
+.all-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 20rem 3;
+  column-gap: 2.5rem;
+}
+.all-list li {
+  margin: 0;
+  padding: 0.3rem 0;
+  break-inside: avoid;
+  line-height: 1.4;
+}
+.all-list a {
+  color: var(--g-ink);
+  font-weight: 500;
+  text-decoration: none;
+}
+.all-list a:hover {
+  color: var(--g-red-text);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.all-list li span {
+  margin-inline-start: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--g-muted);
+  white-space: nowrap;
+}

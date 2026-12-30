@@ -22,7 +22,7 @@ Além de construir o drum pad, você também aprenderá sobre diferentes tipos d
 
 ## Começando
 
-Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três. Navegue até seu arquivo `index.html`, e trabalharemos na estrutura de nosso drum pad lá.
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/docs/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três. Navegue até seu arquivo `index.html`, e trabalharemos na estrutura de nosso drum pad lá.
 
 ## HTML
 
@@ -53,7 +53,7 @@ Logo abaixo da tag `h1`, teremos três linhas e quatro colunas de botões. Cada 
 </div>
 ```
 
-Aqui, temos uma tag pai `div` que aninha nosso botões `divs`, e então rotulamos nossos botões com letras para identificá-los facilmente.
+A `div` externa agrupa os doze botões. As letras servem para identificar cada som.
 
 É assim que seu arquivo index.html deve estar até agora:
 
@@ -152,7 +152,7 @@ Em seguida, criamos três linhas e quatro colunas para alinhar corretamente noss
 
 ```css
 .pad {
-  width: 500px;
+  width: min(500px, 100%);
   display: flex;
   justify-content: space-between;
   flex-wrap: wrap;
@@ -213,7 +213,7 @@ function tocar(link) {
 }
 ```
 
-- Primeiro, criamos uma função chamada `tocar()`. Ele recebe um parâmetro `link`, que é o link para o som.
+- Primeiro, criamos uma função chamada `tocar()`. Ela recebe um parâmetro `link`, que é o link para o som.
 - Dentro da função, criamos um [objeto de áudio JavaScript](https://developer.mozilla.org/en-US/docs/Web/API/HTMLAudioElement/Audio) e passamos o link para o objeto.
 - Em seguida, carregamos o áudio com o método `load()` (parte do objeto de áudio).
 - E, finalmente, tocamos nosso som usando o método `play()` do objeto Audio.
@@ -241,13 +241,13 @@ Navegue de volta para o arquivo `index.html` e modifique seus divs para incluir 
 </div>
 ```
 
-Se você executar seu código agora, verá seu drum pad funcionando!
+Salve os arquivos, atualize a página e clique nos botões. A e B devem tocar sons diferentes. Se não ouvir nada, confira o volume da aba e se o navegador conseguiu carregar os arquivos de áudio.
 
 ![Conseguimos GIF](https://cdn.hackclub.com/01a2b488-3040-739b-b302-44b3dd2bb5eb/giphy.gif)
 
 ## Hackeando
 
-Agora que você concluiu a construção, pode compartilhar sua bela criação com outras pessoas, copiando e colando o link do seu projeto. Compartilhe comigo no Slack! Sou o @emmanuel39.
+Para mostrar o drum pad a um amigo, você pode [publicar a página](/docs/place-to-code/#put-your-page-online).
 
 Mas você ainda não terminou. Este projeto pode ser expandido de muitas maneiras. Aqui estão alguns exemplos:
 
@@ -255,7 +255,7 @@ Mas você ainda não terminou. Este projeto pode ser expandido de muitas maneira
 - **Toque o drum pad com seu teclado**
 - **Faça um drum pad com um estilo diferenciado**
 
-<summary>Recursos:</summary>
+## Recursos
 
 - [Objeto JavaScript Audio](https://www.w3schools.com/JSREF/dom_obj_audio.asp)
 - [Evento onclick JavaScript](https://www.w3schools.com/jsref/event_onclick.asp)
@@ -269,7 +269,7 @@ Mas você ainda não terminou. Este projeto pode ser expandido de muitas maneira
 - [CSS transition](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions)
 - [CSS transform](https://developer.mozilla.org/en-US/docs/Web/CSS/transform)
 - [CSS :hover pseudo class](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover)
-- [CSS :hover pseudo class](https://developer.mozilla.org/en-US/docs/Web/CSS/:active)
+- [Pseudoclasse CSS :active](https://developer.mozilla.org/en-US/docs/Web/CSS/:active)
 - [CSS cursor](https://developer.mozilla.org/en-US/docs/Web/CSS/cursor)
 - [CSS lighten & darken function](https://css-tricks.com/snippets/javascript/lighten-darken-color/)
 - [CSS border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)

@@ -23,12 +23,12 @@ For pictures side by side, put them on lines right under each other, with no emp
 
 Each picture has to stay under 8 MB. That matters, because a phone photo is often several megabytes, so shrink it first. When you open a pull request, a check fails on a missing picture file, a file over 8 MB, or a `private-user-images.githubusercontent.com` link, which stops working after a few minutes. After the pull request is merged, the pictures move to the Hack Club CDN by themselves, so they load fast. That covers picture files next to the guide and links GitHub gave you for a dragged-in picture. You don't run anything, and the guide's links are changed to the CDN copies for you.
 
-Put the picture next to the guide in `src/content/docs/guides/`, or in a folder named after it, like `src/content/docs/guides/dodge/`, and link it as `./board.png` or `./dodge/board.png`. And if you can't add files, drag the picture into your pull request's description and use the link GitHub gives you. It moves to the CDN after merge like a file does. [Update a guide](/docs/write/update/#add-pictures) has the steps. On your own computer, `bun run update-guide <guide> --image <file>` copies and shrinks a picture for you.
+Put the picture next to the guide in `src/content/docs/guides/`, or in a folder named after it, like `src/content/docs/guides/blink/`, and link it as `./board.png` or `./blink/board.png`. And if you can't add files, drag the picture into your pull request's description and use the link GitHub gives you. It moves to the CDN after merge like a file does. [Update a guide](/docs/write/update/#add-pictures) has the steps. On your own computer, `npm run update-guide -- <guide> --image <file>` copies and shrinks a picture for you.
 
 ## Short clips
 
 ```md
-![the LED blinking](./led.mp4)
+![the LED blinking](./blink.mp4)
 ```
 
 An `.mp4`, `.webm` or `.mov` written like a picture plays on a loop with no sound. It's like a GIF, but much smaller. Keep clips under 10 seconds, and make the alt text say what happens in them.

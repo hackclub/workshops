@@ -27,19 +27,19 @@ Try instead: [Web Chat](/guides/web-chat/). [Read the original](https://github.c
 
 A notes app in Ruby on Rails. It needs Cloud9, which has closed, and Heroku's free plan, which has ended.
 
-Try instead: [Flask Gift List](/guides/flask-gift-list-app/). [Read the original](https://github.com/hackclub/hackclub/tree/main/workshops/rails_notes).
+Try instead: [Todo App](/guides/full-stack-todo-app/). [Read the original](https://github.com/hackclub/hackclub/tree/main/workshops/rails_notes).
 
 ## MEAN.js To-do List
 
 A to-do list with MongoDB, Express, Angular and Node.js. It needs Cloud9, which has closed.
 
-Try instead: [Flask Gift List](/guides/flask-gift-list-app/). [Read the original](https://github.com/hackclub/hackclub/tree/main/workshops/todo_app_using_meanjs).
+Try instead: [Todo App](/guides/full-stack-todo-app/). [Read the original](https://github.com/hackclub/hackclub/tree/main/workshops/todo_app_using_meanjs).
 
 ## Cringe 101
 
 The most cringeworthy website you can make. It needs Cloud9, which has closed.
 
-Try instead: [Your first site](/guides/pixl-130-first-site/). [Read the original](https://github.com/hackclub/hackclub/tree/main/workshops/cringe_101).
+Try instead: [Personal Website](/guides/personal-website/). [Read the original](https://github.com/hackclub/hackclub/tree/main/workshops/cringe_101).
 
 ## styled-weather
 

@@ -12,7 +12,8 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fea-5675-7351-9d86-9618b6b10d01/0screencapture-drum-emmanuel39hanks-repl-co-2020-11-07-23_43_18.png"
 imported: true
-last_checked: "2026-12-27"
+last_checked: 2026-12-30
+changed: improved
 ---
 
 Ever wondered how you can play sounds with code? In this workshop, we will be creating a drum pad that plays actual sounds.
@@ -27,11 +28,11 @@ _Preview of the Drum Pad we are going to be creating_
 
 Apart from building the drum pad, you will also be learning about different types of events, functions, styling, and more with Vanilla JavaScript, HTML, and CSS.
 
-[Final code](https://github.com/emmanuel39hanks/beat_maker)
+The whole code is at the end, so you can compare.
 
 ## Getting started
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. We'll start with the structure of the drum pad, in `index.html`.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. We'll start with the structure of the drum pad, in `index.html`.
 
 ## HTML
 
@@ -258,9 +259,117 @@ If you run your code now, you should see a working drum pad!
 
 ![We did it GIF](https://cdn.hackclub.com/01a2b488-3040-739b-b302-44b3dd2bb5eb/giphy.gif)
 
+No sound? Compare your files with these.
+
+<details>
+<summary>The whole index.html</summary>
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drum Pad</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+    <h1>DRUM PAD</h1>
+    <div class="pad">
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/CR78/snare.mp3')">A</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/CR78/kick.mp3')">B</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/CR78/hihat.mp3')">C</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/snare.mp3')">D</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/kick.mp3')">E</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/hihat.mp3')">F</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/tom1.mp3')">G</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/tom2.mp3')">H</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/acoustic-kit/tom3.mp3')">I</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/Techno/snare.mp3')">J</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/Techno/kick.mp3')">K</div>
+      <div class="box" onclick="play('https://tonejs.github.io/audio/drum-samples/Techno/hihat.mp3')">L</div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+```
+
+</details>
+
+<details>
+<summary>The whole style.css</summary>
+
+```css
+body {
+  background-color: #fff;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+h1 {
+  color: #000;
+  font-size: 5vw;
+  letter-spacing: 6px; 
+}
+
+.pad {
+  width: 500px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  margin: 10px 0;
+  user-select: none;
+  box-shadow: 0 8px 6px -6px black;
+  background-color: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.4);
+  border: 4px solid;
+}
+
+.box:hover {
+  background-color: rgb(80, 80, 80);
+  cursor: pointer;
+}
+
+.box:active {
+  background-color: #444;
+  transform: scale(1.1);
+  transition: all 0.2s;
+}
+```
+
+</details>
+
+<details>
+<summary>The whole script.js</summary>
+
+```javascript
+function play(link) {
+  let audio = new Audio(link);
+  audio.load();
+  audio.play();
+}
+```
+
+</details>
+
 ## Hacking
 
-Now that you have finished building, [put your drum pad online](/guides/place-to-code/#put-your-page-online) and share the link with your friends and in the Hack Club Slack.
+Now that you have finished building, [put your drum pad online](/docs/place-to-code/#put-your-page-online) and share the link with your friends and in the Hack Club Slack.
 
 But you're not done yet. There are many ways this project can be expanded on. Here are a few examples:
 
@@ -284,7 +393,7 @@ But you're not done yet. There are many ways this project can be expanded on. He
 - [CSS transition](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions)
 - [CSS transform](https://developer.mozilla.org/en-US/docs/Web/CSS/transform)
 - [CSS :hover pseudo class](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover)
-- [CSS :hover pseudo class](https://developer.mozilla.org/en-US/docs/Web/CSS/:active)
+- [CSS :active pseudo class](https://developer.mozilla.org/en-US/docs/Web/CSS/:active)
 - [CSS cursor](https://developer.mozilla.org/en-US/docs/Web/CSS/cursor)
 - [CSS lighten & darken function](https://css-tricks.com/snippets/javascript/lighten-darken-color/)
 - [CSS border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)

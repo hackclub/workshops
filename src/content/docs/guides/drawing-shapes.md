@@ -10,7 +10,7 @@ topics: ["Software"]
 category: "Graphics and art"
 languages: ["Python"]
 difficulty: beginner
-time: "45 minutes"
+time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28fea-4773-7b36-891e-dc1191eb1dd4/0screenshot__1391_.png"
 imported: true
 ---
@@ -22,7 +22,7 @@ I like to draw, you like to draw, so let's create a drawing program with shapes 
 
 ## Setting up
 
-[Set up Python](/guides/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
+[Set up Python](/docs/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
 
 Once that's ready, let's do this!
 
@@ -69,7 +69,7 @@ colorNum = 0
 colors = ["red", "green", "blue", "yellow", "orange", "purple", "grey", "black"]
 ```
 
-The variable `colorNum` is the index we are starting at with the array of "colors". We will handle swtiching between colors later on.
+The variable `colorNum` is the index we are starting at with the array of "colors". We will handle switching between colors later on.
 
 ### Initializing The Turtle
 
@@ -83,17 +83,19 @@ After everything you wrote, at the bottom of the file, add:
 turtle.hideturtle()
 turtle.speed(0)
 turtle.up()
+turtle.color(colors[colorNum])
 ```
 
 Here, we're:
 
 - hiding the turtle cursor, which shows up by default
 - setting the speed to 0 so it will draw instantly
-- making the turtle's pen go up so it will not draw while moving
+- lifting the pen so it won't draw while moving
+- starting with the first color in our list, red
 
 ## Drawing the Shapes
 
-I know you're eager to get into the meat of the progran, so let's do it.
+I know you're eager to get into the meat of the program, so let's do it.
 
 ### Drawing the Circle
 
@@ -110,14 +112,14 @@ def circle(x, y):
 ```
 
 - First, we define the function, which passes in x and y coordinates as parameters
-- Inside the function, we add `begin_fill()` and `end_fill()` statements. Anytime you draw with turtle, you need to wrap your drawing in between these two statements.
+- Inside the function, we add `begin_fill()` and `end_fill()` statements. These mark the path we want to fill. If you only want an outline, you can draw with the pen down and skip them.
 
-In between those two statements, add:
+Move the turtle into place before starting the fill, then draw the circle between the two statements.
 
 ```python
 def circle(x, y): 
+  turtle.goto(x, y-circleRadius)
   turtle.begin_fill()
-  turtle.goto(x, y-circleRadius) 
   turtle.circle(circleRadius) 
   turtle.end_fill()
 ```
@@ -135,24 +137,24 @@ Under the `circle()` function, add:
 
 ```python
 def square(x, y):
-  turtle.begin_fill()
   turtle.goto(x-(squareWidth/2), y-(squareWidth/2))
   turtle.setheading(0)
+  turtle.begin_fill()
   turtle.end_fill()
 ```
 
-This look similar to the `circle()` function, except the `goto` statement is optimized for a square, and then we set the direction of the turtle to face right.
+This looks similar to the `circle()` function, except the `goto` statement is optimized for a square, and then we set the direction of the turtle to face right.
 
 Next, just before the `end_fill()` statement but after everything else, add:
 
 ```python
 def square(x, y):
-  turtle.begin_fill()
   turtle.goto(x-(squareWidth/2), y-(squareWidth/2))
   turtle.setheading(0)
+  turtle.begin_fill()
   
   for x in range(4):
-    turtle.forward(20)
+    turtle.forward(squareWidth)
     turtle.left(90) 
   turtle.end_fill()
 ```
@@ -279,7 +281,7 @@ def switchColor(x, y):
 
 - First, we access the global `colorNum` and `colors` variables.
 - Then, we increment the `colorNum` by 1.
-- If `colorNum` is greater than the number of items in the `colors` array, we reset it to 0
+- If `colorNum` is greater than or equal to the number of items in the `colors` array, we reset it to 0
 - Then, we set the turtle's drawing color to the color at the index of the current `colorNum` in the `colors` array.
 
 ## Clicking On Screen
@@ -362,6 +364,7 @@ colors = ["red", "green", "blue", "yellow", "orange", "purple", "grey", "black"]
 turtle.hideturtle()
 turtle.speed(0)
 turtle.up()
+turtle.color(colors[colorNum])
 
   
 def drawItem(x, y): 
@@ -376,17 +379,17 @@ def drawItem(x, y):
     print(itemNum)
 
 def circle(x, y): 
+  turtle.goto(x, y-circleRadius)
   turtle.begin_fill()
-  turtle.goto(x, y-circleRadius) 
   turtle.circle(circleRadius) 
   turtle.end_fill()
 
 def square(x, y):
-  turtle.begin_fill()
   turtle.goto(x-(squareWidth/2), y-(squareWidth/2))
   turtle.setheading(0)
+  turtle.begin_fill()
   for x in range(4):
-    turtle.forward(20)
+    turtle.forward(squareWidth)
     turtle.left(90) 
   turtle.end_fill()
 

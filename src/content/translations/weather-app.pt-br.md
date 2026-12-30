@@ -24,7 +24,7 @@ Se você não conhece nenhum dos conceitos acima, não se preocupe! Este worksho
 
 ## 2. Montagem do projeto
 
-Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
+[Prepare uma página web](/docs/place-to-code/#a-web-page) no seu computador com `index.html`, `style.css` e `script.js`. Use o Live Server para testar o projeto localmente.
 
 ## 3. Criando o esqueleto do app
 
@@ -62,19 +62,7 @@ Vamos iniciar o projeto alterando o título do projeto. Depois de mudar o títul
 </html>
 ```
 
-Além do arquivo padrão `script.js`, também estaremos utilizando a [`moment.js`](https://momentjs.com/), uma biblioteca JavaScript para exibir a data e a hora do usuário.
-
-Para ligar arquivos externos como o `moment.js` utilizaremos o [`CDNJS`](https://cdnjs.com/), que é um serviço CDN de código aberto alimentado pelo Cloudflare.
-
-Adicione
-
-```html
-<script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/moment-with-locales.min.js"></script>
-```
-
-dentro da tag `<head>`.
-
-Como vinculamos o arquivo `JS` com o arquivo `HTML`, agora podemos começar a fazer um cartão no qual mostraremos o conteúdo.
+Vamos mostrar a data e a hora com o próprio JavaScript. Agora é hora de montar o cartão.
 
 Dentro de nosso `<body>` adicionaremos um `<div>` com classe `container` para nosso cartão principal, já para o conteúdo dentro do cartão adicionaremos outro `<div>` com classe de `conteudo`.
 
@@ -124,7 +112,7 @@ Dentro desse div utilizaremos `<p>` para cada detalhe que exibimos. Atribuiremos
   <p id="data">Data</p>
   <p id="cidade">Cidade</p>
   <p id="temp">Temperatura</p>
-  <p id="min-max">Temperatura miníma e máxima</p>
+  <p id="min-max">Temperatura mínima e máxima</p>
   <p id="tipo-tempo">Ensolarado</p>
 </div>
 ```
@@ -136,7 +124,7 @@ Além disso, acrescente uma `classe` com o valor `temp` à tag `<p>` que declara
   <p id="data">Data</p>
   <p id="cidade">Cidade</p>
   <p class="temp" id="temp">Temperatura</p>
-  <p id="min-max">Temperatura miníma e máxima</p>
+  <p id="min-max">Temperatura mínima e máxima</p>
   <p id="tipo-tempo">Ensolarado</p>
 </div>
 ```
@@ -153,7 +141,6 @@ Nosso código `HTML` está pronto e agora podemos passar para a parte do `CSS`. 
     <meta name="viewport" content="width=device-width" />
     <title>App do Tempo</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.0/moment.min.js"></script>
   </head>
   <body>
     <div class="container">
@@ -165,7 +152,7 @@ Nosso código `HTML` está pronto e agora podemos passar para a parte do `CSS`. 
         <p id="data">Data</p>
         <p id="cidade">Cidade</p>
         <p class="temp" id="temp">Temperatura</p>
-        <p id="min-max">Temperatura miníma e máxima</p>
+        <p id="min-max">Temperatura mínima e máxima</p>
         <p id="tipo-tempo">Ensolarado</p>
       </div>
     </div>
@@ -342,122 +329,68 @@ Os desenvolvedores usam as APIs para tornar seus trabalhos mais eficientes reuti
 
 Para este projeto, estaremos usando uma API de tempo, a [OpenWeather](https://openweathermap.org/api).
 
-Para começar, você terá que criar uma conta no OpenWeather para gerar uma chave API para você mesmo.
+Crie uma conta na OpenWeather e localize a chave na seção [API keys](https://home.openweathermap.org/api_keys). Vamos usar a [API de geocodificação](https://openweathermap.org/api/geocoding-api) para converter o nome da cidade em latitude e longitude. Com essas coordenadas, pediremos as [condições atuais](https://openweathermap.org/api/current).
 
-![login](https://cdn.hackclub.com/019c258b-443e-71a9-9ae5-ae1ca4e88b65/0login.gif)
+**Use sua chave só no teste local.** Digite a chave quando a página pedir. Ela fica visível para quem inspecionar as requisições no navegador. Não cole a chave no código, em capturas de tela ou no repositório. Para publicar um app que use a sua chave, faça as consultas em um servidor e guarde a chave lá.
 
-Após o registro, dirija-se à seção [API](https://openweathermap.org/api).
+### Como detectar a tecla Enter
 
-Estaremos utilizando a API `Current Weather Data`. Inscreva-se na API e depois disso, você receberá a chave em seu [perfil](https://home.openweathermap.org/api_keys).
-
-![api_key](https://cdn.hackclub.com/019c258a-e875-7d0f-809c-f6324526b868/0api_key.gif)
-
-Depois de estabelecer a chave, vamos agora ler os documentos para saber em que formato a API responde. Os [docs](https://openweathermap.org/current) contêm o formato da chamada API, na aba `By City name`.
-
-![api_docs](https://cdn.hackclub.com/019c258a-e733-7e11-ae87-192959d85fbd/0api.gif)
-
-O formato da API é algo parecido com isto:
-
-```
-API.openweathermap.org/data/2.5/weather?q={city name}&appid={API key}
-```
-
-Aqui, vamos dividir a API em duas partes, a primeira será a URL base e a segunda será a chave da API.
-
-Uma vez que temos uma ideia aproximada sobre a API dada, podemos agora começar a codificar o arquivo JS.
-
-No início, definimos uma constante chamada `api` que contém nossa URL base e a chave.
-
-Navegue até o arquivo `script.js` e adicione:
+Em `script.js`, selecione o campo e o cartão. Quando alguém digitar uma cidade e apertar Enter, vamos buscar os dados. Enquanto esperamos a resposta, desativamos o campo e escondemos a previsão anterior.
 
 ```js
-const api = {
-  key: '**************************************',
-  base: 'https://api.openweathermap.org/data/2.5/weather?',
-};
-```
+const entrada = document.getElementById('input')
+const painel = document.querySelector('.tempo-principal')
+const chave = prompt('Cole sua chave da OpenWeather para este teste')?.trim()
 
-Substitua a `chave` pela sua chave API presente no seu perfil.
-
-Agora adicionaremos uma função para pegar a cidade de entrada quando o usuário pressionar a tecla Enter. Também no mesmo loop, adicionaremos a função para exibir a data e a hora do usuário naquele momento em particular utilizando a `moment.js`.
-
-O formato de data e hora que vamos utilizar é:
-
-```js
-Mo [de] MMMM [de] YYYY, dddd, HH:mm:ss
-```
-
-Muitos outros formatos e informações são mencionados no [Docs da Moment.js](https://momentjs.com/docs/).
-
-Em seguida, adicione o seguinte código:
-
-```js
-const Input = document.getElementById('input');
-
-Input.addEventListener('keypress', (event) => {
-  if (event.keyCode == 13) {
-    getTempo(Input.value);
-
-    /*-------------------FUNÇÃO PARA MOSTRAR A DATA E A HORA USANDO A MOMENT.JS-------------------*/
-
-    const data = moment().locale('pt-br');
-    document.getElementById('data').innerHTML = data.format(
-      'Mo [de] MMMM [de] YYYY, dddd, HH:mm:ss'
-    );
-
-    document.querySelector('.tempo-principal').style.display = 'block'; //mostra os detalhes no display, já que inicialmente eles não são mostrados
+entrada.addEventListener('keydown', async evento => {
+  if (evento.key !== 'Enter' || !entrada.value.trim()) return
+  if (!chave) {
+    alert('Atualize a página e informe a chave.')
+    return
   }
-});
+  painel.style.display = 'none'
+  entrada.disabled = true
+  try {
+    const detalhes = await getTempo(entrada.value.trim())
+    mostrarTempo(detalhes)
+    painel.style.display = 'block'
+  } catch (erro) {
+    alert(erro.message)
+  } finally {
+    entrada.disabled = false
+    entrada.focus()
+  }
+})
 ```
 
-Na função acima, a entrada do usuário é armazenada na `const Input` utilizando `document.getElementById`. O método `getElementById()` devolve o elemento que tem o atributo ID com o valor especificado.
+O `await` espera uma operação assíncrona terminar. Se algo der errado, `catch` mostra a mensagem de erro. O bloco `finally` libera o campo para outra busca, mesmo depois de um erro.
 
-Após o usuário pressionar enter (cujo código é `13`), enviaremos o valor para a nova função `getTempo` que criaremos para obter os detalhes meteorológicos da API. O método `addEventListener()` anexará um manipulador de eventos ao elemento especificado.
+### Como buscar os dados
 
-Além disso, armazenaremos a data em uma `const data` e a traduziremos para pt-br utilizando o formato da `moment.js` mencionado nos documentos.
-
-Como definimos o `display` como `none` inicialmente na classe `tempo-principal` com `CSS`, adicionamos
+As duas consultas usam `fetch`. Vamos criar uma função que monta a URL, verifica a resposta e lê o JSON. O `URLSearchParams` cuida de espaços e acentos em nomes como “São Paulo”.
 
 ```js
-document.querySelector('.tempo-principal').style.display = 'block';
-```
+async function consultar(caminho, parametros) {
+  const busca = new URLSearchParams({ ...parametros, appid: chave })
+  const resposta = await fetch(`https://api.openweathermap.org/${caminho}?${busca}`)
+  if (resposta.status === 401) throw new Error('Confira se a chave está ativa.')
+  if (!resposta.ok) throw new Error('Não foi possível consultar o tempo. Tente de novo mais tarde.')
+  return resposta.json()
+}
 
-para definir o `display` como `block`, caso contrário, após uma consulta, não poderemos ver mais detalhes.
-
-Agora vamos criar a função `getTempo` para obter os detalhes da API.
-
-```js
-function getTempo(cidade) {
-  fetch(`${api.base}q=${cidade}&appid=${api.key}&units=metric&lang=pt_br`)
-    .then((detalhes) => {
-      return detalhes.json();
-    })
-    .then(mostrarTempo);
+async function getTempo(cidade) {
+  const locais = await consultar('geo/1.0/direct', { q: cidade, limit: 1 })
+  if (!locais.length) throw new Error('Cidade não encontrada. Confira o nome.')
+  const { lat, lon } = locais[0]
+  return consultar('data/2.5/weather', { lat, lon, units: 'metric', lang: 'pt_br' })
 }
 ```
 
-O valor de entrada do usuário que é passado através da função acima é armazenado em `cidade`. Como conhecemos o formato da API, buscaremos os detalhes meteorológicos do provedor utilizando a API. Aqui a `api.base` é declarada na primeira linha e a `api.key` na segunda linha do arquivo `JS` e a `cidade` é a entrada do usuário.
+`limit: 1` pede o primeiro local encontrado. Se a lista vier vazia, avisamos que a cidade não foi encontrada. A segunda consulta usa as coordenadas desse local. Com `units: 'metric'` recebemos a temperatura em graus Celsius e com `lang: 'pt_br'` pedimos a descrição em português.
 
-O `.then()` é um método em `JS` que foi definido na `Promise API` e é utilizado para lidar com tarefas assíncronas, como uma chamada API.
-Anteriormente, funções de retorno eram utilizadas em vez desta função, o que dificultava a manutenção do código.
-Mais informações sobre promessas são mencionadas nos [Docs de Desenvolvedor da Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises).
+### Como exibir a resposta
 
-Também acrescentaremos `units=metric` no final, já que a API retorna em Fahrenheit e queremos que a temperatura esteja em Celsius.
-
-Ao buscarmos os detalhes meteorológicos, os parâmetros são armazenados no formato `JSON` de `detalhes`. Esses detalhes são então passados para a função `mostrarTempo`, de modo que podemos exibi-los ao usuário.
-
-Agora estamos na última etapa da criação de nosso aplicativo, onde precisamos criar uma função `mostrarTempo` para exibir os detalhes que recebemos da
-API.
-
-```js
-function mostrarTempo(detalhes) {
-  // Vamos pegar os valores recebidos da API e usar nessa função.
-}
-```
-
-Aqui passamos os `detalhes` recebidos da API para a função `mostrarTempo`.
-
-Antes de programar mais, devemos tentar ver o que obtemos da API utilizando o `console.log()`.
+Antes de preencher o cartão, vamos conferir o que a API devolveu.
 
 ```js
 function mostrarTempo(detalhes) {
@@ -466,117 +399,95 @@ function mostrarTempo(detalhes) {
 }
 ```
 
-A API deve retornar algo parecido com isso:
+Salve o arquivo, atualize a página, informe sua chave e procure por Curitiba. Abra a aba **Console** nas ferramentas de desenvolvedor. Você deve ver um objeto com campos como os deste exemplo.
 
 ```json
-base: "stations",
-clouds: { 
-  "all": 75 
-},
- coord: { 
-   "lon": -49.2908, 
-   "lat": -25.504 
-},
-main: { 
-  "temp": 27.08,
-  "feels_like": 24.86,
-  "temp_min": 27,
-  "temp_max": 27.22,
-  "pressure": 1015,
-  "humidity": 61 
-},
-name: "Curitiba",
-sys: {
-  "type": 1,
-  "id": 8346,
-  "country": "BR",
+{
+  "name": "Curitiba",
+  "sys": { "country": "BR" },
+  "dt": 1735689600,
+  "main": { "temp": 27.08, "temp_min": 27, "temp_max": 27.22 },
+  "weather": [{ "description": "nublado" }]
 }
 ```
 
-E podemos usar esses detalhes no nosso app!
+Substitua a função `mostrarTempo` pela versão abaixo. A API informa a data da medição em segundos. Multiplicamos por 1.000 porque `Date` usa milissegundos. O horário aparece no fuso do seu dispositivo.
 
 ```js
 function mostrarTempo(detalhes) {
-  // Vamos pegar os valores recebidos da API e usar nessa função.
-
-  // console.log(detalhes);
-  let cidade = document.getElementById('cidade');
-  cidade.innerHTML = `${detalhes.name}, ${detalhes.sys.country}`;
-
-  let temperatura = document.getElementById('temp');
-  temperatura.innerHTML = `${Math.round(detalhes.main.temp)}°C`;
-
-  let minMax = document.getElementById('min-max');
-  minMax.innerHTML = ` Mínima de ${Math.round(
-    detalhes.main.temp_min
-  )}°C e Máxima de ${Math.round(detalhes.main.temp_max)}°C`;
-
-  let tipoTempo = document.getElementById('tipo-tempo');
-  tipoTempo.innerHTML = `${detalhes.weather[0].description}`;
+  const data = new Date(detalhes.dt * 1000)
+  document.getElementById('data').textContent = data.toLocaleString('pt-BR')
+  document.getElementById('cidade').textContent = `${detalhes.name}, ${detalhes.sys.country}`
+  const { temp, temp_min, temp_max } = detalhes.main
+  document.getElementById('temp').textContent = `${Math.round(temp)} °C`
+  document.getElementById('min-max').textContent =
+    `Mínima de ${Math.round(temp_min)} °C e máxima de ${Math.round(temp_max)} °C`
+  document.getElementById('tipo-tempo').textContent = detalhes.weather[0].description
 }
 ```
 
 Como estamos utilizando `JSON` para acessar os detalhes, o formato para obter os detalhes é algo como este `detalhes.propriedade`, onde `detalhes` é nosso objeto `JSON` e `propriedade` pode ser qualquer elemento desse objeto. Para escolher a `propriedade` correta, temos que ver o registro do console dos detalhes que recebemos da API.
-A propriedade `innerHTML` retorna o conteúdo do elemento para o HTML.
+A propriedade `textContent` mostra os valores como texto.
 
 Para arredondar a temperatura, estamos utilizando a função `Math.round()`.
 
 O código JS deve ficar parecido com isto:
 
 ```js
-const api = {
-  key: '5c70b564b6caacf38f10fd75ea284f6d',
-  base: 'https://api.openweathermap.org/data/2.5/weather?',
-};
+const entrada = document.getElementById('input')
+const painel = document.querySelector('.tempo-principal')
+const chave = prompt('Cole sua chave da OpenWeather para este teste')?.trim()
 
-const Input = document.getElementById('input');
-
-Input.addEventListener('keypress', (event) => {
-  if (event.keyCode == 13) {
-    getTempo(Input.value);
-
-    /*-------------------FUNÇÃO PARA MOSTRAR A DATA E A HORA USANDO A MOMENT.JS-------------------*/
-
-    const data = moment().locale('pt-br');
-    document.getElementById('data').innerHTML = data.format(
-      'Mo [de] MMMM [de] YYYY, dddd, HH:mm:ss'
-    );
-
-    document.querySelector('.tempo-principal').style.display = 'block'; //mostra os detalhes no display, já que inicialmente eles não são mostrados
+entrada.addEventListener('keydown', async evento => {
+  if (evento.key !== 'Enter' || !entrada.value.trim()) return
+  if (!chave) {
+    alert('Atualize a página e informe a chave.')
+    return
   }
-});
+  painel.style.display = 'none'
+  entrada.disabled = true
+  try {
+    const detalhes = await getTempo(entrada.value.trim())
+    mostrarTempo(detalhes)
+    painel.style.display = 'block'
+  } catch (erro) {
+    alert(erro.message)
+  } finally {
+    entrada.disabled = false
+    entrada.focus()
+  }
+})
 
-function getTempo(cidade) {
-  fetch(`${api.base}q=${cidade}&appid=${api.key}&units=metric&lang=pt_br`)
-    .then((detalhes) => {
-      return detalhes.json();
-    })
-    .then(mostrarTempo);
+async function consultar(caminho, parametros) {
+  const busca = new URLSearchParams({ ...parametros, appid: chave })
+  const resposta = await fetch(`https://api.openweathermap.org/${caminho}?${busca}`)
+  if (resposta.status === 401) throw new Error('Confira se a chave está ativa.')
+  if (!resposta.ok) throw new Error('Não foi possível consultar o tempo. Tente de novo mais tarde.')
+  return resposta.json()
+}
+
+async function getTempo(cidade) {
+  const locais = await consultar('geo/1.0/direct', { q: cidade, limit: 1 })
+  if (!locais.length) throw new Error('Cidade não encontrada. Confira o nome.')
+  const { lat, lon } = locais[0]
+  return consultar('data/2.5/weather', { lat, lon, units: 'metric', lang: 'pt_br' })
 }
 
 function mostrarTempo(detalhes) {
-  // Vamos pegar os valores recebidos da API e usar nessa função.
-
-  // console.log(detalhes);
-  let cidade = document.getElementById('cidade');
-  cidade.innerHTML = `${detalhes.name}, ${detalhes.sys.country}`;
-
-  let temperatura = document.getElementById('temp');
-  temperatura.innerHTML = `${Math.round(detalhes.main.temp)}°C`;
-
-  let minMax = document.getElementById('min-max');
-  minMax.innerHTML = ` Mínima de ${Math.round(
-    detalhes.main.temp_min
-  )}°C e Máxima de ${Math.round(detalhes.main.temp_max)}°C`;
-
-  let tipoTempo = document.getElementById('tipo-tempo');
-  tipoTempo.innerHTML = `${detalhes.weather[0].description}`;
+  const data = new Date(detalhes.dt * 1000)
+  document.getElementById('data').textContent = data.toLocaleString('pt-BR')
+  document.getElementById('cidade').textContent = `${detalhes.name}, ${detalhes.sys.country}`
+  const { temp, temp_min, temp_max } = detalhes.main
+  document.getElementById('temp').textContent = `${Math.round(temp)} °C`
+  document.getElementById('min-max').textContent =
+    `Mínima de ${Math.round(temp_min)} °C e máxima de ${Math.round(temp_max)} °C`
+  document.getElementById('tipo-tempo').textContent = detalhes.weather[0].description
 }
 ```
 
 Uhuuu! Terminamos de programar nosso aplicativo meteorológico e ele está pronto para ser usado.
 
-Para ver o resultado, atualize a página.
+Teste uma cidade válida e depois uma sequência de letras inventada. A segunda busca deve mostrar um aviso e esconder o resultado anterior.
 
 ![app](https://cdn.hackclub.com/01a2b5ca-ef65-7b76-9157-ecc91f1ffd37/run.gif)
 
@@ -586,9 +497,9 @@ Aqui estão algumas coisas que você deve considerar para melhorar seu conhecime
 
 - Você poderia adicionar diferentes imagens / [ícones](https://erikflowers.github.io/weather-icons/) dependendo do tipo de clima (ensolarado, chuvoso, etc.). A própria [API](https://openweathermap.org/weather-conditions#Icon-list) fornece a você as informações sobre a exibição dos ícones.
 
-- Tente fazer outra cartão além do cartão meteorológico onde você pode exibir o mapa da cidade informada. (Você conhecerá as novas APIs de Mapas)
+- Tente fazer outro cartão além do cartão meteorológico onde você pode exibir o mapa da cidade informada. (Você conhecerá as novas APIs de Mapas)
 
-- Há muitos outros detalhes que recebemos do API (umidade, pressão, etc.) que não mostramos. Para ver a resposta completa da API, digite a chamada API de antes (a primeira linha em `getTempo()`) na barra URL do seu navegador. Depois, faça coisas interessantes com o resto desses dados!
+- Use `console.log(detalhes)` dentro de `mostrarTempo` para localizar os campos de umidade e pressão. Depois, inclua os dois no cartão.
 
 - Adicione uma `seta para a direita` dos [ícones do font-awesome](https://fontawesome.com/v4.7.0/icons/) que quando clicada mostra os detalhes em vez de pressionar `Enter`. (Algumas práticas básicas de JS)
 
@@ -602,4 +513,4 @@ Por último, mas não menos importante, seja o mais criativo e dinâmico quanto 
 
 ![yayy](https://cdn.hackclub.com/019c258a-f5ab-723d-8ace-8772fbc1b167/0yay.gif)
 
-Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!
+Mostre o resultado a um colega sem expor a chave. Se compartilhar o código, cada pessoa pode usar sua própria chave no teste local.

@@ -1,46 +1,24 @@
 ---
-title: "jogo dos desvios no Sprig"
+title: "Jogo de desviar de obstáculos no Sprig"
 description: "Desvie dos objetos que estão caindo. Aprenda a fazer com Sprig!"
 lang: "pt-BR"
 source: "https://workshops.hackclub.com/sprig_dodge/pt-br/"
 ---
 
-Neste workshop, construiremos um jogo de desvio usando [Sprig](https://sprig.hackclub.com). O jogador terá que desviar dos obstáculos que caem para marcar pontos. Sprig é um mecanismo de jogo JavaScript que facilita a criação de jogos para iniciantes e experts, tudo no seu navegador.
+Neste workshop, construiremos um jogo de desvio usando [Sprig](https://sprig.hackclub.com). O jogador terá que desviar dos obstáculos que caem para continuar no jogo. Sprig é um mecanismo de jogo JavaScript que facilita a criação de jogos para iniciantes e experts, tudo no seu navegador.
 
 Conhecimento básico de JavaScript é recomendado para este workshop.
-Se você não estiver familiarizado com Sprig, você pode tentar fazer [seu primeiro jogo Sprig](https://brasil.hackclub.com/workshops/) (EM BREVE) para aprender o básico.
+Se você ainda não conhece o Sprig, experimente o guia [Faça seu primeiro jogo Sprig!](/guides/sprig-first-game/) para aprender o básico.
 
 Veja como seu jogo ficará:
 
 ![Um GIF do jogo](https://cdn.hackclub.com/019c5a96-70dc-7ef1-81b2-068ff9365e99/sprig.gif)
 
-[Curioso? Confira o código do jogo final e jogue!](https://editor.sprig.hackclub.com/?id=85cfd61b0be21099942c4df571b11432)
+Se bater a curiosidade, o código completo está no fim do guia.
 
 ## 1. Introdução
 
-Abra o [Editor Sprig](https://editor.sprig.hackclub.com). Crie um novo jogo (`file` > `new game`). É aqui que estaremos codificando nosso jogo.
-
-Não usaremos o jogo Sprig padrão, então vamos excluir tudo, exceto os comentários laranja na parte superior. Estaremos começando do zero.
-
-Seu arquivo deve ficar mais ou menos assim:
-
-```js
-/*
-@title: crashing_rhyhorn
-@author: your_name
-*/
-```
-
-Vamos torná-lo nosso. Defina o `@title` para o nome do seu jogo e defina o `@author` para o seu nome.
-
-O meu está mais ou menos assim:
-
-``` js
-/*
-@title: desvie_das_bolas_de_fogo
-@autor: sam liu
-*/
-```
+Abra o [Sprig](https://sprig.hackclub.com/) e crie um jogo. Se o editor já tiver código de exemplo, apague esse código para começar do zero.
 
 Vamos começar a programar!
 
@@ -60,7 +38,8 @@ const obstaculo = "o";
 
 > `j` e `o` são atribuídos aos nossos sprites, `jogador` e `obstaculo`, respectivamente.
 
-> Obstáculo está sem acento porque não são permitidos carácteres acentuados devido ao padrão americano
+> Usaremos `obstaculo` sem acento em todo o código. Em JavaScript, `obstaculo` e `obstáculo` são nomes diferentes.
+
 ### b) Fazendo arte para os sprites
 
 Adicione o seguinte ao seu código.
@@ -133,17 +112,17 @@ Os níveis são a maneira mais fácil de dizer ao Sprig o que exibir na tela. Te
 O código a seguir pode ser usado para fazer e definir o mapa de nível.
 
 ``` js
-setMap(mapa`.`);
+setMap(map`.`);
 ```
 
 Semelhante aos sprites, clique no texto verde `map` para abrir o editor de mapas. Use os sinais `+` e `-` nas bordas para expandir ou reduzir o mapa. Queremos criar um mapa 8x8.
 
-Nosso mapa conterá apenas o jogador. Vamos escrever código mais tarde para gerar nos obstáculos.
+Coloque só o jogador (`j`) na última linha do mapa. Daqui a pouco vamos criar os obstáculos pelo código.
 
 O código após a expansão deve ser parecido com este.
 
 ``` js
-setMapa(mapa`
+setMap(map`
 ........
 ........
 ........
@@ -151,10 +130,10 @@ setMapa(mapa`
 ........
 ........
 ........
-...p...');
+...j....`);
 ```
 
-> Parecido aos sprites, cada personagem representa um sprite.
+> Cada letra representa um sprite.
 > O `.` representa um bloco vazio.
 ## 4. Adicionando controles
 
@@ -250,7 +229,7 @@ Precisamos fazê-lo desaparecer quando chegar ao fundo. Podemos detectar isso qu
 
 ```js
 function despawnObstacles() {
-  let obstacles = getAll(obstacle);
+  let obstacles = getAll(obstaculo);
  
   for (let i = 0; i < obstacles.length; i++) {
     if (obstacles[i].y == 7) {
@@ -269,8 +248,8 @@ Voltaremos a escrever uma função para que possamos usá-la no loop do jogo.
 
 ```js
 function checkHit() {
-  let obstacles = getAll(obstacle);
-  let p = getFirst(player);
+  let obstacles = getAll(obstaculo);
+  let p = getFirst(jogador);
  
   for (let i = 0; i < obstacles.length; i++) {
     if (obstacles[i].x == p.x && obstacles[i].y == p.y) {
@@ -288,7 +267,7 @@ function checkHit() {
 Agora usaremos todas as funções que criamos e as colocaremos juntas em um loop principal.
 
 ```js
-var gameLoop = setInterval(() => {
+const gameLoop = setInterval(() => {
   despawnObstacles();
   moveObstacles();
   spawnObstacle();
@@ -317,7 +296,7 @@ Podemos corrigir isso criando uma variável que armazena se o jogo está rodando
 Vamos criar uma variável logo abaixo de `setMap()`.
 
 ``` js
-var gameRunning = true;
+let gameRunning = true;
 ```
 
 Também modificaremos nosso loop de jogo para alterar a variável quando o jogador perder. Também adicionaremos uma mensagem para informar ao jogador que ele perdeu.
@@ -335,7 +314,7 @@ Também modificaremos nosso loop de jogo para alterar a variável quando o jogad
 ```
 
 > `addText()` adicionará texto ao jogo.
-> Definimos a cor para `color`3` que é vermelho.
+> A cor ``color`3`` corresponde ao vermelho.
 Também modificaremos nossos controles para funcionar apenas quando o jogo estiver em execução.
 
 ``` js
@@ -365,9 +344,7 @@ Você pode adicionar mais recursos ao jogo. Aqui estão algumas ideias.
 - Adicione power-ups que caem do céu.
 - Faça os obstáculos aparecerem mais rápido ao longo do tempo.
 
-Quando achar que está pronto, envie seu jogo modificado para a [Galeria Sprig](https://sprig.hackclub.com/gallery)! Os adolescentes que adicionarem seu jogo também receberão um kit de console Sprig (enquanto durarem os estoques).
-
-Consulte [este guia](https://github.com/hack-club-brasil/sprig-docs-portuguese/blob/main/adicionando-jogos-na-galeria.md) para obter mais detalhes.
+Salve uma cópia do código em um arquivo `.js` e convide alguém para testar. Quanto tempo essa pessoa consegue desviar dos obstáculos?
 
 Sinta-se à vontade para também compartilhar seu trabalho nos canais `#scrapbook` e `#sprig` no [Hack Club Slack](https://hackclub.com/slack). Eu adoraria ver suas criações, me mencione (`@samliu`)!
 
@@ -381,10 +358,10 @@ Muito obrigado por ler meu primeiro workshop. Foi muito divertido de fazer, e es
 ```js
 /*
 @title: desvie_das_bolas_de_fogo
-@autor: sam liu
+@author: sam liu
 */
  
-const jogador = "p";
+const jogador = "j";
 const obstaculo = "o";
  
 setLegend(
@@ -432,9 +409,9 @@ setMap(map`
 ........
 ........
 ........
-...p....`)
+...j....`)
  
-var gameRunning = true;
+let gameRunning = true;
  
 onInput("a", () => {
   if (gameRunning) {
@@ -484,7 +461,7 @@ function checkHit() {
  
   return false;
 }
-var gameLoop = setInterval(() => {
+const gameLoop = setInterval(() => {
   despawnObstacles();
   moveObstacles();
   spawnObstacle();

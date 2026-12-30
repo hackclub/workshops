@@ -37,7 +37,7 @@ But messages and passwords are made of _text_—how can you add and subtract str
 
 Simple: first you turn each character into a _number_.
 
-[Set up Python](/guides/place-to-code/#python) and make a file called `main.py`.
+[Set up Python](/docs/place-to-code/#python) and make a file called `main.py`.
 
 ## The Rotation Cipher
 

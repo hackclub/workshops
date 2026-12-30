@@ -3,12 +3,15 @@ function sayThatWasEasy() {
   thatWasEasy.play()
 }
 
-$('#easy').on('click', sayThatWasEasy)
+var easy = document.querySelector('#easy')
+easy.addEventListener('click', sayThatWasEasy)
 
-$(document).keypress(delegateKeypress)
+document.addEventListener('keydown', delegateKeypress)
 
 function delegateKeypress(event) {
-  if (event.charCode == 32) {
-    $('#easy').trigger('click')
+  if (event.key === ' ') {
+    event.preventDefault()
+    if (event.repeat) return
+    easy.click()
   }
 }

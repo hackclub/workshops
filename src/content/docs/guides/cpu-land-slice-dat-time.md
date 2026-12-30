@@ -11,7 +11,7 @@ category: "How computers work"
 order: 2
 languages: []
 difficulty: intermediate
-time: "1 hour"
+time: "15 minutes"
 finish: false
 imported: true
 license: MIT
@@ -48,7 +48,7 @@ A *timeslice* is the duration an OS scheduler allows a process to run before pre
 > 
 > Did you know that timeslices are often called "quantums?" Now you do, and you can impress all your tech friends. I think I deserve heaps of praise for not saying quantum in every other sentence in this article.
 > 
-> Speaking of timeslice jargon, Linux kernel devs use the [jiffy](https://github.com/torvalds/linux/blob/22b8cc3e78f5448b4c5df00303817a9137cd663f/include/linux/jiffies.h) time unit to count fixed frequency timer ticks. Among other things, jiffies are used for measuring the lengths of timeslices. Linux's jiffy frequency is typically 1000 Hz but can be configured when compiling the kernel.
+> Speaking of timeslice jargon, Linux kernel devs use the [jiffy](https://github.com/torvalds/linux/blob/22b8cc3e78f5448b4c5df00303817a9137cd663f/include/linux/jiffies.h) time unit to count fixed frequency timer ticks. Among other things, jiffies are used for measuring the lengths of timeslices. The frequency depends on the kernel configuration. At 1000 Hz, one jiffy lasts a millisecond.
 
 A slight improvement to fixed timeslice scheduling is to pick a *target latency* — the ideal longest time for a process to respond. The target latency is the time it takes for a process to resume execution after being preempted, assuming a reasonable number of processes. *This is pretty hard to visualize! Don't worry, a diagram is coming soon.*
 
@@ -56,11 +56,11 @@ Timeslices are calculated by dividing the target latency by the total number of 
 
 Process switching is computationally expensive because it requires saving the entire state of the current program and restoring a different one. Past a certain point, too small a timeslice can result in performance problems with processes switching too rapidly. It's common to give the timeslice duration a lower bound (*minimum granularity*). This does mean that the target latency is exceeded when there are enough processes for the minimum granularity to take effect.
 
-At the time of writing this article, Linux's scheduler uses a target latency of 6&nbsp;ms and a minimum granularity of 0.75&nbsp;ms.
+For example, try a target latency of 6&nbsp;ms and a minimum granularity of 0.75&nbsp;ms.
 
 ![A diagram titled "Naive Dynamic Timeslice Round-Robin Scheduling." It depicts a time series of 3 different processes getting time to execute in a repeated cycle. In between the execution blocks of each process is a much shorter block labeled "kernel scheduler." The length of each program execution block is labeled "timeslice (2ms)." The distance from the start of process 1 executing to the next start of process 1 executing, encompassing the execution time of processes 2 and 3, is labeled as "target latency (6ms)."](https://cdn.hackclub.com/01a2b494-a6e2-760c-a958-9952510b0eca/linux-scheduler-target-latency.png)
 
-Round-robin scheduling with this basic timeslice calculation is close to what most computers do nowadays. It's still a bit naive; most operating systems tend to have more complex schedulers which take process priorities and deadlines into account. Since 2007, Linux has used a scheduler called [Completely Fair Scheduler](https://docs.kernel.org/scheduler/sched-design-CFS.html). CFS does a bunch of very fancy computer science things to prioritize tasks and divvy up CPU time.
+Real schedulers also take priorities and deadlines into account. In 2007, Linux introduced the [Completely Fair Scheduler](https://docs.kernel.org/scheduler/sched-design-CFS.html) (CFS) to divvy up CPU time. Starting in Linux 6.6, the kernel began moving to [Earliest Eligible Virtual Deadline First](https://docs.kernel.org/scheduler/sched-eevdf.html) (EEVDF). It works out which tasks are owed CPU time and picks the eligible one with the earliest virtual deadline.
 
 Every time the OS preempts a process it needs to load the new program's saved execution context, including its memory environment. This is accomplished by telling the CPU to use a different *page table*, the mapping from "virtual" to physical addresses. This is also the system that prevents programs from accessing each other's memory; we'll go down this rabbit hole in chapters [5](/guides/cpu-land-the-translator-in-your-computer/) and [6](/guides/cpu-land-lets-talk-about-forks-and-cows/) of this article.
 

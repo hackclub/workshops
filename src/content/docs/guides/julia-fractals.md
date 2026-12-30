@@ -11,6 +11,7 @@ languages: ["JavaScript", "HTML"]
 difficulty: intermediate
 time: "2 hours"
 imported: true
+changed: improved
 ---
 
 Fractals. You've seen them. They're beautiful:
@@ -21,7 +22,7 @@ What kind of crazy black magic lets computers draw these things?? It must be lik
 
 WRONG. Fractal renderers are _ridiculously_ simple—and to prove it, you're going to write one.
 
-You need one file, `index.html`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer.
+You need one file, `index.html`. [Set up a web page](/docs/place-to-code/#a-web-page) has the steps, in your browser or on your own computer.
 
 _You should start with this simple HTML document:_
 
@@ -141,8 +142,8 @@ function update() {
 // What to do when the mouse moves over the canvas
 function move(event) {
   // Get the mouse's XY coordinates on canvas
-  mouseX = event.clientX - canvas.offsetLeft
-  mouseY = event.clientY - canvas.offsetTop
+  mouseX = event.offsetX
+  mouseY = event.offsetY
 
   // Turn mouse coordinates into a point on the complex plane
   constant = pixelToPoint(mouseX, mouseY)
@@ -214,8 +215,8 @@ Your whole script should look like this:
   // What to do when the mouse moves over the canvas
   function move(event) {
     // Get the mouse's XY coordinates on canvas
-    mouseX = event.clientX - canvas.offsetLeft
-    mouseY = event.clientY - canvas.offsetTop
+    mouseX = event.offsetX
+    mouseY = event.offsetY
 
     // Turn mouse coordinates into a point on the complex plane
     constant = pixelToPoint(mouseX, mouseY)
@@ -256,7 +257,7 @@ function pointToColor(point) {
 
 We will also need two more functions, called `drawPixel` and `draw`.
 
-`drawPixel` will draw a given color at a given pixel. `draw` will
+`drawPixel` will draw a given color at a given pixel. `draw` will pick the color for the point under the mouse and pass it to `drawPixel`.
 
 ```javascript
 // pixelToPoint + the rest of your script...
@@ -366,8 +367,8 @@ Your script should now look like this:
   // What to do when the mouse moves over the canvas
   function move(event) {
     // Get the mouse's XY coordinates on canvas
-    mouseX = event.clientX - canvas.offsetLeft
-    mouseY = event.clientY - canvas.offsetTop
+    mouseX = event.offsetX
+    mouseY = event.offsetY
 
     // Turn mouse coordinates into a point on the complex plane
     constant = pixelToPoint(mouseX, mouseY)
@@ -434,7 +435,7 @@ update()
 
 Let's make a few more changes to our `pointToColor` function, just to understand what's going on. First, try adding
 
-`point = point.sub(constant)`
+`point = point.div(constant)`
 
 To the top of `pointToColor`:
 
@@ -591,8 +592,8 @@ Your script should now look like this:
   // What to do when the mouse moves over the canvas
   function move(event) {
     // Get the mouse's XY coordinates on canvas
-    mouseX = event.clientX - canvas.offsetLeft
-    mouseY = event.clientY - canvas.offsetTop
+    mouseX = event.offsetX
+    mouseY = event.offsetY
 
     // Turn mouse coordinates into a point on the complex plane
     constant = pixelToPoint(mouseX, mouseY)
@@ -635,7 +636,7 @@ We need to use this equation to generate a color for each point on the complex p
 
 You can apply this process _infinitely_ for any point. For most points, the number will just keep getting bigger and bigger and bigger. When this happens, we say the number **Escapes**.
 
-Any point with an absolute value of at least 2 will _always_ get bigger and bigger forever. So if `math.abs(z) >= 2`, we _know_ that `z` escapes.
+For the values of `constant` we can pick on this canvas, once `math.abs(z) > 2`, we _know_ that `z` escapes.
 
 But for some numbers in that little circle around the origin—where `math.abs(z) < 2`—something peculiar happens. Each time we apply this process, the point will move… but it will never _escape_. It may just bounce around _forever_, rotating and moving around the origin without ever "escaping" it.
 
@@ -650,7 +651,7 @@ Add a new value called `maxIterations` just below `constant`, and a new function
 var maxIterations = 64
 
 // Apply the Julia Set formula to see if point z "escapes"
-function julia(z, i = 0) {
+function julia(z, i = 1) {
   // Apply the Julia Set formula: z*z+constant
   z = z.mul(z)
   z = z.add(constant)
@@ -694,7 +695,7 @@ function pointToColor(point) {
 // pixelToPoint + the rest of your script...
 ```
 
-Now if your run your page, you should see a grayscale Julia fractal that morphs as your move the mouse:
+Now if you run your page, you should see a grayscale Julia fractal that morphs as you move the mouse:
 
 ![A grayscale render of the Julia Set](https://cdn.hackclub.com/01a2b4a3-e4b2-71d8-a529-78a0060fddd8/julia_fractal_gray.gif)
 
@@ -726,7 +727,7 @@ Your whole script should now look like this:
   var maxIterations = 64
 
   // Apply the Julia Set formula to see if point z "escapes"
-  function julia(z, i = 0) {
+  function julia(z, i = 1) {
     // Apply the Julia Set formula: z*z+constant
     z = z.mul(z)
     z = z.add(constant)
@@ -798,8 +799,8 @@ Your whole script should now look like this:
   // What to do when the mouse moves over the canvas
   function move(event) {
     // Get the mouse's XY coordinates on canvas
-    mouseX = event.clientX - canvas.offsetLeft
-    mouseY = event.clientY - canvas.offsetTop
+    mouseX = event.offsetX
+    mouseY = event.offsetY
 
     // Turn mouse coordinates into a point on the complex plane
     constant = pixelToPoint(mouseX, mouseY)
@@ -855,8 +856,8 @@ function click(event) {
   }
 
   // Get the mouse's XY coordinates on canvas
-  mouseX = event.clientX - canvas.offsetLeft
-  mouseY = event.clientY - canvas.offsetTop
+  mouseX = event.offsetX
+  mouseY = event.offsetY
 
   // Turn mouse coordinates into a point on the complex plane
   pan = pixelToPoint(mouseX, mouseY)
@@ -883,8 +884,8 @@ function move(event) {
   }
 
   // Get the mouse's XY coordinates on canvas
-  mouseX = event.clientX - canvas.offsetLeft
-  mouseY = event.clientY - canvas.offsetTop
+  mouseX = event.offsetX
+  mouseY = event.offsetY
 
   // Turn mouse coordinates into a point on the complex plane
   constant = pixelToPoint(mouseX, mouseY)
@@ -974,7 +975,7 @@ Your full script should look like this:
   var pan = math.complex(0, 0)
 
   // Apply the Julia Set formula to see if point z "escapes"
-  function julia(z, i = 0) {
+  function julia(z, i = 1) {
     // Apply the Julia Set formula: z*z+constant
     z = z.mul(z)
     z = z.add(constant)
@@ -1056,8 +1057,8 @@ Your full script should look like this:
     }
 
     // Get the mouse's XY coordinates on canvas
-    mouseX = event.clientX - canvas.offsetLeft
-    mouseY = event.clientY - canvas.offsetTop
+    mouseX = event.offsetX
+    mouseY = event.offsetY
 
     // Turn mouse coordinates into a point on the complex plane
     pan = pixelToPoint(mouseX, mouseY)
@@ -1074,8 +1075,8 @@ Your full script should look like this:
     }
 
     // Get the mouse's XY coordinates on canvas
-    mouseX = event.clientX - canvas.offsetLeft
-    mouseY = event.clientY - canvas.offsetTop
+    mouseX = event.offsetX
+    mouseY = event.offsetY
 
     // Turn mouse coordinates into a point on the complex plane
     constant = pixelToPoint(mouseX, mouseY)
@@ -1130,8 +1131,8 @@ function click(event) {
   }
 
   // Get the mouse's XY coordinates on canvas
-  mouseX = event.clientX - canvas.offsetLeft
-  mouseY = event.clientY - canvas.offsetTop
+  mouseX = event.offsetX
+  mouseY = event.offsetY
 
   // Turn mouse coordinates into a point on the complex plane
   pan = pixelToPoint(mouseX, mouseY)
@@ -1227,7 +1228,7 @@ Your final script should look like this:
   var zoom = 1
 
   // Apply the Julia Set formula to see if point z "escapes"
-  function julia(z, i = 0) {
+  function julia(z, i = 1) {
     // Apply the Julia Set formula: z*z+constant
     z = z.mul(z)
     z = z.add(constant)
@@ -1313,8 +1314,8 @@ Your final script should look like this:
     }
 
     // Get the mouse's XY coordinates on canvas
-    mouseX = event.clientX - canvas.offsetLeft
-    mouseY = event.clientY - canvas.offsetTop
+    mouseX = event.offsetX
+    mouseY = event.offsetY
 
     // Turn mouse coordinates into a point on the complex plane
     pan = pixelToPoint(mouseX, mouseY)
@@ -1334,8 +1335,8 @@ Your final script should look like this:
     }
 
     // Get the mouse's XY coordinates on canvas
-    mouseX = event.clientX - canvas.offsetLeft
-    mouseY = event.clientY - canvas.offsetTop
+    mouseX = event.offsetX
+    mouseY = event.offsetY
 
     // Turn mouse coordinates into a point on the complex plane
     constant = pixelToPoint(mouseX, mouseY)

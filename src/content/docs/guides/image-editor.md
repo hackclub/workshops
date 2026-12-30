@@ -12,7 +12,8 @@ difficulty: beginner
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28fec-4612-7d2e-afea-a90e122d0bea/0image.png"
 imported: true
-last_checked: 2026-12-19
+last_checked: 2026-12-30
+changed: improved
 ---
 
 In this workshop, you'll learn how to make a very simple image editor using [CSS Filters](https://www.w3.org/TR/filter-effects/) and [Bootstrap](https://getbootstrap.com/docs/4.5/getting-started/introduction/). Follow along with me and see how easy it is!
@@ -22,7 +23,7 @@ In this workshop, you'll learn how to make a very simple image editor using [CSS
 ## Set Up
 This workshop requires a basic knowledge of the following languages: HTML, CSS & JS. Don’t worry if you get stuck at some point in the workshop, everything is explained the best way for you to understand!
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## HTML
 To begin, we're going to make all the elements that will be in our image editor. The layout will look like this:
@@ -38,7 +39,7 @@ We're going to use [Bootstrap](https://getbootstrap.com), a library that makes C
 Add the following code inside of your `<head>` tag. This links the HTML file to the Bootstrap CSS file, and it'll give our app a little bit of cool styling without us having to do it ourselves.
 
 ```html
-<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootswatch/4.5.2/cerulean/bootstrap.min.css" integrity="sha384-3fdgwJw17Bi87e1QQ4fsLn4rUFqWw//KU0g8TvV6quvahISRewev6/EocKNuJmEw" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@4.5.2/dist/cerulean/bootstrap.min.css">
 ```
 [Bootstrap’s grid system](https://getbootstrap.com/docs/4.1/layout/grid/) uses a series of containers, rows, and columns to layout and align content. Our website will be full of them:
 ![Div Containers](https://cdn.hackclub.com/01a28fec-3069-7031-b123-0dfb018b49f4/0image.png)
@@ -47,7 +48,7 @@ Add the following code inside of your `<head>` tag. This links the HTML file to 
 - Color pink represents a row.
 - Color blue represents a column, the two last rows are divided by 3 columns.
 
-Add the following code inside your `<body>` tag:
+Replace everything inside `<body>` with this code so `script.js` loads just once.
 
 ```html
 <div class="container-fluid">
@@ -211,7 +212,7 @@ In section 2 we'll just have to add an image tag inside of the **second column**
 ## Section 3
 In this section we will put some inputs that will let the user edit the image displayed in section 2.
 
-Let's start by adding a heading and a form:
+Replace the middle column in the third row with this heading and form.
 ```html
 <div class="col-md-4 p-2" id="section_three">
   <h3 class="text-center">Image Filters</h3>
@@ -220,14 +221,14 @@ Let's start by adding a heading and a form:
 </div>
 ```
 Notes:
-- The ```p-2``` gives the column a 2px padding.
+- The `p-2` class adds `0.5rem` of padding.
 - The column has an id because we want to style the section 3 later using css.
 
 Now, inside of that form we're going to start adding range inputs that will let us play with the image filters:
 ```html
 <p>
   <label for="hue-rotate">Hue-Rotate</label>
-  <input id="hue-rotate" name="hue-rotate" type="range" min="0" max="" value="0" class="slider">
+  <input id="hue-rotate" name="hue-rotate" type="range" min="0" max="360" value="0" class="slider">
 </p>
 ```
 All of these attributes are very important and deleting them might cause problems later.
@@ -236,17 +237,17 @@ And then we'll add 3 more inputs but with different values:
 ```html
 <p>
   <label for="gs">Grayscale</label>. 
-  <input id="gs" name="gs" type="range" min="" max="100" value="0" class="slider">
+  <input id="gs" name="gs" type="range" min="0" max="100" value="0" class="slider">
 </p>
                     
 <p>
   <label for="blur">Blur</label>
-  <input id="blur" name="blur" type="range" min="0" max="" value="0" class="slider">
+  <input id="blur" name="blur" type="range" min="0" max="20" value="0" class="slider">
 </p>
 
 <p>
   <label for="sepia">Sepia</label>
-  <input id="sepia" name="sepia" type="range" min="0" max="" value="0" class="slider">
+  <input id="sepia" name="sepia" type="range" min="0" max="100" value="0" class="slider">
 </p>
 ```
 Finally we need a button that we can use to reset the filters, this button goes inside of the form too:
@@ -290,22 +291,22 @@ The classes ```btn``` & ```btn-primary``` are used to style the button.
         <form id="slider-form">
           <p>
             <label for="gs">Grayscale</label>. 
-            <input id="gs" name="gs" type="range" min="" max="100" value="0" class="slider">
+            <input id="gs" name="gs" type="range" min="0" max="100" value="0" class="slider">
           </p>
                               
           <p>
             <label for="blur">Blur</label>
-            <input id="blur" name="blur" type="range" min="0" max="" value="0" class="slider">
+            <input id="blur" name="blur" type="range" min="0" max="20" value="0" class="slider">
           </p>
 
           <p>
             <label for="hue-rotate">Hue-Rotate</label>
-            <input id="hue-rotate" name="hue-rotate" type="range" min="0" max="" value="0" class="slider">
+            <input id="hue-rotate" name="hue-rotate" type="range" min="0" max="360" value="0" class="slider">
           </p>
 
           <p>
             <label for="sepia">Sepia</label>
-            <input id="sepia" name="sepia" type="range" min="0" max="" value="0" class="slider">
+            <input id="sepia" name="sepia" type="range" min="0" max="100" value="0" class="slider">
           </p>
             
           <button type="reset" class="btn btn-primary" >Reset</button>
@@ -324,11 +325,12 @@ The classes ```btn``` & ```btn-primary``` are used to style the button.
 # CSS
 The Boostrap stylesheet we added at the beginning of this workshop gives us most of the styling we need. But let's do a little bit of our own customizing.
 
-Open the `style.css` file on the sidebar on the left. Then, add:
+Open your `style.css` file and add:
 
 ```css
 img {
   width: 400px;
+  max-width: 100%;
 }
 
 #section_three {
@@ -352,7 +354,7 @@ If your styles don't show up, make sure this line is in the `<head>` of your `in
 # JavaScript
 This is my favorite part of the workshop, because this part makes the website actually work.
 
-Navigate to the `script.js` file in your sidebar. Then, create these 3 variables:
+Open your `script.js` file and create these 3 variables:
 
 ```javascript
 let myForm = document.getElementById('imgurl');
@@ -450,6 +452,56 @@ Let's try it:
 
 ![Image displaying gif](https://cdn.hackclub.com/01a28fec-437f-71b4-9bda-9f15a84d6c3d/0screen_recording_2020-11-08_at_11.35.41_pm.gif)
 
+Doesn't work yet? Compare your file with this one.
+
+<details>
+<summary>The whole script.js</summary>
+
+```js
+let myForm = document.getElementById('imgurl');
+let targetImage = document.getElementById('targetimage');
+let inputRange = document.querySelectorAll('.slider');
+
+myForm.addEventListener('submit', function(e) {
+  let urlImage = document.getElementById('onlineurl');
+  let urlImageval = urlImage.value;
+  if(urlImageval.length){
+    targetImage.setAttribute('src',urlImageval);
+      urlImage.value = '';
+  }
+    
+  e.preventDefault();
+  console.log('Image displayed');
+});
+
+for (let i = 0; i < inputRange.length; i++) {
+  inputRange[i].addEventListener('input', editImage);
+}
+
+function editImage() {
+  let gs = document.getElementById('gs');
+  let blur = document.getElementById('blur');
+  let huerotate = document.getElementById('hue-rotate');
+  let sepia = document.getElementById('sepia');
+
+  let gsval = gs.value;
+  let blurval = blur.value;
+  let huerotateval = huerotate.value;
+  let sepiaval = sepia.value;
+
+  targetImage.style.filter = 'grayscale('+gsval+'%) blur('+blurval+'px) hue-rotate('+huerotateval+'deg) sepia('+sepiaval+'%)';
+}
+
+let sliderForm = document.getElementById('slider-form');
+sliderForm.addEventListener('reset', function() {
+  setTimeout(function() {
+    editImage();
+  }, 0)
+})
+```
+
+</details>
+
 ## Hack it
 Congratulations! You just made an amazing image editor. 
 
@@ -459,7 +511,6 @@ Hack this workshop and share it in the [Hack Club Slack](https://hackclub.slack.
 
 ## Other examples
 - Check out this [example](https://webdevtrick.com/demos/css-filter-editor/) that contains more CSS Filters.
-- Also, check out this example that contains more CSS Filters and also has Font Awesome icons.
 
 ## Resources
 Check these resources to go even further:

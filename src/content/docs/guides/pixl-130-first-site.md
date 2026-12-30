@@ -172,7 +172,7 @@ CSS is a list of **rules**. Each rule starts with a **selector** that picks elem
 
 ## 4. Make it your own
 
-Don't ship it with the placeholder text still in. Some ideas, from quick to bigger:
+Replace the placeholder text first. Then try one of these changes:
 
 - Change the name, the paragraph and the links to your own.
 - Pick your own colours. Try a site like [coolors.co](https://coolors.co) for a palette, and check that text stays easy to read on its background.
@@ -193,10 +193,8 @@ Most people will open your site on a phone, so check it there before you share i
 
 Right now the site only lives on your computer. To share it:
 
-1. Put the folder in a Git repository and push it to GitHub. [Git and GitHub](/guides/stardance-github-repository/) walks you through it.
+1. Put the folder in a Git repository and push it to GitHub. [Git and GitHub](/guides/guide-to-web-dev-04-git-and-github/) walks you through it.
 2. Turn on a free host. GitHub Pages, Cloudflare Pages and Vercel can all serve a folder of HTML and CSS. Follow the host's current instructions, since free plans can change.
 3. Open your new address on your phone and send it to a friend.
-
-If you're building this for [Pixl](https://pixl.hackclub.com), also link the project to Hackatime and write a journal entry before you ship it, as Pixl's own docs describe.
 
 Adapted from Pixl's [first-site guide](https://github.com/hackclub/pixl/blob/main/docs/130-first-site.md), copyright (c) 2026 Pixl, and Embassy's [website guide](https://github.com/hackclub/embassy/blob/main/content/guides/website.md), copyright (c) 2026 cloudglides. Their MIT license and permission notices are included as [Pixl's notice](/licenses/pixl-MIT.txt) and [Embassy's notice](/licenses/embassy-MIT.txt).

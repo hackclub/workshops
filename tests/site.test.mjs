@@ -5,6 +5,7 @@ import path from 'node:path'
 import test from 'node:test'
 import { oldAddresses } from '../src/lib/old-addresses.mjs'
 import { redirects } from '../src/lib/redirects.mjs'
+import { readCutGuides } from '../scripts/cut-guides.mjs'
 
 const APP = '.next/server/app'
 const files = existsSync(APP)
@@ -39,13 +40,25 @@ function leads(address) {
 }
 
 test('the site is built', () =>
-  assert.ok(pages.length > 300, `only ${pages.length} pages in ${APP}`))
+  assert.ok(pages.length > 600, `only ${pages.length} pages in ${APP}`))
 
 test('every redirect to this site leads to a page', () => {
   const broken = [...moved]
     .filter(([, to]) => to.startsWith('/') && !leads(to))
     .map(([from, to]) => `${from} -> ${to}`)
   assert.deepEqual(broken, [])
+})
+
+test('the old workshop and jam address of every cut guide leads somewhere', () => {
+  const lost = readCutGuides('.')
+    .map(
+      g =>
+        /^https:\/\/(?:workshops|jams)\.hackclub\.com(\/[^#?]+?)\/?$/.exec(
+          g.original_address
+        )?.[1]
+    )
+    .filter(p => p && !leads(p))
+  assert.deepEqual(lost, [])
 })
 
 test('no redirect puts a slash after a #section', () => {
@@ -114,6 +127,104 @@ test('every link to a section leads to a heading', () => {
   assert.deepEqual(broken, [])
 })
 
+test('the site calls itself Workshops, and people who search for Hack Club Guides find it', () => {
+  const home = readFileSync(path.join(APP, 'index.html'), 'utf8')
+  assert.match(home, /<title>Hack Club Workshops/)
+  assert.match(home, /"alternateName":"Hack Club Guides"/)
+  const old = pages.filter(f =>
+    /<title>[^<]*Hack Club Guides|<meta property="og:site_name" content="Hack Club Guides/.test(
+      readFileSync(path.join(APP, f), 'utf8')
+    )
+  )
+  assert.deepEqual(old, [])
+})
+
+test('canonical links, the sitemap and the API docs name one address', () => {
+  const { origin } = new URL(
+    process.env.SITE_URL ?? 'https://workshops.hackclub.com'
+  )
+  assert.ok(
+    readFileSync(path.join(APP, 'guides/blink.html'), 'utf8').includes(
+      `<link rel="canonical" href="${origin}/guides/blink/"/>`
+    )
+  )
+  const sitemap = [
+    ...readFileSync(path.join(APP, 'sitemap.xml.body'), 'utf8').matchAll(
+      /<loc>([^<]+)<\/loc>/g
+    )
+  ].map(m => m[1])
+  assert.deepEqual(
+    sitemap.filter(a => !a.startsWith(`${origin}/`)),
+    []
+  )
+  const docs = files
+    .filter(f => /^md\/docs\/api.*\.body$/.test(f))
+    .map(f => readFileSync(path.join(APP, f), 'utf8'))
+    .join('\n')
+  assert.deepEqual(
+    [...docs.matchAll(/https?:\/\/[^/'"`\s]+(?=\/api\/v1)/g)]
+      .map(m => m[0])
+      .filter(a => a !== origin),
+    []
+  )
+})
+
+test('/guides/ links to every guide', () => {
+  const list = readFileSync(path.join(APP, 'guides.html'), 'utf8')
+  const { guides } = JSON.parse(
+    readFileSync(path.join(APP, 'api/v1/guides.json.body'), 'utf8')
+  )
+  assert.deepEqual(
+    guides
+      .filter(g => g.type !== 'link' && !list.includes(`href="/${g.slug}/"`))
+      .map(g => g.slug),
+    []
+  )
+})
+
+test('no guide that was cut on purpose is back', () => {
+  const cut = readCutGuides('.')
+  assert.ok(
+    cut.length > 300,
+    `only ${cut.length} guides in docs/cut-guides.csv`
+  )
+  const back = cut.filter(({ guide }) =>
+    ['md', 'mdx'].some(end =>
+      existsSync(`src/content/docs/guides/${guide}.${end}`)
+    )
+  )
+  assert.deepEqual(
+    back.map(({ guide }) => guide),
+    [],
+    'these are on the cut list: take them off docs/cut-guides.csv first if they should come back'
+  )
+})
+
+test('published workshops open directly and have no program submission forms', () => {
+  const { guides } = JSON.parse(
+    readFileSync(path.join(APP, 'api/v1/guides.json.body'), 'utf8')
+  )
+  for (const { slug, translations } of guides) {
+    assert.ok(!moved.has(`/${slug}`), slug)
+    for (const t of translations)
+      assert.ok(
+        !moved.has(new URL(t.url, 'https://here').pathname.replace(/\/$/, '')),
+        t.url
+      )
+  }
+  for (const page of pages.filter(f => f.startsWith('guides/'))) {
+    const html = readFileSync(path.join(APP, page), 'utf8').replace(
+      /<script\b[\s\S]*?<\/script>/g,
+      ''
+    )
+    assert.doesNotMatch(
+      html,
+      /href="https?:\/\/forms\.hackclub\.com\/|>Submit to [^<]+<\/a>/i,
+      page
+    )
+  }
+})
+
 test('the pages kept from the old sites are built', () => {
   const count = start => pages.filter(f => f.startsWith(start)).length
   const translations = readdirSync('src/content/translations')
@@ -135,8 +246,9 @@ test('the API lists what someone needs to run a workshop', () => {
   const { guides } = JSON.parse(
     readFileSync(path.join(APP, 'api/v1/guides.json.body'), 'utf8')
   )
-  assert.ok(guides.some(g => g.slides && g.slidesPdf))
-  const { translations } = guides.find(g => g.slug === 'guides/drum-pad')
+  assert.ok(guides.filter(g => g.slidesPdf).length >= 10)
+  assert.ok(guides.some(g => g.parts.length > 1 && g.parts[0].slides))
+  const { translations } = guides.find(g => g.slug === 'guides/clicker-game')
   assert.ok(
     translations.length &&
       translations.every(t => leads(new URL(t.url, 'https://here').pathname))

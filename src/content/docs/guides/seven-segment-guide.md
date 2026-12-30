@@ -9,7 +9,7 @@ ysws: half-life
 topics: ["PCB", "Hardware"]
 category: "Parts to design with"
 languages: ["Arduino", "Python"]
-difficulty: beginner
+difficulty: intermediate
 time: "4 hours"
 finish: false
 imported: true
@@ -310,8 +310,8 @@ SevSeg sevseg;
 void setup() {
   byte digitPins[] = {2, 3, 4, 5};
   byte segmentPins[] = {6, 7, 8, 9, 10, 11, 12, 13};  // a-g, then DP
-  bool resistorsOnSegments = false;  // our resistors are on the digits
-  sevseg.begin(COMMON_CATHODE, 4, digitPins, segmentPins, resistorsOnSegments);
+  bool resistorsOnSegments = true;  // one resistor per segment
+  sevseg.begin(N_TRANSISTORS, 4, digitPins, segmentPins, resistorsOnSegments);
   sevseg.setBrightness(90);
 }
 
@@ -321,7 +321,7 @@ void loop() {
 }
 ```
 
-`refreshDisplay()` does the multiplexing, so call it every loop. **Never use `delay()` here.** Use `millis()` for timing instead. For a common anode display, use `COMMON_ANODE`. If your resistors are on the segments instead of the digits, set `resistorsOnSegments = true`.
+`refreshDisplay()` does the multiplexing, so call it every loop. **Never use `delay()` here.** Use `millis()` for timing instead. This example uses the common cathode circuit above with NPN transistors switching the digits. For the common anode circuit with PNP digit drivers, select `P_TRANSISTORS` instead. See the [SevSeg wiring options](https://github.com/untr0py/SevSeg).
 
 **CircuitPython with an HT16K33 backpack** is the simplest option: `Seg7x4(i2c)` for 7-segment, `Seg14x4(i2c)` for alphanumeric. Then use `display.print(1234)`, or `display.marquee("hello world ", 0.2)` on the 14-segment one.
 

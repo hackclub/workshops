@@ -11,7 +11,7 @@ category: "How computers work"
 order: 5
 languages: ["C"]
 difficulty: advanced
-time: "1 hour"
+time: "30 minutes"
 finish: false
 imported: true
 license: MIT
@@ -35,11 +35,11 @@ The CPU talks to a chip called a [*memory management unit*](https://en.wikipedia
 
 When the computer first boots up, memory accesses go directly to physical RAM. Immediately after startup, the OS creates the translation dictionary and tells the CPU to start using the MMU.
 
-This dictionary is actually called a *page table*, and this system of translating every memory access is called *paging*. Entries in the page table are called *pages* and each one represents how a certain chunk of virtual memory maps to RAM. These chunks are always a fixed size, and each processor architecture has a different page size. x86-64 has a default 4 KiB page size, meaning each page specifies the mapping for a block of memory 4,096 bytes long.
+This dictionary is actually called a *page table*, and this system of translating every memory access is called *paging*. A *page* is a chunk of virtual memory. A page table entry can describe how that page maps to RAM. The available page sizes depend on the processor architecture. x86-64 has a default 4 KiB page size, meaning each page specifies the mapping for a block of memory 4,096 bytes long.
 
 In other words, with 4 KiB pages the bottom 12 bits of an address will always be the same before and after MMU translation — 12, because that's the amount of bits needed to index the 4,096-byte page you get post-translation.
 
-x86-64 also allows operating systems to enable larger 2 MiB or 4 GiB pages, which can improve address translation speed but increase memory fragmentation and waste. The larger the page size, the smaller the portion of the address that's translated by the MMU.
+x86-64 also allows operating systems to enable larger 2 MiB or, on supported CPUs, 1 GiB pages, which can improve address translation speed but increase memory fragmentation and waste. The larger the page size, the smaller the portion of the address that's translated by the MMU.
 
 ![A breakdown of a memory address with 4 KiB paging. The lowest 12 bits index the page, and the rest of the bits are translated by the MMU and become the page&apos;s start address.](https://cdn.hackclub.com/01a2b494-f6b3-7d6d-ae13-b0e22c999bb0/4kib-paging-address-breakdown.png)
 
@@ -79,15 +79,15 @@ It would be terrible for security if userland processes could read or write kern
 
 ![A table of page table entry permissions. Present: true. Read/write: read only. User/kernel: all modes. Dirty: false. Accessed: true. Etcetera.](https://cdn.hackclub.com/01a2b495-1291-7364-bc47-0acab15685ee/page-table-entry-permissions.png)
 
-The page table itself is actually contained within the kernel memory space! When the timer chip triggers a hardware interrupt for process switching, the CPU switches the privilege level to kernel mode and jumps to Linux kernel code. Being in kernel mode (Intel ring 0) allows the CPU to access the kernel-protected memory region. The kernel can then write to the page table (residing somewhere in that upper half of memory) to remap the lower half of virtual memory for the new process. When the kernel switches to the new process and the CPU enters user mode, it can no longer access any of the kernel memory.
+The page table itself is actually contained within the kernel memory space! When the timer chip triggers a hardware interrupt for process switching, the CPU switches the privilege level to kernel mode and jumps to Linux kernel code. Being in kernel mode (Intel ring 0) allows the CPU to access the kernel-protected memory region. To switch address spaces, the kernel can tell the CPU to use the new process's page table. When the kernel switches to the new process and the CPU enters user mode, it can no longer access any of the kernel memory.
 
 Just about every memory access goes through the MMU. Interrupt descriptor table handler pointers? Those address the kernel's virtual memory space as well.
 
 ## Hierarchical Paging and Other Optimizations
 
-64-bit systems have memory addresses that are 64 bits long, meaning the 64-bit virtual memory space is a whopping 16 [exbibytes](https://en.wiktionary.org/wiki/exbibyte) in size. That is incredibly large, far larger than any computer that exists today or will exist any time soon. As far as I can tell, the most RAM in any computer ever was in the [Blue Waters supercomputer](https://en.wikipedia.org/wiki/Blue_Waters), with over 1.5 petabytes of RAM. That's still less than 0.01% of 16 EiB.
+64-bit systems have memory addresses that are 64 bits long, meaning the 64-bit virtual memory space is a whopping 16 [exbibytes](https://en.wiktionary.org/wiki/exbibyte) in size. That is incredibly large, far larger than any computer that exists today or will exist any time soon. For comparison, the [Blue Waters supercomputer](https://en.wikipedia.org/wiki/Blue_Waters) had about 1.5 petabytes of RAM. That's still less than 0.01% of 16 EiB.
 
-If an entry in the page table was required for every 4 KiB section of virtual memory space, you would need 4,503,599,627,370,496 page table entries. With 8-byte-long page table entries, you would need 32 pebibytes of RAM just to store the page table alone. You may notice that's still larger than the world record for the most RAM in a computer.
+If an entry in the page table was required for every 4 KiB section of virtual memory space, you would need 4,503,599,627,370,496 page table entries. With 8-byte-long page table entries, you would need 32 pebibytes of RAM just to store the page table alone. You may notice that's still much larger than the entire RAM of Blue Waters.
 
 > **Aside: why the weird units?**
 > 
@@ -97,9 +97,9 @@ Since it would be impossible (or at least incredibly impractical) to have sequen
 
 x86-64 historically uses 4-level hierarchical paging. In this system, each page table entry is found by offsetting the start of the containing table by a portion of the address. This portion starts with the most significant bits, which work as a prefix so the entry covers all addresses starting with those bits. The entry points to the start of the next level of table containing the subtrees for that block of memory, which are again indexed with the next collection of bits.
 
-The designers of x86-64's 4-level paging also chose to ignore the top 16 bits of all virtual pointers to save page table space. 48 bits gets you a 128 TiB virtual address space, which was deemed to be large enough. (The full 64 bits would get you 16 EiB, which is kind of a lot.)
+With ordinary 4-level paging on x86-64, the top 16 bits of a virtual address repeat bit 47. The remaining 48 bits give you 256 TiB of virtual address space, split into two 128 TiB halves. (The full 64 bits would get you 16 EiB, which is kind of a lot.)
 
-Since the first 16 bits are skipped, the "most significant bits" for indexing the first level of the page table actually start at bit 47 rather than 63. This also means the higher half kernel diagram from earlier in this chapter was technically inaccurate; the kernel space start address should've been depicted as the midpoint of an address space smaller than 64 bits.
+Since those top 16 bits aren't used to index the tables, the "most significant bits" for indexing the first level of the page table actually start at bit 47 rather than 63. This also means the higher half kernel diagram from earlier in this chapter was technically inaccurate; there’s a huge gap between the two halves in the [64-bit address map](https://docs.kernel.org/arch/x86/x86_64/mm.html).
 
 ![A large, detailed, and full-color diagram of 4-level paging on x86-64. It depicts the four levels of page tables, highlighting the bits that serve as a "prefix" at each level. It also shows the tables being indexed by those prefix bits by adding the value of the bits to the table&apos;s base address. The entries in each table point to the start of the next table, except for the final level 1 which points to the start of a 4 KiB block in RAM. The MMU adds the lowest 12 bits to that address to get the final physical address. There is one level 4 table, n-squared level 3 tables, and so on.](https://cdn.hackclub.com/01a2b495-1cf5-7377-9faa-85be82f00a02/multilevel-paging-explainer.png)
 
@@ -107,7 +107,7 @@ Hierarchical paging solves the space problem because at any level of the tree, t
 
 Another benefit of hierarchical paging is the ability to efficiently switch out large sections of the virtual memory space. A large swath of virtual memory might be mapped to one area of physical memory for one process, and a different area for another process. The kernel can store both mappings in memory and simply update the pointers at the top level of the tree when switching processes. If the entire memory space mapping was stored as a flat array of entries, the kernel would have to update a lot of entries, which would be slow and still require independently keeping track of the memory mappings for each process.
 
-I said x86-64 "historically" uses 4-level paging because recent processors implement [5-level paging](https://en.wikipedia.org/wiki/Intel_5-level_paging). 5-level paging adds another level of indirection as well as 9 more addressing bits to expand the address space to 128 PiB with 57-bit addresses. 5-level paging is supported by operating systems including Linux [since 2017](https://lwn.net/Articles/717293/) as well as recent Windows 10 and 11 server versions.
+I said x86-64 "historically" uses 4-level paging because recent processors implement [5-level paging](https://en.wikipedia.org/wiki/Intel_5-level_paging). 5-level paging adds another level of indirection as well as 9 more addressing bits to expand the address space to 128 PiB with 57-bit addresses. 5-level paging is supported by operating systems including Linux [since 2017](https://lwn.net/Articles/717293/) on supported processors.
 
 > **Aside: physical address space limits**
 > 
@@ -117,7 +117,7 @@ I said x86-64 "historically" uses 4-level paging because recent processors imple
 
 ## Swapping and Demand Paging
 
-A memory access might fail for a couple reasons: the address might be out of range, it might not be mapped by the page table, or it might have an entry that's marked as not present. In any of these cases, the MMU will trigger a hardware interrupt called a *page fault* to let the kernel handle the problem.
+A page might be missing, or a program might try to write to a page marked read-only. In either case, the CPU raises an exception called a *page fault* so the kernel can handle the problem.
 
 In some cases, the read was truly invalid or prohibited. In these cases, the kernel will probably terminate the program with a [segmentation fault](https://en.wikipedia.org/wiki/Segmentation_fault) error.
 
@@ -131,7 +131,7 @@ $
 
 > **Aside: segfault ontology**
 > 
-> "Segmentation fault" means different things in different contexts. The MMU triggers a hardware interrupt called a "segmentation fault" when memory is read without permission, but "segmentation fault" is also the name of a signal the OS can send to running programs to terminate them due to any illegal memory access.
+> A page fault is an exception the CPU reports to the kernel. If the kernel can't resolve it, it may send the program a signal called `SIGSEGV` (segmentation fault). Plenty of page faults never get that far.
 
 In other cases, memory accesses can *intentionally* fail, allowing the OS to populate the memory and then *hand control back to the CPU to try again*. For example, the OS can map a file on disk to virtual memory without actually loading it into RAM, and then load it into physical memory when the address is requested and a page fault occurs. This is called *demand paging*.
 

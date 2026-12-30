@@ -8,10 +8,11 @@ source: "https://workshops.hackclub.com/kuizzy/"
 license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["JavaScript"]
-difficulty: beginner
+difficulty: intermediate
 time: "2-3 hours"
-last_checked: "2026-12-19"
+last_checked: 2026-12-30
 imported: true
+changed: improved
 ---
 
 Love [Kahoot](https://kahoot.com/)? I do! Today we're making a Kahoot clone—Kuizzy—using :
@@ -20,7 +21,7 @@ Love [Kahoot](https://kahoot.com/)? I do! Today we're making a Kahoot clone—Ku
 - [Socket.io](https://socket.io/), a [WebSocket protocol](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) library which lets our webpage maintain a persistent connection with the server, 
 - and [Node.js](https://nodejs.org/).
 
-Here's the [final code](https://github.com/khrj/hackclub-workshops/tree/main/showcase/Kuizzy). Kuizzy needs a Node.js server for its game rooms, so there's no live demo: to try the finished game, download that folder, run `npm install` and then `node app.js` in it, and open `http://localhost:3000`.
+To try the [original Kuizzy demo](https://github.com/khrj/hackclub-workshops/tree/main/showcase/Kuizzy) locally, download that folder, run `npm install` and then `node app.js` in it, and open `http://localhost:3000`. The workshop below adds a host password. Start with the starter code in Part 2 to follow along.
 
 If you get stuck anywhere in this workshop, I'm @KhushrajRathod -- feel free to ping me.
 
@@ -33,12 +34,12 @@ Although you should still be able to follow along event with no / little underst
 
 ## Part 1: Preparing Node.js
 
-Install Node.js on your own computer and get a code editor: [Set up a Node.js project](/guides/place-to-code/#nodejs) has the steps. Come back when you have both. The starter code is already a project, so you can skip `npm init`.
+Install Node.js on your own computer and get a code editor: [Set up a Node.js project](/docs/place-to-code/#nodejs) has the steps. Come back when you have both. The starter code is already a project, so you can skip `npm init`.
 
 ## Part 2: The Starter Code
 
 We'll be focusing on JavaScript for this workshop, so I've already done the HTML and CSS for you.
-Download the [starter code](https://github.com/khrj/hackclub-workshops/tree/main/showcase/Kuizzy-starter): open the [whole repository](https://github.com/khrj/hackclub-workshops), choose **Code > Download ZIP**, unzip it and open the `showcase/Kuizzy-starter` folder in your editor. Open a terminal in that folder and run `npm install`.
+Download the [starter code](https://github.com/khrj/hackclub-workshops/tree/main/showcase/Kuizzy-starter): open the [whole repository](https://github.com/khrj/hackclub-workshops), choose **Code > Download ZIP**, unzip it and open the `showcase/Kuizzy-starter` folder in your editor. Open a terminal in that folder and run `npm install socket.io@4`. That installs the dependencies and updates the starter to the version that provides `socket.data`.
 
 If you take a look at the starter code, you'll see the following:
 
@@ -47,7 +48,7 @@ If you take a look at the starter code, you'll see the following:
     - an `index.html` file -- This is what anyone will see when they visit your Kuizzy, at `http://localhost:3000`
     - a `styles.css` file -- Styles for the `index.html` above
     - an `index.js` file -- This is the JavaScript that'll run when someone joins your Kuizzy (I'll be referring to this as "Client JavaScript for `/`")
-    - a `hosts` directory, containing:
+    - a `host` directory, containing:
         - an `index.html` file -- This is what you will see when hosting your Kuizzy at `http://localhost:3000/host`
         - a `styles.css` file -- Styles for your `/host` page
         - an `index.js` file -- JavaScript that'll run when you host your Kuizzy (I'll be referring to this as "Client JavaScript for `/host`")
@@ -130,7 +131,7 @@ http.listen(3000, () => {
 Explanation:
 
 * We're printing "A user connected!" every time a user connects to our WebSocket.
-* `app.use(express.static('public'))` serves all files in the public directory. This automatically sends the `index.html` file to whoever visits your Kuizzy, and sends the `index.html` inside `host` to whoever visits `https://your-repl-link/host`. It also serves the CSS and JS files present inside public which are referenced by the `index.html` files.
+* `app.use(express.static('public'))` serves all files in the public directory. This automatically sends the `index.html` file to whoever visits your Kuizzy, and sends the `index.html` inside `host` to whoever visits `http://localhost:3000/host/`. It also serves the CSS and JS files present inside public which are referenced by the `index.html` files.
 
 Next, let's setup the data. Below the `require` statements, add your questions (The one's you'll use for your Kuizzy) in the following format:
 
@@ -275,7 +276,7 @@ Next, in your Client JavaScript for `/` , add
 const socket = io()
 ```
 
-If you run your code now, you should see "A user connected!" in your terminal. In your Server Javascript in `io.on('connection', (socket) => {` , add
+Run `node --env-file=.env app.js` and open `http://localhost:3000/` to see "A user connected!" in your terminal. Restart the server and reload the page after each server change. In your Server Javascript in `io.on('connection', (socket) => {` , add
 
 ``` js
 socket.emit('connected')
@@ -431,7 +432,6 @@ socket.once("start", async () => {
 
     const sortedValues = Object.values(userPointsMap).sort(([, a], [, b]) => b - a)
     io.emit("gameover", sortedValues)
-    process.exit(0)
 })
 ```
 
@@ -440,7 +440,7 @@ Explanation:
 * When the host starts the game:
     - We loop over every question, one by one. We'll add code to send the questions below
     - Once every question is done, we sort the players according to their ranks like before and emit "gameover" with the sorted values
-    - After that, we can stop the server
+    - Leave the server running so the clients receive the final scores. Stop it with Ctrl+C when you're done.
 
 Inside the for loop in the previous code block, add
 
@@ -536,7 +536,8 @@ socket.on("answer", answer => {
     attempt = answer
 })
 
-timeUpEvent.on("timeUp", (correctAnswer) => {
+function scoreAttempt(correctAnswer) {
+    if (!userPointsMap[socket.id]) return
     if (attempt) {
         if (attempt === correctAnswer) {
             userPointsMap[socket.id][1]++
@@ -548,6 +549,12 @@ timeUpEvent.on("timeUp", (correctAnswer) => {
     } else {
         socket.emit("noAnswer")
     }
+}
+
+timeUpEvent.on("timeUp", scoreAttempt)
+socket.on("disconnect", () => {
+    timeUpEvent.off("timeUp", scoreAttempt)
+    delete userPointsMap[socket.id]
 })
 ```
 
@@ -656,7 +663,7 @@ Explanation:
 * Create an Element to display the leaderboard in
 * Display the element with SweetAlert
 * Using a for loop, display the scores sent from the server on the leaderboard
-* When the host clicks "next", emit "next" to the server and show a "Waiting for players to answer" for the next question. The server listens to the next event before moving on to the next question (see above)
+* When the host clicks "next", emit "next" to the server and show a "Waiting for players to answer" for the next question. The server listens to the next event before moving on to the next question (see above)
 
 If you run the code now, you should see that it works! But, there's still one problem. The game doesn't end once the questions are over, even though the server emits "gameover". This is because we're not listening for the "gameover" event anywhere.
 
@@ -704,8 +711,372 @@ socket.on("gameover", async (leaderboard) => {
 })
 ```
 
-You should have a fully functional Kahoot clone, Kuizzy, ready!
+Ready to try Kuizzy? Restart the server, open `http://localhost:3000/host/` first and sign in. Then open `http://localhost:3000/` in another tab and enter a name. Click **Start** in the host tab, answer in the player tab, and click **Next** on each leaderboard. Restart the server and reload both tabs for another game.
 
+
+Something missing? Here are the three finished files.
+
+<details>
+<summary>The whole app.js</summary>
+
+```js
+const express = require('express')
+const app = express()
+const http = require('http').createServer(app)
+const io = require('socket.io')(http)
+
+const crypto = require('crypto')
+const hostPassword = process.env.KUIZZY_HOST_PASSWORD
+let hostSocketId = null
+
+const events = require('events')
+const timeUpEvent = new events.EventEmitter()
+
+const questions = [{
+    text: "Hello! What time of the day is it right now?",
+    time: 10, // In seconds
+    answers: [
+        "Morning",
+        "Afternoon",
+        "Evening",
+        "Night"
+    ],
+    correctAnswer: "Afternoon"
+}, ]
+
+// socket id: [player name, points]
+let userPointsMap = {}
+
+io.on('connection', (socket) => {
+    let attempt = ""
+    console.log("A user connected!")
+
+    socket.data.hostLoginAttempts = 0
+    socket.on("hostLogin", (candidate) => {
+        if (socket.data.isHost === true) {
+            socket.emit("hostAuthenticated")
+            return
+        }
+        if (socket.data.hostLoginAttempts >= 5) {
+            socket.disconnect(true)
+            return
+        }
+        socket.data.hostLoginAttempts++
+
+        let authenticated = false
+        if (typeof candidate === "string" && candidate.length <= 256 && hostPassword) {
+            const provided = Buffer.from(candidate, "utf8")
+            const expected = Buffer.from(hostPassword, "utf8")
+            authenticated = provided.length === expected.length &&
+                crypto.timingSafeEqual(provided, expected)
+        }
+
+        if (!authenticated || (hostSocketId && hostSocketId !== socket.id)) {
+            socket.emit("hostAuthFailed")
+            return
+        }
+
+        hostSocketId = socket.id
+        socket.data.isHost = true
+        socket.emit("hostAuthenticated")
+    })
+
+    socket.on("disconnect", () => {
+        if (hostSocketId === socket.id) hostSocketId = null
+    })
+
+    socket.emit('connected')
+
+    socket.once("name", (name) => {
+        if (typeof name !== "string") return
+        const playerName = name.trim().slice(0, 30)
+        if (!playerName) return
+        userPointsMap[socket.id] = [playerName, 0]
+        io.emit("name", playerName)
+    })
+
+    socket.once("start", async () => {
+        if (socket.data.isHost !== true) return
+
+        for (const question of questions) {
+            await new Promise(async (resolve) => {
+                const toSend = {
+                    ...question
+                } // Duplicate the question
+
+                setTimeout(() => {
+                    timeUpEvent.emit("timeUp", question.correctAnswer)
+                    const sortedValues = Object.values(userPointsMap).sort(([, a], [, b]) => b - a)
+                    const top5 = sortedValues.slice(0, 5)
+
+                    io.emit("timeUp", top5)
+
+                    socket.once("next", () => {
+                        resolve()
+                    })
+                }, question.time * 1000)
+
+                delete toSend.correctAnswer
+                io.emit('question', toSend)
+            })
+        }
+
+        const sortedValues = Object.values(userPointsMap).sort(([, a], [, b]) => b - a)
+        io.emit("gameover", sortedValues)
+    })
+
+    socket.on("answer", answer => {
+        attempt = answer
+    })
+
+    function scoreAttempt(correctAnswer) {
+        if (!userPointsMap[socket.id]) return
+        if (attempt) {
+            if (attempt === correctAnswer) {
+                userPointsMap[socket.id][1]++
+                socket.emit("correct")
+            } else {
+                socket.emit("incorrect")
+            }
+            attempt = ""
+        } else {
+            socket.emit("noAnswer")
+        }
+    }
+
+    timeUpEvent.on("timeUp", scoreAttempt)
+    socket.on("disconnect", () => {
+        timeUpEvent.off("timeUp", scoreAttempt)
+        delete userPointsMap[socket.id]
+    })
+})
+
+app.use(express.static('public'))
+http.listen(3000, () => {
+    console.log('listening on *:3000')
+})
+```
+
+</details>
+
+<details>
+<summary>The whole public/index.js</summary>
+
+```js
+const socket = io()
+
+let loader = document.createElement("div")
+loader.classList.add("loader")
+
+socket.on('connected', async _ => {
+    const name = await swal("Your name:", {
+        content: "input",
+        button: "Join",
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    })
+    socket.emit("name", name)
+    swal({
+        title: "Waiting for host",
+        buttons: false,
+        content: loader,
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    })
+})
+
+socket.on('question', (question) => {
+    swal({
+        title: question.text,
+        buttons: {
+            1: {
+                text: question.answers[0],
+                value: 1,
+            },
+            2: {
+                text: question.answers[1],
+                value: 2,
+            },
+            3: {
+                text: question.answers[2],
+                value: 3,
+            },
+            4: {
+                text: question.answers[3],
+                value: 4,
+            }
+        },
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    }).then(answer => {
+        socket.emit("answer", question.answers[answer - 1]) // We subtract 1 because arrays start at 0 and not 1
+        swal({
+            title: "Waiting for others",
+            buttons: false,
+            content: loader,
+            closeOnClickOutside: false,
+            closeOnEsc: false
+        })
+    })
+})
+
+socket.on("correct", async _ => {
+    swal({
+        title: "Correct!",
+        text: "Keep it up :)",
+        icon: "success",
+        buttons: false,
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    })
+})
+
+socket.on("incorrect", async _ => {
+    swal({
+        title: "Incorrect!",
+        text: "Better luck next time :(",
+        icon: "error",
+        buttons: false,
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    })
+})
+
+socket.on("noAnswer", async _ => {
+    swal({
+        title: "Time's up!",
+        text: "You need to be quicker",
+        icon: "error",
+        buttons: false,
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    })
+})
+
+socket.on("gameover", async (leaderboard) => {
+    let leaderboardDisplay = document.createElement("ul")
+    for (const [player, score] of leaderboard) {
+        const item = document.createElement("li")
+        item.textContent = `${player}: ${score}`
+        leaderboardDisplay.appendChild(item)
+    }
+    swal({
+        title: "Game over!",
+        icon: "info",
+        content: leaderboardDisplay,
+        buttons: false,
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    })
+})
+```
+
+</details>
+
+<details>
+<summary>The whole public/host/index.js</summary>
+
+```js
+const socket = io()
+
+let players = document.createElement("ul")
+let loader = document.createElement("div")
+loader.classList.add("loader")
+
+socket.on('connected', async () => {
+    const password = await swal({
+        title: "Host password",
+        content: {
+            element: "input",
+            attributes: { type: "password", autocomplete: "current-password" }
+        },
+        button: "Sign in",
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    })
+    if (typeof password !== "string" || !password) {
+        socket.disconnect()
+        return
+    }
+    socket.emit("hostLogin", password)
+})
+
+socket.on("hostAuthFailed", async () => {
+    await swal("Host login failed", "Check the password or try again later.", "error")
+    socket.disconnect()
+})
+
+socket.on("hostAuthenticated", () => {
+    swal({
+        title: "Players:",
+        button: "Start",
+        content: players,
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    }).then(_ => {
+        socket.emit("start")
+        swal({
+            title: "Waiting for players to answer",
+            buttons: false,
+            content: loader,
+            closeOnClickOutside: false,
+            closeOnEsc: false
+        })
+    })
+})
+
+socket.on('name', (name) => {
+    const player = document.createElement('li')
+    player.textContent = name
+    players.appendChild(player)
+})
+
+socket.on("timeUp", async (scores) => {
+    let scoreDisplay = document.createElement("ul")
+
+    swal({
+        title: "Leaderboard:",
+        button: "Next",
+        content: scoreDisplay,
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    }).then(_ => {
+        socket.emit("next")
+        swal({
+            title: "Waiting for players to answer",
+            buttons: false,
+            content: loader,
+            closeOnClickOutside: false,
+            closeOnEsc: false
+        })
+    })
+
+    for (const [player, score] of scores) {
+        const item = document.createElement("li")
+        item.textContent = `${player}: ${score}`
+        scoreDisplay.appendChild(item)
+    }
+})
+
+socket.on("gameover", async (leaderboard) => {
+    let leaderboardDisplay = document.createElement("ul")
+    for (const [player, score] of leaderboard) {
+        const item = document.createElement("li")
+        item.textContent = `${player}: ${score}`
+        leaderboardDisplay.appendChild(item)
+    }
+    swal({
+        title: "Game over!",
+        icon: "info",
+        content: leaderboardDisplay,
+        buttons: false,
+        closeOnClickOutside: false,
+        closeOnEsc: false
+    })
+})
+```
+
+</details>
 
 ## What's next?
 
@@ -720,7 +1091,7 @@ Now that you've managed to build a simple Kahoot clone, add some more functional
 07. Add a timer to show time remaining to host and players
 08. Add a podium when the game ends for the top 3 players
 09. Automatically end the round if every player has answered
-10. Allow questions with multiple correct answers
+10. Allow questions with multiple correct answers
 11. Let players not in the top 5 see their position in the leaderboard, who they're behind, and how far behind they are from them.
 12. Add a dashboard that lets the host see who got which questions wrong
 13. Add a way for multiple games to be on at the same time

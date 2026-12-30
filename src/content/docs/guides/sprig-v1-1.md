@@ -4,8 +4,8 @@ description: "Put a Sprig handheld console together from its PCB, screen, button
 topics: [Hardware]
 tags: ["raspberry pi pico"]
 category: "Projects"
-difficulty: intermediate
-time: "1 hour"
+difficulty: beginner
+time: "30 minutes"
 source: https://github.com/hackclub/sprig/blob/main/docs/assembly/v1.1.md
 credits:
   - { name: "Sprig's revision 1.0 assembly guide", for: "the photos and the revision 1.0 steps", url: "https://github.com/hackclub/sprig/blob/main/docs/assembly/v1.0.md" }

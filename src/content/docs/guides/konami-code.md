@@ -42,7 +42,7 @@ You should also know the basics of [Arrays](https://www.w3schools.com/js/js_arra
 
 ## Part 2: Setup
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 Then replace what's in `index.html` with this. It also loads two libraries: `confetti.js` for the confetti and `anime.js` for the animation.
 
@@ -316,7 +316,7 @@ if (JSON.stringify(keys) === JSON.stringify(secretCode)) {
 }
 ```
 
-**Note:** This will also be included in the function. Except for the event listener, nothing is outside the function.
+**Note:** Put this comparison inside `keysDetector`, after the `shift()` check. Keep the `const` declarations and the event listener outside the function so the array remembers earlier keys.
 
 Save and try typing the secret code which you have given (it is "hack" in my case). You'll surely see a TADAAA!! in the console whenever the arrays match each other.
 
@@ -381,7 +381,7 @@ function keysDetector(e) {
 
 **Explanation:** In the parameter of the `anime()` function, the first value is the target on which the animation will get played on. Then we give it a rotation value of `1turn`. We also change the background color to something else and the duration is set to 2000ms i.e 2secs.
 
-If you want to play around with the animation, [Here](https://animejs.com/documentation/) is the documentation on how to use it.
+If you want to play around with the animation, [Here](https://animejs.com/v3/documentation/) is the documentation on how to use it.
 
 This is the final code:
 
@@ -429,7 +429,7 @@ Try to type the Konami Code which you have specified on the website and see the 
 
 Now it is up to you! Do anything with this project, try to implement an easter egg similar to this in your other websites!
 
-Now that you have finished building it, you should share your beautiful creation with other people! [Put it online](/guides/place-to-code/#put-your-page-online) and send them the link.
+Now that you have finished building it, you should share your beautiful creation with other people! [Put it online](/docs/place-to-code/#put-your-page-online) and send them the link.
 
 You probably know the best ways to get in touch with your friends and family, but if you want to share your project with the worldwide Hack Club community there is no better place to do that than on Slack.
 

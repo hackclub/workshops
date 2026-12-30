@@ -10,8 +10,9 @@ credits:
   - { name: "Hack Club Embassy", for: "additional Flask examples and review checklist (MIT)", url: "https://github.com/hackclub/embassy/blob/main/content/guides/flask.md" }
 topics: [Web]
 languages: [Python, Flask]
-difficulty: beginner
-time: "2-3 hours"
+ysws: phantom
+difficulty: intermediate
+time: "2 hours"
 license: MIT
 source: "https://github.com/purestellenium/phantom"
 last_checked: 2026-12-19
@@ -23,7 +24,7 @@ In this guide you'll build a small notes app. Visitors can read the notes, add a
 
 Flask is a lightweight Python web framework. You write ordinary Python functions, tell Flask which web address each one answers, and whatever the function returns is sent to the browser. It doesn't decide how you structure your project, which makes it a good first backend: you can see every moving part.
 
-> **Before we start:** you should know a little Python (variables, functions, lists and dictionaries) and have Python 3.10 or newer installed. Run `python3 --version` to check.
+> **Before we start:** you should know a little Python (variables, functions, lists and dictionaries) and have Python 3.10 or newer installed. Run `python3 --version` to check. On Windows, use `py` in place of `python3`.
 
 ## 1. Set up the project
 
@@ -113,15 +114,15 @@ Open `http://127.0.0.1:5000/` and you'll see **Hello World!** Press Ctrl+C in th
 
 ## 3. Routes with variables
 
-A route can take part of the address as a variable. Add this below `home()`:
+A route can take part of the address as a variable. Add `from markupsafe import escape` at the top of `app.py`. Put this route below `home()`, above the `if __name__ == "__main__":` block.
 
 ```python
 @app.route("/hello/<name>")
 def hello(name):
-    return f"Hello, {name}!"
+    return f"Hello, {escape(name)}!"
 ```
 
-Visit `/hello/Orpheus`. Flask takes whatever is in the `<name>` spot and passes it to your function. You can also say what type it should be: `<int:note_id>` only matches whole numbers and hands your function an `int`, which you'll use later to show one note.
+Run `python app.py` again and visit `/hello/Orpheus`. `escape` makes sure the name displays as text. Flask takes whatever is in the `<name>` spot and passes it to your function. You can also say what type it should be: `<int:note_id>` only matches whole numbers and hands your function an `int`, which you'll use later to show one note.
 
 ## 4. Templates
 
@@ -143,7 +144,7 @@ Make a `templates` folder and create `templates/index.html`:
 </html>
 ```
 
-Update `app.py` to import `render_template` and use it:
+Update the Flask import and `home()` in `app.py` as shown. Keep your `hello()` route, its import and the server startup block at the end.
 
 ```python
 from flask import Flask, render_template
@@ -310,8 +311,8 @@ def home():
 @app.route("/add", methods=["POST"])
 def add_note():
     body = request.form.get("note", "").strip()
-    if not body:
-        flash("Write a note first.")
+    if not body or len(body) > 500:
+        flash("Write a note between 1 and 500 characters.")
         return redirect(url_for("home"))
     db = get_db()
     db.execute("INSERT INTO notes (body) VALUES (?)", (body,))
@@ -413,7 +414,7 @@ Create `templates/404.html`:
 {% endblock %}
 ```
 
-Tell Flask to use it by adding this to `app.py`:
+Put both functions from this step above `if __name__ == "__main__":` in `app.py`. Flask needs to register them before `app.run()` starts the server. Here's the error handler.
 
 ```python
 @app.errorhandler(404)
@@ -443,6 +444,8 @@ curl http://127.0.0.1:5000/api/notes
 ## 9. Deploy it
 
 Flask's built-in server is for your own computer only. **Never deploy with `debug=True`**: its error page lets anyone who sees it run Python code on your server.
+
+Everyone who can reach this example can read, add and delete notes. Use sample data only. For private notes, add sign-in, access checks and protection against cross-site request forgery before publishing.
 
 On a Linux host, use a production server such as Gunicorn:
 

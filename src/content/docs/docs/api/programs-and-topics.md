@@ -39,7 +39,7 @@ Here's a real one, from [`/api/v1/programs/tty.json`](/api/v1/programs/tty.json)
   "color": "#ec3750",
   "submit": null,
   "help": null,
-  "guideCount": 5,
+  "guideCount": 4,
   "guideSlugs": ["guides/tty-bubbletea", "guides/tty-ideas", "..."]
 }
 ```
@@ -50,7 +50,7 @@ How do you get a program's guides? You can look each `guideSlugs` entry up in `g
 
 A running program can still have `guideCount: 0`. Advent is one right now. A program page exists, but no guides are listed under it yet. Check the count before you show a list that might be empty.
 
-`submit` is `null` for every program today, and `help` is `null` for most. They're there for the programs that fill them in. Don't build something that needs either one to exist.
+Most programs leave `submit` and `help` empty. They're there for the programs that fill them in. Don't build something that needs either one to exist.
 
 `color` always has a value. It's the background the icon and logo sit on, so use it as their background if you show them, since a white logo on a white page disappears.
 
@@ -66,7 +66,7 @@ Every topic in `topics.json` and `topics/{slug}.json` has `slug`, `name`, `descr
   "name": "CAD",
   "description": "Design parts and cases, then print or cut them.",
   "url": "https://workshops.hackclub.com/?topic=CAD",
-  "guideCount": 25,
+  "guideCount": 11,
   "guideSlugs": ["guides/3d-armory", "guides/bakebuild", "..."]
 }
 ```

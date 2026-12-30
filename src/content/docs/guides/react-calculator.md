@@ -8,10 +8,11 @@ source: "https://workshops.hackclub.com/react_calculator/"
 license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["JavaScript"]
-difficulty: beginner
-time: "1 hour"
+difficulty: intermediate
+time: "1.5 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fef-d0d9-7151-b225-4f338d39cfca/0screen_shot_2020-11-30_at_5.43.36_pm.png"
 imported: true
+changed: improved
 ---
 
 Today, We'll be building a simple yet fun calculator in React.
@@ -22,27 +23,25 @@ Here's the [source code](https://codesandbox.io/s/workshopcalculator-5trtj).
 
 ## Part 1: Prerequisites
 
-You should know some basics of React and I recommend getting comfortable with them before going further. If you're having trouble, feel free to ask [me](https://app.slack.com/client/T0266FRGM/user_profile/U014ND5P1N2) or anyone in the [Hack Club Slack](https://hackclub.com/slack/)!
+You’ll need the basics of React. Try the [Mini Calendar](/guides/react-calendar/) workshop first if you’re new to components or state. If you're having trouble, feel free to ask [me](https://app.slack.com/client/T0266FRGM/user_profile/U014ND5P1N2) or anyone in the [Hack Club Slack](https://hackclub.com/slack/)!
 
 ## Part 2: Setup
 
-For writing our code, we'll be using [CodeSandbox](https://codesandbox.io) which turns out to be the best online code editor for React.
-
-To get started, go to this [starter code](https://codesandbox.io/s/workshopcalculatorstarter-1d07f). Press **`ctrl+s`** / **`cmd+s`** and it will automatically fork it for you. Now, we have everything set up so let's get started!
+Open [Vite's React starter](https://vite.new/react). In its terminal, run `npm install mathjs`. If the preview is already running, open a second terminal for the install.
 
 ## Part 3: Building the project
 
 ### 1) The Starter Code
 
-Let's first have a look at our project's starter code.
+Open `src/`. Leave `main.jsx` in place, since it renders our `App`. Empty `index.css` and create `styles.css` in the same folder. Let's give the calculator some color.
 
-First, there are 2 main directories and a `package.json` file. We'll ignore the `package.json` file for now and let's have a look at the 2 directories, namely, `public/` and `src/`.
+```css
+.App { font: 1.2rem system-ui; text-align: center; }
+.calc-wrapper { max-width: 20rem; margin: auto; }
+.row { display: flex; }
+```
 
-Usually, the `public/` directory contains an HTML file and all your assets. We won't be touching the `public/` directory during the whole workshop, not even the HTML file!
-
-Next is the `src/` directory which contains all your JavaScript files and your CSS files. We have an `index.js` file, which basically renders our React code. The `styles.css` file is already written for you.
-
-Next is the `App.js` file. It looks something like this:
+Replace `src/App.jsx` with this code.
 
 ```jsx
 import React, { useState } from 'react'
@@ -62,11 +61,18 @@ export default function App() {
 
 Explanation: Here, `useState` is already imported for you as we'll be using it in the later part of the workshop. Next, there's an array containing all the basic operators. The `App` component simply renders a heading and a `div` with a `className` of `calc-wrapper` for now.
 
-Next, if we look in the `components/` directory, we have a `Button` component and a `components.css` file.
+Create a `src/components` folder with `Button.jsx` and `components.css`. Put the following in `components.css`.
+
+```css
+.input { background: #222; color: white; text-align: right; min-height: 1.5em; padding: 1rem; overflow: auto; }
+.button { flex: 1; padding: 1rem; background: #eee; border: 1px solid white; cursor: pointer; }
+.operator { background: #ffd37b; }
+.equal-btn { background: #8cdbc2; }
+```
 
 ### 2) Creating the `Button` component.
 
-Let us start building the `Button` component.
+Open `Button.jsx`. We'll build up the component in steps. The complete file is under **Your code so far** below.
 
 First we'll create a function `isNum` inside the component which checks if a value is a number or not.
 
@@ -129,7 +135,7 @@ const Button = ({ children, onClick, isInput }) => { // <-- Props
         <div className="input">{children}</div>
       ) : (
         <div
-          className={`button-wrapper button ${isEqual(children) ?"equal-btn" : null} ${isNum(children) ? null : "operator"}`}
+          className={`button-wrapper button ${isEqual(children) ?"equal-btn" : ""} ${isNum(children) ? "" : "operator"}`}
           onClick={() => onClick(children)}>
           {children}
         </div>
@@ -147,7 +153,7 @@ We use `fragments` as the parent element of the `jsx`. Fragments let you group a
 
 Then we have used [`ternary operators`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator) to render different `div` accordingly. If the `isInput` is true, it will render the `div` with the `className` of `input` or else it will render another `div`.
 
-Notice that in the second `div`, we have again used `ternary operators` to determine that `div`'s `className`. We call the `isEqual` function passing it the value of `children` and if it returns `true`, it will add a `className` of `equal-btn` to the `div`. We have also called the `isNum` function passing it the same value of `children` and if it returns `true`, it will add a classname of `operator` to the `div`.
+Notice that in the second `div`, we have again used `ternary operators` to determine that `div`'s `className`. We call the `isEqual` function passing it the value of `children` and if it returns `true`, it will add a `className` of `equal-btn` to the `div`. We have also called the `isNum` function passing it the same value of `children`. If it returns `false`, the button isn't a number, so the `div` gets the classname `operator` and another color.
 
 Next we give an `onClick` attribute to the `div` which will simply call the `onClick` function which also takes in the `children` as an argument.
 
@@ -159,7 +165,8 @@ I hope I wasn't vague in explaining you what the code is doing. If you are still
 
 By this, we finish our `Button` component and now its time to render it out in the main parent component (`App`) and also pass the appropriate `props` to it.
 
-&lt;detail><summary>Your code so far:</summary>
+<details>
+<summary>Your code so far:</summary>
 
 ```jsx
 import React from "react";
@@ -187,8 +194,8 @@ const Button = ({ children, onClick, isInput }) => {
       ) : (
         <div
           className={`button-wrapper button ${
-            isEqual(children) ? "equal-btn" : null
-          } ${isNum(children) ? null : "operator"}`}
+            isEqual(children) ? "equal-btn" : ""
+          } ${isNum(children) ? "" : "operator"}`}
           onClick={() => onClick(children)}
         >
           {children}
@@ -252,7 +259,8 @@ We just created the 4 buttons of our calculator!
 
 2. Check how the final output looks like and try to implement exactly like that!
 
-&lt;detail><summary>Here's the solution:</summary>
+<details>
+<summary>Here's the solution:</summary>
 
 ```jsx
 export default function App() {
@@ -338,9 +346,9 @@ Explanation: We create a function `inputNum` which will take `val` as an argumen
 Now, we'll make a similar but tricky function for operators. Don't worry, It'll be a little confusing if you look at it the first time.
 
 ```jsx
-function inputNum(val) {...}
-
 function inputOperator(val) {
+  const currentNumber = input.split(/[-+*/]/).pop();
+  if (val === "." && currentNumber.includes(".")) return;
   if (input === "" || (operatorsArr.includes(input[input.length - 1]) && operatorsArr.includes(val))
   ) {
     return;
@@ -354,9 +362,9 @@ function inputOperator(val) {
 
 Explanation: We first create a function `inputOperator` which also takes in a `val` as an argument. Then, we make use of `if-else` statements to check certain conditions.
 
-First, it checks whether the `input` is empty or not. (We definitely don't want the user to click on the operator if there's no number present in the `input`). If this condition is not true, then it moves ahead to the next condition.
+First, we split the expression at the arithmetic operators and check the last number. If it already has a decimal point, we ignore another one. Next we check whether `input` is empty. (We definitely don't want the user to click on the operator if there's no number present in the `input`). If this condition is not true, then it moves ahead to the next condition.
 
-`input[input.length - 1]` means the last value of the `input` string. Suppose `input` is `12%2*`, then the last value here is `*`, therefore `input[input.length - 1]` here is equal to `*`. Also, `operatorsArr.includes()` is a function which checks whether a certain value is in an array or not.
+`input[input.length - 1]` means the last value of the `input` string. Suppose `input` is `12+2*`, then the last value here is `*`, therefore `input[input.length - 1]` here is equal to `*`. Also, `operatorsArr.includes()` is a function which checks whether a certain value is in an array or not.
 
 So we basically check whether the `operatorsArr` includes the last value of the `input` or not. If this condition is true, it again moves to the next condition which checks whether the `val` argument is included in the `operatorsArr` or not.
 
@@ -371,11 +379,7 @@ Woah that was a pretty big brain! I hope you understood what and why we wrote th
 ![WOAH!!!](https://cdn.hackclub.com/01a2b487-56a3-7bde-a980-43740c23fac0/giphy.gif)
 
 
-Now, we'll make use of the library `mathjs` which, if you look in the project dependencies, it is already installed for you. We only need to import it in our project and the functions in it will be ready to use.
-
-![mathjs already installed](https://cdn.hackclub.com/01a28fef-cc0e-7a25-901c-7d054bb407bc/0image.png)
-
-Next, on line 4 of `App.js` we'll import it.
+Now we'll use the `mathjs` library we installed in Part 2. Add this import at the top of `App.jsx`.
 
 ```jsx
 import * as math from "mathjs";
@@ -386,18 +390,18 @@ Now, every function inside that library is stored in `math`.
 Next, we'll create a function to evaluate our calculations.
 
 ```jsx
-function inputOperator(val) {...}
-
 function evaluate() {
   if (input === "" || operatorsArr.includes(input[input.length - 1])) {
     return input;
   } else {
-    setInput(math.evaluate(input));
+    setInput(String(math.evaluate(input)));
   }
 }
 ```
 
 Explanation: This function checks if the `input` is empty or if the last value of the input is an operator. If these conditions are true, this will mean that the `input` can't be evaluated. So, it will simply return the `input`. If everything's perfect and the conditions turn out to be false, it will make use of the `evaluate()` function in the `mathjs` library and simply evaluate the `input`!
+
+`String()` keeps the result in the same format as the buttons' text, so our input checks still work when we press `=` again.
 
 And here we complete all the necessary functions for the calculator to work!
 
@@ -468,6 +472,82 @@ return (
 
 </details>
 
+<details>
+<summary>The whole App.jsx</summary>
+
+```jsx
+import React, { useState } from 'react'
+import * as math from 'mathjs'
+import Button from './components/Button'
+import './styles.css'
+
+const operatorsArr = ['*', '/', '+', '.', '-']
+
+export default function App() {
+  const [input, setInput] = useState('')
+
+  function inputNum(val) {
+    setInput(input + val)
+  }
+
+  function inputOperator(val) {
+    const currentNumber = input.split(/[-+*/]/).pop()
+    if (val === '.' && currentNumber.includes('.')) return
+    if (input === '' || (operatorsArr.includes(input[input.length - 1]) && operatorsArr.includes(val))) {
+      return
+    } else {
+      setInput(input + val)
+    }
+  }
+
+  function evaluate() {
+    if (input === '' || operatorsArr.includes(input[input.length - 1])) {
+      return input
+    } else {
+      setInput(String(math.evaluate(input)))
+    }
+  }
+
+  return (
+    <div className="App">
+      <h1>React Calculator</h1>
+      <div className="calc-wrapper">
+        <Button isInput>{input}</Button>
+        <div className="row">
+          <Button onClick={inputNum}>7</Button>
+          <Button onClick={inputNum}>8</Button>
+          <Button onClick={inputNum}>9</Button>
+          <Button onClick={inputOperator}>/</Button>
+        </div>
+        <div className="row">
+          <Button onClick={inputNum}>4</Button>
+          <Button onClick={inputNum}>5</Button>
+          <Button onClick={inputNum}>6</Button>
+          <Button onClick={inputOperator}>*</Button>
+        </div>
+        <div className="row">
+          <Button onClick={inputNum}>1</Button>
+          <Button onClick={inputNum}>2</Button>
+          <Button onClick={inputNum}>3</Button>
+          <Button onClick={inputOperator}>+</Button>
+        </div>
+        <div className="row">
+          <Button onClick={inputOperator}>.</Button>
+          <Button onClick={inputNum}>0</Button>
+          <Button onClick={() => setInput('')}>C</Button>
+          <Button onClick={inputOperator}>-</Button>
+        </div>
+        <div className="row">
+          <Button onClick={evaluate}>=</Button>
+        </div>
+      </div>
+    </div>
+  )
+}
+```
+
+</details>
+
 With this, we finish building our calculator! It also works as we expected it to.
 
 ![working of our calculator](https://cdn.hackclub.com/01a28fef-ce75-7d33-b3d8-515a4a96a2d7/0final_preview.gif)
@@ -479,7 +559,7 @@ You should be proud of yourself that you built this wonderful calculator!
 
 ![yay](https://cdn.hackclub.com/01a2b487-60e3-7f10-805c-03600b6aa45b/giphy.gif)
 
-Make sure you create an account on CodeSandbox to save this wonderful piece of creation or you'll loose it 😧.
+Save your project before you close the editor.
 
 Now it is up to you! Do crazy things with this project!
 
@@ -488,8 +568,7 @@ Here are some tasks for you:
 1. Add more buttons to the calculator such as square, square root etc.  
 [Example](https://codesandbox.io/s/reactjs-calculator-0fkbb).
 
-2. Add keyboard support to your calculator!  
-Example.
+2. Add keyboard support to your calculator!
 
 Also checkout these cool examples!
 
@@ -504,14 +583,3 @@ Check out what other Hack Clubbers built!
 1. [Khushraj](https://codesandbox.io/s/workshopcalculatorstarter-forked-b3h2o)
 
 2. [Jack](https://codesandbox.io/s/kalukalator-forked-to4tz)
-
-Now that you have finished building it, you should share your beautiful creation with other people! (I can't wait to see you ship this!)
-
-You probably know the best ways to get in touch with your friends and family, but if you want to share your project with the worldwide Hack Club community there is no better place to do that than on Slack.
-1. In a new tab, open and follow [these directions][slack] to signup for our Slack.
-2. Then, post the link to the [`#ship`](https://hackclub.slack.com/messages/ship) channel to share it with everyone and also ping me!
-
-[slack]: https://slack.hackclub.com/
-
-
-PS. I'm `@fayd` on slack.

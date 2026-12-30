@@ -8,15 +8,12 @@ source: "https://github.com/hackclub/haxmas/blob/main/src/content/day-2.md"
 topics: ["PCB", "Hardware"]
 category: "Boards to build"
 languages: []
+ysws: haxmas
 difficulty: beginner
-time: "1-2 hours"
+time: "1 hour"
 finish: false
 imported: true
 ---
-
-:::note
-First written for Haxmas, a December 2025 event that has ended, so its prizes and submission steps no longer apply.
-:::
 
 ![A round red ornament with a dinosaur in a Santa hat](https://cdn.hackclub.com/01a2b487-be97-719f-9c2f-a3e083596386/ba7b56ae2d400af1_image.avif)
 

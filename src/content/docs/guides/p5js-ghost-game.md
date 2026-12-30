@@ -7,10 +7,12 @@ authors:
 source: "https://ghostship.hackclub.com/tutorial/"
 topics: [Games]
 languages: ["JavaScript"]
+ysws: ghostship
 difficulty: beginner
 time: "2 hours"
 finish: false
 imported: true
+changed: improved
 ---
 
 ## Set up
@@ -46,7 +48,7 @@ function draw() {
 }
 ```
 
-Preview
+Click **Run**. The preview should show a light gray square.
 
 Here's what each line does:
 
@@ -98,7 +100,7 @@ fill(40, 30, 50);
 rect(0, 300, 480, 60);
 ```
 
-Preview
+You should see the moon near the top right and a strip of ground along the bottom.
 
 Try moving the moon by changing `400, 60`, or make it blood red by changing the fill numbers.
 
@@ -132,9 +134,7 @@ function draw() {
 }
 ```
 
-Preview
-
-zoomed in on the top-left
+You should see two ghosts, one in the middle and one near the top left.
 
 Now make it yours: add a mouth with another `ellipse()`, a hat with `rect()`, or a new color. Just keep the body about 60 pixels wide so clicks still work later.
 
@@ -165,9 +165,11 @@ function draw() {
 }
 ```
 
-Preview
+Run the sketch and watch the ghost drift around.
 
 ### Option B: Teleport
+
+Use this version for the scoring and timer steps. If you tried Option A, replace its `let ghost` line and its `draw()` function. Keep `drawGhost()`.
 
 This is what Ghost Hunt does: every 60 frames (about one second), the ghost jumps to a random spot. `frameCount` counts frames since the start, and `%` gives the remainder of a division, so `frameCount % 60 === 0` is true once every 60 frames.
 
@@ -205,9 +207,9 @@ function draw() {
 }
 ```
 
-Preview
+Run the sketch. The ghost should jump to a new spot about once a second.
 
-The `40` and `width - 40` keep the ghost from spawning half off the edge, and `drawGhost()` from step 4 stays at the bottom of your file.
+The `40` and `width - 40` keep the ghost from spawning half off the edge, and `drawGhost()` from [Draw your creature](#draw-your-creature) stays at the bottom of your file.
 
 ## Click to score
 
@@ -237,12 +239,9 @@ At the end of draw(), show the score:
 ```
 fill(255);
 textSize(16);
-text('Score: ' + score, 12, 26);
+textAlign(LEFT, TOP);
+text('Score: ' + score, 12, 10);
 ```
-
-Preview
-
-click the ghost
 
 Click the ghost a few times, and the score goes up as it jumps somewhere new.
 
@@ -277,9 +276,7 @@ textAlign(RIGHT, TOP);
 text('Time: ' + ceil(timeLeft), width - 12, 10);
 ```
 
-Preview
-
-click the ghost
+Run the sketch and click the ghost. You should see the score increase while the timer counts down.
 
 ## Put it together
 
@@ -391,7 +388,7 @@ function drawGhost(x, y) {
 }
 ```
 
-Preview
+Click to start, play until time runs out, then click again to check that the score resets.
 
 And that's Ghost Hunt! Just like the [demo game here](https://ghostship.hackclub.com/play/).
 

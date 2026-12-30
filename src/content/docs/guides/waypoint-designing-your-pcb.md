@@ -9,7 +9,7 @@ license: MIT
 ysws: waypoint
 topics: ["Hardware"]
 languages: []
-difficulty: advanced
+difficulty: intermediate
 time: "6 hours"
 finish: false
 imported: true
@@ -23,7 +23,7 @@ For this guide we're using [KiCad](https://www.kicad.org/), an open source PCB d
 
 First, open KiCad and create a project for your robot.
 
-To start, import the needed symbols and footprints: [How to Import KiCad Libraries](https://waypoint.hackclub.com/reference/how-to-import-kicad-libraries/). Symbols are the parts you place in the schematic. Footprints are the physical shapes that appear on the PCB.
+To start, import the needed symbols and footprints: [How to Import KiCad Libraries](/guides/waypoint-import-kicad-libraries/). Symbols are the parts you place in the schematic. Footprints are the physical shapes that appear on the PCB.
 
 After importing, your project should contain both library files:
 
@@ -208,7 +208,7 @@ Open the predefined track-width editor from the PCB editor toolbar.
 
 ![Button for editing predefined trace widths](https://cdn.hackclub.com/01a2b5be-313b-7c9b-8485-3a05fbf3826d/edit-predefined-trace-width-button.png)
 
-Add at least one normal width for GPIO and I2C, plus a larger width for motor and power connections. During routing, pick the width that matches the connection you are drawing.
+Check your PCB manufacturer's minimum track width and copper thickness. Use KiCad's **Calculator Tools > Track Width** with the current the track has to carry, including motor stall current where applicable. Add a width for GPIO and I2C, plus wider options for motor and power connections. During routing, pick the width that matches the connection you are drawing.
 
 ![Predefined trace-width settings](https://cdn.hackclub.com/01a2b5be-3243-7a1c-bf91-770e81bcb2e1/edit-predefined-trace-width-settings.png)
 

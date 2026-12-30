@@ -16,9 +16,9 @@ Neste workshop, você vai criar uma galáxia a partir de partículas cintilantes
 
 ## Começando
 
-Vamos usar a [p5.js](https://p5js.org), uma biblioteca JavaScript para programação criativa, para fazer este projeto. Ele vai requer duas bibliotecas p5.js separadas: `p5.js` e a `p5.sound.js`.
+Vamos usar a [p5.js](https://p5js.org), uma biblioteca JavaScript para programação criativa, e a extensão `p5.sound` para captar o som do microfone.
 
-Você precisa de quatro arquivos: `index.html`, `style.css`, `script.js` e `admGalaxia.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador. Deixe `script.js` vazio por enquanto, e copie isto nos outros:
+Você precisa de quatro arquivos: `index.html`, `style.css`, `script.js` e `admGalaxia.js`. [Prepare uma página web](/docs/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador. Deixe `script.js` vazio por enquanto, e copie isto nos outros:
 
 ```html title="index.html"
 <!DOCTYPE html>
@@ -81,7 +81,7 @@ Então, pouco antes do final de sua tag `<head>` no `index.html`, importe as dua
 
 ## Sobre a Transformada de Fourier
 
-No centro de tudo que estamos construindo neste workshop está algo chamado de Transformada de Fourier: uma operação matemática que pega uma frequência (por exemplo, a frequência do som captada pelo microfone do seu computador) e a decompõe nos comprimentos de onda individuais que a compõem. Você não precisa entender como a Transformada de Fourier funciona - ela é integrada ao p5 e super fácil de usar - mas se você estiver interessado, 3Blue1Brown fez [um ótimo vídeo](https://youtu.be/spUNpyF58BY) explicando isso .
+A Transformada de Fourier mostra quanto de cada frequência existe em um som. Por exemplo, quando você troca um som grave por um agudo, a energia se concentra em outra parte do espectro. Vamos usar cada faixa de frequência para controlar uma partícula.
 
 ## Configurando a p5
 
@@ -104,7 +104,7 @@ function setup() {
 
 Por padrão, a p5 adiciona um contorno ao redor dos objetos em uma tela. `noStroke()` remove este contorno.
 
-Agora, vamos dizer à p5 para ouvir a entrada do microfone.
+Vamos captar o som do microfone. Abra a prévia em uma aba própria usando HTTPS ou um servidor local e permita o acesso ao microfone. Para encerrar a captura, feche a aba.
 
 ```js
 function setup() {
@@ -268,7 +268,7 @@ atualizaParticulas(espectro)
 
 Isso executa o algoritmo Fast Fourier Transform(Transformada Rápida de Fourier) de p5 e atualiza cada partícula de acordo com outra função útil do gerenciador de galáxias.
 
-Uma última coisa. Os navegadores só deixam uma página usar som depois que alguém clica nela. Adicione esta função ao final do `script.js`; a p5 a executa a cada clique:
+Para ativar o áudio, clique na tela. Adicione esta função ao final de `script.js`. A p5 a executa a cada clique.
 
 ```js
 function mousePressed() {

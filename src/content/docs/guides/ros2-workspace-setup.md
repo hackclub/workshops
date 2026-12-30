@@ -14,7 +14,7 @@ category: "Robotics"
 order: 2
 languages: [Bash, Python]
 difficulty: intermediate
-time: "1-2 hours"
+time: "1 hour"
 imported: true
 finish: false
 ---
@@ -25,7 +25,7 @@ The commands use ROS 2 Jazzy on Ubuntu 24.04. If ROS 2 is not installed yet, fol
 
 ## Choose names
 
-Choose a workspace folder and a lowercase package name. This guide uses my_robot_ws and my_robot as examples.
+Choose a workspace folder and a lowercase package name. This guide uses cool_rover_ws and cool_rover as examples.
 
 :::tip[Package names]
 ROS package names should use lowercase letters, numbers, and underscores. Pick a name that describes the package instead of a generic name such as test.
@@ -37,9 +37,9 @@ Run these commands in an Ubuntu terminal:
 
 ~~~bash
 source /opt/ros/jazzy/setup.bash
-mkdir -p ~/my_robot_ws/src
-cd ~/my_robot_ws/src
-ros2 pkg create --build-type ament_python --license MIT my_robot --dependencies rclpy
+mkdir -p ~/cool_rover_ws/src
+cd ~/cool_rover_ws/src
+ros2 pkg create --build-type ament_python --license MIT cool_rover --dependencies rclpy
 ~~~
 
 ament_python creates a Python package. Add message packages such as geometry_msgs or sensor_msgs to the dependency list if your code imports them.
@@ -51,17 +51,17 @@ Open the workspace in VS Code. On Windows, use the Remote - WSL window so VS Cod
 The important paths in this example are:
 
 ~~~text
-my_robot_ws/
+cool_rover_ws/
   src/
-    my_robot/              ROS package
-      my_robot/            Python module that holds the nodes
+    cool_rover/              ROS package
+      cool_rover/            Python module that holds the nodes
       package.xml          package metadata and ROS dependencies
       setup.py             installation rules and ros2 run commands
       setup.cfg            installed Python executable location
-      resource/my_robot    package-index marker
+      resource/cool_rover    package-index marker
 ~~~
 
-The outer my_robot/ is the ROS package. The inner my_robot/ is the Python module. That double name is normal for Python ROS packages.
+The outer cool_rover/ is the ROS package. The inner cool_rover/ is the Python module. That double name is normal for Python ROS packages.
 
 Before sharing the package, replace the generated author, description, maintainer email, and license metadata. The maintainer tag in package.xml expects an email address; replace its generated placeholder with a real contact address you are comfortable publishing or a project email.
 
@@ -78,7 +78,7 @@ When you add launch files or package-share lookup, add these execution dependenc
 Create folders for the parts of a robot package you need:
 
 ~~~bash
-cd ~/my_robot_ws/src/my_robot
+cd ~/cool_rover_ws/src/cool_rover
 mkdir -p config launch urdf meshes rviz
 ~~~
 
@@ -94,7 +94,7 @@ Keep values that change between robot builds in configuration files instead of b
 
 ## Export a first node
 
-A Python file is not a ROS node until the package is built and its executable is run. Create my_robot/my_robot/hello_node.py inside the package:
+A Python file is not a ROS node until the package is built and its executable is run. From `~/cool_rover_ws/src/cool_rover`, create `cool_rover/hello_node.py`.
 
 ~~~python
 import rclpy
@@ -121,7 +121,7 @@ def main(args=None):
         pass
     finally:
         node.destroy_node()
-        rclpy.shutdown()
+        rclpy.try_shutdown()
 
 
 if __name__ == '__main__':
@@ -135,34 +135,27 @@ Each Python node needs a main() function and a matching entry in setup.py. Add t
 ~~~python
 entry_points={
     'console_scripts': [
-        'hello = my_robot.hello_node:main',
+        'hello = cool_rover.hello_node:main',
     ],
 },
 ~~~
 
-The executable name (hello), package name (my_robot), module (hello_node), and function (main) must match.
+The executable name (hello), package name (cool_rover), module (hello_node), and function (main) must match.
 
 ## Install launch and config files
 
 The folders you created are source folders until setup.py installs them. Install non-Python files in the package share directory instead of using hardcoded paths into the workspace.
 
-Add these imports near the top of setup.py:
+Add these imports near the top of `setup.py`:
 
 ~~~python
 from glob import glob
 import os
-
-from setuptools import find_packages, setup
 ~~~
 
-Then include the folders you use in data_files:
+Replace just the `data_files` argument in the existing `setup(...)` call. Keep the generated metadata and the `entry_points` you just edited.
 
 ~~~python
-package_name = 'my_robot'
-
-setup(
-    name=package_name,
-    packages=find_packages(exclude=['test']),
     data_files=[
         ('share/ament_index/resource_index/packages', ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
@@ -172,17 +165,16 @@ setup(
         (os.path.join('share', package_name, 'meshes'), glob('meshes/*')),
         (os.path.join('share', package_name, 'rviz'), glob('rviz/*')),
     ],
-)
 ~~~
 
-The package share directory contains installed non-Python files. Launch files can use get_package_share_directory('my_robot') to find configuration files after the package is built.
+The package share directory contains installed non-Python files. Launch files can use get_package_share_directory('cool_rover') to find configuration files after the package is built.
 
 ## Build the package
 
 Build from the workspace root whenever you change package metadata, add a launch or config file, or add an executable:
 
 ~~~bash
-cd ~/my_robot_ws
+cd ~/cool_rover_ws
 source /opt/ros/jazzy/setup.bash
 colcon build --symlink-install
 source install/setup.bash
@@ -197,20 +189,20 @@ colcon creates build/, install/, and log/. The install/ folder is the built work
 Run the node in one terminal:
 
 ~~~bash
-cd ~/my_robot_ws
+cd ~/cool_rover_ws
 source /opt/ros/jazzy/setup.bash
 source install/setup.bash
-ros2 run my_robot hello
+ros2 run cool_rover hello
 ~~~
 
 Leave it running. In a second terminal, inspect the package and node:
 
 ~~~bash
-cd ~/my_robot_ws
+cd ~/cool_rover_ws
 source /opt/ros/jazzy/setup.bash
 source install/setup.bash
-ros2 pkg prefix my_robot
-ros2 pkg executables my_robot
+ros2 pkg prefix cool_rover
+ros2 pkg executables cool_rover
 ros2 node list
 ros2 node info /hello_node
 ~~~
@@ -218,7 +210,7 @@ ros2 node info /hello_node
 Expected results:
 
 - ros2 pkg prefix prints a path inside the workspace's install/ folder.
-- ros2 pkg executables lists my_robot hello.
+- ros2 pkg executables lists cool_rover hello.
 - /hello_node appears in ros2 node list while the first terminal is still running it.
 - ros2 node info /hello_node prints information about the node.
 

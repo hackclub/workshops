@@ -10,20 +10,18 @@ topics: [Games]
 category: "Game engines"
 languages: ["Lua"]
 difficulty: beginner
-time: "45 minutes"
+time: "30 minutes"
 thumbnail: "https://cdn.hackclub.com/019e032e-4562-7e70-ac42-1b314388f49a/maze.png"
 imported: true
 ---
 
-In the next 30 minutes, you're going to become an actual game developer 🎮—we're going to make a remake of the classic [scary maze](http://www.playscarymazegame.net/play-scary-maze-game/) game, in the amazing [PICO-8](https://www.lexaloffle.com/pico-8.php).
+In this workshop, you'll make your own river maze 🎮 in the amazing [PICO-8](https://www.lexaloffle.com/pico-8.php).
 
 You can play the finished game here: https://www.lexaloffle.com/bbs/?pid=53863#p53862
 
 ## Setup 🔧
 
-All you need for this setup is a copy of PICO-8, which you can get [here](https://www.lexaloffle.com/pico-8.php). PICO-8 is a game development suite which is delightfully simple, satisfying and quick to work with—you can write code, draw characters and maps, along with making music, all in the same software which weighs only a few megabytes ⚡
-
-PICO-8 works on Windows, macOS, Linux and even Raspberry Pi 🖥️—it is totally worth the \$15!
+Open the free [PICO-8 Education Edition](https://www.pico-8-edu.com/) in your browser or use the [desktop app](https://www.lexaloffle.com/pico-8.php). You can write code, draw characters and maps, and make sounds all in the same place ⚡
 
 ## Exploring ⛰
 
@@ -47,7 +45,7 @@ Explore anything you want—or don't 😛 There's no need to worry about breakin
 
 ## Getting started 🏃
 
-Once you're done exploring, quit and restart PICO-8, then press the <kbd>esc</kbd> like you did earlier. You're into the code editor once again 👨‍💻
+Once you're done exploring, go back to the console, type `reboot`, then press <kbd>Esc</kbd>. You're into the code editor once again 👨‍💻
 
 If you've ever played games before, you've probably heard of the term "FPS"; it stands for _Frames Per Second_. PICO-8 runs at 30 FPS, meaning your game is updated 30 times every second.
 
@@ -86,7 +84,7 @@ x=64
 y=64
 ```
 
-and update your `_draw function` with this:
+and replace just the `pset` line in `_draw()` with this. Keep `cls()` above it.
 
 ```lua
 pset(x,y,12)
@@ -126,13 +124,13 @@ When you're making games, characters, and other individual art is referred to as
 spr(1, x, y) -- draws the first sprite, to our x and y co-ordinates.
 ```
 
-Nice! We have our own character roaming around on the screen—next, let's make an environment—a map for our character. Go back to the sprite editor (😺 )—and click on the empty space next to your character—and draw a tile—paint your entire stripe blue—we'll use that to make a river in our game.
+Nice! We have our own character roaming around on the screen. Go back to the sprite editor (😺). Keep the character in slot 1 and paint all of slot 3 blue for the river.
 
 ![The sprite editor with a tile filled with dark blue](https://cdn.hackclub.com/01a28fee-3c37-7b9d-ad86-f5b588369735/0blank_tile.png)
 
-Draw other types of tiles by clicking on the empty space next to the ones you've already drawn. Draw one sprite for grass, and another one with a treasure chest on it 💰
+Use slot 2 for grass and slot 4 for a treasure chest 💰
 
-Head over the the map tab, the one with 4 rectangles on it, and use your sprites to make a map that looks something like this 👇
+Head over to the map tab, the one with 4 rectangles on it. Draw the maze in the top-left 16×16 tiles. Put a river tile at (8, 8), where your character starts 👇
 
 ![The map editor with a blue river through green grass](https://cdn.hackclub.com/01a28fee-3e81-7cc6-9cb9-aa770fc15344/6map.png)
 
@@ -169,7 +167,7 @@ What this code does is check every frame if our character is on the grass sprite
 We need a game over, when our player reaches the treasure chest 💰. It's just another line of code, very similar to what we had to do to play the irritating sound—add this to your `_draw()` function:
 
 ```lua
-if(mget(x/8,y/8)==4) stop("game over!", 50, 64, 10)--50(x), 64(y), 10(color)
+if(mget(x/8,y/8)==4) stop("game over!")
 ```
 
 This condition checks if the map tile our character is on is the treasure chest (sprite no.4 for me), and if it is, displays a game over message like this 👇
@@ -196,8 +194,8 @@ Here's all the annotated code for you to see:
 ```lua
 function _init() -- initializing: runs only once, when the game is loaded
  -- we're defining x and y here
- x=0
- y=0
+ x=64
+ y=64
 end
 
 function _update() -- updating: runs 30 times every second
@@ -214,6 +212,6 @@ function _draw() -- drawing: runs 30 times every second, but after _update
  map(0,0) -- draw a map starting from origin
  spr(1, x, y) -- draw our character sprite on the updated x and y co-ordinates
  if(mget(x/8,y/8)==2) sfx(0) -- play the irritating sound if our character is on grass
- if(mget(x/8,y/8)==4) stop("game over!", 50, 64, 10) -- quit the game when you reach the treasure chest
+ if(mget(x/8,y/8)==4) stop("game over!") -- quit the game when you reach the treasure chest
 end
 ```

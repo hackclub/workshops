@@ -35,11 +35,12 @@
   <img id="thing" src="thing.svg" alt="" />
 </body>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.0.15/howler.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
 
 <script>
   var rain = new Howl({
     src: 'rain.mp3',
+    loop: true,
     volume: 0.2
   })
 
@@ -77,16 +78,20 @@
 
   var body = document.body
 
+  var nextFlash = 0
   function flashOn() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    if (performance.now() < nextFlash) return
+    nextFlash = performance.now() + 500
     console.log('Flashing On')
     body.style.background = 'white'
 
-    // setTimeout will call flashOff after 10ms
-    setTimeout(flashOff, 10)
+    // setTimeout will call flashOff after 50ms
+    setTimeout(flashOff, 50)
 
     // There is a 75% chance that each flash will trigger another flash
     if (Math.random() < 0.75) {
-      setTimeout(flashOn, 50 + Math.random() * 450)
+      setTimeout(flashOn, 500 + Math.random() * 500)
     }
   }
 

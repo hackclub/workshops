@@ -7,4 +7,4 @@ export const ogLabel = (id: string, topics?: string[]) =>
       ? 'YSWS program'
       : id.startsWith('docs/') || id === 'docs'
         ? 'Docs for guides'
-        : 'Guides'
+        : 'Workshops'

@@ -12,7 +12,7 @@ tags: ["xiao esp32-c3"]
 category: "Tamagotchi"
 order: 3
 languages: []
-difficulty: intermediate
+difficulty: beginner
 time: "2 hours"
 build_next: [fallen-tamagotchi-design-the-board]
 imported: true
@@ -66,7 +66,7 @@ Now we need to connect the screen:
 - **SDA** → pin 5 (**D4**) on the XIAO.
 - **SCL** → pin 6 (**D5**) on the XIAO.
 
-Pin 5 on the microcontroller is SDA and pin 6 is SCL. These are the XIAO's I2C pins, so make sure the screen's SDA goes to pin 5 and its SCL goes to pin 6!
+Those pin numbers are for our KiCad symbol. In your code, use **D4** (GPIO6) for SDA and **D5** (GPIO7) for SCL. Check that your OLED's pins match the footprint in order, starting at pad 1 — GND, VCC, SCL, SDA.
 
 ![The OLED screen connected to the XIAO and the power symbols.](https://cdn.hackclub.com/01a28fe5-4ee4-7697-8f4a-a935118eb6c1/schematic-oled.png)
 
@@ -95,13 +95,13 @@ Press **W** to start drawing wires:
 
 **Why no resistors?**
 
-> The XIAO has a built-in pull-up. When a button isn't pressed, its pin reads HIGH. When you press it, the pin is connected to ground and reads LOW. So a button only needs to connect a pin to GND!
+> Enable each button pin's internal pull-up in your code (for example, `pinMode(D1, INPUT_PULLUP);` in Arduino). When a button isn't pressed, its pin reads HIGH. When you press it, the pin is connected to ground and reads LOW. So a button only needs to connect a pin to GND!
 
 ## Add the battery
 
 Press **A** and search for `Battery_Cell` in the symbol library. Click it, then place it to the right of the XIAO.
 
-The XIAO has built-in battery charging, so all we need to do is connect a LiPo battery to the VBAT pin. This lets the board run wirelessly, and it charges the battery automatically whenever you plug in USB-C!
+The XIAO has built-in charging for a single 3.7 V LiPo cell. Check the + and − contacts against [Seeed's battery diagram](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/#battery-usage) before connecting the battery. This lets the board run wirelessly, and it charges the battery automatically whenever you plug in USB-C!
 
 Press **W** to start drawing wires:
 
@@ -154,4 +154,4 @@ Your schematic should look like this:
 - ☐ Every part has a footprint
 - ☐ Saved with Ctrl+S
 
-> **If something's wrong:** click **Inspect → Electrical Rules Checker → Run**. It lists mistakes. For this workshop, you can ignore "power pin not driven" warnings.
+> **If something's wrong:** click **Inspect → Electrical Rules Checker → Run**. It lists mistakes. If you see "power pin not driven", first check the wiring back to the power source. The XIAO symbol uses passive pins, so KiCad may need a `PWR_FLAG` on a verified supply net to know where its power comes from.

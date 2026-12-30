@@ -3,7 +3,7 @@ title: How the API is built
 description: Where the JSON API comes from, how its routes work, which headers are set, and how to add one.
 ---
 
-Someone asks for `/api/v1/guides/atari-breakout.json`, and a file comes back. There's no server working it out when they ask. So where did the file come from? It was written when the site was built, the same way every other page was. This page is about the code that writes it. If you want to use the API, the [API docs](/docs/api/) are what you need.
+Someone asks for `/api/v1/guides/javascript-snake.json`, and a file comes back. There's no server working it out when they ask. So where did the file come from? It was written when the site was built, the same way every other page was. This page is about the code that writes it. If you want to use the API, the [API docs](/docs/api/) are what you need.
 
 ## One catalog, many slices
 
@@ -34,18 +34,9 @@ The older feeds, `/api/guides.json`, `/api/programs.json` and `/api/topics.json`
 
 ## Headers
 
-`next.config.ts` sets three headers for every address under `/api/`: `Access-Control-Allow-Origin: *`, `Access-Control-Allow-Methods: GET, HEAD` and `Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`. So a page on any other site can read the API. `apiJson()` in `api.ts` sets the same ones on each answer, along with `Content-Type`. The live site is made of plain files, which carry no headers, so the server on Nest has to add the same three. Its settings aren't in this repository, but in Caddy they look like this:
+`next.config.ts` sets three headers for every address under `/api/`: `Access-Control-Allow-Origin: *`, `Access-Control-Allow-Methods: GET, HEAD` and `Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`. So a page on any other site can read the API.  `apiJson()` in `api.ts` sets the same ones on each answer, along with `Content-Type`.
 
-```caddy
-@api path /api/*
-header @api {
-	Access-Control-Allow-Origin "*"
-	Access-Control-Allow-Methods "GET, HEAD"
-	Cache-Control "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400"
-}
-```
-
-If you change them in one place, change them in all three. A request for `/api/v1/stats.json` with an `Origin` header shows what the live site sends.
+If you change them in one place, change them in both. A request for `/api/v1/stats.json` with an `Origin` header shows what the live site sends.
 
 ## Add an endpoint
 

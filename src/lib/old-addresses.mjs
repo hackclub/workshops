@@ -1,6 +1,6 @@
 // The addresses things had on the sites they came from: workshops.hackclub.com/blink/ and jams.hackclub.com/jam/<name>.
 // A guide's `source` says where it first lived, so every one of those addresses can lead to the guide's page here.
-// So no old link breaks, and jams.hackclub.com can send its visitors here.
+// It matters once this site answers on workshops.hackclub.com (and jams sends its visitors there): no link breaks.
 import { readdirSync, readFileSync } from 'node:fs'
 import GithubSlugger from 'github-slugger'
 import { redirectedGuides, redirects } from './redirects.mjs'
@@ -26,18 +26,26 @@ const OURS = new Set([
 const MOVED = {
   '/choose_your_pi': '/guides/intro-to-raspi/',
   '/colorful_grammar': '/guides/colorful-grammar/',
+  '/control_an_led': '/guides/intro-to-raspi/',
   '/draw_dino': '/guides/draw-a-dino/',
   '/git_and_github': '/guides/guide-to-web-dev-04-git-and-github/',
   '/github_pages': '/guides/guide-to-web-dev-05-deploying-a-site/',
+  '/hcload': '/guides/cli-app-with-nodejs/',
   '/hosting': '/guides/guide-to-web-dev-05-deploying-a-site/',
+  '/kahoot': '/guides/kuizzy/',
   '/leadership_team_br': '/guides/leadership-team/pt-br/',
   '/make_a_sprig_game': '/guides/sprig-first-game/',
   '/maze': '/guides/pico-8-maze/',
+  '/minecraft_modding': '/guides/hackcraft-first-mod/',
   '/particle_physics': '/guides/particle-physics/',
+  '/personal_website_2': '/guides/personal-website/',
   '/portfolio': '/guides/personal-website/',
+  '/preface': '/guides/learning-resources/',
+  '/selenium': '/guides/selenium-cookie-clicker/',
   '/set_up_raspi': '/guides/intro-to-raspi/',
   '/speak_colors': '/guides/speak-colors/',
   '/splatter_paint': '/guides/splatter-paint/',
+  '/your_first_ship': '/guides/share-your-project/',
   '/jam/animated-3d-model': '/guides/3d-models-with-zdog/',
   '/jam/onboard-grant': '/ysws/onboard/',
   '/jam/sound-galaxy': '/guides/sound-galaxy/',
@@ -46,7 +54,6 @@ const MOVED = {
   '/privacy': '/privacy-and-terms/',
   '/conduct/english': '/conduct/',
   '/leader-newsletters/archived-newsletters': '/leader-newsletters/',
-  '/guides': '/#guides',
   '/banner': 'https://github.com/hackclub/banner'
 }
 
@@ -74,73 +81,68 @@ const RETIRED = {
 // Old addresses of guides taken off the site in the quality review (src/lib/redirects.mjs), by where each goes now.
 const REVIEWED = {
   '/?topic=AI#guides': `
-    /batch/artificial-intelligence /batch/artificial-intelligence/part-1 /batch/artificial-intelligence/part-2
-    /batch/artificial-intelligence/part-3 /batch/artificial-intelligence/part-4 /jam/web-ai-comic`,
-  '/?topic=Bots#guides': `
-    /discord_message_bot /hello_bot /pyramid_discord_bot /selenium /slack_pfp /wikibot`,
-  '/?topic=CAD#guides': `
-    /batch/3d-armory /batch/3d-armory/part-1 /batch/3d-armory/part-2 /jam/bakebuild`,
+    /jam/web-ai-comic`,
   '/?topic=Clubs#guides': `
-    /jam/3d-club-village /leadership_team /mentorship_outreach /rick_roll_leader`,
+    /rick_roll_leader`,
   '/?topic=Games#guides': `
-    /battleship /clicker_game /clicker_game/es-xl /dice_rolling /dicegamereactnative /dungeon_crawler /find_bigfoot
-    /jam/godot-platformer /jam/kaboom-game /jam/story-game /jam/wizard-orpheus /kaboom /mad_libs /memory_game
-    /memory_game/pt-br /minecraft_modding /orpheus_run /pacman_game /python_snake /rock_paper_scissors
-    /save_hack_club_bank /space_game /twine`,
-  '/?topic=Hardware#guides': `
-    /blink /coffin_dance_arduino /coffin_dance_arduino/pt-br /control_an_led /intro_to_raspi /iotworkshop
-    /line_following_robot /remote_viewing_raspi /seven_segment_display /temperature_monitor /uno`,
+    /jam/wizard-orpheus /save_hack_club_bank /craps_simulator`,
   '/?topic=PCB#guides': `
-    /batch/sparkletilt-pcb /batch/sparkletilt-pcb/part-1 /batch/sparkletilt-pcb/part-2 /batch/sparkletilt-pcb/part-3
-    /batch/sparkletilt-pcb/part-4 /jam/components-in-a-cap`,
+    /jam/components-in-a-cap`,
   '/?topic=Software#guides': `
-    /3d_mountain /3d_mountain/es-xl /fibonacci_sequence /jam/erc-20-token /py_christmas /python_data_viz
-    /python_data_viz/pt-br /python_password_generator /python_pokedex /python_stock_viewer /python_turtle
-    /read_the_internet /robot_emails /scalable_snowman /shared_clipboard /smart_calculator`,
-  '/?topic=Terminal#guides': `
-    /cli_app_with_nodejs /firstnpmpackage /hcload /linux_on_a_stick`,
-  '/?topic=Tools#guides': `
-    /your_first_ship`,
+    /jam/erc-20-token /shared_clipboard`,
   '/?topic=Web#guides': `
-    /batch/oscillart /batch/oscillart/part-1 /batch/oscillart/part-2 /batch/oscillart/part-3 /batch/oscillart/part-4
-    /batch/oscillart/part-5 /batch/oscillart/part-6 /batch/oscillart/part-7 /batch/webOS /batch/webOS/part-1
-    /batch/webOS/part-2 /batch/webOS/part-3 /batch/webOS/part-4 /batch/webOS/part-5 /bitex /chrome_extension
-    /collaborative_sketch /color_scheme_generator /contact_form_serverless /dashboard /dawgshop /full_stack_todo_app
-    /full_stack_todo_app/pt-br /functional_programming_1 /functional_programming_2 /functional_programming_3
-    /getting_started_with_react /jam/3d-website /jam/building-social-media-apps /jam/colorful-grammar
-    /jam/custom-snowglobe /jam/online-store /jam/speak-colors /jam/voxel-animation /jam/web-ar /json_db /kahoot
-    /login_auth /login_auth/pt-br /nextjs_dashboard /painting_app /password_generator /personal_website_2 /pixel_art_pad
-    /pomodoro_app /populous_cities /popup_chrome_extension /preface /pycuriosity /react_calendar /react_hooks
-    /reverse_workshop_generative_art /reverse_workshop_generative_art/es-xl /rick_roll /simple_clock /speak_colors/pt-br
-    /speech_recognition /spinning_wheel /stopwatch /stopwatch/pt-br /stressed_ball /stressed_ball/es-xl /vr_worlds
-    /vr_worlds/pt-br /web_scraping /webcomponents /website_mockup_generator`,
-  '/guides/atari-breakout': `
-    /javascript_snake`,
-  '/guides/christmas-ornament-pcb': `
-    /jam/hacker-card`,
-  '/guides/dodge': `
-    /platformer`,
-  '/guides/fetch-a-hack-clubber': `
-    /nextjs_starter /nextjs_starter/es-xl`,
-  '/guides/guide-to-web-dev-02-css-basics': `
-    /responsive_navbar /responsive_navbar/pt-br /scrapbook_css /scrapbook_css/pt-br`,
-  '/guides/macondo-docs-en-usb-hub-index': `
+    /batch/webOS /batch/webOS/part-1 /batch/webOS/part-2 /batch/webOS/part-3 /batch/webOS/part-4 /batch/webOS/part-5
+    /rick_roll`,
+  '/guides/3d-website/': `
+    /jam/web-ar /vr_worlds /vr_worlds/pt-br`,
+  '/guides/braize-browser-extension/': `
+    /popup_chrome_extension`,
+  '/guides/custom-devboard/': `
+    /batch/sparkletilt-pcb /batch/sparkletilt-pcb/part-1 /batch/sparkletilt-pcb/part-2 /batch/sparkletilt-pcb/part-3
+    /batch/sparkletilt-pcb/part-4`,
+  '/guides/dashboard/': `
+    /nextjs_dashboard`,
+  '/guides/discord-message-bot/': `
+    /pyramid_discord_bot /hello_bot`,
+  '/guides/drawing-shapes/': `
+    /python_turtle`,
+  '/guides/flask-login/': `
+    /passwordcracker`,
+  '/guides/guide-to-web-dev-02-css-basics/': `
+    /scrapbook_css /scrapbook_css/pt-br`,
+  '/guides/guide-to-web-dev-03-javascript-basics/': `
+    /dawgshop /functional_programming_1 /functional_programming_2 /functional_programming_3`,
+  '/guides/kaboom-game/': `
+    /kaboom`,
+  '/guides/blinky-board-easyeda/': `
     /batch/usb-hub /batch/usb-hub/part-1 /batch/usb-hub/part-2`,
-  '/guides/pixl-130-first-site': `
-    /personal_website /personal_website/es-xl /personal_website/pt-br`,
-  '/guides/rust-getting-started': `
-    /rust_text_game /rust_text_game/pt-br`,
-  '/guides/sound-galaxy': `
-    /jam/splatter-paint /muse /muse/es-xl /splatter_paint/es-xl /splatter_paint/pt-br`,
-  '/guides/sprig-first-game': `
-    /batch/sprig /batch/sprig/part-1 /batch/sprig/part-2 /batch/sprig/part-3 /batch/sprig/part-4 /sprig /sprig/es-xl
-    /sprig/pt-br`,
-  '/guides/synth': `
-    /tunes`,
-  '/guides/teachable-machine': `
-    /digit_recognition`,
-  '/guides/tree-machine': `
-    /jam/particle-physics`
+  '/guides/pico-8-maze/': `
+    /pacman_game`,
+  '/guides/pixl-280-react-native/': `
+    /dicegamereactnative`,
+  '/guides/react-calendar/': `
+    /getting_started_with_react`,
+  '/guides/react-hooks/': `
+    /color_scheme_generator`,
+  '/guides/robot-emails/': `
+    /contact_form_serverless`,
+  '/guides/set-up-bash-on-windows-with-wsl/': `
+    /linux_on_a_stick`,
+  '/guides/sound-galaxy/': `
+    /muse /muse/es-xl`,
+  '/guides/sprig-first-game/': `
+    /batch/sprig /batch/sprig/part-1 /batch/sprig/part-2 /batch/sprig/part-3 /batch/sprig/part-4`,
+  '/guides/teachable-machine/': `
+    /batch/artificial-intelligence /batch/artificial-intelligence/part-1 /batch/artificial-intelligence/part-2
+    /batch/artificial-intelligence/part-3 /batch/artificial-intelligence/part-4`,
+  '/guides/tic-tac-toe/': `
+    /rock_paper_scissors`,
+  '/guides/web-scraping/': `
+    /read_the_internet`,
+  '/guides/quotes-generator/': `
+    /flask_quote_generator /flask_quote_generator/pt-br`,
+  '/guides/stressed-ball/': `
+    /reverse_workshop_generative_art /reverse_workshop_generative_art/es-xl`
 }
 
 /** The id each "## Part 2: ..." heading of a guide gets on its page (src/lib/markdown.ts makes them the same way). */

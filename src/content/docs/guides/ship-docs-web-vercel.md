@@ -8,7 +8,7 @@ source: "https://github.com/hackclub/ship/blob/main/content/docs/web/vercel.mdx"
 topics: [Web]
 languages: []
 difficulty: beginner
-time: "30 minutes"
+time: "15 minutes"
 finish: false
 imported: true
 ---
@@ -30,8 +30,8 @@ Go to [vercel.com/signup](https://vercel.com/signup). First, you'll be asked to 
 
 ![Select the Hobby plan](https://cdn.hackclub.com/01a2b4ab-b4ce-795c-8d59-9ce8e0a09e3e/vercel-signup.png)
 
-:::caution[Don't pick Pro!]
-The Pro plan is for commercial projects and will cost money after free trial! The **Hobby** plan is free and works perfectly for personal projects.
+:::note[Choosing a plan]
+[Hobby](https://vercel.com/pricing) is free for personal, non-commercial projects.
 :::
 
 ### Enter your name
@@ -58,7 +58,7 @@ From your Vercel dashboard, click **Add New -> Project**.
 
 ### Import your repository
 
-You'll see a list of your GitHub repos. Find your project and click **Import**.
+Find your project under **Import Git Repository** and click **Import**. If it isn't listed, check which repositories the Vercel GitHub app can access.
 
 ![Import Git repository screen](https://cdn.hackclub.com/01a2b4ab-d460-7e86-8b4a-afa8f023a97d/vercel-import-repo.png)
 
@@ -75,7 +75,7 @@ For most frameworks, you won't need to change anything - Vercel handles it autom
 If your app uses environment variables (API keys, database URLs, etc.), expand the **Environment Variables** section and add them here.
 
 :::caution[Don't hardcode secrets!]
-Never put API keys or database credentials directly in your code. Use environment variables in Vercel and access them via `process.env.YOUR_VARIABLE`.
+Never put API keys or database credentials directly in your code. Use environment variables and read them in server-side code, for example `process.env.YOUR_VARIABLE` in Node.js. Values bundled into browser code are public.
 :::
 
 ![Environment variables configuration](https://cdn.hackclub.com/01a2b4ab-e13c-7e56-94de-df5530cd8695/vercel-env-vars.png)
@@ -101,7 +101,7 @@ Check the build logs in the Vercel dashboard under **Deployments -> [commit] -> 
 :::
 
 :::caution[Environment variables not working?]
-Make sure the variable is added for the correct environment (Production, Preview, Development).
+Check that the variable is set for the right environment (Production, Preview, Development). [Redeploy](https://vercel.com/docs/environment-variables/managing-environment-variables) after making changes. Existing deployments keep their old values.
 :::
 
 :::danger[API routes returning 404?]
@@ -112,4 +112,4 @@ Check that your API files are in the correct directory for your framework (`app/
 
 ## What's Next?
 
-Your URL (e.g., `project-name.vercel.app`) is your public link. Make sure it works and that any login/auth features allow account creation!
+Your URL (e.g., `project-name.vercel.app`) is your public link. Try it in a private browser window to check what a visitor sees.

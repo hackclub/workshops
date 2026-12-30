@@ -67,6 +67,7 @@ The first topic is the main one. It decides which sidebar group and breadcrumb t
 | `build_next` | Up to 3 guide file names, without `.md`, for "What to build next". Leave it out and the site picks guides for you. | `["dodge", "pico-8-maze"]` |
 | `finish` | Set it to `false` to hide the "You built it" card at the end. Reference guides do this. | `false` |
 | `license` | The original's licence, if the guide isn't under this repo's. Write `none` if the source has no open licence. | `"CC BY-SA 4.0"` |
+| `changed` | Set it when the guide here isn't the author's own version any more: `improved` for fixes and new steps, `rewritten` when most of the text is new. The page says so under its title and links the `source`. | `improved` |
 | `imported` | Set by the import script on guides it copied in. Leave it off your own. | `true` |
 
 A link guide gets no Credits box and no "You built it" card, so `finish` doesn't matter for it.

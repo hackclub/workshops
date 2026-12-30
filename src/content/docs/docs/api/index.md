@@ -1,5 +1,5 @@
 ---
-title: Guides API
+title: Workshops API
 description: Get every guide, program and topic on this site as JSON, free and with no key. Start here.
 ---
 

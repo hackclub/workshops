@@ -4,8 +4,8 @@ description: "How to find a teacher sponsor and a meeting space for your school 
 topics: [Clubs]
 category: "Start a club"
 order: 1
-difficulty: intermediate
-time: "1 hour"
+difficulty: beginner
+time: "5 minutes"
 source: https://github.com/hackclub/guide/blob/main/docs/plan/teacher_sponsor.md
 license: MIT
 finish: false

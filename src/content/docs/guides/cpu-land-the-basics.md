@@ -11,7 +11,7 @@ category: "How computers work"
 order: 1
 languages: []
 difficulty: intermediate
-time: "1 hour"
+time: "30 minutes"
 finish: false
 imported: true
 license: MIT
@@ -53,7 +53,7 @@ The "instructions" that CPUs execute are just binary data: a byte or two to repr
 >
 > Defuse Security created [a helpful tool](https://defuse.ca/online-x86-assembler.htm) for playing around with the translation between assembly and machine code.
 
-RAM is your computer's main memory bank, a large multi-purpose space which stores all the data used by programs running on your computer. That includes the program code itself as well as the code at the core of the operating system. The CPU always reads machine code directly from RAM, and code can't be run if it isn't loaded into RAM.
+RAM is your computer's main memory bank, a large multi-purpose space which stores all the data used by programs running on your computer. That includes the program code itself as well as the code at the core of the operating system. For the programs we're talking about, machine code is loaded into RAM. The CPU can fetch instructions from a much faster cache when it already has a copy there.
 
 The CPU stores an *instruction pointer* which points to the location in RAM where it's going to fetch the next instruction. After executing each instruction, the CPU moves the pointer and repeats. This is the *fetch-execute cycle*.
 

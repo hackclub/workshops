@@ -13,18 +13,14 @@ ysws: highway
 topics: [CAD]
 category: "Things to design"
 difficulty: beginner
-time: "2-3 hours"
+time: "2 hours"
 imported: true
+changed: improved
 ---
-
-
-:::note[First written for Highway]
-Highway was a Hack Club program that has ended, so its points, tiers and prizes no longer apply. The guide itself still works.
-:::
 
 ### Ever wanted to spice up your keyboard/Hackpad/fidget toy/where ever you have a keyboard switch?
 Try making your own custom keycaps! <br/>
-This short guide will go over my process of making **custom keycaps** for my Highway projects (as well as going over some handy CAD commands)
+This short guide will go over my process of making **custom keycaps** for my keyboards (as well as going over some handy CAD commands)
 > encoder knob tutorial also included at the end :3 <br/>
 
 > guide by @egg_splats! check out my other keyboard-related projects, [the Biblically Accurate Keyboard](https://github.com/hunkegg/biblicallyaccuratekeyboard) and [the Engipad](https://github.com/hunkegg/engipad) <br/>
@@ -166,7 +162,7 @@ Additionally, if you already have a shape in mind, you can **preemptively** desi
 
 *You can do anything with custom keycaps!* <br/>
 
-* Do you want a ***whole ass cooking wok*** on your keycap? Model a wok separately, import it into the design, position it, and combine the two bodies together! <br/>
+* Do you want a ***whole cooking wok*** on your keycap? Model a wok separately, import it into the design, position it, and combine the two bodies together! <br/>
 
 ![i took the wooooook](https://cdn.hackclub.com/01a294f2-6162-795c-88fa-a7e35b4dc75e/fa53a4ec-1073-4249-b047-45fed80f3219.png)
 
@@ -232,7 +228,7 @@ Go to the bottom of the cylinder and use the **Extrude Tool**, clicking the larg
 
 ![sketch referencing aah](https://cdn.hackclub.com/01a294f2-6928-7133-a343-a0816c5dcf6c/f0211fa8-4c34-4e78-8396-df3b1ecdbf82.png)
 
-When we do that, we should have a hole that will perfectly fit our rotary encoder!
+When we do that, we should have a D-shaped hole for our rotary encoder!
 Lastly, we can finish up the knob by adding a quick chamfer to the top. Rotate to the top side of the knob and use the **Chamfer** tool on the edge of the knob, setting the distance to 1 mm.
 
 ![chamfers!](https://cdn.hackclub.com/01a294f2-6a08-7fe6-a86a-8149572f75ab/6513f7bb-939a-4b7c-8e93-eaec3c3b7135.png)
@@ -247,3 +243,9 @@ Here is a small list of techniques I use to customize my knobs a little more:
 * As always, you can add a separate model on top of the knob and merge it with the knob to make a completely custom-shaped knob! For example, I modeled up a quick valve and merged it into a shortened version of this guide's knob!
 ![knurling](https://cdn.hackclub.com/01a294f2-6ae8-736d-86fc-8e0de1b2165f/42f44aab-f38a-4807-9b3a-4ba6d8447cef.png)
 ![valve](https://cdn.hackclub.com/01a294f2-6ba4-7c53-ac24-f5fd50bf90f0/3652e7a5-42f1-4fb8-9fa7-10197d2eddf9.png)
+
+## Print a test piece
+
+In Fusion’s Browser, right-click the finished body and choose [Save As Mesh](https://help.autodesk.com/cloudhelp/ENU/Fusion-Mesh/files/MESH-SAVE-AS-MESH.htm). Choose 3MF and open the file in your slicer. Check its dimensions against your sketch.
+
+Print just one keycap or knob first. Check that it slides onto the switch or encoder without forcing it and clears the case when pressed or turned. If the fit is too tight or loose, adjust the opening in the sketch and try another test print before making the rest.

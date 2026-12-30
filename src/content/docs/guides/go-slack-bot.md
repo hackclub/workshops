@@ -10,7 +10,7 @@ ysws: go-ship
 topics: [Bots]
 languages: [Go]
 difficulty: intermediate
-time: "3-4 hours"
+time: "2 hours"
 imported: true
 ---
 
@@ -71,7 +71,7 @@ SLACK_BOT_TOKEN="xoxb-your-bot-token"
 
 And make a `.gitignore` file, so we don't accidentally upload our tokens to Git:
 
-```gitignore
+```text title=".gitignore"
 .env
 !.env.example
 ```

@@ -20,7 +20,7 @@ Ao final deste workshop, você poderá fazer modelos em 3D como estes:
 
 Este workshop requer um conhecimento básico das seguintes linguagens: HTML & JS. Mas não se preocupe se você ficar preso em algum ponto do workshop, tudo é explicado da melhor maneira para que você possa entender!
 
-Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/guides/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/docs/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
 
 ![Configuração](https://cdn.hackclub.com/019c258b-2182-7a94-b4a7-fe309517c8e0/0image.png)
 
@@ -100,7 +100,7 @@ new Zdog.Box({
 Explicação:
 
 1. `Box` (Caixa) é uma classe de forma, você pode substituí-la pela forma que você deseja usar...
-2. Fizemos o modelo 3D (cubo) uma criança da Ilustração principal da Zdog (ws) usando o elemento addTo. Este elemento deve estar lá, caso contrário o modelo 3D não será renderizado.
+2. A propriedade `addTo: ws` inclui o cubo na ilustração que criamos. Sem ela, o cubo não aparece no canvas.
 3. Os elementos de `width` (largura), `height` (altura) e `depth` (profundidade) podem esticar ou encolher a forma de sua caixa:
     - Width: Define a largura do cubo
     - Height: Define a altura do cubo
@@ -145,12 +145,9 @@ animaModelo()
 Explicação:
 
 1. Acabamos de criar uma função que fará o modelo 3D girar, você pode nomear esta função como você quiser.
-2. O `rotate.x` e o `rotate.y` definem a velocidade de rotação do modelo:
-    - O cubo se moverá para cima e para baixo, dependendo do valor dado (- ou +, respectivamente)
-    - O cubo se moverá para a direita e para a esquerda, dependendo do valor dado (- ou +, respectivamente)
-
+2. `rotate.x` e `rotate.y` são os ângulos de rotação em torno dos eixos X e Y. Somamos 0,01 radiano a cada ângulo por quadro. Troque o sinal de um dos incrementos para inverter o sentido do giro.
 3. O `ws.updateRenderGraph()` atualiza e renderiza sua ilustração Zdog que foi declarada na primeira variável, certifique-se de escrever o nome corretamente.
-4. `requestAnimationFrame(animaModelo)` é como um loop, basicamente ele faz o modelo girar cada vez que frames são criados.
+4. `requestAnimationFrame(animaModelo)` pede ao navegador que chame a função de novo antes de desenhar o próximo quadro.
 5. `animaModelo()` chama a função.
 
 Agora você pode atualizar a página novamente!
@@ -265,11 +262,11 @@ new Zdog.Box({
 })
 ```
 
-Nesta último, tudo o que tivemos que fazer foi mover a caixa para a direita dentro do eixo x, para que ela se misture com a caixa da direita.
+Neste último, tudo o que tivemos que fazer foi mover a caixa para a direita dentro do eixo x, para que ela se misture com a caixa da direita.
 
 ![resultado 3](https://cdn.hackclub.com/019c258b-0485-7de9-8fa6-0d9166036c27/0image.png)
 
-Agora, vamos atualizar a animação com algumas propriedades simples:
+Substitua a função de animação e a chamada dela por este trecho para girar o logo só em torno do eixo Y.
 
 ```javascript
 function animaModelo() {

@@ -7,6 +7,7 @@ authors:
 source: "https://bytebeat.hackclub.com/guide"
 topics: [Software]
 languages: ["JavaScript"]
+ysws: bytebeat
 difficulty: beginner
 time: "1 hour"
 finish: false
@@ -99,11 +100,10 @@ is kept with only hollower sound, like an old game console.
 t * 4 & 128
 ```
 
-your code will run left to right, so `*` runs before `&`, and `t * 4 & 128` means `(t * 4) & 128`. `& 64` which will make a smaller jump, so it's quieter.
+multiplication has higher precedence than `&`, so `t * 4 & 128` means `(t * 4) & 128`. `& 64` makes a smaller jump, so it's quieter.
 you'll need that later, when several sounds play at once.
 
-change your project to a quiet square wave. 6 × 31.25 = 187.5 hz, which will be the lowest
-note of your melody.
+change your project to a quiet square wave. the bit picked out by `& 64` repeats every 128 counts. at 8,000 samples per second, that gives us 8,000 × 6 ÷ 128 = 375 hz.
 
 ```js
 t * 6 & 64

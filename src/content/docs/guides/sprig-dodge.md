@@ -10,15 +10,15 @@ topics: [Games]
 category: "Sprig"
 languages: ["JavaScript"]
 difficulty: beginner
-time: "45 minutes"
+time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28ff1-63f5-75b6-ab62-9010e3a8e3d9/0image.png"
 imported: true
 ---
 
-In this workshop, we'll be building a dodging game using [Sprig](https://sprig.hackclub.com). The player will have to doge the falling obstacles to score points. Sprig is a JavaScript game engine that makes it easy for beginners and masters to make games, all in your browser.
+In this workshop, we'll be building a dodging game using [Sprig](https://sprig.hackclub.com). The player will have to dodge falling obstacles for as long as possible. Sprig is a JavaScript game engine that makes it easy for beginners and masters to make games, all in your browser.
 
 Basic JavaScript knowledge is recommended for this workshop.
-If you're not familiar with Sprig, you can try making [your first Sprig game](https://workshops.hackclub.com/sprig_first_game/) to learn the basics.
+If you're not familiar with Sprig, you can try making [your first Sprig game](/guides/sprig-first-game/) to learn the basics.
 
 Here's what your game will end up looking like:
 
@@ -318,7 +318,7 @@ Let's create a variable right under `setMap()`.
 var gameRunning = true;
 ```
 
-We'll also modify our game loop to change the variable when the player looses. We'll also add a message to tell the player that they lost.
+We'll also modify our game loop to change the variable when the player loses. We'll also add a message to tell the player that they lost.
 
 ```js
   if (checkHit()) {
@@ -364,9 +364,7 @@ It's up to you to add more features to the game. Here are some ideas.
 - Add power ups that fall from the sky.
 - Make the obstacles spawn faster over time.
 
-Once you think you're done, submit your modified game to the [Sprig Gallery](https://sprig.hackclub.com/gallery)! Teenagers who get their game added will also receive a Sprig console kit (while supplies last).
-
-See [this guide](https://sprig.hackclub.com/share) for more details.
+Try handing the game to a friend. Can they tell which keys to press and when the game ends?
 
 Feel free to also share your work in the `#scrapbook` and `#sprig` channels on the [Hack Club Slack](https://hackclub.com/slack). I would love to see your creations, mention me (`@samliu`)!
 

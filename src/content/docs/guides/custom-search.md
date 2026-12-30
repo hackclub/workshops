@@ -12,7 +12,8 @@ difficulty: intermediate
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a29d47-d155-72da-b1f6-6ac2627fa134/0demo.png"
 imported: true
-last_checked: "2026-12-27"
+last_checked: 2026-12-30
+changed: improved
 ---
 
 Let's build a search engine! You type something in, and it finds the most relevant pages out of the seven million on Wikipedia. Here's one that looks a lot like something you know (make yours your own!):
@@ -22,12 +23,12 @@ Let's build a search engine! You type something in, and it finds the most releva
 We'll use HTML, CSS and JavaScript, and Wikipedia's [search API](https://www.mediawiki.org/wiki/API:Search). An API is a web address made for programs instead of people. This one is free and needs no account or key.
 
 :::note[What happened to Google?]
-This workshop used to search with Google. Google closed its search API to new projects, and turns it off for everyone on January 1, 2027. The idea stays the same with Wikipedia's.
+This workshop used to search with Google. Google closed its search API to new projects, and turned it off for everyone on January 1, 2027. The idea stays the same with Wikipedia's.
 :::
 
 ## Get started
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. We'll start with the page, in `index.html`.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. We'll start with the page, in `index.html`.
 
 Add this in the `<body>`, above the `<script>` line:
 
@@ -268,7 +269,7 @@ function makeResult(page) {
 
 ## Make it yours
 
-You have a search engine! [Put it online](/guides/place-to-code/#put-your-page-online), then try some of these:
+You have a search engine! [Put it online](/docs/place-to-code/#put-your-page-online), then try some of these:
 
 - Give it your own name and logo.
 - Search in another language: change `en` in both addresses, for example to `es` or `hi`.

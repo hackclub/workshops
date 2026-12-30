@@ -1,7 +1,7 @@
 // Checks the pictures in the guides a pull request changes, so a broken or huge picture is caught before
 // merge instead of after. The Build workflow runs it on pull requests with the changed files:
 //
-//   node scripts/check-pictures.mjs src/content/docs/guides/dodge.md src/content/docs/guides/dodge/screen.jpg
+//   node scripts/check-pictures.mjs src/content/docs/guides/blink.md src/content/docs/guides/blink/wiring.jpg
 //
 // With no files it checks every guide. It fails (exit 1) on:
 //   - a picture file that isn't there

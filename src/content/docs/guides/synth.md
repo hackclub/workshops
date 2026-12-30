@@ -12,18 +12,19 @@ difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28ff1-f3ab-7ce7-a366-51de53aada8c/0demo-6.png"
 imported: true
-last_checked: "2026-12-27"
+last_checked: 2026-12-30
+changed: improved
 ---
 
 Let's make a synth pad, using simple HTML and a fun JavaScript package called Tone.js.
 
-Note to club leaders: This workshop is noisy, so **remind people to bring headphones!** Bring some extra pairs if you can.
+This gets noisy, so **grab your headphones!** Turn the volume down a bit before you start.
 
 ![Dragging across the Synth](https://cdn.hackclub.com/01a28ff1-e7c8-7422-b5db-77c9a150a2f7/0color_synth.gif)
 
 ## Getting Started
 
-You only need one file, `index.html`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer.
+You only need one file, `index.html`. [Set up a web page](/docs/place-to-code/#a-web-page) has the steps, in your browser or on your own computer.
 
 Then delete _everything_ inside `index.html`. We'll build it back up from nothing.
 
@@ -73,7 +74,7 @@ We want the pad to occupy the whole page, so we're going to set it to `position:
 
 Then we'll set `top`, `left`, `right`, and `bottom` all to 0. This means there will be zero pixels between each side of the `div` and the browser window (in other words, it fills the page).
 
-Finally, we'll set `background: black;` so you can actually see it.
+Finally, we'll set `background: black;` so you can actually see it. `touch-action: none` keeps a drag on the pad from scrolling the page.
 
 Your `style` section should now look like this:
 
@@ -88,6 +89,7 @@ Your `style` section should now look like this:
     bottom: 0;
 
     background: black;
+    touch-action: none;
   }
 </style>
 ```
@@ -132,6 +134,7 @@ This is what you should have until now:
       bottom: 0;
 
       background: black;
+      touch-action: none;
     }
   </style>
 
@@ -263,6 +266,7 @@ Your whole style section should now look like this:
     bottom: 0;
 
     background: black;
+    touch-action: none;
 
     display: flex;
     justify-content: center;
@@ -355,13 +359,14 @@ Ok, one last detail: When you mouse over your page it will trigger `move` and sh
 var dragging = false;
 ```
 
-Put this in your `down` function:
+Put this at the start of `down`, before `await Tone.start()`. Pointer capture keeps sending us events if a drag leaves the pad.
 
 ```js
+pad.setPointerCapture(event.pointerId);
 dragging = true;
 ```
 
-Put this in your `up` function:
+Right after `await Tone.start()`, add `if (!dragging) return;` in case you let go while the audio was starting. Listen for `pointercancel` as well as `pointerup` so an interrupted touch stops the sound. Put this in your `up` function:
 
 ```js
 dragging = false;
@@ -385,8 +390,10 @@ Now your script section should look something like this:
   var dragging = false;
 
   async function down(event) {
-    await Tone.start();
+    pad.setPointerCapture(event.pointerId);
     dragging = true;
+    await Tone.start();
+    if (!dragging) return;
     var x = event.pageX;
     synth.triggerAttack(x);
     label.innerHTML = Math.round(x) + 'Hz';
@@ -406,6 +413,7 @@ Now your script section should look something like this:
 
   pad.addEventListener('pointerdown', down);
   pad.addEventListener('pointerup', up);
+  pad.addEventListener('pointercancel', up);
   pad.addEventListener('pointermove', move);
 </script>
 ```
@@ -434,6 +442,7 @@ For reference, here's my whole `index.html` file at the end of writing this:
       bottom: 0;
 
       background: black;
+      touch-action: none;
 
       display: flex;
       justify-content: center;
@@ -462,8 +471,10 @@ For reference, here's my whole `index.html` file at the end of writing this:
     var dragging = false;
 
     async function down(event) {
-      await Tone.start();
+      pad.setPointerCapture(event.pointerId);
       dragging = true;
+      await Tone.start();
+      if (!dragging) return;
       var x = event.pageX;
       synth.triggerAttack(x);
       label.innerHTML = Math.round(x) + 'Hz';
@@ -483,9 +494,10 @@ For reference, here's my whole `index.html` file at the end of writing this:
 
     pad.addEventListener('pointerdown', down);
     pad.addEventListener('pointerup', up);
+    pad.addEventListener('pointercancel', up);
     pad.addEventListener('pointermove', move);
   </script>
 </html>
 ```
 
-If you check out the "original" version I put at the top, you might notice a few differences—like pretty colors and a different sound. Check out my source code to see how I did those, and try adding some new features of your own!
+See the colors in the GIF at the top? Try changing the background color as you drag, or experiment with a different sound!

@@ -25,7 +25,7 @@ Have you ever played an RPG or text adventure game and thought that it would be 
 
 Let's begin!
 
-We're writing this in C#. [Set up a C# project](/guides/place-to-code/#c) first: it takes a few minutes, and gives you a `Program.cs` file to write your code in.
+We're writing this in C#. [Set up a C# project](/docs/place-to-code/#c) first: it takes a few minutes, and gives you a `Program.cs` file to write your code in.
 
 Replace everything in `Program.cs` with this:
 
@@ -39,26 +39,24 @@ class MainClass {
 }
 ```
 
-Start by adding these two lines under the first line of the file:
+Add `using System.Collections.Generic;` right under `using System;` so the file starts like this.
 
 ```csharp
 using System;
 using System.Collections.Generic;
-using System.Text;
 ```
 
-Without these two additional namespaces, a lot of what we're doing won't work.
+This lets us use `List<T>` to keep track of the choices.
 
 ## Choice Class
 
-Now, let's create a "Choice" [class](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/classes). Think of classes as blueprints, and by modifying the values in the blueprint, we can create objects. These objects will represent each of our choices, and we will link them together in order to create our dialogue tree.
+Now, let's create a "Choice" [class](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/classes). Think of classes as blueprints, and by modifying the values in the blueprint, we can create objects. These objects will represent each of our choices, and we will link them together in order to create our dialogue tree.
 
 Create the class under the main class, like so:
 
 ```csharp
 using System;
 using System.Collections.Generic;
-using System.Text;
 
 class MainClass {
   static void Main(string[] args)
@@ -124,7 +122,7 @@ public class Choice
 }
 ```
 
-Initialize the answer to the [constructor string](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/this), initialize choices as an empty list, and initialize connectionStrings as an empty list. The "this" part means that it will set the "answer" string outside of the constructor to the constructor's "answer."
+Initialize the answer to the [constructor string](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/this), initialize choices as an empty list, and initialize connectionStrings as an empty list. The "this" part means that it will set the "answer" string outside of the constructor to the constructor's "answer."
 
 That's all for this class!
 
@@ -185,7 +183,7 @@ Let's fully create our dialogue tree in the main function before working further
 ```csharp
 static void Main(string[] args)
 {
-  Choice choice1 = new Choice("You wonder into a cave.");
+  Choice choice1 = new Choice("You wander into a cave.");
   Choice choice2 = new Choice("You go further in.");
   Choice choice3 = new Choice("You exit the cave and walk away.");
 
@@ -200,9 +198,9 @@ static void Main(string[] args)
   Connect(choice2, choice5, "You look at the ground.");
   Connect(choice2, choice6, "You notice the spider.");
 
-  Connect(choice4, choice3, "You will find the enterence with your flashlight.");
-  Connect(choice5, choice3, "You will run back to the enterence.");
-  Connect(choice6, choice3, "You will stumble across the enterence.");
+  Connect(choice4, choice3, "You will find the entrance with your flashlight.");
+  Connect(choice5, choice3, "You will run back to the entrance.");
+  Connect(choice6, choice3, "You will stumble across the entrance.");
 }
 ```
 
@@ -211,7 +209,7 @@ Copy this code into your main function. It creates choices and connects them tog
 Let's break each part down:
 
 ```csharp
-Choice choice1 = new Choice("You wonder into a cave.");
+Choice choice1 = new Choice("You wander into a cave.");
 Choice choice2 = new Choice("You go further in.");
 Choice choice3 = new Choice("You exit the cave and walk away.");
 ```
@@ -238,9 +236,9 @@ Connect(choice2, choice4, "You take out your flashlight.");
 Connect(choice2, choice5, "You look at the ground.");
 Connect(choice2, choice6, "You notice the spider.");
 
-Connect(choice4, choice3, "You will find the enterence with your flashlight.");
-Connect(choice5, choice3, "You will run back to the enterence.");
-Connect(choice6, choice3, "You will stumble across the enterence.");
+Connect(choice4, choice3, "You will find the entrance with your flashlight.");
+Connect(choice5, choice3, "You will run back to the entrance.");
+Connect(choice6, choice3, "You will stumble across the entrance.");
 ```
 
 Then, we connect the choices we just made just like what we've done before. Later on you will have a better understanding of how it works and can add more choices and connections to create your own dialogue tree.
@@ -259,7 +257,7 @@ static void Main(string[] args)
 }
 ```
 
-Set a choice refrence called `head` and set it to `choice1`. This will be how we will track what choice we are on.
+Set a `Choice` reference called `head` and set it to `choice1`. This will be how we will track what choice we are on.
 
 ```csharp
 Choice head = choice1;
@@ -268,7 +266,7 @@ while (true)
 }
 ```
 
-Add this [while loop](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/while). This is where we will be running through the dialogue tree until we reach the end.
+Add this [while loop](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/while). This is where we will be running through the dialogue tree until we reach the end.
 
 ```csharp
 while (true)
@@ -307,7 +305,7 @@ while (true)
 }
 ```
 
-Create a [for loop](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/for) that will go through the choice's connections and print them out for the user. Then, increase the count, which shows the numbers of the choices.
+Create a [for loop](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/for) that will go through the choice's connections and print them out for the user. Then, increase the count, which shows the numbers of the choices.
 
 ## User Input
 
@@ -343,7 +341,7 @@ while(true)
 }
 ```
 
-Inside the while loop you just created, add an empty [try-catch](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/try-catch) statement. This will catch any errors that the user inputs such as invalid choices, which prevents our program from breaking.
+Inside the while loop you just created, add an empty [try-catch](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/try-catch) statement. This will catch any errors that the user inputs such as invalid choices, which prevents our program from breaking.
 
 ```csharp
 try
@@ -358,13 +356,13 @@ catch (Exception)
 }
 ```
 
-In the `try` block, we are taking in the user input and [parsing](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/types/how-to-convert-a-string-to-a-number) it into a string. Then we are setting the head to the input-1. Instead of the user inputting a zero for the first choice, they are inputting a one, so we need to account for this.
+In the `try` block, `int.Parse` converts the user's text into an integer. Our choices start at 1 on screen, but the list starts at index 0. So we use `input - 1` to look up the selected `Choice` and make it the new `head`.
 
 In the `catch` block, we are letting the user know that they inputted an invalid choice.
 
 ## Final Code
 
-You are done! Now go and customize the tree with your own options and expand upon it!
+Save `Program.cs` and type `dotnet run` in your project folder to try out the story. Now go and customize the tree with your own options and expand upon it!
 
 <img src="https://cdn.hackclub.com/01a2b487-d389-7df5-8bed-59648532ee8e/tumblr_m72q5gpfZ91rps25mo1_500.gif" width="380" alt="Snoopy Gif">
 
@@ -375,12 +373,11 @@ You are done! Now go and customize the tree with your own options and expand upo
 ```csharp
 using System;
 using System.Collections.Generic;
-using System.Text;
 
 class MainClass {
   static void Main(string[] args)
   {
-    Choice choice1 = new Choice("You wonder into a cave.");
+    Choice choice1 = new Choice("You wander into a cave.");
     Choice choice2 = new Choice("You go further in.");
     Choice choice3 = new Choice("You exit the cave and walk away.");
 
@@ -396,9 +393,9 @@ class MainClass {
     Connect(choice2, choice6, "You notice the spider.");
 
 
-    Connect(choice4, choice3, "You will find the enterence with your flashlight.");
-    Connect(choice5, choice3, "You will run back to the enterence.");
-    Connect(choice6, choice3, "You will stumble across the enterence.");
+    Connect(choice4, choice3, "You will find the entrance with your flashlight.");
+    Connect(choice5, choice3, "You will run back to the entrance.");
+    Connect(choice6, choice3, "You will stumble across the entrance.");
 
 
     Choice head = choice1;

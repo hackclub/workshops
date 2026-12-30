@@ -10,6 +10,7 @@ topics: ["Games"]
 category: "Minecraft"
 order: 13
 languages: ["GLSL"]
+ysws: lumen
 difficulty: intermediate
 time: "45 minutes"
 finish: false
@@ -77,7 +78,7 @@ void main() {
 }
 ```
 
-We're dividing the position of each vertex by half, making them go closer to the entity's origin.
+Dividing `gl_Position.xy` by two moves the vertices halfway toward the center of the screen, shrinking the sheep.
 
 <img alt="The red sheep at half its size" src="https://cdn.hackclub.com/01a2b4a6-b11e-7e7f-9322-9210bca43dcd/sheep-small.png" width="65%" />
 
@@ -88,13 +89,13 @@ flowchart TB
   opaque["gbuffers (opaque)"] --> deferred["deferred"] --> translucent["gbuffers (translucent)"] --> composite["composite"] --> final["final"]
 ```
 
-All G-Buffers are processed at once, merged, then put into `composite`. Because of that, we usually apply shadows, reflections, etc. from `composite` - because each g-buffer runs independently of one another!
+The g-buffer programs write to shared textures as Minecraft draws the scene. By the time `composite` runs, it can read those textures to apply effects like shadows and reflections.
 
 These programs are written in in **GLSL**. It works similar to C or C++ - with a few tweaks to make it specialized for shading! They run completely on the GPU, but are given data from Minecraft's game world via...
 
 ## Uniforms
 
-A **uniform** is a variable that stays constant during the execution of `main`. It's given by the CPU to the GPU - so, it can contain stuff like entity textures and their colors! Let's look at what uniforms we're given in `gbuffers_entity.fsh`.
+A **uniform** is a variable that stays constant during the execution of `main`. It's given by the CPU to the GPU - so, it can contain stuff like entity textures and their colors! Let's look at what uniforms we're given in `gbuffers_entities.fsh`.
 
 ```glsl
 uniform sampler2D gtexture; // the texture atlas for the entity
@@ -176,17 +177,17 @@ void main() {
 
 So - `lmcoord` is a vector that gives us the light levels. We have the light level emitted by blocks (torches, furnaces, etc...) in X, and the sky light level (decreases when we are e.g. in a cave) in Y.
 
-An important note is that `lmcoord` is in the range of `[0.033, 0.97]`, which isn't too useful - you can use this formula to make the range a more sane `[0.0, 1.0]`:
+The 16 light levels sit at the centers of the lightmap texels, from `1/32` to `31/32`. To map them to `[0.0, 1.0]` in the fragment shader, put the result in a new variable inside `main()`.
 
 ```glsl
-lmcoord = lmcoord / (30.0 / 32.0) - (1.0 / 32.0);
+vec2 lightLevels = (lmcoord - 1.0 / 32.0) / (30.0 / 32.0);
 ```
 
 ## Render targets
 
 We use render targets to transfer data between passes - mainly from `gbuffers` to `composite` and `final`.
 
-We have **10 different buffers** at our disposal, indexed 0 through 9. Each buffer stores 4 values for each pixel - RGBA, XYZW, whatever! We define what we'll be writing to with `RENDERTARGETS`:
+We'll use the first three [Iris color buffers](https://shaders.properties/current/reference/buffers/colortex/), `colortex0` through `colortex2`. By default each stores four values per pixel. We define what we'll be writing to with `RENDERTARGETS`:
 
 ```
 /* RENDERTARGETS: 0 */
@@ -230,5 +231,7 @@ layout(location = 1) out vec4 someOtherFancyVector; // writes to colortex7
 ```
 
 All numbers in render targets also **must** be between `0.0` and `1.0`, unless we explicitly change that (and affect performance). It's also recommended to always set the 4th component (the alpha) to `1.0`, so that the GPU doesn't mistakenly do any blending or skip writing.
+
+Undo the red tint, the change to `gl_Position`, and the torch preview so you start the lighting lesson with the template's original shaders.
 
 Next: [Minecraft shaders 4: lighting](/guides/minecraft-shaders-4-lighting/)

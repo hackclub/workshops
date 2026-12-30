@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["HTML", "JavaScript", "CSS"]
 difficulty: beginner
-time: "30 minutes"
+time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29d4e-44b2-71bb-8cfd-11b4ab9b626e/0unknown.png"
 imported: true
 last_checked: "2026-12-27"
@@ -30,7 +30,7 @@ You should have a basic understanding of:
 
 ## Setup
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 Your models need to be reachable by your phone later on, so an online editor or a page you put online works best.
 
@@ -76,7 +76,7 @@ First, we need to import a script people have made that shows 3D models and open
 
 The script gives us a Web Component called `model-viewer`. You can read more about it on [its website](https://modelviewer.dev). This Web Component allows us to display 3D models in the browser. In addition, it also works with AR on Android using ARCore and works with AR on IOS using ARKit.
 
-Inside the `body` tag we add the `model-viewer` Web Component which displays our 3D Model. Inside the `model-viewer` we have a button which will be displayed on compatible devies and will allow the user to see the object in AR (the `slot` and `ar-button` settings help display it). We use the classes `btn` and `btn-primary` as bootstrap gives the stylings for them.
+Inside the `body` tag we add the `model-viewer` Web Component which displays our 3D Model. Inside the `model-viewer` we have a button which will be displayed on compatible devices and will allow the user to see the object in AR (the `slot` and `ar-button` settings help display it). We use the classes `btn` and `btn-primary` as bootstrap gives the stylings for them.
 
 ```html
 <model-viewer
@@ -101,7 +101,7 @@ On the `model-viewer` we set some properties, here are what they each do:
 - `ar` Enables the use of AR on the model
 - `ar-modes` Lists the ways to open AR. The browser picks the first one the phone has: `webxr` and `scene-viewer` are for Android, `quick-look` is for iPhones and iPads
 - `shadow-intensity` Turns on shadows for the model
-- `loading` Loads the model immediatly (since it is "eager")
+- `loading` Loads the model immediately (since it is "eager")
 - `id` sets an id that we can use to access it from the JS and control its styling in the CSS
 
 You can learn about more properties of the model-viewer on their [documentation](https://modelviewer.dev/docs/).
@@ -180,7 +180,7 @@ Finally, we can set a default model by calling the `switchModel` function and sp
 switchModel('astronaut')
 ```
 
-To see it in AR, [put your page online](/guides/place-to-code/#put-your-page-online) and open it on a phone. The "See in AR" button only shows up on devices that can do it, so you won't see it on a computer.
+To see it in AR, [put your page online](/docs/place-to-code/#put-your-page-online) and open its HTTPS link directly in your phone’s browser. WebXR needs HTTPS, and some embedded previews block it. The "See in AR" button only shows up on devices that can do it, so you won't see it on a computer.
 
 ## TinkerCAD Models
 
@@ -223,5 +223,3 @@ Here are some things which you can do:
 2. Make a function that would switch the model randomly.
 
 3. Create an `Add` button, to add 3D models from the page itself.
-
-Once you have made your own hack of this project, share it in `#ship` channel on the HackClub slack, or dm it to me `@aadit`. I would love to see your cool project!

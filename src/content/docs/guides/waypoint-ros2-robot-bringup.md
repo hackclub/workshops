@@ -36,7 +36,7 @@ PI_HOST="cool-rover.local"
 ssh "$PI_USER@$PI_HOST"
 ```
 
-Install the ROS 2 repository and base tools by following [Set Up Ubuntu for ROS 2](https://waypoint.hackclub.com/reference/set-up-ubuntu-for-ros/) on the Pi, choosing the **robot** package list instead of the desktop list. Then install the packages your physical interfaces need:
+Install the ROS 2 repository and base tools by following [Set Up Ubuntu for ROS 2](/guides/ubuntu-setup-for-ros/) on the Pi, choosing the **robot** package list instead of the desktop list. Then install the packages your physical interfaces need:
 
 ```bash
 sudo apt update
@@ -92,7 +92,7 @@ Expected result:
 - `ros2 pkg executables` lists your motor, IMU, odometry, and autonomy commands
 - `ros2 launch ... --show-args` finds the launch file without using a path into `src/`
 
-If launch or config files are missing, return to [Create Your Workspace](https://waypoint.hackclub.com/guides/ros2-package-guide/workspace/) and confirm your `setup.py` installs `launch/`, `config/`, `urdf/`, `meshes/`, and RViz files as package data where appropriate.
+If launch or config files are missing, return to [Create Your Workspace](/guides/ros2-workspace-setup/) and confirm your `setup.py` installs `launch/`, `config/`, `urdf/`, `meshes/`, and RViz files as package data where appropriate.
 
 ## 5. Start Bringup With Motors Secured
 
@@ -168,7 +168,7 @@ Expected result:
 - `orientation_covariance[0]` is `-1.0` if your node does not publish a fused orientation
 - the publish rate is close to your configured rate
 
-Leave the robot still, then gently rotate it by hand. With bias values left at zero, a still gyro may have a small offset; turning the robot should change the matching gyro axis. Optional [gyro bias calibration](https://waypoint.hackclub.com/extras/gyro-bias-calibration/) can reduce that stationary offset after core bringup works. If messages never arrive, use `i2cdetect -y 1` again and inspect the I2C wiring and configured address.
+Leave the robot still, then gently rotate it by hand. With bias values left at zero, a still gyro may have a small offset; turning the robot should change the matching gyro axis. Optional [gyro bias calibration](/guides/waypoint-gyro-bias-calibration/) can reduce that stationary offset after core bringup works. If messages never arrive, use `i2cdetect -y 1` again and inspect the I2C wiring and configured address.
 
 ## 9. Check Each Motor Direction
 
@@ -205,15 +205,15 @@ The path will drift because the kit has no wheel encoders. Tune linear and angul
 
 Put the computer and robot on the same non-guest Wi-Fi network. ROS 2 nodes discover one another through DDS, so both sides need matching network settings.
 
-Choose one `ROS_DOMAIN_ID` between `0` and `101` for your robot. Use the same number in the robot's SSH terminal and the computer's Ubuntu terminal. Do not use a value someone else is using nearby.
+Stop the original bringup with `Ctrl+C` before changing domains. Choose one `ROS_DOMAIN_ID` between `0` and `101` for your robot. Use the same number in the robot's SSH terminal and the computer's Ubuntu terminal. Do not use a value someone else is using nearby.
 
 ```bash
 ROS_DOMAIN_ID_VALUE=37
 export ROS_DOMAIN_ID="$ROS_DOMAIN_ID_VALUE"
-export ROS_LOCALHOST_ONLY=0
+export ROS_AUTOMATIC_DISCOVERY_RANGE=SUBNET
 ```
 
-Source ROS and your workspace in each terminal before using ROS commands. A topic published under one domain is invisible to a terminal in another domain.
+Repeat those exports in every new terminal, including after restarting WSL. Source ROS and your workspace before using ROS commands. A topic published under one domain is invisible to a terminal in another domain.
 
 If your computer runs Windows 11 with WSL, enable mirrored networking before testing ROS discovery. In the Windows file `%USERPROFILE%\.wslconfig`, add:
 
@@ -235,14 +235,14 @@ Before starting RViz or teleop, test both directions with tiny string topics.
 ```bash
 source /opt/ros/jazzy/setup.bash
 export ROS_DOMAIN_ID="$ROS_DOMAIN_ID_VALUE"
-export ROS_LOCALHOST_ONLY=0
+export ROS_AUTOMATIC_DISCOVERY_RANGE=SUBNET
 ros2 topic pub /network_test_from_pi std_msgs/msg/String "{data: hello_from_pi}" -r 1
 ```
 
 ```bash
 source /opt/ros/jazzy/setup.bash
 export ROS_DOMAIN_ID="$ROS_DOMAIN_ID_VALUE"
-export ROS_LOCALHOST_ONLY=0
+export ROS_AUTOMATIC_DISCOVERY_RANGE=SUBNET
 ros2 topic echo /network_test_from_pi
 ```
 
@@ -256,7 +256,7 @@ ros2 topic pub /network_test_from_computer std_msgs/msg/String "{data: hello_fro
 ros2 topic echo /network_test_from_computer
 ```
 
-Only move on once both messages arrive. If discovery fails, first check the Wi-Fi network, domain number, `ROS_LOCALHOST_ONLY`, firewall settings, and whether both machines have working clocks:
+Only move on once both messages arrive. If discovery fails, first check the Wi-Fi network, domain number, `ROS_AUTOMATIC_DISCOVERY_RANGE`, firewall settings, and whether both machines have working clocks:
 
 ```bash
 timedatectl status
@@ -270,11 +270,11 @@ sudo apt install -y ros-jazzy-rmw-cyclonedds-cpp
 export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
 ```
 
-Restart the network test after setting it on both sides. ROS 2 supports multiple middleware implementations, and the [`RMW_IMPLEMENTATION` setting](https://docs.ros.org/en/jazzy/Installation/RMW-Implementations.html) selects the one a terminal uses.
+Run `ros2 daemon stop` on both sides and restart the network test. ROS 2 supports multiple middleware implementations, and the [`RMW_IMPLEMENTATION` setting](https://docs.ros.org/en/jazzy/Installation/RMW-Implementations.html) selects the one a terminal uses.
 
 ## 12. Use RViz From the Computer
 
-Run RViz on the development computer, *not the Pi.*
+Restart `ros2 launch "$PACKAGE_NAME" bringup.launch.py` on the Pi in the new domain with the wheels secured. Check the nodes again from the development computer, then run RViz there.
 
 ```bash
 WORKSPACE_NAME="cool_rover_ws"
@@ -306,13 +306,12 @@ sudo apt update
 sudo apt install -y ros-jazzy-teleop-twist-keyboard
 source /opt/ros/jazzy/setup.bash
 export ROS_DOMAIN_ID="$ROS_DOMAIN_ID_VALUE"
-export ROS_LOCALHOST_ONLY=0
+export ROS_AUTOMATIC_DISCOVERY_RANGE=SUBNET
 ros2 run teleop_twist_keyboard teleop_twist_keyboard \
-  --ros-args \
-  -p key_timeout:=0.6
+  --ros-args -p speed:=0.08 -p turn:=0.35
 ```
 
-Watch `/cmd_vel` in another terminal. Terminal keyboard input depends on the terminal's key-repeat behavior; `key_timeout` stops a stale held command after keyboard input stops, and the robot-side watchdog still stops the motors if teleop exits unexpectedly.
+Watch `/cmd_vel` in another terminal. Tap `i` for forward and press `k` to send zero. Releasing a key sends no stop message. Check that the motor watchdog stops the wheels after `command_timeout_s` without new commands.
 
 ```bash
 ROS_DOMAIN_ID_VALUE=37
@@ -327,7 +326,7 @@ Move to floor driving only after stand checks pass. Start with low speed limits 
 
 ## 14. Run Autonomy Last
 
-Only after manual movement, IMU, odometry, TF, and RViz all behave individually should you run the autonomy launch file. Begin with low speeds and a short routine. Watch the robot and `/cmd_vel`; stop immediately if its real behavior differs from your planned table. Do not start `bringup.launch.py` separately first; `auton.launch.py` already includes it.
+Only after manual movement, IMU, odometry, TF, and RViz all behave individually should you run the autonomy launch file. Begin with low speeds and a short routine. Watch the robot and `/cmd_vel`; stop immediately if its real behavior differs from your planned table. Stop teleop and the existing bringup with `Ctrl+C`. Run the next command on the Pi with the wheels secured. `auton.launch.py` already includes bringup.
 
 ```bash
 WORKSPACE_NAME="cool_rover_ws"
@@ -350,7 +349,7 @@ Teleop and autonomy should not publish at the same time unless you deliberately 
 
 - it sends an initial zero command before movement
 - each segment matches the route table in your README
-- `Ctrl+C` or node shutdown sends zero
+- the motor node sets its outputs to zero on shutdown
 - the robot-side watchdog stops the motors if autonomy stops publishing
 - the routine ends with zero output
 

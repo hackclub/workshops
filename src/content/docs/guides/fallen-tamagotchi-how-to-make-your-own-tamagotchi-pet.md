@@ -13,7 +13,7 @@ category: "Tamagotchi"
 order: 1
 languages: []
 difficulty: beginner
-time: "30 minutes"
+time: "5 minutes"
 build_next: [fallen-tamagotchi-setup]
 imported: true
 ---
@@ -42,7 +42,7 @@ Let's get started!
 <small>
   <em>
     This guide was originally written by
-    <a href="https://hackclub.enterprise.slack.com/team/U08R4Q9H8EB">@Tanuki</a> and modified by{' '}
+    <a href="https://hackclub.enterprise.slack.com/team/U08R4Q9H8EB">@Tanuki</a> and modified by
     <a href="https://hackclub.enterprise.slack.com/team/U083PK90X4G">@sophia</a>.
   </em>
 </small>

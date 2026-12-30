@@ -9,7 +9,7 @@ ysws: half-life
 topics: ["PCB", "Hardware"]
 category: "Parts to design with"
 languages: ["Arduino", "Python"]
-difficulty: beginner
+difficulty: intermediate
 time: "5 hours"
 finish: false
 imported: true

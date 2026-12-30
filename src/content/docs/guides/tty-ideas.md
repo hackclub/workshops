@@ -11,13 +11,13 @@ topics: [Terminal]
 category: "Terminal apps"
 tags: ["Project ideas", "Reference"]
 difficulty: beginner
-time: "30 minutes"
+time: "10 minutes"
 imported: true
 finish: false
 last_checked: 2026-12-19
 ---
 
-Pick one, change it, make it yours. Copying an idea one for one with no changes of your own is not enough, so add a twist.
+Pick one, change it, make it yours.
 
 ## A few hours
 
@@ -62,4 +62,4 @@ Pick one, change it, make it yours. Copying an idea one for one with no changes 
 
 - Choose a language you want to learn: Rust with ratatui, Go with Bubble Tea, Python with Textual, TypeScript with Ink or OpenTUI, C with ncurses.
 - Aim for something you can demo in one screenshot.
-- Make it installable from a package manager or a release binary, so reviewers can run it. See [start here](https://tty.hackclub.com/guides/start).
+- If you want friends to try it, give them an install command or a release binary.

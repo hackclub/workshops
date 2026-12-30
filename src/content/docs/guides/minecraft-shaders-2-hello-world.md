@@ -10,8 +10,9 @@ topics: ["Games"]
 category: "Minecraft"
 order: 12
 languages: ["GLSL"]
-difficulty: beginner
-time: "30 minutes"
+ysws: lumen
+difficulty: intermediate
+time: "45 minutes"
 finish: false
 imported: true
 ---
@@ -26,7 +27,9 @@ Clone your new repository (by doing `git clone <URL>` in your terminal *or* by c
 
 <img alt="The shader template open in a code editor" src="https://cdn.hackclub.com/01a2b4a6-7c97-7003-bb6b-b8aa9aef954b/vscode.png" width="100%" />
 
-Now, let's go run what we have now! Open up your terminal, and run `gradlew runShaderClient`. This will take a while, so feel free to make yourself a nice cup of tea - this will download Minecraft, Iris, Sodium, and all that jazz.
+The [template's build file](https://github.com/ascpixi/minecraft-shader-template/blob/master/build.gradle) uses Java 21. Install a [JDK 21](https://adoptium.net/temurin/releases/?version=21) and check `java -version` in a new terminal.
+
+Open your terminal in the folder containing `gradlew`. Run `./gradlew runShaderClient` on macOS or Linux, or `.\gradlew.bat runShaderClient` in Windows PowerShell. If the ZIP lost the executable bit, use `sh gradlew runShaderClient` on macOS or Linux. This will take a while, so feel free to make yourself a nice cup of tea - this will download Minecraft, Iris, Sodium, and all that jazz.
 
 <img alt="Minecraft's title screen" src="https://cdn.hackclub.com/01a2b4a6-8633-7029-b64c-690cf416d315/minecraft.png" width="65%" />
 
@@ -52,11 +55,11 @@ void main() {
 }
 ```
 
-Press `R` to reload your shader, and... woah, that's cool!
+Save the file, leaving out the `-` line and the `+` marker on the new line. Press `R` to reload your shader, and... woah, that's cool!
 
 <img alt="The same Minecraft world with inverted colors" src="https://cdn.hackclub.com/01a2b4a6-95d4-7107-91b8-664b5a3f8696/minecraft-inverted.png" width="65%" />
 
-Mess around with it - here's a few fancy tricks you can try:
+Mess around with it! Try each trick separately inside `main()` so the last one doesn't overwrite the others.
 
 ```glsl
   // Chromatic abberation
@@ -74,7 +77,7 @@ Mess around with it - here's a few fancy tricks you can try:
   color = vec4(texture(colortex0, texcoord).r, 0, 0, 0);
 ```
 
-Don't forget to hit `R` to reload your shader after your changes.
+Before the next chapter, restore `color = texture(colortex0, texcoord);` and hit `R` to reload your shader.
 
 Now that we got started with our shader, let's get in the weeds of how Minecraft renders stuff, and how we can make it *pretty*.
 

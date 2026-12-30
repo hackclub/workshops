@@ -13,8 +13,8 @@ topics: ["Hardware", "Terminal"]
 category: "Robotics"
 order: 1
 languages: [Bash]
-difficulty: beginner
-time: "30 minutes"
+difficulty: intermediate
+time: "30 minutes plus the download"
 imported: true
 finish: false
 ---
@@ -78,6 +78,8 @@ rosdep update
 ros-jazzy-ros-base does not install RViz, which is useful when the robot computer has limited memory or storage.
 
 ## Verify the installation
+
+If you chose the smaller robot package set, install the two demos for this check with `sudo apt install ros-jazzy-demo-nodes-cpp ros-jazzy-demo-nodes-py`. The desktop package already includes them.
 
 Every new terminal needs the ROS environment loaded. In the first terminal, run:
 

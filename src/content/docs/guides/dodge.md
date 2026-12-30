@@ -10,16 +10,17 @@ topics: [Games, Web]
 category: "Classic games"
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
-time: "1 hour"
+time: "1.5 hours"
 thumbnail: "https://cdn.hackclub.com/019e0322-96ba-7067-b5fc-8b46ad37d2c0/unknown-7__1_.png"
 imported: true
+changed: improved
 ---
 
 What you'll build:
 
 ![brown objects falling from the sky while dinosaur moves horizontally across the screen](https://cdn.hackclub.com/01a28fea-3645-7b90-8804-8d81936c5034/1final_demo.gif)
 
-This workshop should take around 1 hour and 15 minutes.
+This workshop should take around 1.5 hours.
 
 ---
 
@@ -27,7 +28,7 @@ In this workshop, we're going to build a simple, yet addictive, game using JavaS
 
 Previously when we've done web development, we've used HTML elements and things of that ilk to build what we see in the browser. Today we're going to do things a little differently and build our game using a new coding language, JavaScript, along with two great libraries called p5.js and p5.play.
 
-[p5.js](http://p5js.org/) is a library for making stuff in conjunction with the HTML canvas element. It is nothing more than JS code written to make commonly-desired functionality much more accessible. It is a JS port of Processing, a software for making pictures and visuals with code.
+[p5.js](https://p5js.org/) is a library for making stuff in conjunction with the HTML canvas element. It is nothing more than JS code written to make commonly-desired functionality much more accessible. It is a JS port of Processing, a software for making pictures and visuals with code.
 p5.play is another library, which itself uses p5.js, and adds easy-to-use functionality specifically tailored towards building games.
 
 ## Table of contents:
@@ -40,7 +41,7 @@ p5.play is another library, which itself uses p5.js, and adds easy-to-use functi
 
 ## Part I. Setup
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 Our project's code is going to be divided into two files: `index.html` (the HTML code) and `script.js` (the JavaScript code). The HTML file will tell the browser about the game's existence and how to display it on the page. The JavaScript file will tell the browser how to actually run the game.
 
@@ -53,7 +54,7 @@ First things first, clear the contents of your `index.html` and put the followin
     <title>Dodge</title>
   </head>
   <body>
-    <script src="https://cdn.jsdelivr.net/npm/p5@1.0.0/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/p5.min.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/molleindustria/p5.play@42cd19c3/lib/p5.play.js"></script>
   </body>
 </html>
@@ -70,14 +71,14 @@ Great, so now we have `index.html` and `script.js`. `index.html` is loading p5.j
     <title>Dodge</title>
   </head>
   <body>
-    <script src="https://cdn.jsdelivr.net/npm/p5@1.0.0/lib/p5.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.11.13/lib/p5.min.js"></script>
     <script src="https://cdn.jsdelivr.net/gh/molleindustria/p5.play@42cd19c3/lib/p5.play.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
 ```
 
-Now, save using the shortcut <kbd>Command</kbd>+<kbd>s</kbd> or <kbd>Ctrl</kbd>+<kbd>s</kbd> and open up live preview by clicking `Preview > Live Preview`. Right now it's just a blank page, but we'll be changing that soon enough ;)
+Now, save using the shortcut <kbd>Command</kbd>+<kbd>s</kbd> or <kbd>Ctrl</kbd>+<kbd>s</kbd> and open the page in your browser. Right now it's just a blank page, but we'll be changing that soon enough ;)
 
 ## Part II. The External JS File
 
@@ -105,7 +106,7 @@ function setup() {
 }
 ```
 
-[`createCanvas()`](http://p5js.org/reference/#p5/createCanvas) is a function that takes two arguments (two numbers for width and height, respectively) and creates an HTML canvas element (i.e., the thing that will house your project) of that size.
+[`createCanvas()`](https://p5js.org/reference/p5/createCanvas/) is a function that takes two arguments (two numbers for width and height, respectively) and creates an HTML canvas element (i.e., the thing that will house your project) of that size.
 
 Now we'll add something for the `draw()` function to do as well. Let's start by having it paint the background a dark blue color every frame.
 
@@ -115,9 +116,9 @@ function draw() {
 }
 ```
 
-`background()` is a function that sets the appearance of the background. Here we're using three arguments to define the red, green, and blue (RGB) values of a color, which will be the background color of our canvas. You can use `background` in some more ways, though, which are detailed in documentation [here](https://p5js.org/reference/#/p5/background).
+`background()` is a function that sets the appearance of the background. Here we're using three arguments to define the red, green, and blue (RGB) values of a color, which will be the background color of our canvas. You can use `background` in some more ways, though, which are detailed in documentation [here](https://p5js.org/reference/p5/background/).
 
-If you save and refresh live preview, you'll see that I've chosen this dark blue. You can experiment with the RGB values and choose your own background color.
+If you save and refresh the page, you'll see that I've chosen this dark blue. You can experiment with the RGB values and choose your own background color.
 
 Now that we've finished setting up, it's time to add the most important thing to our game: the player.
 
@@ -157,7 +158,7 @@ function draw() {
 }
 ```
 
-Save and refresh live preview to see your player!
+Save and refresh the page to see your player!
 
 It looks like it's cut off, though. Guess we have to adjust the y-position. Let's modify that in our initial creation of the player, in `setup()`.
 
@@ -190,7 +191,7 @@ Now that we've introduced motion into our game, it's time to put some restrictio
 
 ### Adding Controls
 
-We only want the player to move when we press the controls. p5.js gives us a way to detect when keys are being pressed, namely with the function `keyDown()`. This function takes an argument that represents a key. For our purposes, we'll be needing `LEFT_ARROW` and `RIGHT_ARROW`, which are [`keyCodes`](http://p5js.org/reference/#p5/keyCode) preset by p5.js to correspond to the left and right arrow keys, respectively.
+We only want the player to move when we press the controls. p5.play gives us a way to detect when keys are being pressed, namely with the function `keyDown()`. This function takes an argument that represents a key. For our purposes, we'll be needing `LEFT_ARROW` and `RIGHT_ARROW`, which are [`keyCodes`](https://p5js.org/reference/p5/keyCode/) preset by p5.js to correspond to the left and right arrow keys, respectively.
 
 Let's wrap the line we just wrote, about incrementing x-position by 1, in a conditional, so that it only happens on the condition that the right arrow key is pressed:
 
@@ -350,7 +351,7 @@ drawSprites()
 
 If we add this right under the line where we increment the position, we can see that now the enemy forms a sort of dashed barrier. This isn't very exciting, as we don't have to do much dodging. We could just leave our player in one spot and always avoid the enemy. To make things more interesting, we'll reset the x-position of the enemy each time it moves past the bottom. And to make it even more interesting, we'll randomize this value. So now there will be no premeditated escape possible!
 
-We can make use of the function `random()`, provided for us by p5.js. `random()` is a neat function that can accept different numbers of arguments. You can check out its documentation [here](http://p5js.org/reference/#p5/random).
+We can make use of the function `random()`, provided for us by p5.js. `random()` is a neat function that can accept different numbers of arguments. You can check out its documentation [here](https://p5js.org/reference/p5/random/).
 
 ```js
 enemy.position.y = enemy.position.y + 3
@@ -410,7 +411,7 @@ function gameOver() {
 }
 ```
 
-We're drawing a background for our game over screen, and then placing text over it. I'm sure you can guess what `textAlign(CENTER)` does, but [here's the documentation](http://p5js.org/reference/#p5/textAlign) for more detail. We've inserted the text "Game Over!" at the center of the screen using [`text()`](http://p5js.org/reference/#/p5/text). We run `fill("white")` before calling the `text()` function to tell p5 to draw the text as white.
+We're drawing a background for our game over screen, and then placing text over it. I'm sure you can guess what `textAlign(CENTER)` does, but [here's the documentation](https://p5js.org/reference/p5/textAlign/) for more detail. We've inserted the text "Game Over!" at the center of the screen using [`text()`](https://p5js.org/reference/p5/text/). We run `fill("white")` before calling the `text()` function to tell p5 to draw the text as white.
 
 Hm, looks like the `draw()` function just keeps on drawing the game, even after the game ends.
 
@@ -463,7 +464,7 @@ function gameOver() {
 
 And second, we have to detect the user's click and restart the game on detection.
 
-p5.js has a handy mechanism for this! There is a built-in function that will execute when a click is registered on the canvas, called [`mouseClicked`](http://p5js.org/reference/#p5/mouseClicked). We just have to define the body of this function and specify what to do when the user clicks.
+p5.js has a handy mechanism for this! There is a built-in function that will execute when a click is registered on the canvas, called [`mouseClicked`](https://p5js.org/reference/p5/mouseClicked/). We just have to define the body of this function and specify what to do when the user clicks.
 
 ```js
 function gameOver() {
@@ -558,7 +559,7 @@ We're providing the following images and have already uploaded them to an image 
 
 <br/>
 
-p5.js has a function called [`loadImage()`](http://p5js.org/reference/#p5/loadImage) that takes URL of an image as an argument and gives us a loaded image ready to be used. p5.play sprites have the method `addImage()` that we can give a loaded image to assign it to the sprite.
+p5.js has a function called [`loadImage()`](https://p5js.org/reference/p5/loadImage/) that takes URL of an image as an argument and gives us a loaded image ready to be used. p5.play sprites have the method `addImage()` that we can give a loaded image to assign it to the sprite.
 
 In addition to `setup()` and `draw()`, p5.js has a special function called `preload()`, which is run right when the page loads before `setup()`. `preload()` is generally used to load images and other resources (like sounds) into the game. Go ahead and declare `preload()` right before the `setup()` function.
 
@@ -709,13 +710,88 @@ Your game should now look pretty much identical to our target GIF. Rock on :punc
 
 Feel free to customize the enemy's rotation speed to make it faster/slower!
 
+Something not working? Compare your file with this one.
+
+<details>
+<summary>The whole script.js</summary>
+
+```js
+var player
+var playerImage
+var enemy
+var enemyImage
+var backgroundImage
+var isGameOver
+
+function preload() {
+  playerImage = loadImage('https://cdn.hackclub.com/01a28fea-3e16-75a0-b3a1-4ae0fed78e86/8prophet_orpheus.png')
+  enemyImage = loadImage('https://cdn.hackclub.com/01a28fea-4088-713a-ae33-fc85424bb69c/5asteroid.png')
+  backgroundImage = loadImage('https://cdn.hackclub.com/01a28fea-42bb-7a03-a3b6-d1bb61de0610/6background.png')
+}
+
+function setup() {
+  isGameOver = false
+  createCanvas(256, 256)
+  player = createSprite(width / 2, height - (playerImage.height / 2), 0, 0)
+  player.addImage(playerImage)
+  enemy = createSprite(width / 2, 0, 0, 0)
+  enemy.addImage(enemyImage)
+  enemy.rotationSpeed = 4.0
+}
+
+function draw() {
+  if (isGameOver) {
+    gameOver()
+  } else {
+    if (enemy.overlap(player)) {
+      isGameOver = true
+    }
+
+    background(backgroundImage)
+
+    if (keyDown(RIGHT_ARROW) && player.position.x < width - playerImage.width / 2) {
+      player.position.x += 2
+    }
+
+    if (keyDown(LEFT_ARROW) && player.position.x > playerImage.width / 2) {
+      player.position.x -= 2
+    }
+
+    enemy.position.y = enemy.position.y + 3
+
+    if (enemy.position.y > height) {
+      enemy.position.y = 0
+      enemy.position.x = random(5, width - 5)
+    }
+
+    drawSprites()
+  }
+}
+
+function gameOver() {
+  background(0)
+  textAlign(CENTER)
+  fill('white')
+  text('Game Over!', width / 2, height / 2)
+  text('Click anywhere to try again', width / 2, (3 * height) / 4)
+}
+
+function mouseClicked() {
+  if (isGameOver) {
+    isGameOver = false
+    player.position.x = width / 2
+    player.position.y = height - (playerImage.height / 2)
+    enemy.position.x = width / 2
+    enemy.position.y = 0
+  }
+}
+```
+
+</details>
+
 ## Part III. Publishing and Sharing
 
-You're done, yay! The game you made is live at the URL above the preview in the editor:
-
-![Click open in new tab button](https://cdn.hackclub.com/01a28fea-452a-7abf-899c-2bdf4ee6f219/4preview.gif)
-
-Don't forget to share a link to your beautiful creation on the Slack on the [`#ship`](https://hackclub.slack.com/messages/ship) channel!
+You're done, yay! If you want to share your game, [put the page online](/docs/place-to-code/#put-your-page-online) and send your friends the link.
 
 ## Part IV. Hacking
 
@@ -726,7 +802,7 @@ Don't forget to share a link to your beautiful creation on the Slack on the [`#s
 - Did you find it hard to restart the game because you had to switch from clicking to frantically mashing arrow keys to dodging the first enemy? Might it be better instead to use a key to restart the game? Or, might it be better to randomize the initial position to better your chances of survival? (Hint, we've already used the relevant functions in this workshop!)
 - Right now we have a dinosaur (our beloved mascot, Prophet Orpheus) that's avoiding asteroids in space. What if we made the game look like an RPG, where a hero is avoiding arrows that are being shot at them? Or something completely different? Good places to find free graphics for games are http://opengameart.org/ and http://makepixelart.com/. Make sure to give attribution to the creators though!
 
-Infinite possibilities await you! [p5.js documentation](http://p5js.org/reference/) is a great resource, and can help you fulfill all of your wildest ambitions for this game!
+Infinite possibilities await you! [p5.js documentation](https://p5js.org/reference/) is a great resource, and can help you fulfill all of your wildest ambitions for this game!
 
 **Examples:**
 
@@ -741,5 +817,5 @@ Thank you to the following people for making this workshop possible.
 
 - Lanea Zimmerman for the [Dirt Platformer Tiles](http://opengameart.org/content/dirt-platformer-tiles) tileset, which is used in the background image
 - The [Make Pixel Art](http://makepixelart.com) community for the asteroid graphic
-- [p5.js](http://p5js.org/) community, for porting Processing to JS
+- [p5.js](https://p5js.org/) community, for porting Processing to JS
 - Molleindustria, for the p5.play library

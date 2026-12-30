@@ -56,6 +56,8 @@ ROS interface definitions use a compact syntax:
 A message can contain other messages. That is why you will write fields like this:
 
 ```python
+from geometry_msgs.msg import Twist
+
 message = Twist()
 message.linear.x = 0.10
 ```
@@ -198,12 +200,17 @@ def generate_launch_description():
 
 The launch file uses the package share directory, so it will work on your computer and on the Raspberry Pi after `setup.py` installs `launch/` and `config/`.
 
-You will need these package dependencies once you use launch files and package-share lookup:
+Add the missing dependencies below to `package.xml` inside `<package>`. The first three support launch files. The rest are for the movement and IMU nodes you'll add next. Skip any already listed as `<depend>` or `<exec_depend>`.
 
 ```xml
 <exec_depend>ament_index_python</exec_depend>
 <exec_depend>launch</exec_depend>
 <exec_depend>launch_ros</exec_depend>
+<exec_depend>geometry_msgs</exec_depend>
+<exec_depend>nav_msgs</exec_depend>
+<exec_depend>sensor_msgs</exec_depend>
+<exec_depend>tf2_ros</exec_depend>
+<exec_depend>tf2_ros_py</exec_depend>
 ```
 
 Build and check the launch file:
@@ -224,4 +231,4 @@ Expected result: ROS finds the launch file from `install/`. You may still see ru
 > [!TIP]
 > The local odometry frame here is `odom`.
 
-Next: [Build movement nodes](https://waypoint.hackclub.com/guides/ros2-package-guide/driving/).
+Next: [Build movement nodes](/guides/waypoint-build-movement-nodes/).

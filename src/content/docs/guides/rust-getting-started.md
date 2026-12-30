@@ -8,17 +8,18 @@ source: "https://rust.resolution.hackclub.com/guides/getting-started"
 ysws: resolution
 topics: [Terminal]
 languages: ["Rust"]
-difficulty: beginner
-time: "2 hours"
+difficulty: intermediate
+time: "1 hour"
 finish: false
 imported: true
+changed: improved
 ---
 
 Install Rust, learn how projects are structured, and make a basic HN top story viewer.
 
 ---
 
-By the end of this series, you'll be able to make projects in Rust, understand the "Rust way of thinking" and the ecosystem behind it, and make something useful by yourself.
+By the end of this guide, you'll have made your first project in Rust, know the basics of the "Rust way of thinking", and be ready to make something useful by yourself.
 
 The below is an example of a "Hacker News" viewer tool. You should follow the tutorial and then **remix** it for a different API. Some examples:
 
@@ -44,7 +45,7 @@ If you are using macOS or Linux, then open the Terminal app and paste in the fol
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 ```
 
-If you're on Windows, visit [rustup.rs](http://rustup.rs/) and download and run the right installer for your computer.
+If you're on Windows, visit [rustup.rs](https://rustup.rs/) and download and run the right installer for your computer.
 
 ## Creating a new project
 
@@ -52,6 +53,7 @@ Now let's get onto the fun part! You'll want to start up your code editor, then 
 
 ```bash
 cargo new hn_cli
+cd hn_cli
 ```
 
 Let's see what we're doing here:
@@ -59,7 +61,7 @@ Let's see what we're doing here:
 - *Cargo* is the package management tool for Rust. It's the CLI you use when you want to create project, manage dependencies, run formatting and linting checks, and more.
 - We're creating a new *binary package* called "hn\_cli". This means that we're making an application rather than a library. Rust uses *snake\_case* for package names, hence the "hn\_cli" name.
 
-Now let's open the newly created "hn\_cli" folder and see its structure:
+Now let's open the newly created "hn\_cli" folder in the editor and see its structure:
 
 ```
 ❯ tree
@@ -139,7 +141,7 @@ Some common types you'll see:
 | `Vec<T>` | A growable list (like an array) |
 | `Option<T>` | A value that might or might not exist |
 
-*"What the heck is a <T>?"* you might ask. Good question! This is showing a *generic*, meaning that a `Vec` isn't just restricted to holding one type - for instance you can have a `Vec<String>` or `Vec<i32>` or even a `Vec<Vec<Vec<Option<i32>>>>`! Of course, you can't put an `i32` or some other non-`String` type into a `Vec<String>` - *all* values in the `Vec` need to have the same type as `T`.
+*"What the heck is a `<T>`?"* you might ask. Good question! This is showing a *generic*, meaning that a `Vec` isn't just restricted to holding one type - for instance you can have a `Vec<String>` or `Vec<i32>` or even a `Vec<Vec<Vec<Option<i32>>>>`! Of course, you can't put an `i32` or some other non-`String` type into a `Vec<String>` - *all* values in the `Vec` need to have the same type as `T`.
 
 ### Functions
 
@@ -297,7 +299,7 @@ struct Story {
 fn main() {
 ```
 
-Just a regular `fn main()` - nothing special needed! We're using reqwest's *blocking* client, which means our HTTP requests run synchronously. This keeps the code simple and straightforward. Rust does have async, and it's something we'll be using in future weeks, but to keep things simple, we won't be using it for now.
+Just a regular `fn main()` - nothing special needed! We're using reqwest's *blocking* client, which means our HTTP requests run synchronously. This keeps the code simple and straightforward. Rust does have async too, but to keep things simple, we won't be using it here.
 
 ### Fetching the top story IDs
 
@@ -361,7 +363,7 @@ You should see something like this:
 ```
 🔶 Top 10 Hacker News Stories
 
-1. Some Cool Article (mass points by someuser)
+1. Some Cool Article (256 points by someuser)
    https://example.com/article
 
 2. Show HN: My Cool Project (100 points by builder)
@@ -390,5 +392,5 @@ Let's recap what you covered:
 Want to keep going? Try extending your CLI with these:
 
 1. Show the comment count (`descendants` field) in the output.
-2. Let the user choose between top, new, best, ask, or show stories by passing a command-line argument. Check out [`std::env::args`](https://doc.rust-lang.org/std/env/fn.args.html) for reading arguments. Or better yet, [the `clap` library!](https://lib.rs/clap) We'll be using it in future weeks so getting a handle on it now would work wonders.
+2. Let the user choose between top, new, best, ask, or show stories by passing a command-line argument. Check out [`std::env::args`](https://doc.rust-lang.org/std/env/fn.args.html) for reading arguments. Or better yet, [the `clap` library!](https://lib.rs/clap) Lots of Rust tools are built with it, so it's worth getting to know.
 3. Replace `.expect()` with proper error handling using `Result` and the `?` operator. The [Error Handling chapter](https://doc.rust-lang.org/book/ch09-00-error-handling.html) of the Rust book is a great resource. You can also use libraries like [color\_eyre](http://lib.rs/color_eyre) for formatted errors.

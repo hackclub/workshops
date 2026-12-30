@@ -11,8 +11,8 @@ ysws: tty
 topics: [Terminal]
 category: "Terminal apps"
 tags: ["Advice", "Project ideas", "Reference"]
-difficulty: beginner
-time: "30 minutes"
+difficulty: intermediate
+time: "15 minutes"
 imported: true
 finish: false
 last_checked: 2026-12-19

@@ -15,17 +15,20 @@ difficulty: beginner
 time: "30 minutes"
 finish: false
 imported: true
+changed: improved
 ---
 
 > You can follow along in [this editor](https://blot.hackclub.com/editor?guide=square-disarray).
 
-Let's something like draw this:
+Let's draw something like this!
 
 <img alt="square disarray" src="https://cdn.hackclub.com/01a2b487-b7d7-7ba7-a81c-cedbba1f0b49/0260524306-bcaf04e7-a00e-4f98-aaed-01eeebf2c79c.webp" width="50%"/>
 
+Georg Nees, a pioneer of digital art, made a famous picture like this called *Schotter*, or *Cubic Disarray*, in the 1960s. A computer worked out where every square goes: the rows start out neat, and then the squares tumble more and more. In his picture the mess grows towards the bottom. In ours it grows towards the right.
+
 # Setting Up Workarea
 
-Let's start by centering the drawing we'll make in the document.
+Let's start by centering the drawing we'll make in the document. Put all the drawing code you'll add below `const finalLines = [];` and above the call to `bt.bounds`. Keep the centering and `drawLines` code at the end.
 
 ```js
 /*
@@ -99,7 +102,7 @@ bt.join(finalLines, rect(10, 10)); // here is the new line
 
 # Make a Grid
 
-First we'll make a row. Start with a lot of squares.
+First we'll make a row. Replace `bt.join(finalLines, rect(10, 10));` with the code below. Each new loop in this section replaces the previous one.
 
 ```js
 const gridWidth = 10
@@ -112,7 +115,7 @@ for (let i = 0; i < gridWidth; i++) {
 
 <img alt="Many squares drawn on top of each other, which look like one square" src="https://cdn.hackclub.com/01a29d45-ba92-7054-90ef-d05cb3f309f4/df700565-f80b-434b-ae92-1b6a4ecbc36b.png" width="50%"/>
 
-We can't see any change because they are on top of eachother! Space them out.
+We can't see any change because they are on top of each other! Space them out.
 
 <img alt="Three squares in a row with space between them" src="https://cdn.hackclub.com/01a29d45-bb25-7d52-8b66-189151f64bd8/367f376f-a903-44ec-8e31-db7e8090782b.png" width="50%"/>
 
@@ -147,7 +150,7 @@ for (let i = 0; i < 3; i++) {
 
 </details>
 
-To make it a grid add another loop.
+To make it a grid add another loop. Replace the section starting at `const squareWidth` with the following.
 
 <img alt="A grid of three by three squares" src="https://cdn.hackclub.com/01a29d45-bc7a-747f-af18-7f93683fa07c/9b0fea0d-2b04-492b-9c3e-018bde669099.png" width="50%"/>
 
@@ -209,7 +212,7 @@ for (let i = 0; i < 10; i++) {
 
 </details>
 
-Scale the randomness with the x location.
+Scale the randomness with the x location. Replace just the second `bt.translate` call, the one under `// randomness added here`.
 
 <img alt="The grid with squares that move more the further right they are" src="https://cdn.hackclub.com/01a29d45-be46-7ec7-a02f-b0fa3db2a405/fb392a9b-4ec8-4eec-9f1f-035d67c4ea50.png" width="50%"/>
 
@@ -222,7 +225,7 @@ bt.translate(square, [(bt.randInRange(-1, 1) * i) / 6, (bt.randInRange(-1, 1) * 
 
 </details>
 
-Now rotate each square in a similar manner.
+Now rotate each square in a similar manner. Add this line just before `bt.join(finalLines, square);`.
 
 <img alt="The grid with squares that also rotate more towards the right" src="https://cdn.hackclub.com/01a29d45-bebd-7b8a-b3a2-6bae25a39e63/1a0902f1-084d-4651-a188-c1dbe6995289.png" width="50%"/>
 
@@ -235,10 +238,63 @@ bt.rotate(square, bt.randInRange(-1, 1) * 2 * i)
 
 </details>
 
-And that's our piece!
+And that's our piece! Here's the whole program, to compare with yours.
+
+<details>
+<summary>The whole program</summary>
+
+```js
+const width = 120;
+const height = 120;
+
+setDocDimensions(width, height);
+
+const finalLines = []; // we will put our shapes here
+
+function rect(w, h) {
+  return [
+    [
+      [-w/2, h/2],
+      [w/2, h/2],
+      [w/2, -h/2],
+      [-w/2, -h/2],
+      [-w/2, h/2],
+    ]
+  ]
+}
+
+const squareWidth = 10
+const squareHeight = 10
+
+for (let i = 0; i < 10; i++) {
+  for (let j = 0; j < 10; j++) {
+    const square = rect(squareWidth, squareHeight);
+    bt.translate(square, [squareWidth * i, squareHeight * j]);
+
+    // the further right, the messier
+    bt.translate(square, [(bt.randInRange(-1, 1) * i) / 6, (bt.randInRange(-1, 1) * i) / 6])
+    bt.rotate(square, bt.randInRange(-1, 1) * 2 * i)
+
+    bt.join(finalLines, square);
+  }
+}
+
+// move the drawing to the center of the document
+const finalLinesBounds = bt.bounds(finalLines);
+bt.translate(
+  finalLines,
+  [ width / 2, height / 2 ],
+  finalLinesBounds.cc
+);
+
+drawLines(finalLines);
+```
+
+</details>
 
 # Extensions
 
+- Can you make the mess grow towards the bottom, like Georg Nees did?
 - Can you adjust transformations based on x and y?
 - Can you add scale to the transformations?
 - Can you change the rectangle sizes?

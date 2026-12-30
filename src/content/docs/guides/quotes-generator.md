@@ -9,18 +9,19 @@ source: "https://workshops.hackclub.com/quotes_generator/"
 license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["JavaScript"]
-difficulty: beginner
-time: "1 hour"
+difficulty: intermediate
+time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fef-c1cf-7db5-aed3-e27e874c3911/0quotes-generator.png"
 imported: true
-last_checked: "2026-12-19"
+last_checked: 2026-12-30
+changed: improved
 ---
 
 In this workshop, we'll build a random quotes generator in React that fetches its quotes from an API. By the end, you'll have handled API data in React and used two React Hooks, `useState` and `useEffect`.
 
-[![Quotes Generator](https://cdn.hackclub.com/01a28fef-a942-7f8b-8358-9bfd8d659a31/0image.png)](https://rzfit.csb.app/)
+![Quotes Generator](https://cdn.hackclub.com/01a28fef-a942-7f8b-8358-9bfd8d659a31/0image.png)]
 
-Here's the [source code](https://codesandbox.io/s/random-quotes-generator-rzfit).
+Here's the [original source code](https://codesandbox.io/s/random-quotes-generator-rzfit). This version uses a different quotes API.
 
 ## What you will build
 
@@ -28,8 +29,8 @@ A single page with a title, a random quote, the quote's author (or "Anonymous" w
 
 ## What you need
 
-- Some basic React knowledge. The guide suggests following the [Next.js starter workshop](https://workshops.hackclub.com/nextjs_starter/) first. If you get stuck, ask in the [Hack Club Slack](https://hackclub.com/slack/).
-- A free [CodeSandbox](https://codesandbox.io) account. CodeSandbox is an online code editor for React, and you'll use it to write the code. Create an account so your project is saved.
+- Some basic React knowledge. New to it? Follow [Starting with Next.js](/guides/nextjs-starter/) first. If you get stuck, ask in the [Hack Club Slack](https://hackclub.com/slack/).
+- A browser. We'll use [Vite's React starter](https://vite.new/react) on StackBlitz. Sign in if you want to save your copy.
 
 Some words used in this guide:
 
@@ -40,19 +41,24 @@ Some words used in this guide:
 
 ## Step 1: Set up the starter code
 
-1. Open the [starter code](https://codesandbox.io/s/quotesgeneratorstartercode-29ffd). Press **`ctrl+s`** / **`cmd+s`** to fork it into your own copy.
-2. Look at the project. There are two main folders and a `package.json` file. You can ignore `package.json` for now.
-   - `public/` holds the HTML file and assets. You won't change anything here.
-   - `src/` holds your JavaScript and CSS. `index.js` renders your React code, and `style.css` is already written for you.
-3. Open `App.js`. It currently renders `Hello World`. You will write all the code in the `App` component, since this project is small enough not to need separate components.
+1. Open the [React starter](https://vite.new/react) and wait for the preview. `src/main.jsx` already renders the `App` component.
+2. Empty `src/index.css`. Create `src/styles.css` for the styles below. You can change the colors later.
+3. Replace the contents of `src/App.jsx` with the code in Step 2.
 
-You should see "Hello World" in the preview window.
+```css
+body { font: 1.2rem system-ui; margin: 2rem; background: #eee; }
+.App { max-width: 32rem; margin: 10vh auto; padding: 2rem; background: white; }
+.author { text-align: right; }
+.button { padding: .75rem 1rem; cursor: pointer; }
+```
 
 ## Step 2: Build the basic UI
 
-Replace the `App` component's `return` with this markup:
+Here's our first version of `App.jsx`.
 
 ```jsx
+import "./styles.css";
+
 export default function App() {
   return (
     <div className="App">
@@ -75,17 +81,15 @@ Your page should look like this:
 
 ## Step 3: Fetch quotes from the API
 
-The API is `https://type.fit/api/quotes`. If you open that link in a browser, you'll see a JSON file full of quotes.
+Open [DummyJSON's quotes API](https://dummyjson.com/quotes). Look for the `quotes` array inside the JSON object. Each entry contains a `quote` and an `author`.
 
-![A page of JSON, where every quote has a text and an author](https://cdn.hackclub.com/01a2b631-c730-7401-b523-de7737964f24/0image.png)
-
-1. At the top of `App.js`, import `useState` and store the URL in a constant. A `const` value never changes after it's set.
+1. At the top of `App.jsx`, import `useState` and store the URL in a constant. A `const` value never changes after it's set.
 
    ```jsx
    import React, { useState } from "react";
    import "./styles.css";
 
-   const url = "https://type.fit/api/quotes";
+   const url = "https://dummyjson.com/quotes";
 
    export default function App() {
      const [quotes, setQuotes] = useState({}); // starts as an empty object
@@ -93,13 +97,14 @@ The API is `https://type.fit/api/quotes`. If you open that link in a browser, yo
    }
    ```
 
-2. Inside `App`, write an `async` function named `getQuotes`. An `async` function returns a promise, a value that will arrive later. Inside it, `await` pauses until the promise finishes, so you can use the result on the next line. You can only use `await` inside an `async` function. A `try` / `catch` block lets you handle errors from the request. Learn more about [async and await](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await).
+2. Inside `App`, write an `async` function named `getQuotes`. An `async` function returns a promise, a value that will arrive later. Inside it, `await` pauses until the promise finishes, so you can use the result on the next line. Here, `async` lets you use `await` inside `getQuotes`. A `try` / `catch` block lets you handle errors from the request. Learn more about [async and await](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await).
 
    ```jsx
    async function getQuotes() {
      try {
        const res = await fetch(url);
-       const data = await res.json();
+       if (!res.ok) throw new Error(`Request failed (${res.status})`);
+       const { quotes: data } = await res.json();
        setQuotes(data);
      } catch (err) {
        console.log(err);
@@ -107,31 +112,30 @@ The API is `https://type.fit/api/quotes`. If you open that link in a browser, yo
    }
    ```
 
-   `fetch` requests the URL and gives back a response. That response isn't usable as data yet, so `res.json()` converts it to JSON. `setQuotes` stores the result in state. If anything fails, `catch` logs the error to the console.
+   `fetch` gives us a response. `res.json()` reads the JSON and turns it into a JavaScript object. We pull out its `quotes` array and store it in state. If the request fails, `catch` logs the error.
 
-3. The response is a long array of hundreds of quote objects, but the page only needs one. Create a helper outside the component that returns a random index:
+3. The page needs one quote. Outside the component, write a helper that takes an array and returns a random index.
 
    ```jsx
-   const randomNo = () => Math.floor(Math.random() * data.length);
+   const randomNo = (data) => Math.floor(Math.random() * data.length);
    ```
 
    `Math.random()` returns a number from 0 up to, but not including, 1. Multiplying by `data.length` and rounding down gives an index from `0` through `data.length - 1`. Arrays start at index `0`, so adding `1` could point past the end.
 
-   This helper reads `data`, which is defined inside `getQuotes`, so the browser will complain that `data` is undefined. Fix this by declaring `let data;` above `randomNo` and changing `const data` to plain `data = ...` inside `getQuotes`. Then store one random object:
+   Pass the array into `randomNo` from inside `getQuotes`. Replace `setQuotes(data)` with this line so the state holds one object.
 
    ```jsx
-   setQuotes(data[randomNo()]);
+   setQuotes(data[randomNo(data)]);
    ```
 
-   Each object has a `text` and an `author`. Your code so far:
+   Your code so far should look like this.
 
    ```jsx
    import React, { useState } from "react";
    import "./styles.css";
 
-   const url = "https://type.fit/api/quotes";
-   let data;
-   const randomNo = () => Math.floor(Math.random() * data.length);
+   const url = "https://dummyjson.com/quotes";
+   const randomNo = (data) => Math.floor(Math.random() * data.length);
 
    export default function App() {
      const [quotes, setQuotes] = useState({});
@@ -139,8 +143,9 @@ The API is `https://type.fit/api/quotes`. If you open that link in a browser, yo
      async function getQuotes() {
        try {
          const res = await fetch(url);
-         data = await res.json();
-         setQuotes(data[randomNo()]);
+         if (!res.ok) throw new Error(`Request failed (${res.status})`);
+         const { quotes: data } = await res.json();
+         setQuotes(data[randomNo(data)]);
        } catch (err) {
          console.log(err);
        }
@@ -157,11 +162,11 @@ The API is `https://type.fit/api/quotes`. If you open that link in a browser, yo
    }
    ```
 
-   You can check the stored data in React DevTools, which appears next to the console in CodeSandbox. Before the random pick, the state holds the whole array.
+   Nothing calls `getQuotes` yet, so you'll still see the placeholder text.
 
 ## Step 4: Load a quote when the page opens
 
-Use `useEffect` to call `getQuotes()` once, when the component first appears. Pass an empty dependency array (`[]`) so it doesn't run again on every render. Import `useEffect` too:
+Use `useEffect` to call `getQuotes()` when the component first appears. The empty dependency array (`[]`) keeps it from running on every render. React's Strict Mode may run the effect twice during development. Update the React import too.
 
 ```jsx
 import React, { useState, useEffect } from "react";
@@ -175,11 +180,12 @@ export default function App() {
     getQuotes();
   }, []);
   // Rest of the code
+}
 ```
 
-Learn more about [`useEffect`](https://medium.com/javascript-in-plain-english/react-hooks-how-to-use-useeffect-ecea3e90d84f).
+Learn more about [`useEffect`](https://react.dev/reference/react/useEffect).
 
-You should see a random quote appear as soon as the page loads.
+In your browser's Network tab you should see a request to `/quotes`. Let's display the result next.
 
 ## Step 5: Show the quote and author
 
@@ -189,7 +195,7 @@ Change the markup so it displays the values in state:
 return (
   <div className="App">
     <h1 className="title">Quotes Generator</h1>
-    <p className="quotes">{quotes.text}</p>
+    <p className="quotes">{quotes.quote}</p>
     <p className="author">- {quotes.author ? quotes.author : "Anonymous"}</p>
     <button className="button">New Quote</button>
   </div>
@@ -210,15 +216,14 @@ Add an `onClick` handler to the button:
 
 Each click calls `getQuotes()`, which stores a new random quote in state. The state change re-renders the component with the new quote.
 
-You should see a different quote each time you click "New Quote". Here is the full final code:
+Each click makes a fresh random pick, so you may get the same quote twice. Here is the full final code.
 
 ```jsx
 import React, { useEffect, useState } from "react";
 import "./styles.css";
 
-const url = "https://type.fit/api/quotes";
-let data;
-const randomNo = () => Math.floor(Math.random() * data.length);
+const url = "https://dummyjson.com/quotes";
+const randomNo = (data) => Math.floor(Math.random() * data.length);
 
 export default function App() {
   const [quotes, setQuotes] = useState({});
@@ -230,8 +235,9 @@ export default function App() {
   async function getQuotes() {
     try {
       const res = await fetch(url);
-      data = await res.json();
-      setQuotes(data[randomNo()]);
+      if (!res.ok) throw new Error(`Request failed (${res.status})`);
+      const { quotes: data } = await res.json();
+      setQuotes(data[randomNo(data)]);
     } catch (err) {
       console.log(err);
     }
@@ -240,7 +246,7 @@ export default function App() {
   return (
     <div className="App">
       <h1 className="title">Quotes Generator</h1>
-      <p className="quotes">{quotes.text}</p>
+      <p className="quotes">{quotes.quote}</p>
       <p className="author">- {quotes.author ? quotes.author : "Anonymous"}</p>
       <button className="button" onClick={getQuotes}>
         New Quote
@@ -277,15 +283,3 @@ Other Hack Clubbers have built:
 2. [Aaryan Porwal](https://codesandbox.io/s/quotesgenerator-sdqkm)
 3. Jason Antwi-Appah, with a food suggestion app that uses a food API.
 
-## Share your project
-
-Share your creation with other people. Slack is the best place to reach the worldwide Hack Club community:
-
-1. In a new tab, open [the Hack Club Slack signup](https://slack.hackclub.com/) and follow the directions to sign up.
-2. Post the link to the [`#ship`](https://hackclub.slack.com/messages/ship) channel and ping me!
-
-PS. I'm `@fayd` on Slack.
-
----
-
-For a Python server version of this project, try the [KanyeRest Quote Generator](/guides/kanye-rest-quote-generator/), a separate workshop by s1ntaxe770r using Flask, Jinja templates, and CSS.

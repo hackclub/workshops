@@ -26,7 +26,7 @@ At the end of this workshop, you will be able to make 3D models like this one:
 
 This workshop requires a very basic knowledge of the following languages: HTML & JS. Don’t worry if you get stuck at some point in the workshop, everything is explained the best way for you to understand!
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## HTML part
 
@@ -123,7 +123,7 @@ ws.updateRenderGraph()
 
 This code updates and render your Zdog illustration that was declared in the first variable, so make sure to write the correct name in.
 
-Now let's click on the **Run** button to see what happens…
+Save your files and refresh the page to see what happens…
 
 ![Render image](https://cdn.hackclub.com/01a28fe6-f014-76b9-99d3-679a6bee8846/0image.png)
 
@@ -149,15 +149,13 @@ animateModel()
 Explanation:
 
 1. We just created a function that will make the 3D model rotate, you can name this function to whatever you want.
-2. `rotate.x` and `rotate.y` set’s the velocity to the rotation of the model:
-    - The cube will move up and down depending on the given value (- or +, respectively)
-    - The cube will move to the right and to the left depending on the given value (- or +, respectively)
+2. `rotate.x` and `rotate.y` are angles. Adding `0.01` radians to each one every frame turns the cube around both axes.
 
 3. `ws.updateRenderGraph()` updates and render your Zdog illustration that was declared in the first variable, make sure to write the correct name in.
-4. `requestAnimationFrame(animatemodel)` this is like a loop, basically it makes the model rotates every time by creating frames.
+4. `requestAnimationFrame(animateModel)` asks the browser to call our function again for the next frame.
 5. `animateModel()` calls the function.
 
-Now you can click on run again!
+Save and refresh the page again!
 
 ![Animated model](https://cdn.hackclub.com/01a28fe6-f5b0-726e-ae8a-4d7d6402a326/0screen_recording_2020-10-03_at_7.31.47_pm.gif)
 
@@ -191,7 +189,7 @@ And add a background color for our project in the `style.css` file.
 }
 ```
 
-After that, let's go back to the `script.js` file and change the `element` selected by Zdog from `.template` to `.hackclub` and add the `dragRotate` property with the value set to `true` so we can rotate our creation.
+After that, let's go back to the `script.js` file and change the `element` selected by Zdog from `.model` to `.hackclub` and add the `dragRotate` property with the value set to `true` so we can rotate our creation.
 
 ```js
 const ws = new Zdog.Illustration({

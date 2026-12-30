@@ -12,20 +12,18 @@ license: none
 ysws: raspapi
 topics: [Web]
 languages: ["TypeScript", "SQL", "Bash"]
-difficulty: beginner
+difficulty: intermediate
 time: "1 hour"
 imported: true
-last_checked: 2026-12-19
+last_checked: 2026-12-30
+changed: improved
 ---
 
+It's time to build an API with TypeScript! Before we get started, make sure you've [installed](https://bun.com/docs/installation) `bun`. You can use `node`, but `bun` is lighter & is easier to work with in my experience.
 
-:::note[First written for RaspAPI]
-RaspAPI was a Hack Club program that has ended, so its points, tiers and prizes no longer apply. The guide itself still works.
-:::
+You'll also need a free [Cloudflare account](https://dash.cloudflare.com/sign-up), because your API and its database will live there. You can build and test most of it on your own computer first.
 
-It's time to build an API with Typescript! Before we get started, make sure you've [installed](https://bun.com/docs/installation) `bun`. You can use `node`, but `bun` is lighter & is easier to work with in my experience.
-
-To start off, let's create a new project with `bun create hono@latest`. One of the best parts of `hono` is how easy it is to deploy - I would suggest picking `cloudflare-workers` for ease of deployment later, but any of the other options work as well! After that's done, open up `src/index.ts`. You should see the following there:
+Run `bun create hono@latest`, choose the `cloudflare-workers` template and install its dependencies with Bun. The database steps below use Workers and D1. Change into the new project directory and open `src/index.ts`. You should see something like this:
 
 ```typescript
 import { Hono } from "hono";
@@ -39,13 +37,13 @@ app.get("/", (c) => {
 export default app;
 ```
 
-Let's test it out! Run it with `bun dev`, and you'll get a nice clean port to run it on (localhost:8788 if you're using Cloudflare Workers' Wrangler).
+Run `bun dev` and open the address printed by [Wrangler](https://developers.cloudflare.com/workers/get-started/guide/), usually `http://localhost:8787`. If the terminal shows a different port, use that in the examples below. You should see “Hello Hono!”.
 
 To add more routes, just add more `app.get()`, `app.post()`, etc. calls:
 
 ```typescript
 app.get("/hello", (c) => {
-  return c.json({ message: "Hello, RaspAPI!" });
+  return c.json({ message: "Hello, Hono!" });
 });
 
 app.post("/echo", async (c) => {
@@ -99,14 +97,14 @@ app.post("/eatbeans", async (c) => {
 
 ## CORS
 
-CORS, by defaults, prevents your API from being invoked from other browsers. If you'd like to allow this API to be used in the browser by other websites, make sure to configure this to allow it.
+If your frontend runs at a different origin, the browser needs permission to read the API’s responses. Put the import with the other imports and register [Hono’s CORS middleware](https://hono.dev/docs/middleware/builtin/cors) immediately after creating `app`, **before the routes**. Set `origin` to the address serving your frontend. CORS does not authenticate callers.
 
 ```typescript
 import { cors } from "hono/cors";
 
 app.use(
   cors({
-    origin: "*", // customize this to only allow certain domains!
+    origin: "http://localhost:5173", // replace with your frontend’s origin
   }),
 );
 ```
@@ -174,7 +172,7 @@ If you know SQL, the de facto language used to query databases, you'll understan
 
 ## Database schema
 
-Now, if you navigate to `http://localhost:8788/reminders`, you'll see... an `Internal Server Error`! This is because we didn't tell the database what types to expect beforehand, so it has no idea what a "reminder" is. We must first define a _schema_, which informs the database of the _tables_, or types, that will be stored.
+Now, if you navigate to `http://localhost:8787/reminders`, you'll see... an `Internal Server Error`! This is because we didn't tell the database what types to expect beforehand, so it has no idea what a "reminder" is. We must first define a _schema_, which informs the database of the _tables_, or types, that will be stored.
 
 Create a text file called `init.sql` and write the following:
 
@@ -186,11 +184,11 @@ CREATE TABLE IF NOT EXISTS reminders (
 );
 ```
 
-This creates a table called `reminders` with three fields: `id`, `text`, and `due_at`. Now, run this command to apply thie schema to the database: `bunx wrangler d1 execute MY_DB --local --file init.sql`.
+This creates a table called `reminders` with three fields: `id`, `text`, and `due_at`. Now, run this command to apply the schema to the database: `bunx wrangler d1 execute MY_DB --local --file init.sql`.
 
 > The `--local` in the command means to execute on the local copy of the database, which is created automatically by Wrangler to streamline development. The `--remote` command, which we'll use later, runs the script on the actual database on Cloudflare's servers.
 
-Now if you refresh your browser, you should see an empty array! If you make a POST request to `http://localhost:8788/reminders` with a JSON body like `{"text": "do homework", "due_at": 1774944592}`, you'll see your newly created reminder in your browser when you refresh again. (You can use cURL, Python, or any other tool to make the request.)
+Now if you refresh your browser, you should see an empty array! If you make a POST request to `http://localhost:8787/reminders` with a JSON body like `{"text": "do homework", "due_at": 1774944592}`, you'll see your newly created reminder in your browser when you refresh again. (You can use cURL, Python, or any other tool to make the request.)
 
 ## Testing your API
 
@@ -214,12 +212,10 @@ Now, just run `bun test` to see how they do!
 
 ## Deploying
 
-Cool. Let's get our API out there now!
+Keep this example local unless you want a public demo. Anyone with the URL can read and create reminders. Use only test data. For a public demo, make sure your remote database is set up and deploy the Worker:
 
 ```bash
 bun run deploy
 ```
 
-Log in, follow the steps, and that's it. It'll give you a URL where it's deployed, no need to go through any other deployment steps. Also, remember to run `bunx wrangler d1 execute MY_DB --remote --file init.sql --yes` to update your production database with your newest schema.
-
-The RaspAPI requirements no longer apply, since that program has ended.
+Follow Wrangler’s login prompts. Apply the schema to the remote database with `bunx wrangler d1 execute MY_DB --remote --file init.sql`. Check the database name before confirming. Open `/reminders` at the deployed URL to verify that it returns a list.

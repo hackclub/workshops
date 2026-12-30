@@ -9,11 +9,12 @@ topics: ["Software"]
 category: "Graphics and art"
 languages: ["GLSL", "C"]
 difficulty: advanced
-time: "60 minutes"
+time: "1.5 hours"
 thumbnail: "https://cdn.hackclub.com/01a28feb-7904-706c-a845-d166c5bd85fe/00render-min.gif"
 imported: true
 slides: "https://www.figma.com/proto/KTFep6bY1tTuoI72RPVKrJ/GLSL-Fractals?page-id=0%3A1&node-id=103-2&scaling=contain"
 slides_source: "https://www.figma.com/file/KTFep6bY1tTuoI72RPVKrJ/GLSL-Fractals"
+changed: improved
 ---
 
 <img alt="The Mandelbrot set in black on an orange background" src="https://cdn.hackclub.com/01a2b498-6231-705f-9f79-9763743f8b37/Mandlebrot.png" width="500"/>
@@ -22,18 +23,18 @@ You may have seen or heard of fractals. Even if you haven't, you've probably see
 
 <img alt="A zoom into the edge of the Mandelbrot set with spirals inside spirals" src="https://cdn.hackclub.com/01a2b498-6a55-7db7-9a9b-676b17989677/Zoom.gif"/>
 
-Well this particular geometrical shape shown in the GIF is part of a large family of *infinitely* detailed, *infinitely* precise object, called **fractals**. Today, we are going to write a computer program that will allow us to create the same fractal you see in the images above, namely, the ***Mandelbrot set***.
+Well this particular geometrical shape shown in the GIF is part of a large family of *infinitely* detailed, *infinitely* precise objects, called **fractals**. Today, we are going to write a computer program that will allow us to create the same fractal you see in the images above, namely, the ***Mandelbrot set***.
 
-The Mandelbrot set is actually very interesting mathematically, and you can learn a lot by implementing a renderer for it. Thats what were going to do today, and you'll find out that theres so much more that you can do with fractals than just zooming in...
+The Mandelbrot set is actually very interesting mathematically, and you can learn a lot by implementing a renderer for it. That's what we're going to do today, and you'll find out that there's so much more that you can do with fractals than just zooming in...
 
 <img alt="A glowing orange fractal" src="https://cdn.hackclub.com/01a2b498-74a0-7af3-83c0-eb733203b911/capture.gif"/>
 
 Link to [example completed project](https://www.shadertoy.com/view/mlsczN)
 
 ## What is the Mandelbrot set?
-The Mandelbrot set is perhaps the most famous fractals ever discovered. We'll start coding soon, but first, we need to learn about the Mandelbrot set and how its derived.
+The Mandelbrot set is perhaps the most famous fractal ever discovered. We'll start coding soon, but first, we need to learn about the Mandelbrot set and how it's derived.
 
-You've probably heard of complex and imaginary numbers before, if not then here's a quick rundown. The *imaginary* number `i` is defined as being the square root of `-1`. You might think about this for a second, and then come to the conclusion of, wait, thats impossible! No number multiplied by itself equals -1, and thats true! No *real* number exists who's square is `-1`. Because of this limitation of real numbers, mathematicians created the imaginary number `i` which is defined as `i = √-1`.
+You've probably heard of complex and imaginary numbers before, if not then here's a quick rundown. The *imaginary* number `i` is defined as being the square root of `-1`. You might think about this for a second, and then come to the conclusion of, wait, that's impossible! No number multiplied by itself equals -1, and that's true! No *real* number exists whose square is `-1`. Because of this limitation of real numbers, mathematicians created the imaginary number `i` which is defined as `i = √-1`.
 
 Complex numbers are just any number that has a **real** and **imaginary** component.
 
@@ -44,15 +45,15 @@ In that number, `a` represents the real part, and `bi` is the imaginary componen
 So how does this have anything to do with the Mandelbrot set, or fractals in general? Well there's something really cool we can do with these complex numbers.
 
 ## The Complex Plane
-The complex plane is a way to map any complex number to a point on a graph. To understand how it works, first look at this is an ordinary plane, with an ordinary point (point A) located at (4,6)
+The complex plane is a way to map any complex number to a point on a graph. To understand how it works, first look at this ordinary plane, with an ordinary point (point A) located at (4,6)
 
 <img alt="A graph with x and y axes and the point A at (4, 6)" src="https://cdn.hackclub.com/01a2b498-7dec-7ede-a0c5-ce6fa356b05f/real_graph.jpeg" width="400"/>
 
-The Complex Plane might sound complex but its just a way of translating any complex number into a point on a graph, and vice versa.
+The Complex Plane might sound complex but it's just a way of translating any complex number into a point on a graph, and vice versa.
 
-You'll recall that complex numbers have to form `a + bi`. To get the corresponding point on the plane, just take `a` as the x value and `b` as the y value.
+You'll recall that complex numbers have the form `a + bi`. To get the corresponding point on the plane, just take `a` as the x value and `b` as the y value.
 
-For example, if we have the complex number `4 + 6i`, it's corresponding point on the complex plane would be `(4,6)`. Simple, right?
+For example, if we have the complex number `4 + 6i`, its corresponding point on the complex plane would be `(4,6)`. Simple, right?
 
 Again let me emphasize the form of complex numbers. **In `a + bi`, A is the *real* part of the complex number, and B is the *imaginary* part of the complex number**
 
@@ -70,11 +71,11 @@ Well this is where the actual formula for the Mandelbrot set comes in.
 
 This might look pretty scary at first, but I promise it will make sense soon. First of all, what even is this? Essentially, this equation is a formula that we *recursively* apply to a complex number(like `2 + 3i`  or  `5 + 2i`). 
 
-Let me walk you through the steps of the equation. This equation essentially just tell you how to calculate the next number in a sequence, so we kind of need a sequence to start with. Lets initialize one that just starts with the value of zero
+Let me walk you through the steps of the equation. This equation essentially just tells you how to calculate the next number in a sequence, so we kind of need a sequence to start with. Let's initialize one that just starts with the value of zero
 
 `Our sequence => 0`
 
-Now this formula needs an input. That input is a complex number. As you can recall we can take any point on the plane and use it as a complex number. So lets choose the point `(1,2)`, which corresponds to the complex number `1 + 2i`. Let's call this point `C`
+Now this formula needs an input. That input is a complex number. As you can recall we can take any point on the plane and use it as a complex number. So let's choose the point `(1,2)`, which corresponds to the complex number `1 + 2i`. Let's call this point `C`
 
 <img alt="The point C at (1, 2) on the complex plane" src="https://cdn.hackclub.com/01a2b498-987e-773c-97be-26baefe13341/pointC.jpeg" width="300"/>
 
@@ -82,7 +83,7 @@ Now to find the next number in the sequence, the formula states we
 1. Take the **last** number in the sequence and **Square it**
 2. Add a complex number **C** to the result
 
-So lets do that;
+So let's do that;
 
 Currently our sequence is just `[0]` so in this case, `0` is the last number in the sequence, and for the complex number, ours is `1 + 2i`. So our equation for the next number in the sequence is
 
@@ -92,11 +93,11 @@ The zero can be discarded and we are left with `(1 + 2i)`
 
 `Our sequence => 0, 1 + 2i`
 
-Now lets repeat that. Now to find the third number in the sequence, we take the square of the last number(which is what we just found), and add our complex number C to it.
+Now let's repeat that. Now to find the third number in the sequence, we take the square of the last number(which is what we just found), and add our complex number C to it.
 
 <img alt="(1 + 2i) squared + (1 + 2i), worked out step by step to -2 + 6i" src="https://cdn.hackclub.com/01a2b498-aa93-7d14-9d61-6e5aface922e/index3.jpeg" width="500"/>
 
-Wow! That's a lot longer than then the previous iteration, but thats only because we are squaring a complex number now. As you can see, we basically treat `i` as any normal algebriac variable, except for one special case.
+Wow! That's a lot longer than the previous iteration, but that's only because we are squaring a complex number now. As you can see, we basically treat `i` as any normal algebraic variable, except for one special case.
 
 Hopefully you recall how `i` is defined
 	`i = √-1`
@@ -115,7 +116,7 @@ We can also plot this new point on the complex plane (as well as our starting po
 
 <img alt="A graph with arrows from (0, 0) to (1, 2) and on to (-2, 6)" src="https://cdn.hackclub.com/01a2b498-ba4e-7c5a-80a8-40d77a1ea74c/graphIndex3.jpeg" width="300"/>
 
-Very soon we'll see some emergent behavior from this system, but first lets quickly do one more iteration
+Very soon we'll see some emergent behavior from this system, but first let's quickly do one more iteration
 
 (Only look at this next equation if you really care)
 
@@ -127,21 +128,17 @@ Now our graph looks like this:
 
 <img alt="The graph with the next point, (-31, -22), far away from the others" src="https://cdn.hackclub.com/01a2b498-ca45-7d26-b5e5-7afde24930a5/graphIndex4.jpeg" width="500"/>
 
-Well there goes our point... At this point its obvious that if we continue this sequence it will eventually spiral out to infinity. So we can classify this point as... Drumroll please..... Not in the Mandelbrot set!!!!
+Well there goes our point... At this point it's obvious that if we continue this sequence it will eventually spiral out to infinity. So we can classify this point as... Drumroll please..... Not in the Mandelbrot set!!!!
 
 
-<img alt="Jimmy Fallon asking: What just went down right now?" src="https://cdn.hackclub.com/01a2b498-d21d-7581-a38a-32c15c96c9cf/whatjusthappened.gif" width="300"/>
-
-
-
-Ok, lets back up. First, we chose and arbitrary point on the complex plane: `(1,2)`. Then we **recursively called the Mandelbrot Equation on it**. On every iteration we graphed the points new position and saw that as we ran the function for more and more iterations, the point was quickly escaping the graph and heading out towards infinity.
+Ok, let's back up. First, we chose an arbitrary point on the complex plane: `(1,2)`. Then we **recursively called the Mandelbrot Equation on it**. On every iteration we graphed the point's new position and saw that as we ran the function for more and more iterations, the point was quickly escaping the graph and heading out towards infinity.
 
 
 So back to what I was saying about this point not being in the Mandelbrot set. *(This next part is an important key concept so listen up)*
 
-**Any point on the complex plane will either blow up to infinity or fall into some sort of stable orbit**
+**For each point we try, the sequence either stays bounded or escapes to infinity.**
 
-To see what I mean, lets try a different point. This time I'll leave out all of the equations behind the scenes and just show you the end graph.
+To see what I mean, let's try a different point. This time I'll leave out all of the equations behind the scenes and just show you the end graph.
 
 <img alt="A graph of another point whose sequence stays close to the centre" src="https://cdn.hackclub.com/01a2b498-d8ac-7894-a915-8d07218fa436/secondPointPath.jpeg" width="500"/>
 
@@ -149,11 +146,11 @@ You can see that instead of escaping out into infinity, this point seems to do t
 
 ## Intro to Shadertoy
 
-At long last, its time to take all of our newly gained knowledge and make something out of it. We're going to be using **Shader Toy**, a website for writing high performance graphics shaders and seeing them run right away. Shader Toy lets us write **GLSL** shaders that run on the GPU. 
+At long last, it's time to take all of our newly gained knowledge and make something out of it. We're going to be using **Shader Toy**, a website for writing high performance graphics shaders and seeing them run right away. Shader Toy let's us write **GLSL** shaders that run on the GPU. 
 
 **GLSL** is the language of WebGL, which is a technology that allows developers to write high performance graphics on the web.
 
-Go to `shadertoy.com` and sign up for an account. You can complete this Jam without an account if you want, but if you want to share your finished product or save your shader, you need to sign up for a free account.
+Go to `shadertoy.com` and sign up for an account. You can follow this guide without an account if you want, but if you want to share your finished product or save your shader, you need to sign up for a free account.
 
 Once you are logged in, click the `New` button in the top right.
 
@@ -163,7 +160,7 @@ After you click that, you'll land on a page that looks like this
 
 <img alt="Shadertoy's editor with the preview on the left and the code on the right" src="https://cdn.hackclub.com/01a2b498-ebc8-7711-95a4-70251699caf1/newshader.png" width="500"/>
 
-I've gone ahead and filled out the Title and Description for this Jam. Now lets get into GLSL!
+I've gone ahead and filled out the Title and Description for this guide. Now let's get into GLSL!
 
 ## Intro to GLSL
 
@@ -180,7 +177,7 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 }
 ```
 
-Here we can see our main function. **This function will be run for every pixel in our image.** Lets walk through the lines.
+Here we can see our main function. **This function will be run for every pixel in our image.** Let's walk through the lines.
 
 ```c
 void mainImage( out vec4 fragColor, in vec2 fragCoord )
@@ -191,35 +188,34 @@ This defines the main function. `mainImage()` is the convention in ShaderToy. We
 ***fragCoord*** is the basic input to the shader and is different for every pixel. It is basically just a `vec2` containing the x and y position of the current pixel.
 
 
-
-Okay, before we continue, I haven't explained what vectors are, so lets do that quickly;
+Okay, before we continue, I haven't explained what vectors are, so let's do that quickly;
 
 ---
 
 ###### What are vectors
-Throughout this Jam, and whenever programming in GLSL, you'll see countless examples of Vectors being used. `vec` is a datatype that is used very prominently in GLSL. They each contain either 2, 3, or 4 entries.
+Throughout this guide, and whenever programming in GLSL, you'll see countless examples of Vectors being used. `vec` is a datatype that is used very prominently in GLSL. They each contain either 2, 3, or 4 entries.
 
 ```c
 // Vectors example
 
 // 2D Vector
-vec2 position = vec2(2.0, 3.0)
+vec2 position = vec2(2.0, 3.0);
 
-position.x // => 2.0
-position.y // => 3.0
+position.x; // => 2.0
+position.y; // => 3.0
 
 // OR
 
-position[0] // => 2.0
-position[1] // => 3.0
+position[0]; // => 2.0
+position[1]; // => 3.0
 
 
 // 3D Vector
-vec3 position_3D = vec3(2.0, 5.3, 1.0)
+vec3 position_3D = vec3(2.0, 5.3, 1.0);
 
-position_3D.x // => 2.0
-position_3D.y // => 5.3
-position_3D.z // => 1.0
+position_3D.x; // => 2.0
+position_3D.y; // => 5.3
+position_3D.z; // => 1.0
 ```
 
 Okay, now back to the shader code
@@ -231,14 +227,13 @@ Okay, now back to the shader code
 vec2 uv = fragCoord/iResolution.xy;
 ```
 
-This line just normalizes our coordinates. If we just use the input to the function, `fragCoord`, the values would be from `1 - width/height of screen`, which would be different for every computer and browser running our program. To solve this, we can use ShaderToy's built in variable `iResolution` to get the screens resolution, and divide `fragCoord` by it. Now we have a new variable, `uv`, which is the current pixels position on the screen, normalized so that all the values fall between 0 and 1.
+This line just normalizes our coordinates. If we just use the input to the function, `fragCoord`, the values would be pixel coordinates measured from the bottom left, which would be different for every computer and browser running our program. To solve this, we can use ShaderToy's built in variable `iResolution` to get the screen's resolution, and divide `fragCoord` by it. Now we have a new variable, `uv`, which is the current pixel's position on the screen, normalized so that all the values fall between 0 and 1.
 
-Heres a simple diagram to show what uv coordinates are
+Here's a simple diagram to show what uv coordinates are
 
 <img alt="Texture coordinates run from (0, 0) to (1280, 720), and UV coordinates from (0, 0) to (1, 1)" src="https://cdn.hackclub.com/01a2b498-f4e3-77c2-b2f4-0f4050745f6e/textureUV.jpeg" width="700"/>
 
 ***By default we are given the texture coordinate for the pixel, so in this line we just calculate the corresponding UV coordinate.***
-
 
 
 On to the next line! (Arguably the most important one)
@@ -248,11 +243,11 @@ On to the next line! (Arguably the most important one)
 fragColor = vec4(0.0, 0.0, 0.0, 1.0);
 ```
 
-This is the equivalent of "`return`" ing a value in most other programming languages. `fragColor` is an special variable in the GLSL language. It stands for the color of the current pixel. It is a `vec4` variable that holds the `RGBA` color.
+`fragColor` is the output parameter we saw in `mainImage()`. Assigning a `vec4` to it tells Shadertoy the red, green, blue and alpha values of this pixel.
 
-	`fragColor = vec4(RED, GREEN, BLUE, ALPHA);
+	`fragColor = vec4(RED, GREEN, BLUE, ALPHA);`
 
-Alpha is just a fancy word for opacity, so lets keep it at 100% for now
+Alpha is just a fancy word for opacity, so let's keep it at 100% for now
 
 You may be used to writing color out on a range from 0 to 255. But like we did for the UV coordinates, GLSL expects these values to be normalized, so a value of 1 is 100% and 0 is 0%.
 
@@ -278,9 +273,9 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 
 <img alt="A picture that is black on the left half and red on the right half" src="https://cdn.hackclub.com/01a2b498-fbc0-7900-8689-f05aeab521b7/outputRedBlack.png" width="300"/>
 
-Remember that the normalized UV coordinates mean that the halfway line is at x position 0.5, so by coloring pixels who's x UV position is greater than 0.5 red, we get this simple pattern. Try changing 0.5 in the code and seeing what happens.
+Remember that the normalized UV coordinates mean that the halfway line is at x position 0.5, so by coloring pixels whose x UV position is greater than 0.5 red, we get this simple pattern. Try changing 0.5 in the code and seeing what happens.
 
-Another thing you can try is just setting the red value of the `fragColor` to the pixels UV x coordinate
+Another thing you can try is just setting the red value of the `fragColor` to the pixel's UV x coordinate
 
 ```c
 void mainImage( out vec4 fragColor, in vec2 fragCoord )
@@ -313,13 +308,13 @@ fragColor = vec4(uv.x, 0.0, uv.y, 1.0);
 
 ## Coding the Mandelbrot set
 
-Hopefully you're still with me, and hopefully you've either miraculously understood everything up until this point, or you are frantically searching on youtube for a better explanation of the Mandelbrot set(in which case I recommend [this one](https://www.youtube.com/watch?v=GiAj9WW1OfQ), [this one](https://www.youtube.com/watch?v=FFftmWSzgmk), and [The Mandelbrot Set: Atheists’ WORST Nightmare](https://www.youtube.com/watch?v=OlD2rcm971U))(Watch that last one at your own risk)
+Hopefully you're still with me, and hopefully you've either miraculously understood everything up until this point, or you are frantically searching on YouTube for a better explanation of the Mandelbrot set(in which case I recommend [this one](https://www.youtube.com/watch?v=GiAj9WW1OfQ), [this one](https://www.youtube.com/watch?v=FFftmWSzgmk), and [The Mandelbrot Set: Atheists’ WORST Nightmare](https://www.youtube.com/watch?v=OlD2rcm971U))(Watch that last one at your own risk)
 
-We are dealing with some pretty high level and abstract mathematical concepts here, so if you want to have a solid foundation going into the end of this Jam, make sure you understand the math.
+We are dealing with some pretty high level and abstract mathematical concepts here, so if you want to have a solid foundation going into the end of this guide, make sure you understand the math.
 
-With that said, lets start coding our final product!
+With that said, let's start coding our final product!
 
-Back in ShaderToy, replace the `fragColor` line and rename the `uv` variable to `c`, because thats the name for the current point in the Mandelbrot equation.
+Back in ShaderToy, replace the `fragColor` line and rename the `uv` variable to `c`, because that's the name for the current point in the Mandelbrot equation.
 
 ```c
 void mainImage( out vec4 fragColor, in vec2 fragCoord )
@@ -332,21 +327,21 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 }
 ```
 
-Lets define some constants. First, we need a limit for how many times we want to iterate before deciding if the point explodes out to infinity or stays in a stable orbit. The higher the number, the more accurate the image will be, but the slower our program will be.
+Let's set a limit on how many iterations we'll check. A point that hasn't escaped by then may still escape later. Raising the limit can reveal more detail, but it'll slow our shader down.
 
 ```c
 // Maximum number of iterations
 int maxIterations = 256;
 ```
 
-Lets also add our initial Mandelbrot starting point of (0,0)
+Let's also add our initial Mandelbrot starting point of (0,0)
 
 ```c
 // Starting point
-vec2 Z = vec2(0,0)
+vec2 Z = vec2(0,0);
 ```
 
-We can say our variable `c` is a complex number with its x component being the real part and y component being the imaginary part, so lets write out a quick helper function to handle the "complex" arithmetic
+We can say our variable `c` is a complex number with its x component being the real part and y component being the imaginary part, so let's write out a quick helper function to handle the "complex" arithmetic
 
 ```c
 // Squares a given complex number
@@ -374,9 +369,9 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 }
 ```
 
-Don't worry too much about this function- Just know that its there because programming languages aren't really designed for complex math. This function just does the math in a way that the computer can understand.
+Don't worry too much about this function- Just know that it's there because programming languages aren't really designed for complex math. This function just does the math in a way that the computer can understand.
 
-Now it's time to actually implement the Mandelbrot loop. Lets create a for loop in our main function after we define our `maxIterations`.
+Now it's time to actually implement the Mandelbrot loop. Let's add a loop in `mainImage()` just after we initialize `Z`.
 
 ```c
 for(int i = 0; i < maxIterations; i = i + 1)
@@ -385,9 +380,9 @@ for(int i = 0; i < maxIterations; i = i + 1)
 }
 ```
 
-(Also don't worry about the curly braces being indented to the next line its just a thing in GLSL ;)
+(Also don't worry about the curly braces being indented to the next line, it's just a thing in GLSL ;)
 
-Now heres where our two functions from earlier come into play. 
+Now here's where our two functions from earlier come into play. 
 
 ```c
 for(int i = 0; i < maxIterations; i++)
@@ -398,7 +393,7 @@ for(int i = 0; i < maxIterations; i++)
 } 
 ```
 
-Great! Now we just need to check wether or not the point escapes to infinity. In practice, we don't need to check if it actually gets that far, We can just check if it gets farther that **2** units away from the origin. Thats because all of this beautiful behavior happens on a very small scale so anything that makes it that far is almost definitely heading to infinity.
+Great! Now we need to check whether the sequence escapes. For this Mandelbrot iteration, once `Z` gets more than **2** units away from the origin, we know it'll escape to infinity.
 
 Add this if statement to the bottom of the for loop
 
@@ -412,9 +407,9 @@ if(dot(Z, Z) > 4.0) {
 }
 ```
 
-the `dot()` function is just a way of measuring how far away from the origin the point is.
+`dot(Z, Z)` gives us the **squared** distance from the origin, so we compare it with 2 squared, or `4.0`.
 
-Re compile and... Nothing! Thats because if we look at the bottom of our code...
+Recompile and... Nothing! That's because if we look at the bottom of our code...
 
 ```c
 		//...
@@ -439,9 +434,6 @@ And then we get this image:
 
 <img alt="Part of the Mandelbrot set in black on red, cut off at the left" src="https://cdn.hackclub.com/01a2b499-1a05-72cf-bc92-a7198e43987e/mvpImage.png" width="300"/>
 
-...
-
-<img alt="A cook in a kitchen says: Not good" src="https://cdn.hackclub.com/01a2b499-2375-748b-9fc8-19334997cb18/notGood.gif" width="300"/>
 
 ## Fixing visual bugs
 
@@ -455,7 +447,7 @@ We can see several issues
 * Stretching: Our image is horizontally compressed
 * Color: Ours is ugly
 
-First up, lets fix the stretching. Remember when I talked about converting texture to UV coordinates, here lets look at the picture again real quick
+First up, let's fix the stretching. Remember when I talked about converting texture to UV coordinates, here let's look at the picture again real quick
 
 <img alt="Texture coordinates run from (0, 0) to (1280, 720), and UV coordinates from (0, 0) to (1, 1)" src="https://cdn.hackclub.com/01a2b498-f4e3-77c2-b2f4-0f4050745f6e/textureUV.jpeg" width="400"/>
 
@@ -468,7 +460,7 @@ To fix this, we can just change which axis we choose to use to convert to UV spa
 vec2 c = fragCoord/iResolution.xy;
 ```
 
-Instead we can just choose one axis to use to stretch both axis equally. In this case we just use the x axis because of very important reasons(I choose randomly ;)
+Instead we can just choose one axis to use to stretch both axes equally. In this case we just use the x axis because of very important reasons (I chose randomly ;)
 
 (In the code just delete the Y at the end of the line)
 
@@ -481,7 +473,7 @@ vec2 c = fragCoord/iResolution.x;
 
 More progress!
 
-Now for the framing. This is kind of two problems in one, the scale(zoom), and the translation. First, like deal with the scale. We can deal with this by literally changing the plane on which the points are located
+Now for the framing. This is kind of two problems in one, the scale(zoom), and the translation. First, let's deal with the scale. We can deal with this by literally changing the plane on which the points are located
 
 ```c
 // Normalized pixel coordinates (from 0 to 1)
@@ -495,7 +487,7 @@ c *= scale;
 
 <img alt="The Mandelbrot set zoomed out, in the bottom left corner" src="https://cdn.hackclub.com/01a2b499-3105-7345-971d-92847d508752/scaled.png" width="300"/>
 
-And this makes sense when you think about it. Now, our plane is **4 times bigger**, so all points are now **4 time farther apart**. The smaller this number is(or more accurately, the closer it approaches to zero) the farther we will zoom into the set.
+And this makes sense when you think about it. Now, our plane is **4 times bigger**, so all points are now **4 times farther apart**. The smaller this number is(or more accurately, the closer it approaches to zero) the farther we will zoom into the set.
 
 Now for translation. This is pretty simple, we can just directly apply transformations to the point.
 
@@ -514,7 +506,7 @@ c += vec2(-2.7,-1.1);
 
 <img alt="The whole Mandelbrot set in the middle of the screen" src="https://cdn.hackclub.com/01a2b499-3891-7e1e-a1fb-85ac9bd9a087/transformed.png" width="300"/>
 
-I came up with these transformation with trail and error by the way, which is the way that you do a LOT of stuff in GLSL. Unlike more languages, GLSL has zero output other than the end shader result. There is no way to debug a variable, or even `console.log()` or `print()`
+I came up with these transformations by trial and error, which is the way that you do a LOT of stuff in GLSL. In Shadertoy we can't just `console.log()` a value, but we can turn it into a color and look at the result.
 
 Now for the fun part.. COLORS!!
 
@@ -525,29 +517,31 @@ There are a few ways we can color this set, and we have lots of information abou
 	1. Yes: Color that point **BLACK**
 	2. No: Color that point **Based on *how many iterations it took before the point escaped to infinity***
 
-Luckily we are already doing the calculation in a for loop, so we have access to the variable `i`, which tells us how many iterations have passed. When we hit the if statement and we have escaped, we can use that variable `i` to see how many iterations have passed. Lets try making a greyscale image with `i` being the brightness if the point escapes. 
+Luckily we are already doing the calculation in a for loop, so we have access to the variable `i`, which tells us how many iterations have passed. When we hit the if statement and we have escaped, we can use that variable `i` to see how many iterations have passed. Let's try making a greyscale image with `i` being the brightness if the point escapes. 
 
 One thing to remember is that we need to normalize the variable first, so we can just divide it by `maxIterations`
 
 ```c
 if(dot(Z, Z) > 4.0) {
-	// Normalize i for brightness
-	float brightness = float(i) / float(maxIterations)
-	
+    // Normalize i for brightness
+    float brightness = float(i) / float(maxIterations);
     fragColor = vec4(1.0, 0.0, 0.0, 1.0);
     break;
+} else {
+    fragColor = vec4(0.0, 0.0, 0.0, 1.0);
+}
 ```
 
-The cool thing is that `vectors` have a pretty amazing constructor so if we run `vec3(1.0)` the constructor will fill in the other two value with the single one provided
+The cool thing is that `vectors` have a pretty amazing constructor so if we run `vec3(1.0)` the constructor will fill in the other two values with the single one provided
 
 ```c
-a = vec3(1.0) // => vec3(1.0, 1.0, 1.0)
-b = vec4(2.4) // => vec4(2.4, 2.4, 2.4, 2.4)
+vec3 a = vec3(1.0); // => vec3(1.0, 1.0, 1.0)
+vec4 b = vec4(2.4); // => vec4(2.4, 2.4, 2.4, 2.4)
 
-vec4(a, 5.0) // => vec4(1.0, 1.0, 1.0, 5.0)
+vec4 c = vec4(a, 5.0); // => vec4(1.0, 1.0, 1.0, 5.0)
 ```
 
-So lets use that to generate the brightness of the pixel
+So let's use that to generate the brightness of the pixel
 
 ```c
 if(dot(Z, Z) > 4.0) {
@@ -556,6 +550,9 @@ if(dot(Z, Z) > 4.0) {
             
     fragColor = vec4(vec3(brightness), 1.0);
     break;
+} else {
+    fragColor = vec4(0.0, 0.0, 0.0, 1.0);
+}
 ```
 
 <img alt="The Mandelbrot set with a faint grey glow around its edge" src="https://cdn.hackclub.com/01a2b499-41c8-7b1c-a0bb-ea4220ee25ea/bw.png" width="700"/>
@@ -563,7 +560,7 @@ CONGRATULATIONS, you just successfully rendered the Mandelbrot set! We still hav
 
 ## Color weights
 
-First, lets explore some different ways of coloring the set. One popular way is to apply different **weights** to the RED GREEN and BLUE values instead of them all using the same values.
+First, let's explore some different ways of coloring the set. One popular way is to apply different **weights** to the RED GREEN and BLUE values instead of them all using the same values.
 
 Basically it just means that we can make the RED GREEN and BLUE values increase at different rates, causing more diverse colors.
 
@@ -586,10 +583,10 @@ numIters = 10
 RGB(10,8,6)
 
 numIters = 30
-RGB(30,20,10)
+RGB(30,24,18)
 ```
 
-So lets actually implement that. Add a weights variable and multiply the brightness value by it.
+So let's actually implement that. Add a weights variable and multiply the brightness value by it.
 
 ```c
 // multipliers for ( R   G   B ) values
@@ -599,7 +596,7 @@ fragColor = vec4(vec3(brightness) * weights, 1.0);
 break;
 ```
 
-Right now, we have the same multiplier for all the value. Lets try making the set more blue
+Right now, we have the same multiplier for all the values. Let's try making the set more blue
 
 ```c
 vec3 weights = vec3(1.0,1.0,2.0);
@@ -617,7 +614,7 @@ Cool! Now try out some more combinations of weights to color the set.
 Choose a color that you love, and then we can move onto smooth (log) coloring
 
 ## Smooth colors
-You probably noticed the banding on the image. The brightness values doesn't produce a perfect gradient, instead it steps down in large increments. We can fix this by making use of the double log formula. I'm not going to go into depth on this, but feel free to research it if you want to.
+You probably noticed the banding on the image. The brightness doesn't produce a perfect gradient, instead it steps down in large increments. We can fix this by making use of the double log formula. I'm not going to go into depth on this, but feel free to research it if you want to.
 
 First replace the brightness variable declaration as so
 ```c
@@ -626,7 +623,7 @@ float brightness = (float(i) - log2(log2(dot(Z,Z))) + 4.0) / float(maxIterations
 
 <img alt="The Mandelbrot set with a smoother, light blue glow" src="https://cdn.hackclub.com/01a2b499-643b-7433-8efc-d18a4f5f1ad0/almostBanding.png" width="500"/>
 
-This doesn't completely fix the problem, because we change the the brightness formula, we need to increase the escape radius as well from `4` to `20`.
+For a smoother result, let's give an escaping point a little longer before we calculate the brightness. Increase the squared distance threshold from `4` to `20`.
 
 ```c
 if(dot(Z, Z) > 20.0) {
@@ -634,14 +631,14 @@ if(dot(Z, Z) > 20.0) {
 
 <img alt="The Mandelbrot set with a completely smooth glow" src="https://cdn.hackclub.com/01a2b499-6d40-7c2e-9d4d-57de6f1046fa/bandingFixed.png" width="500"/>
 
-!!! BEAUTIFUL !!! Now for my favorite part of the jam
+!!! BEAUTIFUL !!! Now for my favorite part of this guide
 ## Make it your own
-Im going to leave you guys with two more tool that will allow you to create infinite variations of the Mandelbrot set....
+I'm going to leave you with two more tools that will allow you to create infinite variations of the Mandelbrot set....
 
 1. Mutating the Mandelbrot formula
 2. Using `iTime`
 
-Before we do that, heres what our code looks like right now so you can catch up;
+Before we do that, here's what our code looks like right now so you can catch up;
 
 ```c
 // Squares a given complex number
@@ -719,7 +716,7 @@ vec2 oldZ = Z;
 Z = cSquare(oldZ) + c;
 ```
 
-Change it to anything. I mean it!! Try messing around with the function, like multiplying `c`, running `cSquare` multiple times, inverting variables, adding noise, subtracting value, multiplying by itself, literally anything will give you a unique output. Heres some examples for inspiration.
+Change it to anything. I mean it!! Try messing around with the function, like multiplying `c`, running `cSquare` multiple times, inverting variables, adding noise, subtracting values, multiplying by itself, literally anything will give you a unique output. Here are some examples for inspiration.
 
 
 ```c
@@ -742,16 +739,16 @@ Z = cSquare(cSquare(oldZ) + c);
 
 ## Final Thoughts! + Source Code
 
-Just like everything in this jam... Just play with it! almost everything in this jam can be modified, tweaked, and changed to make this project yours! The best thing about writing this renderer in ShaderToy is that its all real time! No render time to wait, just change something and immediately see its effect.  If you want to keep learning, here are some resources and questions to keep learning with
+Just like everything in this guide... Just play with it! Almost everything in here can be modified, tweaked, and changed to make this project yours! The best thing about writing this renderer in ShaderToy is that it's all real time! No render time to wait, just change something and immediately see its effect.  If you want to keep learning, here are some resources and questions to keep learning with
 
 1. Try messing with the `cSquare()` function. Maybe it doesn't have to "square" the complex number? Change it up randomly (z.y => z.x)
 2. Try increasing / decreasing the max iterations and the escape radius
-3. What are some other ways that color the set? Try using trigonometric functions...
+3. What are some other ways to color the set? Try using trigonometric functions...
 4. I wonder what the `iMouse` builtin variable does..
 5. Right now we color any points inside the Mandelbrot set black.. How else can we color them?
 
 
-Finally, I want to leave you guys with 3 ShaderToy links, two of a fully completed example projects, and one of the project in its current state, so you can fork it if you ever got lost along the way. I hope you learned something, and happy hacking!
+Finally, I want to leave you with 3 ShaderToy links, two fully completed example projects, and one of the project in its current state, so you can fork it if you ever got lost along the way. I hope you learned something, and happy hacking!
 
 
 [Example Project, Fully Complete](https://www.shadertoy.com/view/clfcRs) 

@@ -4,7 +4,7 @@ description: "Upload your finished Sprig game so it runs on your physical Sprig 
 topics: [Games]
 category: "Sprig"
 difficulty: beginner
-time: "30 minutes"
+time: "15 minutes"
 source: https://github.com/hackclub/sprig/blob/main/docs/UPLOAD.md
 license: MIT
 ysws: sprig
@@ -12,7 +12,7 @@ ysws: sprig
 
 So you have it, resting on your desk in front of you, in all of its spriggy glory: the handheld Sprig console!
 
-You created an incredible game to earn this thing, but uh ... you're not sure how to run that game on the device ...
+Ready to play a game you made in the Sprig editor on the handheld?
 
 Fortunately, there isn't too much that you have to do:
 
@@ -30,7 +30,7 @@ Click on [this link](https://sprig.hackclub.com/pico-os.uf2) to download Spade, 
 
 ![The back of a Sprig, with an arrow to the small white button on the Pico](https://cdn.hackclub.com/01a2b62f-bf2b-7a14-8928-ce69302faca5/sprig.png)
 
-Hold that button right there, and plug in the sprig!
+Hold BOOTSEL while you plug in your Sprig with a USB data cable, then release the button.
 
 ## Drag n Drop
 
@@ -82,17 +82,9 @@ sudo usermod -aG dialout orpheus
 
 **Make sure to reboot your system after making this change** and you should be good to get flashing!
 
-### Flatpaks - I play with sandboxes!
+### If the browser can’t see the Sprig
 
-Is your browser installed as a Flatpak? This means that you need to do more setup because it's running in a sandbox so it likely won't have access to serial ports. To fix this, run the following override command replacing the flatpak name as appropriate:
-
-```sh
-flatpak override --device=all org.chromium.Chromium
-```
-> [!NOTE]
-> Depending on your setup, you may need to run this command with sudo.
-
-Now you should be good to flash your game to your Sprig! Oh, but make sure to restart your browser after making that change :)
+A browser installed through Flatpak may be unable to see the serial port. Try a desktop installation of Chrome or another browser with [Web Serial support](https://developer.mozilla.org/en-US/docs/Web/API/Web_Serial_API#browser_compatibility). Reopen the Sprig editor and select your device again.
 
 Happy sprigging! :D
 

@@ -1,4 +1,4 @@
-// Gets a guide ready for an update pull request. It sets `last_checked` to today, adds you to `credits`
+// Gets a guide ready for an update pull request. It records a full check when requested, adds you to `credits`
 // if you give your name, copies in any pictures you give it, and prints the link that opens a pull
 // request with the update template.
 //
@@ -7,7 +7,7 @@
 //   bun run update-guide blink --image ~/Desktop/wiring.jpg --alt "the LED wired to pin 13"
 //
 // It only touches the front matter of that one guide, and it never adds the same person twice.
-// Pictures go in a folder named after the guide (src/content/docs/guides/dodge/), made smaller if they're
+// Pictures go in a folder named after the guide (src/content/docs/guides/blink/), made smaller if they're
 // big, and it prints the Markdown line for each one. After the pull request is merged, the image upload
 // workflow moves them to the Hack Club CDN and swaps in the CDN link.
 import {
@@ -31,6 +31,7 @@ const help = `Get a guide ready for an update pull request.
   bun run update-guide <guide file name> [flags]
 
 Flags:
+  --checked            record today as the day you completed the whole guide
   --name <name>        your name, to add you to the guide's credits
   --for <what>         what you did, like "fixing the wiring steps" (needed with --name)
   --github <user>      your GitHub username, for the link on your name
@@ -38,11 +39,12 @@ Flags:
   --alt <text>         what the picture shows, for people who can't see it. One per --image, in order
   --help               show this
 
-Without --name, it only sets last_checked to today.`
+With just a guide name, this records a full check. Adding a credit or picture alone leaves the date unchanged.`
 
 const { values, positionals } = parseArgs({
   allowPositionals: true,
   options: {
+    checked: { type: 'boolean' },
     name: { type: 'string' },
     for: { type: 'string' },
     github: { type: 'string' },
@@ -87,10 +89,13 @@ const today = [now.getFullYear(), now.getMonth() + 1, now.getDate()]
   .map(n => String(n).padStart(2, '0'))
   .join('-')
 
-// last_checked: replace it, or add it at the end of the front matter.
-const lc = lines.findIndex(l => /^last_checked:/.test(l))
-if (lc >= 0) lines[lc] = `last_checked: ${today}`
-else lines.push(`last_checked: ${today}`)
+// A date-only invocation records a full check. Editing credits or images doesn't imply one.
+const checked = values.checked || Object.keys(values).length === 0
+if (checked) {
+  const lc = lines.findIndex(l => /^last_checked:/.test(l))
+  if (lc >= 0) lines[lc] = `last_checked: ${today}`
+  else lines.push(`last_checked: ${today}`)
+}
 
 // credits: add one entry, under the existing list or as a new list.
 let credited = false
@@ -197,7 +202,7 @@ writeFileSync(
 )
 
 console.log(`Updated src/content/docs/guides/${slug}.md`)
-console.log(`  last_checked is ${today}`)
+if (checked) console.log(`  last_checked is ${today}`)
 if (credited) console.log(`  ${values.name} is in credits, for ${values.for}`)
 else if (values.name) console.log(`  ${values.name} was already in credits`)
 if (added.length) {

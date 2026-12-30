@@ -10,7 +10,7 @@ ysws: go-ship
 topics: ["Software"]
 category: "Programs to build"
 languages: [Go, YAML, Bash]
-difficulty: beginner
+difficulty: intermediate
 time: "30 minutes"
 finish: false
 imported: true
@@ -78,7 +78,7 @@ But how about we make it do something useful for our Go project?
 
 ---
 
-Let's write a task that tidies up our Go imports and code.
+Let's write a task that tidies up our Go imports and code. Put each task below inside the existing `tasks:` block. Indent every line of the snippet by two spaces so the task name lines up with `default:`.
 
 ```yaml
 tidy:
@@ -89,7 +89,7 @@ tidy:
   silent: true
 ```
 
-This will execute `go mod tidy` to clean up unused dependencies and download missing ones, and `go fmt ./...` to format Go packages in the current directory and its subdirectories.
+Run `task tidy`. This will execute `go mod tidy` to clean up unused dependencies and download missing ones, and `go fmt ./...` to format Go packages in the current directory and its subdirectories.
 
 Let's move on to more advanced examples.
 
@@ -114,7 +114,7 @@ Now, when run, the -X flag changes the value of the `commitHash` variable in you
 But what if we have a .env variable that we want to use in our command?
 No problem, we can use `dotenv` to load the .env variables into our Taskfile.yml.
 
-Add this to the top of your Taskfile.yml:
+Put `dotenv` at the top level of `Taskfile.yml`, lined up with `tasks:`.
 
 ```yaml
 dotenv: [".env"]
@@ -123,7 +123,7 @@ dotenv: [".env"]
 This will load variables from .env and any other file you specify in the array.
 
 Let's say we have a script that needs to execute something on a database.
-We can use the environment variables loaded from .env in the command like this:
+If you have Goose installed and your migrations in `db/migrations`, add this task under `tasks:` to use the `DB_URL` from `.env`.
 
 ```yaml
 migrate-up:

@@ -16,13 +16,13 @@ Neste workshop, faremos o Jogo da Velha em Python, e você poderá jogar com um 
 
 ## Começando
 
-[Prepare o Python](/guides/place-to-code/#python) (em inglês), no navegador ou no seu próprio computador, e crie um arquivo chamado `main.py`. Vamos começar a programar!
+[Prepare o Python](/docs/place-to-code/#python) e crie um arquivo chamado `main.py`. Salve e pressione F5 no IDLE para testar. No terminal, execute `python main.py`.
 
 ## Imprimindo o tabuleiro
 
 Primeiro, precisamos de um tabuleiro para jogar o jogo, é claro. Vamos continuar no terminal! Mas espere, você não pode realmente desenhar no terminal. O que podemos fazer é imprimir linhas horizontais com `--` e linhas verticais com `|`.
 
-```python
+```text
    |   |   
 ---|---|---
    |   |   
@@ -40,7 +40,7 @@ def JogoDaVelha():
   print("---|---|---")
   print("   |   |   ")
 
-JogoDaVelha();
+JogoDaVelha()
 ```
 
 Ótimo! Imprimimos nosso tabuleiro no terminal. Agora podemos salvar os dados dele em uma variável `tabuleiro`. Quando um jogador escolhe um número no tabuleiro, mudaremos o número correspondente no `tabuleiro` com o sinal dos jogadores - `"X"` ou `"O"`.
@@ -49,7 +49,7 @@ JogoDaVelha();
 tabuleiro = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 ```
 
-Agora vá em frente e imprima o número da caixa com os valores do `tabuleiro` . Vamos também colocá-lo em uma função. Isto facilitará a impressão do tabuleiro mais tarde.
+Vamos mostrar o número de cada casa com os valores de `tabuleiro`. Crie a função `ImprimirTabuleiro` dentro de `JogoDaVelha` para poder desenhar o tabuleiro sempre que precisar.
 
 ```python
 def JogoDaVelha():
@@ -73,7 +73,7 @@ Você deve obter algo assim quando você executar o código:
 
 ![Mostrando a placa impressa em um terminal](https://cdn.hackclub.com/01a29050-ce6b-7c2e-9ceb-33311f78d9c7/terminal-board.png)
 
-Fantástico! Agora temos nossa placa impressa no terminal. Chegou a hora de receber os dados reais dos jogadores!
+Já temos o tabuleiro no terminal. Chegou a hora de ler as jogadas!
 
 ## Obtendo informações do usuário
 
@@ -82,7 +82,7 @@ Temos que receber a informação dos jogadores e mantê-la o mais simples possí
 Qualquer número fora de 1 a 9 não está no tabuleiro. Podemos simplesmente verificar e converter a entrada para um `inteiro` e checar se ele está dentro de um intervalo de 1 a 10. O intervalo pode ser um pouco confuso, ele consiste em números começando pelo primeiro número, até o número antes do segundo número. Assim, `range(1, 5)` nos dá 1 a 4, `range(50, 100)` nos dá 50 a 99 e assim por diante.
 
 ```python
-numero = input()
+numero = int(input())
 
 if numero not in range(1, 10):
   print("\nNúmero não está no tabuleiro.")
@@ -95,22 +95,21 @@ Dessa forma:
 ```python
 numero = input()
 try:
-  numero  = int(numero)
+  numero = int(numero)
   if numero not in range(1, 10):
     print("\nNúmero não está no tabuleiro.")
-    return
 except ValueError:
-    print("\nIsso não é um número. Tente novamente.")
+  print("\nIsso não é um número. Tente novamente.")
 ```
 
-Vamos agora colocar tudo isso em uma função. Também vamos precisar de um loop para que possamos pedir novamente uma entrada caso a anterior for inválida. Portanto, faça um `loop while` e mantenha-o funcionando até obter uma entrada válida do usuário. Alem disso, passe a checar se o número **está** na faixa ao invés de checar se ele **não** está na faixa. Finalmente, `retorne` o número válido. Vai parecer com isso:
+Vamos reunir tudo numa função. O laço `while` repete a pergunta até o jogador digitar um número válido. Nesse caso, `return` devolve o número e encerra a função.
 
 ```python
 def PegarNumero():
   while True:
     numero = input()
     try:
-      numero  = int(numero)
+      numero = int(numero)
       if numero in range(1, 10):
         return numero
       else:
@@ -119,13 +118,13 @@ def PegarNumero():
       print("\nIsso não é um número. Tente novamente.")
       continue
 ```
-Agora você pode ir em frente e executar a função para ver se ela filtra corretamente as entradas inválidas.
+Para testar, chame `print(PegarNumero())`. Digite `a`, depois `10` e, por último, `3`. Só o terceiro valor deve ser aceito. Retire a chamada de teste antes de continuar.
 
 ![Código pegando números entre 1 e 9](https://cdn.hackclub.com/01a2b5ca-096f-7d8f-a94f-636ebabd2701/testando-input.png)
 
 ## O loop principal
 
-Agora chegou a hora divertida! Vamos rodar o jogo.
+Coloque `PegarNumero` dentro de `JogoDaVelha`, com o mesmo recuo de `ImprimirTabuleiro`. Substitua a chamada isolada a `ImprimirTabuleiro()` dentro de `JogoDaVelha` pelo laço abaixo. Por enquanto, use Ctrl+C para interromper a partida.
 
 ```python
 acabou = False
@@ -143,7 +142,7 @@ while not acabou:
   tabuleiro[n - 1] = "O"
 ```
 
-Precisamos de um loop para executar o jogo, pois haverá até 9 rodadas (uma para cada espaço). Portanto, vamos fazer um loop de tempo, desde que uma variável seja verdadeira. Dê para ela um nome como `acabou`. O laço funcionará desde que `acabou` seja `False` (falso). Podemos mais tarde mudar o `acabou` para `True` (verdadeiro) quando um jogador ganhar ou a partida for um empate. Em nosso loop, primeiro imprimimos o tabuleiro e pedimos uma entrada ao Jogador 1 ou simplesmente ao Jogador `X`. Depois imprimimos novamente o tabuleiro, mas desta vez com o sinal colocado no tabuleiro. Note que temos que reduzir o `PegarNumero()` em um para o índice de `tabuleiro[]`. Então, fazemos a mesma coisa para o Jogador `O`.
+O laço continua enquanto `acabou` for `False`. Primeiro, mostramos o tabuleiro e pedimos a jogada de `X`. Subtraímos 1 do número escolhido porque as casas vão de 1 a 9 e os índices da lista vão de 0 a 8. Depois, mostramos o tabuleiro atualizado e repetimos o processo para `O`.
 
 Ambos os jogadores devem agora ser capazes de colocar um sinal em seus turnos. 
 
@@ -153,52 +152,50 @@ Mas, nunca verificamos se um jogador ganhou ou se os jogadores ficaram sem jogad
 
 ## Checando pela vitória: Quadrado Mágico
 
-Esta é a parte mais emocionante do jogo, vamos descobrir qual jogador ganha. Há 8 maneiras de um jogador ganhar neste jogo, que são as linhas retas em 3 linhas verticais, 3 colunas ou 2 combinações diagonais. 
+Há oito maneiras de ganhar a partida. São três linhas horizontais, três colunas e duas diagonais.
 
-Há algumas maneiras possíveis de verificar se ganhamos. Um dos truques mais comuns é ter uma matriz de possíveis combinações vencedoras, que como você provavelmente já pode adivinhar, seria uma longa lista de matriz com 8 combinações. Em seguida, cruzá-la com nosso tabuleiro para encontrar uma combinação. Enquanto isso funciona, não é nem eficiente nem divertido. 
+Uma solução é listar as oito combinações vencedoras. Vamos experimentar outra ideia.
 O que vamos usar é um [quadrado mágico](https://pt.wikipedia.org/wiki/Quadrado_m%C3%A1gico) ✨. É uma grade quadrada de números que quando somados em linhas ou colunas ou na diagonal, sempre somam um número mágico. Que, em nosso caso, será 15. Esta foto da Wikipedia ilustra bem:
 
 ![A magic square: every row, column and diagonal adds up to 15](https://cdn.hackclub.com/01a2b495-c325-7226-b341-4d62cbabd83c/1280px-Magicsquareexample.svg.png)
 
-Podemos colocar todos os números inteiros no quadrado sequencialmente em uma matriz, e somar os valores de `X` e `O` no `tabuleiro` para ver se eles soma 15. Quem conseguir 15 primeiro é o vencedor. 
+Para cada trio de casas diferentes ocupado pelo mesmo jogador, somamos os valores correspondentes no quadrado mágico. Se algum desses trios somar 15, o jogador venceu.
 
-Mais sobre o algoritmo do quadrado mágico é bem explicado aqui: [https://qastack.com.br/programming/1056316/algorithm-for-determining-tic-tac-toe-game-over](https://qastack.com.br/programming/1056316/algorithm-for-determining-tic-tac-toe-game-over)
 
 ## Verificando a vitória: O código
 
-Portanto, vamos escrever o código para isso. É muito mais fácil do que você imagina. Primeiro precisaremos adicionar os números do quadrado mágico em uma variável. 
+Dentro de `JogoDaVelha`, logo depois de definir `tabuleiro`, guarde os números do quadrado mágico em uma lista.
 
 ```python
 QuadradoMagico = [4, 9, 2, 3, 5, 7, 8, 1, 6]
 ```
 
-Agora nós podemos fazer uma função para verificar a vitória que usará o jogador (`"X"` ou `"O"`) como entrada e retorna verdadeiro se o jogador ganhar o jogo. 
+Este é o primeiro trecho de `ChecaVitoria`. Ele verifica os trios de casas do jogador. Veja o corpo completo da função logo abaixo antes de testar.
 
 ```python
 for x in range(9):
-    for y in range(9):
-      for z in range(9):
-        if x != y and y != z and z != x:
-          if tabuleiro[x] == jogador and tabuleiro[y] == jogador and tabuleiro[z] == jogador:
-            if QuadradoMagico[x] + QuadradoMagico[y] + QuadradoMagico[z] == 15:
-              print("Jogador", jogador ,"ganhou!\n")
-              return True
+  for y in range(9):
+    for z in range(9):
+      if x != y and y != z and z != x:
+        if tabuleiro[x] == jogador and tabuleiro[y] == jogador and tabuleiro[z] == jogador:
+          if QuadradoMagico[x] + QuadradoMagico[y] + QuadradoMagico[z] == 15:
+            print("Jogador", jogador ,"ganhou!\n")
+            return True
 ```
 
-Enquanto isso, podemos também fazer uma simples verificação para ver se a partida é um empate, contando o número de `X` ou de `O` colocados no tabuleiro. 
+Se ninguém venceu, contamos quantas casas já têm `X` ou `O`. Quando as nove estiverem ocupadas, a partida termina em empate. Este trecho também faz parte de `ChecaVitoria`.
 
 ```python
+jogadas = 0
 for a in range(9):
-    if tabuleiro[a] == "X" or tabuleiro[a] == "O":
-      jogadas += 1
-
-    # Se todas as caixas forem ocupadas por jogadores, é um empate.
-    if jogadas == 9:
-      print("O jogo acabou em um empate\n")
-      return True
+  if tabuleiro[a] == "X" or tabuleiro[a] == "O":
+    jogadas += 1
+if jogadas == 9:
+  print("O jogo acabou em um empate")
+  return True
 ```
 
-Vamos agora colocar esse código em uma função para que possamos facilmente chamá-la em nosso loop. Como o código é bastante longo, você pode copiar e colar se você tiver entendido como funciona.
+Agora crie `ChecaVitoria` dentro de `JogoDaVelha`, antes do laço principal. Use a função completa abaixo. O `return False` no fim indica que a partida continua.
 
 ```python
 def ChecaVitoria(jogador):
@@ -216,9 +213,10 @@ def ChecaVitoria(jogador):
   for a in range(9):
     if tabuleiro[a] == "X" or tabuleiro[a] == "O":
       jogadas += 1
-    if jogadas == 9:
-      print("O jogo acabou em um empate\n")
-      return True
+  if jogadas == 9:
+    print("O jogo acabou em um empate")
+    return True
+  return False
 ```
 
 Estamos quase terminando. Mas ainda temos uma pequena mudança. Se você tentar colocar um sinal em um espaço que já está ocupado, nosso código irá apenas sobrepor o sinal anterior com o novo. Isto não é permitido no jogo, então vamos consertar esse problema. 
@@ -226,15 +224,15 @@ Estamos quase terminando. Mas ainda temos uma pequena mudança. Se você tentar 
 
 ```python
 def Turno(jogador):
-  espaco_colocado = PegarNumero() - 1
-  if tabuleiro[espaco_colocado] == "X" or tabuleiro[espaco_colocado] == "O":
-    print("\nEspaço já ocupado. Tente colocar em outro.")
-    Turno(jogador)
-  else:
-    tabuleiro[espaco_colocado] = jogador
+  while True:
+    espaco = PegarNumero() - 1
+    if tabuleiro[espaco] not in ("X", "O"):
+      tabuleiro[espaco] = jogador
+      return
+    print("Espaço já ocupado. Escolha outro.")
 ```
 
-Aqui pegamos um `jogador` como entrada, que pode ser `X` ou `O`. Uma vez que obtemos o número do jogador, verificamos se esse número já está ocupado no tabuleiro. Caso contrário, colocamos o número no tabuleiro, ou mostramos uma mensagem de erro.
+Se a casa já estiver ocupada, o laço pede outra escolha ao mesmo jogador. Se estiver livre, a função marca a casa com `X` ou `O` e encerra o turno.
 
 Nosso loop principal deve agora parecer muito mais limpo. 
 
@@ -242,19 +240,20 @@ Nosso loop principal deve agora parecer muito mais limpo.
 while not acabou:
   ImprimirTabuleiro()
   acabou = ChecaVitoria("O")
-  if acabou == True:
+  if acabou:
     break
   print("Jogador X, escolha um espaço.")
   Turno("X")
   
   ImprimirTabuleiro()
   acabou = ChecaVitoria("X")
-  if acabou == True:
+  if acabou:
     break
   print("Jogador O, escolha um espaço.")
   Turno("O")
 ```
-***Acabaamos!!*** Seu código deve ter ficado assim:
+
+**Acabamos!** Confira o arquivo `main.py` completo.
 
 ```python
 def JogoDaVelha():
@@ -275,7 +274,7 @@ def JogoDaVelha():
     while True:
       numero = input()
       try:
-        numero  = int(numero)
+        numero = int(numero)
         if numero in range(1, 10):
           return numero
         else:
@@ -285,12 +284,12 @@ def JogoDaVelha():
         continue
 
   def Turno(jogador):
-    espaco_colocado = PegarNumero() - 1
-    if tabuleiro[espaco_colocado] == "X" or tabuleiro[espaco_colocado] == "O":
-      print("\nEspaço já ocupado. Tente colocar em outro.")
-      Turno(jogador)
-    else:
-      tabuleiro[espaco_colocado] = jogador
+    while True:
+      espaco = PegarNumero() - 1
+      if tabuleiro[espaco] not in ("X", "O"):
+        tabuleiro[espaco] = jogador
+        return
+      print("Espaço já ocupado. Escolha outro.")
 
   def ChecaVitoria(jogador):
     jogadas = 0
@@ -307,21 +306,22 @@ def JogoDaVelha():
     for a in range(9):
       if tabuleiro[a] == "X" or tabuleiro[a] == "O":
         jogadas += 1
-      if jogadas == 9:
-        print("O jogo acabou em um empate\n")
-        return True
+    if jogadas == 9:
+      print("O jogo acabou em um empate")
+      return True
+    return False
 
   while not acabou:
     ImprimirTabuleiro()
     acabou = ChecaVitoria("O")
-    if acabou == True:
+    if acabou:
       break
     print("Jogador X, escolha um espaço.")
     Turno("X")
     
     ImprimirTabuleiro()
     acabou = ChecaVitoria("X")
-    if acabou == True:
+    if acabou:
       break
     print("Jogador O, escolha um espaço.")
     Turno("O")
@@ -330,17 +330,15 @@ def JogoDaVelha():
 JogoDaVelha()
 ```
 
-Agora você pode jogar Jogo da Velha com um amigo no terminal!
+Execute `main.py` e teste a sequência 1, 4, 2, 5, 3. O jogador X deve ganhar na primeira linha. Agora tente jogar duas vezes na mesma casa.
 
 ## Hackeando
 
 Agora você tem o controle total sobre este código. Vá em frente e mexa com ele para ver se você pode encontrar maneiras de torná-lo mais divertido. Aqui estão algumas ideias:
 
 - Alterne o primeiro jogador entre X e O cada vez que o jogador optar por jogar novamente.
-- Adicione uma opção de jogar de novo. *(dica: use [recursão](https://pt.wikipedia.org/wiki/Recursividade_(ci%C3%AAncia_da_computa%C3%A7%C3%A3o)#:~:text=Em%20ci%C3%AAncia%20da%20computa%C3%A7%C3%A3o%2C%20a,recursivos%20para%20linguagens%20de%20programa%C3%A7%C3%A3o.))*
+- Adicione a opção de jogar de novo. Experimente chamar `JogoDaVelha()` dentro de um laço.
 - Adicione um recurso de pontuação para registrar a pontuação de cada jogador em vários jogos.
 - Programe um jogador de IA com o algoritmo do minimax. Prithul e Noor já fizeram isso!
 
-Embora possa parecer um jogo minúsculo com apenas 9 jogadas, há 255.168 jogos possíveis no Jogo da Velha, excluindo resultados iguais. O primeiro jogador ganha em 131.184 destes, o segundo jogador ganha 77.904 jogos e os 46.080 restantes são empates. São muitas formas de ganhar. Certifique-se de ser o primeiro jogador para ter uma chance extra de ganhar ;)
-
-Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!
+Convide um amigo para jogar no terminal. Será que vocês conseguem terminar uma partida empatados?

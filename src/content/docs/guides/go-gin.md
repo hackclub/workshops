@@ -10,9 +10,10 @@ ysws: go-ship
 topics: [Web]
 languages: [Go, HTML, CSS, SQL]
 difficulty: intermediate
-time: "2-3 hours"
+time: "2 hours"
 imported: true
-last_checked: 2026-12-19
+last_checked: 2026-12-30
+changed: improved
 ---
 
 # Gin Web Framework
@@ -170,7 +171,7 @@ Now, you can link to this CSS file in your `index.html` like this:
 <link rel="stylesheet" href="/public/style.css" />
 ```
 
-Now, when you refresh the page, you should see the new styling applied!
+Restart the server with `go run main.go` after changing Go code or templates, then refresh the page to see the new styling!
 
 ---
 
@@ -197,13 +198,11 @@ r.POST("/post", func(ctx *gin.Context) {
 
 But hold on, how do we actually store these posts? For that, we'll be using a database. In this guide, we'll be using SQLite, which is a simple lightweight file-based database.
 
-To use SQLite in Go, we can use the `github.com/mattn/go-sqlite3` package. Let's install it:
+To use SQLite in Go, we can use the `modernc.org/sqlite` package. It's written in Go itself, so you don't need a C compiler, and it works the same on Windows, Mac and Linux. Let's install it:
 
 ```bash
-go get github.com/mattn/go-sqlite3
+go get modernc.org/sqlite
 ```
-
-Note: `github.com/mattn/go-sqlite3` uses CGO, so you may need a C compiler installed. On Linux/macOS, you 90% likely already have one. On Windows, you can install MinGW or use WSL (Windows Subsystem for Linux).
 
 To keep main.go clean, let's make a new file called `db.go` in a new directory `db`, which will handle the database.
 
@@ -214,8 +213,8 @@ import (
 	"database/sql"
 	"fmt"
 
-	// _ is used to import the SQLite3 driver without directly referencing it in the code, preventing "imported and not used" errors.
-	_ "github.com/mattn/go-sqlite3"
+	// _ is used to import the SQLite driver without directly referencing it in the code, preventing "imported and not used" errors.
+	_ "modernc.org/sqlite"
 )
 
 // DB is a global variable that holds the database connection pool, used for executing queries.
@@ -224,8 +223,8 @@ var DB *sql.DB
 // InitDB initializes the database connection and creates the necessary tables if they do not exist.
 func InitDB() {
 	var err error
-	// sql.Open opens a connection to the SQLite3 database file "public_board.db", creating it if it does not exist.
-	DB, err = sql.Open("sqlite3", "public_board.db")
+	// sql.Open opens a connection to the SQLite database file "public_board.db", creating it if it does not exist.
+	DB, err = sql.Open("sqlite", "public_board.db")
 	if err != nil {
 		panic(fmt.Sprintf("Failed to connect to database: %v", err))
 	}
@@ -254,7 +253,7 @@ func init() {
 }
 ```
 
-Make sure your `main.go` imports the `strings` package used above, your local database package, and Gin. Use the same module path that you put in `go.mod`:
+Make sure your `main.go` imports the `strings` package we'll use below, your local database package, and Gin. Use the same module path that you put in `go.mod`:
 
 ```go
 import (
@@ -265,7 +264,7 @@ import (
 )
 ```
 
-Now, we can use `db.DB` to interact with the database in our POST route:
+Replace the empty `r.POST` block inside `main()` with this one. Keep it above `r.Run()`.
 
 ```go
 // r.POST defines a route for the HTTP POST method.
@@ -308,7 +307,7 @@ r.POST("/post", func(ctx *gin.Context) {
 
 Now, when you submit the form, it will add the post to the database. But we still need to display the posts on the main page.
 
-To do that, we'll be making a type struct to represent a post, and then we'll query the database for all posts, scan them into a variable, and pass that variable to the template.
+Replace the existing `r.GET("/", ...)` block inside `main()` with the code below. We'll use a struct to represent a post, query the database for all posts, and pass them to the template.
 
 ```go
 type Post struct {
@@ -384,7 +383,99 @@ Pretty cool, right? This is just a basic example of what you can do with Gin. Ma
 - Pagination for posts
 - Sorts/Search for posts
 
-You can find the full code for this guide on <https://codeberg.org/BananaJeans/go-public-board>.
+## The whole main.go
+
+Does something not work? Compare your `main.go` with this one. Only the two paths with `yourusername/yourproject` are different for you.
+
+<details>
+<summary>The whole main.go</summary>
+
+```go
+package main
+
+import (
+	"strings"
+
+	"github.com/gin-gonic/gin"
+	"github.com/yourusername/yourproject/db"
+)
+
+type Post struct {
+	ID        int
+	Author    string
+	Content   string
+	CreatedAt string
+}
+
+func init() {
+	db.InitDB()
+}
+
+func main() {
+	r := gin.Default()
+
+	r.LoadHTMLGlob("templates/*")
+	r.Static("/public", "./public")
+
+	// Show all posts.
+	r.GET("/", func(ctx *gin.Context) {
+		rows, err := db.DB.Query("SELECT id, author, content, created_at FROM posts ORDER BY created_at DESC")
+		if err != nil {
+			ctx.JSON(500, gin.H{"error": "Failed to fetch posts"})
+			return
+		}
+		defer rows.Close()
+
+		var posts []Post
+		for rows.Next() {
+			var post Post
+			if err := rows.Scan(&post.ID, &post.Author, &post.Content, &post.CreatedAt); err != nil {
+				ctx.JSON(500, gin.H{"error": "Failed to parse posts"})
+				return
+			}
+			posts = append(posts, post)
+		}
+		if err = rows.Err(); err != nil {
+			ctx.JSON(500, gin.H{"error": "Error iterating over posts"})
+			return
+		}
+
+		ctx.HTML(200, "index.html", gin.H{
+			"Title": "Go Public Board",
+			"Posts": posts,
+		})
+	})
+
+	// Save a new post.
+	r.POST("/post", func(ctx *gin.Context) {
+		author := strings.TrimSpace(ctx.PostForm("author"))
+		content := strings.TrimSpace(ctx.PostForm("content"))
+
+		if author == "" || content == "" {
+			ctx.JSON(400, gin.H{"error": "Author and content cannot be empty"})
+			return
+		}
+		if len(author) > 32 || len(content) > 300 {
+			ctx.JSON(400, gin.H{"error": "Author name or content is too long"})
+			return
+		}
+
+		_, err := db.DB.Exec("INSERT INTO posts (author, content) VALUES (?, ?)", author, content)
+		if err != nil {
+			ctx.JSON(500, gin.H{"error": "Failed to save post"})
+			return
+		}
+
+		ctx.Redirect(303, "/")
+	})
+
+	r.Run(":8080")
+}
+```
+
+</details>
+
+The author's own version is on [Codeberg](https://codeberg.org/BananaJeans/go-public-board). It uses another SQLite package, but works the same way.
 
 
 ---

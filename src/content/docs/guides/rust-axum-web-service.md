@@ -8,7 +8,7 @@ source: "https://rust.resolution.hackclub.com/guides/web-service"
 ysws: resolution
 topics: [Web]
 languages: ["Rust", "SQL"]
-difficulty: intermediate
+difficulty: advanced
 time: "3 hours"
 finish: false
 imported: true
@@ -20,11 +20,9 @@ Build an authenticated HTTP API in Axum
 
 You'll be building a **web service** in Rust using [Axum](https://github.com/tokio-rs/axum). If you've used libraries like Express or Hono, Axum is basically the same thing but for Rust!
 
-The exemplar below is some (simplified) code from Sequin, a project I'm making. The guide below makes HTTP API that lets you create, list, stop and remove Docker containers remotely. Think of it as a tiny, stripped-down version of something like [Coolify](https://coolify.io)'s data plane. It talks to Docker on your behalf over an authenticated API, and logs every action to a SQLite database.
+The exemplar below is some (simplified) code from Sequin, a project I'm making. The API lets you create, list, stop and remove Docker containers on your machine. Think of it as a tiny, stripped-down version of something like [Coolify](https://coolify.io)'s data plane. It talks to Docker on your behalf over an authenticated API, and logs successful changes to a SQLite database.
 
-**You do not have to make the below project** (actually, please don't!), but if you get stuck on something, then it may be useful to look at if you need help.
-
-Make something useful! A to-do list API is.. well, not useful.
+Keep this example on your own machine. Anyone with the key can stop or remove your containers. Use a test Docker environment and keep the API off public tunnels. See [Docker's security guide](https://docs.docker.com/engine/security/) for why that matters.
 
 ## What is Axum?
 
@@ -47,7 +45,7 @@ Each handler is just an async function. Axum works out how to call it based on i
 
 You might have noticed the word "async" popping up. The earlier guides in this series mostly sidestepped it, but here we need it.
 
-When a web server handles a request, it often has to wait for things: a database query, a Docker API call, a network response. With synchronous code, the entire thread sits idle whilst waiting, which is incredibly wasteful, especially when you could be handling other requests! And having
+When a web server handles a request, it often has to wait for things: a database query, a Docker API call, a network response. With synchronous code, the entire thread sits idle whilst waiting, which is incredibly wasteful, especially when you could be handling other requests!
 
 Async code lets you say "start this operation, and whilst it's waiting, go do other work". In Rust, this looks like:
 
@@ -65,8 +63,6 @@ The `.await` keyword is where the magic happens. It tells the runtime "I'm waiti
 Don't worry if this feels abstract by the way! Once you actually start writing some async code, it should be pretty simple to get your head around. The key thing to remember is: `.await` = "wait for this without blocking everything else".
 
 ## Prerequisites
-
-*To be clear, this is for the Docker container API we're making as an exemplar. You don't need it for your real project!*
 
 You'll need Docker installed and running on your machine. If you don't have it, grab [Docker Desktop](https://www.docker.com/products/docker-desktop/) (macOS/Windows) or install it via your package manager on Linux.
 
@@ -88,12 +84,11 @@ cd docker_pilot
 Now let's add our dependencies. `cargo add` makes this quick:
 
 ```bash
-cargo add axum --features json
-cargo add tokio --features full
-cargo add serde --features derive
-cargo add serde_json
-cargo add sqlx --features "runtime-tokio,sqlite"
-cargo add bollard
+cargo add axum@0.8 --features json
+cargo add tokio@1 --features full
+cargo add serde@1 --features derive
+cargo add sqlx@0.8 --features "runtime-tokio,sqlite"
+cargo add bollard@0.20
 ```
 
 Let's talk about what each crate does:
@@ -103,7 +98,6 @@ Let's talk about what each crate does:
 | **axum** | The web framework. The `json` feature enables JSON request/response support. |
 | **tokio** | The async runtime! `full` enables all features (timers, I/O, etc.). |
 | **serde** | Serialisation/deserialisation (parsing). `derive` lets us use `#[derive(Serialize, Deserialize)]`. |
-| **serde\_json** | JSON support for serde. Axum uses this under the hood. For our intents and purposes, it's the same thing as `JSON.parse` (but stricter) |
 | **sqlx** | An async SQL toolkit. We're using SQLite as our database. |
 | **bollard** | A Rust client for the Docker API. It talks to Docker's socket directly. |
 
@@ -111,7 +105,7 @@ Let's talk about what each crate does:
 
 ### The full code
 
-This is a bigger project than previous weeks, so let's start with the full code and then break it down. Replace everything in `src/main.rs` with:
+This is a bigger project, so let's start with the full code and then break it down. Replace everything in `src/main.rs` with:
 
 ```rust
 use axum::{
@@ -380,6 +374,7 @@ async fn get_logs(
 #[tokio::main]
 async fn main() {
     let api_key = std::env::var("API_KEY").expect("API_KEY must be set");
+    assert!(!api_key.trim().is_empty(), "API_KEY must not be blank");
 
     let db = SqlitePool::connect("sqlite:docker_pilot.db?mode=rwc")
         .await
@@ -414,11 +409,11 @@ async fn main() {
         .route("/logs", get(get_logs))
         .with_state(state);
 
-    let listener = tokio::net::TcpListener::bind("0.0.0.0:3000")
+    let listener = tokio::net::TcpListener::bind("127.0.0.1:3000")
         .await
         .expect("failed to bind");
 
-    println!("listening on http://0.0.0.0:3000");
+    println!("listening on http://127.0.0.1:3000");
     axum::serve(listener, app).await.expect("server error");
 }
 ```
@@ -551,7 +546,7 @@ async fn create_container(
 ) -> Result<(StatusCode, Json<ApiResponse>), (StatusCode, Json<ApiResponse>)> {
 ```
 
-Notice the third parameter: `Json(body): Json<CreateContainerRequest>`. This tells Axum "parse the request body as JSON and deserialise it into a `CreateContainerRequest`". If the JSON is malformed or missing fields, Axum returns a 422 error automatically.
+Notice the third parameter: `Json(body): Json<CreateContainerRequest>`. This tells Axum "parse the request body as JSON and deserialise it into a `CreateContainerRequest`". Axum returns 400 for malformed JSON and 422 when valid JSON is missing a required field.
 
 The handler creates a container and then immediately starts it:
 
@@ -598,6 +593,7 @@ let rows: Vec<AuditLog> = sqlx::query_as(
 #[tokio::main]
 async fn main() {
     let api_key = std::env::var("API_KEY").expect("API_KEY must be set");
+    assert!(!api_key.trim().is_empty(), "API_KEY must not be blank");
 ```
 
 `#[tokio::main]` is a macro that sets up the Tokio async runtime. Without it, you can't use `.await` in `main`. We read the API key from an environment variable so it's never hardcoded.
@@ -625,51 +621,43 @@ This is where all the routes come together. Notice that `/containers` has both a
 
 ## Running it
 
-First, set your API key and run the server:
+The Docker API expects the image to be on your machine already. Pull it first. Choose a private key for this exercise and replace `my-secret-key` in both terminals. Check that `my-nginx` is an unused container name before you start.
 
 ```bash
+docker pull nginx:latest
 API_KEY=my-secret-key cargo run
 ```
 
 You should see:
 
 ```
-listening on http://0.0.0.0:3000
+listening on http://127.0.0.1:3000
 ```
 
 Now in another terminal, try it out with `curl`:
 
 ```bash
 # Health check (no auth needed)
-curl http://localhost:3000/health
+curl http://127.0.0.1:3000/health
 
 # List containers
-curl -H "x-api-key: my-secret-key" http://localhost:3000/containers
+curl -H "x-api-key: my-secret-key" http://127.0.0.1:3000/containers
 
 # Create and start an nginx container
 curl -X POST -H "x-api-key: my-secret-key" -H "Content-Type: application/json" \
   -d '{"name": "my-nginx", "image": "nginx:latest"}' \
-  http://localhost:3000/containers
+  http://127.0.0.1:3000/containers
 
+# Only continue if the previous request created your test container
 # Stop it
-curl -X POST -H "x-api-key: my-secret-key" http://localhost:3000/containers/my-nginx/stop
+curl -X POST -H "x-api-key: my-secret-key" http://127.0.0.1:3000/containers/my-nginx/stop
 
 # Remove it
-curl -X DELETE -H "x-api-key: my-secret-key" http://localhost:3000/containers/my-nginx
+curl -X DELETE -H "x-api-key: my-secret-key" http://127.0.0.1:3000/containers/my-nginx
 
 # Check the audit log
-curl -H "x-api-key: my-secret-key" http://localhost:3000/logs
+curl -H "x-api-key: my-secret-key" http://127.0.0.1:3000/logs
 ```
-
-## Making it publicly accessible
-
-Your API needs a stable, publicly accessible URL. The easiest way to do this during development is with a *tunnelling service*, which'll basically give you a link to a proxy that sends the requests to your locally running dev server. Here are a few options:
-
-- [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) (free, stable URLs with a Cloudflare account)
-- [ngrok](https://ngrok.com) (free tier available, gives you a public URL)
-- [bore.pub](https://github.com/ekzhang/bore) (open source, no account needed, probably the simplest of the three?): `cargo install bore-cli && bore local 3000 --to bore.pub`
-
-Pick whichever you prefer, point it at port 3000, and you'll have a public URL. In production, though, you'll want to deploy it to something like Railway or a server/VPS!
 
 ## What you learnt
 
@@ -685,7 +673,7 @@ Let's recap:
 ## Extensions
 
 - Add webpages to your server with something like [Askama.](https://lib.rs/askama)
-  - Fun fact: [this very site](https://github.com/skyfallwastaken/resolution-rust) uses Askama + Axum!
+  - Fun fact: [the original guide's site](https://github.com/skyfallwastaken/resolution-rust) uses Askama + Axum!
   - You could even set up Tailwind for your site! (The repo link above may be useful)
 - Add integration tests to your API with something like [axum-test!](https://lib.rs/crates/axum-test)
 - Add logins to your site! You can handroll it with Axum + [JWTs](https://lib.rs/crates/jsonwebtoken) or session tokens.

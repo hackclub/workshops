@@ -18,19 +18,19 @@ En algún punto todos hemos querido crear modelos en 3D, y aunque suene complica
 
 Este taller requiere de unos conocimientos básicos en los siguientes lenguajes de programación: HTML y JavaScript. ¡No te preocupes si te quedas atascado en algún punto del taller, todo está explicado de la mejor manera posible!
 
-Necesitas tres archivos: `index.html`, `style.css` y `script.js`. [Prepara una página web](/guides/place-to-code/#a-web-page) (en inglés), en el navegador o en tu propia computadora, para tener los tres.
+Necesitas tres archivos: `index.html`, `style.css` y `script.js`. [Prepara una página web](/docs/place-to-code/#a-web-page) (en inglés), en el navegador o en tu propia computadora, para tener los tres.
 
 ![Configuración](https://cdn.hackclub.com/019c258b-2182-7a94-b4a7-fe309517c8e0/0image.png)
 
 ## Sección HTML
 
-Está bien, ¡comencemos! Primero, vamos a crear dentro del `<body>` tag un elemento `<canvas>` en donde, los modelos 3D que vamos a crear se van a renderizar. Luego, le damos una class (clase); siéntete libre de darle la clase que quieras… Yo le daré la clase `model`.
+En el `<body>` de `index.html`, antes del script, crea un lienzo (`<canvas>`) para dibujar el modelo 3D. Dale la clase `model`.
 
 ```html
 <canvas class="model"></canvas>
 ```
 
-Ahora tenemos que poner el siguiente código dentro del `<body>` tag, este codigo nos permite usar la librería ZDog sin tener que descargarla localmente. Aprende más a cerca de CDN [aquí](https://en.wikipedia.org/wiki/Content_delivery_network).
+Agrega esta línea entre el lienzo y `script.js`. Así se carga Zdog desde una [red de distribución de contenidos](https://es.wikipedia.org/wiki/Red_de_distribuci%C3%B3n_de_contenidos).
 
 ```html
 <script src="https://unpkg.com/zdog@1/dist/zdog.dist.min.js"></script>
@@ -98,8 +98,8 @@ new Zdog.Box({
 Explicación:
 
 1. **Box** es una clase de figura, puedes reemplazarla por la que quieras…
-2. Usando la propiedad **AddTo**, agregamos la figura **Box** (cubo) a la clase de nivel superior **Zdog.Illustration**, la misma que utilizamos para renderizar las figuras. Esta propiedad debe estar aquí, de lo contrario, la figura no será renderizada.
-3. Las propiedades **width**, **height** and **depth** pueden estirar o encoger tu figura.
+2. Usando la propiedad **addTo**, agregamos la figura **Box** (cubo) a la clase de nivel superior **Zdog.Illustration**, la misma que utilizamos para renderizar las figuras. Esta propiedad debe estar aquí, de lo contrario, la figura no será renderizada.
+3. Las propiedades **width**, **height** y **depth** pueden estirar o encoger tu figura.
     - Width: Configura el ancho del cubo
     - Height: Configura la altura del cubo
     - Depth: Configura la profundidad del cubo. Si el valor de esta es 0, el cubo se renderizará como una figura 2D; así que asegúrate de darle un valor.
@@ -114,9 +114,9 @@ Ahora que hemos creado nuestra figura, vamos a renderizarla. Usa la siguiente l�
 ws.updateRenderGraph()
 ```
 
-Este código actualiza y renderiza la clase de nivel superior **Zdog.illustration** que declaramos en la primera variable, así que asegúrate de colocar el nombre correcto de la variable para que funcione.
+Este código actualiza y renderiza la clase de nivel superior **Zdog.Illustration** que declaramos en la primera variable, así que asegúrate de colocar el nombre correcto de la variable para que funcione.
 
-Ahora, actualiza la página para ver que pasa…
+Ahora, actualiza la página para ver qué pasa…
 
 ![Imagen renderizada](https://cdn.hackclub.com/019c258b-07cc-7a0e-b74b-e62767f59104/0image.png)
 
@@ -141,11 +141,9 @@ animateModel()
 Explicación:
 
 1. Acabamos de crear una función que hará que el modelo 3D rote, puedes nombrar a esta función como quieras.
-2. `rotate.x` y `rotate.y` establecen la velocidad a la que rota nuestra figura dentro de las coordenadas (x, y) respectivamente, así:
-    - El cubo se moverá hacia arriba o abajo dependiendo del valor que tenga (- o +, respectivamente)
-    - El cubo de moverá hacia la derecha o izquierda dependiendo el valor que tenga (- o +, respectivamente)
-3. `ws.updateRenderGraph()` actualiza y renderiza la clase de nivel superior **Zdog.illustration** que declaramos en la primera variable, así que asegúrate de colocar el nombre correcto de la variable para que funcione.
-4. `requestAnimationFrame(animatemodel)` esto es como un bucle, básicamente hace que la figura rote todo el tiempo creando fotogramas.
+2. `rotate.x` y `rotate.y` son los ángulos de giro alrededor de los ejes X e Y. En cada cuadro sumamos 0.01 radianes a cada ángulo. Prueba cambiar uno de los signos para invertir el sentido del giro.
+3. `ws.updateRenderGraph()` actualiza y renderiza la clase de nivel superior **Zdog.Illustration** que declaramos en la primera variable, así que asegúrate de colocar el nombre correcto de la variable para que funcione.
+4. `requestAnimationFrame(animateModel)` le pide al navegador que vuelva a llamar a la función antes de dibujar el siguiente cuadro.
 5. `animateModel()` llama la función que acabamos de crear.
 
 Ahora, actualiza la página de nuevo
@@ -174,7 +172,7 @@ Primero, vamos a cambiar la clase (class) del elemento `<canvas>` que creamos en
 ...
 ```
 
-Y agrega un color de fondo a nuestro documento HTML utilizando el siguiente bloque de código, este lo colocaremos en el archivo `style.css`. Este archivo se encuentra en el panel a la izquierda.
+Agrega un color de fondo al lienzo en `style.css`.
 
 ```css
 .hackclub {
@@ -206,7 +204,7 @@ new Zdog.Box({
 ```
 
 1. Como hemos visto antes, la propiedad `addTo` agrega nuestra figura a la clase de nivel superior **Zdog.Illustration**.
-2. Usamos las propiedades **width** and **height** para hacer un cuadrado perfecto, y no le dimos una profundidad a nuestra figura porque no es necesario.
+2. Usamos las propiedades **width** y **height** para hacer un cuadrado perfecto, y no le dimos una profundidad a nuestra figura porque no es necesario.
 3. Toda la figura completa tendrá el mismo color (rojo), así que utilizaremos la propiedad `color` para darle el mismo color a toda la figura y sus caras. 
 4. Como mencioné previamente, la propiedad `stroke`  nos permite darle a la figura un efecto redondeado.
 5. La propiedad `translate` mueve la figura -18 dentro de la coordenada z. La coordenada z es la coordenada para la tercera dimensión; puedes interpretar esto como si estuviéramos moviendo la figura hacia atrás dentro de un espacio virtual.
@@ -264,7 +262,7 @@ En esta última, todo lo que tuvimos que hacer fue duplicar la figura anterior y
 
 ![Resultado 3](https://cdn.hackclub.com/019c258b-0485-7de9-8fa6-0d9166036c27/0image.png)
 
-Ahora vamos a actualizar la función de animación, agregándole unas propiedades simples:
+Reemplaza la función de animación y su llamada por este bloque para que el logo gire solo alrededor del eje Y.
 
 ```javascript
 function animateModel() {

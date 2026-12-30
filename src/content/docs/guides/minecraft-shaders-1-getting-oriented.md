@@ -10,6 +10,7 @@ topics: ["Games"]
 category: "Minecraft"
 order: 11
 languages: ["GLSL"]
+ysws: lumen
 difficulty: beginner
 time: "20 minutes"
 finish: false
@@ -27,7 +28,7 @@ Fundamentally, a shader is just a program that tells your GPU what to do.
 Here is a **fragment shader**. For each pixel (or, *fragment*), the `mainImage` function determines what color to give it! We'll keep it simple, and just set it to red for all pixels.
 
 ```glsl
-// Mess around with this! This is editable!
+// Try changing these values in ShaderToy!
 void mainImage(out vec4 fragColor, in vec2 fragCoord) {
   // vec4 = "vector of 4 components"; red, green, blue, alpha (transparency)
   fragColor = vec4(1.0, 0.0, 0.0, 1.0);
@@ -61,7 +62,7 @@ void mainImage(out vec4 fragColor, in vec2 fragCoord) {
 }
 ```
 
-The GPU can only draw **triangles**, which are defined by their points - or, vertices. With multiple triangles we can form polygons, and with polygons, we can draw any shape!
+The GPU draws these surfaces using **triangles**, each defined by three points, or vertices. With multiple triangles we can form polygons, and with polygons, we can draw any shape!
 
 These vertices can be processed by **vertex shaders**. It works exactly the same as a fragment shader, but instead of putting a texture coordinate in and getting a pixel color back, we put in a **vertex** coordinate (point) in, and getting the final result back!
 

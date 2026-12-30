@@ -1,6 +1,6 @@
 ---
 title: "Make your first pull request: draw a dino"
-description: "Draw a dinosaur and add it to Hack Club's dinosaurs repo with a pull request."
+description: "Draw a dinosaur and open your first pull request on Hack Club's dinosaurs repo."
 type: guide
 authors:
   - { name: "Hack Club" }
@@ -13,15 +13,15 @@ finish: false
 imported: true
 ---
 
-Hack Club takes pride in its poorly drawn dinos. In this guide you draw one and add it to the [dinosaurs repo](https://github.com/hackclub/dinosaurs) with a pull request, which is how changes get into almost any project on GitHub. You need a [GitHub account](https://github.com/signup). Everything happens in the browser.
+Hack Club takes pride in its poorly drawn dinos. In this guide you draw one and propose adding it to the [dinosaurs repo](https://github.com/hackclub/dinosaurs) with a pull request, which is how changes get into almost any project on GitHub. You need a [GitHub account](https://github.com/signup). Everything happens in the browser.
 
 ## 1. Draw your dino
 
 Draw a dinosaur in any drawing program, or use a photo of one you drew on paper. Save it as an image named after you or your dino, for example `orpheus.png`.
 
-## 2. Star the repo
+## 2. Find the repo
 
-Go to [github.com/hackclub/dinosaurs](https://github.com/hackclub/dinosaurs) and click **Star**. This bookmarks the repo.
+Go to [github.com/hackclub/dinosaurs](https://github.com/hackclub/dinosaurs). If you want to bookmark it, click **Star**. You can fork it either way.
 
 ![Starring the repo](https://cdn.hackclub.com/01a29d45-8e6e-7185-85d1-a6ed466d17b2/star.gif)
 
@@ -46,7 +46,7 @@ Find `README.md` in the list of files, open it and click the pencil icon. Add th
 ```markdown
 "Orpheus"
 
-![](orpheus.png)
+![Orpheus, a dinosaur drawn in red](orpheus.png)
 ```
 
 Commit with the message `Add Orpheus to README`.
@@ -59,4 +59,4 @@ Go back to your fork, click **Contribute**, then **Open pull request**. Title it
 
 ![Opening the pull request](https://cdn.hackclub.com/01a29d45-91d2-7442-b4a5-a81b2dd5294c/create-pr.gif)
 
-A maintainer reviews it and, once it is merged, your dino is part of the collection.
+When you can see your drawing in the pull request’s **Files changed** tab, you’re done. If a maintainer merges the pull request, your dino joins the collection.

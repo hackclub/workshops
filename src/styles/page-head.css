@@ -57,7 +57,7 @@
   text-underline-offset: 0.2em;
 }
 
-/* Guide: a breadcrumb trail (Guides / topic / program), the title, one line, one row of facts, then the picture */
+/* Guide: a breadcrumb trail (Workshops / topic / program), the title, one line, one row of facts, then the picture */
 .guide-head {
   padding-top: 0.25rem;
 }
@@ -222,6 +222,20 @@
   line-height: 1.05;
   letter-spacing: -0.025em;
   text-wrap: balance;
+}
+.guide-head .origin {
+  margin: 0.6rem 0 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--g-muted);
+}
+.guide-head .origin a {
+  color: var(--g-ink);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+.guide-head .origin a:hover {
+  color: var(--g-red-text);
 }
 .guide-head .lede {
   max-width: 40rem;

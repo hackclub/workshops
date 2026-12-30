@@ -12,8 +12,9 @@ tags: ["xiao esp32-c3"]
 category: "Tamagotchi"
 order: 4
 languages: []
-difficulty: intermediate
+difficulty: beginner
 time: "1 hour"
+build_next: [fallen-tamagotchi-customize-your-board]
 imported: true
 ---
 
@@ -73,7 +74,7 @@ Before we route, let's connect all of the ground pads at once with a **zone**.
 
 **What is a zone?**
 
-> A zone (also called a **copper pour**) is a filled area of copper that is connected to one net. We're going to make ours the GND net, so it fills the empty space on the board with copper and connects every GND pad to it automatically. That means way fewer GND wires to route by hand, and it helps reduce noise too!
+> A zone (also called a **copper pour**) is a filled area of copper that is connected to one net. We're going to make ours the GND net, so it fills the empty space on the board with copper and connects the GND pads it can reach. That means way fewer GND wires to route by hand, and it helps reduce noise too!
 
 Click the **Add a filled zone** tool on the right toolbar (or press **Ctrl+Shift+Z**), then click once on the board to start drawing. The **Copper Zone Properties** window opens. Set it up like this:
 
@@ -88,7 +89,7 @@ Now press **B** to fill the zone. KiCad builds the copper for you!
 
 ![The board covered by the filled GND zone.](https://cdn.hackclub.com/01a28fe5-4c9a-78b6-9821-b1ba6c2de72e/zone-filled.png)
 
-Look at the **Unrouted** number at the bottom left. It dropped from 19 to 10, because every GND pad is now connected through the zone. We only have the other wires left to route!
+Look at the **Unrouted** number at the bottom left. Mine dropped from 19 to 10. Your count depends on the layout. Route any GND pads the zone couldn't reach, too!
 
 ## Routing
 
@@ -101,7 +102,7 @@ A PCB is made up of multiple layers. Our boards are "two-layer", meaning they ha
 | --------------------------- | ------------------------------------------------------------ |
 | **Top & bottom silkscreen** | The white ink layer where you can add art                    |
 | **Top & bottom copper**     | The layers where you make your copper wires                  |
-| **Substrate**               | The actual plastic (usually green) which makes up your board |
+| **Substrate**               | The insulating material between copper layers, usually fiberglass and epoxy |
 | **Via**                     | The tunnels which connect the top and bottom copper layers   |
 
 ![PCB layers](https://cdn.hackclub.com/019c545f-32f8-71b8-9b46-079aee118944/c2ec73f247fdb1f466903fc86d345fe0f4b47b6f_image.webp)
@@ -123,19 +124,19 @@ Now it's time to route the PCB! Hit **X** on your keyboard and click anything wi
 
 Join the highlighted points together. If there isn't enough space on the front side, or there is a trace already present that is blocking you, you can route on the back side by clicking **B.Cu** on the right toolbar. If you want to change sides during routing, press **V** and a via will be added, which will transfer your trace to the other side of the board.
 
-> **Important:** Traces and pads of different colors (except gold) can't be connected directly! You must use a via to the other side.
+> **Important:** Check which layer you're routing on. A plated through-hole pad connects both sides. To reach a surface-mount pad on the other side, switch layers with a via first.
 
 **What is a via?**
 
 > A via is a small plated hole that connects a copper trace on one layer of the board to a trace on another layer. Think of it as a tiny tunnel through the PCB. You use them when you can't route a trace on one side because another trace is in the way. Press **V** while routing to drop a via and continue the trace on the other side.
 
-Your routing is complete!
+Press **B** again to refill the zones after routing. Check that **Unrouted** is zero.
 
 ![Ground plane](https://cdn.hackclub.com/019dafaa-d994-786e-ba6d-d783085a964c/screenshot_2026-04-21_061717.png)
 
 ## Run the Design Rules Check
 
 1. Click the **bug icon** (Design Rules Checker) and press **Run DRC**.
-2. Fix everything in the **Errors** tab. Warnings can usually be ignored.
+2. Fix the errors, check for unconnected items and review each warning. Run DRC again after making changes.
 
 > **What does DRC check?** Traces too close together, parts off the board, missing connections. It does **not** check that your circuit works. That's why we followed the schematic carefully.

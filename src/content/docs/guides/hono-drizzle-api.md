@@ -7,19 +7,17 @@ authors:
 source: "https://github.com/hackclub/hackmas-day-4/blob/main/README.md"
 topics: [Web]
 languages: ["TypeScript"]
-difficulty: beginner
-time: "1-2 hours"
+ysws: hackmas
+difficulty: intermediate
+time: "1.5 hours"
 finish: false
 imported: true
+changed: improved
 ---
-
-*Some screenshots from the original are no longer available, so they have been left out here.*
-
-*Don't worry, we're building something WAY simpler than a machine learning CRM!*
 
 ## Prerequisites
 
-Make sure you have [bun](https://bun.com/) installed!
+Install [Bun](https://bun.com/) to run the app and [Node.js LTS](https://nodejs.org/) for the Drizzle Kit CLI.
 
 You will also need:
 - a GitHub account
@@ -52,7 +50,7 @@ You’ll end up with your own project that has:
 - Drizzle schema + queries
 - a couple API endpoints that read/write the DB
 
-In this workshop I'll show you how to set all this up. **What you actually make is up to you!** It'd be super cool if it was Christmas themed though, you do need at least 2 API routes! 🎅
+In this workshop I'll show you how to set all this up. **What you actually make is up to you!** I'll use a Christmas wishlist for the example. 🎅
 
 ---
 
@@ -61,7 +59,7 @@ In this workshop I'll show you how to set all this up. **What you actually make 
 This is the layout you're aiming for, if something later breaks check if your stuff looks like this!:
 
 ```
-beans-cool-api/
+my-project/
   .env
   drizzle.config.ts
   my.db                (created after push)
@@ -84,10 +82,9 @@ bun create hono@latest my-project
 ```
 
 When it asks:
+- **Template** — pick `bun` with the arrow keys and press Enter.
 - **Install project dependencies?** `Yes` (press Enter)
-- **Which package manager?** `bun` (press Enter)
-
-TLDR: yes, bun
+- **Which package manager?** Choose `bun`.
 
 Then run:
 
@@ -118,6 +115,8 @@ If you see “Beans!” when you open the URL Hono printed, your server works! Y
 
 # Step 2 - Install Drizzle + tools
 
+Leave the server running. Open another terminal in `my-project` for the next commands.
+
 ```bash
 bun add drizzle-orm dotenv
 bun add -D drizzle-kit @types/bun better-sqlite3
@@ -128,6 +127,7 @@ What this does:
 - `drizzle-orm` = what you use in your code
 - `drizzle-kit` = what you run in the terminal
 - `dotenv` = loads `.env` file values
+- `better-sqlite3` = lets Drizzle Kit open the database. The app itself uses Bun's built-in SQLite driver.
 
 ---
 
@@ -135,7 +135,7 @@ What this does:
 
 Create `.env` in the project root:
 
-```env
+```text
 DB_FILE_NAME=./my.db
 ```
 
@@ -324,7 +324,7 @@ app.get("/api/wishes", (c) => c.json(listWishes()))
 app.post("/api/wishes", async (c) => {
   const body = await c.req.json().catch(() => null)
   // "item" matches the column name in our schema
-  const item = (body?.item ?? "").toString().trim() 
+  const item = typeof body?.item === "string" ? body.item.trim() : ""
   
   if (!item) return c.json({ error: "item is required" }, 400)
 
@@ -360,7 +360,7 @@ export default app
 
 # Step 10 - Test it
 
-Here is how you can test your API!
+Restart `bun run dev` so it picks up `.env`. In your other terminal, try these requests. Use the `id` returned by the first one in place of `1` if it's different.
 
 **Add a wish:**
 ```bash
@@ -388,7 +388,7 @@ curl -X DELETE http://localhost:3000/api/wishes/1
 
 # Step 11 - Make the server deployable
 
-Hosting providers set the port for you. You **must** read `process.env.PORT`.
+Some hosts set the port for you. Read `process.env.PORT` and fall back to `3000` locally.
 
 At the bottom of `src/index.ts`, replace the `export default app` with:
 
@@ -406,6 +406,8 @@ export default {
 ---
 
 # Step 12 - Push to GitHub
+
+Pushing saves your code. If you later host the API, use a Bun host with persistent storage, set `DB_FILE_NAME` to a path there, and run the schema push from Step 6 on that database. Anyone who can reach this demo API can change its data, so keep it local while you experiment.
 
 ### 12.1 Init git
 

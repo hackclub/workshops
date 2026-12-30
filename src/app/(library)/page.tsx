@@ -2,22 +2,20 @@ import type { Metadata } from 'next'
 import { JsonLd } from '../../components/JsonLd'
 import { GuideLibrary, type Row } from '../../components/library/GuideLibrary'
 import { HomeHead } from '../../components/PageHead'
+import { Questions } from '../../components/Questions'
 import { PageFrame } from '../../components/Shell'
 import { getPage } from '../../lib/content'
 import { getGuides, getPrograms, getSections } from '../../lib/guides'
-import { metadataFor } from '../../lib/head'
+import { metadataFor, questionData } from '../../lib/head'
 import { toCard, toCardProgram } from '../../lib/library'
-import { NAME } from '../../lib/site'
+import { getQuestions } from '../../lib/questions'
 import { sortTopics } from '../../lib/topics'
 
 const PER_TOPIC = 6
 
 export async function generateMetadata(): Promise<Metadata> {
   const entry = (await getPage('index'))!
-  return {
-    ...metadataFor(entry),
-    title: { absolute: `${entry.data.title} | ${NAME}` }
-  }
+  return { ...metadataFor(entry), title: { absolute: entry.data.title } }
 }
 
 export default async function Home() {
@@ -55,8 +53,9 @@ export default async function Home() {
             sections={await getSections()}
           />
         </div>
+        <Questions />
       </div>
-      <JsonLd entry={entry} />
+      <JsonLd entry={entry} more={[questionData(await getQuestions())]} />
     </PageFrame>
   )
 }

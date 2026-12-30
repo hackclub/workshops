@@ -3,7 +3,7 @@ title: Filtering and sorting recipes
 description: Short, copy-ready JavaScript and Python snippets for the questions people ask the guides API most, from "beginner guides under an hour" to a CSV for a spreadsheet.
 ---
 
-You have 166 guides in a list and you need ten of them for Saturday's workshop. Which ones? The API can't filter for you, since it only serves files, so you download the list once and ask your own questions of it. This page is a pile of those questions, each with a snippet you can paste.
+You have 428 guides in a list and you need ten of them for Saturday's workshop. Which ones? The API can't filter for you, since it only serves files, so you download the list once and ask your own questions of it. This page is a pile of those questions, each with a snippet you can paste.
 
 Every recipe starts from the same place, a `guides` list. Load it once at the top, then use whichever recipe you like. The numbers in the comments are from the day we wrote this, and yours will be a bit different.
 
@@ -33,7 +33,7 @@ One thing to know before you start. Some fields can be `null`, and a comparison 
 ```js
 const quick = guides.filter(
   (g) => g.difficulty === 'beginner' && g.minutes !== null && g.minutes <= 60,
-); // 93 guides
+); // 241 guides
 ```
 
 ```python
@@ -48,8 +48,8 @@ quick = [
 A guide can have several topics, and the first one is its main one. `includes` finds every guide that touches the topic. Comparing the first topic finds the guides filed under it.
 
 ```js
-const anyHardware = guides.filter((g) => g.topics.includes('Hardware')); // 35
-const mainHardware = guides.filter((g) => g.topics[0] === 'Hardware'); // 19
+const anyHardware = guides.filter((g) => g.topics.includes('Hardware')); // 99
+const mainHardware = guides.filter((g) => g.topics[0] === 'Hardware'); // 65
 ```
 
 ```python
@@ -64,7 +64,7 @@ Topic names are case sensitive here, so `Hardware`, not `hardware`. For a topic'
 Some guides list `JS` and `JavaScript` side by side, and a few spell it only one way. Compare in lower case and you won't miss any.
 
 ```js
-const js = guides.filter((g) => g.languages.some((l) => l.toLowerCase() === 'javascript')); // 55
+const js = guides.filter((g) => g.languages.some((l) => l.toLowerCase() === 'javascript')); // 140
 ```
 
 ```python
@@ -76,7 +76,7 @@ js = [g for g in guides if any(l.lower() == "javascript" for l in g["languages"]
 `program` is `null` for guides that aren't part of one, so look inside it carefully.
 
 ```js
-const live = guides.filter((g) => g.program?.status === 'running'); // 21
+const live = guides.filter((g) => g.program?.status === 'running'); // 67
 ```
 
 ```python
@@ -88,7 +88,7 @@ live = [g for g in guides if g["program"] and g["program"]["status"] == "running
 Authors are matched by their GitHub username, which not every author has.
 
 ```js
-const mine = guides.filter((g) => g.authors.some((a) => a.github === 'AD-Archer')); // 3
+const mine = guides.filter((g) => g.authors.some((a) => a.github === 'AD-Archer')); // 9
 ```
 
 ```python
@@ -120,8 +120,8 @@ For a faster version that you can run on every keypress, see [Build a search box
 ### Guides with a video, or only the link guides
 
 ```js
-const withVideo = guides.filter((g) => g.video !== null); // none today
-const linkGuides = guides.filter((g) => g.external !== null); // none today
+const withVideo = guides.filter((g) => g.video !== null); // 5
+const linkGuides = guides.filter((g) => g.external !== null); // 0
 ```
 
 ```python
@@ -233,7 +233,7 @@ How long would it take to work through all of them? Add up `minutes`, and skip t
 const hours =
   guides
     .filter((g) => g.topics.includes('Games') && g.difficulty === 'beginner' && g.minutes !== null)
-    .reduce((sum, g) => sum + g.minutes, 0) / 60; // 22.6
+    .reduce((sum, g) => sum + g.minutes, 0) / 60; // 57.0
 ```
 
 ```python
@@ -265,7 +265,7 @@ pick = random.choice(pool)
 ### Guides nobody has checked
 
 ```js
-const unchecked = guides.filter((g) => g.unverified); // 133
+const unchecked = guides.filter((g) => g.unverified); // 343
 const stale = guides.filter((g) => g.outdated); // 0
 ```
 

@@ -10,9 +10,9 @@ authors:
 
 Vamos fazer nosso primeiro jogo no Sprig!
 
-[Sprig](https://sprig.hackclub.com/) é uma ferramenta desenvolvida pelo Hack Club para ajudar as pessoas a começar fazer jogos. É um pequeno mecanismo de jogo embutido em um editor baseado na Web com ferramentas integradas de arte e música. Se você criar um jogo no Sprig e compartilhá-lo na galeria da comunidade, poderá obter um [console do Sprig](https://sprig.hackclub.com)!
+[Sprig](https://sprig.hackclub.com/) é um motor de jogos do Hack Club. O editor roda no navegador e já vem com ferramentas para desenhar e compor músicas.
 
-Vamos construir o [jogo Sokoban](https://www.mathsisfun.com/games/sokoban.html). Para começar a usar o Sprig, basta abrir [o editor do Sprig](https://editor.sprig.hackclub.com).
+Vamos montar um quebra-cabeça em que o jogador empurra caixas. Abra o [Sprig](https://sprig.hackclub.com/), crie um jogo e apague o código de exemplo. Quando um trecho repetir o que você já escreveu, substitua o trecho anterior para não declarar a mesma variável duas vezes.
 
 [![Editor Sprig](https://cdn.hackclub.com/019c5a96-7af0-748c-94f7-948fbd547334/screenshot_2022-11-02_at_16-01-13_sprig.png)](https://sprig.hackclub.com)
 
@@ -20,9 +20,7 @@ Vamos construir o [jogo Sokoban](https://www.mathsisfun.com/games/sokoban.html).
 
 ## Criando nossos jogadores
 
-Vamos criar 4 variáveis; um **j**ogador, uma **c**aixa que você vai empurrar, o **g**ol do nível e uma **p**arede que servirá de obstáculo.
-
-Vamos criar 4 variáveis; um **p**layer, um **b**ox que você vai empurrar, o **g**oal do nível e um **w**all que servirá de obstáculo.
+Vamos criar quatro variáveis para representar o **j**ogador, a **c**aixa que ele vai empurrar, o **g**ol da fase e a **p**arede que vai servir de obstáculo.
 
 Em seguida, usamos `setLegend` para criar a arte (sprite) para cada um deles. Posteriormente, você usará essas variáveis ​​para construir mapas.
 
@@ -146,7 +144,7 @@ Agora, queremos vários níveis, então vamos armazenar nosso nível atual em um
 let nivel = 0;
 const niveis = [map`.`];
 ```
-No momento, temos apenas um nível, então vamos fazer algo com ele! Clique em `map` para abrir o editor de mapas. **Certifique-se de clicar em executar** para carregar a legenda antes de editar o mapa.
+No momento, temos apenas um nível, então vamos fazer algo com ele! Clique em `map` para abrir o editor de mapas. **Clique em Run** para carregar a legenda antes de editar o mapa.
 
 ![Editor de Mapa](https://cdn.hackclub.com/01a294f2-a5c8-7354-afed-38b8ab8478c2/197605676-4c1e7a9b-3acc-41f5-a958-8e15dc55ba91.gif)
 
@@ -174,7 +172,7 @@ Agora vamos adicionar alguns controles ao nosso player para que possamos começa
 
 Sprig tem oito entradas:
 
-1. `para cima`, `para baixo`, `esquerda` e `direita`, que são, respectivamente, `w`, `a`, `s` e `d` no teclado. 
+1. `w`, `a`, `s` e `d` para cima, esquerda, baixo e direita, respectivamente.
 2. `i`, `j`, `k` e `l`.
 
 Você pode fazer algo pressionando um botão assim:
@@ -187,7 +185,7 @@ onInput("w", () => {
 
 Estamos usando `getFirst`, outra função fornecida pelo Sprig, para recuperar nosso sprite do jogador.
 
-Repetindo esse padrão, podemos adicionar movimentos para cima/baixo/esquerda/direita ao nosso player.
+Substitua o exemplo acima pelos quatro controles a seguir.
 
 ```js
 onInput("w", () => {
@@ -230,7 +228,7 @@ setPushables({
 });
 ```
 
-O argumento passado para `setPushables` significa que todo sprite do tipo `jogador`, ou neste caso, `j`, pode enviar sprites do tipo `caixa`, ou neste caso, `c`.
+O argumento passado para `setPushables` significa que todo sprite do tipo `jogador`, ou neste caso, `j`, pode empurrar sprites do tipo `caixa`, ou neste caso, `c`.
 
 Vamos experimentar agora!
 
@@ -245,7 +243,7 @@ Podemos verificar se todos os objetivos verdes são cobertos após cada entrada 
 ```js
 afterInput(() => {
     const numeroAtual = tilesWith(gol, caixa).length;
-    const objetivo = tilesWith(goal).length;
+    const objetivo = tilesWith(gol).length;
 
     if (numeroAtual === objetivo) {
         // aumenta o número do nível atual
@@ -260,7 +258,7 @@ afterInput(() => {
 ```
 Observe como usamos `afterInput` - essa é outra função do Sprig. Toda função é executada após o usuário pressionar uma tecla determinada.
 
-Vamos adicionar outro nível ao nosso jogo para ver isso em ação.
+Substitua a declaração de `niveis` pela lista com as duas fases.
 
 ```js
 const niveis = [
@@ -296,7 +294,7 @@ Quando nosso jogo terminar, vamos deixar o jogador saber que ele ganhou usando `
 ```js
 afterInput(() => {
     const numeroAtual = tilesWith(gol, caixa).length;
-    const objetivo = tilesWith(goal).length;
+    const objetivo = tilesWith(gol).length;
 
     if (numeroAtual === objetivo) {
         // aumenta o número do nível atual
@@ -305,7 +303,8 @@ afterInput(() => {
         const nivelAtual = niveis[nivel];
 
         // certifique-se de que o nível existe e, se for o caso, defina o mapa
-        if (nivelAtual !== undefined) setMap(nivelAtual);
+        if (nivelAtual !== undefined) {
+            setMap(nivelAtual);
         } else {
             addText("voce ganhou!", { y: 4, color: color`3` });
         }
@@ -327,46 +326,11 @@ Faça o seu próprio jogo! Você pode tentar:
 
 Para se inspirar, confira alguns dos jogos legais que outros Hack Clubbers fizeram!
 
--   [Sokoban](https://editor.sprig.hackclub.com/?file=https://raw.githubusercontent.com/hackclub/sprig/main/games/sokoban.js)
--   [Penguin Slide](https://editor.sprig.hackclub.com/?file=https://raw.githubusercontent.com/hackclub/sprig/main/games/penguin_slide.js)
--   [Nomis](https://editor.sprig.hackclub.com/?file=https://raw.githubusercontent.com/hackclub/sprig/main/games/nomis.js)
+-   [Sokoban](https://sprig.hackclub.com/gallery/sokoban)
+-   [Penguin Slide](https://sprig.hackclub.com/gallery/penguin_slide)
+-   [Nomis](https://sprig.hackclub.com/gallery/nomis)
 
-## Fazendo upload para a galeria
-
-Então você escreveu um jogo e deseja compartilhá-lo ou enviar seu jogo para ganhar um dispositivo Sprig! Na verdade, é muito fácil. Primeiro, adicione o seguinte comentário ao topo do seu jogo dentro do editor:
-
-```js
-/*
-@title: seu_jogo
-@author: seu_nome
-*/
-```
-
-`seu_jogo` deve ser substituído pelo nome do seu jogo, e `seu_nome` deve ser substituído pelo seu nome, é claro.
-
-O próximo passo é baixar o arquivo do jogo. Para fazer isso, selecione "file > download" no menu. O arquivo do jogo deve ser baixado para o seu computador.
-
-Depois de baixar o arquivo, você precisa carregá-lo na galeria do Sprig para que todos possam ver. Para fazer isso, você precisa fazer um [fork](https://github.com/hackclub/sprig/fork) do repositório Sprig, que contém todo o código para o editor e galeria do Sprig.
-
-Comece inscrevendo-se em uma [conta] do GitHub (https://github.com/signup). Depois de criar uma conta, vá para o [repositório Sprig](https://github.com/hackclub/sprig) e clique em "Fork" no canto superior direito. Você será redirecionado para uma página semelhante a esta:
-
-![Fork Sprig](https://cdn.hackclub.com/01a2b495-9c03-7c9c-add8-f74bbcdda710/fork.png)
-
-Depois de fazer fork do repo, abra a pasta `games` dentro do seu fork e clique no botão "Add file" que você verá no canto superior direito e, em seguida, em "Upload file":
-
-![Add file to fork](https://cdn.hackclub.com/01a2b495-a3bc-7951-b210-f3b148fd6d75/upload.png)
-
-Você pode adicionar o arquivo do jogo e, em seguida, rolar para baixo e clicar em "Commit file".
-
-Se você quiser adicionar uma thumbnail ao seu jogo na galeria, você pode! Por padrão, será o primeiro mapa do seu jogo. Se você quiser mudar isso, você pode. Basta tirar uma captura de tela do seu jogo no formato PNG, ir para a pasta `img` dentro da pasta `games` e, em seguida, fazer o upload da imagem lá. Verifique de nomear seu arquivo de imagem com o nome de arquivo do seu jogo!
-
-![Add thumbnail to fork](https://cdn.hackclub.com/01a2b495-acad-710e-9925-f938cbcbf83c/thumbnail.png)
-
-A última coisa a fazer é abrir um pull request, que irá atualizar a galeria oficial com o seu jogo. Na página principal do seu fork, clique em "Contribute", depois em "Open Pull Request" e "Create Pull Request". Nomeie sua pull request com o nome do seu jogo e, na caixa de descrição, escreva uma descrição do seu jogo e sua experiência de codificação.
-
-![Open pull request in fork](https://cdn.hackclub.com/01a2b495-b60c-78bf-8ee8-ee05b0366bce/contribute.png)
-
-Quando terminar, clique em "Create Pull Request"! Vamos dar uma olhada no seu jogo e, assim que for aprovado, seu jogo aparecerá na galeria!
+Quando terminar, salve uma cópia do código em um arquivo `.js`. Convide um colega para testar as fases e conte o que mudou depois do teste.
 
 ## Tudo Junto
 
@@ -502,7 +466,7 @@ setPushables({
 
 afterInput(() => {
     const numeroAtual = tilesWith(gol, caixa).length;
-    const objetivo = tilesWith(goal).length;
+    const objetivo = tilesWith(gol).length;
 
     if (numeroAtual === objetivo) {
         // aumenta o número do nível atual
@@ -511,7 +475,8 @@ afterInput(() => {
         const nivelAtual = niveis[nivel];
 
         // certifique-se de que o nível existe e, se for o caso, defina o mapa
-        if (nivelAtual !== undefined) setMap(nivelAtual);
+        if (nivelAtual !== undefined) {
+            setMap(nivelAtual);
         } else {
             addText("voce ganhou!", { y: 4, color: color`3` });
         }

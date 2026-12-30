@@ -9,12 +9,15 @@ ysws: playground
 topics: [Games]
 languages: ["GDScript"]
 difficulty: intermediate
-time: "1 hour"
+time: "10 minutes per feature"
 finish: false
 imported: true
+changed: improved
 ---
 
 Each section adds one feature to the pet from the [main Godot pet guide](/guides/playground-godot-pet/). Pick the ones you want.
+
+The examples that move the window or find the taskbar work on Windows, macOS and Linux with X11. With the Wayland display driver, the desktop positions the window and Godot reports the whole screen as usable.
 
 ## Add a keyboard shortcut in Godot
 
@@ -470,7 +473,7 @@ var usable = DisplayServer.screen_get_usable_rect()
 var taskbar_y = usable.end.y
 ```
 
-Windows are placed by their top left corner, so to stand your pet on the taskbar, set its window’s y to `taskbar_y` minus the window’s height. If there’s empty space under your pet’s feet, take that away too.
+Windows are placed by their top left corner, so to stand your pet on the taskbar, set its window’s y to `taskbar_y` minus the window’s height. If there are 20 transparent pixels below your pet’s feet, add 20 back to the window’s y so the feet reach the taskbar.
 
 That’s it!
 
@@ -637,7 +640,8 @@ If your computer has no English voice, that list is empty, so it’s worth check
 whenever you want your pet to say something, run
 
 ```gdscript
-DisplayServer.tts_speak("hello!", voices[0])
+if not voices.is_empty():
+	DisplayServer.tts_speak("hello!", voices[0])
 ```
 
 That’s it!
@@ -820,7 +824,7 @@ Pets are more fun when they notice what you’re up to! In Godot, the clipboard 
 
 ![A pet on a Windows desktop. The cursor picks it up and drops it, and "hello, world!" shows above it for a moment. After the next drop it shows "copied again!".](https://cdn.hackclub.com/01a2b4a8-aeb9-7026-9afe-0e1b71fa6de4/result.gif)
 
-I made mine read out whatever you copied every time you drop it, but what your pet does with it, and when, is up to you.
+Try copying a short greeting for your pet. Only read the clipboard when the player asks, and let them check the text before your pet says it out loud. The last thing they copied might be private.
 
 ### Read it
 
@@ -939,3 +943,237 @@ That’s it!
 ### Want more?
 
 You can start and stop it from code, change how long it waits, and a lot more. It’s all in the [Timer docs](https://docs.godotengine.org/en/stable/classes/class_timer.html).
+
+## Throw your Godot pet
+
+### Let's throw the pet!
+
+Pets are more fun when you can fling them! There’s no node for this, it’s just a little maths with where the mouse was a moment ago.
+
+![A pet on a Windows desktop. The cursor picks it up, flicks it across the screen and lets go, and "whoosh!" shows above it as it slides away and slows to a stop.](https://cdn.hackclub.com/01a2b4a9-ea3c-72cf-95a8-ac6826a33d4b/result.gif)
+
+I made mine slide away and slowly stop when you let go, but how far your pet flies, and what it does when it lands, is up to you.
+
+This one changes the script from the [main guide](/guides/playground-godot-pet/), so your pet should already walk and follow your mouse when you drag it. Run it in its own window on a desktop that lets apps move their windows. [Godot’s window positioning](https://docs.godotengine.org/en/stable/classes/class_displayserver.html#class-displayserver-method-window-set-position) has no effect on native Wayland.
+
+### How fast is the mouse?
+
+Speed is just how far something moved, divided by how long it took. Every frame, Godot tells us how long the last frame took in `delta`, and we can ask where the mouse is with `DisplayServer`.
+
+Keep the mouse’s position from last frame in a variable at the top of your script, and the velocity in another, so it’s still there after you let go. A third variable remembers whether the pet is currently flying. Add these under your dragging variables:
+
+```gdscript
+var last_mouse = Vector2()
+var velocity = Vector2()
+var is_thrown = false
+```
+
+Then, while the pet is being dragged, measure the speed. Your `_physics_process` already starts with an `if is_dragging:` block. Replace just that block with the one below, leaving your idle and walk code underneath. Checking the mouse button here catches a release even when the cursor has slipped off the sprite.
+
+```gdscript
+func _physics_process(delta: float) -> void:
+	if is_dragging and not Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
+		is_dragging = false
+		is_thrown = true
+
+	if is_dragging:
+		var mouse_pos = Vector2(DisplayServer.mouse_get_position())
+		velocity = (mouse_pos - last_mouse) / delta
+		last_mouse = mouse_pos
+		var new_win_pos = mouse_pos - drag_offset
+		DisplayServer.window_set_position(Vector2i(new_win_pos))
+		return
+```
+
+`velocity` is a `Vector2`, so it knows which way the mouse went as well as how fast. It’s in pixels per second.
+
+### Start and end the throw
+
+When you grab the pet, `last_mouse` needs to start where the mouse is now. Otherwise the first measurement would be the distance from wherever you let go last time. Grabbing should also catch a flying pet and wake a resting one. The physics loop handles letting go, so this function only handles the press. The last `velocity` you measured is how hard the pet was thrown!
+
+Replace your `_on_area_input` function with this:
+
+```gdscript
+func _on_area_input(_viewport, event, _shape_idx):
+	if event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT:
+		if event.pressed:
+			is_dragging = true
+			var mouse_pos = Vector2(DisplayServer.mouse_get_position())
+			var win_pos = Vector2(DisplayServer.window_get_position())
+			drag_offset = mouse_pos - win_pos
+			last_mouse = mouse_pos
+			velocity = Vector2.ZERO
+			is_thrown = false
+			is_idling = false
+			speed = 300
+			animated_sprite.play("Walk")
+```
+
+### Keep it moving, but slower
+
+After the drop, move your pet by `velocity * delta` every frame, the same way it already walks. If that was all, it would fly off forever. To slow it down, pull `velocity` a little closer to zero each frame with `lerp`.
+
+Put this block in `_physics_process`, right after the dragging block and before `if is_idling:`. Keep the existing walk code below both blocks.
+
+```gdscript
+	if is_thrown:
+		var pos = Vector2(DisplayServer.window_get_position())
+		pos += velocity * delta
+		pos = pos.clamp(Vector2.ZERO, screen_size - window_size)
+		DisplayServer.window_set_position(Vector2i(pos))
+		velocity = velocity.lerp(Vector2.ZERO, 2 * delta)
+		if velocity.length() < 10:
+			velocity = Vector2.ZERO
+			is_thrown = false
+		return
+```
+
+The `clamp` keeps a hard throw from sending your pet off the screen. The bigger the 2, the faster it stops. Once `velocity` is tiny, we set it to zero and the `return` stops happening, so your pet goes back to walking from wherever it landed.
+
+Play the game, grab your pet, flick the mouse and let go. Try catching it mid-throw too. If it drops straight back into a walk, make sure you let go while the mouse is still moving, and check that the velocity lines are inside the `if is_dragging:` block.
+
+That’s it!
+
+### Want more?
+
+`move_toward` can slow it down at a steady rate instead, and `Vector2` can do a lot more. It’s all in the [Vector2 docs](https://docs.godotengine.org/en/stable/classes/class_vector2.html), and `DisplayServer` is in the [DisplayServer docs](https://docs.godotengine.org/en/stable/classes/class_displayserver.html).
+
+## Give your Godot pet a second window
+
+### Let's give your pet a second window!
+
+Pets are more fun when they can drop things! In Godot, an extra window is a `Window` node.
+
+![A pet on a Windows desktop. The cursor picks it up and drops it, and a heart appears at its feet in a window of its own. The pet walks away and the heart stays where it is.](https://cdn.hackclub.com/01a2b4a9-bc96-7f9b-803c-36380017bef4/result.gif)
+
+I made mine drop a heart every time you drop it, and the heart stays put while the pet walks away, but what your pet does with its second window is up to you.
+
+### Add a Window
+
+In the Scene panel (top left), click + to add a new node.
+
+type Window into the search bar, select it, and click Create.
+
+![The Create New Node window, with Window typed in the search box and Window picked in the list.](https://cdn.hackclub.com/01a2b4a9-c409-7240-a34d-2ad8f2bb54c3/1-add-the-node.png)
+
+anything you want inside the window goes under it in the Scene panel, like a Sprite2D for a picture.
+
+### Let it leave your pet’s window
+
+Right now a Window is drawn inside the window it’s in, so anything past your pet’s 200 pixel edge gets cut off. to change that we need to adjust the project’s settings.
+
+Click Project > Project Settings…
+
+search for Embed Subwindows, it’s under Display > Window, and turn it off. If the pet still runs inside the editor, turn off Embed Game on Next Play in the game view’s menu and restart the project.
+
+![Project Settings searched for embed, with Display, Window selected and Embed Subwindows off.](https://cdn.hackclub.com/01a2b4a9-cc96-72b6-be05-0e4be57f2274/2-embed-subwindows.png)
+
+### Size and position
+
+select your Window, and set Size in the inspector on the right. Position is where it sits on your screen, in pixels, counting from the top left corner. Now that we turned Embed Subwindows off it’s a spot on the screen, not a spot in your pet’s window.
+
+![The Inspector for Window, with Position and Size highlighted.](https://cdn.hackclub.com/01a2b4a9-d2fb-79be-a2c8-6832fa554b73/3-size-and-position.png)
+
+You can set it from code too. On Linux with the Wayland display driver, the desktop controls the position and this line has no effect.
+
+```gdscript
+$Window.position = Vector2i(400, 300)
+```
+
+### No border, no background
+
+open Flags in the inspector, and turn on Borderless and Transparent.
+
+![The Flags section of the Inspector for Window, with Visible, Borderless and Transparent highlighted. Borderless and Transparent are on.](https://cdn.hackclub.com/01a2b4a9-db73-749f-aa4c-be80369ad329/4-flags.png)
+
+then scroll down to Viewport and turn on Transparent BG too.
+
+![The Viewport part of the Inspector for Window, with Transparent BG highlighted and on.](https://cdn.hackclub.com/01a2b4a9-e2ba-7d30-86ce-00452b95aae3/5-transparent-bg.png)
+
+Transparent only works because your pet’s project already has Per Pixel Transparency on, you turned it on when you made the pet see through.
+
+### Show it
+
+a Window starts out visible. If you don’t want it yet, turn off Visible, it’s at the top of Flags, then whenever you want it to appear, run
+
+```gdscript
+$Window.show()
+```
+
+and `$Window.hide()` makes it go away again.
+
+That’s it!
+
+### Want more?
+
+You can change the title, keep the window on top of everything, stop it from taking focus, let clicks pass through it, and a lot more. It’s all in the [Window docs](https://docs.godotengine.org/en/stable/classes/class_window.html).
+
+## Make your Godot pet burst into hearts
+
+### Let's make some hearts!
+
+Pets are more fun when they shower you with love! In Godot, little bursts like that are made by a `CPUParticles2D` node.
+
+![A pet on a Windows desktop. The cursor picks it up and drops it, and a burst of red hearts floats up from it each time it lands.](https://cdn.hackclub.com/01a2b4a9-9bfa-73be-bc13-aa63700a36de/result.gif)
+
+I made mine burst into hearts every time you drop it, but what your pet gives off, and when, is up to you.
+
+We’re using CPUParticles2D instead of its twin GPUParticles2D because all of its settings sit right in the inspector, with no extra material to make first.
+
+### Add a CPUParticles2D
+
+In the Scene panel (top left), click + to add a new node.
+
+type CPUParticles2D into the search bar, select it, and click Create.
+
+![The Create New Node window, with CPUParticles2D typed in the search box and CPUParticles2D picked in the list.](https://cdn.hackclub.com/01a2b4a9-a255-7b81-87fe-06a6aec2e36e/2-add-the-node.png)
+
+particles come out of the node’s position, so move it to where you want them to start.
+
+### Give it a picture
+
+By default the particles are plain little squares, so let’s give them a picture!
+
+import an image into your project’s FileSystem, you can do this by just dragging it in, the same way you did your sprites.
+
+![The FileSystem panel, with heart.png in res:// and highlighted.](https://cdn.hackclub.com/01a2b4a9-aac3-755c-be27-052742da186f/1-add-the-heart.png)
+
+then select your CPUParticles2D, and drag the image onto Texture in the inspector on the right.
+
+Don’t have one? Draw a tiny one yourself, or find some on [kenney.nl](https://kenney.nl/assets) as long as the license allows for it.
+
+### Set it up
+
+Still in the inspector, there are a few settings to look at.
+
+Amount is how many particles you get, I’m using 8.
+
+turn One Shot on (it’s under Time), so you get one burst instead of a never ending fountain.
+
+One Shot runs one cycle. To get all the hearts at once, set Explosiveness to `1`. Try a Lifetime of `0.6` seconds, Direction `(0, -1)`, Spread `60` degrees, Initial Velocity Min `80` and Max `140`, and Gravity `(0, 200)`. That sends the hearts up in a fan before they fall back down.
+
+Emitting is on by default, so you’ll see your particles the moment the game starts. I turned it off so mine waits for the drop.
+
+![The Inspector for CPUParticles2D, with Emitting, Amount and Texture highlighted, and One Shot highlighted under Time.](https://cdn.hackclub.com/01a2b4a9-b333-76be-97c6-d0ff2a58ea5d/3-the-settings.png)
+
+Your pet’s window is only 200 by 200, so anything that flies outside it gets cut off! Mine stay close to the pet.
+
+### Make it go
+
+whenever you want your pet to give off its particles, run
+
+```gdscript
+$CPUParticles2D.restart()
+```
+
+or if you like, you can set `emitting` to `true` instead, but it won’t start a new burst until the last one has finished.
+
+```gdscript
+$CPUParticles2D.emitting = true
+```
+
+That’s it!
+
+### Want more?
+
+You can change which way they fly, how fast, how long they last, their colour and size, and a lot more. It’s all in the [CPUParticles2D docs](https://docs.godotengine.org/en/stable/classes/class_cpuparticles2d.html).

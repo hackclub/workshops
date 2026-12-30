@@ -10,13 +10,24 @@ Go through this list before you open your pull request. The pull request form ha
 - [ ] Every picture and clip has alt text, and every file link works.
 - [ ] Topics come from the list with the main one first, and languages are spelled like other guides.
 - [ ] The guide does one thing. You can say what the reader ends up with in one sentence, without the word "and".
+- [ ] The setup, code and screenshots agree. A new reader can still get the tools and reach the promised result.
+- [ ] A reader outside the program can finish. Keep signup forms, tracking requirements, submission rules and prizes on the program page.
+- [ ] I wrote the explanation or credited the original author. I described any AI assistance in the pull request.
 - [ ] Every step has a numbered heading and says what the reader should see.
 - [ ] The guide is a plain `.md` file, with no `import` lines or `<Component>` tags.
 - [ ] You read it out loud once. Anything that sounds like a brochure is rewritten the way you'd say it to a friend.
 - [ ] The `<!-- ... -->` notes from the template are gone, and so are any sections you didn't use.
 - [ ] Your callouts are few, and each one says something the reader mustn't miss.
 - [ ] If you added a YSWS program, its page, icon and logo are in.
-- [ ] If you edited an existing guide, `last_checked` is today's date. Updates have [their own short format](/docs/write/update/).
+- [ ] Only update `last_checked` after you’ve finished the project by following the whole guide. Updates have [their own short format](/docs/write/update/).
+
+## Reviewing an existing guide
+
+Judge the steps by what works today. An older tutorial can still teach the right technique. Try the setup from a clean project, check the result at each step and follow the links a beginner would need. Record what you tested and anything you couldn’t check.
+
+Fix a broken step where you can. If the project depends on an unavailable service or a missing part of a series, point readers to a working alternative and redirect the old address. Check the translations and any earlier lessons that link to it.
+
+Keep the author’s own account of building the project. Check the source and edit history before excluding a fully AI-written tutorial. Writing style alone can’t establish who wrote it.
 
 ## What the build checks
 

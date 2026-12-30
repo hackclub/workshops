@@ -8,11 +8,12 @@ source: "https://workshops.hackclub.com/whackamole/"
 license: "CC BY-SA 4.0"
 topics: [Games]
 languages: ["JavaScript", "HTML", "CSS"]
-difficulty: beginner
+difficulty: intermediate
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a29d4e-2270-7a90-b390-224421d629a2/0whackamole_.png"
 imported: true
-last_checked: "2026-12-27"
+last_checked: 2026-12-30
+changed: improved
 ---
 We'll be building the game Whackamole today! It's an extremely popular game where you click the "mole" before the timer runs out. It's a fun game, and pretty easy to build on your own. So today, you'll be doing exactly that: building Whackamole all by yourself.
 
@@ -21,7 +22,7 @@ We'll be building the game Whackamole today! It's an extremely popular game wher
 
 ### How to Build It
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. Copy this starter code into them. You'll be writing most of this on your own!
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer. Copy this starter code into them. You'll be writing most of this on your own!
 
 ```html title="index.html"
 <!DOCTYPE html>
@@ -89,7 +90,7 @@ body {
 // Hint: Math.random() * 256 is a random number from 0 to 256
 
 // Task 4: write a timer function that takes 1 off the time every second.
-// Hint: look up setInterval()
+// Hint: look up setInterval() and clearInterval()
 
 // Task 5: end the game when the time is 0. Clicking shouldn't count anymore!
 ```
@@ -100,7 +101,7 @@ Here's a rough guide for how to start.
 - Go through your HTML, JS, and CSS files. Read any comments and complete any immediate tasks you notice. **Hint:** One task is to link your JS file in your HTML code. *Check the comments.*
 - Start your JS by adding constants that refer to HTML elements that you'll be using
 - Write the relocate function - it handles what happens when a mole is clicked. Also, remember to add a `click` event listener in your JS.
-- Write the timer function. This will keep track of the time to make sure that the game ends when time runs out, and that the timer keeps going down. Refer to the examples!
+- Write the timer function. In the demo, the first click starts a single interval. Save its ID so later clicks don't start extra timers. Clear the interval when the clock reaches zero.
 - Write the game state management. This can work however you want, just make sure that it ends the game when the timer hits 0.
 - Test and customize! Add new functionality, animations, features, and maybe even gameplay mechanics! Or, just change how it looks! Have fun!
 
@@ -109,10 +110,53 @@ Here's a rough guide for how to start.
 
 Here's all the resources you'll need to make this work, but remember, the internet is always a resource we can use. So if you need help, feel free to Google it! 
 
-*   The starter code above - Provide this to club members as a starting point for their own work
-*   [Code Demos](https://hackclub.github.io/clicker-game-examples/) - These are the demos you'll want club members to use as reference
-*   [Example Project](/demos/whackamole/), and [its code](https://github.com/hackclub/workshops/tree/main/examples/whackamole/final) - Showcase this as an example of what we're trying to build
+*   The starter code above
+*   [Code Demos](https://hackclub.github.io/clicker-game-examples/): small pieces to look things up in
+*   [Example Project](/demos/whackamole/): play a finished one
 
+
+### One possible solution
+
+Try it on your own first! If you're stuck, or if you're done and want to compare, here's one way to do it. In `index.html`, the task is to add `<script src="script.js"></script>` before `</body>`.
+
+<details>
+<summary>The whole script.js</summary>
+
+```js
+const mole = document.getElementById('mole')
+const scoreText = document.getElementById('score')
+const timeText = document.getElementById('time')
+
+let score = 0
+let timeLeft = 30
+let timer
+
+function relocate() {
+  // The game starts with the first click
+  if (!timer) timer = setInterval(tick, 1000)
+
+  score++
+  scoreText.textContent = score
+
+  // The box is 320 pixels wide and the mole is 64, so it fits from 0 to 256
+  mole.style.left = Math.random() * 256 + 'px'
+  mole.style.top = Math.random() * 256 + 'px'
+}
+
+function tick() {
+  timeLeft--
+  timeText.textContent = timeLeft
+
+  if (timeLeft === 0) {
+    clearInterval(timer)
+    mole.disabled = true
+  }
+}
+
+mole.addEventListener('click', relocate)
+```
+
+</details>
 
 ### After Building
 

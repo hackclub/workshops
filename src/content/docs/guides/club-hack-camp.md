@@ -12,7 +12,12 @@ time: "25 minutes"
 finish: false
 imported: true
 license: "CC BY-SA 4.0"
+changed: improved
 ---
+
+:::note
+The prices in this guide are from 2017 to 2019, so check today's prices before you plan your budget.
+:::
 
 Mason Hack Camp has been one of the most transformative experiences I've had when it comes to Hack Club events. The vigor and pressure needed to make this event happen is absolutely tiring but worth it, and it's an incredible pipeline for students to learn about Hack Club at a young age.
 
@@ -89,7 +94,7 @@ However, it's also easier in some other ways.
 
 You made it this far after my long list of reasons why Camp could be ridiculously hard, so I'm gonna pull a 180 and tell you why you should run Camp.
 
-- Your club can make a LOT of money from this — in total, we've made ~$30K+
+- We used the income to fund future club activities. Work out a budget with your school using current costs before setting fees.
 - You get experience teaching young students, giving you a leg up on any potential jobs working with children (like babysitting or tutoring)
 - You get to be in the most formative part of the students' lives — you know that you can help them fall in love with tech
 - It's amazing experience if you want to run another event (like a hackathon)
@@ -130,24 +135,13 @@ Make sure your venue has:
 
 ### Website
 
-You should build a website for your camp with an easy link to access it. For examples of websites, you can look at camp.masonhackclub.com or 2018.camp.masonhackclub.com. Your website should have a registration button and basic information about your event.
+Give families a short link to a page with the dates, cost, age range, location, contact details and a registration button. Check that it works on a phone.
 
 ### Registration
 
-To preface this, you need to have your registration open before you start marketing. I know that hackathons sometimes have email lists, but the audience here is parents who are likely not too well-versed in tech. You just need a really easy registration form up (it could be a Google Form).
+Before opening registration, work with your school or host to agree on supervision, emergency contacts, accessibility, drop-off and pickup. Use its approved process for guardian consent, medical information and photo permissions. Make sure instructors know which adult to contact if a student needs help.
 
-You need to collect enough information when you're getting registrations. This is some information we collected:
-
-- Name, email, age, grade (the normal stuff)
-- T-shirt size (youth and adult)
-- Experience/skill level in coding
-- Beginner or advanced
-- Morning or afternoon
-- How they heard about Hack Camp
-- Confirmation that they would bring their own laptop
-- Uploaded copy of their EMA/waiver
-
-Parents don't really care how this looks — a Google form would definitely be enough here (unlike a hackathon!).
+Test the registration flow with one family before advertising. Ask only for information you need, such as a parent or guardian’s contact details, the student’s group, their experience with coding and whether they need a loaner laptop. Tell families how to change a registration.
 
 ### Marketing
 
@@ -170,20 +164,11 @@ Curriculum is difficult. Even after three years, we found ourselves scrambling e
 
 I would recommend all camps to start with only one level where all students learn the same workshops/curriculum. HTML, CSS, and JavaScript are what we use as introductory languages and I would recommend the same to you. That way, you can riff off of existing Hack Club workshops.
 
-What we do is this:
+Here’s how you could adapt our schedule using workshops in this library:
 
-_I will be referring to many Hack Club workshops here: [https://workshops.hackclub.com](https://workshops.hackclub.com)._
-
-- Day 1: Intro to HTML and CSS — Set-up, Personal Website, playing with CSS
-- Day 2: Intro to JavaScript — That Was Easy, Big Foot
-- Day 3: Choose your own workshops. Workshops offered were:
-  - [Musical Boxes](https://googlecreativelab.github.io/coder-projects/projects/music_boxes/)
-  - Choose Your Own Adventure
-  - Build a Calculator
-  - Encryption
-  - Password-protected Website
-  - Material Design Lite
-  - High-Low Game
+- Day 1: Build [a first website](/guides/pixl-130-first-site/) with HTML and CSS.
+- Day 2: Add JavaScript with [That Was Easy](/guides/that-was-easy/).
+- Day 3: Offer a choice of [a drum pad](/guides/drum-pad/), [a drawing](/guides/geometric-pattern/) or [a game](/guides/dodge/).
 - Day 4: Choose your own workshop — only one, second half of day is Shark Tank
 - Day 5: Shark Tank (will explain this later)
 
@@ -205,7 +190,7 @@ Here's the way it works:
   -  Dehydrated Water
 - Instructors typically work with multiple different groups rather than one-on-one mentoring a group; they play a role of debugging more than leading
 - Where applicable, we'd show students how to wireframe and basic steps of the design process
-- Students get half of Thursday and half of Friday to build their website (we used collaborative coding websites like [Repl.it](http://repl.it) or CodeSandbox; instructors will need to help students set this up)
+- Students get half of Thursday and half of Friday to build their website. Have instructors [test the editor](/docs/place-to-code/#a-web-page) on a student laptop and the camp Wi-Fi first.
 - Students present their website in front of the entire group. They get 2-3 minutes to present with 30 seconds of questions from a panel of judges (who were typically Cengage employees, but instructors could judge as well)
 - Friday ends with closing remarks and awards (much like a hackathon)
 
@@ -273,7 +258,7 @@ So, now that you've read all of this, hopefully you want to run a camp! Here's a
   - Stickers
   - Bags (opt)
 - Prepare shopping list (snacks)
-- Ask for instructors (confirmation email should be sent with curriculum and link to join GroupMe for instructors)
+- Ask for instructors (send the curriculum and a link to your team’s communication channel)
 - Email students who haven't paid yet
 
 ### 2 weeks before
@@ -320,7 +305,7 @@ So, now that you've read all of this, hopefully you want to run a camp! Here's a
 
 ### Before the last day
 
-- Set up YouTube Live for project presentations and awards ceremony (make sure you have a photo and video release from everyone!)
+- Plan a demo session for families. Follow the host’s consent process before recording or sharing any student work.
 - Send livestream link out on social media and to parents' emails
 - Prepare judges for judging
 - Print rubrics for judges
@@ -342,4 +327,4 @@ So, now that you've read all of this, hopefully you want to run a camp! Here's a
 
 ## Conclusion
 
-Gonna keep this brief. You're awesome! You can run this camp! If I missed anything here, DM me at @megan. Peace!
+Gonna keep this brief. You're awesome! You can run this camp! Peace!

@@ -11,7 +11,7 @@ category: "Build a language or engine"
 order: 6
 languages: ["Rust"]
 difficulty: advanced
-time: "4 hours"
+time: "3 hours"
 finish: false
 imported: true
 ---
@@ -43,7 +43,7 @@ end;
 
 We'll be using [LALRPOP](https://github.com/lalrpop/lalrpop), a parser generator for Rust. It takes a grammar file (a `.lalrpop` file describing the syntax of your language) and generates Rust code that can parse text according to those rules. You don't have to write a parser from scratch!
 
-If you want to, you can also use a different parsing library, like `nom`, `winnow` or `chomsky`. I just prefer `lalrpop` 😄
+If you want to, you can also use a different parsing library, like `nom`, `winnow` or `chumsky`. I just prefer `lalrpop` 😄
 
 ## What is a parser generator?
 
@@ -314,7 +314,7 @@ Atom: Expr = {
 };
 ```
 
-`Atom` represents the smallest, indivisible pieces of an expression. Notice that the function call rule (`Ident "(" Comma<Expr> ")"`) comes before the plain variable rule (`Ident`). LALRPOP tries alternatives in order, and a function call starts with an identifier just like a variable does, but it's followed by `(`. The ordering tells the parser to try the longer match first.
+`Atom` represents the smallest, indivisible pieces of an expression. Both a function call and a variable start with `Ident`. After the identifier, the parser looks at the next token. A `(` means the call continues. In `x + 1`, the `+` lets the parser finish reading `x` as a variable. Swapping the two rules would give the same result.
 
 The `"(" <e:Expr> ")"` rule lets you group expressions with parentheses, so `(1 + 2) * 3` works as expected.
 
@@ -760,5 +760,5 @@ If you want to push further:
 - [The LALRPOP book](https://lalrpop.github.io/lalrpop/) covers everything about LALRPOP grammars
 - [Crafting Interpreters](https://craftinginterpreters.com) by Bob Nystrom is a brilliant free book on building programming languages
 - [The `clap` crate](https://lib.rs/clap) for building CLIs (look back at the first guide for a bit of info about how CLIs work. It doesn't use clap, but it still may be useful?)
-- [The `ureq` crate](https://lib.rs/ureq) for making HTTP requests (useful for the built-in fetch feature)
+- [The `ureq` crate](https://lib.rs/ureq) for making HTTP requests (if you want to add a `fetch` function)
   - You can use [`reqwest`](https://lib.rs/reqwest) too

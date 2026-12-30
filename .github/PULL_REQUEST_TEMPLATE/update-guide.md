@@ -40,12 +40,12 @@ No pictures? Delete this section.
 
 ## How I checked it
 
-<!-- What you did to make sure it works now, like "followed steps 3 to 6 on a fresh project with Node 24". -->
+<!-- Which steps did you try, what worked, and what could you not check? Describe any AI assistance here. -->
 
 ## Checklist
 
 - [ ] The guide renders with `bun run dev` (open it at `http://localhost:4321/guides/<file-name>/`)
-- [ ] `last_checked` is today's date (`bun run update-guide <file-name>` sets it for you)
+- [ ] I only changed `last_checked` if I completed the project from start to finish
 - [ ] I added myself to `credits` with what I did, like `- { name: "Your Name", for: "updating it for Arduino IDE 2", url: "https://github.com/you" }`, and left the original `authors` and `source` as they were
 - [ ] New or changed pictures have alt text that says what they show, and each is under 8 MB
 - [ ] This pull request changes one guide

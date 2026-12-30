@@ -7,23 +7,21 @@ authors:
 source: "https://github.com/hackclub/hackmas-day-5/blob/main/README.md"
 topics: [Web]
 languages: ["Python", "HTML", "CSS", "JavaScript"]
+ysws: hackmas
 difficulty: beginner
 time: "4 hours"
 finish: false
 imported: true
+changed: improved
 ---
-
-*Some screenshots from the original are no longer available, so they have been left out here.*
 
 Hi yall! I'm Niko and we're going to build a full stack app in Python, using the Flask framework!
 
 Expect this guide to take ~4 hours.
 
-An example (though bland) can be found at https://nikospancakes.pythonanywhere.com.
-
 # Prerequisites
 
-**TL:DR: Python 3.13+ & Pip are required. A GitHub account along with a Railway account is required. VSCode is highly recommended, along with the Python extension.**
+**TL:DR: Python 3.13+ & Pip are required. You'll only need hosting and a GitHub account for the optional deployment steps. VSCode is highly recommended, along with the Python extension.**
 
 Check if Python + pip are installed with the commands below in your terminal app (on Windows, Command Prompt):
 
@@ -44,7 +42,7 @@ This guide assumes that you are using Visual Studio Code, available [here](https
 
 We also recommend that you install the Python extension in VSCode before you begin. You will find how to install extensions at [this link](https://code.visualstudio.com/docs/getstarted/extensions)
 
-Finally, you will need a [GitHub](https://github.com) and [Railway](https://www.railway.com) account. Both are free!
+If you're deploying, we'll use [GitHub](https://github.com) and either Railway or PythonAnywhere. Check [Railway's plan limits](https://docs.railway.com/pricing/plans) before you start. Usage beyond a free allowance can cost money.
 
 # Intro to a full stack app
 
@@ -52,7 +50,7 @@ A full stack app is an application which consists of two parts, the frontend and
 
 The frontend is what you can see. All of the behind the scenes stuff, like storing your info, user data, and more happens on the Backend.
 
-Throughout the course of this guide, we are going to learn how to build both ends of a full stack app! If you've done previous workshops, you may know React and Hono. React is a frontend, Hono is a backend. Today, we're going to do both!
+Throughout the course of this guide, we are going to learn how to build both ends of a full stack app! Today, we're going to do both!
 
 ## Frontend
 
@@ -112,14 +110,14 @@ Now, you may want to take a look on your website. In order to do this, you'll wa
 
 Next, click the button in the bottom right that says "Go Live"!
 
-Don't worry if you're redirected to a page like the page below. Click "static" to get to your webpage! If you're not automatically redirected, navigate to http://127.0.0.1:5500 in your browser.
+If you see a folder list, click `static` to open your page. You can also open `http://127.0.0.1:5500/static/` if Live Server is using its default port.
 
 Our website looks a bit bland. Let's add a form so that we can add gifts, make it look good, and add some interactivity!
 
 Firstly, let's start by adding an image to our website! We can use the `<img>` tag, which does not need a closing tag. The `src` attribute tells it where to find our image.
 Add this beneath your title! 
 ```html
-<img src="https://haxmas.hackclub.com/haxmas-logo.png">
+<img src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club flag" width="300">
 ```
 
 Now, we're going to want to work on a form element to take inputs.
@@ -159,7 +157,7 @@ At this point, your code will look something like this:
     <body>
         <div class="content">
             <h1>Niko's Gift Tracker!</h1>
-            <img src="https://haxmas.hackclub.com/haxmas-logo.png">
+            <img src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club flag" width="300">
             <p>Tracking gifts since 2025</p>
             <form id="giftForm">
                 <label for="name">First name: </label>
@@ -176,7 +174,7 @@ At this point, your code will look something like this:
 </html>
 ```
 
-It's alright if some text is different, but the core structure should be the same. Here's a photo of what this looks like!
+It's alright if some text is different, but the core structure should be the same. Your page should now show the title, the picture, the line of text and a form with two boxes and a button, all on the left.
 
 Okay! Now, you might notice that trying to submit the form does...nothing! Let's fix that with something called Javascript! Javascript lets us add interactivity to our website.
 
@@ -307,7 +305,7 @@ index.html:
     <body>
         <div class="content">
             <h1>Niko's Gift Tracker!</h1>
-            <img src="https://haxmas.hackclub.com/haxmas-logo.png">
+            <img src="https://assets.hackclub.com/flag-orpheus-top.svg" alt="Hack Club flag" width="300">
             <p>Tracking gifts since 2025</p>
             <form id="giftForm">
                 <label for="name">First name: </label>
@@ -426,13 +424,16 @@ Next, we're going to modify our code a little bit to add something called a data
 ```python
 import flask
 import sqlite3
+import os
+
+DB_PATH = os.path.join(os.environ.get('RAILWAY_VOLUME_MOUNT_PATH', os.path.dirname(__file__)), 'gifts.db')
 
 app = flask.Flask(
     __name__,
     static_folder="static",
     static_url_path="/"
 )
-conn = sqlite3.connect('gifts.db') 
+conn = sqlite3.connect(DB_PATH)
 cursor = conn.cursor()  
 cursor.execute('''
     CREATE TABLE IF NOT EXISTS gifts (
@@ -454,7 +455,7 @@ if __name__ == "__main__":
 
 You may notice some new sections. This is how we are creating our database!
 
-First, at the top, we're importing our libraries. When the app is launched, it will:
+`DB_PATH` puts `gifts.db` next to `main.py` on your computer. If we attach a storage volume on Railway later, we'll use its folder instead. When the app starts, it will do the following.
 
 1. Open a connection to our database (which will, as a side effect, create a file for the database if it doesn't exist yet)
 2. Intialize a cursor that lets us execute SQL commands
@@ -473,10 +474,14 @@ Add these lines after your first route:
 @app.post("/gifts")
 def create_gift():
     data = flask.request.get_json()
+    if not isinstance(data, dict):
+        return 'Expected a JSON object', 400
     name = data.get('name')
     gift = data.get('gift')
+    if not all(isinstance(value, str) and value.strip() for value in (name, gift)):
+        return 'Enter a name and a gift', 400
     
-    conn = sqlite3.connect('gifts.db')
+    conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
     cursor.execute('INSERT INTO gifts (name, gift) VALUES (?, ?)', (name, gift))
     conn.commit()
@@ -486,7 +491,7 @@ def create_gift():
     
 @app.get("/gifts")
 def get_gifts():
-    conn = sqlite3.connect('gifts.db')
+    conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
     cursor.execute('SELECT id, name, gift FROM gifts')
     rows = cursor.fetchall()
@@ -511,6 +516,9 @@ Here is what your main.py code should look like:
 ```python
 import flask
 import sqlite3
+import os
+
+DB_PATH = os.path.join(os.environ.get('RAILWAY_VOLUME_MOUNT_PATH', os.path.dirname(__file__)), 'gifts.db')
 
 app = flask.Flask(
     __name__,
@@ -518,7 +526,7 @@ app = flask.Flask(
     static_url_path="/"
 )
 
-conn = sqlite3.connect('gifts.db') 
+conn = sqlite3.connect(DB_PATH)
 cursor = conn.cursor()  
 cursor.execute('''
     CREATE TABLE IF NOT EXISTS gifts (
@@ -537,10 +545,14 @@ def index():
 @app.post("/gifts")
 def create_gift():
     data = flask.request.get_json()
+    if not isinstance(data, dict):
+        return 'Expected a JSON object', 400
     name = data.get('name')
     gift = data.get('gift')
+    if not all(isinstance(value, str) and value.strip() for value in (name, gift)):
+        return 'Enter a name and a gift', 400
     
-    conn = sqlite3.connect('gifts.db')
+    conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
     cursor.execute('INSERT INTO gifts (name, gift) VALUES (?, ?)', (name, gift))
     conn.commit()
@@ -550,7 +562,7 @@ def create_gift():
     
 @app.get("/gifts")
 def get_gifts():
-    conn = sqlite3.connect('gifts.db')
+    conn = sqlite3.connect(DB_PATH)
     cursor = conn.cursor()
     cursor.execute('SELECT id, name, gift FROM gifts')
     rows = cursor.fetchall()
@@ -569,7 +581,7 @@ You can test it by going to your terminal (where you installed your dependencies
 
 If this fails, you can also try `python main.py`.
 
-Then, if prompted, allow local network access. Finally, navigate to 127.0.0.1:5000 on your browser. Note that 127.0.0.1:5500 (your live server link) will no longer work! 
+Open `http://127.0.0.1:5000/` in your browser. From here on, use Flask's URL so both the page and API come from the same server.
 
 # Putting it together
 
@@ -582,6 +594,7 @@ Let's add a function! Copy this code into your main.js after your variable decla
 ```javascript
 async function loadGifts() {
     const response = await fetch('/gifts');
+    if (!response.ok) return alert('Could not load gifts. Try again later.');
     const gifts = await response.json();
     
     giftsContainer.innerHTML = '';
@@ -606,7 +619,7 @@ form.addEventListener("submit", async (event) => {
     const name = form.elements.name.value;
     const gift = form.elements.gift.value;
 
-    await fetch('/gifts', {
+    const response = await fetch('/gifts', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
@@ -614,6 +627,7 @@ form.addEventListener("submit", async (event) => {
         body: JSON.stringify({ name, gift })
     });
 
+    if (!response.ok) return alert('Gift not saved. Check your entries or try again later.');
     form.reset();
     await loadGifts(); 
 });
@@ -639,6 +653,7 @@ const giftsContainer = document.getElementById("gifts");
 
 async function loadGifts() {
     const response = await fetch('/gifts');
+    if (!response.ok) return alert('Could not load gifts. Try again later.');
     const gifts = await response.json();
     
     giftsContainer.innerHTML = '';
@@ -655,7 +670,7 @@ form.addEventListener("submit", async (event) => {
     const name = form.elements.name.value;
     const gift = form.elements.gift.value;
 
-    await fetch('/gifts', {
+    const response = await fetch('/gifts', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json'
@@ -663,6 +678,7 @@ form.addEventListener("submit", async (event) => {
         body: JSON.stringify({ name, gift })
     });
 
+    if (!response.ok) return alert('Gift not saved. Check your entries or try again later.');
     form.reset();
     await loadGifts(); 
 });
@@ -738,19 +754,9 @@ Feel free to add rate limits wherever!
 
 **You MUST define limiter before all of your routes, or you will face errors!**
 
-Now, what if you wanted to replace the image? That is surprisingly simple!
+Want another picture? Draw one or use a photo you took yourself. Save it in the `static` folder, for example as `gifts.png`, and change the `src` of your `<img>` to `./gifts.png`. Pictures from an image search usually belong to someone, so leave those out.
 
-Head to Google images, click on an image you like, then right click it! Hit "Copy Image Address", then replace the URL with the URL you just copied. URLs that begin with `data:` should still work, but note you may run into issues.
-
-As a final thought, you might want to look into how to check for a password! Let me lay it out for you in case you want to do this, though this is optional!
-
-1. Add a password option on the form on your frontend
-2. On each route, check if the input password matches the supply password
-    - PS: To securely store the password, you might want to look into how environment variables work, or a .env file! [GeeksForGeeks](https://www.geeksforgeeks.org/python/how-to-create-and-use-env-files-in-python/) is a great resource.
-    - You **DO NOT** want to store your password inside of your python file! This means everyone will be able to access your data.
-    - Make sure that when deploying, you remember to copy your .env variables over! This is usually as simple as inputting your key and value, but on PythonAnywhere, you may need to manually create one.
-        - For Railway, you may find [this](https://docs.railway.com/guides/variables) useful!
-        - For PythonAnywhere, all you need to do is to create a .env file (`touch .env`), and then copy the contents of your file into it! (use `nano` to do so!)
+One important thing before you share your app! Anyone who can reach it can read and add gifts. Use made-up names and gifts for a public demo. If you want to use real data, add authentication to both `/gifts` routes first.
 
 # Make it your own
 
@@ -769,7 +775,7 @@ For resources, check out [W3Schools](https://w3schools.com)! Heres a list of som
 - [JavaScript](https://www.w3schools.com/js/default.asp)
 - [Python](https://www.w3schools.com/python/default.asp)
 
-Finally, before you publish this, you'll want to create a file called .gitignore at your root, and then add `venv/` and `gifts.db` on separate lines inside of it! This is to prevent your virtual environment from being included.
+Before you publish, create `.gitignore` at the project root. Put `venv/`, `.venv/`, `.env` and `gifts.db` on separate lines to keep local packages, secrets and gift data out of Git.
 
 You'll also want to create a file called `requirements.txt` with the following content:
 
@@ -793,20 +799,22 @@ Let's use Railway! Once you've logged in, deploy a project using your repository
 
 First, go into settings, then type "gunicorn main:app --bind 0.0.0.0:$PORT" under Custom Start Command in the Deploy section.
 
-Next, when it tells you it is done deploying, click on the box inside of your project, go to settings, and click "Generate Domain" under networking. If you're having trouble, a video below shows you how to do this! This is the same section in which you will be able to set the start command.
+Attach a [volume](https://docs.railway.com/volumes) to the service and mount it at `/data` so the database survives redeploys. Railway sets `RAILWAY_VOLUME_MOUNT_PATH` for us. Do this before adding any gifts online.
+
+Once it's deployed, open the service settings and click **Generate Domain** under **Networking**.
 
 Congratulations, your app is live at the domain Railway just generated for you.
 
 ## Alternative deployment method
 
-In the event that you're unable to deploy to Railway, you may need to use [PythonAnywhere](https://pythonanywhere.com), another hosting service which is fully free. This is slightly more complicated, so follow along closely. You will need to know the URL which your GitHub repo is located at as well as its name. It should look like `https://github.com/hackclub/hackmas-day-5`. Before we begin this section, remember to create an account.
+In the event that you're unable to deploy to Railway, you may need to use [PythonAnywhere](https://pythonanywhere.com), which offers a [limited free account](https://help.pythonanywhere.com/pages/FreeAccountsFeatures/). This is slightly more complicated, so follow along closely. You will need to know the URL which your GitHub repo is located at as well as its name. It should look like `https://github.com/hackclub/hackmas-day-5`. Before we begin this section, remember to create an account.
 
 Follow these steps in order:
 1. Under dashboard, click "Open Web tab"
 2. Click "Add a new web app"
 3. Click Next
 4. Click Manual Configuration
-5. Select Python 3.13
+5. Select Python 3.13 (if you choose a different version, match it in the `venv` command below)
 6. Select Next
 
 Now, you should be set up with a web app. Do not touch anything. Open a new tab of PythonAnywhere, and go to the dashboard. Then, follow these next steps:
@@ -832,7 +840,7 @@ Resolving deltas: 100% (7/7), done.
 3. Now, there is a new folder which is the name of your repository! You will know based on the output of the previous command, as the name is within the line: `Cloning into 'YOUR-REPO-NAME'`. Run the following command, replacing `YOUR-REPO-NAME` with the name of your folder:
 
 ```bash
-cd YOUR-REPO-NAME && python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
+cd YOUR-REPO-NAME && python3.13 -m venv venv && source venv/bin/activate && pip install -r requirements.txt
 ```
 
 Good, we're almost there! Return to the Web tab, and do the following

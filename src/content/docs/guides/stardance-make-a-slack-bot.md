@@ -10,9 +10,10 @@ ysws: stardance
 topics: ["Bots"]
 languages: ["JavaScript"]
 difficulty: intermediate
-time: "1 hour 30 minutes"
+time: "2 hours"
 finish: false
 imported: true
+changed: improved
 ---
 
 ## Introduction
@@ -45,14 +46,14 @@ Before you start, gather these things:
 
 -   A Hack Club Slack account
 -   A GitHub account (for publishing your code)
--   A Hack Club Nest account (used for hosting — see notes below about applying)
+-   An approved Hack Club Nest container for the optional hosting steps
 -   Node.js and npm installed locally
 -   A code editor — VS Code is recommended
 
 > [!NOTE]
 > **New to JS?** This [MDN intro](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction) is a good quick primer.
 >
-> **What’s Nest?** Nest is a free Debian server Hack Club provides to students for hosting projects. Sign up via the [Hack Club Dashboard](https://dashboard.hackclub.app). Nest sometimes requires an application step — don’t let the wait discourage you. If you already have an HCA (Hack Club Auth) account set up, the process is usually quick :)
+> **What’s Nest?** It's Hack Club's hosting service for students. The [Nest quickstart](https://guides.hackclub.app/index.php/Quickstart) walks you through applying with Hack Club Auth and a public SSH key. You can run the bot locally while you wait for approval.
 
 ### What we’re building
 
@@ -91,7 +92,7 @@ Socket Mode lets your bot talk to Slack over a WebSocket so you don’t need a p
 
 ![Slack's Socket Mode page with an arrow to the Enable Socket Mode switch](https://cdn.hackclub.com/019e4e36-5cef-7730-8be8-f54a2a47abbe/image.png)
 
-Socket Mode needs an *App-Level Token* with the `connections:write` scope:
+Socket Mode needs an *App-Level Token* with the `connections:write` scope. If Slack already had you create and copy one when you enabled Socket Mode, skip to step 3. Otherwise, create it below.
 
 1.  Open **Basic Information** in the left sidebar.  
     ![Slack's Basic Information page](https://cdn.hackclub.com/019e4e38-33ce-7846-8297-9e673a78e80a/image.png)
@@ -121,13 +122,10 @@ Scopes tell Slack what your bot is allowed to do.
     ![An arrow to the Add an OAuth Scope button under Bot Token Scopes](https://cdn.hackclub.com/019e4e6c-dfde-7481-bb86-ab033e26b950/image.png)
     
     ```
-    chat:write
     commands
-    app_mentions:read
-    channels:history
     ```
     
-    These permissions let your bot send messages, use slash commands, read mentions, and access channel messages. You can always add more later.
+    This lets the app register slash commands. The examples reply with `respond()`, so they don't need access to channel history or mentions.
     
 
 ### 4\. Install the app to your workspace
@@ -245,7 +243,7 @@ If it works, you’ll see:
 bot is running!
 ```
 
-Test your slash command in Slack — type `/my-cool-bot-ping` in a channel. The bot should reply with the latency. You can test it out [in this channel](https://hackclub.enterprise.slack.com/archives/C0P5NE354)
+Test your slash command in Slack — type `/my-cool-bot-ping` in a channel. The bot should reply with the time it took `ack()` to finish. This can be 0 ms, since it only measures the local call. You can test it out [in this channel](https://hackclub.enterprise.slack.com/archives/C0P5NE354)
 
 > [!WARNING]
 > Do **NOT** test your bot in busy channels. Test it in [#bot-spam](https://hackclub.enterprise.slack.com/archives/C0P5NE354) or create your own channel to test it out!
@@ -262,15 +260,16 @@ Test your slash command in Slack — type `/my-cool-bot-ping` in a channel. The 
 ### How the command code works
 
 ```javascript
-app.command("/command-name", async ({ ack, respond }) => {
+app.command("/my-cool-bot-ping", async ({ ack, respond }) => {
+  await ack();
   // your code here
 });
 ```
 
 | Part | What it does |
 | --- | --- |
-| `app.command()` | Registers a slash command |
-| `"/command-name"` | The command Slack listens for |
+| `app.command()` | Handles a command you registered in Slack |
+| `"/my-cool-bot-ping"` | The exact name you registered |
 | `async` | Allows asynchronous operations like API calls |
 | `ack()` | Acknowledges the command to Slack |
 | `respond()` | Sends a message back to Slack |
@@ -292,7 +291,7 @@ app.command("/my-cool-bot-help", async ({ ack, respond }) => {
   await respond({
     text:
 `Available Commands:
-/my-cool-bot-ping - Check bot latency
+/my-cool-bot-ping - Check that the bot is running
 /my-cool-bot-catfact - Get a cat fact`
   });
 });
@@ -351,6 +350,78 @@ ${response.data.delivery}`
 });
 ```
 
+### The whole bot
+
+Here's everything together, with the joke added to the help command. Change `my-cool-bot` to your own bot's name everywhere.
+
+<details>
+<summary>The whole index.js</summary>
+
+```js
+require("dotenv").config();
+
+const { App } = require("@slack/bolt");
+const axios = require("axios");
+
+const app = new App({
+  token: process.env.SLACK_BOT_TOKEN,
+  appToken: process.env.SLACK_APP_TOKEN,
+  socketMode: true
+});
+
+app.command("/my-cool-bot-ping", async ({ command, ack, respond }) => {
+  const start = Date.now();
+  await ack();
+  const latency = Date.now() - start;
+  await respond({ text: `Pong!\nLatency: ${latency}ms` });
+});
+
+app.command("/my-cool-bot-help", async ({ ack, respond }) => {
+  await ack();
+  await respond({
+    text:
+`Available Commands:
+/my-cool-bot-ping - Check that the bot is running
+/my-cool-bot-catfact - Get a cat fact
+/my-cool-bot-joke - Get a joke`
+  });
+});
+
+app.command("/my-cool-bot-catfact", async ({ ack, respond }) => {
+  await ack();
+
+  try {
+    const response = await axios.get("https://catfact.ninja/fact");
+    await respond({ text: `Cat Fact:\n${response.data.fact}` });
+  } catch (err) {
+    await respond({ text: "Failed to fetch a cat fact." });
+  }
+});
+
+app.command("/my-cool-bot-joke", async ({ ack, respond }) => {
+  await ack();
+
+  try {
+    const response = await axios.get("https://v2.jokeapi.dev/joke/Any?safe-mode&type=twopart");
+    await respond({
+      text:
+`${response.data.setup}
+
+${response.data.delivery}`
+    });
+  } catch (err) {
+    await respond({ text: "Failed to fetch a joke." });
+  }
+});
+
+(async () => {
+  await app.start();
+  console.log("bot is running!");
+})();
+```
+
+</details>
+
 ### How API commands work
 
 Both the cat fact and joke commands follow the same flow:
@@ -367,7 +438,7 @@ The common ingredients:
 -   `try/catch` — to prevent crashes if the API fails
 -   `respond()` — to send messages back to Slack
 
-You can repeat this pattern for as many commands as you want. Just remember to register each command in the Slack dashboard too. Browse [free-apis.github.io](https://free-apis.github.io/#/browse) for free APIs to play with.
+You can repeat this pattern for as many commands as you want. Register each command in Slack, save your changes, then restart `node index.js`. Browse [free-apis.github.io](https://free-apis.github.io/#/browse) for free APIs to play with.
 
 > [!NOTE]
 > **API gotchas:**
@@ -387,7 +458,7 @@ Before deploying, get your code into a GitHub repository.
     
     ```shell
     git init
-    git add .
+    git add index.js package.json package-lock.json .gitignore
     git commit -m "Initial commit"
     git branch -M main
     git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
@@ -407,7 +478,7 @@ Right now your bot stops the moment you close your terminal. To keep it online 2
 ### 1\. SSH into the server
 
 1.  Make sure you have a Nest account (see the [Nest Quickstart Guide](https://guides.hackclub.app/index.php/Quickstart) if you’re unsure how to log in).
-2.  SSH in with your credentials. You should land as `root` (your prompt will look like `root@username:~#`).
+2.  Stop the bot on your computer with `Ctrl+C`. Use `ssh username@hackclub.app`, replacing `username` with your Nest username. The setup commands below assume you're root inside your container. Check with `whoami`.
 
 ### 2\. Install the prerequisites
 
@@ -423,12 +494,15 @@ apt install -y nodejs
 ### 3\. Clone your repo
 
 ```shell
-git clone https://github.com/<your-github-username>/<your-repo-name>
-cd <your-repo-name>
-npm install
+useradd --system --create-home slackbot
+su -s /bin/bash slackbot
+cd ~
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git bot
+cd bot
+npm ci
 ```
 
-This clones into `/root/<your-repo-name>`. Remember that path as you will need it for the service file.
+Replace `YOUR_USERNAME` and `YOUR_REPO` before cloning. The first two commands create and switch to a separate account for the bot. Run `pwd` and note its output for the service file below.
 
 ### 4\. Recreate the `.env` on the server
 
@@ -452,7 +526,7 @@ Try a slash command in Slack. If the bot responds, kill the process (`Ctrl+C`). 
 
 Without systemd, your bot stops when you disconnect SSH, when the server restarts, or when the process crashes. systemd keeps it alive.
 
-Because you’re root, this is a system service (no `--user`).
+Type `exit` once to get back to the root shell. We'll create a system service that runs as `slackbot`.
 
 1.  Create a service file:
     
@@ -460,7 +534,7 @@ Because you’re root, this is a system service (no `--user`).
     nano /etc/systemd/system/slackbot.service
     ```
     
-2.  Paste this in (edit `WorkingDirectory` to match your repo name):
+2.  Paste this in (set `WorkingDirectory` to the path you got from `pwd`):
     
     ```ini
     [Unit]
@@ -470,10 +544,10 @@ Because you’re root, this is a system service (no `--user`).
      
     [Service]
     Type=simple
-    User=root
+    User=slackbot
     Restart=always
     RestartSec=5
-    WorkingDirectory=/root/<YOUR-REPO-NAME>
+    WorkingDirectory=/home/slackbot/bot
     ExecStart=/usr/bin/node index.js
      
     [Install]
@@ -533,7 +607,7 @@ systemctl restart slackbot.service   # restart
 ### Further reading
 
 -   [Slack Docs](https://docs.slack.dev)
--   [Slack Bolt JS Tutorial](https://slack.dev/bolt-js/tutorial/getting-started)
+-   [Slack Bolt JS Tutorial](https://docs.slack.dev/tools/bolt-js/getting-started/)
 -   [Node.js Docs](https://nodejs.org/)
 -   [Nest Quickstart Guide](https://guides.hackclub.app/index.php/Quickstart)
 

@@ -1,6 +1,6 @@
 ---
 title: Run your first Go program
-description: Create a Go module, write a Hello World program, and run or build it.
+description: Install Go, create a module, write a Hello World program, and run or build it.
 type: guide
 authors:
   - { name: "BananaJeans", github: "BananaJeanss" }
@@ -14,11 +14,59 @@ languages: [Go]
 difficulty: beginner
 time: "30 minutes"
 imported: true
+changed: improved
 ---
 
-# Running your first Go program
+Let's install Go and run your first program with it.
 
-With Go installed, let's run your first Go program.
+## Install Go
+
+Go to the [Go download page](https://go.dev/dl/) and download the current installer for your computer. Already have Go? Type `go version` in your terminal to check, and skip to [Creating a module](#creating-a-module).
+
+### Windows
+
+1.  Run the downloaded .msi installer and follow the prompts.
+
+2.  After installation, open Command Prompt and verify the installation:
+
+   ```cmd
+   go version
+   ```
+
+### Mac
+
+1.  Open the package file you downloaded and follow the prompts to install Go
+2.  After installation, open Terminal and verify the installation:
+
+   ```bash
+   go version
+   ```
+
+### Linux
+
+1. If you already installed Go manually into `/usr/local/go`, follow the official guide to remove that old Go installation before replacing it. Do not remove that path if it contains files from anything else.
+
+2. Extract the downloaded archive to `/usr/local`. Replace the example filename with the exact file you downloaded:
+
+   ```bash
+   sudo tar -C /usr/local -xzf goVERSION.linux-amd64.tar.gz
+   ```
+
+3. Add `/usr/local/go/bin` to your `PATH`. To keep the setting for future terminal sessions, add this line to your shell's startup file (such as `~/.profile`):
+
+   ```bash
+   export PATH="$PATH:/usr/local/go/bin"
+   ```
+
+   Open a new terminal or reload the file, for example with `source ~/.profile`.
+
+4.  Verify the installation:
+
+   ```bash
+   go version
+   ```
+
+Stuck? The [official installation guide](https://go.dev/doc/install) has more details.
 
 ## Creating a module
 

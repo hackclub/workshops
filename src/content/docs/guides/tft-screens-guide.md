@@ -163,7 +163,7 @@ Inputs turn your screen into an interface. This table shows how the usual parts 
 
 For more than 4-5 buttons, use a key matrix with a 1N4148 diode per key, like the Blueprint MIDI keypad. Most sensor breakouts already have I2C pull-up resistors; a bare sensor chip needs 4.7 kΩ pull-ups on SDA and SCL.
 
-This complete Arduino sketch for a Pico is ready to flash once your board is built. The encoder changes a number, the button changes its colour, and the slide pot sets the backlight brightness.
+The examples use a backlight input where HIGH turns the light on. If you wired the P-channel MOSFET above, LOW turns it on. In the Pico sketch below, use `255 - analogRead(SLIDER) / 4` for that circuit so the slider still gets brighter in the same direction. The encoder changes a number, the button changes its colour, and the slide pot sets the backlight brightness.
 
 ```cpp
 #include <Adafruit_GFX.h>
@@ -276,7 +276,7 @@ Adafruit_ST7789 tft = Adafruit_ST7789(TFT_CS, TFT_DC, TFT_RST);
 
 void setup() {
   pinMode(TFT_BL, OUTPUT);
-  digitalWrite(TFT_BL, HIGH);           // backlight on
+  digitalWrite(TFT_BL, HIGH);           // use LOW for the P-channel circuit
   tft.init(240, 240);                   // or (240, 320), (135, 240)...
   tft.fillScreen(ST77XX_BLACK);
   tft.setCursor(10, 10);                // (0, 0) is the top-left corner
@@ -399,8 +399,6 @@ Use these as starting points and design your own thing.
 4. **MIDI controller with a screen:** keys, slide pots and encoders, with the screen showing which note or control you're changing, like the [Blueprint MIDI starter](https://blueprint.hackclub.com/starter-projects/midi). It shows up on your computer as a USB MIDI device.
 5. **Desk dashboard:** an ESP32 pulls the time, weather or your GitHub stats over Wi-Fi, with an encoder to flip between pages laid out for the screen.
 6. **Touch soundboard:** an ILI9341 touchscreen with a grid of buttons, calibrated touch input, and an I2S amplifier (like the MAX98357A) that plays a sound for each one.
-
-If you get stuck, post about it in #half-life.
 
 ## Sources
 

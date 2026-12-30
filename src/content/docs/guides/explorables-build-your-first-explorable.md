@@ -11,7 +11,7 @@ topics: ["Web"]
 category: "Websites and CSS"
 languages: ["HTML", "CSS", "JavaScript"]
 difficulty: beginner
-time: "1 hour 30 minutes"
+time: "1.5 hours"
 finish: false
 imported: true
 ---

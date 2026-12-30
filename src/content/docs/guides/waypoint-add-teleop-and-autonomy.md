@@ -12,9 +12,10 @@ category: "Robotics"
 order: 10
 languages: ["Python", "Bash"]
 difficulty: intermediate
-time: "2 hours"
+time: "1.5 hours"
 finish: false
 imported: true
+changed: improved
 ---
 
 Your motor node already accepts `cmd_vel`, so it can work with normal ROS teleop messages. In this page you will also add your own autonomous node that publishes `Twist` commands.
@@ -23,7 +24,7 @@ Teleop and autonomy both ask for movement. They should not publish at the same t
 
 ## Use Standard Teleop First
 
-The standard keyboard teleop package is the required first teleop tool because it is widely used and publishes plain `geometry_msgs/msg/Twist` messages. It proves your robot package speaks the normal ROS movement interface.
+The [standard keyboard teleop package](https://github.com/ros2/teleop_twist_keyboard/tree/2.4.1) publishes plain `geometry_msgs/msg/Twist` messages. It proves your robot package speaks the normal ROS movement interface.
 
 Install it on the computer that will drive the robot:
 
@@ -32,11 +33,10 @@ sudo apt update
 sudo apt install -y ros-jazzy-teleop-twist-keyboard
 source /opt/ros/jazzy/setup.bash
 ros2 run teleop_twist_keyboard teleop_twist_keyboard \
-  --ros-args \
-  -p key_timeout:=0.6
+  --ros-args -p speed:=0.08 -p turn:=0.35
 ```
 
-Terminal keyboard input depends on your terminal's key-repeat behavior. `key_timeout` stops a stale held command after keyboard input stops, and the motor node's watchdog remains the final safety fallback. If you want actual key-press and key-release events later, use the optional [event-based keyboard teleop guide](https://waypoint.hackclub.com/extras/event-based-keyboard-teleop/) after standard teleop works.
+Press `k` to send a stop command. Releasing a key sends no message. If key repeat stops, the motor node's watchdog zeros the outputs after `command_timeout_s`. Check that on a stand before floor driving. Exit teleop with `Ctrl+C` before trying autonomy. If you want actual key-press and key-release events later, use the optional [event-based keyboard teleop guide](https://waypoint.hackclub.com/extras/event-based-keyboard-teleop/) after standard teleop works.
 
 ## Design Your Autonomous Routine
 
@@ -69,6 +69,7 @@ import math
 
 from geometry_msgs.msg import Twist
 import rclpy
+from rclpy.executors import ExternalShutdownException
 from rclpy.node import Node
 
 
@@ -107,6 +108,8 @@ class SimpleAuton(Node):
         self.publish_motion(0.0, 0.0)
         self.get_logger().info('Simple autonomous routine armed')
 ```
+
+Indent `read_duration`, `read_speed`, `tick`, and `publish_motion` inside `SimpleAuton`, level with `__init__`. Keep `main` at file level.
 
 The tuple shape is `(name, duration_seconds, linear_x_mps, angular_z_rad_s)`.
 
@@ -168,7 +171,8 @@ The node must publish zero:
 - before the first movement segment
 - between movement segments
 - after the last segment
-- when it receives `Ctrl+C`
+
+On `Ctrl+C`, ROS may already have shut down. The motor node must stop its own outputs on shutdown, and its watchdog must stop them if only the command publisher exits.
 
 ```python
 def main(args=None):
@@ -176,16 +180,120 @@ def main(args=None):
     node = SimpleAuton()
     try:
         rclpy.spin(node)
-    except KeyboardInterrupt:
-        node.publish_motion(0.0, 0.0)
+    except (KeyboardInterrupt, ExternalShutdownException):
+        pass
     finally:
-        node.publish_motion(0.0, 0.0)
         node.destroy_node()
         if rclpy.ok():
             rclpy.shutdown()
 ```
 
 OrphBot's `simple_auton.py` is useful for studying the timer-driven segment idea. Your segment names, speeds, durations, and route should be yours.
+
+Here's the whole file, to compare with yours.
+
+<details>
+<summary>The whole simple_auton.py</summary>
+
+```python
+import math
+
+from geometry_msgs.msg import Twist
+import rclpy
+from rclpy.executors import ExternalShutdownException
+from rclpy.node import Node
+
+
+class SimpleAuton(Node):
+    def __init__(self):
+        super().__init__('simple_auton')
+        self.declare_parameter('forward_speed_mps', 0.10)
+        self.declare_parameter('turn_speed_rad_s', 0.35)
+        self.declare_parameter('start_delay_s', 1.0)
+        self.declare_parameter('first_forward_s', 1.0)
+        self.declare_parameter('turn_s', 0.8)
+        self.declare_parameter('second_forward_s', 1.0)
+        self.declare_parameter('stop_s', 0.5)
+
+        forward = self.read_speed('forward_speed_mps')
+        turn = self.read_speed('turn_speed_rad_s')
+        delay = self.read_duration('start_delay_s')
+        first = self.read_duration('first_forward_s')
+        turn_time = self.read_duration('turn_s')
+        second = self.read_duration('second_forward_s')
+        stop = self.read_duration('stop_s')
+
+        self.segments = [
+            ('settle', delay, 0.0, 0.0),
+            ('forward_1', first, forward, 0.0),
+            ('stop_1', stop, 0.0, 0.0),
+            ('turn_1', turn_time, 0.0, turn),
+            ('stop_2', stop, 0.0, 0.0),
+            ('forward_2', second, forward, 0.0),
+            ('done_stop', stop, 0.0, 0.0),
+        ]
+        self.segment_index = 0
+        self.segment_start = self.get_clock().now()
+        self.publisher = self.create_publisher(Twist, 'cmd_vel', 10)
+        self.timer = self.create_timer(0.05, self.tick)
+        self.publish_motion(0.0, 0.0)
+        self.get_logger().info('Simple autonomous routine armed')
+
+    def read_duration(self, name: str) -> float:
+        value = float(self.get_parameter(name).value)
+        if not math.isfinite(value) or value < 0.0:
+            raise ValueError(f'{name} must be finite and nonnegative')
+        return value
+
+    def read_speed(self, name: str) -> float:
+        value = float(self.get_parameter(name).value)
+        if not math.isfinite(value):
+            raise ValueError(f'{name} must be finite')
+        return value
+
+    def tick(self) -> None:
+        if self.segment_index >= len(self.segments):
+            self.publish_motion(0.0, 0.0)
+            self.timer.cancel()
+            self.get_logger().info('Simple autonomous routine complete')
+            return
+
+        name, duration_s, linear_mps, angular_rad_s = self.segments[self.segment_index]
+        elapsed_s = (self.get_clock().now() - self.segment_start).nanoseconds / 1e9
+
+        if elapsed_s >= duration_s:
+            self.segment_index += 1
+            self.segment_start = self.get_clock().now()
+            self.publish_motion(0.0, 0.0)
+            return
+
+        self.publish_motion(linear_mps, angular_rad_s)
+
+    def publish_motion(self, linear_mps: float, angular_rad_s: float) -> None:
+        message = Twist()
+        message.linear.x = linear_mps
+        message.angular.z = angular_rad_s
+        self.publisher.publish(message)
+
+
+def main(args=None):
+    rclpy.init(args=args)
+    node = SimpleAuton()
+    try:
+        rclpy.spin(node)
+    except (KeyboardInterrupt, ExternalShutdownException):
+        pass
+    finally:
+        node.destroy_node()
+        if rclpy.ok():
+            rclpy.shutdown()
+
+
+if __name__ == '__main__':
+    main()
+```
+
+</details>
 
 ## Launch Autonomy Separately
 
@@ -235,6 +343,26 @@ def generate_launch_description():
 
 `IncludeLaunchDescription` starts another launch file from this one. `PythonLaunchDescriptionSource` tells ROS that the included file is a Python launch file. Including normal bringup keeps you from copying the motor, odometry, IMU, and transform nodes into a second file and accidentally letting the two launch files drift apart.
 
+## Build and Check
+
+```bash
+WORKSPACE_NAME="cool_rover_ws"
+PACKAGE_NAME="cool_rover"
+
+cd ~/"$WORKSPACE_NAME"
+source /opt/ros/jazzy/setup.bash
+colcon build --symlink-install
+source install/setup.bash
+ros2 pkg executables "$PACKAGE_NAME"
+ros2 launch "$PACKAGE_NAME" auton.launch.py --show-args
+```
+
+Expected result: the executable list includes `simple_auton`, and ROS can find `auton.launch.py` from the installed package.
+
+## Run on the robot
+
+Wait until you have completed the stand and manual driving checks in [Put Your Package on a Robot](/guides/waypoint-ros2-robot-bringup/). Start with the wheels off the ground.
+
 Run autonomy with one launch command. Do not start `bringup.launch.py` separately first; `auton.launch.py` already includes it. Do not run keyboard teleop at the same time.
 
 ```bash
@@ -255,21 +383,3 @@ ros2 topic info /cmd_vel --verbose
 ```
 
 Expected result during normal autonomous driving: one command publisher, your `simple_auton` node, and the motor/odometry subscribers.
-
-## Build and Check
-
-```bash
-WORKSPACE_NAME="cool_rover_ws"
-PACKAGE_NAME="cool_rover"
-
-cd ~/"$WORKSPACE_NAME"
-source /opt/ros/jazzy/setup.bash
-colcon build --symlink-install
-source install/setup.bash
-ros2 pkg executables "$PACKAGE_NAME"
-ros2 launch "$PACKAGE_NAME" auton.launch.py --show-args
-```
-
-Expected result: the executable list includes `simple_auton`, and ROS can find `auton.launch.py` from the installed package.
-
-

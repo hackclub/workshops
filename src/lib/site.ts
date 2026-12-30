@@ -1,13 +1,14 @@
 // The site's name and addresses, in one place.
 export const NAME = 'Hack Club Workshops'
+/** The name it had before. Search engines get it too, so someone who types "hack club guides" still lands here. */
+export const OLD_NAME = 'Hack Club Guides'
 export const DESCRIPTION =
-  'Every Hack Club guide, workshop, jam and YSWS guide in one place.'
+  'Free Hack Club guides, workshops and jams in one place. Build websites, games, bots, PCBs and CAD models, one step at a time.'
 
 // Canonical links, share pictures, the sitemap and the API's addresses are built from this.
 // For a copy of the site at another address, set SITE_URL there.
-export const SITE = new URL(
-  process.env.SITE_URL ?? 'https://workshops.hackclub.com'
-)
+export const HOME = 'https://workshops.hackclub.com'
+export const SITE = new URL(process.env.SITE_URL ?? HOME)
 export const abs = (path: string) => new URL(path, SITE).href
 
 export const REPO = 'https://github.com/hackclub/workshops'

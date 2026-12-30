@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Games]
 category: "Classic games"
 languages: ["JavaScript"]
-difficulty: beginner
+difficulty: intermediate
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28fec-b057-7c3d-a4aa-e00dfa45a22b/0final_output.gif"
 imported: true
@@ -17,7 +17,7 @@ imported: true
 
 Have you ever heard about the popular BBC micro:bit? In this workshop we are going to work with BBC micro:bit and create a basis **Flappy Bird Game** using it. Check out the final project.
 
-[![Final Project](https://cdn.hackclub.com/01a28fec-b057-7c3d-a4aa-e00dfa45a22b/0final_output.gif)
+![Final Project](https://cdn.hackclub.com/01a28fec-b057-7c3d-a4aa-e00dfa45a22b/0final_output.gif)
 
 Here's the [demo/code](https://makecode.microbit.org/_i6g2xLFeTTfP).
 
@@ -38,7 +38,7 @@ A micro:bit is a tiny piece of hardware with many features. It a pocket-sized co
 ![A micro:bit plugged into a laptop with a USB cable](https://cdn.hackclub.com/01a2b630-768b-739a-88eb-19b303f31c3b/1microbit.jpg)
 
 
-You can use different programming languages to program your micro:bit. You can use [Makecode](https://makecode.microbit.org/) to program in code blocks or JavaScript. You can also use [Python](https://python.microbit.org/v/2) to program a micro:bit.
+You can use different programming languages to program your micro:bit. You can use [Makecode](https://makecode.microbit.org/) to program in code blocks or JavaScript. You can also use [Python](https://python.microbit.org/) to program a micro:bit.
 
 On the front face, it has 25 LEDs which we will use to display our game. And on the back face, it have some awesome pre-built sensors.
 
@@ -90,7 +90,7 @@ basic.showString("Giridhar!")
 
 Let's start with adding the bird. We just have 25 LEDs. So unfortunately, we'll have to assume a blinking LED as a bird 😂.
 
-Don't mind about the previously existing code.
+Clear the name demo before you start. When a later example shows the same variables or loop again, update that section in place so each variable is declared only once.
 
 Create a new LED sprite pointing to the right.
 
@@ -285,9 +285,9 @@ Now you can see obstacles created with a space of `2` blocks between them and mo
 
 We are now in the last part of creating the Flappy Bird game. 
 
-Right now nothing happens when the bird is hits an obstacle. We should end the game when the bird crashes into an obstacle. The built-in function `gameover()` ends the game and shows some cool animations. 
+Right now nothing happens when the bird hits an obstacle. We should end the game when the bird crashes into an obstacle. The built-in function `game.gameOver()` ends the game and shows some cool animations.
 
-To do this, we have to iterate over the `obstacles` array and check if any `obstacle` sprite's coordinates are the same as the `bird`'s coordinates. If this condition turns out to be true, we call the `gameover()` function.
+To do this, we have to iterate over the `obstacles` array and check if any `obstacle` sprite's coordinates are the same as the `bird`'s coordinates. If this condition turns out to be true, we call the `game.gameOver()` function.
 
 ```js
 let bird: game.LedSprite = null
@@ -372,7 +372,7 @@ That's it! You created a simple Flappy Bird game on a micro:bit. ✌
 
 It's time for you to take charge.
 
-- Try to count and show the game score. We have a built-in function `score()` for counting score. Learn more [here](https://makecode.microbit.org/reference/game/score).
+- Try to count and show the game score. [Add a point](https://makecode.microbit.org/reference/game/add-score) with `game.addScore(1)` and read the total with [`game.score()`](https://makecode.microbit.org/reference/game/score).
 
 - Try to make the obstacles move faster every time an obstacle is passed.
 

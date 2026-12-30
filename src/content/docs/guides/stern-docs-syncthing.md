@@ -3,11 +3,12 @@ title: "Syncthing"
 description: "Keep folders in sync across your devices with Syncthing, peer to peer."
 topics: ["Tools"]
 category: "Other"
-difficulty: beginner
+difficulty: intermediate
 time: "30 minutes"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/syncthing.md
 license: none
 ysws: cloudfall
+changed: rewritten
 ---
 
 [Syncthing](https://syncthing.net/) keeps a folder the same on two or more of your devices. Change a file on your laptop, and it changes on your desktop too. There is no company in the middle and no account to make: your devices talk straight to each other, and everything they send is encrypted.

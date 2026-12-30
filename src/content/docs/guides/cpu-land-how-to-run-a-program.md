@@ -11,7 +11,7 @@ category: "How computers work"
 order: 3
 languages: ["C"]
 difficulty: advanced
-time: "1 hour"
+time: "45 minutes"
 finish: false
 imported: true
 license: MIT
@@ -32,13 +32,13 @@ Most of what we learn will generalize well to other operating systems and archit
 
 ![A flowchart demonstrating exec syscalls. On the left, a group of flowchart items labeled "user space," on the right, a group labeled "kernel space." Starting in the user space group: the user runs ./file.bin in their terminal, which then runs the syscall execve("./file.bin", ...). This flows to the SYSCALL instruction being executed, which then points to the first item in the kernel space group: "Load and set up a binary" which points to "Try a binfmt." If the binfmt is supported, it starts the new process (replacing the current). If not, it tries the binfmt again.](https://cdn.hackclub.com/01a2b48f-2c0b-744d-811b-3bf7f62665e7/linux-program-execution-process.png)
 
-Let's start with a very important system call: `execve`. It loads a program and, if successful, replaces the current process with that program. A couple other syscalls (`execlp`, `execvpe`, etc.) exist, but they all layer on top of `execve` in various fashions.
+Let's start with a very important system call: `execve`. It loads a program and, if successful, replaces the current process with that program. Library functions like `execlp` and `execvpe` build on `execve` in various fashions.
 
 > **Aside: `execveat`**
 > 
-> `execve` is *actually* built on top of `execveat`, a more general syscall that runs a program with some configuration options. For simplicity, we'll mostly talk about `execve`; the only difference is that it provides some defaults to `execveat`.
+> `execve` shares kernel code with `execveat`, a more general syscall that takes a directory file descriptor and some extra options. `execve` passes defaults to that shared code.
 >
-> Curious what `ve` stands for? The `v` means one parameter is the vector (list) of arguments (`argv`), and the `e` means another parameter is the vector of environment variables (`envp`). Various other exec syscalls have different suffixes to designate different call signatures. The `at` in `execveat` is just "at", because it specifies the location to run `execve` at.
+> Curious what `ve` stands for? The `v` means one parameter is the vector (list) of arguments (`argv`), and the `e` means another parameter is the vector of environment variables (`envp`). Various other exec functions have different suffixes to designate different call signatures. The `at` in `execveat` is just "at", because it specifies the location to run `execve` at.
 
 The call signature of `execve` is:
 
@@ -88,7 +88,7 @@ struct filename {
 };
 ```
 
-The `execve` system call then calls a `do_execve()` function. This, in turn, calls `do_execveat_common()`with some defaults. The `execveat` syscall which I mentioned earlier also calls `do_execveat_common()`, but passes through more user-provided options.
+The `execve` system call then calls a `do_execve()` function. This, in turn, calls `do_execveat_common()` with some defaults. The `execveat` syscall which I mentioned earlier also calls `do_execveat_common()`, but passes through more user-provided options.
 
 In the below snippet, I've included the definitions of both `do_execve` and `do_execveat`:
 
@@ -205,11 +205,11 @@ During my research, I read an article that described the buffer as 128 bytes lon
 
 COMPUTERS ARE SO COOL!
 
-Since shebangs are handled by the kernel, and pulled from `buf` instead of loading the whole file, they're *always* truncated to the length of `buf`. Apparently, 4 years ago, someone got annoyed by the kernel truncating their >128-character paths, and their solution was to double the truncation point by doubling the buffer size! Today, on your very own Linux machine, if you have a shebang line more than 256 characters long, everything past 256 characters will be *completely lost*.
+Here's the catch. Linux only looks at that first buffer for the shebang. If the interpreter path looks cut off, [the kernel rejects the script](https://github.com/torvalds/linux/blob/22b8cc3e78f5448b4c5df00303817a9137cd663f/fs/binfmt_script.c) with `ENOEXEC`. An optional argument after the path can get cut short, though!
 
 ![A diagram depicting shebang truncation. A large array of bytes from a file named file.bin. The first 256 bytes are highlighted and labeled "Loaded into buf," while the remaining bytes are translucent and labeled "Ignored, past 256 bytes."](https://cdn.hackclub.com/01a2b48f-c1fa-7e62-8177-db18ab419087/linux-shebang-truncation.png)
 
-Imagine having a bug because of this. Imagine trying to figure out the root cause of what's breaking your code. Imagine how it would feel, discovering that the problem is deep within the Linux kernel. Woe to the next IT person at a massive enterprise who discovers that part of a path has mysteriously gone missing.
+Imagine having a bug because of this. Imagine trying to figure out the root cause of what's breaking your code. Imagine how it would feel, discovering that the problem is deep within the Linux kernel. Woe to the next IT person at a massive enterprise who discovers that part of an argument has mysteriously gone missing.
 
 **The second wonky thing:** remember how it's only *convention* for `argv[0]` to be the program name, how the caller can pass any `argv` they want to an exec syscall and it will pass through unmoderated?
 
@@ -285,7 +285,7 @@ So, why does the shell script run as a shell script? The kernel's format handler
 
 Well, it turns out that this behavior isn't part of the kernel. It's actually a common way for your *shell* to handle a failure case.
 
-When you execute a file using a shell and the exec syscall fails, most shells will *retry executing the file as a shell script* by executing a shell with the filename as the first argument. Bash will typically use itself as this interpreter, while ZSH uses whatever `sh` is, usually [Bourne shell](https://en.wikipedia.org/wiki/Bourne_shell).
+When you execute a file using a shell and the exec syscall fails with `ENOEXEC`, most shells will *retry executing the file as a shell script* by executing a shell with the filename as the first argument. Bash will typically use itself as this interpreter, while ZSH uses whatever `sh` is, usually [Bourne shell](https://en.wikipedia.org/wiki/Bourne_shell).
 
 This behavior is so common because it's specified in [*POSIX*](https://en.wikipedia.org/wiki/POSIX), an old standard designed to make code portable between Unix systems. While POSIX isn't strictly followed by most tools or operating systems, many of its conventions are still shared.
 

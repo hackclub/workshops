@@ -53,6 +53,7 @@
 import { readFileSync } from 'node:fs'
 import { readFile, stat } from 'node:fs/promises'
 import path from 'node:path'
+import { abs } from './site'
 
 const esc = (s: string) =>
   s
@@ -732,9 +733,6 @@ export async function embedFor(raw: string): Promise<string | undefined> {
   // PowerPoint opens in Office's viewer. A file in public/ is fetched from the live site, so it only shows once the
   // site is deployed (and Office reads files up to 10 MB), and the download stays under it either way.
   if (/\.(pptx?|ppsx?)$/.test(lower)) {
-    const SITE = (
-      process.env.SITE_URL ?? 'https://workshops.hackclub.com'
-    ).replace(/\/$/, '')
     const bytes = local ? await size() : undefined
     const viewable = local
       ? !(process.env.NODE_ENV === 'development') &&
@@ -744,7 +742,7 @@ export async function embedFor(raw: string): Promise<string | undefined> {
       return figure(
         'slides',
         iframe(
-          `https://view.officeapps.live.com/op/embed.aspx?src=${encodeURIComponent(local ? SITE + u.pathname : u.href)}`,
+          `https://view.officeapps.live.com/op/embed.aspx?src=${encodeURIComponent(local ? abs(u.pathname) : u.href)}`,
           'Slides'
         ),
         link('Download the slides')

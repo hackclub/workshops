@@ -7,6 +7,7 @@ authors:
 source: "https://github.com/hackclub/atlantis/blob/main/atlantis/atlantis_site/templates/atlantis_site/guides/designing-for-3dp.html"
 topics: [CAD, Hardware]
 languages: []
+ysws: atlantis
 difficulty: beginner
 time: "30 minutes"
 finish: false
@@ -64,14 +65,29 @@ I have 2 design philosphies that I follow with my parts: **Make it look cool** a
 
 ![A CAD cross-section of a pin in a hole with a small gap between them.](https://cdn.hackclub.com/01a2b495-b1e2-79e9-b54e-f8d3b682c2d8/tolerances.png)
 
--  Tolerances are one that catches a lot of people off guard, even though it makes a lot of sense in hindsight. Your printer is working its absolute hardest to be accurate - so accurate, that if you have a hole and a pin that are the same size in CAD, they won't fit together without a lot of force! You have to add **tolerance**, aka a gap that allows for the parts to fit together cleanly. For most parts, an 0.3mm gap will be enough. On vertical features, you may need a bit more tolerance due to less accuracy in Z. These apply to **any parts that need to fit together**
--  Tolerances also apply to print-in-place prints and other multi-part assemblies that print in one go. They must be added so that parts do not fuse together, allowing for proper motion and seperation. An example of this would be an articulated flexy dragon - everyone has seen one of those. Proper tolerancing on the joints is what allows motion.
+-  Fit catches a lot of people off guard. If you make a hole and a pin exactly the same size in CAD, they may need a lot of force to fit together! A **tolerance** is how much a dimension can vary. To help the pieces fit, give them some **clearance**, a little gap between the parts. For example, try a 5.3mm hole for a 5mm pin. That's 0.3mm extra across the diameter, or 0.15mm on each side when centered. Your printer, material and orientation all affect the fit, so [try a small test print](https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135) first.
+-  Leave clearance between moving parts in print-in-place models too, or they may fuse together. Think of an articulated flexy dragon. It's the gaps at the joints that let it move.
+
+### Sizes for screws and inserts
+
+If you hold your print together with screws, these sizes are a good start. They come from the designs of the VORON printers.
+
+| What | Size of the hole or cutout |
+| --- | --- |
+| Head of an M3 screw (socket or button head) | 6mm wide |
+| Depth for an M3 socket head | 3.1mm |
+| Depth for an M3 button head | 1.8mm |
+| M3 heatset insert | 4.7mm wide, 4mm deep |
+| M3 screw that goes straight into plastic | 2.9mm |
+| M2 screw that goes straight into plastic | 1.9mm |
+
+Inserts differ from maker to maker, so measure yours and print a small test piece first.
 
 ## 5. Fillets and Chamfers
 
 ![A CAD part with rounded vertical corners.](https://cdn.hackclub.com/01a2b495-bb50-7499-9dfa-63eb5c9372e7/fillets-vertical.webp)
 
--  Vertical fillets should be used on corners when possible. These help reduce inertia during direction changes and result in a cleaner print overall.
+-  Vertical fillets should be used on corners when possible. These let the print head change direction more gradually and can give you a cleaner print.
 
 ![A horizontal fillet on the bottom edge of a CAD part, creating a curved underside.](https://cdn.hackclub.com/01a2b495-c89f-73c6-b73f-f4d2556890f5/fillets-horizontal.webp)
 
@@ -94,7 +110,7 @@ I have 2 design philosphies that I follow with my parts: **Make it look cool** a
 ![A CAD part shown on the build plate with its layer direction called out.](https://cdn.hackclub.com/01a2b495-ef59-7860-aac7-e0a530463c6f/orientation-strength.webp)
 
 -  When designing a part for 3D Printing, you should always have a print orientation in mind. You should be thinking about which side will be on the bed, which sides will be walls, which side should be the top, etc. This can take a bit to get the hang of, but it is the true key to 3DP design. Once you understand your print orientation, you can fine tune strength, quality, tolerances, and more.
--  Parts will always be weaker in Z than they are in XY. This should be considered when you are making your part - if you need it to be strong, the forces should be top down, not on the side. That way, you aren't splitting at layers, but rather compressing layers together.
+-  FDM prints tend to split more easily between layers. Think about how your part will be used. If it's going to be pulled, try to orient it so the pull runs along the layers. A load that presses the layers together is less likely to separate them.
 
 ![A curved surface printed vertically, showing stair-stepping between layers.](https://cdn.hackclub.com/01a2b495-f7f7-7cc4-ac9c-f91f1a1f557b/orientation-curves.webp)
 
@@ -124,6 +140,6 @@ I have 2 design philosphies that I follow with my parts: **Make it look cool** a
 
 ![The frame foot's T-slot and screw holes, each toleranced for fit.](https://cdn.hackclub.com/01a2b496-15f7-7611-9444-475e00fa1639/example-tolerances.webp)
 
--  On all of these features, I added 0.3mm of tolerance, which is a standard safe amount for any printed part tolerance. Closer or further may be needed depending on the part, but it was not needed here. In context, this means the bores are 5.3mm instead of 5mm and the tslots are 0.3mm undersized.
+-  For this print, I used 0.3mm of clearance. That means the bores are 5.3mm instead of 5mm and the T-slots are 0.3mm undersized.
 
 Thanks to Parker (ProgrammerTurtle) for letting us put his guide on the site. The original lives at [github.com/ProgrammerTurtle/DesignFor3DP](https://github.com/ProgrammerTurtle/DesignFor3DP).

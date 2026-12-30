@@ -8,30 +8,19 @@ source: "https://github.com/hackclub/haxmas/blob/main/src/content/day-9.md"
 topics: ["Terminal"]
 category: "Terminal apps"
 languages: ["Python"]
+ysws: haxmas
 difficulty: intermediate
 time: "2 hours"
 finish: false
 imported: true
+changed: improved
 ---
 
-:::note
-First written for Haxmas, a December 2025 event that has ended, so its prizes and submission steps no longer apply.
-:::
-
-Hello again! I'm Niko, let's build an advent calendar TUI using Textual! This guide should only take around two hours this time, but may take more.
+Hi, I’m Niko! Let’s build an advent calendar you can open in your terminal using Textual.
 
 ## Prerequisites
 
-The requirements are similar to Day 5! Here's a refresher:
-
-**Python 3.13+ & Pip are required. A GitHub account is required, along with the Git CLI. VSCode is highly recommended, along with the Python extension.**
-
-If you need installation instructions, check the prerequisites in [the Day 5 guide](https://github.com/hackclub/haxmas/blob/main/src/content/day-5.md).
-
-Here's what's new:
-
-- You will need an account on [TestPyPi](https://test.pypi.org)
-- You will need iTerm2 on macOS. Use PowerShell on Windows, or something like Ghostty if it is not working.
+You’ll need [Python](https://www.python.org/downloads/) 3.13 or newer, a terminal and a text editor. Only the optional publishing step needs a [TestPyPI account](https://test.pypi.org/).
 
 ## Intro to a TUI
 
@@ -39,29 +28,23 @@ There are three main types of ways for users to interact with apps: GUI, TUI, an
 
 ## Getting started
 
-Create a new folder, and open it in VSCode or your editor of choice. You will then need to create a virtual environment. Here are the steps:
+Open a new folder in your editor and start a terminal there. A virtual environment keeps the calendar’s packages separate from other projects.
 
-In VSCode:
- 
-1. Go onto the top search bar
-2. Type in `>Python: Create Environment`
-3. Select Venv
-4. Select your Python install
+On macOS or Linux:
 
-If you are not in VSCode, you may need to manually create one. Google is your friend here!
-
-Now, let's install textual.
-
-1. Open the Command Palette
-2. Type `>Create New Terminal (With Profile)`
-3. Press Enter
-4. Then, copy the line below into your terminal and hit enter:
-
-```bash
-pip install textual-dev
+```sh
+python3 -m venv .venv
+source .venv/bin/activate
 ```
 
-If this fails, try `python -m pip install textual-dev`
+On Windows in PowerShell:
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+Now run `python -m pip install textual-dev` in the same terminal.
 
 We are now ready to begin developing our TUI! Let's start by creating a `main.py` file inside our folder. This is going to be the file which we run! Next, add these lines:
 
@@ -135,21 +118,11 @@ That was long, but heres a TLDR for you:
 4. Create UI elements
 5. Run our app!
 
-Okay, how about we try to run our app? Open your terminal first. On macOS, this should be iTerm2 that we asked you to install earlier in the prerequisites, and on Windows, Command Prompt or PowerShell should work. Then, navigate to your folder and activate your virtual environment. As a reminder, use `cd` to change directories and use `source venv/bin/activate` to activate your virtual environment. Finally, type this into the terminal:
-
-`python3 main.py`
-
-Note: If you named your venv differently, you may need to run this to activate your virtual environment:
-
-`source [YOUR-VENV-NAME]/bin/activate`
-
-VS Code names the environment `.venv`. On Windows, activate it with `.venv\Scripts\activate` and run the app with `python main.py`.
+In the terminal with your virtual environment active, run `python main.py`. Press **D** to toggle the theme and **Ctrl+Q** to exit.
 
 Here's what your app should look like:
 
 ![Image of app](https://cdn.hackclub.com/01a2b5bd-ab30-741d-a757-1b798d4825c9/c83e3c275d0f57c5_screenshot_2025-12-20_at_23.22.06.avif)
-
-To quit, use `ctrl + q` instead of `ctrl + c`!
 
 Looking quite empty, no? That's fine! Now, we're going to create some custom widgets in order to actually create our advent calendar! Let's start by adding this to your code. Ideally, after your imports and before your app is defined. Let's replace your code with this:
 
@@ -323,15 +296,15 @@ Let's import a new module. At the top of your file, add the line:
 import datetime
 ```
 
-We'll be using this library to compare the current date to the date that was intended for the button to be opened on! First, let's define a variable for the start date. I'll be using December 13th!
+For testing, make today the first day so you can try both an open and a locked door.
 
 Add this line after BINDINGS but before your compose function.
 
 ```python
-    START_DATE = datetime.date(2025, 12, 13)
+    START_DATE = datetime.date.today()  # for testing only
 ```
 
-Here, we are constructing a datetime object which contains the date December 13th, 2025. This is what we will be comparing each day to to check if they are able to open it or not. Let's modify our button event listener to check for if the day that they clicked is allowed to be opened yet!
+The first button unlocks on the start date. Each subsequent button unlocks one day later.
 
 Modify your `on_button_pressed` function to look something like this:
 
@@ -365,9 +338,7 @@ Now, let's run our app again and test our code!
 
 ![App blocking opening day 10](https://cdn.hackclub.com/01a2b5bd-ace3-7793-909f-29e9bd55391f/a7d680debadae539_screenshot_2025-12-21_at_00.32.48.avif)
 
-Look at that, it actually prevents us from opening any day! You can set your START_DATE to anything. Note that here is the format that the function expects:
-
-`START_DATE = datetime.date(year, month, date)`
+Day 1 should open and day 2 should show tomorrow’s date. With `today()`, day 1 resets every time you restart the app. For a real calendar, replace that line with a fixed start date, such as `START_DATE = datetime.date(2027, 12, 13)`. Choose your own year, month and day.
 
 ### Checkpoint 2
 
@@ -404,7 +375,7 @@ class AdventCalendarApp(App):
     
     BINDINGS = [("d", "toggle_dark", "Toggle dark mode")]
     
-    START_DATE = datetime.date(2025, 12, 13)
+    START_DATE = datetime.date.today()  # for testing only
     def compose(self) -> ComposeResult:
         """Create child widgets for the app."""
         yield Header()
@@ -608,7 +579,7 @@ class AdventCalendarApp(App):
     """
     
     BINDINGS = [("d", "toggle_dark", "Toggle dark mode")]
-    START_DATE = datetime.date(2025, 12, 13)
+    START_DATE = datetime.date.today()  # for testing only
     
     def compose(self) -> ComposeResult:
         """Create child widgets for the app."""
@@ -667,7 +638,7 @@ Then, if I wanted to add a day 2, I would simply change it to look something lik
 ```python
 gifts = {
     1: "React Workshop!",
-    2: "A Fusering Workshop!"
+    2: "Model a ring!"
 }
 ```
 
@@ -728,17 +699,17 @@ class DayScreen(Screen):
 
     gifts = {
         1: "React Workshop!",
-        2: "A Fusering Workshop!",
+        2: "Model a ring!",
         3: "Keyring with Onshape!",
         4: "Hono Backend!",
         5: "Full Stack App with Flask!",
         6: "3D Printable Ruler!",
         7: "Interactive Christmas Tree!",
-        8: "Automating Cookie Clicker!",
+        8: "Animate a winter scene!",
         9: "TUI in Textual!",
-        10: "No leeks :3",
-        11: "No leeks :p",
-        12: "Still no leeks :3c"
+        10: "Design a postcard!",
+        11: "Draw a snowflake!",
+        12: "Share your calendar with a friend!"
     }
     
     def __init__(self, day: int) -> None:
@@ -779,7 +750,7 @@ class AdventCalendarApp(App):
     """
     
     BINDINGS = [("d", "toggle_dark", "Toggle dark mode")]
-    START_DATE = datetime.date(2025, 12, 13)
+    START_DATE = datetime.date.today()  # for testing only
     
     def compose(self) -> ComposeResult:
         """Create child widgets for the app."""
@@ -831,7 +802,7 @@ Here are some ideas:
 
 You don't have to go completely overboard, but please use common sense and don't just copy and paste this guide. A great resource is [Textual's website](https://textual.textualize.io). References can be found [here](https://textual.textualize.io/reference/). 
 
-## Publishing to TestPyPI
+## Optional publishing to TestPyPI
 
 Let's start by refactoring what our file structure looks like! We'll need it to look closer to this:
 
@@ -841,13 +812,13 @@ advent-calendar/
   - pyproject.toml
   - README.md
   - src/
-      - advent_calendar_USERNAME/
+      - advent_calendar_YOUR_USERNAME/
           - __init__.py
           - main.py
   - tests/
 ```
 
-As a side note, replace USERNAME with your actual username. Package names have to use underscores, not hyphens.
+Replace `YOUR_USERNAME` in the folder name and in `pyproject.toml` with the same lowercase name. Use letters, numbers and underscores so Python can import the package. Put your finished app in that folder’s `main.py`.
 
 After you have created this file structure, you will want to follow [this guide](https://packaging.python.org/en/latest/tutorials/packaging-projects/#choosing-a-build-backend) beginning from the section linked. At the end, you should have a link to your project on TestPyPi. You can also find your projects by going to the top right, clicking on your username, then clicking "Your Projects". If you would like, you can also upload this to the [regular PyPi](https://pypi.org)! There are instructions at the very end of that guide to do so.
 
@@ -869,7 +840,7 @@ dependencies = [
 advent-calendar = "advent_calendar_YOUR_USERNAME.main:main"
 ```
 
-Remember to initialize a git repo and push it to GitHub! You can initialize a git repository by typing `git init` in the folder which your project is in. You can find out how to push your code [here](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github#initializing-a-git-repository).
+Before sharing, replace the testing date in your final file with the fixed date you chose. Install your project locally with `python -m pip install .` from the folder containing `pyproject.toml`. Run `advent-calendar` to check that the command opens your app.
 
 Alright, that's it!
 

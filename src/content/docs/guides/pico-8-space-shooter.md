@@ -8,8 +8,9 @@ authors:
 source: "https://github.com/hackclub/downscale/blob/main/src/routes/guide/+page.svx"
 topics: [Games]
 languages: ["Lua"]
+ysws: downscale
 difficulty: beginner
-time: "2 hours"
+time: "3 hours"
 finish: false
 imported: true
 ---
@@ -45,7 +46,7 @@ PICO-8 uses a language called Lua, which is simple and readable. The screen is a
 
 ### The three editor tabs you will use
 
-Press Escape to toggle between the game and the editor. Inside the editor, the tabs at the top:
+Click inside the console, then press `Esc` to open the editor. Run your code with `Ctrl+R`. From the running game, press `Esc` twice to get back to the editor. Look for these tabs at the top.
 
 - **Code editor** (the &lt;/&gt; icon) - where you write Lua code
 - **Sprite editor** (the face icon) - where you draw your ship and enemies
@@ -203,7 +204,7 @@ end
 
 </details>
 
-Press Escape to run the game. Your ship should appear and move.
+Press `Ctrl+R` to run the game. Your ship should appear and move.
 
 **Prediction**
 
@@ -303,7 +304,7 @@ Press Z to fire bullets upward from the player's position.
 
 | Code | Description |
 |------|-------------|
-| `btnp(4)` | true ONCE when Z is first pressed (not while held) |
+| `btnp(4)` | true when Z is pressed, then repeats after a short delay |
 | `add(list, item)` | adds an item to a table |
 | `del(list, item)` | removes an item from a table |
 | `pset(x, y, color)` | draws a single pixel on screen |
@@ -446,7 +447,7 @@ We have a ship that shoots, but nothing to shoot at. We need enemies that appear
 rnd(100) < 2
 ```
 
-This expression is true roughly 2% of the time. Since _update() runs 30 times per second, a 2% chance per frame means roughly one enemy every 1.5 seconds on average.
+This expression is true roughly 2% of the time. Since _update() runs 30 times per second, a 2% chance per frame means roughly one enemy every 1.7 seconds on average.
 
 **Prediction**
 
@@ -638,6 +639,7 @@ for b in all(bullets) do
    del(bullets, b)
    del(enemies, e)
    score += 1
+   break -- this bullet has already hit an enemy
   end
  end
 end
@@ -662,12 +664,12 @@ Run the game. Shoot enemies. The score should increase.
 
 **Challenge**
 
-**Debug challenge:** A player says: "I shoot enemies and sometimes it works, but sometimes bullets pass right through them." Their collision threshold is 3 instead of 6. Why does a smaller number cause missed collisions?
+**Debug challenge:** A player says: "I shoot enemies and sometimes it works, but sometimes bullets pass right through them." Their collision threshold is 2 instead of 6. Why does a smaller number cause missed collisions?
 
 <details>
 <summary>Answer</summary>
 
-With a threshold of 3, the bullet and enemy must be within 3 pixels of each other. Since bullets move 4 pixels per frame, a bullet can jump from 4 pixels above an enemy to right below it in a single frame, never actually being within 3 pixels. This is sometimes called "tunneling." A larger threshold makes hits more forgiving.
+The bullet moves up 4 pixels while the enemy moves down 1, so the gap changes by 5 pixels per frame. A bullet 2 pixels below an enemy can end up 3 pixels above it. Neither frame passes a strict `< 2` check. A larger threshold makes hits more forgiving.
 
 </details>
 
@@ -845,7 +847,7 @@ Pressing X on the game over screen restarts the game.
 <details>
 <summary>Hint</summary>
 
-btnp(5) is true once when X is pressed. You already have the guard from the previous section - just add a check inside it.
+`btnp(5)` is true when X is first pressed and repeats if held. You already have the guard from the previous section - just add a check inside it.
 
 </details>
 
@@ -968,6 +970,7 @@ function _update()
     del(bullets, b)
     del(enemies, e)
     score += 1
+    break -- this bullet has already hit an enemy
    end
   end
  end
@@ -1070,15 +1073,9 @@ Try each of these deliberately. Observe what happens and explain why.
 
 ---
 
-## Publish your code
+## Save your cartridge
 
-### Context
-
-You have a working game. Now you need to put it somewhere the world can see it. GitHub is where developers store, share, and collaborate on code. Every project you finish deserves to live there - not just on your computer.
-
-Shipping means publishing. A game that exists only on your machine is invisible. A game on GitHub has a permanent home, a history, and a link you can share.
-
-### What you need before starting
+You can keep the game on your computer or share it on GitHub. If you want to publish it, you'll need these two things.
 
 - Your finished PICO-8 cartridge saved as a `.p8` file **or** exported as a `.p8.png` file
 - A free GitHub account - create one at [github.com](https://github.com) if you do not have one
@@ -1091,10 +1088,10 @@ At the PICO-8 command prompt, type:
 save spaceshooter.p8
 ```
 
-This creates a `spaceshooter.p8` file in your PICO-8 cartridge folder. You can also export a playable PNG cartridge:
+The browser edition downloads the cartridge. On desktop, type `folder` to open the cartridge folder. You can also save a playable PNG cartridge on desktop.
 
 ```text
-export spaceshooter.p8.png
+save spaceshooter.p8.png
 ```
 
 Either file works for GitHub. The `.p8.png` is a self-contained image that anyone with PICO-8 can drag directly into the editor to run.
@@ -1110,7 +1107,7 @@ Either file works for GitHub. The `.p8.png` is a self-contained image that anyon
 
 ### Step 2 - Upload your file
 
-1. Inside your new repository, click **uploading an existing file** (the link appears in the quick setup area)
+1. Above the files in your new repository, click **Add file > Upload files**
 2. Drag and drop your `spaceshooter.p8` or `spaceshooter.p8.png` file into the browser window
 3. Wait for the upload bar to finish
 
@@ -1133,7 +1130,7 @@ A README is the first thing anyone sees when they visit your repository. GitHub 
 
 Replace the default text with something like this (yours should look different):
 
-```md
+```text
 # Space Shooter
 
 A PICO-8 space shooter built from scratch.
@@ -1155,29 +1152,14 @@ Click **Commit changes** again to save the README.
 
 **Think first:** Why does a README matter? If someone finds your repository, what questions will they have in the first ten seconds? Write down three questions a stranger might ask, then check whether your README answers all three.
 
-### Step 5 - Share your link
+## Optional: publish your game
 
-Copy your repository URL and post it in the club channel. This is your ship moment.
-
-**Challenge**
-
-**Checklist - before you share**
-
-- Your `.p8` or `.p8.png` file is visible in the repository
-- Your README explains what the game is and how to play it
-- Your repository is set to Public
-- The URL works when you open it in a new tab
-
----
-
-## Publish your game
-
-This is the last step! It's time to publish your game. The PICO-8 BBS is the official Lexaloffle community site. When you upload your cartridge there, people can play it directly in a browser and find it through SPLORE.
+The PICO-8 BBS is the official Lexaloffle community site. When you upload your cartridge there, people can play it directly in a browser and find it through SPLORE.
 
 First, make sure you have exported a PNG cartridge:
 
 ```text
-export spaceshooter.p8.png
+save spaceshooter.p8.png
 ```
 
 Then publish it:
@@ -1205,7 +1187,7 @@ Then publish it:
 | `btn(3)` | down |
 | `btn(4)` | Z |
 | `btn(5)` | X |
-| `btnp(n)` | pressed this frame only |
+| `btnp(n)` | new press, then repeats while held |
 
 ### Drawing
 
@@ -1235,7 +1217,7 @@ Then publish it:
 
 | Code | Description |
 |------|-------------|
-| `rnd(n)` | random 0 to n |
+| `rnd(n)` | random number from 0 up to, but excluding, n |
 | `flr(n)` | floor |
 | `abs(n)` | absolute value |
 | `min(a,b)` | smaller value |

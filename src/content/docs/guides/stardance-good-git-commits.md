@@ -9,14 +9,13 @@ ysws: stardance
 topics: [Tools]
 languages: ["Shell"]
 difficulty: beginner
-time: "10 minutes"
+time: "15 minutes"
 finish: false
 imported: true
+changed: improved
 ---
 
 Good commits aren't a moral exercise. They're a tool that makes your project easier to read, easier to revisit weeks from now, and easier to show off when someone asks "how did you build this?"
-
-Reviewers do look at your repo. A clean commit history is one of the cheapest signals you can send that you take your work seriously.
 
 ### The two rules that matter
 
@@ -102,6 +101,29 @@ Most commits don't need a body — the subject line is enough. But for non-obvio
 - **Committing API keys or .env files.** Always gitignore .env. If you slip, rotate the key immediately — git history is forever, even after a force-push.
 - **Force-pushing a branch other people are using.** If you're working alone this doesn't matter. If you're not, it does.
 - **Letting your branch drift weeks behind main.** Rebase often, or merge often. Either is fine. Doing neither is painful.
+
+### Try splitting a commit
+
+In an existing Git project, run `git status` and start with a clean working tree. Imagine you fixed a moving platform bug and spotted a typo in the README. Edit the two files and save them. Substitute your actual filenames and messages below.
+
+```sh
+git status
+git add platform.js
+git diff --staged
+git commit -m "fix collision detection for moving platforms"
+```
+
+`git add` picks what goes into the next checkpoint. Read the staged changes and make sure they're all part of the fix. Press `q` if Git opens a pager. After the commit, `git status` should still show the README edit. Give it its own checkpoint.
+
+```sh
+git add README.md
+git diff --staged
+git commit -m "fix typo in setup instructions"
+git log --oneline -2
+git status
+```
+
+Look for two separate messages and a clean working tree. If the two edits were in the same tracked file, try `git add -p filename` to pick individual chunks before committing.
 
 ### One small bonus
 

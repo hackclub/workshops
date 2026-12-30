@@ -7,13 +7,15 @@ authors:
 source: "https://pulsewidth.hackclub.com/guide"
 topics: [Web]
 languages: ["JavaScript"]
+ysws: pulsewidth
 difficulty: advanced
-time: "4 hours"
+time: "5 hours"
 finish: false
 imported: true
+changed: improved
 ---
 
-this guide walks you through building [yubidnb](https://yubidnb.vercel.app/). it's a web app i made that turns a yubikey otp into drum and bass music!
+this guide walks you through building [yubidnb](https://yubidnb.vercel.app/). it's a web app i made that turns text into drum and bass music! use a made-up phrase like `rainy-day` in the demo and this project. never type a real one-time password or any other secret into either.
 
 ## table of contents
 
@@ -43,12 +45,12 @@ this guide walks you through building [yubidnb](https://yubidnb.vercel.app/). it
 *this tutorial is directed to people with not much background in making music. but i will let you know that you will need to look up a lot to better understand it because unfortunately text language is limiting when trying to explain stuff and this tutorial can only explain so much so youtube and google will be your best friend <3*
 
 
-when you tap a yubikey it types a long random looking string called an OTP (one time password). something like `ccccccjkhlnbtuegkbncdvvxxxinilhtlkvhgtrfdgbl`. this project uses that string as the starting point for its random numbers.
+the idea came from the long strings a YubiKey can type. for this project all we need is some ordinary text as the starting point for our random numbers.
 
 the flow looks a bit like this
 
 ```
-OTP string -> seed -> random number generator -> picks samples + generates patterns
+your phrase -> seed -> random number generator -> picks samples + generates patterns
                                                         ⌄
                               sequencer plays the patterns through web audio
 ```
@@ -59,7 +61,7 @@ five tracks play at once and sit on top of each other. two drums, a sub bass, a 
 
 - node.js from [nodejs.org](https://nodejs.org) so you can run javascript outside the browser and use `npm`
 - a code editor
-- chrome or firefox (not safari). safari struggles with the `.ogg` samples
+- a browser that can play Ogg Vorbis audio, like chrome or firefox
 - the sample files (step 0 lists the exact names)
 
 ## step 0: project setup
@@ -76,12 +78,7 @@ if npm asks for permission to install `create-vite` just say yes. `npm install` 
 
 ### clear out the demo app
 
-vite drops a little demo app in for you. we don't need it so clear out `src/` and `public/` and make a samples folder.
-
-```bash
-rm -rf src/* public/*
-mkdir public/samples
-```
+in the new `yubidnb` folder, remove the vite demo files from `src/` and `public/` using your editor. keep both folders, then make `public/samples/`.
 
 ### `index.html`
 
@@ -131,7 +128,7 @@ yubidnb/
 - src/ (we fill this next)
 ```
 
-one quick note before we touch `src/`. the app won't compile until every file is there because they import each other. so don't stress about testing until step 15. make each file and read the notes as you go.
+one quick note before we touch `src/`. the app won't compile until every file is there because they import each other. we can still test the random numbers on their own in step 1. make each file and read the notes as you go.
 
 ## step 1: the seeded random number generator - `src/random.js`
 
@@ -144,7 +141,7 @@ two small functions do the work together.
 
 the module keeps one `rng` variable. everything else rolls dice through the helpers at the bottom. `randRange` picks a random integer. `sample` picks a random item from a list. `rand(25)` is a 25 percent chance. `shuffle` and `takeRandom` grab random items without repeats.
 
-every random choice in the app goes through `rng`. so if you call `setSeed('same-otp')` first you always get the same tempo samples and drum hits. this file is the whole trick.
+every random choice in the app goes through `rng`. so if you call `setSeed('rainy-day')` first you always get the same tempo samples and drum hits. this file is the whole trick.
 
 ```js
 // Seedable RNG helpers (xmur3 hash -> mulberry32)
@@ -231,6 +228,12 @@ the helpers are thin wrappers so the rest of the app never touches `rng()` direc
 - `rand(value)` is a percentage coin flip. `rand(25)` is true about a quarter of the time
 - `shuffle(list)` is fisher yates. it copies the list first then swaps from the end backwards
 - `takeRandom(num, arr)` shuffles then keeps the first `num` items
+
+try this in the project folder to check the first file before moving on. you should get the same pair of numbers twice.
+
+```bash
+node --input-type=module -e "import {setSeed, randRange} from './src/random.js'; for(let i=0;i<2;i++){setSeed('rainy-day'); console.log(randRange(1,1000),randRange(1,1000))}"
+```
 
 ## step 2: the sample catalog - `src/catalog.js`
 
@@ -384,7 +387,7 @@ export default generateHitMap;
 - `sliceLen` is that length shared evenly across the 8ths
 - `index * sliceLen` puts hit 0 at zero seconds hit 1 one slice later and so on
 
-`generateHitMap` does three things in a row.
+`generateHitMap` does four things in a row.
 
 - `catalog[sampleName]` looks up the break by name
 - `spec.hits.split("")` turns the string into single characters
@@ -395,7 +398,7 @@ export default generateHitMap;
 
 a pattern is an array where each slot is one 16th note. a slot is either `null` (silence) or a note object. the sequencer walks these arrays later slot by slot.
 
-`createPattern` builds one pattern for each track. lengths are random multiples of 16 (like 32, 64 or 128). each track gets a different length so they drift against each other and the loop stays interesting.
+`createPattern` builds one pattern for each track. lengths are random multiples of 16 (like 32, 64 or 128). tracks can get different lengths so they drift against each other and the loop stays interesting.
 
 there are two drum algorithms in `drumloopAlgos` and one gets picked at random.
 
@@ -1053,13 +1056,41 @@ export default playSample;
 
 pitched notes have a `pitch` field. drums don't so they use the scene wide rate. `node.start(when, offset)` takes when to play and where in the file to begin. the node is returned so the sequencer can stop it when the next slice arrives.
 
+### hear it for the first time
+
+enough reading, let's hear if it works. make a `src/main.jsx` just for this test. you replace it with the real one in step 14.
+
+```jsx
+import createAudioEngine, { addMixer } from "./audioengine";
+import loadSample from "./loadsample";
+import playSample from "./player";
+
+const button = document.createElement("button");
+button.textContent = "play a drum break";
+document.getElementById("root").append(button);
+
+button.addEventListener("click", async () => {
+  const engine = createAudioEngine();
+  engine.scene.samples = { drumloop: { name: "amen1", gain: 1 } };
+  engine.scene.playbackRate = 1;
+  await loadSample(engine.context, engine.buffers, "impulse1");
+  await loadSample(engine.context, engine.buffers, "amen1");
+  addMixer(engine);
+  playSample(engine, null, "drumloop");
+});
+```
+
+turn your volume down a bit, run `npm run dev`, open the address it prints and press the button. you should hear one drum break.
+
+no sound? open the browser console with F12. a 404 means the file isn't in `public/samples/` or has another name. an error with a file name in it means there's a typo in that file.
+
 ## step 11: the heartbeat - `src/worker.js` and `src/sequencer.js`
 
 this is the trickiest bit gulp
 
 javascript timers are weird bc they fire late when the browser is busy and that's not very great for music. web audio can schedule sounds ahead of time with `node.start(exactTime)`.
 
-so we use a pattern called [a tale of two clocks](https://web.dev/audio-scheduling/). a timer in `src/worker.js`checks in and each check in books upcoming notes on the pretty precise audio clock.
+so we use a pattern called [a tale of two clocks](https://web.dev/audio-scheduling/). a timer in `src/worker.js` checks in and each check in books upcoming notes on the pretty precise audio clock.
 
 a web worker runs on a background thread and posts every 200ms.
 
@@ -1068,7 +1099,7 @@ export default (ctx, fn) => {
   const inlined =
     "self.addEventListener('message', function() {setInterval(function() {self.postMessage(true)}, 200)});";
   const url = window.URL || window.webkitURL;
-  const blobUrl = url.createObjectURL(new Blob([inlined]));
+  const blobUrl = url.createObjectURL(new Blob([inlined], { type: "text/javascript" }));
   const worker = new Worker(blobUrl);
   worker.postMessage("start");
   worker.addEventListener("message", () => fn(ctx));
@@ -1157,7 +1188,7 @@ export const tick = (ctx) => {
       const currentNote = ctx.sequencer.currentNote;
       setTimeout(() => {
         ctx.scene.store.setCurrentIndex(currentNote);
-      }, delta);
+      }, delta * 1000);
       nextNote(ctx);
     }
   }
@@ -1166,6 +1197,8 @@ export const tick = (ctx) => {
 ```
 
 `noteLen = 0.25` means one slot is a 16th note. `seqLength = 256` is how high the master counter goes before wrapping.
+
+the audio clock uses seconds, but `setTimeout` uses milliseconds. that's why we multiply `delta` by 1000 when we update the index.
 
 `getNextNoteTime` asks when the next 16th lands after a given moment. `nextNote` advances the counter and wraps at 255.
 
@@ -1232,7 +1265,7 @@ const generate = (smpls) => {
     drumloop: { name: sampleName, gain: catalog[sampleName].gain || 1.0 },
     drumloop2: {
       name: dr2sample,
-      gain: sample([(catalog[dr2sample].gain || 1.0) * randRange(0.3, 1.0), 0]),
+      gain: sample([(catalog[dr2sample].gain || 1.0) * (randRange(30, 100) / 100), 0]),
     },
     sub: { gain: bassCatalog[bassSample].gain || 0.6, name: bassSample },
     stab: { gain: stabs[stabSample].gain || 0.6, name: stabSample },
@@ -1256,21 +1289,14 @@ const generateNew = () => {
   const samples = [dr1, dr2, randomBassSample(), randomStab(), randomFx()];
   samples.forEach((s) => loadSample(engine.context, engine.buffers, s));
   engine.scene = generate(samples);
-};
-
-const generateFromSeed = (seed, isProd) => {
-  setSeed(seed);
-  if (!inited && isProd) {
-    init(false);
-  } else {
-    generateNew();
-  }
+  engine.sequencer.currentNote = 0;
+  engine.sequencer.lastTickTime = engine.context.currentTime;
 };
 
 let inited = false;
 
 const init = (isProd) => {
-  if (!isProd) {
+  if (!isProd && !engine) {
     engine = createAudioEngine();
     loadSample(engine.context, engine.buffers, "impulse1").then(() => {
       addMixer(engine);
@@ -1286,43 +1312,37 @@ const init = (isProd) => {
   }
 };
 
-export const actions = (isProd) => ({
+export const actions = () => ({
   newScene: () => {
-    if (!inited && isProd) {
-      init(false);
-    }
+    if (!inited) init(false);
+    else generateNew();
     resumeAudioIfNeeded();
-    generateNew();
   },
   fromSeed: (seed) => {
-    if (!inited && isProd) {
-      setSeed(seed);
+    setSeed(seed);
+    if (!inited) {
       pendingAutoStart = true;
       init(false);
     } else {
-      generateFromSeed(seed, isProd);
-      resumeAudioIfNeeded();
+      generateNew();
       togglePlay(true);
     }
+    resumeAudioIfNeeded();
   },
   togglePlay: () => {
-    if (!inited && isProd) {
-      pendingAutoStart = true;
-      init(false);
-    } else {
-      togglePlay();
-      resumeAudioIfNeeded();
-    }
+    if (!inited) return;
+    togglePlay();
+    resumeAudioIfNeeded();
   },
   adjustVolume: (evt) => {
-    engine.mixer.master.gain.value = (evt.target.value || 50) / 100.0;
+    if (inited) engine.mixer.master.gain.value = Number(evt.target.value) / 100;
   },
 });
 
 export default init;
 ```
 
-`engine` `inited` and `pendingAutoStart` live at module level so every function shares them.
+`engine` `inited` and `pendingAutoStart` live at module level so every function shares them. if you hit play while the impulse is still loading, the existing engine waits for the mixer. the latest seed wins.
 
 the random pickers turn catalog keys into a list and `sample` picks one.
 
@@ -1340,45 +1360,7 @@ create `src/App.jsx`.
 import React, { Component } from "react";
 
 class App extends Component {
-  state = { seedInput: "" };
-
-  handleMaskedKeyDown = (event) => {
-    const { key, metaKey, ctrlKey, altKey } = event;
-    const navigationKeys = [
-      "ArrowLeft",
-      "ArrowRight",
-      "ArrowUp",
-      "ArrowDown",
-      "Home",
-      "End",
-      "Tab",
-      "Escape",
-      "Enter",
-    ];
-    if (navigationKeys.includes(key)) return;
-    if (key && key.length === 1 && !metaKey && !ctrlKey && !altKey) {
-      this.setState(({ seedInput }) => ({ seedInput: seedInput + key }));
-      event.preventDefault();
-      return;
-    }
-    if (key === "Backspace") {
-      this.setState(({ seedInput }) => ({ seedInput: seedInput.slice(0, -1) }));
-      event.preventDefault();
-      return;
-    }
-
-    if (key === "Delete") {
-      this.setState(({ seedInput }) => ({ seedInput: seedInput.slice(0, -1) }));
-      event.preventDefault();
-    }
-  };
-
-  handleMaskedPaste = (event) => {
-    event.preventDefault();
-    const pasted = event.clipboardData?.getData("text") || "";
-    if (!pasted) return;
-    this.setState(({ seedInput }) => ({ seedInput: seedInput + pasted }));
-  };
+  state = { seedInput: this.props.initialSeed };
 
   render() {
     const { actions } = this.props;
@@ -1394,20 +1376,6 @@ class App extends Component {
         }}
       >
         <main>
-          <img
-            src={
-              "https://signmycode.com/blog/wp-content/uploads/2023/07/yubikey-working-jpg.webp"
-            }
-            alt="yubi"
-            style={{
-              width: "auto",
-              height: 100,
-              display: "block",
-              margin: "0 auto",
-              rotate: "-90deg",
-              marginBottom: 50,
-            }}
-          />
           <div
             style={{
               display: "flex",
@@ -1418,11 +1386,10 @@ class App extends Component {
           >
             <input
               type="text"
-              placeholder="yubi otp code"
-              value={"*".repeat(seedInput.length)}
-              onChange={() => {}}
-              onKeyDown={this.handleMaskedKeyDown}
-              onPaste={this.handleMaskedPaste}
+              placeholder="try rainy-day"
+              aria-label="Seed phrase"
+              value={seedInput}
+              onChange={(event) => this.setState({ seedInput: event.target.value })}
               style={{ minWidth: 260 }}
               autoComplete="off"
               autoCorrect="off"
@@ -1446,7 +1413,7 @@ class App extends Component {
 export default App;
 ```
 
-this is a class component. one bit of state holds the seed. the handlers are arrow functions so `this` stays bound to the component.
+this is a class component. one bit of state holds the seed. `initialSeed` fills the input when a friend sends you a link. edit the text and hit play to try your own.
 
 `actions` arrive as props from `main.jsx`. the ui doesn't know about audio and it only knows there's a `fromSeed` function.
 
@@ -1454,7 +1421,7 @@ this is a class component. one bit of state holds the seed. the handlers are arr
 
 the app starts from `src/main.jsx` which is what `index.html` points at. it does three jobs:
 
-1. if the url has `?code=...` that becomes the seed so you can share your music
+1. try `?code=rainy-day` at the end of the url to share a public seed with a friend. anyone with that link can read the phrase.
 2. one time listeners on click touch and keydown call `resumeAudio` so the browser allows sound
 3. render `<App />` with the actions wired in
 
@@ -1475,7 +1442,7 @@ if (seedParam) {
   setSeed(seedParam);
 }
 init(isProd);
-const acts = actions(isProd);
+const acts = actions();
 
 const resumeOnInteraction = () => {
   try {
@@ -1490,7 +1457,7 @@ window.addEventListener("touchstart", resumeOnInteraction, { once: true });
 window.addEventListener("keydown", resumeOnInteraction, { once: true });
 
 createRoot(document.getElementById("root")).render(
-  <App store={store} actions={acts} />,
+  <App store={store} actions={acts} initialSeed={seedParam ?? ""} />,
 );
 ```
 
@@ -1529,4 +1496,4 @@ start the dev server.
 npm run dev
 ```
 
-open the url it gives u (usually `http://localhost:5173`). type a yubikey otp, or anything else, into the input. hit play and you should hear drum and bass. same string means same beat every time.
+open the url it gives u (usually `http://localhost:5173`). type `rainy-day` or another made-up phrase into the input. hit play and you should hear drum and bass. same string means same beat every time.

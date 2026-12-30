@@ -33,7 +33,7 @@ We are going to be using [hello-pangea/dnd](https://github.com/hello-pangea/dnd)
 We want to create our key components. The `DataCard` represents each object within the tier-list.
 
 ![The tier list with the five logos outlined: each of these is a DataCard](https://cdn.hackclub.com/01a2b495-d006-7061-bc5a-2cf2cfc8b411/image.png)
-First, navigate to **components/DataCard.tsx**.
+First, navigate to **src/components/DataCard.tsx**.
 We want to import `Draggable` from `@hello-pangea/dnd` and then define the arguments our component will take.
 ```tsx
 import { Draggable } from '@hello-pangea/dnd'
@@ -75,11 +75,12 @@ export default function DataCard({ id, index, imageUrl }: DataCardProps) {
         <Draggable draggableId={id} index={index}>
             {(provided) => (
                 <div
+                    className="shrink-0"
                     ref={provided.innerRef}
                     {...provided.draggableProps}
                     {...provided.dragHandleProps}
                 >
-                    <img className="w-16" src={imageUrl} />
+                    <img className="w-16" src={imageUrl} alt={id} />
                 </div>
             )}
         </Draggable>
@@ -92,7 +93,7 @@ Each tier has a droppable area where items can be moved around!
 ![The tier list with every row outlined](https://cdn.hackclub.com/01a2b495-edbe-70a3-963d-7854bc46e988/image.png)
 
 In this section, we are creating a droppable container! Within that container, we are also showing the tier's items.
-First, navigate to **components/Tier.tsx**.
+First, navigate to **src/components/Tier.tsx**.
 
 Let's define the props as well as component. We will also show the name of the tier.
 ```tsx
@@ -135,7 +136,7 @@ export default function Tier({ name, data, className = '' }: TierProps) {
             <Droppable droppableId={name} direction="horizontal">
                 {(provided) => (
                     <div
-                        className="pl-4 flex flex-wrap items-center gap-4 border w-full select-none"
+                        className="pl-4 flex flex-1 min-w-0 overflow-x-auto items-center gap-4 border select-none"
                         ref={provided.innerRef}
                         {...provided.droppableProps}
                     >
@@ -156,12 +157,14 @@ export default function Tier({ name, data, className = '' }: TierProps) {
 }
 ```
 
+A horizontal `Droppable` expects one row, so we let it scroll instead of wrapping items onto a second line.
+
 Droppable, similar to draggable, also requires a child function that returns the content. In this case, it would be the various DataCards from each element of `data`. In the 4th section, we'll go over how to customize this data.
 
 ## Part 3: Create the Tier List
 Let's put all the previous parts together. In this part, simply map the different tiers from the `tiers` variable into `Tier` components.
 
-**App.tsx**
+**src/App.tsx**
 ```tsx
 import { DragDropContext, DropResult } from '@hello-pangea/dnd';
 import Tier from './components/Tier';
@@ -208,10 +211,10 @@ Here's an example:
 ```
 [
     {
-        id: '1', imageUrl: 'https://i.ibb.co/DRd2Fg4/image.png',
+        id: '1', imageUrl: 'items/circle.svg',
     },
     {
-        id: '2', imageUrl: 'my_image.png'
+        id: '2', imageUrl: 'items/star.svg'
     }
 ]
 ```
@@ -244,7 +247,7 @@ function onDragEnd(result: DropResult) {
 
 Now, if the item is moved within the tier, we move it inside that tier's list. If it's moved to another tier, we take it out of the old tier and put it into the new one.
 
-One thing matters here: React only redraws when it gets a **new** array, so we never change the old tiers in place. The two helpers in `helpers.ts` return new arrays instead of editing the ones you pass in, and we build a new list of tiers with `map`.
+One thing matters here: React can skip the update if we pass back the same array, so we never change the old tiers in place. The two helpers in `helpers.ts` return new arrays instead of editing the ones you pass in, and we build a new list of tiers with `map`.
 
 ```ts
 function onDragEnd(result: DropResult) {

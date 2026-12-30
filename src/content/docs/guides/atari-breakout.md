@@ -9,11 +9,12 @@ license: "CC BY-SA 4.0"
 topics: [Games, Web]
 category: "Classic games"
 languages: ["JavaScript", "HTML"]
-difficulty: beginner
-time: "45 minutes"
+difficulty: intermediate
+time: "1.5 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe7-e862-72bd-acee-417cb1a40dc4/0atari_breakout_workshop_cover_image.png"
 imported: true
-last_checked: "2026-12-19"
+last_checked: 2026-12-30
+changed: improved
 ---
 
 In this workshop, we'll be making the classic Atari Breakout game! This workshop is aimed towards anyone who wants an introduction to basic game development in JavaScript. Game development is one of the best ways to learn coding-- it strengthens your problem solving skills in a rewarding and exciting way!
@@ -22,7 +23,7 @@ This is what we'll build by the end of the workshop:
 
 ![GIF Demo of Atari Breakout Game](https://cdn.hackclub.com/01a28fe7-e0b4-7e03-9787-cbdd0f9bb3d6/0atari_breakout_workshop_gif.gif)    
 
-*This workshop will take about 45 minutes to complete.*
+*This workshop will take about 1.5 hours to complete.*
 
 ### Prerequisites
 
@@ -32,7 +33,7 @@ Let's begin!
 
 ## Setting up
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 ## Loading p5.js  
 To load p5.js from a CDN, start by copying the following between the `<head></head>` tags in your `index.html` file:    
@@ -49,18 +50,18 @@ I've included a reference table below of all the p5.js functions that we'll use 
 
 | Function | Description | Official Documentation | 
 | -------- | ----------- | ---------------------- | 
-| setup()  | A function that is called only once when the program starts. Defines initial environment properties | [setup()](https://p5js.org/reference/#/p5/setup) |
-| draw() | A function called directly after `setup()`, which continuously runs until the program is stopped. Used to animate objects on screen. | [draw()](https://p5js.org/reference/#/p5/draw) |
-| createCanvas(w, h) | Adds a `<canvas>` element to the document with a width of `w` and height of `h`. | [createCanvas()](https://p5js.org/reference/#/p5/createCanvas) | 
-| fill(value) | Sets the color used to fill shapes. `value` can be a string of a color name.  | [fill()](https://p5js.org/reference/#/p5/fill) |
-| rect(x, y, w, h) | Draws a rectangle at point `(x, y)` with a width of `w` and height of `h`. | [rect()](https://p5js.org/reference/#/p5/rect) |
-| noStroke() | Disables the automatic outline given to shapes. | [noStroke()](https://p5js.org/reference/#/p5/noStroke) |
-| keyPressed() | A function called everytime a key is pressed. Uses the `keyCode` variable to store the key that was pressed. | [keyPressed()](https://p5js.org/reference/#/p5/keyPressed) |
-| keyReleased() | A function called everytime a key is released. Uses the `keyCode` variable to store the key that was released. | [keyReleased()](https://p5js.org/reference/#/p5/keyReleased) | 
-| circle(x, y, d) | Draws a circle at point `(x, y)` with a diameter of `d`. | [circle()](https://p5js.org/reference/#/p5/circle) |
-| textAlign(horizAlign) | Sets current alignment for drawing text to `horizAlign`, which can be either LEFT, CENTER, or RIGHT. | [textAlign()](https://p5js.org/reference/#/p5/textAlign) |
-| textSize(size) | Sets the current font size to `size`. | [textSize()](https://p5js.org/reference/#/p5/textSize) |
-| text(str, x, y) | Draws text to the screen at point `(x, y)` with the text being `str`. | [text()](https://p5js.org/reference/#/p5/text) |   
+| setup()  | A function that is called only once when the program starts. Defines initial environment properties | [setup()](https://p5js.org/reference/p5/setup/) |
+| draw() | A function called directly after `setup()`, which continuously runs until the program is stopped. Used to animate objects on screen. | [draw()](https://p5js.org/reference/p5/draw/) |
+| createCanvas(w, h) | Adds a `<canvas>` element to the document with a width of `w` and height of `h`. | [createCanvas()](https://p5js.org/reference/p5/createCanvas/) |
+| fill(value) | Sets the color used to fill shapes. `value` can be a string of a color name.  | [fill()](https://p5js.org/reference/p5/fill/) |
+| rect(x, y, w, h) | Draws a rectangle at point `(x, y)` with a width of `w` and height of `h`. | [rect()](https://p5js.org/reference/p5/rect/) |
+| noStroke() | Disables the automatic outline given to shapes. | [noStroke()](https://p5js.org/reference/p5/noStroke/) |
+| keyPressed() | A function called everytime a key is pressed. Uses the `keyCode` variable to store the key that was pressed. | [keyPressed()](https://p5js.org/reference/p5/keyPressed/) |
+| keyReleased() | A function called everytime a key is released. Uses the `keyCode` variable to store the key that was released. | [keyReleased()](https://p5js.org/reference/p5/keyReleased/) |
+| circle(x, y, d) | Draws a circle at point `(x, y)` with a diameter of `d`. | [circle()](https://p5js.org/reference/p5/circle/) |
+| textAlign(horizAlign) | Sets current alignment for drawing text to `horizAlign`, which can be either LEFT, CENTER, or RIGHT. | [textAlign()](https://p5js.org/reference/p5/textAlign/) |
+| textSize(size) | Sets the current font size to `size`. | [textSize()](https://p5js.org/reference/p5/textSize/) |
+| text(str, x, y) | Draws text to the screen at point `(x, y)` with the text being `str`. | [text()](https://p5js.org/reference/p5/text/) |
 
 ## Getting Started
 Navigate to the `script.js` file, we'll be writing code in it for the rest of the workshop. Firstly, we'll store the dimensions of our screen in some variables. This game will be 600 x 400, but feel free to change it around. Note: Add each code segement to your `script.js` file as you go through the workshop. 
@@ -173,14 +174,14 @@ function draw() {
   }
 }
 ```
-`background()` can take in many different formats to display color, which can be found in the [documentation](https://p5js.org/reference/#/p5/background). We also added 3 more functions which we'll implement later. If you run the program now, you should see 6 rows and 10 columns of red bricks as seen below:   
+`background()` can take in many different formats to display color, which can be found in the [documentation](https://p5js.org/reference/p5/background/). We also added 3 more functions which we'll implement later. If you run the program now, you should see 6 rows and 10 columns of red bricks as seen below:
 
 ![Image of Bricks](https://cdn.hackclub.com/01a28fe7-e379-7543-a2b5-a10f0d6e1dad/0atari_breakout_workshop_ex_1.png)    
 
 ## Input Handling   
 p5.js has two functions specifically tailored for handling input: `keyPressed()` and `keyReleased()`. As the name might suggest, `keyPressed()` is automatically run whenever any key is pressed while `keyReleased()` is run whenever any key is released.   
 
-Create the `keyPressed()` function. p5.js stores whatever key was just pressed in the `keyCode` variable, which is specifically reserved for p5.js. There's a reference in the [documentation](https://p5js.org/reference/#/p5/keyPressed) that has variables reserved for the keycodes, which correspond to various keys. For example, keycode 32 represents the spacebar.  
+Create the `keyPressed()` function. p5.js stores whatever key was just pressed in the `keyCode` variable, which is specifically reserved for p5.js. There's a reference in the [documentation](https://p5js.org/reference/p5/keyPressed/) that has variables reserved for the keycodes, which correspond to various keys. For example, keycode 32 represents the spacebar.
 
 ```javascript
 function keyPressed() {
@@ -438,17 +439,201 @@ Your final product should look like this:
 
 Congratulations, you just built Atari Breakout in JavaScript!  
 
+Something doesn't work? Compare your file with this one.
+
+<details>
+<summary>The whole script.js</summary>
+
+```javascript
+const windowWidth = 600;
+const windowHeight = 400;
+
+const rows = 6;
+const cols = 10;
+
+let rightDown = false; // Right arrow key.
+let leftDown = false; // Left arrow key.
+let alive = true; 
+
+const brickWidth = Math.round(windowWidth / cols - 4);
+const brickHeight = Math.round((windowHeight * 1/3) / rows - 10);
+
+let bricks = [];
+let score = 0;
+
+let paddle = {
+  x: windowWidth / 2 - 50,
+  y: windowHeight - 15,
+  width: 100,
+  height: 10
+}
+
+let ball = {
+  x: paddle.x - 25,
+  y: paddle.y - 50,
+  speedX: 6,
+  speedY: 6,
+  diameter: 15,
+}
+
+function setup() {
+  createCanvas(windowWidth, windowHeight);
+  generateBricks(); // We'll implement this function later. 
+}
+
+function generateBricks() {
+  for(let i = 0; i < rows; i++) { // Rows
+    for(let j = 0; j < cols; j++) { // Columns
+      let brickData = {
+        x: j * (brickWidth + 2) + 10, // "+ 10" => 10px left margin from the left border. 
+        y: i * (brickHeight + 2) + 30, // "+ 30" => 30px top margin from the top border. 
+        width: brickWidth,
+        height: brickHeight
+      }
+      bricks.push(brickData); // Add the object to array of bricks.
+    }
+  }
+}
+
+function drawBricks() {
+  bricks.forEach(brick => {
+    fill('red');
+    rect(brick.x, brick.y, brick.width, brick.height);
+    noStroke();
+  })
+}
+
+function draw() {
+  background("black");
+  if(bricks.length === 0) {
+    endScreen("You Win!");
+  }
+  if(!alive && bricks.length != 0) endScreen("GAME OVER");
+  if(alive) {
+    drawBricks();
+    drawPaddle();
+    drawBall();
+    displayScore();
+  }
+}
+
+function keyPressed() {
+  if(keyCode === RIGHT_ARROW) { // Right arrow pressed. 
+    rightDown = true;
+  }
+  if(keyCode === LEFT_ARROW) { // Left arrow pressed.
+    leftDown = true;
+  }
+// Restart game using the spacebar when the player loses the game.
+  if(keyCode === 32 && !alive) { // Keycode 32 => Spacebar. 
+    alive = true;
+    paddle.x = windowWidth / 2 - 50,
+    ball.x = paddle.x - 25,
+    ball.y = paddle.y - 50,
+    ball.speedX = 6;
+    ball.speedY = 6;
+    bricks.splice(0, bricks.length); // Clean the array of bricks    
+    score = 0;
+    generateBricks();
+  }
+}
+
+function keyReleased() {
+  if(keyCode === RIGHT_ARROW) {
+    rightDown = false;
+  }
+  if(keyCode === LEFT_ARROW) {
+    leftDown = false;
+  }
+}
+
+function drawPaddle() {
+  fill('green');
+  rect(paddle.x, paddle.y, paddle.width, paddle.height);
+  if(rightDown && paddle.x + paddle.width < windowWidth) { 
+    paddle.x += 10;
+  }
+  if(leftDown && paddle.x > 0) {
+    paddle.x -= 10;
+  }
+}
+
+function drawBall() {
+  fill('white');
+  circle(ball.x, ball.y, ball.diameter);
+  // Bounce the ball off the top of the screen.
+  if(ball.y - ball.diameter / 2 <= 0) {
+    ball.speedY = -ball.speedY;
+  }
+  // The game is over at the bottom of the screen.
+  if(ball.y + ball.diameter / 2 >= windowHeight) {
+    alive = false;
+  }
+  // Collision on left and right of screen.
+  if(ball.x - ball.diameter / 2 <= 0  || ball.x + ball.diameter / 2 >= windowWidth) {
+    ball.speedX = -ball.speedX;
+  }
+  // Ball collision for the first half of the paddle.
+  if(ball.y + ball.diameter / 2 >= paddle.y && ball.x >= paddle.x && ball.x < paddle.x + paddle.width / 2) {
+    ball.speedY = -ball.speedY;
+    if(ball.speedX > 0) {
+      ball.speedX = -ball.speedX;
+    }    
+  }
+  // Ball collision for the second half of the paddle.
+  if(ball.y + ball.diameter / 2 >= paddle.y && ball.x >= paddle.x + paddle.width / 2 && ball.x < paddle.x + paddle.width) {
+    ball.speedY = -ball.speedY;
+    if(ball.speedX < 0) {
+      ball.speedX = -ball.speedX;
+    }    
+  }
+  // Brick collision.
+  for (let index = bricks.length - 1; index >= 0; index--) {
+    const brick = bricks[index];
+    const ballLeft = ball.x - ball.diameter / 2;
+    const ballRight = ball.x + ball.diameter / 2;
+    const ballTop = ball.y - ball.diameter / 2;
+    const ballBottom = ball.y + ball.diameter / 2;
+
+    if (ballRight >= brick.x && ballLeft <= brick.x + brick.width &&
+        ballBottom >= brick.y && ballTop <= brick.y + brick.height) {
+      ball.speedY = -ball.speedY;
+      bricks.splice(index, 1); // Remove brick from array. 
+      score++; // Increase score.
+      if(bricks.length === 0) alive = false; // End the game if we broke all the bricks.
+      break;
+    }
+  }
+  // Change the position of the ball using its speed.
+  ball.x += ball.speedX;
+  ball.y += ball.speedY;
+}
+
+function displayScore() {
+  fill("white");
+  textAlign(CENTER);
+  textSize(20)
+  text(`Score: ${score}`, windowWidth / 2, 22); // Draw score to the top-middle of the screen. 
+}
+
+function endScreen(message) {
+  fill('white');
+  textAlign(CENTER);
+  textSize(38);
+  text(message, 300, 170);
+  text('Press Spacebar To Restart Game', 300, 225);
+  text(`Score: ${score}`, 300, 280);
+}
+```
+
+</details>
+
 ## Extending the Project   
-Now it's your turn to apply what you know to make this game even more fun! I've linked some resources that you can use below which provide further depth into basic game development with JavaScript. Here's some creative ways to extend this game!     
+Now it's your turn to apply what you know to make this game even more fun! Here are some ideas:
 
-### Bullets and Powerups    
-In this version, a powerup apple ocassionally moves across the screen. You can use the spacebar to shoot bullets at the powerup. If they hit, your paddle and ball size will be doubled for 9 seconds.    
-
-### Targets and Trajectory    
-In this version, the trajectory of the ball will randomly change every time it hits a wall, making the game much more challenging. An occasional target region on the paddle will appear, which will act as a powerup. If the player positions the paddle such that the ball lands in the target region, then the paddle's width will be tripled for 8 seconds.   
-
-### Magnet Paddle
-In this version, the paddle will act as a magnet to the ball. The trajectory of the ball will be constantly adjusted such that it will be impossible for the paddle to miss the ball.    
+- **A powerup:** a gift falls from a brick you hit. Catch it and your paddle gets wider for a few seconds.
+- **Strong bricks:** some bricks need two hits and change their color after the first one.
+- **More levels:** when all bricks are gone, build a new wall and make the ball a little faster.
 
 I hope that this workshop has provided some insight into basic game development in JavaScript. We've only used a mere fraction of everything p5.js has to offer, and I highly recommend that you try to play around with its other features. Happy hacking!    
 

@@ -9,6 +9,7 @@ import { DESCRIPTION, NAME, SITE } from '../lib/site'
 
 export const metadata: Metadata = {
   metadataBase: SITE,
+  applicationName: NAME,
   title: { default: NAME, template: `%s | ${NAME}` },
   description: DESCRIPTION,
   icons: { icon: { url: '/favicon.png', type: 'image/png' } }

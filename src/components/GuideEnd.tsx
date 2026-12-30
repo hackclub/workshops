@@ -204,7 +204,7 @@ export async function GuideEnd({ entry }: { entry: Entry }) {
   return (
     <>
       <Credits entry={entry} program={program} />
-      {d.finish !== false && <Finish entry={entry} program={program} />}
+      {d.finish !== false && <Finish entry={entry} />}
       <Neighbours slug={entry.id} />
       <WhatNext guides={await whatNext(entry.id, d.build_next)} />
     </>
@@ -232,6 +232,13 @@ const Credit = ({
 function Credits({ entry, program }: { entry: Entry; program?: Program }) {
   const d = entry.data
   const authors = authorsOf(d)
+  // How far this copy is from the original.
+  const how =
+    d.changed === 'rewritten'
+      ? 'rewritten in large parts for this site'
+      : d.changed === 'improved'
+        ? 'with fixes and new steps for this site'
+        : 'with small changes for this site (layout, links and pictures)'
   return (
     <section
       className="credits not-content"
@@ -295,9 +302,8 @@ function Credits({ entry, program }: { entry: Entry; program?: Program }) {
             {d.license === 'none' ? (
               <>
                 None. The original has no open licence, so this copy stays its
-                authors' work. It is here, with small changes for this site
-                (layout, links and pictures), so you can read it alongside the
-                other guides
+                authors' work. It is here, {how}, so you can read it alongside
+                the other guides
                 {d.source && (
                   <>
                     ; the original is on <a href={d.source}>{host(d.source)}</a>
@@ -312,9 +318,8 @@ function Credits({ entry, program }: { entry: Entry; program?: Program }) {
                 ) : (
                   d.license
                 )}
-                {d.source &&
-                  ', moved here from the original with small changes for this site (layout, links and pictures)'}
-                . This page is shared under the same licence.
+                {d.source && `, moved here from the original, ${how}`}. This
+                page is shared under the same licence.
               </>
             )}
           </Credit>
@@ -344,9 +349,7 @@ function Credits({ entry, program }: { entry: Entry; program?: Program }) {
   )
 }
 
-function Finish({ entry, program }: { entry: Entry; program?: Program }) {
-  // A running program with a submit page gets its own button; ended programs don't.
-  const submit = program?.status === 'running' ? program.submit : undefined
+function Finish({ entry }: { entry: Entry }) {
   return (
     <aside
       className="finish not-content"
@@ -357,30 +360,13 @@ function Finish({ entry, program }: { entry: Entry; program?: Program }) {
       <div className="say">
         <p className="big">You built it!</p>
         <p>
-          {submit
-            ? `Submit it to ${program!.name} on its site, then share it in #ship on the Hack Club Slack.`
-            : 'Share what you made in the #ship channel on the Hack Club Slack.'}{' '}
-          People there love seeing new projects.
+          Want feedback? Share what you made in the #ship channel on the Hack
+          Club Slack.
         </p>
       </div>
       <div className="actions">
-        {submit && (
-          <a className="btn primary" href={submit}>
-            {iconOk(program!.icon) && (
-              <img
-                className="plate"
-                src={program!.icon}
-                alt=""
-                width="20"
-                height="20"
-                style={{ background: program!.color }}
-              />
-            )}
-            Submit to {program!.name}
-          </a>
-        )}
         <a
-          className={`btn${submit ? '' : ' primary'}`}
+          className="btn primary"
           href="https://hackclub.slack.com/messages/ship"
         >
           Share in #ship

@@ -12,9 +12,9 @@ Hack Club es una comunidad global llena de personas maravillosas, pero ¿cómo p
 
 ### Nuestra fuente de datos 
 
-Para obtener los datos, necesitaremos una base de datos masiva de Hack Clubbers. La más accesible y actualizada de ellas es la [Hack Club Scrapbook API](https://scrapbook.hackclub.com/about/). Podemos consultar [`/api/users`](https://scrapbook.hackclub.com/api/users) para obtener a todos los usuarios de la plataforma. 
+La [API de Scrapbook](https://scrapbook.hackclub.com/api/users) nos devuelve una lista de perfiles públicos. Ábrela en el navegador para ver los datos disponibles.
 
-Cuando consultamos ese endpoint, obtenemos un array de objetos JSON con la información de los Hack Clubbers:
+La respuesta es un arreglo de objetos. Este es un ejemplo de uno de esos objetos.
 
 ```json
 {
@@ -35,32 +35,129 @@ De este objeto, podemos obtener su nombre de usuario en Scrapbook (que podemos u
 
 ### Empezando
 
-Necesitas [Node.js](/guides/place-to-code/#nodejs) (en inglés) en tu propia computadora. Crea el proyecto y sus dos archivos, `pages/index.js` y `styles/Home.module.css`, con los pasos y el código de la [versión en inglés](/guides/fetch-a-hack-clubber/#getting-started).
+Instala la versión LTS de [Node.js](https://nodejs.org/). Abre una terminal en una carpeta vacía y ejecuta estos comandos.
 
-Ejecuta `npm run dev`, abre `http://localhost:3000` y verás cómo se verá nuestra interfaz. Por ahora, sólo está introduciendo a [@sampoder](https://github.com/sampoder)
+```sh
+npm init -y
+npm install next react react-dom
+npm pkg set scripts.dev="next dev"
+```
+
+En este taller usamos el [Pages Router de Next.js](https://nextjs.org/docs/pages/api-reference/functions/get-server-side-props) para cargar un perfil en el servidor en cada visita. Crea las carpetas `pages` y `styles` y guarda estos dos archivos.
+
+```jsx title="pages/index.js"
+import Head from 'next/head'
+import styles from '../styles/Home.module.css'
+
+export default function Home() {
+  return (
+    <div className={styles.container}>
+      <Head>
+        <title>Conoce a un Hack Clubber</title>
+      </Head>
+      <main className={styles.main}>
+        <img
+          src="https://scrapbook.hackclub.com/api/cachet/users/USNPNJXNX.png"
+          alt="" className={styles.avatar}
+        />
+        <h1 className={styles.title}>
+          Conoce a <span className={styles.accent}>@sampoder</span>
+        </h1>
+        <div className={styles.grid}>
+          <a
+            href={"https://hackclub.slack.com/team/USNPNJXNX"}
+            className={styles.card}
+          >
+            <h3>Ver su perfil en Slack &rarr;</h3>
+            <p>Necesitas una cuenta en el Slack de Hack Club.</p>
+          </a>
+
+          <a
+            href={"https://scrapbook.hackclub.com/sampoder"}
+            className={styles.card}
+          >
+            <h3>Visita su Scrapbook &rarr;</h3>
+            <p>¡Aquí compartimos nuestros proyectos!</p>
+          </a>
+        </div>
+      </main>
+      <footer className={styles.footer}>Hecho por @yourname</footer>
+    </div>
+  )
+}
+```
+
+```css title="styles/Home.module.css"
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+.avatar {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+}
+
+.title {
+  font-size: 48px;
+  margin: 24px 0;
+  overflow-wrap: anywhere;
+}
+
+.accent {
+  color: #ec3750;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  max-width: 800px;
+  text-align: left;
+}
+
+.card {
+  padding: 24px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.card:hover {
+  color: #ec3750;
+  border-color: #ec3750;
+}
+
+.footer {
+  margin-top: 48px;
+}
+```
+
+Ejecuta `npm run dev` y abre la dirección que aparezca en la terminal, normalmente `http://localhost:3000`. Por ahora verás siempre el perfil de [@sampoder](https://github.com/sampoder).
 
 <img src="https://cdn.hackclub.com/019c258b-768f-7e34-a81a-1d5ba8907cf5/screenshot_2020-09-24_at_10.49.25_pm.png" width="450" alt="Proyecto inicial">
 
-A continuación abre `pages/index.js`, aquí es donde estaremos escribiendo todo el código de nuestro proyecto.
+Abre `pages/index.js`. Ahí escribiremos el resto del código.
 
-Échale un vistazo al código, una explicación breve es:
+Veamos cómo funciona.
 
-* Estamos importando unas cuantas cosas hasta arriba. Tenemos `next/head` que nos permite agregar metadatos a nuestro head. Importamos nuestro CSS de `../styles/Home.module.css` para estilizar la aplicación web.
+* `next/head` nos permite agregar el título a la cabecera de la página. Importamos los estilos de `../styles/Home.module.css`.
 
-* Luego dentro de la función llamada `Home` (que es nuestro default export), retornamos todos los elementos de nuestro sitio.
+* La función `Home` devuelve el contenido de la página en JSX. Con `className={styles.card}` le aplicamos a cada tarjeta los estilos de la clase `.card`.
 
-  * Estos son muy similares a elementos HTML
-  
-  * Para estilizar elementos, le agregamos una clase con el pedazo de código `className={styles.card}`.
-  
+### Cómo obtener los datos
 
-### Obteniendo la data
+¡Vamos a conocer a más Hack Clubbers! Cada vez que alguien visite el sitio, Next.js ejecutará `getServerSideProps` en el servidor. Ahí le pediremos los datos a Scrapbook.
 
-Entremos de lleno a las cosas jugosas, ¡obtengamos toda la data!
-
-Para hacer esto, usaremos la funcionalidad `getServerSideProps` de Next.js. Esto significa que cuando una persona visite nuestro sitio, el servidor hará una solicitud para obtener los datos (misma que colocaremos en la función `getServerSideProps`) y luego renderizará el sitio para serle entregado al usuario.
-
-Agregemos una función `getServerSideProps()` en la parte de abajo de `pages/index.js`:
+Agreguemos una función `getServerSideProps()` en la parte de abajo de `pages/index.js`:
 
 ```javascript
 export async function getServerSideProps() {
@@ -70,82 +167,80 @@ export async function getServerSideProps() {
 }
 ```
 
-Esto no hace nada aún, ¡pero eso cambiará muy pronto! Por ahora, observa que estamos retornando un objeto JSON llamado `props` que podemos usar en nuestra página.
+Por ahora la página se ve igual. La función devuelve un objeto con una propiedad llamada `props`. Podemos usar sus datos en el componente `Home`.
 
-¡Ahora probemos obtener la data! Usando el siguiente snippet, obtendremos a todos los usuarios de Scrapbook, convertiremos el resultado a JSON y luego lo imprimiremos en la consola. Asegúrate de que estás editando la función existente y no creando una nueva.
+Reemplaza la función anterior por esta versión. Pediremos la lista de perfiles y comprobaremos cuántos llegaron. Cada ejemplo de `getServerSideProps` sustituye al anterior.
 
 ```javascript
 export async function getServerSideProps() {
   const users = await fetch(
-    "https://scrapbook.hackclub.com/api/users/"
+    "https://scrapbook.hackclub.com/api/users"
   ).then((r) => r.json());
-  console.log(users)
+  console.log(users.length)
   return {
     props: { 'number': 1 },
   };
 }
 ```
 
-Abre el sitio en una nueva pestaña (o recarga) y luego checa tu terminal: este código corre en el servidor, así que ahí aparecen sus mensajes. Deberías de ver un gran array de objetos JSON con los usuarios (que está tristemente cortado). ¡Esos son nuestros Hack Clubbers!
+Recarga la página y revisa la terminal donde ejecutaste `npm run dev`. Como el código se ejecuta en el servidor, ahí verás el número de perfiles que recibimos.
 
-Ahora que ya tenemos a toda nuestra gente, ¡necesitamos elegir uno! Podemos usar matemáticas en Javascript para lograrlo, pero no te asustes, nuestra computadora hará todos los cálculos necesarios mientras nosotros nos relajamos :D
+Ahora elegiremos un perfil al azar. Los índices empiezan en cero. Si hay 200 perfiles, `Math.floor(Math.random() * users.length)` nos da un número del 0 al 199.
 
 Agreguemos un poco de código a nuestra función `getServerSideProps()`:
 
 ```javascript
 export async function getServerSideProps() {
   let users = await fetch(
-    "https://scrapbook.hackclub.com/api/users/"
+    "https://scrapbook.hackclub.com/api/users"
   ).then((r) => r.json());
   let user = users[Math.floor(Math.random() * users.length)];
-  console.log(user)
+  console.log(user?.username)
   return {
     props: { 'number': 1 },
   };
 }
 ```
 
-Recarga el sitio de nuevo, ¡ahora deberías ver a solo un usuario que cambia cada vez que recargas la página!
+Recarga la página y mira la terminal. Cada vez verás el nombre elegido. Como la selección es al azar, puede repetirse.
 
-Por último, necesitamos darle a nuestra página acceso a estos datos, podemos lograrlo reemplazando `'number': 1` con `user`. También es innecesario imprimirlo en la consola, así que nuestra función `getServerSideProps()` debería verse así:
+Pasemos el perfil a la página como una prop. Si falla la conexión o la lista llega vacía, enviaremos `null` para poder mostrar un aviso.
 
 ```javascript
-export async function getServerSideProps(context) {
-  let users = await fetch(
-    "https://scrapbook.hackclub.com/api/users/"
-  ).then((r) => r.json());
-  let user = users[Math.floor(Math.random() * users.length)];
-  return {
-    props: { user }, // será pasado a nuestro componente via props
-  };
+export async function getServerSideProps() {
+  try {
+    const respuesta = await fetch("https://scrapbook.hackclub.com/api/users")
+    if (!respuesta.ok) throw new Error("Scrapbook no respondió correctamente")
+    const datos = await respuesta.json()
+    const users = datos.filter(u => u.username && u.slackID)
+    const user = users[Math.floor(Math.random() * users.length)] ?? null
+    return { props: { user } }
+  } catch {
+    return { props: { user: null } }
+  }
 }
 ```
-Pasemos los datos a la página, podemos hacer esto editando:
+Cambia la primera línea de `Home`, que dice `export default function Home() {`, por estas dos líneas. Ahora la función recibe `props` y muestra un aviso si no hay un perfil disponible.
 
-```javascript
-export default function Home() {
-```
-
-Para que sea:
-
-```javascript
+```jsx
 export default function Home(props) {
+  if (!props.user) return <p>No hay perfiles disponibles. Intenta de nuevo más tarde.</p>
 ```
 
 Ya tenemos los datos, ¡ahora necesitamos mostrarlos en el sitio!
 
 ### Mostrando nuestros datos
 
-En Next.js podemos usar cualquier variable en nuestra página si la ponemos entre llaves (`{}`). Por ejemplo, si quisieramos usar el nombre de usuario de nuestra persona colocaríamos `{props.user.username}`. 
+En JSX podemos insertar valores de JavaScript entre llaves. Por ejemplo, `{props.user.username}` muestra el nombre de usuario del perfil que elegimos.
 
-Empezemos cambiando `sampoder` a `{props.user.username}` en nuestra etiqueta `h1`. Prueba recargando la página, deberías de ver un nombre de usuario aleatorio por cada vez que la recargas. ¿Puedes hacer lo mismo cambiando la fuente de nuestra imagen para el avatar? La variable es `{props.user.avatar}`.
+Cambia `sampoder` por `{props.user.username}` dentro del `h1`. Sustituye también la imagen fija por la primera línea del ejemplo de abajo. Con `&&` solo mostramos la foto cuando el perfil tiene un avatar.
 
 Ahora necesitamos cambiar los links para que usen nuestras variables. Esto es un poco más retador, necesitamos reemplazar `{"https://hackclub.slack.com/team/USNPNJXNX"}` con `{"https://hackclub.slack.com/team/" + props.user.slackID}` para que el link de Slack funcione. Sabiendo que el nombre de usuario de Scrapbook es `props.user.username`, ¿puedes hacer lo mismo para el link de Scrapbook?
 
 Hasta este momento, tu código dentro de `main` se debería ver así:
 
-```javascript
-<img src={props.user.avatar} className={styles.avatar} />
+```jsx
+{props.user.avatar && <img src={props.user.avatar} alt="" className={styles.avatar} />}
 <h1 className={styles.title}>
   Conoce a <span className={styles.accent}>@{props.user.username}</span>
 </h1>
@@ -154,8 +249,8 @@ Hasta este momento, tu código dentro de `main` se debería ver así:
     href={"https://hackclub.slack.com/team/" + props.user.slackID}
     className={styles.card}
   >
-    <h3>Mándale mensaje en Slack &rarr;</h3>
-    <p>¡Está en el Slack de Hack Club igual que tú (espero)!</p>
+    <h3>Ver su perfil en Slack &rarr;</h3>
+    <p>Necesitas una cuenta en el Slack de Hack Club.</p>
   </a>
 
   <a
@@ -163,15 +258,15 @@ Hasta este momento, tu código dentro de `main` se debería ver así:
     className={styles.card}
   >
     <h3>Visita su Scrapbook &rarr;</h3>
-    <p>¡El lugar en el que los Hack Clubbers comparten lo que están haciendo!</p>
+    <p>¡Aquí compartimos nuestros proyectos!</p>
   </a>
 </div>
 ```
 
-Probablemente hayas notado que no estamos mostrando todos los datos que tenemos :( Las otras dos piezas de data que queremos mostrar son el link de GitHub y el sitio web de la persona. El problema es que estos campos son opcionales y por lo tanto no todos los tienen. Para arregar esto, necesitamos envolver la tarjeta con `{props.user.github && ( YOUR_CONTENT_HERE )}` para solo mostrarlo si el cmapo de Github está disponible. Agreguemos el siguiente código después del último `</a>`:
+Algunas personas también comparten su perfil de GitHub y su página web. Dentro del `div` con `className={styles.grid}`, después del enlace a Scrapbook, muestra otra tarjeta solo cuando haya una dirección HTTPS.
 
-```javascript
-{props.user.github && (
+```jsx
+{props.user.github?.startsWith('https://') && (
   <a
     href={props.user.github}
     className={styles.card}
@@ -186,8 +281,8 @@ Probablemente hayas notado que no estamos mostrando todos los datos que tenemos 
 
 No vale mirar, la solución es:
 
-```javascript
-{props.user.website && (
+```jsx
+{props.user.website?.startsWith('https://') && (
   <a
     href={props.user.website}
     className={styles.card}
@@ -202,29 +297,19 @@ No vale mirar, la solución es:
 
 ### Mejoremos nuestro sitio✨
 
-¡Hurra! Acabas de hacer algo asombroso, ¡hágamoslo aún mejor!
+¿Qué pasa si queremos ver solo perfiles de personas que hayan publicado algo? El campo `maxStreaks` refleja la racha más larga de días con publicaciones. Un valor positivo indica que hubo actividad en algún momento.
 
-Igual y te diste cuenta que algunas veces obtenemos un bot o un usuario inactivo, ¡queremos personas que podamos conocer! Todos amamos a Orfeo, pero no es una persona real y tampoco lo es `@wb_bot_a01a9mk4fqw`.
-
-<img src="https://cdn.hackclub.com/019c258b-6eb9-700b-86e3-a26c6a5e4be9/screenshot_2020-09-26_at_5.58.05_pm.png" width="450" alt="¡Funciona!">
-
-Cambiemos esto filtrando a los usuarios.
-
-¿Cómo podemos determinar si un usuario es activo? La manera más fácil es checar si han publicado en Scrapbook. Cada objeto de usuario tiene un campo llamado `maxStreaks` que nos dice su racha más larga de días con publicaciones. Es `0` o `null` si nunca han publicado.
-
-Para filtrar en Javascript podemos usar `.filter`: le damos un array, algunos criterios y nos retorna un nuevo array con los elementos que cumplieron con los criterios.
-
-En nuestro caso necesitamos agregar este (↓) código justo abajo de la línea donde obtuvimos nuestros usuarios.
+En `getServerSideProps`, modifica la línea que define `users`. El método `filter` devuelve un nuevo arreglo con los perfiles que cumplen las tres condiciones.
 
 ```javascript
-users = users.filter(u => u.maxStreaks > 0)
+const users = datos.filter(u => u.username && u.slackID && u.maxStreaks > 0)
 ```
 
-Recarga la página, ¡ya no deberíamos obtener gente inactiva ni bots!
+Recarga la página. Si ningún perfil cumple las condiciones, deberías ver el aviso que agregaste en `Home`.
 
 ¡Nuestro sitio está finalizado! Esperamos te sientas orgulloso porque ahora es momento de que tomes crédito de tu creación :D
 
-Si scrolleas hacia abajo encontrás `@yourname`, ¡reemplázalo con tu nombre!
+Al pie de la página encontrarás `@yourname`. ¡Reemplázalo con tu nombre!
 
 ### ¡Tiempo de Hackear!
 
@@ -232,8 +317,6 @@ Un gran dato conlleva una gran oportunidad. Hay mucho que podemos hacer con esto
 
 Si no sabes qué hacer, aquí hay algunos ejemplos de siguientes pasos:
 
-* Algunas personas tienen su propio estilo de Scrapbook, en `cssURL`. ¿Puedes usarlo para hacer cada perfil más personal?
-* ¿Quieres obtener un usuario específico? Permite elegirlo agregando un nombre de usuario a la URL. `https://scrapbook.hackclub.com/api/users/sampoder` te da una sola persona.
-* ¿Qué otros datos podemos conseguir? ¡Esa última dirección también tiene sus publicaciones!
-
-¿Estás haciendo algo cool? ¡Asombroso! ¡Compártelo en [#ship](https://hackclub.slack.com/archives/C0M8PUPU6/) en Slack y taggea a [@sampoder](https://hackclub.slack.com/archives/DT08DHJKF/)!
+* ¿Puedes mostrar también la racha más larga de cada persona?
+* ¿Qué tal si agregas un botón para cargar otro perfil?
+* Prueba cambiar el filtro para que no acepte ningún perfil y comprueba cómo se ve el aviso.

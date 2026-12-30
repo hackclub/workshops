@@ -9,23 +9,28 @@ export const metadata: Metadata = {
 }
 
 // Every line here comes from the guides themselves: make-a-game-in-gamemaker.md ("the Legend of Heidi", a top-down
-// game) and tribute.md ("Heidi the raccoon").
+// game) and gamemaker-platformer-heidi-jump.md.
 export default function Heidi() {
   return (
     <StandalonePage>
       <h1 id="_top">You found Heidi.</h1>
       <p className="lede">
         Heidi is a raccoon. She's the hero of the Legend of Heidi, the top-down
-        game you build in the GameMaker guide, and her picture shows up in the
-        Tribute guide.
+        game you build in the GameMaker guide, and she's back in Heidi Jump, a
+        platformer.
       </p>
       <ul className="actions">
         <li>
+          <Link className="pill main" href="/guides/make-a-game-in-gamemaker/">
+            The Legend of Heidi
+          </Link>
+        </li>
+        <li>
           <Link
-            className="pill main"
+            className="pill"
             href="/guides/gamemaker-platformer-heidi-jump/"
           >
-            The Legend of Heidi
+            Heidi Jump
           </Link>
         </li>
         <li>

@@ -12,32 +12,47 @@ Hoje, construiremos uma calculadora com React simples, mas muito divertida.
 
 ![Calculadora Simples](https://cdn.hackclub.com/01a28fef-c44d-71c6-85a4-6f77117f63b0/0image.png)
 
-Esse é o [código final](https://codesandbox.io/s/calculadora-final-2potg).
-
 ## Parte 1: Pré-requisitos
 
-Você deve conhecer alguns conceitos básicos do React e eu recomendo que você siga [este](https://workshops.hackclub.com/react_calendar/) workshop antes de prosseguir. Se você estiver tendo problemas, sinta-se à vontade para perguntar para o [Time do Hack Club Brasil](https://app.slack.com/client/T0266FRGM/browse-user-groups/user_groups/S01L1TL2RUY) ou a qualquer um no [Slack do Hack Club](https://hackclub.com/slack/)!
+Vale a pena conhecer os conceitos básicos de [React](https://pt-br.react.dev/learn), como componentes, JSX e props.
 
 ## Parte 2: Configuração
 
-Para escrever nosso código, usaremos o [CodeSandbox](https://codesandbox.io), considerado o melhor editor de código online para React.
+Instale a versão LTS do [Node.js](https://nodejs.org/) e crie um projeto React com o Vite no terminal. Se aparecer a opção de iniciar o servidor automaticamente, escolha não.
 
-Para começar, vá para este [código inicial](https://codesandbox.io/s/calculadora-inicial-nu23b). Pressione **`ctrl+s`** (Windows/Linux) ou **`cmd+s`** (macOS) e ele irá automaticamente copiá-lo para você. Agora, temos tudo pronto, então vamos começar!
+```sh
+npm create vite@latest calculadora -- --template react
+cd calculadora
+npm install
+npm install mathjs
+npm run dev
+```
 
-### 1) O Código Inicial
+Abra a pasta `calculadora` no editor e a URL que apareceu no terminal no navegador.
 
-Vamos primeiro dar uma olhada no código inicial do nosso projeto.
+### 1) O código inicial
 
-Primeiro, há 2 diretórios principais e um arquivo `package.json`. Vamos ignorar o arquivo `package.json` por enquanto e vamos dar uma olhada nos 2 diretórios: `public/` e `src/`.
+Remova a importação de `./index.css` em `src/main.jsx`. Crie `src/styles.css` para organizar a página e `src/components/components.css` para os botões e o visor.
 
-Normalmente, o diretório `public/` contém um arquivo HTML e todos os seus recursos. Não tocaremos no diretório `public/` durante todo o workshop, nem mesmo no arquivo HTML!
+```css title="src/styles.css"
+body { margin: 0; font-family: sans-serif; }
+.App { text-align: center; }
+.calc-wrapper { max-width: 320px; margin: auto; }
+.linha { display: flex; }
+```
 
-A seguir, temos o diretório `src/`, que contém todos os seus arquivos JavaScript e seus arquivos CSS. Nós temos um arquivo `index.js`, que basicamente torna nosso código React. O arquivo `styles.css` já está escrito para você.
+```css title="src/components/components.css"
+.input { background: #222; color: white; min-height: 2rem; text-align: right; overflow-wrap: anywhere; }
+.input, .botao { font-size: 1.5rem; padding: 1rem; }
+.botao { flex: 1; border: 1px solid white; cursor: pointer; }
+.operacao { background: #ffd166; }
+.btn-igual { background: #087969; color: white; }
+```
 
-A seguir está o arquivo `App.js`. Que se parece com isto:
+Substitua o conteúdo de `src/App.jsx` por este código.
 
 ```jsx
-import React, { useState } from 'react';
+import { useState } from 'react';
 import './styles.css';
 
 const arrOperacoes = ['*', '/', '+', '.', '-'];
@@ -54,7 +69,7 @@ export default function App() {
 
 Explicação: Aqui, `useState` já é importado para você, pois o utilizaremos na parte final do workshop. A seguir, há um conjunto contendo todos os operadores básicos. O componente `App` simplesmente renderiza um cabeçalho e um `div` com um `nome de classe` de `calc-wrapper` por enquanto.
 
-Em seguida, se procurarmos no diretório `components/`, temos um componente `Botao` e um arquivo `components.css`.
+Crie `src/components/Botao.jsx` na mesma pasta de `components.css`.
 
 ### 2) Criação do componente 'Botao'.
 
@@ -112,19 +127,18 @@ Exemplo:
 
 ```jsx
 const Botao = ({ children, onClick, isInput }) => { // <-- Props
-  const ehNum = (val) => {...};
-  const ehIgual = (val) => {...};
+  // Mantenha aqui as funções ehNum e ehIgual que você acabou de criar.
 
   return (
     <>
       {isInput ? (
         <div className="input">{children}</div>
       ) : (
-        <div
-          className={`botao-wrapper botao ${ehIgual(children) ? "btn-igual" : null} ${ehNum(children) ? null : "operacao"}`}
-          onClick={() => onClick(children)}>
+        <button
+          className={`botao-wrapper botao ${ehIgual(children) ? "btn-igual" : ""} ${ehNum(children) ? "" : "operacao"}`}
+          onClick={() => onClick?.(children)}>
           {children}
-        </div>
+        </button>
       )}
     </>
   );
@@ -135,11 +149,11 @@ Explicação: Primeiro aceitamos as 3 props neste componente. Depois, utilizamos
 
 **NOTA:** `<></>` são conhecidos como fragmentos.
 
-Em seguida, utilizamos [operadores ternários](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/Conditional_Operator) para tornar diferente o `div` dependendo da situação. Se o `isInput` for verdadeiro, ele renderizará o `div` com o `nome de classe` `input`, caso contrário renderizará outro `div`.
+Um [operador ternário](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Operators/Conditional_Operator) escolhe o que mostrar. Quando `isInput` é verdadeiro, o componente exibe o visor. Nos demais casos, exibe um botão.
 
-Observe que no segundo `div`, utilizamos novamente `operadores ternários` para determinar o `nome da classe` do `div`. Chamamos a função `ehIgual` passando o valor de `children` e se for `verdadeira`, ela adicionará um `nome de classe` de `btn-igual` ao `div`. Também chamamos a função `ehNum` passando-lhe o mesmo valor de `children` e se ela retorna `verdadeiro`, ela adicionará um nome de classe de `operacao` ao `div`.
+O botão ganha a classe `btn-igual` quando `ehIgual` retorna `true` e a classe `operacao` quando `ehNum` retorna `false`.
 
-Em seguida, damos um atributo `onClick` ao `div` que simplesmente chamará a função `onClick` que também aceita o valor de `children` como um argumento.
+Ao clicar, passamos o conteúdo do botão para a função `onClick`. O `?.` permite testar o layout antes de ligar as funções aos botões.
 
 **NOTA:** A função `onClick` será transmitida pelo componente pai a este componente.
 
@@ -149,10 +163,9 @@ Espero não ter sido vago ao explicar o que o código está fazendo. Se você ai
 
 Com isto, terminamos nosso componente `Botao` e agora é hora de renderizá-lo no componente principal (App) e também passar-lhe as `props` apropriadas.
 
-Nosso código até agora:
+Confira o arquivo `src/components/Botao.jsx` completo.
 
 ```jsx
-import React from "react";
 import "./components.css";
 
 const Botao = ({ children, onClick, isInput }) => {
@@ -175,14 +188,14 @@ const Botao = ({ children, onClick, isInput }) => {
       {isInput ? (
         <div className="input">{children}</div>
       ) : (
-        <div
+        <button
           className={`botao-wrapper botao ${
-            ehIgual(children) ? "btn-igual" : null
-          } ${ehNum(children) ? null : "operacao"}`}
-          onClick={() => onClick(children)}
+            ehIgual(children) ? "btn-igual" : ""
+          } ${ehNum(children) ? "" : "operacao"}`}
+          onClick={() => onClick?.(children)}
         >
           {children}
-        </div>
+        </button>
       )}
     </>
   );
@@ -197,7 +210,7 @@ Você está se saindo muito bem até agora! Recomendo que você relaxe e faça u
 
 ### 3) Criando o componente 'App'.
 
-Vamos renderizar o componente `Botao` em nosso componente `App`. Vamos primeiro importá-lo no componente `App` e renderizar alguns componentes `Botao` dentro do nosso `div` `calc-wrapper`.
+Volte a `src/App.jsx`. Mantenha os imports e `arrOperacoes`, adicione a importação de `Botao` e substitua a função `App` por esta versão.
 
 ```jsx
 import Botao from "./components/Botao";
@@ -220,7 +233,7 @@ export default function App() {
 }
 ```
 
-Explicação: No interior do `calc-wrapper`, primeiro adicionamos um `Botao` com um prop de `isInput`. Isto significa que `isInput` será `verdadeiro` para este componente e como não passamos o `isInput` para nenhum outro `Button`, ele será `falso` para estes componentes. Em seguida, criamos uma `linha` e adicionamos 4 `Botoes` a ela, e como a `linha` tem uma propriedade de `flex`, ela será mostrada no navegador como uma linha! Também passamos os números `7, 8, 9` e o operador `/` como crianças para esses botões, respectivamente.
+A prop `isInput` transforma o primeiro componente no visor. Os outros recebem os valores `7`, `8`, `9` e `/` em `children`. A regra `display: flex` os coloca lado a lado.
 
 Sua visualização deve estar parecida com isto:
 
@@ -242,7 +255,7 @@ Acabamos de criar os 4 botões de nossa calculadora!
 
 -------------------
 
-Essa é a solução:
+Substitua apenas a função `App`. Mantenha as importações e a constante `arrOperacoes`.
 
 ```jsx
 export default function App() {
@@ -294,7 +307,7 @@ Agora acabamos a UI de nossa calculadora! Agora tudo o que resta é fazer as fun
 
 ## 4) Criando as funções de nossa calculadora.
 
-Primeiro criaremos um estado de `input` que armazenará todos os botões pressionados pelo usuário e também nos ajudará a exibir os cálculos.
+Agora vamos guardar os números e operadores em `input`. Nas próximas etapas, mantenha o `return` com os botões onde aparece `// ...` e coloque as funções novas antes dele.
 
 ```jsx
 export default function App() {
@@ -325,43 +338,19 @@ Explicação: Criamos uma função `insereNum` que pegará `val` como argumento.
 Agora, faremos uma função similar, mas um pouco mais complicada para os operadores. Não se preocupe, será um pouco confuso se você olhar para ela na primeira vez.
 
 ```jsx
-function insereNum(val) {...}
-
 function insereOperacao(val) {
-  if (input === "" || (arrOperacoes.includes(input[input.length - 1]) && arrOperacoes.includes(val))
-  ) {
-    return;
-  } else {
-    setInput(input + val);
-  }
+  if (!input || arrOperacoes.includes(input.at(-1))) return;
+  const ultimoNumero = input.split(/[+*/-]/).pop();
+  if (val === "." && ultimoNumero.includes(".")) return;
+  setInput(input + val);
 }
-
-  // ...
 ```
 
-Explicação: Primeiro, criamos uma função `insereOperacao` que também aceita um `val` como argumento. Depois, fazemos uso de declarações `if-else` para verificar determinadas condições.
+A primeira condição evita começar a conta com um operador ou digitar dois operadores seguidos. `input.at(-1)` devolve o último caractere do visor.
 
-Primeiro, é verificado se a `input` está vazia ou não. (Definitivamente, não queremos que o usuário clique no operador se não houver nenhum número presente na `input`). Se esta condição não for verdadeira, então ela passa para a condição seguinte.
+Para digitar um decimal, separamos os números nos sinais de operação e examinamos o último deles. Assim podemos escrever `1.2+3.4`, mas evitamos `1.2.3`.
 
-`input[input.length - 1]` é o último valor da string `input`. Suponha que `input` seja `12%2*`, então o último valor aqui é `*`, portanto `input[input.length - 1]` aqui é igual a `*`. Além disso, `arrOperacoes.includes()` é uma função que verifica se um determinado valor está ou não em um array.
-
-Portanto, basicamente verificamos se o `arrOperacoes` inclui o último valor da `input` ou não. Se esta condição for verdadeira, ela passa novamente para a condição seguinte que verifica se o argumento `val` está incluído no `arrOperacoes` ou não.
-
-**O que tudo isso significa?** Simplesmente está sendo verificado se o valor previamente pressionado pelo usuário é um operador ou não, enquanto também é verificado se o valor recém pressionado (`val`) é novamente, um operador ou não. Isto significará que o usuário pressionou os operadores 2 vezes simultaneamente. Assim, será evitado.
-
-Se a primeira condição for verdadeira sozinha, a função simplesmente não retornará nada. Também, se a segunda e a terceira condição forem ambas verdadeiras, ela fará o mesmo.
-
-Se todas as condições se revelarem falsas, finalmente ela atualizará o estado da `input` com o `val`.
-
-Caraca, essa foi complicadinha! Espero que você tenha entendido o que e por que escrevemos este código.
-
-![WOAH!!!](https://cdn.hackclub.com/01a2b487-56a3-7bde-a980-43740c23fac0/giphy.gif)
-
-Agora, faremos uso da biblioteca `mathjs` que, se você olhar nas dependências do projeto, ela já está instalada para você. Só precisamos importá-la em nosso projeto e as funções de dentro dela estarão prontas para uso.
-
-![mathjs já instalada](https://cdn.hackclub.com/019c258c-d0c2-7884-890b-9627a1bf85e2/0image.png)
-
-A seguir, na linha 4 do `App.js`, vamos importá-la.
+No início de `src/App.jsx`, junto dos outros imports, importe a biblioteca `mathjs` que instalamos na configuração.
 
 ```jsx
 import * as math from "mathjs";
@@ -372,18 +361,19 @@ Agora, cada função dentro da biblioteca é armazenada em `math`.
 A seguir, vamos criar uma função para avaliar nossos cálculos.
 
 ```jsx
-function insereOperacao(val) {...}
-
 function calcular() {
-  if (input === "" || arrOperacoes.includes(input[input.length - 1])) {
-    return input;
-  } else {
-    setInput(math.evaluate(input));
+  if (!input || arrOperacoes.includes(input.at(-1))) return;
+  try {
+    const resultado = math.evaluate(input);
+    if (!Number.isFinite(resultado)) throw new Error();
+    setInput(String(resultado));
+  } catch {
+    alert("Conta inválida. Aperte C para limpar.");
   }
 }
 ```
 
-Explicação: Esta função verifica se a `input` está vazia ou se o último valor da input é um operador. Se estas condições forem verdadeiras, isto significa que a `input` não pode ser avaliada. Portanto, ela simplesmente retornará a `input`. Se tudo estiver perfeito e as condições se revelarem falsas, ela fará uso da função `evaluate()` da biblioteca `mathjs` e simplesmente avaliará a `input`!
+Só calculamos expressões completas. A biblioteca [mathjs](https://mathjs.org/docs/expressions/parsing.html) avalia a conta. Como o visor guarda texto, convertemos o resultado com `String` antes de continuar. Se a conta falhar ou der um valor infinito, como em `1/0`, mostramos um aviso.
 
 E aqui nós completamos todas as funções necessárias para que a calculadora funcione!
 
@@ -391,7 +381,7 @@ A última coisa que resta é passar as `props` apropriados para os componentes d
 
 ## 5) Passando as 'props' apropriadas para os Componentes 'Botao'.
 
-Para o primeiro componente `Botao`, passaremos a `input` para ele, nós também passaremos a `input` como a `children` para esse componente.
+No primeiro `Botao`, passe a prop `isInput` e coloque `input` entre as tags para mostrar o valor no visor.
 
 ```jsx
 return (
@@ -411,7 +401,7 @@ Para o botão que tem `=` como children, passaremos a prop `onClick={calcular}` 
 
 Finalmente, para o botão `C` (limpar) como children, vamos passar `onClick` e também criar uma função inline que simplesmente limpará o estado.
 
-Depois de passar todas as props, nosso código ficará assim:
+Agora substitua o `return` da função `App` pelo trecho completo abaixo.
 
 ```jsx
 return (
@@ -451,7 +441,7 @@ return (
 );
 ```
 
-Com isso, terminamos de construir nossa calculadora!! 🥳🥳
+Confira se `7 + 8 =` mostra `15`. Depois, aperte `×` (a tecla `*` da calculadora), `2` e `=`. Apareceu `30`? Teste também o botão `C` e uma conta com decimais.
 
 ![calculadora funcional](https://cdn.hackclub.com/01a28fef-ce75-7d33-b3d8-515a4a96a2d7/0final_preview.gif)
 
@@ -461,14 +451,13 @@ Você deve estar muito orgulhoso de ter construído esta calculadora incrível!
 
 ![yay](https://cdn.hackclub.com/01a2b487-60e3-7f10-805c-03600b6aa45b/giphy.gif)
 
-Certifique-se de criar uma conta no CodeSandbox para salvar esta criação ou você vai perdê-la 😧.
+Salve os arquivos. Para reabrir o projeto, execute `npm run dev` na pasta `calculadora`.
 
 Agora é com você! Faça coisas loucas com este projeto!
 
 Aqui estão algumas ideias para você:
 
 1. Adicionar mais botões à calculadora, tais como quadrado, raiz quadrada, etc.  
-[Exemplo](https://codesandbox.io/s/calculadora-com-react-kxk9s).
 
 2. Adicione o suporte ao teclado à sua calculadora!  
 [Exemplo](https://another-simple-calculator.vercel.app/).
@@ -481,10 +470,4 @@ Confira também estes exemplos legais!
 
 3. [Exemplo 3](https://codepen.io/anthonykoch/pen/xVQOwb)
 
-Confira o que outros Hack Clubbers construíram!
-
-1. [Khushraj](https://codesandbox.io/s/calculadora-khushraj-9xo1g)
-
-2. [Jack](https://codesandbox.io/s/calculadora-jack-ep3qp)
-
-Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!
+Mostre a calculadora a um amigo e peça que teste as operações em sequência.

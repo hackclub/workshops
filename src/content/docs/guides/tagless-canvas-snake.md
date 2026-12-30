@@ -14,7 +14,7 @@ finish: false
 imported: true
 ---
 
-WE are gonna build the classic snake game using only the allowed HTML tags and the oh so great `<canvas>`. Everything is drawn out with JS elements
+We're gonna build Snake using the oh so great `<canvas>`. We'll draw everything with JavaScript.
 
 The whole project is two files btw so no stressin.
 
@@ -26,7 +26,7 @@ The whole project is two files btw so no stressin.
 - allat normal stuff blah blah blah
 - you can preview what you're gonna make [here](https://tagless-snake.vercel.app/)
 
-The HTML is restricted to `<html>`, `<head>`, `<body>`, `<meta>`, `<title>`, `<script>`, `<style>`, and `<canvas>`.
+All we need for this example is `<html>`, `<head>`, `<body>`, `<meta>`, `<title>`, `<script>`, `<style>`, and `<canvas>`.
 
 ## Step 1: HTML shell
 
@@ -157,7 +157,7 @@ function spawnFood() {
 
 ## Step 6: Drawing
 
-The canvas forgets previous frames. `draw()` clears the screen and repaints everything:
+The canvas keeps the previous frame until we paint over it. `draw()` clears the screen and repaints everything:
 
 ```js
 function drawCell(x, y, color) {
@@ -169,7 +169,7 @@ function draw() {
   ctx.fillStyle = '#000';
   ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-  drawCell(food.x, food.y, '#f00');
+  if (food) drawCell(food.x, food.y, '#f00');
   snake.forEach((seg) => drawCell(seg.x, seg.y, '#0f0'));
 
   ctx.fillStyle = '#fff';
@@ -177,7 +177,7 @@ function draw() {
   ctx.fillText(`Score: ${score}  Best: ${highScore}`, 4, 14);
 
   if (gameOver) {
-    ctx.fillText('Game Over - press Space', 4, canvas.height - 6);
+    ctx.fillText(food ? 'Game Over - press Space' : 'You win! Press Space', 4, canvas.height - 6);
   }
 }
 ```
@@ -213,24 +213,23 @@ function tick() {
     newHead.x >= GRID ||
     newHead.y < 0 ||
     newHead.y >= GRID ||
-    snake.some((s) => s.x === newHead.x && s.y === newHead.y)
+    snake.slice(0, -1).some((s) => s.x === newHead.x && s.y === newHead.y)
   ) {
     gameOver = true;
-    if (score > highScore) {
-      highScore = score;
-      saveHighScore(highScore);
+  } else {
+    snake.unshift(newHead);
+    if (newHead.x === food.x && newHead.y === food.y) {
+      score += 1;
+      gameOver = snake.length === GRID * GRID;
+      food = gameOver ? null : spawnFood();
+    } else {
+      snake.pop();
     }
-    draw();
-    return;
   }
 
-  snake.unshift(newHead);
-
-  if (newHead.x === food.x && newHead.y === food.y) {
-    score += 1;
-    food = spawnFood();
-  } else {
-    snake.pop();
+  if (gameOver && score > highScore) {
+    highScore = score;
+    saveHighScore(highScore);
   }
 
   draw();
@@ -240,12 +239,10 @@ function tick() {
 The gameplay flow chart thing:
 
 1. Compute where the head should go
-2. Die if it hits a wall or the snake's own body
+2. Stop if it hits a wall or its own body. Skip the tail because it moves away on this tick.
 3. Add the new head with `unshift`
-4. If food was eaten, grow (skip `pop`) and spawn new food; otherwise remove the tail with `pop`
+4. If food was eaten, grow and spawn new food unless the grid is full. Filling the grid wins the game! Otherwise, on a normal move, remove the tail with `pop`.
 5. Redraw
-
-note
 
 `unshift` prepends the new head. `pop` removes the tail. das what makes the snake slide forward one cell at a time.
 

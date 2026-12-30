@@ -14,7 +14,7 @@ time: "30 minutes"
 imported: true
 ---
 
-To make music, you need a basic understanding of how it works! If you already know how music works or don't want to learn, you can skip to the [BeepBox guide](https://shredder.hackclub.com/guides/music/beepbox).
+To make music, you need a basic understanding of how it works! If you already know how music works or don't want to learn, you can skip to the [BeepBox guide](/guides/shredder-beepbox-guide/).
 
 ## Scales
 
@@ -86,7 +86,7 @@ Chord progressions usually have 4 chord changes (with many exceptions). You can 
 
 A chord progression usually repeats every 2, 4 or 8 measures. Changing this isn't recommended.
 
-  * **Measure:** a length of 4 beats.
+  * **Measure:** a group of beats. In these examples we're using 4/4 time, so there are 4 beats in each measure.
 
 
 
@@ -148,4 +148,4 @@ With a few instrument changes and some drums, the loop above turned into this:
 
 /guides/basic-music-theory-for-game-makers/finished-song.mp3
 
-Next up: making your own song in the [BeepBox guide](https://shredder.hackclub.com/guides/music/beepbox).
+Next up: making your own song in the [BeepBox guide](/guides/shredder-beepbox-guide/).

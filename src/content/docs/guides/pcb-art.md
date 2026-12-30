@@ -6,7 +6,6 @@ authors:
   - { name: "acon", github: "acornitum" }
 credits:
   - { name: "Solder", for: "Hack Club's PCB program, the source of this guide", url: "https://github.com/hackclub/solder" }
-  - { name: "Solder", for: "the program it was first written for (ended)", url: "https://github.com/hackclub/solder" }
 source: "https://github.com/hackclub/solder/blob/main/src/pages/art.md"
 license: MIT
 ysws: solder
@@ -15,12 +14,8 @@ category: "Boards to build"
 difficulty: beginner
 time: "30 minutes"
 imported: true
+changed: improved
 ---
-
-
-:::note[First written for Solder]
-Solder was a Hack Club program that has ended, so its points, tiers and prizes no longer apply. The guide itself still works.
-:::
 
 Here's how to add art and polish to your PCB!
 
@@ -82,7 +77,7 @@ Go back into the Image Converter. Instead of exporting as F.Silkscreen, export i
 
 ![The Image Converter with the F.Cu and F.Mask layers circled](https://cdn.hackclub.com/01a01ff9-fb83-7565-b5d2-61f7ac7fb92a/kicadcopper.png)
 
-Put both into your PCB editor, overlapped. I've slightly stagnated it here so that you can see that the overlap is what exposes the copper layer.
+Put both into your PCB editor, overlapped. I've slightly staggered it here so that you can see that the overlap is what exposes the copper layer.
 
 If you click on the 3D viewer, it should show up as gold!
 
@@ -90,7 +85,7 @@ If you click on the 3D viewer, it should show up as gold!
 
 ![The 3D viewer showing the cat face in gold](https://cdn.hackclub.com/01a02003-1ce8-78a9-b8a2-ea18a10f0a20/kicadcopper3.png)
 
-When you order a PCB, you can choose this to be silver (HASL) or gold (ENIG). Since ENIG is ~20 USD more expensive, you are expected to order with silver, unless your PCB requires the better specs.
+When you order a PCB, you can choose this to be silver (HASL) or gold (ENIG). ENIG is about 20 USD more expensive, so silver is the better choice for most boards.
 
 ## FR4 art
 
@@ -100,17 +95,14 @@ The yellow-ish eyes and ears below are the FR4 exposed. It lets backlit light sh
 
 ![Cat-shaped badges with gold copper and see-through eyes and ears](https://cdn.hackclub.com/01a0200e-595b-7b9c-a445-921919c4b955/kicadfr4.png)
 
-So you can make some pretty cool things by having LEDs on the PCB that shine through! Kai's [badge](https://github.com/KaiPereira/Alchemical-Cosmological-Badges) is a great example:
-
+So you can make some pretty cool things by having LEDs on the PCB that shine through! Kai's [badge](https://github.com/KaiPereira/Alchemical-Cosmological-Badges) is a great example.
 
 In order to expose the FR4, export it as F.Mask.
 
 ![The Image Converter with the F.Mask layer circled](https://cdn.hackclub.com/01a0201c-5d50-7ee1-b3cb-de98124074fa/kicadfr42.png)
 
-Note that you need expose the FR4 on both sides in order to shine LEDs through! That means you need to paste in a second, flipped footprint of the mask, and then press F to flip it to B.Mask.
+Note that you need to expose the FR4 on both sides in order to shine LEDs through! That means you need to paste in a second, flipped footprint of the mask, and then press F to flip it to B.Mask.
 
 It should show up as a brown-ish color in the 3D viewer:
 
 ![The 3D viewer showing the cat face in brown, where the bare board shows](https://cdn.hackclub.com/01a0201e-52a6-78d2-95ea-e9d9fad8897d/kicadfr43.png)
-
-Let @acon know if you have any questions of if there's anything you'd like to know!

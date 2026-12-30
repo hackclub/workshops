@@ -1,6 +1,6 @@
 ---
 title: "Generador de frases"
-description: "Construye un generador de frases aleatorias con ReactJS"
+description: "Construye un generador de frases aleatorias con React"
 lang: "es-419"
 source: "https://workshops.hackclub.com/quotes_generator/es-xl/"
 authors:
@@ -10,40 +10,30 @@ authors:
 
 En este taller, construiremos un generador de frases aleatorias usando una API en React. Al terminar, habrás aprendido cómo manejar APIs en React, al igual que conceptos interesantes como los Hooks de React.
 
-[![Generador de frases](https://cdn.hackclub.com/019c5a99-5461-7f48-809c-6cfb496c3db7/ej0.png)](https://ut9jvq.csb.app/)
-
-Aquí está el [código final](https://codesandbox.io/s/generador-de-frases-final-ut9jvq).
+![Generador de frases](https://cdn.hackclub.com/019c5a99-5461-7f48-809c-6cfb496c3db7/ej0.png)
 
 ## Parte 1: Prerrequisitos 
 
-Deberías tener conocimientos básicos de React y recomendamos que sigas [este](https://workshops.hackclub.com/nextjs_starter/es-xl) taller antes de continuar. Si estás teniendo dificultades, siéntete con la libertad de preguntarle a [fayd](https://app.slack.com/client/T0266FRGM/user_profile/U014ND5P1N2) o a cualquiera en el [Slack de Hack Club](https://hackclub.com/slack/)!
+Te servirán los conceptos básicos de [React](https://es.react.dev/learn), como componentes y props.
 
 ## Parte 2: Setup
 
-Para escribir nuestro código, usaremos [CodeSandbox](https://codesandbox.io), que es uno de los mejores editores de código en línea para React.
+Abre la [plantilla de React en Vite](https://vite.new/react). En `src/main.jsx` elimina la importación de `./index.css`. Crea `src/styles.css` con estos estilos.
 
-Para comenzar, abre esta [plantilla de código](https://codesandbox.io/s/generador-de-frases-starter-code-n4sg6u). Presiona **`ctrl+s`** / **`cmd+s`** y hará un fork automáticamente. ¡Ya tenemos todo configurado, así que iniciemos!
+```css title="src/styles.css"
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f5f8; }
+.App { max-width: 34rem; margin: 10vh auto; padding: 2rem; text-align: center; }
+.App p { font-size: 1.4rem; }
+button { background: #b52344; color: white; border: 0; padding: 1rem; cursor: pointer; }
+```
 
 ## Parte 3: Construyendo el proyecto 
 
 ### 1) Inspeccionando la plantilla de inicio
 
-Echemos un vistazo al código inicial de nuestro proyecto.
-
-![Imagen de las carpetas en nuestro proyecto](https://cdn.hackclub.com/019c258b-2760-73b0-8438-fdd87282f2fa/0image.png)
-
-Primero, hay 2 carpetas principales y un archivo `package.json`. Ignoremos el `package.json` por ahora y pongamos nuestro enfoque en las 2 carpetas: `public/` y `src/`.
-
-Normalmente, la carpeta `public/` contiene un archivo HTML y todos tus assets. No tocaremos la carpeta `public/` en el taller, ¡ni siquiera el archivo HTML!
-
-Luego viene la carpeta `src/` que incluye todos tus archivos JavaScript y tus archivos CSS. Tenemos un archivo `index.js`, que es el encargado de renderizar nuestro código de React. El archivo `style.css` ya está escrito para ti.
-
-Ahora el archivo `App.js`. Cuando construimos proyectos grandes, no empezamos directamente en el archivo `App.js`. Creamos pequeños componentes y luego los agregamos juntos en el componente `App`. Pero hoy, estaremos construyendo un generador de frases, que es un proyecto pequeño y fácil. Por lo que, escribiremos nuestro código directamente en el componente `App` para evitar hacer componentes innecesarios.
-
-Así es como se ve nuestro archivo `App.js`.
+`src/main.jsx` muestra el componente `App` en la página. Reemplaza el contenido de `src/App.jsx` con este ejemplo.
 
 ```jsx
-import React from "react";
 import "./styles.css";
 
 export default function App() {
@@ -61,7 +51,7 @@ Ahora que conocemos nuestro código, ¡llegó el momento de empezar!
 
 ### 2) La Interfaz de Usuario (UI)
 
-Primero construyamos la UI básica de cómo se debería ver nuestro sitio. Escribe el siguiente código en el `return()` del componente `App`.
+Conserva la importación de los estilos y sustituye la función `App` por esta versión.
 
 ```jsx
 export default function App() {
@@ -82,227 +72,116 @@ Así se debe ver la vista previa:
 
 ![Pestaña de vista previa](https://cdn.hackclub.com/019c5a99-2a9e-763f-ba1f-379450033b23/ej1.png)
 
-### 3) API Call
+### 3) Cómo obtener las frases
 
-Básicamente, haremos una solicitud a una API que retorna un JSON con frases y sus autores. Luego guardaremos estos datos en estado usando el hook `useState` para que podamos re-renderizar nuestro componente.
+Abre [la API de DummyJSON](https://dummyjson.com/quotes). La propiedad `quotes` contiene una lista. Cada objeto tiene dos campos que nos interesan, `quote` para la frase y `author` para el nombre de quien la dijo.
 
-![Imagen de useState](https://cdn.hackclub.com/019c258b-5779-7c76-9f0e-84f1417d6cdc/0image.png)
-
-La URL a la que haremos la solicitud es `https://type.fit/api/quotes`. Si abres este link en tu navegador, ¡verás un JSON lleno de frases!
-
-![Lo que se ve en el navegador si haces la solicitud](https://cdn.hackclub.com/019c258b-18d5-7199-b67b-db1c443477ae/0image.png)
-
-Empecemos a trabajar.
-
-Dentro de `App.js`, crearemos una variable para guardar la URL y luego crearemos una variable de estado vacía para guardar los datos.
+Reemplaza las importaciones de `src/App.jsx` por estas y define la dirección de la API arriba de `App`.
 
 ```jsx
-import React, { useState } from "react"; //<-- Importar useState
+import { useEffect, useState } from "react";
 import "./styles.css";
 
-const url = "https://type.fit/api/quotes"; // La URL de nuestra API
+const url = "https://dummyjson.com/quotes";
+```
 
-export default function App() {
-  const [quotes, setQuotes] = useState({}); // Inicializar variable de estado
+¿Cómo elegimos una frase al azar? `Math.random()` devuelve un número entre 0 y 1, sin incluir el 1. Lo multiplicamos por el largo de la lista y redondeamos hacia abajo con `Math.floor`. Así, si hay cinco frases, solo podemos obtener los índices del 0 al 4.
 
-  // Retornar todo el jsx que escribimos debajo de esta línea.
-  return (...)
+Agrega estas dos funciones antes de `App`. Al pasar la lista como argumento, `elegir` puede consultar su longitud. Si la lista está vacía o la solicitud falla, lanzamos un error.
+
+```jsx
+function elegir(lista) {
+  if (!lista.length) throw new Error("Lista vacía");
+  const i = Math.floor(Math.random() * lista.length);
+  return lista[i];
+}
+
+async function obtenerFrase() {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  const datos = await res.json();
+  return elegir(datos.quotes);
 }
 ```
 
-Explicación: Creamos una variable `url` usando `const` para que el valor nunca cambie y le asignamos la URL de nuestra API. Importamos `useState` de `react` y creamos la variable de estado `quotes`. Por ahora `quotes` tiene asignado un objeto vacío, ¡pero será reemplazado pronto!
+El primer `await` espera la respuesta de `fetch` y el segundo convierte el cuerpo JSON en un objeto de JavaScript. Para ver qué llegó, agrega `console.log(datos.quotes)` justo antes de `return elegir(datos.quotes)` y abre la consola al terminar el siguiente paso.
 
-Ahora escribamos una función que haga la solicitud API y obtenga los datos de esa URL. Usaremos `funciones asíncronas` porque la solicitud nos retornará una promesa. También usaremos `await` dentro de la función.
+### 4) Cómo actualizar la pantalla
 
-![Imagen de async await](https://cdn.hackclub.com/019c258b-92ef-79d3-9efe-b75dc5e5fb25/0image.png)
-
-El operador `await` se usa para esperar a que la `Promesa` se resuelva o se rechace. Solo puede ser usado dentro de una `función asíncrona`.
-
-Las `funciones asíncronas` pueden contener de cero a más expresiones `await`. Las expresiones `await` suspenden el progreso de nuestro programa, toman el control y luego retoman la ejecución solo cuando la operación asíncrona haya sido resuelta o rechazada. El valor resuelto de la promesa es tratado como el valor retornado de la expresión await. Podemos combinar `async` / `await` con los bloques `try` / `catch` que envuelven nuestro código asíncrono.
-
-Aprende más de [`Async await`](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await).
-
-Dentro de nuestro componente `App`, crearemos la función asíncrona `getQuotes()` y empezaremos a obtener los datos.
+Dentro de `App`, antes de `return`, agrega el estado y la función que lo actualiza. Con `try` y `catch` podemos mostrar un mensaje si la descarga falla. [`useEffect`](https://es.react.dev/reference/react/useEffect) pide la primera frase cuando aparece el componente. El arreglo vacío evita repetir la consulta después de cada actualización.
 
 ```jsx
-async function getQuotes() {
-  try {
-    const res = await fetch(url);
-    const data = await res.json();
-    setQuotes(data);
-  } catch (err) {
-    console.log(err);
-  }
-}
-```
+  const [frase, setFrase] = useState({ quote: "Cargando…" });
 
-Explicación: Dentro de nuestra función `async`, agregamos un bloque `try` / `catch`, que nos ayudará a obtener los datos o arrojar un error si no lo conseguimos. Creamos una variable llamada `res` (corto de `response`) que almacenará la respuesta que obtenemos de la solicitud a la URL. Esta respuesta no la podemos usar aún porque tenemos que convertirla a formato `json()` y estos datos formateados los guardamos en la variable `data`. Por último, le asignamos todos los datos a nuestra variable de estado `quotes` mediante `setQuotes`.
-
-El bloque `catch` simplemente imprimirá el error (si es que hay) en la consola.
-
-![ejemplo try catch](https://cdn.hackclub.com/019c258b-1b24-7b60-8214-0a1f47747ba6/0image.png)
-
-Nuestra función `async` está completada y ya podemos usar los datos que obtenemos de la solicitud a la API.
-
-Si echamos un vistazo al valor guardado en nuestro estado, ¡notaremos que es un gran array que consiste de cientos de objetos que contienen frases! 
-
-![Imagen del estado que contiene cientos de frases](https://cdn.hackclub.com/01a2b5f2-9ff2-73c5-b39d-d0799e90aa83/0image.png)
-
-**Nota:** Puedes ver esto en las `React DevTools` de codeSandbox (a lado de la consola).
-
-Solo necesitamos mostrar 1 frase aleatoria, por lo que, solo necesitamos almacenar un objeto aleatorio del array en nuestro estado.
-
-Usando una fórmula para obtener un número aleatorio, crearemos una función dentro de nuestro componente que nos retorne un índice aleatorio de nuestro array.
-
-```jsx
-// ...
-
-const randomNo = () => Math.floor(Math.random() * data.length) + 1;
-
-export default function App() {
-  // código que escribimos antes
-}
-```
-
-Esta función retorna un número entre 1 y `data.length` (el tamaño del array `data`).
-
-Seguramente el navegador te está gritando que `data` es undefined. Esto es porque la definimos después dentro del componente. Así que, una solución rápida a esto será crear una variable `data` usando `let` arriba de la función `randomNo()` y quitar el `const` de `data` dentro de nuestra función asíncrona.
-
-Lo que hicimos fue definir `data` pero le asignamos valor dentro de la `función asíncrona`.
-
-Ahora ya tenemos un número aleatorio cada vez que llamamos la función `randomNo()`. Si se la pasamos a nuestro array, nos retornará el valor de ese índice. Por lo que, dentro de la función asíncrona, cuando le asignamos valor al estado, agregaremos corchetes a `data` y llamaremos `randomNo()`.
-
-```jsx
-setQuotes(data[randomNo()]);
-```
-
-Esto nos retornará el objeto que se encuentra en el índice retornado por `randomNo()`.
-
-Ahora solo un objeto aleatorio que contiene la frase y el autor será almacenado en nuestra variable de estado `quotes`.
-
-![Solo una frase se guarda en estado](https://cdn.hackclub.com/01a2b5cb-a76d-74e5-a901-f881d0b1ba56/1image.png)
-
-<details><summary>Tu código hasta ahora se debería ver así:</summary>
-
-```jsx
-import React, { useState } from "react";
-import "./styles.css";
-
-const url = "https://type.fit/api/quotes";
-let data;
-const randomNo = () => Math.floor(Math.random() * data.length) + 1;
-
-export default function App() {
-  const [quotes, setQuotes] = useState({});
-
-  async function getQuotes() {
+  async function actualizar() {
     try {
-      const res = await fetch(url);
-      data = await res.json();
-      setQuotes(data[randomNo()]);
-    } catch (err) {
-      console.log(err);
+      setFrase(await obtenerFrase());
+    } catch {
+      setFrase({ quote: "No se pudieron cargar las frases. Intenta de nuevo." });
     }
   }
 
+  useEffect(() => {
+    actualizar();
+  }, []);
+```
+
+Reemplaza el `return` de `App` por el siguiente bloque. El texto cambia cuando llamamos a `setFrase`. Si falta el nombre, `||` nos permite mostrar “Anónimo”. El botón recibe `actualizar` sin paréntesis para que React la llame al hacer clic.
+
+```jsx
   return (
     <div className="App">
-      <h1 className="title">Generador de Frases</h1>
-      <p className="quotes">Esto es una frase</p>
-      <p className="author">- nombre de autor</p>
-      <button className="button">Nueva Frase</button>
+      <h1 className="title">Generador de frases</h1>
+      <p className="quotes">{frase.quote}</p>
+      <p className="author">{frase.author || "Anónimo"}</p>
+      <button className="button" onClick={actualizar}>Nueva frase</button>
     </div>
   );
-}
 ```
 
-</details>
-
-Queremos obtener una frase aleatoria cada que cargue nuestro sitio web, que será lo siguiente que implementaremos. Lo podemos hacer fácilmente usando el hook `useEffect` dentro de nuestro componente, llamando nuestra función `getQuotes()` dentro de él y pasándole un array vacío de dependencias.
-
-![foto de useEffect](https://cdn.hackclub.com/019c258b-1a94-71f0-891c-b1c47aae25df/0image.png)
-
-**Nota:** Asegúrate de importar `useEffect` de `react`.
+<details>
+<summary>Código completo de src/App.jsx</summary>
 
 ```jsx
-import React, { useState, useEffect } from "react";
-```
-
-```jsx
-export default function App() {
-  const [quotes, setQuotes] = useState({});
-
-  useEffect(() => {
-    getQuotes();
-  }, []);
-  // Resto del código
-```
-
-Aprende más sobre el hook [`useEffect`](https://medium.com/javascript-in-plain-english/react-hooks-how-to-use-useeffect-ecea3e90d84f).
-
-
-Ahora podemos editar nuestro código jsx para mostrar la frase y el nombre del autor.
-
-```jsx
-return (
-  <div className="App">
-    <h1 className="title">Generador de Frases</h1>
-    <p className="quotes">{quotes.text}</p>
-    <p className="author">- {quotes.author ? quotes.author : "Anónimo"}</p>
-    <button className="button">Nueva Frase</button>
-  </div>
-);
-```
-
-Explicación: La frase (que está en el objeto como `text`) ahora está renderizada en la página. Observa cómo se usa un [`operador ternario`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator) para renderizar el nombre del autor. Lo hacemos así porque hay algunas frases que no tienen autor y entonces checamos si existe un autor dentro de nuestro objeto. Si sí hay, renderizamos el nombre del autor, pero si no, renderizamos `Anónimo` en el navegador.
-
-Ahora si observas la vista previa, ¡verás que ya casi acabamos! La última cosa que nos falta es agregar un `onClick` a nuestro botón.
-
-```jsx
-<button className="button" onClick={getQuotes}>Nueva Frase</button>
-```
-
-Cada que le demos clic al botón, la función `getQuotes()` será llamada y retornará una nueva frase aleatoria, que cambiará nuestro estado y causará que nuestro componente se re-renderice.
-
-¡Wow! ¡Acabas de escribir un código alucinante!
-
-![Mind blowing!](https://cdn.hackclub.com/01a2b5ca-4809-7583-9ffe-052b0bd6e58f/giphy.gif)
-
-<details><summary>El Código Final:</summary>
-
-```jsx
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import "./styles.css";
 
-const url = "https://type.fit/api/quotes";
-let data;
-const randomNo = () => Math.floor(Math.random() * data.length) + 1;
+const url = "https://dummyjson.com/quotes";
+
+function elegir(lista) {
+  if (!lista.length) throw new Error("Lista vacía");
+  const i = Math.floor(Math.random() * lista.length);
+  return lista[i];
+}
+
+async function obtenerFrase() {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  const datos = await res.json();
+  return elegir(datos.quotes);
+}
 
 export default function App() {
-  const [quotes, setQuotes] = useState({});
+  const [frase, setFrase] = useState({ quote: "Cargando…" });
 
-  useEffect(() => {
-    getQuotes();
-  }, []);
-
-  async function getQuotes() {
+  async function actualizar() {
     try {
-      const res = await fetch(url);
-      data = await res.json();
-      setQuotes(data[randomNo()]);
-    } catch (err) {
-      console.log(err);
+      setFrase(await obtenerFrase());
+    } catch {
+      setFrase({ quote: "No se pudieron cargar las frases. Intenta de nuevo." });
     }
   }
 
+  useEffect(() => {
+    actualizar();
+  }, []);
+
   return (
     <div className="App">
-      <h1 className="title">Generador de Frases</h1>
-      <p className="quotes">{quotes.text}</p>
-      <p className="author">- {quotes.author ? quotes.author : "Anónimo"}</p>
-      <button className="button" onClick={getQuotes}>
-        Nueva Frase 
-      </button>
+      <h1 className="title">Generador de frases</h1>
+      <p className="quotes">{frase.quote}</p>
+      <p className="author">{frase.author || "Anónimo"}</p>
+      <button className="button" onClick={actualizar}>Nueva frase</button>
     </div>
   );
 }
@@ -319,38 +198,8 @@ Así es como se ve nuestro proyecto:
 
 ## Parte 4: El Final 
 
-Asegúrate de crear una cuenta en codesandbox.io para guardar esta hermosa creación o la perderás 😧.
+Recarga la página y pulsa **Nueva frase** varias veces. Una frase puede repetirse, ¡es un sorteo! Como prueba, cambia un momento la ruta `/quotes` por `/ruta-inexistente`. ¿Aparece el mensaje de error? Restablece la dirección antes de seguir.
 
-Aquí hay unas tareas para ti:
-
-1. Intenta mostrar una lista de frases en tu sitio.  
-[Ejemplo](https://codesandbox.io/s/quotesgenerator-example-1-6thve)
-
-2. Prueba agregar la funcionalidad de regresar en tu app de frases  
-[Ejemplo](https://codesandbox.io/s/peaceful-fog-80vmr)
-
-Ahora que sabes cómo manejar APIs en React, ¡aquí hay unas APIs para que juegues con ellas!
-
-1. [Weather API](https://openweathermap.org/api)  
-[Ejemplo](https://weatherer.fayd.me/) y [Código](https://github.com/faisalsayed10/weatherer).
-
-2. [Movies API](https://www.themoviedb.org/documentation/api)  
-[Ejemplo](https://binger.fayd.me/) y [Código](https://github.com/faisalsayed10/Movie-Search-App).
-
-3. [Hack Club API](https://scrapbook.hackclub.com/api/users/)  
-
-4. [Fortnite API](https://fortnite-api.com/)
-
-¡Échale un vistazo a lo que otros Hack Clubbers han construido!
-
-1. [Khushraj Rathod](https://codesandbox.io/s/quotesgeneratorstartercode-forked-z0wzm)
-
-2. [Aaryan Porwal](https://codesandbox.io/s/quotesgenerator-sdqkm)
-
-Ahora que ya acabaste de construirlo, ¡deberías compartir tu hermosa creación con otra gente!
-
-Probablemente sepas cuáles son las mejores maneras de comunicarte con tus amigos y familia, pero si quieres compartir tu proyecto con la comunidad global de Hack Club, no hay mejor lugar para hacerlo que en Slack.
-1. En una nueva pestaña, abre y sigue estas instrucciones [these directions][slack] para crear una cuenta en nuestro Slack.
-2. Luego, publica el link en el canal de [`#ship`](https://hackclub.slack.com/messages/ship) para compartirlo con todos y ¡etiqueta a @fayd!
-
-[slack]: https://slack.hackclub.com/
+1. Muestra tres frases a la vez.
+2. Agrega un botón para volver a la frase anterior.
+3. Prueba con una lista de frases que escriba tu club.

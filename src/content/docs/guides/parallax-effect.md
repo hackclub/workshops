@@ -10,16 +10,17 @@ topics: [Web]
 category: "Websites and CSS"
 languages: ["JavaScript", "HTML"]
 difficulty: beginner
-time: "45 minutes"
+time: "30 minutes"
 thumbnail: "https://cdn.hackclub.com/01a2b494-fc81-749f-8513-93013577881c/image_from_ios.jpg"
 imported: true
-last_checked: "2026-12-27"
+last_checked: 2026-12-30
+changed: improved
 ---
 
 One of the most popular effects of modern web experience is **the parallax effect**. We are going to build a basic project to understand how the parallax effect works.
 To understand this workshop you will need to be familiar with HTML, CSS and JavaScript.
 
-![Final Result](https://cdn.hackclub.com/01a28fed-bb5f-776a-ae1f-4cc78a4ba67e/ezgif.com-gif-maker__2_.gif)
+![Five colored boxes move at different speeds while the page scrolls](https://cdn.hackclub.com/01a2c8a2-09ad-74a3-9e48-ded87d5e1d28/parallax-boxes.gif)
 
 ## Parallax
 
@@ -51,7 +52,7 @@ Practically a parallax is composed of more than one layer in parallel, moving al
 
 ### Setup
 
-You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/guides/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
+You need three files: `index.html`, `style.css` and `script.js`. [Set up a web page](/docs/place-to-code/#a-web-page) gives you all three, in your browser or on your own computer.
 
 We'll start with three `div` elements, with the classes `layer l1`, `layer l2` and `layer l3`. Put them in the `<body>` of your `index.html`, above the `<script>` line:
 
@@ -111,7 +112,6 @@ This `function` has three arguments.
   We will add parallax for multiple layers. That is the reason we made a function to recall it for different layers. Then we will get the element(layer) required using `querySelector`. You can use any JavaScript DOM selector as your wish. Then translate the `Y-offset` of the element using CSS `transform: translateY();` to change the speed of that layer.
   The positive value into `translateY()` translates downwards and negative value translates upwards. Discover more about `translateY()` [here](https://developer.mozilla.org/en-US/docs/web/css/transform-function/translateY).
 
-<a href="https://cdn.hackclub.com/019c258b-76ff-7d9f-a330-e9132361ec9a/screenshot_2020-09-22_184214.png"><img src="https://cdn.hackclub.com/01a28fed-c108-7df3-a883-da18b9d251e8/screenshot_2020-09-22_184214.png" alt="translateY() example" height="250px" width="auto"/></a>
 
 ## addEventListener
 
@@ -135,19 +135,17 @@ parallax('.l3', window.scrollY, -0.5)
 ```
 
 For faster speeds the `speed` will be positive and for slower speeds it should be negative. Anyhow we have to make sure that `translateY()` is negative for the faster layer and positive for slower layer.
-In the above code, we added faster speed to `l1` and slower to `l3`. That means if you scroll `100px` upwards, the faster layer scrolls `150px` upwards and the slower layer scrolls somewhat about `50px`.
+In the above code, we added faster speed to `l1` and slower to `l3`. That means if you scroll down `100px`, the faster layer moves up `150px` on the screen and the slower one moves up `50px`.
 
 So finally check the output and scroll.
 
 The red box runs ahead of the others, and the green one stays behind.
 
-Try changing the speed to `1`, observe what happens to each layer and think why it happens.
+Try `1` for `.l1` and `-1` for `.l3`. Watch what happens as you scroll down.
 
 ## Speed-1
 
-In vertical parallax, when the speed is `1` both upwards and downwards, that means the layer gets translated with speed of scrolling.
-
-The faster layer moves with double the speed of normal scrolling-speed. While, the slower layer will be fixed. Because while you are scrolling upwards it gets translated downwards with the same speed. So it appears as fixed in its position.
+At `1`, the transform moves the layer up by the same amount as the page, doubling its speed. At `-1`, the transform moves it down by exactly that amount, so it appears to stay still.
 
 That's it! You can add any number of layers for the document and call the `parallax` function. This is the _parallax effect_.
 These are the main basic principle of Parallax effect. You can modify the function `parallax` and get the result you want.
@@ -186,9 +184,35 @@ hrparallax('.l5', window.scrollY, 0.5)
 
 For rightward movement the `speed` will be negative and for leftward movement it should be positive. Here `l4` moves rightwards and `l5` moves leftwards.
 
-Then your final page looks something like this.
+Here's everything together:
 
-![Final Result](https://cdn.hackclub.com/01a28fed-bb5f-776a-ae1f-4cc78a4ba67e/ezgif.com-gif-maker__2_.gif)
+<details>
+<summary>The whole script.js</summary>
+
+```javascript
+function parallax(layer, distance, speed) {
+  const item = document.querySelector(layer)
+  item.style.transform = 'translateY(' + -distance * speed + 'px)'
+}
+
+function hrparallax(layer, distance, speed) {
+  const item = document.querySelector(layer)
+  item.style.transform = 'translateX(' + -distance * speed + 'px)'
+}
+
+document.addEventListener('scroll', function () {
+  parallax('.l1', window.scrollY, 0.5)
+  parallax('.l3', window.scrollY, -0.5)
+  hrparallax('.l4', window.scrollY, -0.5)
+  hrparallax('.l5', window.scrollY, 0.5)
+})
+```
+
+</details>
+
+Your finished page moves like this:
+
+![Five colored boxes move at different speeds while the page scrolls](https://cdn.hackclub.com/01a2c8a2-09ad-74a3-9e48-ded87d5e1d28/parallax-boxes.gif)
 
 That's it! You added both `vertical-parallax` and `horizontal-parallax` effects. Well done.
 
@@ -207,8 +231,8 @@ Make use of your creativity and make different parallax effects. Also customise 
 
 Two more effects to try:
 
-- _Zoom on scroll_ - In this example, width of elements changes as you scroll.
-- _Mouse-move parallax_ - As you move mouse-pointer, the `innerHeight` and the `innerWidth` of the elements changes.
+- _Zoom on scroll_ — try changing `scale()` as `window.scrollY` increases.
+- _Mouse-move parallax_ — listen for `pointermove` and use `event.clientX` and `event.clientY` to move each layer a different distance.
 
 Check [this article](https://www.awwwards.com/30-great-websites-with-parallax-scrolling.html) for awesome another-level parallax examples
 

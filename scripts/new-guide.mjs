@@ -11,6 +11,7 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parseArgs } from 'node:util'
+import { readCutGuides } from './cut-guides.mjs'
 
 const root = fileURLToPath(new URL('..', import.meta.url))
 const guidesDir = join(root, 'src/content/docs/guides')
@@ -196,6 +197,11 @@ const checks = {
     if (taken(slug))
       no(
         `src/content/docs/guides/${slug}.md already exists. Pick another title, or edit that guide instead.`
+      )
+    const cut = readCutGuides(root).find(c => c.guide === slug)
+    if (cut)
+      no(
+        `This guide was taken off the site on ${cut.cut_on}: ${cut.reason} If it should come back, take its line out of docs/cut-guides.csv first.`
       )
     return { title, slug }
   },

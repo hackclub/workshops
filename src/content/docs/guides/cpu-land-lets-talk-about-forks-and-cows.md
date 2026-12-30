@@ -11,7 +11,7 @@ category: "How computers work"
 order: 6
 languages: ["C"]
 difficulty: advanced
-time: "1 hour"
+time: "45 minutes"
 finish: false
 imported: true
 license: MIT
@@ -25,9 +25,9 @@ This article is almost done. We're on the final stretch. About to hit a home run
 
 If `execve` starts a new program by replacing the current process, how do you start a new program separately, in a new process? This is a pretty important ability if you want to do multiple things on your computer; when you double-click an app to start it, the app opens separately while the program you were previously on continues running.
 
-The answer is another system call: `fork`, the system call fundamental to all multiprocessing. `fork` is quite simple, actually — it clones the current process and its memory, leaving the saved instruction pointer exactly where it is, and then allows both processes to proceed as usual. Without intervention, the programs continue to run independently from each other and all computation is doubled.
+The answer is another system call: `fork`, a classic Unix way to create a new process. `fork` is quite simple, actually — it clones the current process and its memory, leaving the saved instruction pointer exactly where it is, and then allows both processes to proceed as usual. Without intervention, the programs continue to run independently from each other and all computation is doubled.
 
-The newly running process is referred to as the "child," with the process originally calling `fork` the "parent." Processes can call `fork` multiple times, thus having multiple children. Each child is numbered with a *process ID* (PID), starting with 1.
+The newly running process is referred to as the "child," with the process originally calling `fork` the "parent." Processes can call `fork` multiple times, thus having multiple children. Each child gets its own *process ID* (PID). PID 1 belongs to a special process we'll meet in a moment.
 
 Cluelessly doubling the same code is pretty useless, so `fork` returns a different value on the parent vs the child. On the parent, it returns the PID of the new child process, while on the child it returns 0. This makes it possible to do different work on the new process so that forking is actually helpful.
 
@@ -35,14 +35,15 @@ Cluelessly doubling the same code is pretty useless, so `fork` returns a differe
 
 ```c
 pid_t pid = fork();
+if (pid < 0) {
+	perror("fork");
+	return 1;
+}
 
 // Code continues from this point as usual, but now across
 // two "identical" processes.
 //
 // Identical... except for the PID returned from fork!
-//
-// This is the only indicator to either program that they
-// are not one of a kind.
 
 if (pid == 0) {
 	// We're in the child.
@@ -55,16 +56,21 @@ if (pid == 0) {
 
 Process forking can be a bit hard to wrap your head around. From this point on I will assume you've figured it out; if you have not, check out [this hideous-looking website](https://www.csl.mtu.edu/cs4411.ck/www/NOTES/process/fork/create.html) for a pretty good explainer.
 
-Anyways, Unix programs launch new programs by calling `fork` and then immediately running `execve` in the child process. This is called the *fork-exec pattern*. When you run a program, your computer executes code similar to the following:
+Anyways, Unix programs often launch new programs by calling `fork` and then immediately running `execve` in the child process. This is called the *fork-exec pattern*. When you run a program, your computer executes code similar to the following:
 
 `launcher.c`
 
 ```c
 pid_t pid = fork();
+if (pid < 0) {
+	perror("fork");
+	return 1;
+}
 
 if (pid == 0) {
 	// Immediately replace the child process with the new program.
 	execve(...);
+	_exit(127); // Only reached if execve failed.
 }
 
 // Since we got here, the process didn't get replaced. We're in the parent!
@@ -82,7 +88,7 @@ But the child process is supposed to be independent and isolated from the parent
 
 Introducing *COW* (copy on write) pages. With COW pages, both processes read from the same physical addresses as long as they don't attempt to write to the memory. As soon as one of them tries to write to memory, that page is copied in RAM. COW pages allow both processes to have memory isolation without an upfront cost of cloning the entire memory space. This is why the fork-exec pattern is efficient; since none of the old process's memory is written to before loading a new binary, no memory copying is necessary.
 
-COW is implemented, like many fun things, with paging hacks and hardware interrupt handling. After `fork` clones the parent, it flags all of the pages of both processes as read-only. When a program writes to memory, the write fails because the memory is read-only. This triggers a segfault (the hardware interrupt kind) which is handled by the kernel. The kernel which duplicates the memory, updates the page to allow writing, and returns from the interrupt to reattempt the write.
+COW is implemented, like many fun things, with paging hacks. The kernel write-protects private writable pages shared by the parent and child. A write triggers a *page fault*. If the page is still shared, the kernel copies it, updates the writer’s mapping, and lets the CPU try the instruction again.
 
 > *A: Knock, knock!  
 > B: Who's there?  
@@ -92,14 +98,14 @@ COW is implemented, like many fun things, with paging hacks and hardware interru
 
 ## In the Beginning (Not Genesis 1:1)
 
-Every process on your computer was fork-execed by a parent program, except for one: the *init process*. The init process is set up manually, directly by the kernel. It is the first userland program to run and the last to be killed at shutdown.
+Follow the parent chain of a typical Unix program back far enough and you’ll reach the *init process*. The init process is set up manually, directly by the kernel. It is the first userland program to run and the last to be killed at shutdown.
 
-Want to see a cool instant blackscreen? If you're on macOS or Linux, save your work, open a terminal, and kill the init process (PID 1):
+Want to see which program is running as PID 1? On macOS or Linux, try this in a terminal.
 
 `Shell session`
 
 ```
-$ sudo kill 1
+$ ps -p 1 -o pid,comm
 ```
 
 > *Author's note: knowledge about init processes, unfortunately, only applies to Unix-like systems like macOS and Linux. Most of what you learn from now on will not apply to understanding Windows, which has a very different kernel architecture.*
@@ -110,8 +116,6 @@ The init process is responsible for spawning all of the programs and services th
 
 ![A tree of processes. The root node is labeled "init." All child nodes are unlabeled but implied to be spawned by the init process.](https://cdn.hackclub.com/01a2b48f-d1aa-749d-83c4-247056f3aacc/init-process-tree.png)
 
-Killing the init process kills all of its children and all of their children, shutting down your OS environment.
-
 ## Back to the Kernel
 
 We had a lot of fun looking at Linux kernel code [back in chapter 3](/guides/cpu-land-how-to-run-a-program/), so we're gonna do some more of that! This time we'll start with a look at how the kernel starts the init process.
@@ -121,7 +125,7 @@ Your computer boots up in a sequence like the following:
 1. The motherboard is bundled with a tiny piece of software that searches your connected disks for a program called a *bootloader*. It picks a bootloader, loads its machine code into RAM, and executes it.
 	
 	Keep in mind that we are not yet in the world of a running OS. Until the OS kernel starts an init process, multiprocessing and syscalls don’t really exist. In the pre-init context, "executing" a program means directly jumping to its machine code in RAM without expectation of return.
-2. The bootloader is responsible for finding a kernel, loading it into RAM, and executing it. Some bootloaders, like [GRUB](https://www.gnu.org/software/grub/), are configurable and/or let you select between multiple operating systems. BootX and Windows Boot Manager are the built-in bootloaders of macOS and Windows, respectively.
+2. The bootloader is responsible for finding a kernel, loading it into RAM, and executing it. Some bootloaders, like [GRUB](https://www.gnu.org/software/grub/), are configurable and/or let you select between multiple operating systems.
 3. The kernel is now running and begins a large routine of initialization tasks including setting up interrupt handlers, loading drivers, and creating the initial memory mapping. Finally, the kernel switches the privilege level to user mode and starts the init program.
 4. We're finally in userland in an operating system! The init program begins running init scripts, starting services, and executing programs like the shell/UI.
 

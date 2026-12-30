@@ -1,42 +1,37 @@
 ---
-title: "Make an AI Trip Planner for a Club Adventure"
+title: "Make an AI Trip Planner"
 description: "Build a trip planner with a browser form and a server endpoint that keeps your AI provider key private."
 type: jam
 authors:
   - { name: "ShubhamPatilsd" }
 source: "https://jams.hackclub.com/jam/ai-travel"
-topics: [AI, Clubs]
+topics: [AI]
 category: "Use AI in your apps"
 languages: ["HTML", "JavaScript"]
 difficulty: intermediate
-time: "1.5-2 hours"
+time: "1.5 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe7-65c1-7c95-bd71-d8e020addff5/00000image__2___1_-2_50.webp"
 imported: true
 slides: "https://www.figma.com/proto/eT0znn6hYdESlhCSfmmwBG/Untitled?node-id=1-2&scaling=contain&page-id=0%3A1"
 slides_source: "https://www.figma.com/file/eT0znn6hYdESlhCSfmmwBG/Untitled?node-id=1%3A2"
 slides_pdf: "https://cdn.hackclub.com/01a2b69c-9c8e-7f8c-8467-00308730a195/ai_trip_itinerary_planner.pdf"
+changed: improved
 ---
 
 :::caution[Keep your provider key on the server]
 Never paste an AI API key into `script.js`, HTML, or any other file sent to the browser. Visitors can inspect browser code and network requests. In this guide, the browser sends trip details to your own Node server, and only the server reads the key from an environment variable. Do not commit your `.env` file.
 :::
 
-As a club, it's time to have a 5-day club retreat! Y'all can go on vacation anywhere, but the question is, where?
+Where would you go if you had five days and could pick any place? Finding a city is easy. Working out what to do there every day takes much longer.
 
-Take some time as a club to brainstorm the greatest place to take a vacation. Maybe it could be San Francisco, Los Angeles, or New York City. Whatever it is, take a minute to think of what this vacation would look like and what you all would do.
-
-However, you might have run into a problem: you can't think of things to do! For example, in San Francisco, you might think of going to the Golden Gate Bridge, but what else?
-
-This is where we can use AI and code to solve our problem by making an AI travel itinerary planner:
+This is where AI and a bit of code can help. You'll build a travel planner that turns a place and two dates into a plan for each day:
 ![Live Demo Gif](https://cdn.hackclub.com/01a28fe7-3e22-713e-8b50-76e6b0a6c3a5/0plantripwithaigif.gif)
-
-There is no verified live demo link for this guide.
 
 ## What you'll build
 
 The page collects a destination and two dates. A small Node server checks those values, asks an AI provider for an itinerary, checks the returned data, and sends a simple JSON response back to the page. The browser then adds each event to the page using DOM methods, so model text is treated as text and never as HTML.
 
-You need Node.js 20.6 or newer. [Set up a Node.js project](/guides/place-to-code/#nodejs) on your computer if you don't have it yet. The examples use Node's built-in HTTP server and `fetch`, so no extra packages are needed. The API key must be provided in a `.env` file.
+You need Node.js 20.6 or newer. [Set up a Node.js project](/docs/place-to-code/#nodejs) on your computer if you don't have it yet. The examples use Node's built-in HTTP server and `fetch`, so no extra packages are needed. You also need a key for [Hack Club AI](https://ai.hackclub.com/), which is free for teens 18 and under. [Get started with Hack Club AI](/guides/ai-docs-getting-started/) shows how to get one.
 
 ## 1. Create the page
 
@@ -50,13 +45,13 @@ In `index.html`, add the form and an empty element where results will appear:
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Club trip planner</title>
+    <title>Trip planner</title>
     <link rel="stylesheet" href="/style.css">
     <script src="/script.js" defer></script>
   </head>
   <body>
     <main>
-      <h1>Plan a club trip</h1>
+      <h1>Plan a trip</h1>
       <form id="trip-form">
         <label>
           Destination
@@ -117,7 +112,7 @@ The browser-to-server body will look like this:
 }
 ```
 
-The server creates a different request for the provider. The API key is sent only in the server's `Authorization` header. The example uses the Chat Completions API with JSON mode. Choose a model available to your API account and set its name in `OPENAI_MODEL`; see [OpenAI's model documentation](https://platform.openai.com/docs/models). A model's answer is still untrusted input, so the server validates it before returning anything.
+The server creates a different request for the provider. The API key is sent only in the server's `Authorization` header. Hack Club AI understands the same kind of request as OpenAI's Chat Completions API, so you can use the server with other providers later too. The model's name goes in `AI_MODEL`. The [dashboard](https://ai.hackclub.com/dashboard) lists the models you can pick from. A model's answer is still untrusted input, so the server validates it before returning anything.
 
 ## 4. Configure the server
 
@@ -127,7 +122,7 @@ Create `package.json`:
 {
   "type": "module",
   "scripts": {
-    "start": "node server.mjs"
+    "start": "node --env-file=.env server.mjs"
   }
 }
 ```
@@ -142,12 +137,12 @@ node_modules/
 For local development, create `.env`:
 
 ```dotenv
-OPENAI_API_KEY=put_your_secret_key_here
-OPENAI_MODEL=gpt-4o-mini
+AI_API_KEY=put_your_secret_key_here
+AI_MODEL=qwen/qwen3-32b
 PORT=3000
 ```
 
-Replace the placeholder with a key from your provider account. Keep `.env` on your computer and never paste its contents into chat, screenshots, or source control. Use your provider's current model list if the example model is unavailable to your account.
+Replace the placeholder with your key from the dashboard. Keep `.env` on your computer and never paste its contents into chat, screenshots, or source control. If the example model isn't in the list any more, put in another one.
 
 ## 5. Add the server endpoint
 
@@ -158,8 +153,8 @@ import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 
 const port = Number(process.env.PORT ?? 3000);
-const apiKey = process.env.OPENAI_API_KEY;
-const model = process.env.OPENAI_MODEL;
+const apiKey = process.env.AI_API_KEY;
+const model = process.env.AI_MODEL;
 
 const pageFiles = new Map([
   ["/", ["index.html", "text/html; charset=utf-8"]],
@@ -227,10 +222,10 @@ async function handleItinerary(req, res) {
     return;
   }
 
-  const prompt = `Suggest 2 or 3 realistic activities per day for a club trip to ${location.trim()} from ${startDate} through ${endDate}. Return an object with an "events" array. Each event must have exactly these fields: "date" (YYYY-MM-DD), "eventTitle" (string), "startTime" (24-hour HH:MM), and "endTime" (24-hour HH:MM). Use dates inside the trip range. Do not include markdown.`;
+  const prompt = `Suggest 2 or 3 realistic activities per day for a trip to ${location.trim()} from ${startDate} through ${endDate}. Return a JSON object with an "events" array. Each event must have exactly these fields: "date" (YYYY-MM-DD), "eventTitle" (string), "startTime" (24-hour HH:MM), and "endTime" (24-hour HH:MM). Use dates inside the trip range. Do not include markdown.`;
 
   try {
-    const upstream = await fetch("https://api.openai.com/v1/chat/completions", {
+    const upstream = await fetch("https://ai.hackclub.com/proxy/v1/chat/completions", {
       method: "POST",
       headers: {
         "Authorization": `Bearer ${apiKey}`,
@@ -241,7 +236,7 @@ async function handleItinerary(req, res) {
         response_format: { type: "json_object" },
         messages: [{ role: "user", content: prompt }],
       }),
-      signal: AbortSignal.timeout(30_000),
+      signal: AbortSignal.timeout(90_000),
     });
 
     if (!upstream.ok) {
@@ -253,7 +248,8 @@ async function handleItinerary(req, res) {
     const completion = await upstream.json();
     const text = completion.choices?.[0]?.message?.content;
     if (typeof text !== "string") throw new Error("The provider response had no message text.");
-    const result = JSON.parse(text);
+    // Some models put extra text around the JSON, so keep only the part in { }
+    const result = JSON.parse(text.slice(text.indexOf("{"), text.lastIndexOf("}") + 1));
     if (!validEvents(result.events, startDate, endDate)) throw new Error("The provider returned an invalid events array.");
     sendJson(res, 200, { events: result.events });
   } catch (error) {
@@ -285,7 +281,7 @@ export const server = createServer(async (req, res) => {
 });
 
 if (process.env.NODE_ENV !== "test") {
-  server.listen(port, () => console.log(`Trip planner running at http://localhost:${port}`));
+  server.listen(port, "localhost", () => console.log(`Trip planner running at http://localhost:${port}`));
 }
 ```
 
@@ -348,12 +344,12 @@ form.addEventListener("submit", async (event) => {
 For local development, load `.env` and start the server from the project folder:
 
 ```sh
-node --env-file=.env server.mjs
+npm start
 ```
 
 Open `http://localhost:3000`, enter a destination and dates, and submit. The server and page must use the same origin so `/api/itinerary` reaches this server.
 
-If the page says the server is missing configuration, check the server's environment variables and restart it. If the provider rejects the request, confirm the key, model access, and billing in your provider account. Never print the API key in logs to debug it.
+If the page says the server is missing configuration, check the server's environment variables and restart it. If the provider rejects the request, check the key, the model's name and your limits on the dashboard. Longer trips can take a minute, because the model writes the whole plan before it answers. Never print the API key in logs to debug it.
 
 This example has no sign-in or request rate limit. Before putting it on a public URL, add protection against automated requests so other people cannot use your provider quota. Keep the provider key in the hosting platform's secret settings.
 

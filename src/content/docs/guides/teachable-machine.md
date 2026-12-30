@@ -26,7 +26,7 @@ Machine learning models are trained with large amounts of data that attempt to �
 
 ## Training a model
 
-Get started by visiting [teachablemachine.withgoogle.com](https://teachablemachine.withgoogle.com) and clicking on “Get Started”. You should be greeted with the option to create an image, audio, or pose project. For now, pick “Image Project”.
+Get started by visiting [teachablemachine.withgoogle.com](https://teachablemachine.withgoogle.com) and clicking on “Get Started”. You should be greeted with the option to create an image, audio, or pose project. Pick “Image Project”, then “Standard image model” if prompted.
 
 ![A row of three example projects including an image of a dog, audio waves, and a person posing](https://cdn.hackclub.com/01a28ff1-f609-77ae-8f25-65e0a5e3126d/7homepage.jpg)
 
@@ -36,7 +36,7 @@ Rename “Class 1” and “Class 2” to “me” and “me with [some object]�
 
 ![Renaming a field by entering text in a box](https://cdn.hackclub.com/01a28ff1-fb08-7af1-8a6d-c317ca7c4cfe/8renameclass.gif)
 
-Next, turn on your webcam for each class and click “Hold to Record” until you have a few hundred image samples recorded. You want to take as many pictures and capture as many angles, positions, etc. as you possibly can. The more data you have, the better your model will learn the difference between the two sets of data.
+Next, turn on your webcam for each class and click “Hold to Record” until you have a few hundred image samples recorded. You want to take as many pictures and capture as many angles, positions, etc. as you possibly can. Keep the two classes roughly balanced. Try the same backgrounds and lighting in both so the model learns to look for the object.
 
 ![A row of images of a person and a row of images of a person with a phone](https://cdn.hackclub.com/01a28ff1-fdb0-7a79-afa5-18139f9842a3/5imagesamples.png)
 
@@ -50,23 +50,23 @@ Here’s what mine looks like:
 
 ## Exporting your model
 
-Teachable Machine will host your model on their servers, so you can use it in any project you want. To upload your model to Teachable Machine’s servers, click on “Export Model”, then click “Upload my model” once the window pops up. After a few seconds, you should see a link to your model available under “Your sharable link:”
+Teachable Machine will host your model on their servers, so you can use it in any project you want. To upload your model to Teachable Machine’s servers, click on “Export Model”, choose TensorFlow.js and click “Upload my model”. After a few seconds, you should see a link to your model available under “Your sharable link:”
 
 ![A modal displaying a shareable url for the project](https://cdn.hackclub.com/01a28ff2-02d2-7cf4-845d-c53b06cea09d/9uploadedmodel.png)
 
-(FYI: if you’re interested in seeing the raw data of your model, copy the link to the model and paste it in your URL bar with `model.json` at the end)
+Curious about what you just uploaded? Append `model.json` to the model URL to see the network structure and `metadata.json` to see the labels. Keep the trailing slash before each filename.
 
 ## Making a website
 
 Now it’s time to add your Teachable Machine model to your own project!
 
 1. Scroll down and copy the code Teachable Machine generated for you
-2. [Set up a web page](/guides/place-to-code/#a-web-page)
+2. [Set up a web page](/docs/place-to-code/#a-web-page)
 3. Paste the code in between the `<body>` tags.
 
 **Before you run**: make sure to read through the code you just pasted! It’s fully commented and super easy to understand. It’s important to understand what exactly you’re doing—otherwise, you’ve learned nothing!
 
-Save, then open your page in its own tab. Once you click “Start” and give the site access to your webcam, you should see your model!
+Save, then open your page in its own tab on HTTPS or `localhost`. Embedded previews can block webcam access. Once you click “Start” and give the site access to your webcam, you should see your model!
 
 ![Person holding a phone with text identifying the state of action](https://cdn.hackclub.com/01a28ff2-054f-7357-bd54-dea66dad3d07/3finalmodel.png)
 

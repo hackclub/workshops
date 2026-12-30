@@ -12,13 +12,14 @@ languages: ["HTML", "JavaScript", "CSS"]
 difficulty: beginner
 time: "1 hour"
 imported: true
+changed: improved
 ---
 
 ![A page with a large red button that says Easy](https://cdn.hackclub.com/01a28ff2-156c-7bf2-b61a-422340dd8149/2final.png)
 
 This workshop should take around 1 hour.
 
-[Live demo](/demos/that-was-easy/) · [Final code](https://github.com/hackclub/workshops/tree/main/examples/that-was-easy/final)
+[Live demo](/demos/that-was-easy/) · [Original code](https://github.com/hackclub/workshops/tree/main/examples/that-was-easy/final)
 
 ---
 
@@ -28,7 +29,7 @@ Hey there! Today we're gonna build a replica of the Staples Easy Button that'll 
 
 Just like in Personal Website, we'll be using HTML to build stuff for your browser.
 
-On top of that, we'll be introducing JavaScript, a new programming language that'll let us do a bunch of neat-o things on the site, like play sounds in your browser. We'll also using a piece of software with JavaScript called jQuery that makes writing JavaScript much easier.
+On top of that, we'll be introducing JavaScript, a new programming language that'll let us do a bunch of neat-o things on the site, like play sounds in your browser.
 
 If this feels like an exorbitant amount of new tools -- you're absolutely right. But no need to fret, we'll be biting these off in manageable chunks. And remember, you're not expected to understand everything by the end of this workshop.
 
@@ -36,7 +37,7 @@ If this feels like an exorbitant amount of new tools -- you're absolutely right.
 
 ### Getting ready
 
-First let's open an online code editor, such as [vscode.dev](https://vscode.dev), and start a new HTML project. It needs three empty files next to each other: `index.html`, `script.js` and `style.css`.
+First, [set up a web page](/docs/place-to-code/#a-web-page) with three files next to each other, `index.html`, `script.js` and `style.css`.
 
 From there, clear the contents of `index.html` and paste in the following
 
@@ -50,7 +51,7 @@ From there, clear the contents of `index.html` and paste in the following
 </html>
 ```
 
-Similar to our HTML file in the [Personal Website workshop](https://hackclub.com/workshops/personal_website), we have a bare template upon which we will build interactions for the user. As you can see, we've named this page "That Was Easy" using the title (`<title>`) tag.
+Similar to our HTML file in the [Personal Website workshop](/guides/personal-website/), we have a bare template upon which we will build interactions for the user. As you can see, we've named this page "That Was Easy" using the title (`<title>`) tag.
 
 Save, and look at your page: it should still be blank.
 
@@ -68,19 +69,6 @@ Let's write this line of code inside the **body** of the HTML file, to include o
 
 There! Now our HTML file knows that it should grab the `script.js` file.
 
-For this workshop, we'll be using the handy library called jQuery inside our `script.js`. jQuery is a collection of functions and JavaScript code written to make writing JavaScript for the browser much easier. It provides a cleaner and simpler way to make things happen, almost like shortcuts.
-
-We'll let the browser know that we'll be using jQuery by once again using a `<script>` tag. jQuery can be found at [this URL](https://code.jquery.com/jquery-3.3.1.min.js), so that's what we will put as the value for `src`.
-
-Since we will be using jQuery in `script.js`, `script.js` will be reliant on jQuery. Thus, we will put the script tag containing jQuery **above** the one containing `script.js` in the **body** of `index.html` in order to load jQuery before loading `script.js` like so:
-
-```html
-<body>
-  <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
-  <script src="script.js"></script>
-</body>
-```
-
 Now we have successfully hooked up the JavaScript to the HTML. Our `index.html` now looks like this:
 
 ```html
@@ -90,7 +78,6 @@ Now we have successfully hooked up the JavaScript to the HTML. Our `index.html` 
     <title>That Was Easy</title>
   </head>
   <body>
-    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
@@ -117,7 +104,6 @@ Lastly, we'll add our `style.css` to the HTML file. Add it to the **head** of `i
     <link href="style.css" rel="stylesheet" />
   </head>
   <body>
-    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
@@ -135,7 +121,6 @@ We use the button tag by typing the text we want on the button between the start
 <body>
   <button>Easy</button>
 
-  <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
   <script src="script.js"></script>
 </body>
 ```
@@ -156,7 +141,6 @@ Now `index.html` looks like this:
   <body>
     <button>Easy</button>
 
-    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
@@ -184,7 +168,6 @@ Our HTML now looks like this:
   <body>
     <button id="easy">Easy</button>
 
-    <script src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>
@@ -238,7 +221,7 @@ Now if you save and reload your page, you may get to hear your "That was easy!" 
 
 ### Creating Functions
 
-Right now the Audio play function gets triggered whenever a user loads the page. But we don't want this. We want the sound to play at our command.
+Right now, the browser tries to play the sound when the page loads, and it might block that autoplay. But we don't want this. We want the sound to play at our command.
 
 To have a little more control over this, let's create a function that will play the sound only when we call the function. A function in JavaScript stores a set of instructions in a variable. We can call the function to execute these instructions whenever we want.
 
@@ -262,36 +245,24 @@ It's time to connect the button to our sound function.
 
 In order to connect the button and the function, we must first identify the button in `script.js`. Conveniently, we've given the button an `id` attribute in our `index.html`, making it easy to refer to in `script.js`.
 
-We can [use jQuery to find the button](https://learn.jquery.com/using-jquery-core/selecting-elements/), by using special syntax. We'll type this below our function, in `script.js`:
+We'll type this below our function, in `script.js`:
 
 ```js
-$('#easy')
+var easy = document.querySelector('#easy')
 ```
 
-Now that we have selected our button in the JavaScript by its `id`, we can access the methods attached to the button.
+`document` is the whole page, and [`querySelector`](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector) finds something on it. The `#` means that we're looking for an `id`. We keep the button in a variable called `easy`.
 
-One of the methods is `.on()`. This method sets the button to execute some instructions when something happens. Things that happen on the page by way of the user doing something are referred to as ["events."](https://learn.jquery.com/events/introduction-to-events/) When we use the [`.on()`](https://learn.jquery.com/events/handling-events/) method, we pair an event with a function that we want to be called when the event happens.
+Now the button should do something when it's clicked. Things that happen on a page, like a click or a key press, are called [events](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Events). Add this line:
 
-Here, we will use the method to detect the "click" event, so we'll provide `"click"` as the first argument to `.on()`:
-
-```diff
-- $("#easy");
-+ $("#easy").on("click");
+```js
+easy.addEventListener('click', sayThatWasEasy)
 ```
 
-`.on()` takes two arguments, the second of which is what you want to happen when the event has occurred. In our case, we want the browser to say "That was easy!", so we add the function `sayThatWasEasy` which we have already written, as an argument.
+`addEventListener` needs two things:
 
-```diff
-- $("#easy").on("click");
-+ $("#easy").on("click", sayThatWasEasy);
-```
-
-To reiterate, we are:
-
-1. Selecting the "Easy" button, using jQuery and its syntax (i.e., notation) for recognizing elements by `id`, and specifying the `easy` id.
-2. Calling the method associated with the button called `.on()`, which is able to bind a certain function with a certain event and thus dictate that the function be called when the event occurs.
-3. Choosing to detect the "click" event.
-4. Passing as an argument the function `sayThatWasEasy()`, to tell `.on()` that upon noticing a click, it should execute the function (which in turn plays the `that_was_easy.mp3` sound).
+1. The name of the event to wait for, here `'click'`.
+2. The function to run when it happens, here `sayThatWasEasy`. There are no `()` behind it, because the browser should run it later, not right now.
 
 Now, save your `script.js` file and try clicking on the "Easy" button! Congratulations!
 
@@ -303,7 +274,8 @@ function sayThatWasEasy() {
   thatWasEasy.play()
 }
 
-$('#easy').on('click', sayThatWasEasy)
+var easy = document.querySelector('#easy')
+easy.addEventListener('click', sayThatWasEasy)
 ```
 
 ## Part IV: The CSS File
@@ -370,78 +342,50 @@ Maybe you'd like to use this button mouse-free. Maybe you prefer using the keybo
 
 ### Detecting Keyboard Inputs on the Page
 
-First, we must set up our JavaScript so that the page can detect that we have pressed a key. Thanks to jQuery, we can add this feature easily, with the following line of code, which we will type at the bottom of our `script.js`:
+We used `addEventListener` on the button to react to clicks. Let's use it on the whole page to listen for a key going down. Add this at the bottom of `script.js`.
 
 ```js
-$(document).keypress()
-```
+document.addEventListener('keydown', delegateKeypress)
 
-jQuery has a method called `.keypress()`, which takes a function as an argument. It then executes this function when a key is pressed. Much like `.on()`, `.keypress()` listens for an event; specifically, it listens for the key pressed event. Here, we are specifying that we want to listen for a key press on the entire document, hence `$(document)`. `$(document)` is how jQuery refers to the whole page.
-
-Now that we have set up the page to react when a key is pressed, we just need to tell it how to react. And we will do this by writing a function that gives instructions on what to do in the event that a key is pressed.
-
-We will declare this function and name it `delegateKeypress` and pass it as an argument to the method `.keypress()` like so:
-
-```diff
-- $(document).keypress();
-+ $(document).keypress(delegateKeypress);
-+
-+ function delegateKeypress(event) {
-+
-+ }
-```
-
-`delegateKeypress()` takes an event as an argument, since that is where the information about the event is contained. Information that we need, such as which key was pressed.
-
-### Attaching Keyboard Inputs to Sound
-
-Speaking of that, we need to assign keys to our sounds, so let's find the key code for the key you want to use. You can find key codes by putting the line `console.log(event.charCode);` in your `delegateKeypress` function, opening up external live preview, and looking at the console in the Inspector while you press a key.
-
-Now that we've gotten the key code, we'll use a conditional in the event of a key press event to check if the key that was pressed was the key that we designated to make the sound.
-
-We'll add this in our `delegateKeypress()` function:
-
-```js
-if (event.charCode == 32) {
+function delegateKeypress(event) {
+  console.log(event.key)
 }
 ```
 
-Here we are saying, if the event's `charCode` is equal to 32 (that's the character code for the space character), then do something (we haven't yet specified what). `event.charCode` is an attribute of the event, and it contains the value of the character code of the key that was pressed.
+Click inside the page, press a few keys and look in your browser's console.
 
-So, if the character code is indeed 32, I would like the browser to tell me "That was easy!". No problem, we are already well-versed in playing sounds:
+### Attaching Keyboard Inputs to Sound
+
+For the space bar, `event.key` is a single space. Replace the log with a check for that value. `preventDefault()` stops the page scrolling or the focused button getting an extra click. `event.repeat` tells us when the key is being held down.
 
 ```js
 function delegateKeypress(event) {
-  if (event.charCode == 32) {
+  if (event.key === ' ') {
+    event.preventDefault()
+    if (event.repeat) return
     var thatWasEasy = new Audio('that_was_easy.mp3')
     thatWasEasy.play()
   }
 }
 ```
 
-Simple enough, we just repeat the same code we typed earlier. Now if we press the space bar, we will hear "That was easy!".
+Now if we press the space bar, we will hear "That was easy!".
 
-But wait, we already have preexisting code to play the `that_was_easy` sound. It's in `sayThatWasEasy()`, and the sound will be played when the button is clicked (à la `$("#easy").on("click", sayThatWasEasy);`)! If only we could somehow use that for this key press function.
-
-Well, we can. Everything is set up for the button to play a sound once it gets clicked, so why don't we just click it...with code?
-
-What? We can click things using code? Of course. A click is just an event. We can trigger events with JavaScript by doing just that. jQuery offers a method called `.trigger()` which takes, you guessed it, a type of event.
-
-That said, we can now replace our repetitive code like so:
+But wait, that's the same code twice. The button already plays the sound when it's clicked. So why don't we just click it, with code? Every button has a `click()` method that does exactly that:
 
 ```diff
 function delegateKeypress(event) {
-  if (event.charCode == 32) {
--   var thatWasEasy = new Audio("that_was_easy.mp3");
--   thatWasEasy.play();
-+   $("#easy").trigger("click");
+  if (event.key === ' ') {
+    event.preventDefault()
+    if (event.repeat) return
+-   var thatWasEasy = new Audio('that_was_easy.mp3')
+-   thatWasEasy.play()
++   easy.click()
   }
 }
 ```
 
-And just like that, we have leveraged jQuery to select the "Easy" button (`$("#easy")`) and trigger a click event on it (`.trigger("click")`).
-
-What do you think happens next? Once the click event is triggered on the button, the button detects the click and responds by calling `sayThatWasEasy()`, thanks to the previously added line `$("#easy").on("click", sayThatWasEasy);`.
+The button notices the click and runs `sayThatWasEasy()`, just like when you use the mouse.
 
 Our JavaScript file now looks like this:
 
@@ -451,24 +395,23 @@ function sayThatWasEasy() {
   thatWasEasy.play()
 }
 
-$('#easy').on('click', sayThatWasEasy)
+var easy = document.querySelector('#easy')
+easy.addEventListener('click', sayThatWasEasy)
 
-$(document).keypress(delegateKeypress)
+document.addEventListener('keydown', delegateKeypress)
 
 function delegateKeypress(event) {
-  if (event.charCode == 32) {
-    $('#easy').trigger('click')
+  if (event.key === ' ') {
+    event.preventDefault()
+    if (event.repeat) return
+    easy.click()
   }
 }
 ```
 
 And that's it! Save your new `script.js`, reload the page and try out the key binding!
 
-## Part VI: Publishing and Sharing
-
-Post on [`#ship`](https://hackclub.slack.com/messages/ship) with the URL, so everyone can see and play with your amazing creation!
-
-## Part VII: Hacking
+## Part VI: Hacking
 
 Now that you know how to add sounds to buttons, you can do many things, including but not limited to:
 
@@ -477,12 +420,6 @@ Now that you know how to add sounds to buttons, you can do many things, includin
 - `setInterval` for looping. Tell someone how easy it was, forever.
 - Change what this button does. Maybe it doesn't play a sound. Maybe it changes the background color! Maybe it trolls the user and closes the tab!
 - Bind more actions to keys. Surprise me.
-
-**Made by Other Hack Club Hackers:**
-
-| That Was Yeezy                                                         |
-| ---------------------------------------------------------------------- |
-| [![A page with two red buttons: easy and yeezy](https://cdn.hackclub.com/01a29051-2561-74ef-888e-b7929e91ce28/1example_yeezy.gif)](https://sohuang.github.io/that_was_easy/) |
 
 **Made by Professionals:**
 

@@ -11,9 +11,9 @@ license: none
 ysws: cloudfall
 topics: [Web]
 category: "Servers and self-hosting"
-difficulty: beginner
-time: "45-60 minutes"
-imported: true
+difficulty: intermediate
+time: "45 minutes"
+changed: rewritten
 ---
 
 :::note[First written for CloudFALL]

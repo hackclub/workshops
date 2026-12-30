@@ -9,20 +9,21 @@ license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["HTML", "JavaScript"]
 difficulty: beginner
-time: "30 minutes"
+time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a29d4d-ea64-746a-8ac9-be369aae826e/0screenshot_2023-04-15_at_1.17.54_pm.png"
 imported: true
-last_checked: "2026-12-27"
+last_checked: 2026-12-30
+changed: improved
 ---
 Ever wanted your own private, portable thunderstorm?
 
-Well I have, so I built one—[check it out here](/demos/thunderstorm/).
+Well I have, so I built one!
 
 :::caution[Flashing lights]
 This project flashes the whole screen, several times in a row. Skip it, or make the flash dimmer and slower, if flashing lights can hurt you or somebody who'll see it.
 :::
 
-![Example of this project](https://cdn.hackclub.com/01a29d4b-fd18-74c0-b625-3e748ae5e684/0storm_tree.gif)
+The [original demo](/demos/thunderstorm/) has rapid flashes. The version we'll build here spaces them out and skips them if you prefer reduced motion.
 
 All you need is three simple parts:
 
@@ -32,7 +33,7 @@ All you need is three simple parts:
 
 Plus some simple JavaScript to flash the background and play thunder when you click.
 
-To begin, [set up a web page](/guides/place-to-code/#a-web-page) in a folder on your own computer. You only need the `index.html`. Then save these three sounds in the same folder (right-click, then choose to save the link):
+To begin, [set up a web page](/docs/place-to-code/#a-web-page) in a folder on your own computer. You only need the `index.html`. Then save these three sounds in the same folder (right-click, then choose to save the link):
 
 - [rain.mp3](/demos/thunderstorm/rain.mp3)
 - [thunder_start.mp3](/demos/thunderstorm/thunder_start.mp3)
@@ -125,21 +126,25 @@ However, we want the screen to stay white for a brief moment.
 
 We'll use a function called `setTimeout` to do this. `setTimeout` is like a timer—you give it the name of a function and a number, and your browser will wait that many milliseconds and then call that function.
 
-So if we put `setTimeout(flashOff, 10)` inside `flashOn`, the browser will call `flashOff` 10 milliseconds after `flashOn`.
+So if we put `setTimeout(flashOff, 50)` inside `flashOn`, the browser will call `flashOff` 50 milliseconds after `flashOn`.
 
 ```javascript
 // ...
 
+var nextFlash = 0
 function flashOn() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+  if (performance.now() < nextFlash) return
+  nextFlash = performance.now() + 500
   console.log('Flashing On')
   body.style.background = 'white'
 
-  // setTimeout will call flashOff after 10ms
-  setTimeout(flashOff, 10)
+  // setTimeout will call flashOff after 50ms
+  setTimeout(flashOff, 50)
 }
 ```
 
-Now refresh, click the sky, and you should get a flash!
+The `nextFlash` check keeps flashes at least half a second apart, even when you click fast. `matchMedia` checks your device's reduced-motion setting. Refresh and try a click!
 
 ## Make it Rain
 
@@ -152,19 +157,20 @@ Copy in this `script` element, just after the `body` and just before your other 
   <!--...-->
 </body>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.0.15/howler.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
 
 <script>
   // ...
 </script>
 ```
 
-Now create a new "Howl" at the top of your script for the file I called "rain.mp3". I also set the volume to 0.2 (20%).
+Now create a new "Howl" at the top of your script for the file I called "rain.mp3". I also set the volume to 0.2 (20%) and added `loop: true` so the rain keeps playing.
 
 ```html
 <script>
   var rain = new Howl({
     src: 'rain.mp3',
+    loop: true,
     volume: 0.2
   })
 
@@ -206,17 +212,22 @@ So your full script should look like…
 <script>
   var rain = new Howl({
     src: 'rain.mp3',
+    loop: true,
     volume: 0.2
   })
 
   var body = document.body
 
+  var nextFlash = 0
   function flashOn() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    if (performance.now() < nextFlash) return
+    nextFlash = performance.now() + 500
     console.log('Flashing On')
     body.style.background = 'white'
 
-    // setTimeout will call flashOff after 10ms
-    setTimeout(flashOff, 10)
+    // setTimeout will call flashOff after 50ms
+    setTimeout(flashOff, 50)
   }
 
   function flashOff() {
@@ -254,6 +265,7 @@ First we create a new Howl for "thunder_start.mp3", and a `playBigThunder` funct
 <script>
   var rain = new Howl({
     src: 'rain.mp3',
+    loop: true,
     volume: 0.2
   })
 
@@ -367,6 +379,7 @@ Your full script should look like this:
 <script>
   var rain = new Howl({
     src: 'rain.mp3',
+    loop: true,
     volume: 0.2
   })
 
@@ -404,12 +417,16 @@ Your full script should look like this:
 
   var body = document.body
 
+  var nextFlash = 0
   function flashOn() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    if (performance.now() < nextFlash) return
+    nextFlash = performance.now() + 500
     console.log('Flashing On')
     body.style.background = 'white'
 
-    // setTimeout will call flashOff after 10ms
-    setTimeout(flashOff, 10)
+    // setTimeout will call flashOff after 50ms
+    setTimeout(flashOff, 50)
   }
 
   function flashOff() {
@@ -447,31 +464,35 @@ Your full script should look like this:
 
 Real lightning doesn't flash just once. At the end of each flash, there should be a _chance_ for one more flash; that way some strikes will flash once, but most will flash 3 or 5 or 8 times.
 
-Let's add some code to our `flashOn` function to trigger another flash 75% of the time.
+Replace the existing `nextFlash` declaration and `flashOn` function with this version to trigger another flash 75% of the time.
 
 ```javascript
+var nextFlash = 0
 function flashOn() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+  if (performance.now() < nextFlash) return
+  nextFlash = performance.now() + 500
   console.log('Flashing On')
   body.style.background = 'white'
 
-  // setTimeout will call flashOff after 10ms
-  setTimeout(flashOff, 10)
+  // setTimeout will call flashOff after 50ms
+  setTimeout(flashOff, 50)
 
   // There is a 75% chance that each flash will trigger another flash
   if (Math.random() < 0.75) {
-    setTimeout(flashOn, 100)
+    setTimeout(flashOn, 600)
   }
 }
 ```
 
-Let's add some time variation—it looks unnatural when each flash is exactly 100ms from the last one.
+Let's add some time variation—it looks unnatural when each flash is exactly 600ms from the last one.
 
-We'll change that `100` to a randomized value between 50 and 500.
+We'll change that `600` to a randomized value between 500 and 1000 milliseconds.
 
 ```javascript
 // There is a 75% chance that each flash will trigger another flash
 if (Math.random() < 0.75) {
-  setTimeout(flashOn, 50 + Math.random() * 450)
+  setTimeout(flashOn, 500 + Math.random() * 500)
 }
 ```
 
@@ -555,6 +576,140 @@ Then, add another block to your `style` for "thing". This one will look similar 
 ## The End
 
 That’s it y’all. You got yourself a storm.
+
+<details>
+<summary>The whole index.html</summary>
+
+```html
+<!DOCTYPE html>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Thunderstorm</title>
+
+<style>
+  body {
+    background: MidnightBlue;
+  }
+
+  #ground {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100px;
+
+    background: black;
+  }
+
+  #thing {
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    height: 100px;
+    width: 100px;
+  }
+</style>
+
+<body>
+  <div id="ground"></div>
+  <img id="thing" src="thing.png" alt="" />
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+
+<script>
+  var rain = new Howl({
+    src: 'rain.mp3',
+    loop: true,
+    volume: 0.2
+  })
+
+  var bigThunder = new Howl({
+    src: 'thunder_start.mp3',
+    volume: 0.5
+  })
+
+  function playBigThunder() {
+    console.log('Playing Big Thunder')
+    bigThunder.play()
+  }
+
+  var thunder = new Howl({
+    src: ['thunder_sprites.mp3'],
+    // Four sprites, each 8 seconds
+    sprite: {
+      a: [0, 8000],
+      b: [8000, 8000],
+      c: [16000, 8000],
+      d: [24000, 8000]
+    },
+    volume: 0.5
+  })
+
+  function playRandomThunder() {
+    console.log('Playing Random Thunder')
+    // This will create a random number between 0 and 4 and round it down
+    var index = Math.floor(Math.random() * 4)
+    // This will pick 'a' for index=0, 'b' for index=1, etc.
+    var sprite = 'abcd'[index]
+    // This will play the randomly-chosen thunder sprite
+    thunder.play(sprite)
+  }
+
+  var body = document.body
+
+  var nextFlash = 0
+  function flashOn() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    if (performance.now() < nextFlash) return
+    nextFlash = performance.now() + 500
+    console.log('Flashing On')
+    body.style.background = 'white'
+
+    // setTimeout will call flashOff after 50ms
+    setTimeout(flashOff, 50)
+
+    // There is a 75% chance that each flash will trigger another flash
+    if (Math.random() < 0.75) {
+      setTimeout(flashOn, 500 + Math.random() * 500)
+    }
+  }
+
+  function flashOff() {
+    console.log('Flashing Off')
+    body.style.background = 'MidnightBlue'
+  }
+
+  var firstClick = true
+
+  function click() {
+    console.log('Clicking')
+    flashOn()
+
+    // If this is the first click, start the rain and set firstClick to false.
+    if (firstClick) {
+      rain.play()
+      firstClick = false
+
+      // Play the starting thunder after a 1000ms delay
+      setTimeout(playBigThunder, 1000)
+    }
+    // Otherwise, play thunder after a random delay between 2000ms and 5000ms
+    else {
+      var delay = 2000 + Math.floor(Math.random() * 3000)
+      setTimeout(playRandomThunder, delay)
+    }
+  }
+
+  // This Event Listener will trigger a flash with every click
+  window.addEventListener('click', click)
+</script>
+```
+
+</details>
 
 _Sources:_
 

@@ -5,7 +5,7 @@ topics: [Clubs]
 category: "Start a club"
 order: 8
 difficulty: beginner
-time: "1 hour"
+time: "1.5 hours"
 source: https://github.com/hackclub/guide/blob/main/docs/meetings/second_meeting.md
 license: MIT
 finish: false
@@ -88,8 +88,9 @@ We recommend having everyone email you a link to their website 30 minutes before
 After making this announcement, go to each person individually to confirm that
 they emailed you a link. If they run into any trouble, help them now. Hackers
 will be able to continue to add to their websites after they email you the link
--- any changes they make will be live at the same URL they emailed you after
-they push to GitHub. Tell everyone not to worry if they don't finish, and that
+as long as they publish their changes to the same address. If they're using
+GitHub Pages, have them push to the branch set up for publishing. Open each
+link on the presentation computer to make sure it works. Tell everyone not to worry if they don't finish, and that
 it's fine to demo whatever they have.
 
 **Quick warning before we get into the nitty-gritty of running demos: these are
@@ -112,6 +113,4 @@ Demos easily get backlogged, so it's important to keep them moving fast. Each
 demo should be around a minute long -- consider making an announcement that everyone will need to
 keep their demos under a minute. Of course, adjust the timing based on what works for your club size.
 
-[first_meeting_template]: https://docs.google.com/presentation/d/1QhErlJS6rnqu78guPBWuJ1SUyPJKLbxzLNuSN9qVw0c/edit
 [second_meeting_template]: https://docs.google.com/presentation/d/1WCerU9JhJY6L5kM7SrIlYcABwxpqcjmxmSRXilvWAaY/edit
-[playlist]: https://open.spotify.com/user/zachlatta/playlist/16lRCHBANauZr4utynaA2B

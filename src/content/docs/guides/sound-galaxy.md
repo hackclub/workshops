@@ -13,7 +13,8 @@ difficulty: intermediate
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a29d49-ff5e-7f1d-be18-544a56df9a5c/0demo-4.png"
 imported: true
-last_checked: "2026-12-27"
+last_checked: 2026-12-30
+changed: improved
 ---
 Sound visualization is one of the coolest things that modern-day web development tools have made accessible. There’s something surreal and indescribably satisfying about _seeing_ the sounds around you on your screen and somehow understanding what you’re seeing.
 
@@ -25,7 +26,7 @@ In this workshop, you’re going to create a galaxy out of shimmering particles 
 
 We’re going to be using [p5.js](https://p5js.org), a JavaScript library for creative coding, to make this project. This project requires two separate p5.js libraries: `p5.js` and `p5.sound.js`.
 
-You need four files: `index.html`, `style.css`, `script.js` and `galaxyManager.js`. [Set up a web page](/guides/place-to-code/#a-web-page) has the steps, in your browser or on your own computer. Leave `script.js` empty for now, and copy these into the others:
+You need four files: `index.html`, `style.css`, `script.js` and `galaxyManager.js`. [Set up a web page](/docs/place-to-code/#a-web-page) has the steps, in your browser or on your own computer. Leave `script.js` empty for now, and copy these into the others:
 
 ```html title="index.html"
 <!DOCTYPE html>
@@ -88,7 +89,7 @@ Great! Now that we’ve imported p5, we’re ready to start writing JavaScript.
 
 ## About the Fourier Transform
 
-At the center of everything we’re building in this workshop is something called a Fourier Transform: a mathematical operation that takes a frequency (e.g. the sound frequency picked up by your computer’s microphone) and decomposes it into the individual wavelengths that make it up. You don’t need to understand how the Fourier Transform works—it’s built into p5 and super easy to use—but if you’re interested, 3Blue1Brown made [a great video](https://youtu.be/spUNpyF58BY) explaining it.
+At the center of everything we’re building in this workshop is something called a Fourier Transform: a mathematical operation that takes a sound (e.g. the one picked up by your computer’s microphone) and splits it into the single frequencies that make it up, from deep to high. You don’t need to understand how the Fourier Transform works—it’s built into p5 and super easy to use—but if you’re interested, 3Blue1Brown made [a great video](https://youtu.be/spUNpyF58BY) explaining it.
 
 ## Setting up p5
 
@@ -111,7 +112,7 @@ function setup() {
 
 By default, p5 adds an outline around objects in a canvas. `noStroke()` removes this outline.
 
-Now, let’s tell p5 to listen for microphone input.
+Now, let’s tell p5 to listen for microphone input. Open the page in its own tab using HTTPS or `localhost` and allow microphone access. An editor’s embedded preview may block the microphone.
 
 ```js
 function setup() {
@@ -266,7 +267,7 @@ this.update = function (energy) {
 
 This makes the particles shimmer (like stars in a galaxy), updates the diameter and speed based on sound intensity, and resets each particle to the top of the screen once they reach the bottom of the screen to make it look like a continuous stream of particles.
 
-This is where you shine! Play around with these numbers, think of other ways to update the particles—don’t walk out of this meeting with this block of code unchanged!
+This is where you shine! Play around with these numbers, think of other ways to update the particles, and make this block your own!
 
 Now that we’ve given instructions for updating a particle, we can finally put the Fast Fourier Transform to use and continuously draw updated particles! In the `draw()` function, remove `drawParticles()` and replace it with these two lines:
 

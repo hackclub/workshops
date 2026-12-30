@@ -55,7 +55,7 @@ Add this at the bottom of the file:
 </script>
 ```
 
-Reload. The Topic box should now hold names like `Web (108)` and `Hardware (114)`, and the page says "14 topics loaded", or however many there are today. The text is what visitors see, and the second part of each `Option` is the value, which is the topic's slug. That's what goes into the address in the next step.
+Reload. The Topic box should now hold names like `Web (118)` and `Hardware (84)`, and the page says "11 topics loaded", or however many there are today. The text is what visitors see, and the second part of each `Option` is the value, which is the topic's slug. That's what goes into the address in the next step.
 
 If the box is still empty, jump to "Test it", which says how to tell what went wrong.
 
@@ -114,7 +114,7 @@ Replace the script with this one:
 </script>
 ```
 
-Reload. The first topic, Web, loads straight away, and you should see a line like "56 of 56 guides" with a list under it. Pick Games and the list changes. Now try the Level box.
+Reload. The first topic, Web, loads straight away, and you should see a line like "118 of 118 guides" with a list under it. Pick Games and the list changes. Now try the Level box.
 
 It already works, because `draw()` reads the Level box every time it runs. Pick Beginner and the count drops, since the filter is the line `!level || g.difficulty === level`. That means "no level picked, or the guide's level matches".
 
@@ -172,7 +172,7 @@ for (const t of topics.topics) {
 console.log(`Saved ${topics.topics.length} topics into the api folder`);
 ```
 
-Run `node copy-api.mjs`. You should see `Saved 14 topics into the api folder`, or however many topics there are, and an `api` folder of about 450 KB. Then change one line in `learn.html`:
+Run `node copy-api.mjs`. You should see `Saved 11 topics into the api folder`, or however many topics there are, and an `api` folder of about 450 KB. Then change one line in `learn.html`:
 
 ```js
   const API = './api';

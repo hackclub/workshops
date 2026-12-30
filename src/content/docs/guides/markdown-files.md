@@ -12,18 +12,16 @@ credits:
   - { name: "cloudglides", for: "original README guide for Embassy and MIT copyright holder (2026)", url: "https://github.com/cloudglides" }
 source: "https://github.com/hackclub/highway/blob/main/app/views/guides/markdown.md"
 license: MIT
+ysws: highway
 topics: [Tools]
 languages: [Markdown]
 difficulty: beginner
 time: "45 minutes"
-last_checked: "2026-12-19"
+last_checked: 2026-12-30
 imported: true
 finish: false
+changed: improved
 ---
-
-:::note[About the original source]
-Highway has ended, so its points, tiers and prizes no longer apply. The Markdown and README advice in this guide is still useful.
-:::
 
 A README is the front page of a project. It should help someone understand what the project does, see it in action, and run it without guessing. Project journals use the same Markdown syntax to record progress and decisions.
 
@@ -38,6 +36,17 @@ Before writing, answer these questions:
 - What choices, challenges or next steps would help a reader understand the project?
 
 A README usually includes a short description, a demo or screenshot, working run instructions, and a list of the main tools. Remove any section that does not apply to your project.
+
+Put a picture near the top, so people see the project straight away. What works best depends on what you made:
+
+- **Website or app:** a screenshot of the main screen.
+- **Game:** a GIF of someone playing it.
+- **Hardware:** a photo of the build, plus a picture of the design if it helps.
+- **Command line tool:** a screenshot or recording of a real command.
+
+Here's a README that does this well:
+
+![A README with a project name, a short description and a screenshot](https://cdn.hackclub.com/019faa3a-e3a5-7762-83fe-26dee71aaaea/paste-1785267413776.png)
 
 ## Start with this template
 
@@ -77,6 +86,10 @@ Explain the main parts of the project, a challenge you solved, or what you would
 ## Built with
 
 - [Language, framework, library, or hardware]
+
+## Credits
+
+[People, tutorials, libraries, fonts, 3D models, and other help]
 
 ## AI use
 
@@ -131,6 +144,16 @@ A blank line starts a new paragraph. A single newline usually continues the same
 ```md
 First line\
 Second line
+```
+
+### Bold, italic and crossed out
+
+Put the marks right around the words, with no spaces inside:
+
+```md
+**bold text**
+*italic text*
+~~crossed out~~
 ```
 
 ### Lists and checklists
@@ -194,13 +217,15 @@ Start a quote with `>` and a horizontal divider with three or more hyphens on a 
 ---
 ```
 
-## Before you submit
+## Test your README
 
 - Read the README as someone who has never seen the project.
 - Follow the install and run steps from a fresh clone, and fix anything that fails.
 - Check that every demo and resource link works.
 - Store screenshots and other assets in the repository or use a stable host.
 - Make sure the README's description and claims match the project.
+- Be honest about what's ready. Don't say a feature works when it's unfinished or broken.
+- Credit the people, tutorials and assets that helped you.
 - If you used AI, say so clearly and accurately. Review generated text and code, and don't claim work you can't explain.
 
 ## Examples to learn from
@@ -212,30 +237,4 @@ Start a quote with `>` and a horizontal divider with three or more hyphens on a 
 
 ## Sources and license
 
-This merged guide combines Markdown advice from the [Highway guide](https://github.com/hackclub/highway/blob/main/app/views/guides/markdown.md), README advice from Violet's [Phantom guide](https://github.com/purestellenium/phantom), and cloudglides' [Embassy README guide](https://github.com/hackclub/embassy/blob/main/content/guides/readme.md). The Hack Club MIT notice is retained below; the Embassy source's full MIT notice is preserved in [embassy-MIT.txt](/licenses/embassy-MIT.txt).
-
-## License
-
-```text
-MIT License
-
-Copyright (c) 2026 Hack Club
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+This guide combines Markdown advice from the [Highway guide](https://github.com/hackclub/highway/blob/main/app/views/guides/markdown.md), README advice from Violet's [Phantom guide](https://github.com/purestellenium/phantom) and cloudglides' [Embassy README guide](https://github.com/hackclub/embassy/blob/main/content/guides/readme.md), and parts of [Coral's README guide](https://coral.hackclub.com/docs/shipping/writing-a-readme). The first three are shared under the MIT License: [Highway](/licenses/highway-MIT.txt), [Phantom](/licenses/phantom-MIT.txt), [Embassy](/licenses/embassy-MIT.txt).

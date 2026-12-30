@@ -5,7 +5,7 @@ topics: [Clubs]
 category: "Start a club"
 order: 5
 difficulty: beginner
-time: "1 hour"
+time: "1.5 hours"
 source: https://github.com/hackclub/guide/blob/main/docs/meetings/first_meeting.md
 license: MIT
 finish: false
@@ -111,7 +111,9 @@ club members through the process of building their first website and getting it
 online. It'll also get them set up with all the tools they'll use throughout
 Hack Club.
 
-1. Tell everyone that, we'll begin by running the Personal Website workshop,
+If the slides won't open at school, use [Your first site, line by line](/guides/pixl-130-first-site/) and leave time to [put the page online](/docs/place-to-code/#put-your-page-online) during free-form hacking.
+
+1. Tell everyone that we'll begin by running the Personal Website workshop,
    which will walk them through the process of building their first website.
 2. Show the slide with the output of the Personal Website workshop and tell
    everyone that this is what they'll build by the end of the workshop, which

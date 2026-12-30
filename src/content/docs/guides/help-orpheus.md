@@ -9,7 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Web]
 languages: ["SQL"]
 difficulty: beginner
-time: "45 minutes"
+time: "30 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28feb-f7f2-7e59-a563-63d6645c4d9d/0demo.png"
 imported: true
 ---
@@ -201,12 +201,12 @@ The defense is to send user input as data instead of joining it into the SQL com
 
 ```python
 row = connection.execute(
-    "SELECT id FROM people WHERE username = ? AND password_hash = ?",
-    (username, password_hash),
+    "SELECT id, password_hash FROM people WHERE username = ?",
+    (username,),
 ).fetchone()
 ```
 
-The database treats each tuple value as data, so quotes or SQL keywords in a username cannot rewrite the query. Other database libraries may use different placeholder syntax; follow that library's parameterized-query API. Passwords should also be stored as hashes and checked with a password-hashing library, never saved as plain text.
+The database treats the username as data, so quotes or SQL keywords in it cannot rewrite the query. If a row comes back, use your password library's [verification function](https://werkzeug.palletsprojects.com/en/stable/utils/#werkzeug.security.check_password_hash) to check the entered password against the stored hash. Only sign the user in if that check succeeds.
 
 For more background, read this guide to [preventing SQL injection attacks](https://www.ptsecurity.com/ww-en/analytics/knowledge-base/how-to-prevent-sql-injection-attacks/).
 

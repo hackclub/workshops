@@ -13,6 +13,7 @@ languages: ["Lua"]
 difficulty: intermediate
 time: "4+ hours"
 imported: true
+changed: improved
 ---
 
 For your first game, you're going to build **Coin Chase** in [LÖVE](https://love2d.org/). You play as a pink square dodging bouncing slimes and grabbing spinning coins in a walled room. Along the way you'll learn how drawing, movement, collisions, animated sprites, sound, and saving all fit together.
@@ -25,11 +26,11 @@ This guide assumes basic familiarity with coding (variables, conditionals, loops
 
 You can read this guide right inside the [editor](https://cupid.hackclub.com/editor/) under the **Guide** tab below the game screen (next to **Docs** and **Console**), or keep it open in a separate tab. Type the code yourself instead of copying and pasting so you actually pick up Lua and LÖVE's syntax.
 
-If you run into issues, feel free to ask in [#cupid-help](https://hackclub.enterprise.slack.com/archives/C0CPBU1H4P4) on the Hack Club Slack! You can also expand the checkpoint at the bottom of any step to compare your whole `main.lua`, or look up functions on the [LÖVE wiki](https://love2d.org/wiki/Main_Page).
+If you run into issues, feel free to ask in [#cupid-help](https://hackclub.enterprise.slack.com/archives/C0CPBU1H4P4) on the Hack Club Slack! If you get an error, check the line number in the console and look up the function on the [LÖVE wiki](https://love2d.org/wiki/Main_Page).
 
 A few quick things about the editor:
 
-- Press [[F5]] (or click **Run**) to save and run your game on the right. Click inside the game screen before pressing keys so it receives your input.
+- Press <kbd>F5</kbd> (or click **Run**) to save and run your game on the right. Click inside the game screen before pressing keys so it receives your input.
 - Below the game screen you'll find **Docs** (the `cupid.lua` reference), **Guide** (this guide), and **Console**, which prints errors (with file and line number, like `main.lua:12`) and anything passed to `print()`.
 - Your project saves in your browser automatically, so you can close the tab and come back anytime.
 - In Lua, `--` starts a comment.
@@ -63,7 +64,7 @@ function love.draw()
 end
 ```
 
-Press [[F5]] (or click **Run**) to see it in action! LÖVE calls `love.draw` 60 times a second to redraw the screen. Here, `clear` fills the background purple and `rectangle` draws a pink square in the center.
+Press <kbd>F5</kbd> (or click **Run**) to see it in action! LÖVE calls `love.draw` 60 times a second to redraw the screen. Here, `clear` fills the background purple and `rectangle` draws a pink square in the center.
 
 ![A flat pink square centered on a purple screen](https://cdn.hackclub.com/01a2b495-34d9-7b52-afe3-ca10fa65290a/step-01.png)
 
@@ -115,7 +116,7 @@ function love.draw()
 end
 ```
 
-Now hit [[F5]], click the game window, and try out the arrow keys. You can move the square all around the screen (and straight off the edges).
+Now hit <kbd>F5</kbd>, click the game window, and try out the arrow keys. You can move the square all around the screen (and straight off the edges).
 
 > **If it doesn't work:** `attempt to index global 'player' (a nil value)` means `player` wasn't in scope yet. Check spelling and make sure `local player = ...` sits **above** `love.update` and `love.draw`.
 
@@ -175,7 +176,7 @@ function love.draw()
 end
 ```
 
-Run the game with [[F5]] and your sprite should appear in the center of the purple screen, ready to move around!
+Run the game with <kbd>F5</kbd> and your sprite should appear in the center of the purple screen, ready to move around!
 
 ![The pixel-art player sprite centered on the purple floor](https://cdn.hackclub.com/01a2b495-3f93-799f-91ab-33b05ac75361/step-03.png)
 
@@ -286,7 +287,7 @@ function love.update(dt)
 end
 ```
 
-Press [[F5]] and walk into a wall. It blocks you! Hold two arrow keys diagonally against a wall and you'll be able to slide across it (woah!!)
+Press <kbd>F5</kbd> and walk into a wall. It blocks you! Hold two arrow keys diagonally against a wall and you'll be able to slide across it (woah!!)
 
 > **Why?** Checking one axis at a time lets you slide along walls. Undoing both axes together would stop you on diagonal hits.
 
@@ -317,11 +318,11 @@ function love.update(dt)
 end
 ```
 
-`cupid.update(dt)` refreshes Cupid's input state each frame and belongs at the top of `love.update`. `cupid.input.axis("left", "right")` returns `-1`, `1`, or `0` for arrow keys, [[W]] [[A]] [[S]] [[D]], and gamepads.
+`cupid.update(dt)` refreshes Cupid's input state each frame and belongs at the top of `love.update`. `cupid.input.axis("left", "right")` returns `-1`, `1`, or `0` for arrow keys, <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, and gamepads.
 
 [cupid.move](https://cupid.hackclub.com/docs/cupid#cupid-move-box-dx-dy-solids) handles wall collisions without gaps or tunneling. It also returns which sides hit a wall, which we'll use in Step 9 to make bouncy slimes.
 
-Hit [[F5]] and test moving around with [[W]] [[A]] [[S]] [[D]] or the arrow keys. You should slide cleanly right up against every wall!
+Hit <kbd>F5</kbd> and test moving around with <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> or the arrow keys. You should slide cleanly right up against every wall!
 
 > **Why?** Why write `hitsWall` first? So `cupid.move` isn't a black box. Knowing how box overlap and per-axis sliding work makes it easier to build custom physics later, like pushing crates or one-way platforms :D
 
@@ -523,7 +524,7 @@ end
 
 `math.floor(time * sprite.fps) % sprite.frames + 1` cycles through frame numbers `1` to `sprite.frames`. We add `1` because Lua tables start at `1` instead of `0`. Passing `sprite.quads[frame]` to `love.graphics.draw` draws just that frame of the animation.
 
-Switch the coin line in `love.draw` from `drawSprite` to `drawAnimated`, then press [[F5]] to see your coin spin!
+Switch the coin line in `love.draw` from `drawSprite` to `drawAnimated`, then press <kbd>F5</kbd> to see your coin spin!
 
 ```lua
 function love.draw()
@@ -756,7 +757,7 @@ local function startGame()
 end
 ```
 
-In `love.load`, create `bigFont` at size `48` and remove the two `addSlime()` calls since `startGame` handles them now. Also bind [[Space]], [[Enter]], and gamepad A to a `"start"` action.
+In `love.load`, create `bigFont` at size `48` and remove the two `addSlime()` calls since `startGame` handles them now. Also bind <kbd>Space</kbd>, <kbd>Enter</kbd>, and gamepad A to a `"start"` action.
 
 ```lua
 function love.load()
@@ -806,7 +807,7 @@ local function updateSlimes(dt)
 end
 ```
 
-Update `love.update` so gameplay only runs when `state == "play"`, and otherwise wait for `cupid.input.pressed("start")`. Unlike `down`, `pressed` only fires once the frame a key goes down, so holding [[Space]] won't immediately restart the game.
+Update `love.update` so gameplay only runs when `state == "play"`, and otherwise wait for `cupid.input.pressed("start")`. Unlike `down`, `pressed` only fires once the frame a key goes down, so holding <kbd>Space</kbd> won't immediately restart the game.
 
 ```lua
 function love.update(dt)
@@ -887,7 +888,7 @@ end
 
 ![The Coin Chase title screen box drawn over the room, showing the controls and a gold coin on the right](https://cdn.hackclub.com/01a2b495-6753-7f87-8c98-ca1dcce415b5/step-10.png)
 
-Hit [[F5]], click the game, and press [[Space]] to play through a full round! You have a complete playable game now, and the last two steps add audio and a saved high score.
+Hit <kbd>F5</kbd>, click the game, and press <kbd>Space</kbd> to play through a full round! You have a complete playable game now, and the last two steps add audio and a saved high score.
 
 
 ## Step 11: Sound effects and music
@@ -1134,8 +1135,274 @@ function love.draw()
 end
 ```
 
-Play a round, grab a few coins, try to survive as long as you can, and press [[F5]] to restart the whole game. When it reloads, you'll notice your best score is still sitting there on the title screen! On Cupid, saves are stored in each player's browser, so everyone who plays your game keeps their own high score. You can use this save stuff like progression, stats, etc. permanently!
+Play a round, grab a few coins, try to survive as long as you can, and press <kbd>F5</kbd> to restart the whole game. When it reloads, you'll notice your best score is still sitting there on the title screen! On Cupid, saves are stored in each player's browser, so everyone who plays your game keeps their own high score. You can use this save stuff like progression, stats, etc. permanently!
 
+
+Something doesn't work? Compare your code with the finished game.
+
+<details>
+<summary>The whole main.lua</summary>
+
+```lua
+-- Coin Chase
+
+local cupid = require("cupid")
+
+local WIDTH, HEIGHT = 800, 600
+
+local player = { x = 384, y = 284, w = 32, h = 32, speed = 200 }
+
+-- list of wall boxes (x, y top-left corner; w, h size)
+local walls = {
+  -- outer border
+  { x = 0, y = 0, w = WIDTH, h = 40 },
+  { x = 0, y = HEIGHT - 40, w = WIDTH, h = 40 },
+  { x = 0, y = 0, w = 40, h = HEIGHT },
+  { x = WIDTH - 40, y = 0, w = 40, h = HEIGHT },
+  -- interior walls
+  { x = 120, y = 120, w = 200, h = 40 },
+  { x = 480, y = 120, w = 200, h = 40 },
+  { x = 120, y = 440, w = 200, h = 40 },
+  { x = 480, y = 440, w = 200, h = 40 },
+  { x = 200, y = 240, w = 40, h = 120 },
+  { x = 560, y = 240, w = 40, h = 120 },
+}
+
+local images = {}
+local sounds = {}
+local music
+local font, bigFont
+
+local time = 0 -- how long the game has run, in seconds
+
+local coin
+local slimes = {}
+
+local state = "title" -- "title", "play" or "over"
+local score = 0
+local best = 0
+local hearts = 3
+local hurtTime = 0 -- while this is above 0, slimes can't hurt the player
+
+-- scale and draw an image to fit inside a box
+local function drawSprite(image, box)
+  local scaleX = box.w / image:getWidth()
+  local scaleY = box.h / image:getHeight()
+  love.graphics.draw(image, box.x, box.y, 0, scaleX, scaleY)
+end
+
+-- draw the current frame of an animated cupid.sprite
+local function drawAnimated(sprite, box)
+  local frame = math.floor(time * sprite.fps) % sprite.frames + 1
+  local scaleX = box.w / sprite.width
+  local scaleY = box.h / sprite.height
+  love.graphics.draw(sprite.image, sprite.quads[frame], box.x, box.y, 0, scaleX, scaleY)
+end
+
+-- restart a sound from the beginning even if it's already playing
+local function play(sound)
+  sound:stop()
+  sound:play()
+end
+
+-- find a random open spot that doesn't overlap any wall
+local function freeSpot(w, h)
+  while true do
+    local box = {
+      x = love.math.random(0, WIDTH - w),
+      y = love.math.random(0, HEIGHT - h),
+      w = w,
+      h = h,
+    }
+    local free = true
+    for _, wall in ipairs(walls) do
+      if cupid.overlaps(box, wall) then
+        free = false
+      end
+    end
+    if free then
+      return box
+    end
+  end
+end
+
+-- spawn a new coin away from the player
+local function placeCoin()
+  repeat
+    coin = freeSpot(32, 32)
+  until not cupid.overlaps(coin, player)
+end
+
+-- spawn a slime away from the player with a random diagonal velocity
+local function addSlime()
+  local slime
+  repeat
+    slime = freeSpot(32, 32)
+  until math.abs(slime.x - player.x) + math.abs(slime.y - player.y) > 250
+
+  -- pick a random diagonal direction at 120 px/s
+  slime.vx, slime.vy = 120, 120
+  if love.math.random(2) == 1 then slime.vx = -120 end
+  if love.math.random(2) == 1 then slime.vy = -120 end
+
+  table.insert(slimes, slime)
+end
+
+-- reset game state for a new round
+local function startGame()
+  state = "play"
+  score = 0
+  hearts = 3
+  hurtTime = 0
+  player.x, player.y = 384, 284
+  slimes = {}
+  addSlime()
+  addSlime()
+  placeCoin()
+end
+
+function love.load()
+  -- keep pixel art sharp when scaling up
+  love.graphics.setDefaultFilter("nearest", "nearest")
+  font = love.graphics.newFont(20)
+  bigFont = love.graphics.newFont(48)
+
+  images.player = love.graphics.newImage("sprites/player.png")
+  -- load the animated coin strip
+  images.coin = cupid.sprite("sprites/coin.png")
+  images.slime = love.graphics.newImage("sprites/slime.png")
+  images.heart = love.graphics.newImage("sprites/heart.png")
+
+  sounds.coin = love.audio.newSource("sfx/coin.wav", "static")
+  sounds.hurt = love.audio.newSource("sfx/hurt.wav", "static")
+
+  music = love.audio.newSource("music/theme.wav", "stream")
+  music:setLooping(true)
+  music:setVolume(0.5)
+  music:play()
+
+  -- bind Space, Enter, and gamepad A to start/restart
+  cupid.input.bind("start", { "space", "return", "pad:a" })
+
+  -- load saved high score (defaults to 0)
+  best = cupid.load("best", 0)
+
+  -- spawn an initial coin for the title screen
+  placeCoin()
+end
+
+local function updatePlayer(dt)
+  -- returns -1, 0, or 1 for arrows, WASD, and gamepads
+  local dx = cupid.input.axis("left", "right") * player.speed * dt
+  local dy = cupid.input.axis("up", "down") * player.speed * dt
+  cupid.move(player, dx, dy, walls)
+
+  if cupid.overlaps(player, coin) then
+    score = score + 1
+    play(sounds.coin)
+    placeCoin()
+    -- spawn another slime every 5 coins
+    if score % 5 == 0 then
+      addSlime()
+    end
+  end
+end
+
+local function updateSlimes(dt)
+  for _, slime in ipairs(slimes) do
+    local hit = cupid.move(slime, slime.vx * dt, slime.vy * dt, walls)
+    -- bounce off walls by flipping velocity
+    if hit.left or hit.right then
+      slime.vx = -slime.vx
+    end
+    if hit.up or hit.down then
+      slime.vy = -slime.vy
+    end
+
+    if hurtTime <= 0 and cupid.overlaps(player, slime) then
+      hearts = hearts - 1
+      hurtTime = 1.5
+      play(sounds.hurt)
+      if hearts == 0 then
+        state = "over"
+        if score > best then
+          best = score
+          cupid.save("best", best)
+        end
+      end
+    end
+  end
+end
+
+function love.update(dt)
+  -- update cupid input state first each frame
+  cupid.update(dt)
+  time = time + dt
+
+  hurtTime = hurtTime - dt
+  if state == "play" then
+    updatePlayer(dt)
+    updateSlimes(dt)
+  elseif cupid.input.pressed("start") then
+    startGame()
+  end
+end
+
+-- draw text horizontally centered across the window
+local function drawCentered(text, y, f)
+  love.graphics.setFont(f)
+  love.graphics.printf(text, 0, y, WIDTH, "center")
+end
+
+function love.draw()
+  -- clear fills the whole screen with one color.
+  love.graphics.clear(0.55, 0.5, 0.7)
+
+  -- draw the walls
+  love.graphics.setColor(0.25, 0.2, 0.35)
+  for _, wall in ipairs(walls) do
+    love.graphics.rectangle("fill", wall.x, wall.y, wall.w, wall.h)
+  end
+
+  -- reset color to white so sprites aren't tinted
+  love.graphics.setColor(1, 1, 1)
+  drawAnimated(images.coin, coin)
+  for _, slime in ipairs(slimes) do
+    drawSprite(images.slime, slime)
+  end
+  -- blink the player every 0.1s while invincible
+  if hurtTime <= 0 or math.floor(hurtTime * 10) % 2 == 0 then
+    drawSprite(images.player, player)
+  end
+
+  -- draw the score on the top wall
+  love.graphics.setFont(font)
+  love.graphics.print("Coins: " .. score, 48, 9)
+  for i = 1, hearts do
+    drawSprite(images.heart, { x = WIDTH - 8 - 36 * i, y = 4, w = 32, h = 32 })
+  end
+
+  -- draw title / game over overlay
+  if state ~= "play" then
+    love.graphics.setColor(0.12, 0.1, 0.18)
+    love.graphics.rectangle("fill", 120, 160, WIDTH - 240, 240)
+    love.graphics.setColor(1, 1, 1)
+  end
+  if state == "title" then
+    drawCentered("Coin Chase", 190, bigFont)
+    drawCentered("Collect the coins, and keep away from the slimes.", 270, font)
+    drawCentered("Arrow keys or WASD to move. Press Space to start.", 300, font)
+    drawCentered("Best: " .. best, 350, font)
+  elseif state == "over" then
+    drawCentered("Game over", 190, bigFont)
+    drawCentered("Coins: " .. score, 270, font)
+    drawCentered("Press Space to play again.", 300, font)
+    drawCentered("Best: " .. best, 350, font)
+  end
+end
+```
+
+</details>
 
 ## Next steps
 
@@ -1147,5 +1414,3 @@ Once you've got Coin Chase working, try messing with it before starting your own
 - **Drop power-ups.** Spawn an occasional extra heart or a short speed boost. You can use `cupid.after` from [cupid.lua](https://cupid.hackclub.com/docs/cupid) to reset the speed after a few seconds.
 
 Keep the [cupid.lua reference](https://cupid.hackclub.com/docs/cupid) and the [LÖVE wiki](https://love2d.org/wiki/Main_Page) handy while you experiment. The `cupid.lua` reference is also in the editor's **Docs** tab. Drop by [#cupid-help](https://hackclub.enterprise.slack.com/archives/C0CPBU1H4P4) on Slack whenever you want help or feedback.
-
-When you start a game of your own (this tutorial doesn't count!), click **Post devlog** in the editor as you build to share short updates and screenshots. Your first devlog creates the game's page, unlisted until you ship. When you're ready, click **Ship this version** on that page to earn coins toward prizes. Check the [FAQ](https://cupid.hackclub.com/#faq) to see what counts.

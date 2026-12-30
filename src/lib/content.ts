@@ -6,6 +6,7 @@ import { readdirSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import matter from 'gray-matter'
 import { z } from 'zod'
+import { HOME, SITE } from './site'
 
 const ROOT = 'src/content/docs'
 
@@ -63,6 +64,9 @@ const fields = z.object({
   parts: z
     .array(lesson.extend({ part: z.number().int().positive() }))
     .optional(),
+  // Set when this copy isn't the author's own version any more: the page says so under its title and links the original.
+  // "improved" has fixes and new steps; "rewritten" is mostly new text.
+  changed: z.enum(['improved', 'rewritten']).optional(),
   imported: z.boolean().optional(), // moved here from an older site or repo
   // Set to false on guides that are not a build (reference, tips, process, links): hides the "You built it!" card.
   finish: z.boolean().optional(),
@@ -83,7 +87,7 @@ const fields = z.object({
       icon: z.string().optional(), // small square picture for the sidebar and guide pages: /programs/<slug>/icon.png
       logo: z.string().optional(), // the program's wordmark for cards: /programs/<slug>/logo.webp
       art: z.string().optional(), // who made the logo, shown on the program page
-      // Where finished projects get submitted. Guides for a running program end with a button to it.
+      // Optional project submission URL for the program API.
       submit: z.url().optional(),
       // The program's Slack channel for questions: "Stuck?" on its guides opens it.
       help: z
@@ -152,7 +156,16 @@ export function readFolder<T extends z.ZodType>(root: string, schema: T) {
     throw new Error(`Some pages need fixing:\n  ${problems.join('\n  ')}`)
   return entries
 }
-const read = (): Entry[] => readFolder(ROOT, fields)
+// The API docs give addresses on workshops.hackclub.com. On a copy of the site that lives somewhere else (SITE_URL), they give
+// that copy's own, so an example you paste works.
+const ours =
+  /(?<=https:\/\/|`)workshops\.hackclub\.com(?=\/(?:api|guides|ysws|programs|covers|\?)|['"`])/g
+const read = (): Entry[] =>
+  readFolder(ROOT, fields).map(e =>
+    e.id.startsWith('docs/api') && SITE.origin !== HOME
+      ? { ...e, body: e.body.replace(ours, SITE.host) }
+      : e
+  )
 
 let all: Entry[] | undefined
 let byId: Map<string, Entry> | undefined

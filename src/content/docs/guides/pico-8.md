@@ -20,7 +20,7 @@ I consider Pico to be _the best_ way to introduce newcomers to coding because of
 
 ## Setup
 
-This workshop requires a copy of [Pico-8](https://www.lexaloffle.com/pico-8.php), which unfortunately costs \$15. The good news is that Pico is DRM-free, which means that one license can technically be shared with the whole club.
+You can use the free [PICO-8 Education Edition](https://www.pico-8-edu.com/) in your browser or the [desktop version](https://www.lexaloffle.com/pico-8.php). In the browser, type `save rain.p8` at the console to download your work.
 
 It is also strongly recommended that you download this wonderful cheatsheet:
 
@@ -57,7 +57,7 @@ A couple of basic pieces of information about Pico: there are three modes.
 
 ### Sprites
 
-Before we start coding we first need to take care of drawing the characters, or sprites, of our game. Go ahead and activate the editor mode and then click on the sprite editor tab. You can then use the various tools to draw a player and an object (like a rain drop) in 2 of the boxes. Feel free to play around with the various tools!
+Before we start coding we first need to take care of drawing the characters, or sprites, of our game. Go ahead and activate the editor mode and then click on the sprite editor tab. You can then use the various tools to draw a player and an object (like a rain drop) in slots 1 and 2 respectively. Slot 0 is the first box. Feel free to play around with the various tools!
 
 ![The sprite editor with a purple character](https://cdn.hackclub.com/01a28fee-530a-7f98-add9-af13ac217dbe/0sprite_editor.gif)
 
@@ -330,8 +330,8 @@ function _update()
  if x < 0 then
   x = 0
  end
- if x >= 127 - width then
-  x = 127 - width
+ if x >= 128 - width then
+  x = 128 - width
  end
 end
 ```
@@ -342,13 +342,13 @@ The issue with our current game is that it's still pretty boring, so let's add s
 
 ```lua
 raindrop1_x = 0
+raindrop1_y = 0
+
+raindrop2_x = 0
 raindrop2_y = 0
 
-raindrop1_x = 0
-raindrop2_y = 0
-
-raindrop1_x = 0
-raindrop2_y = 0
+raindrop3_x = 0
+raindrop3_y = 0
 ```
 
 but, as you can see, that takes up a lot of space and caps the amount of drops that we can create. In order to compactly store all of the drops we need a new value type: a table.
@@ -387,12 +387,15 @@ rain_coords = { {0, 32}, {3, 43}, {5, 21}, {6, 32} }
 This 'table of tables' approach improves our code by keeping all information in one place. But before we implement that, let's first change it so that we use the same approach in our code: that means replacing `x` and `y` with a single `coords` variable, and `width` and `height` with a `size` variable. Try that now.
 
 ```lua
+coords = {62, 105}
+size = {5, 6}
+
 function _update()
  if coords[1] < 0 then
   coords[1] = 0
  end
- if coords[1] >= 127 - size[1] then
-  coords[1] = 127 - size[1]
+ if coords[1] >= 128 - size[1] then
+  coords[1] = 128 - size[1]
  end
 end
 ```
@@ -420,7 +423,7 @@ function _draw()
 end
 ```
 
-The for loop in this example goes through `drops` and for every value in that table sets `drop` equal to the value. Since in this case that value is a coordinate pair, we then use it to draw a raindrop sprite in that location. We call `spr` with `2` because our raindrop sprite has that value in our spritesheet.
+The for loop in this example goes through `rain` and for every value in that table sets `drop` equal to the value. Since in this case that value is a coordinate pair, we then use it to draw a raindrop sprite in that location. We call `spr` with `2` because our raindrop sprite has that value in our spritesheet.
 
 ![The sprite editor with a blue raindrop](https://cdn.hackclub.com/01a28fee-62f1-74e7-a6c1-054139a538f5/9spritesheet_rain.png)
 
@@ -468,7 +471,7 @@ function _update()
 end
 ```
 
-The reason that we subtract `drop_size` from the width of the screen is for the same reason that we subtracted the player's width from the width of the screen when we were preventing them from going off - that helps us account for the fact that the coordinates actually refer to the top left corner of the droplet. If we allowed the droplet to spawn at 127 pixels then it would be almost entirely off-screen.
+The reason that we subtract `rain_size[1]` from the width of the screen is for the same reason that we subtracted the player's width from the width of the screen when we were preventing them from going off - that helps us account for the fact that the coordinates actually refer to the top left corner of the droplet. If we allowed the droplet to spawn at 127 pixels then it would be almost entirely off-screen.
 
 The reason we now spawn the droplets at a y of the negative droplet height rather than 0 is to give the illusion that the droplets are coming down from above the screen rather than spawning in it.
 
@@ -498,7 +501,7 @@ end
 
 Notice the new `frame` variable, which is important because it allows us to keep track of what the current frame is. As with rain speed, it is also a good idea to make rain frequency into a variable with `rain_freq`.
 
-There is one final thing that we need to do with the rain. The problem is that currently the list of drops will grow infinitely large, which can cause considerable lag. The solution is to remove drops from it once they reach a certain point, such as the bottom edge of the screen. We can use the `del` function, which accepts a table and item to remove. Go ahead and try to use this to automatically remove drops from our `drops` table, and then check your solution:
+There is one final thing that we need to do with the rain. The problem is that currently the list of drops will grow infinitely large, which can cause considerable lag. The solution is to remove drops from it once they reach a certain point, such as the bottom edge of the screen. We can use the `del` function, which accepts a table and item to remove. Go ahead and try to use this to automatically remove drops from our `rain` table, and then check your solution:
 
 ```lua
 function _update()
@@ -550,7 +553,7 @@ function _update()
  for drop in all(rain) do
   drop[2] += rain_speed
   if drop[2] >= 128 then
-    del(drops, drop)
+    del(rain, drop)
   end
 
   if collided(
@@ -601,7 +604,7 @@ Now we can initiate/reset `coords` by just creating a table with the appropriate
 
 ## Score
 
-The last thing that our game is missing is a way to reward the player, and a great way is to keep a score. In our case we already have a score - the frame count - so all we have to do is implement a way to show and store it. Showing it is easy - Pico provides the `print` function, which accepts a value and an x and y. Don't forget to put this call in the `_draw` function, as it won't work anywhere else.
+The last thing that our game is missing is a way to reward the player, and a great way is to keep a score. In our case we already have a score - the frame count - so all we have to do is implement a way to show and store it. Showing it is easy - Pico provides the `print` function, which accepts a value and an x and y. Put this call at the end of `_draw` so `cls()` doesn't erase your score.
 
 ```lua
 function _draw()
@@ -617,14 +620,14 @@ function reset()
  if frame > highscore then
   highscore = frame
  end
- coords = {0, 0}
- drops = {}
+ coords = {dcoords[1], dcoords[2]}
+ rain = {}
  frame = 0
 end
 
 function _draw()
- print(score, 10, 116)
- print(highscore, 10, 123)
+ print(frame, 10, 112)
+ print(highscore, 10, 118)
 end
 ```
 

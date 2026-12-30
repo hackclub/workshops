@@ -5,6 +5,7 @@ type: guide
 authors:
   - { name: "Anicetus" }
 source: "https://highway.hackclub.com/guides/beautiful-readmes"
+ysws: highway
 topics: ["Tools"]
 category: "Software"
 languages: ["Markdown", "HTML"]
@@ -14,7 +15,7 @@ finish: false
 imported: true
 ---
 
-Hello! This is Anicetus, and I'm writing this guide because I've been seeing a lot of ugly readmes out there. This guide assumes you know most of the features of Markdown, but that you haven't learned how to make it look _good_. If you're a noob to Markdown, check out [Taran's guide](https://highway.hackclub.com/guides/markdown)! For example, an ugly readme might look like this:
+Hello! This is Anicetus, and I'm writing this guide because I've been seeing a lot of ugly readmes out there. This guide assumes you know most of the features of Markdown, but that you haven't learned how to make it look _good_. If you're a noob to Markdown, check out [Taran's guide](/guides/markdown-files/)! For example, an ugly readme might look like this:
 
 <sub>hehe picking on taran today</sub>
 
@@ -61,7 +62,7 @@ Markdown supports a bunch of header sizes, but the only ones basically anybody u
 
 <img width="914" alt="Markdown headings from H1, the largest, to H6, the smallest" src="https://cdn.hackclub.com/01a29d45-b0dd-7b51-8ae9-f29026ae46b6/05239ea4-7432-4f58-99d5-ed817a711390.png" />
 
-H4 and smaller are really just excuses to be able to link to a particular part of a page, since you can get the same results just by bolding text.
+Use H4 for a subsection of an H3, and so on. Screen reader users can jump between headings, so save bold text for emphasis.
 
 You have to be careful, however, not to use headers too often. If you have sections of a readme that are quite small but need headers, consider using a smaller size, or simply adding more content between them. Having three H1 headers, each with a single sentence between them, will look lopsided and cluttered. But the more space you put between them, the more that big-small-big-small rhythm is smoothed out.
 
@@ -101,7 +102,7 @@ One thing I _don't_ recommend using is underline. It makes it look like your lin
 <sub>there is no in-between.</sub>
 ## The End
 
-Hopefully that helps! If you'd like to see a project where I used these tips and tricks, check out [the Printer Pi Pro.](https://github.com/invictus-anic3tus/Printer-Pi-Pro). It utilizes many of the things described above, but I admit much of the content in this guide was thought up in the moment.
+Hopefully that helps! If you'd like to see a project where I used these tips and tricks, check out [the Printer Pi Pro](https://github.com/invictus-anic3tus/Printer-Pi-Pro). It utilizes many of the things described above, but I admit much of the content in this guide was thought up in the moment.
 
 One last thing before I finish this up: if you have extensive documentation, I'd advise against putting it in the readme. Instead, make a docs folder, folders for each of your documented items, and readmes in each of those containing any information the user needs. Readmes are supposed to be relatively short and compact, and shouldn't be explaining the fourteen easy steps of exactly how to fix `ERROR: Line 32: function NobodyCares() is not defined in the current instance, or in any other ones neither`.
 

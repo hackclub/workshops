@@ -19,7 +19,7 @@ Hack Club is a global community full of amazing people, but how can we meet them
 
 ### Our data source
 
-To get our data we'll need a massive database of Hack Clubbers. The most accessible and up to date of which is the [Hack Club Scrapbook API](https://scrapbook.hackclub.com/about/). We can query [`/api/users`](https://scrapbook.hackclub.com/api/users) to get all of the users of the platform (which includes a lot of Hack Clubbers). 
+To get our data we'll need a massive database of Hack Clubbers. We'll use the [Hack Club Scrapbook API](https://scrapbook.hackclub.com/about/). We can query [`/api/users`](https://scrapbook.hackclub.com/api/users) to get a list of users (which includes a lot of Hack Clubbers).
 
 When we query that endpoint we get an array of JSON objects like this:
 
@@ -46,7 +46,7 @@ From this object, we can get my Scrapbook username (which we can use to identify
 
 ### Getting started
 
-You need [Node.js](/guides/place-to-code/#nodejs) on your own computer. Open a terminal in an empty folder and run:
+You need [Node.js](/docs/place-to-code/#nodejs) on your own computer. Open a terminal in an empty folder and run:
 
 ```sh
 npm init -y
@@ -186,7 +186,7 @@ export async function getServerSideProps() {
 
 This isn't doing anything at the moment, but that will change soon! For now, just take note that we return an JSON object called `props` that we can use in our page.
 
-Next up, let's try out fetching data! Using the following snippet we're going to fetch all of the users on Scrapbook, convert the result into JSON and then log it to the console. Make sure you are editing your function, not creating a new one.
+Next up, let's try out fetching data! Using the following snippet we're going to fetch a list of users on Scrapbook, convert the result into JSON and then log it to the console. Make sure you are editing your function, not creating a new one.
 
 ```javascript
 export async function getServerSideProps() {
@@ -256,7 +256,7 @@ Let's get started by changing `sampoder` to `{props.user.username}` in our `h1` 
 
 Now we need to change the links to use our variables. This is a bit more of a challenge, we're going to want to replace `{"https://hackclub.slack.com/team/USNPNJXNX"}` with `{"https://hackclub.slack.com/team/" + props.user.slackID}` to get the Slack link to work. Knowing that our Scrapbook username is `props.user.username`, can you do the same for the Scrapbook link?
 
-At the moment your code inside `main` should look like:
+Some users don't have a Slack ID. `props.user.slackID &&` only shows that card when we have one. Here's the updated code inside `main`.
 
 ```javascript
 <img src={props.user.avatar} className={styles.avatar} />
@@ -264,13 +264,13 @@ At the moment your code inside `main` should look like:
   Meet <span className={styles.accent}>@{props.user.username}</span>
 </h1>
 <div className={styles.grid}>
-  <a
+  {props.user.slackID && <a
     href={"https://hackclub.slack.com/team/" + props.user.slackID}
     className={styles.card}
   >
     <h3>Message them on Slack &rarr;</h3>
     <p>They're on the Hack Club Slack, just like you (I hope)!</p>
-  </a>
+  </a>}
 
   <a
     href={"https://scrapbook.hackclub.com/" + props.user.username}
@@ -303,7 +303,7 @@ No peeking, the solution is:
 ```javascript
 {props.user.website && (
   <a
-    href={props.user.website}
+    href={/^https?:\/\//i.test(props.user.website) ? props.user.website : 'https://' + props.user.website}
     className={styles.card}
   >
     <h3>Visit their website &rarr;</h3>
@@ -334,7 +334,7 @@ In our case we want to add this (↓) code just below the line where we fetch ou
 users = users.filter(u => u.maxStreaks > 0)
 ```
 
-Try reloading, we shouldn't get any more inactive people and bots!
+Try reloading! Everyone we pick now has a posting streak, though that doesn't guarantee they're still active.
 
 Our site is basically there! I hope you're feeling proud because now it's time to take credit for the site :D
 
@@ -349,5 +349,3 @@ Not sure where to go, here a few examples of next steps:
 * Some people have their own style for their Scrapbook, in `cssURL`. Could you use it to make each profile more personal?
 * Want to get a specific user? Let people choose one by adding a username to the URL. `https://scrapbook.hackclub.com/api/users/sampoder` gives you one person.
 * What more data could we get? That last address has their posts in it too!
-
-Make something cool? Awesomeeee!!!! Share it on [#ship](https://hackclub.slack.com/archives/C0M8PUPU6/) in the Slack and tag me with [@sampoder](https://hackclub.slack.com/archives/DT08DHJKF/)!

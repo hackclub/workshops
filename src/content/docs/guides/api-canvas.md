@@ -11,7 +11,8 @@ languages: ["JavaScript", "JSON"]
 difficulty: intermediate
 time: "1 hour"
 imported: true
-last_checked: "2026-12-27"
+last_checked: 2026-12-30
+changed: improved
 ---
 ![15-second gif of a simple website being changed beyond recognition](https://cdn.hackclub.com/01a29d45-c954-7569-869a-782de5b15ded/hc-api-workshop-demo.gif)
 
@@ -37,7 +38,7 @@ If this doesn't quite make sense to you right now, don't worry about it—you'll
 
 # Getting started
 
-Start with an empty project: [Set up a Node.js project](/guides/place-to-code/#nodejs), in your browser or on your own computer. Then add the two packages we'll use, by running this in the terminal:
+Start with an empty project: [Set up a Node.js project](/docs/place-to-code/#nodejs), in your browser or on your own computer. Then add the two packages we'll use, by running this in the terminal:
 
 ```sh
 npm install express socket.io
@@ -132,7 +133,7 @@ In the terminal, run `node index.js`. The server starts up. If you open `http://
 
 ## Serving HTML
 
-Before the line that starts with `http.listen` line but after the line that starts wtih `const http`, add:
+Between `const http` and `http.listen`, add the following.
 
 ```js
 app.get('/', (req, res) => {
@@ -152,7 +153,7 @@ If you take a look at your sidebar, you'll see that your project contains a fold
 
 Here's where things get a little bit confusing: while all of these files look like they're in the same place, they're actually running in different places at different times. All of the code in `index.js` runs on a server, while all of the code in the files in `views` and `public` run in your browser. It may look like we're making a website here, but we're actually making a web app running on a server that loads a website. When you visit the website where your server is hosted, your web browser sends a web request to the server, and in response the server sends back HTML and CSS that your browser loads.
 
-This is a difficult concept to wrap your head around initially, so if you don't understand, _you're not alone._ But if you don't understand, please make sure to ask your club leader to clarify this concept for you right now—the rest of this workshop will assume that you understand it, and it will be very confusing for you if you don't.
+This is a difficult concept to wrap your head around initially, so if you don't understand, _you're not alone._ The short version: `index.js` runs on the server, everything in `views` and `public` runs in the browser. Keep that in mind, because the rest builds on it.
 
 ## Serving CSS and JavaScript
 
@@ -213,7 +214,7 @@ We need to open a line of communication between the server and the client. Lucki
 
 This workshop won't be diving deep into how websockets work—that's for a whole other workshop!—but basically, websockets open a wormhole between the server and the client, making it easy to quickly send data between them.
 
-Start by importing `socket.io` at the beginning of the file.
+Start by importing `socket.io`. Replace the first three lines of `index.js` with these four.
 
 ```js
 const express = require('express')
@@ -222,7 +223,7 @@ const http = require('http').Server(app)
 const io = require('socket.io')(http)
 ```
 
-Then, under the function that starts with `app.get('hello')`, add:
+Then, under the function that starts with `app.get('/hello')`, add:
 
 ```js
 app.get('/emojis', (req, res) => {
@@ -282,7 +283,7 @@ app.post('/background', (req, res) => {
   io.emit('background', {
     color: req.body.color
   })
-  res.status(200).send('Background color changed to ' + req.body.color)
+  res.type('text').send('Background color changed to ' + req.body.color)
 })
 ```
 
@@ -314,10 +315,66 @@ Press <kbd>Enter</kbd>, and you should notice that the background of your websit
 
 _Try some other colors! Google "random html color" and swap the "color" value out._
 
+Something doesn't work? Compare your files with these.
+
+<details>
+<summary>The whole index.js</summary>
+
+```js
+const express = require('express')
+const app = express()
+const http = require('http').Server(app)
+const io = require('socket.io')(http)
+
+app.use(express.static('public'))
+app.use(express.json())
+
+app.get('/hello', (req, res) => {
+  res.status(200).send('Hi there!')
+})
+
+app.get('/emojis', (req, res) => {
+  io.emit('emojis')
+  res.status(200).send('Emojis are raining!')
+})
+
+app.post('/background', (req, res) => {
+  io.emit('background', {
+    color: req.body.color
+  })
+  res.type('text').send('Background color changed to ' + req.body.color)
+})
+
+app.get('/', (req, res) => {
+  res.sendFile(__dirname + '/views/index.html')
+})
+
+http.listen(3000)
+```
+
+</details>
+
+<details>
+<summary>The whole public/script.js</summary>
+
+```js
+let socket = io()
+
+socket.on('emojis', () => {
+  makeItRain()
+})
+
+socket.on('background', (data) => {
+  document.body.style.backgroundColor = data.color
+})
+```
+
+</details>
+
 # Next Steps
 
 This is a great start! But your website is still in one piece! It's up to you to figure that out, and make this entirely your own!
 
-Spend the rest of the meeting writing your own unique API endpoints that do crazy things. By the end of the meeting, your website should look totally different than how it looks like right now, and it should also look different from the websites of the others in the meeting with you.
+Write your own unique API endpoints that do crazy things: flip the page, make the heading grow, swap the text for something silly. When you're done, your website should look totally different than how it looks right now.
 
 Ready? Go!

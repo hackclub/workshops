@@ -11,7 +11,7 @@ license: MIT
 topics: ["Tools", "Hardware"]
 category: "Hardware"
 difficulty: beginner
-time: "30 minutes"
+time: "15 minutes"
 imported: true
 finish: false
 ---
@@ -28,16 +28,16 @@ Always point ground symbols down, and power symbols up! If you are really space 
 Put pull-up resistors above the line that you want to connect, and pull-down resistors below the line.  
 ![Do this: pull-up resistors above the line and pull-down resistors below it. Not this: the other way round](https://cdn.hackclub.com/01a29051-49c5-704d-8b19-b30d25b6794c/rescue)
 
-## Lables
+## Labels
 
-### Dont leave them hanging
+### Don't leave them hanging
 
-Don't leave labels hanging in thin air, always have a line beneath them.  
+Don't leave labels hanging in thin air. Snap the label's connection point to the wire so it actually names that net.
 ![Do this: a label that sits on a wire. Not this: a label floating in the air](https://cdn.hackclub.com/01a29051-595f-7da3-9893-f096c618da2c/rescue)
 
 ### "Naming" labels VS "Connecting" labels
 
-If you labels aren't just for naming, and they connect to somewhere else in the schematic, then make them a separate line to signify that they go somewhere else in the schematic.  
+If a label connects to another part of the schematic, put it on a short branch of its own so it's easy to spot.
 ![Left: a labelled line that leaves the circuit. Right: a label on a wire inside the circuit](https://cdn.hackclub.com/01a29051-761c-7753-8b98-fcd774698ad2/rescue)
 
 ## Placing symbols next to each other
@@ -53,16 +53,16 @@ If you have a microcontroller and want to connect multiple pins together you sho
 ## Data flows from left to right in a schematic
 
 So if you have some inputs, you put those on the left, and if you have some outputs, you put them on the right, and the processing in the middle.  
-_The image form the next section is also good for this section, so look at that_
+_The image from the next section is also good for this section, so look at that_
 
-## Break up you schematic into blocks
+## Break up your schematic into blocks
 
-You should break up our schematics into blocks based on their function, for example you should have a power block, adc block, etc. If you run out of space on one sheet, you could split you schematic up into multiple pages/sheets, but don't overdo it, its also bad if your schematic is to segmented.  
+Group the parts by what they do. For example, give the power supply its own block and the ADC another. If you run out of space on one sheet, split your schematic across a few sheets, but don't overdo it!
 ![A schematic split into labelled boxes, such as power, USB input and FPGA control](https://cdn.hackclub.com/01a29051-ad79-7bd6-91af-1aa9fe706bfb/rescue)
 
 ## Place decoupling capacitors next to what they decouple
 
-Don't put them at the other side of the schematic, put them close to what to they decouple.
+Don't put them at the other side of the schematic, put them close to what they decouple.
 
 ### Do this
 

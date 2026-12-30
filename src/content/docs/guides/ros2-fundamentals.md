@@ -13,7 +13,7 @@ topics: ["Hardware", "Terminal"]
 category: "Robotics"
 order: 3
 languages: [Bash, Python]
-difficulty: beginner
+difficulty: intermediate
 time: "1 hour"
 imported: true
 finish: false
@@ -46,7 +46,7 @@ The source command changes the current shell. It does not install new files or a
 
 ## 2. Run two nodes
 
-A **node** is a running program. A Python file on disk is not a node until a process is running.
+A **node** is a participant in the ROS graph. A running program can contain one or more nodes.
 
 Read the official [Understanding ROS 2 nodes tutorial](https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html). Focus on ros2 run, ros2 node list, and ros2 node info.
 
@@ -79,7 +79,7 @@ You should see /talker and /listener while those processes are running. Stop the
 
 Read the official [Understanding ROS 2 topics tutorial](https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html). Focus on listing, echoing, checking types, and checking rates. You can skip rqt_graph if it is not installed.
 
-Start the talker again if you stopped it, then run:
+Start the talker again if you stopped it. In another terminal, run the commands one at a time. Press Ctrl+C to stop `echo` before starting `hz`, then Ctrl+C again to stop `hz`.
 
 ~~~bash
 source /opt/ros/jazzy/setup.bash

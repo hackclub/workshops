@@ -7,10 +7,12 @@ authors:
 source: "https://github.com/hackclub/campfire-overdrive/blob/main/platformer/index.html"
 topics: [Games]
 languages: ["GML"]
+ysws: campfire
 difficulty: beginner
 time: "2 hours"
 finish: false
 imported: true
+changed: improved
 ---
 
 ## heidi jump!
@@ -47,7 +49,7 @@ to make a sprite, right click on the blank space in the **Asset Browser** and cl
 
 (you can call it whatever you want, but i promise this naming scheme makes things super easy)
 
-now, you can import your sprite! normally you should make your own sprite but i made one for you this time. you can just hit **Import** and select the player sprite from my asset pack from the last slide. make sure to click yes in the popup!
+now, you can import your sprite! normally you should make your own sprite but i made one for you this time. you can just hit **Import** and select the player sprite from the asset pack you downloaded earlier. make sure to click yes in the popup!
 
 notice that each of these sprites are 16x16 pixels. generally, pixel art is done on a grid, where each sprite is either 16x16 pixels or 32x32 pixels. this makes everything look neat and super easy to work with.
 
@@ -71,9 +73,9 @@ create a new folder for **Objects**, and right click on the folder and select **
 
 here, you can create **Events** to add code your objects, but we can deal with that later.
 
-finally, go back and do it all again for the platform, spikes, and flag, creating sprites and objects for each one. make sure to import the sprites and attach them to objects!
+finally, go back and do it all again for the platform, spikes, and flag, naming their objects **oPlatform**, **oSpikes**, and **oFlag**. make sure to import the sprites and attach them to objects!
 
-see the pictures on the right for how it should look when completed
+see the pictures below for how it should look when completed
 
 (double click on an object/sprite in the asset browser to open it)
 
@@ -95,7 +97,7 @@ to make sure your game scales correctly, in the **Inspector** on the left, scrol
 
 (not the **Viewport Properties**!)
 
-you should also change the grid size in the top right corner of the room editorto 16x16 so the objects snap to the grid. (check the image on the right)
+you should also change the grid size in the top right corner of the room editor to 16x16 so the objects snap to the grid.
 
 now, make a level! you can drag in the objects from the asset browser into the room, or after selecting an object you can hold alt and click and drag to paint an object into the room. here’s what i made ->
 
@@ -187,7 +189,7 @@ then, go to **Parent** and add **oPlatform** as a child object
 
 ## collisions
 
-now go back to the **Step** event in **oPlayer** and add this code to let her jump and collide with platforms:
+now go back to the **Step** event in **oPlayer** and add this code just before `x += x_speed;` to let her jump and collide with platforms.
 
 ```
 if (place_meeting(x, y + 1, oSolid)) { // if heidi is on the ground
@@ -233,7 +235,7 @@ if (y > room_height or y < 0 or x > room_width or x < 0) { // if the player is o
     room_restart(); 
 }
 ```
-also, lets make heidi face the direction she's going by adding these lines:
+also, lets make heidi face the direction she's going! replace the left and right arrow checks near the start of the **Step** event with these lines.
 
 ```
 if keyboard_check(vk_right) {
@@ -250,12 +252,119 @@ go to the sprite **sPlayer** and change the center to **Bottom Centre**
 
 ![The sprite editor with the origin set to Bottom Centre](https://cdn.hackclub.com/01a2b498-5ad1-72bc-84af-800814baa35e/sprite-center.png)
 
+## winning
+
+the flag doesn't do anything yet, so let's make it end the game!
+
+add one more variable to the **Create** event:
+
+```gml
+has_won = false;
+```
+
+at the very top of the **Step** event, stop everything once you've won, until someone presses R:
+
+```gml
+if (has_won) {
+    if (keyboard_check_pressed(ord("R"))) {
+        room_restart();
+    }
+    exit; // skip the rest of the Step event
+}
+```
+
+at the very bottom of the **Step** event, check for the flag:
+
+```gml
+if (place_meeting(x, y, oFlag)) {
+    has_won = true;
+}
+```
+
+now the message! in **oPlayer**, click **Add Event** and pick **Draw -> Draw GUI**. this event draws on top of the game:
+
+```gml
+if (has_won) {
+    draw_set_halign(fa_center);
+    draw_text(display_get_gui_width() / 2, 40, "you win! press R to play again");
+}
+```
+
+hit play and run to the flag. can you make it?
+
+something acting weird? here's all the code in **oPlayer**:
+
+<details>
+<summary>The whole Create event</summary>
+
+```gml
+x_speed = 0;
+y_speed = 0;
+walk_speed = 1;
+has_won = false;
+```
+
+</details>
+
+<details>
+<summary>The whole Step event</summary>
+
+```gml
+// you already won: wait for R to start again
+if (has_won) {
+    if (keyboard_check_pressed(ord("R"))) {
+        room_restart();
+    }
+    exit;
+}
+
+x_speed = 0; // reset horizontal speed
+y_speed += .5; // add gravity to y_speed
+
+// walk left and right
+if keyboard_check(vk_right) {
+    x_speed = walk_speed;
+    image_xscale = -1; // flip heidi's sprite so she faces right
+} else if keyboard_check(vk_left) {
+    x_speed = -walk_speed;
+    image_xscale = 1; // reset her sprite so she faces left
+}
+
+// jump from the ground
+if (place_meeting(x, y + 1, oSolid)) {
+    if (keyboard_check_pressed(vk_up)) {
+        y_speed = -10;
+    } else {
+        y_speed = 0;
+    }
+}
+
+move_and_collide(x_speed, y_speed, oSolid);
+
+// spikes restart the level
+if (place_meeting(x, y, oSpikes)) {
+    room_restart();
+}
+
+// so does leaving the room
+if (y > room_height or y < 0 or x > room_width or x < 0) {
+    room_restart();
+}
+
+// the flag wins the game
+if (place_meeting(x, y, oFlag)) {
+    has_won = true;
+}
+```
+
+</details>
+
 ## next steps
 
-so now what happens when the player reaches the flag?
+you've got a whole level you can win! what comes next? you could:
 
-they could get a win screen, go to another level, or watch a super epic cutscene
-
-there are so many possibilities! this guide was meant to be a short introduction to gamemaker, so this isn't a completed game
+- draw your own heidi
+- make a second room and call `room_goto_next()` at the flag
+- show a super epic cutscene when you win
 
 [Video of the result](https://raw.githubusercontent.com/hackclub/campfire-overdrive/main/platformer/assets/game.mp4)

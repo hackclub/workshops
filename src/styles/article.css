@@ -321,7 +321,8 @@ section.next .plate {
 .page-body .sl-markdown-content > table {
   display: block;
   overflow-x: auto;
-  width: calc(100% - 0.75rem);
+  width: max-content;
+  max-width: calc(100% - 0.75rem);
   margin-inline-start: 0.75rem;
   margin-block: 1.25rem;
   border-collapse: separate;

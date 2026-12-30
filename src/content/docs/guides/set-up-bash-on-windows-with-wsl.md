@@ -1,6 +1,6 @@
 ---
 title: "Set up Bash on Windows with WSL"
-description: "Install WSL so you can write and run Bash scripts on a Windows PC without a virtual machine."
+description: "Install WSL so you can write and run Bash scripts on a Windows PC without setting up a virtual machine yourself."
 type: guide
 authors:
   - { name: "Hack Club", github: "hackclub" }
@@ -10,8 +10,9 @@ ysws: bashed
 topics: [Terminal]
 category: "Start here"
 difficulty: beginner
-time: "30 minutes"
+time: "1 hour"
 imported: true
+changed: improved
 ---
 
 Learn how to set up WSL and build Bash scripts without having to run a Virtual Machine!
@@ -23,10 +24,10 @@ So you want to run and write Bash Scripts on Windows, but a Virtual Machine (VM)
 
 Happy that you're asking! WSL, also known as Windows Subsystem for Linux, is a Windows feature that lets you run a Linux environment on your Windows machine, without the need of a heavy virtual machine or dual booting. It lets you run Linux commands (including Bash scripts!), GUI apps (Windows 11 or 10 Build 19044 or newer), etc.
 
-WSL runs inside of a Hyper-V virtual machine. There's two version of WSL, WSL1 and WSL2. This guide will assume you are using the latest WSL2. You can read [here](https://learn.microsoft.com/en-us/windows/wsl/compare-versions) the difference between the two, and you can use:
-```
+WSL 2 runs Linux inside a lightweight virtual machine that Windows manages for you. WSL 1 works differently. This guide will assume you are using the latest WSL2. You can read [here](https://learn.microsoft.com/en-us/windows/wsl/compare-versions) the difference between the two, and you can use:
+
+```bash
 wsl --set-version <distro-name> 2
-    
 ```
 
 to upgrade a specific WSL distro to WSL2.
@@ -52,9 +53,9 @@ First, open a Windows CMD window as Administrator:
 ![Open CMD as Administrator](https://cdn.hackclub.com/01a2b495-398e-7c61-8eaa-a5bdffc5fea3/cmd-admin.png)
 
 In the command prompt that opens up, type the following command to verify if WSL isn't installed already:
-```
+
+```bash
 wsl.exe --list --verbose
-    
 ```
 
 If you get a message like the one in the screenshot below, that means that WSL isn't yet installed on your system, so you can safely press `CTRL+C`.
@@ -65,16 +66,16 @@ If you obtain a different message, like the one below, then that means that WSL 
 
 ![WSL installed but no distros](https://cdn.hackclub.com/01a2b495-4ee9-75a8-8c42-5baf66fa9f73/WSL-installed-no-distro.png)
 
-If you see a table with a distribution you want to use, skip to the first launch section.
+If you see a table with a distribution you want to use, launch it with `wsl -d Ubuntu` (use the name from your table) and skip to Step 4.
 
 ### Step 2: Installing WSL itself
 
 Now we can install the WSL feature itself. Usually you install WSL with the default provided Linux distribution (usually Ubuntu), but here I'll show you how to install it with no distribution so we can choose the one we will want to work with in the next step.
 
 Still in your Administrator command prompt, type:
-```
+
+```bash
 wsl --install --no-distribution
-    
 ```
 
 It will install the required components, so this may take a while. If everything goes well, the command should output:
@@ -86,9 +87,9 @@ You can now reboot!
 ### Step 3: Choosing a distribution
 
 Now that you have rebooted, check that everything works fine by opening an Administrator CMD and running again:
-```
+
+```bash
 wsl --list --verbose
-    
 ```
 
 You should get a message telling you that no distribution is currently installed, like shown below:
@@ -96,9 +97,9 @@ You should get a message telling you that no distribution is currently installed
 ![WSL installed but showing no distributions](https://cdn.hackclub.com/01a2b495-4ee9-75a8-8c42-5baf66fa9f73/WSL-installed-no-distro.png)
 
 As the message suggests, we can run:
-```
+
+```bash
 wsl --list --online
-    
 ```
 
 to list distributions that are available for download. It gives quite a long list:
@@ -113,34 +114,32 @@ I won't cover what each distribution is, but here's a quick breakdown of the imp
   * Arch Linux: a bleeding-edge distribution, less user-friendly than Debian-based distributions, but gets you the latest software by default. Uses the _pacman_ package manager.
   * Fedora: a bleeding-edge distribution, although more stable than Arch. Uses the _DNF_ package manager.
 
-
-
 For this guide we will stay with something simple (as we really don't need anything more than running Bash scripts) and we will take Ubuntu. If you prefer to use another distribution, that's your call, just make sure to use the correct package manager command when needed, as for the rest of this guide we will assume that you are using _apt_.
 
 When you're ready, you can run:
-```
-wsl --install <distribution name>
-    
+
+```bash
+wsl --install -d Ubuntu
 ```
 
-to install your chosen distro. Here I'm installing Ubuntu:
+Replace `Ubuntu` with the name from `wsl --list --online` if you chose another distro.
 
 ![Ubuntu installing](https://cdn.hackclub.com/01a2b495-68ad-7410-888d-7d9d567a549f/ubuntu-install.png)
 
 (You may get, like me, a message saying that nested virtualization isn't available. For some reasons it appears but if the installation continues then you're fine).  
 When this is done you'll get a prompt saying `Create a default Unix user account:`. Type the username that you wish to use inside of this WSL instance, then press `Enter`, then choose a password and confirm it.
 
-Opt out of the analytics by typing `n` then `Enter` and... we're in!
+If Ubuntu asks about analytics, choose your preference and press `Enter`.
 
 ![Ubuntu prompt](https://cdn.hackclub.com/01a2b495-736a-74b4-9f05-a33f34feace5/ubuntu-prompt.png)
 
 ### Step 4: Updating
 
 Now that we're inside of the system, the first thing we should do is updating. On Ubuntu (or any Debian-based systems), you can do so by running:
-```
+
+```bash
 sudo apt update
-    sudo apt upgrade -y
-    
+sudo apt upgrade -y
 ```
 
 This may take a while, so be patient! When the updates are done, you'll now have a fully up-to-date Linux environment!
@@ -152,9 +151,9 @@ If you ever close the previous window, you may (potentially) want to be able to 
 #### From PowerShell or CMD
 
 You can run:
-```
+
+```bash
 wsl --distribution <Distribution Name>
-    
 ```
 
 You can also alternatively add `--user <User Name>` to launch with a specific **existing** user of the WSL distro you're trying to launch.
@@ -178,9 +177,9 @@ We will see a few of the things that WSL can do in integration with Windows.
 ### Running GUI apps
 
 You can install GUI apps on WSL and see them in Windows! For example, let's install the GNU Image Manipulation Program (GIMP):
-```
+
+```bash
 sudo apt install gimp -y
-    
 ```
 
 After it's done installing, you can launch it from the WSL terminal with `gimp`:
@@ -191,7 +190,9 @@ It opens! What's even cooler is that it's now also available from the Windows St
 
 ![gimp in start menu](https://cdn.hackclub.com/01a2b495-a630-7977-aafd-33079042e51a/gimp-start-menu.png)
 
-(Do note that launching a WSL app from the menu may be slightly slow if your WSL Linux isn't already running as it will have to be started before the app will launch)
+:::note
+Launching a WSL app from the menu may be slightly slow if your WSL Linux isn't already running, as it will have to be started before the app will launch.
+:::
 
 One caveat, as [Microsoft's guide says](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps):
 
@@ -202,21 +203,21 @@ But normal apps should work fine, though.
 ### Accessing Windows files in WSL
 
 You can access your `C:` drive by going in the `/mnt/c` directory:
-```
+
+```bash
 cd /mnt/c
-    
 ```
 
 Your C drive content will appear here. You can also mount other NTFS mounted drives inside of WSL with:
-```
+
+```bash
 sudo mount -t drvfs <Drive Letter>: /mnt/<drive letter>
-    
 ```
 
 for example:
-```
+
+```bash
 sudo mount -t drvfs D: /mnt/d
-    
 ```
 
 ### Accessing Linux files from Windows
@@ -235,16 +236,16 @@ You'll be able to access all of it's subdirectories too, by clicking inside of t
 
 #### From PowerShell/CMD
 
-You can also access the WSL directories from PowerShell/CMD. You can do that by opening either of the two, and typing:
-```
+In PowerShell, use `cd` with the network path below. In Command Prompt, use `pushd` in place of `cd`, then `popd` to return.
+
+```bash
 cd \\wsl.localhost\<Name of your distro>
-    
 ```
 
 For example, for me, to access my home folder in my Ubuntu WSL:
-```
+
+```bash
 cd \\wsl.localhost\Ubuntu\home\hash-ak
-    
 ```
 
 But again, if you're trying to access something the normal WSL user doesn't have access to (for example `/root`) you'll get an access denied.
@@ -252,9 +253,9 @@ But again, if you're trying to access something the normal WSL user doesn't have
 ### Running Windows commands in WSL
 
 WSL lets you run Windows binaries inside of your WSL environment. For example, launching Windows' `Explorer.exe` inside of a directory in WSL, just run:
-```
+
+```bash
 explorer.exe .
-    
 ```
 
 ![explorer.exe opening WSL directory](https://cdn.hackclub.com/01a2b495-c650-7ca1-a9b5-c2e744a16dc4/explorer-exe.png)
@@ -265,9 +266,11 @@ You can do the opposite and run Linux commands on Windows! You just prefix the c
 
 ![ls in CMD](https://cdn.hackclub.com/01a2b495-d662-7429-9b2a-f4b025365c9d/wsl-ls.png)
 
-Do note that as for launching GUI apps from the Start Menu, if your WSL system is not running yet it can take some time before the commands run, even if it's a simple one.
+:::note
+As for launching GUI apps from the Start Menu, if your WSL system is not running yet it can take some time before the commands run, even if it's a simple one.
+:::
 
-It can also allow you to run Bash scripts from your Windows drive with `wsl bash .\<script in the local folder>`  
+It can also allow you to run Bash scripts from your Windows drive with `wsl bash ./helloworld.sh` if `helloworld.sh` is in your current folder.
 If the script act weirdly or complain about `\r` characters, read the next section!
 
 ## Problems you may encounter
@@ -279,9 +282,9 @@ If you ever try to run a Bash script you wrote inside of Windows (say from Notep
 Linux uses **LF** lines ending, which mean that for Linux a line ends when the `\n` control character is present. Meanwhile, in Windows, **CRLF** is used, which means that a line ends when both `\r` and `\n` is present. So when you run a file edited with a Windows tool inside of Linux, it detects the `\n` file but doesn't get what `\r` is, thus failing. Fixing this is very easy, though!
 
 First of all you can verify if a file has LF or CRLF line ending by running:
-```
+
+```bash
 file <path to the file>
-    
 ```
 
 inside of your WSL environment (or prefix it with `wsl` if you're inside of PowerShell, as mentioned in the above section).  
@@ -292,15 +295,15 @@ If you see something like this:
 then that means that you first need to convert it to LF.
 
 To do so, install `dos2unix` on your WSL system. On Ubuntu, simply run:
-```
+
+```bash
 sudo apt install dos2unix -y
-    
 ```
 
 When it's done installing, just run:
-```
+
+```bash
 dos2unix <path to the file to convert>
-    
 ```
 
 ![converting to LF](https://cdn.hackclub.com/01a2b495-f2af-741a-9e23-43beed359c4b/converting-to-unix.png)
@@ -309,7 +312,9 @@ You can verify again with the `file` command afterward:
 
 ![LF fixed](https://cdn.hackclub.com/01a2b495-fca7-7673-a2cd-728cc5460bfe/fixed-lf.png)
 
-Do note that at least from my testing, reopening the file with Notepad keeps the correct line ending, so you do not need to reconvert it each time.
+:::note
+At least from my testing, reopening the file with Notepad keeps the correct line ending, so you do not need to reconvert it each time.
+:::
 
 Some distros also ship `unix2dos`, which act like `dos2unix` but the other way around, if it's ever needed.
 
@@ -318,14 +323,14 @@ Some distros also ship `unix2dos`, which act like `dos2unix` but the other way a
 If you ever need to convert a path from WSL to Windows, or the opposite, WSL ships with a tool called `wslpath` which lets you easily convert one to another.
 
 For example, I want to convert the path to the script on my Windows desktop to WSL to be able to run it. I simply run:
-```
-wsl wslpath -ua "'C:\Users\Hash-AK\Desktop\helloworld.sh'"
-    
+
+```bash
+wsl.exe --exec wslpath -ua "C:\Users\Hash-AK\Desktop\helloworld.sh"
 ```
 
 ![wslpath convert Windows to Linux](https://cdn.hackclub.com/01a2b496-069c-7313-b606-5474fede7d6c/wslpath-ua-w2l.png)
 
-The quotes are needed so that neither PowerShell nor WSL strips the backslashes from the Windows path. `-ua` means "convert to Linux absolute path".
+Run that in PowerShell or CMD. `--exec` passes the path directly to `wslpath`. Double quotes keep paths with spaces together. `-ua` means "convert to Linux absolute path".
 
 To output Windows path from a Linux path, use `-w`:
 
@@ -338,19 +343,19 @@ Now that you have a fully working Linux environment, let's write a little wrappe
 First create a new text file on your (Windows) desktop. Call it whatever you want, I'll call mine `path-convert`.
 
 Open it with Notepad, and paste the following in it:
-```
+
+```bash
 #!/usr/bin/env bash
-    if [[ -z "${1:-}" ]]; then
-        echo "Usage: path-convert <path>" >&2
-        exit 1
-    fi
-    
-    if [[ $1 == *:* ]]; then
-        wslpath -ua "$1"
-    else
-        wslpath -wa "$1"
-    fi
-    
+if [[ -z "${1:-}" ]]; then
+    echo "Usage: path-convert <path>" >&2
+    exit 1
+fi
+
+if [[ $1 == *:* ]]; then
+    wslpath -ua "$1"
+else
+    wslpath -wa "$1"
+fi
 ```
 
 A quick breakdown of what it does:
@@ -360,8 +365,6 @@ A quick breakdown of what it does:
   * `$1 == *:*` verifies if the path contains the string `:` (which is the wrapper's way of knowing if it's a Windows path, like `C:\system\`), if it does it will run the Windows to WSL conversion command
   * Else, it will run the WSL to Windows command.
 
-
-
 Save the file, but make sure to choose "Save as type: All Files" and instead of `.txt` add `.sh` at the end of the file's name.
 
 Then, using `dos2unix`, convert it to an LF ending file.
@@ -369,25 +372,29 @@ Then, using `dos2unix`, convert it to an LF ending file.
 ![Converting to LF](https://cdn.hackclub.com/01a2b496-1e3f-73a3-b35a-1bd5b95f91a0/creating-script.png)
 
 Finally, to be able to call it from any directory in WSL, you need to add it to the `PATH` variable. You can do so by putting it in `/home/<your user>/.local/bin` (create the directory if it doesn't exist yet):
-```
-mv <path to the file on your desktop> ~/.local/bin/<name of the command without .sh at the end>
-    chmod +x ~/.local/bin/<name of the command>
-    
+
+```bash
+mkdir -p ~/.local/bin
+mv "/mnt/c/Users/YOUR_NAME/Desktop/path-convert.sh" ~/.local/bin/path-convert
+chmod +x ~/.local/bin/path-convert
+export PATH="$HOME/.local/bin:$PATH"
 ```
 
-Run the above commands from WSL. They move your script in `~/.local/bin`, then add the `x` permission bit, which let you execute it. Use `cp` instead of `mv` if you want to keep a copy of the script on your desktop.
+Run the above commands from WSL, replacing `YOUR_NAME` and the desktop path as needed. They move your script in `~/.local/bin`, then add the `x` permission bit, which let you execute it. Use `cp` instead of `mv` if you want to keep a copy of the script on your desktop.
 
 ![Add to PATH](https://cdn.hackclub.com/01a2b496-2a1c-72c7-96a6-159e3d841adc/add-path.png)
 
-Close your session then reopen it before trying to use your command
+If your distro doesn't add `~/.local/bin` to your path when you log in, add the `export PATH` line to `~/.bashrc` too.
 
-Now you can use your newly-created command by running: `<name you gave your script> <a path to convert>`
+Now you can use your newly-created command by running: `path-convert '/mnt/c/Windows'`
 
 ![It's working!](https://cdn.hackclub.com/01a2b496-34aa-7577-a392-7c0283d4b5f9/its-working.png)
 
 As you can see though, you need to quote Windows paths or else backslashes will get stripped.
 
-_(Do note that this wrapper is an example only and won 't cover all edge cases, like relative path. Feel free to make it better though!)_
+:::note
+This wrapper is an example only and won't cover all edge cases, like relative paths. Feel free to make it better though!
+:::
 
 ## Conclusion
 

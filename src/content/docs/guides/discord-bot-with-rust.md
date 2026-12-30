@@ -9,16 +9,17 @@ license: "CC BY-SA 4.0"
 topics: [Bots]
 languages: ["Rust"]
 difficulty: advanced
-time: "2 hours"
+time: "4 hours"
 thumbnail: "https://cdn.hackclub.com/01a28fe9-e06f-7622-b2c7-e8f1c71f8ba3/0poll-bot-example.gif"
 imported: true
+changed: improved
 ---
 
 Discord bots are cool, right? Haven't you ever wanted to make your own?
 
 Well, today we're going to do exactly that, but this time we're using Rust! We're going to build a Discord bot that allows you to setup polls, and updates counts in real-time!
 
-Depending on how well you know Rust from an intermediate to advanced level, this workshop could take anywhere from 40 minutes to an hour to complete. Don't let that scare you, though! You'll learn a lot of new concepts about how to structure complex applications in Rust along the way :)
+Depending on how well you know Rust from an intermediate to advanced level, this workshop takes about 4 hours, or less if you've built something with async Rust before. Don't let that scare you, though! You'll learn a lot of new concepts about how to structure complex applications in Rust along the way :)
 
 ## Prerequisites
 
@@ -184,7 +185,8 @@ impl EventHandler for Handler {
     println!("Single reaction remove");
 
     perform_reaction! { (ctx, ReactionEvent::Reaction(&removed_reaction)) |poll, number| {
-      poll.answerers[number.unwrap()] -= 1;
+      let votes = &mut poll.answerers[number.unwrap()];
+      *votes = votes.saturating_sub(1);
     }}
   }
 
@@ -247,6 +249,10 @@ async fn poll(ctx: &Context, msg: &Message, mut args: Args) -> CommandResult {
     .collect::<Vec<_>>();
   
   let answers_len = answers.len();
+  if !(2..=20).contains(&answers_len) {
+    msg.channel_id.say(&ctx.http, "Please give me 2 to 20 answers.").await?;
+    return Ok(());
+  }
   let poll = Poll {
     question: question,
     answerers: vec![0; answers_len],
@@ -309,15 +315,16 @@ async fn main() {
 
 ## Getting started
 
-[Install Rust](/guides/place-to-code/#rust) on your own computer, then make a project for the bot:
+[Install Rust](/docs/place-to-code/#rust) on your own computer, then make a project for the bot:
 
 ```sh
 cargo new polling-bot
+cd polling-bot
 ```
 
 You can replace `polling-bot` with whatever you want your program to be named. Open the new folder in your editor. All your code goes in `src/main.rs`, and `Cargo.toml` is where we'll add the Serenity library.
 
-The bot is online for as long as your program runs. To keep it online after you close your laptop, run it on a server that never sleeps, such as [Nest](/guides/nest-systemd/), Hack Club's free one.
+The bot is online for as long as your program runs. To keep it online after you close your laptop, run it on a server that never sleeps, such as [Nest](/guides/nest/), Hack Club's free one.
 
 ## Setting up a basic bot
 
@@ -327,27 +334,11 @@ Serenity is a Rust _crate_ (or library) that helps you write Discord bots in Rus
 
 ### Adding the bot token
 
-Now, we need to create a new bot in the [Discord Developer Portal](https://discord.com/developers/applications). Click "New Application" in the top right corner, highlighted in red here:
+In the [Discord Developer Portal](https://discord.com/developers/applications), click **New Application**. Give your bot a nice name (I'm using "Polling Bot" for this tutorial), then hit the create button!
 
-![Discord Developer Portal- New Application](https://cdn.hackclub.com/01a28fe9-ed0f-79b5-a836-896d4bad70cd/0inkedscreenshot_2020-11-19_discord_developer_portal_____api_docs_for_bots_and_developers_li.jpg)
+Discord creates a bot user for new applications automatically. Open **Bot** in the sidebar. If you want to, feel free to rename the bot's username or give it an avatar. I'm skipping that here since it's up to you to add your own creative touch ✨
 
-Give your bot a nice name (I'm using "Polling Bot" for this tutorial), then hit the create button!
-
-Now, go to the "Bot" section of your application, highlighted in red here:
-
-![Polling Bot- Bot section](https://cdn.hackclub.com/01a28fe9-ef99-7f33-b6a6-30474f8c6e90/0inkedscreenshot_2020-11-19_discord_developer_portal_____api_docs_for_bots_and_developers_1__li.jpg)
-
-Click the "Add Bot" button to enable the bot for this application, highlighted in red here:
-
-![Polling Bot, bot section- Add Bot button](https://cdn.hackclub.com/01a28fe9-f20f-7bf1-a545-63b75ba0bb39/0inkedscreenshot_2020-11-19_discord_developer_portal_____api_docs_for_bots_and_developers_2__li.jpg)
-
-If you want to, feel free to rename the bot's username or give it an avatar. I'm skipping that here since it's up to you to add your own creative touch ✨
-
-Alright, now that we've setup our bot, copy the bot's token by clicking the "Copy" button next to the token field, highlighted in light cyan here:
-
-![Polling Bot, bot section- Copy button next to Token field](https://cdn.hackclub.com/01a28fe9-f4c3-761f-9de7-412435883f40/0inkedscreenshot_2020-11-19_discord_developer_portal_____api_docs_for_bots_and_developers_3__li.jpg)
-
-Great, you've copied your token! If Discord doesn't show it, click "Reset Token" to get a new one.
+Under **Token**, click **Reset Token**, confirm and copy the new token while it's visible. Keep it private! Resetting it again will invalidate this one.
 
 While you're on this page, scroll down to "Privileged Gateway Intents" and turn on "Message Content Intent". Without it, your bot can't read the commands that people type.
 
@@ -372,27 +363,11 @@ dotenvy = "0.15"
 
 ### Inviting your bot to a server
 
-To invite your bot to a server, you'll need to go to the OAuth2 tab in your application (highlighted in green here):
+Open **Installation** in the sidebar. Enable **Guild Install** under **Installation Contexts** and choose **Discord Provided Link** under **Install Link**.
 
-![Polling Bot- OAuth2 section](https://cdn.hackclub.com/01a28fe9-fcde-7b09-806c-501bfa19fa88/0inkedscreenshot_2020-11-24_discord_developer_portal_____api_docs_for_bots_and_developers_li.jpg)
+In **Default Install Settings**, add the `bot` scope under **Guild Install**. Give the bot **View Channels**, **Send Messages**, **Read Message History** and **Add Reactions**. Save your changes.
 
-Next, select the "bot" scope for OAuth2, highlighted in pink here:
-
-![Polling Bot- OAuth2 section, "bot" scope](https://cdn.hackclub.com/01a28fe9-ff73-7cb0-906f-725be2449820/0inkedscreenshot_2020-11-24_discord_developer_portal_____api_docs_for_bots_and_developers_1__li.jpg)
-
-Then, scroll down and check these permissions we'll need (highlighted in orange in the picture):
-* View Channels (under General Permissions)
-* Send Messages (under Text Permissions)
-* Read Message History (under Text Permissions)
-* Add Reactions (under Text Permissions)
-
-![Polling Bot- OAuth2 section, permissions selected: View Channels, Send Messages, Read Message History, Add Reactions](https://cdn.hackclub.com/01a28fea-0235-72f1-8329-af153ae90e1a/0inkedscreenshot_2020-11-24_discord_developer_portal_____api_docs_for_bots_and_developers_2__li.jpg)
-
-Finally, copy the OAuth2 link, highlighted in brown here:
-
-![Polling Bot- OAuth2 section, "copy" button and OAuth2 URL highlighted](https://cdn.hackclub.com/01a28fea-04f6-7cf0-b649-b90c14cdd105/0inkedscreenshot_2020-11-24_discord_developer_portal_____api_docs_for_bots_and_developers_3__li.jpg)
-
-Paste it into your browser and invite your bot to a server for testing! (Preferably with other people to test the polling.) You'll need the "Manage Server" permission in order to invite the bot to a server.
+Copy the install link, open it in your browser and choose **Add to server**. Pick a test server where you have **Manage Server** permission and authorize the bot.
 
 ### A basic template
 
@@ -557,7 +532,7 @@ That's all of the details!
 
 </details>
 
-Run the bot to make sure that everything works. It may take a while to build at first but subsequent builds will be faster.
+Run `cargo run` from the folder containing `Cargo.toml`. Once the bot is ready, send `~ping` in a test channel. It should reply `Pong!`. Stop it with Ctrl+C before you run it again. It may take a while to build at first but subsequent builds will be faster.
 
 Now it's time to actually add polling to the bot!
 
@@ -707,10 +682,14 @@ Now let's get all the answers that the user provided:
     .collect::<Vec<_>>();   // 4) Collect all the arguments into a Vec<String>
 ```
 
-Let's count the total number of answers (we'll need this later):
+Let's count the answers. A poll needs at least two choices and Discord allows up to [20 different reactions](https://docs.discord.com/developers/topics/opcodes-and-status-codes) on a message.
 ```rust
 
   let answers_len = answers.len();
+  if !(2..=20).contains(&answers_len) {
+    msg.channel_id.say(&ctx.http, "Please give me 2 to 20 answers.").await?;
+    return Ok(());
+  }
 ```
 
 Now we can create our `Poll` struct with the data that we got:
@@ -976,6 +955,10 @@ async fn poll(ctx: &Context, msg: &Message, mut args: Args) -> CommandResult {
     .collect::<Vec<_>>();
   
   let answers_len = answers.len();
+  if !(2..=20).contains(&answers_len) {
+    msg.channel_id.say(&ctx.http, "Please give me 2 to 20 answers.").await?;
+    return Ok(());
+  }
   let poll = Poll {
     question: question,
     answerers: vec![0; answers_len],
@@ -1118,7 +1101,7 @@ Here, we're starting a new scope. This is very important because otherwise we wo
 <details>
 <summary>Deadlock? Why?</summary>
 
-~~Consider that in order to check if a key is present in a map, we only need read access to the map. However, to modify the map, we need write access. But we can only tell if we need to modify the map if we read the map first. Therefore, this scope will be the scope that holds read access to the map. If we don't need to write to it, we will early return from here. Otherwise, we will drop our read access so that later, we can take write access without deadlocking.~~
+Consider that in order to check if a key is present in a map, we only need read access to the map. However, to modify the map, we need write access. But we can only tell if we need to modify the map if we read the map first. Therefore, this scope will be the scope that holds read access to the map. If we don't need to write to it, we will early return from here. Otherwise, we will drop our read access so that later, we can take write access without deadlocking.
 
 Sound confusing? Let me try to illustrate with an example:
 ```rust
@@ -1281,13 +1264,14 @@ Inside the `impl` block where you defined the `ready` method on `Handler`, let's
 ```
 We're calling our `perform_reaction` macro defined above with the context, an event with reaction (the reaction we got) and a body which just increments the vote count for the given answer by one.
 
-We do pretty much the same thing for `reaction_remove`, but we are decrementing this time:
+We do pretty much the same thing for `reaction_remove`, but we subtract one this time. `saturating_sub` keeps the count at zero if we missed the original vote.
 ```rust
   async fn reaction_remove(&self, ctx: Context, removed_reaction: Reaction) {
     println!("Single reaction remove");
 
     perform_reaction! { (ctx, ReactionEvent::Reaction(&removed_reaction)) |poll, number| {
-      poll.answerers[number.unwrap()] -= 1;
+      let votes = &mut poll.answerers[number.unwrap()];
+      *votes = votes.saturating_sub(1);
     }}
   }
 ```
@@ -1309,7 +1293,7 @@ And for `reaction_remove_all`, we just iterate through each vote count and set i
 
 **YAY!! We did it!! You're finally done with your bot!**
 
-Let's go ahead and try out all of this new stuff by running the bot again. You should be able to add and remove reactions, having the message update as you do so. Additionally, if you try removing all reactions, it should update properly as well.
+Let's go ahead and try out all of this new stuff by running the bot again. Send `~poll "Where should we meet?" "The park" "The library"` in your test channel. You should be able to add and remove reactions, having the message update as you do so. Additionally, if you try removing all reactions, it should update properly as well.
 
 ![You did it! Congratulations! GIF](https://cdn.hackclub.com/01a2b487-f7f1-7995-8c4c-22ff93254ba5/giphy.gif)
 
@@ -1324,6 +1308,6 @@ There are many ways to improve and hack on this project further. Here are 3 exam
 
 Here are some links if you'd like to learn more about writing Discord bots with Serenity:
 * [Serenity docs](https://docs.rs/serenity)
-* [Tokio docs](https://docs.rs/tokio/0.2.23/tokio/index.html)
+* [Tokio docs](https://docs.rs/tokio/1/tokio/)
 * [Discord developer docs](https://discord.com/developers/docs/intro)
 * [Rust Book chapter 4, ownership](https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html)

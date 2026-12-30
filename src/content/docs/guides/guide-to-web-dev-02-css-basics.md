@@ -6,7 +6,7 @@ category: "Start here"
 order: 2
 languages: [CSS]
 difficulty: beginner
-time: "1 hour"
+time: "45 minutes"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/02-css-basics.md
 license: none
 ---
@@ -116,7 +116,7 @@ Classes are useful when several elements should share a style. One element can h
 
 ### Step 5: Style one element with an id
 
-An **id** is a name you give to one element. It should be used only once on a page. An id selector starts with `#`. Add this to the body:
+An **id** is a name you give to one element. It should be used only once on a page. An id selector starts with `#`. Put this just after the opening `<body>` tag, before the `<h1>`.
 
 ```html
 <div id="header">Site header</div>
@@ -128,12 +128,13 @@ Add this rule to `style.css`:
 #header {
   position: sticky;
   top: 0;
+  background: white;
 }
 ```
 
 The `position: sticky` property keeps the element on screen while you scroll. `top: 0` tells it to stick to the top of the window.
 
-**You should see:** on a short page, nothing moves. Add enough text to make the page scroll. Then the header stays at the top while you scroll.
+**You should see:** on a short page, nothing moves. Add enough text below the header to make the page scroll. Then the header stays at the top while you scroll.
 
 An id should be unique within the page. Use it when code or a link needs to identify one particular element; use a class when a style should apply to a group. Sticky positioning needs room to scroll and can be limited by a parent container, so it is fine if this short example seems unchanged.
 
@@ -196,11 +197,11 @@ Flexbox affects the direct children of `.layout`. The `gap` belongs to the conta
 }
 ```
 
-css normally follows the HTML order. Use `justify-content` to distribute items along the main direction (a row by default), and `align-items` to line them up across it. Try `justify-content: space-between` and `align-items: center` and observe which direction each changes.
+CSS normally follows the HTML order. Use `justify-content` to distribute items along the main direction (a row by default), and `align-items` to line them up across it. Try `justify-content: space-between` and `align-items: center` and observe which direction each changes.
 
 ## Worked example
 
-Here is the whole page with everything together.
+Here is the page with the heading, paragraph, and flexbox cards together.
 
 `index.html`:
 
@@ -255,4 +256,4 @@ p {
 
 - Change the colors, sizes, and gaps, and reload to see each change.
 - Try the flexbox properties `justify-content`, `align-items`, and `flex-wrap` on `.layout`. They control how the items line up and wrap.
-- Next up: [JavaScript Basics](/guides/guide-to-web-dev-03-javascript-basics/) to make the page interactive. For a complete HTML and CSS project, continue with the [two-file website](/guides/pixl-130-first-site/).
+- Next up: [JavaScript Basics](/guides/guide-to-web-dev-03-javascript-basics/) to make the page interactive. For a complete HTML and CSS project, continue with the [Personal Website workshop](/guides/personal-website/).

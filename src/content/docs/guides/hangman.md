@@ -10,10 +10,11 @@ license: "CC BY-SA 4.0"
 topics: [Games]
 category: "Games in the terminal"
 languages: ["Java"]
-difficulty: beginner
+difficulty: intermediate
 time: "1 hour"
 thumbnail: "https://cdn.hackclub.com/01a28feb-c757-729d-abbf-8c0d55adef6a/0screen_shot_2020-11-18_at_5.48.30_pm.png"
 imported: true
+changed: improved
 ---
 
 ![screenshot of extension 1: hangman with gallows](https://cdn.hackclub.com/01a28feb-c757-729d-abbf-8c0d55adef6a/0screen_shot_2020-11-18_at_5.48.30_pm.png)
@@ -23,7 +24,7 @@ All of us have played hangman before, the classic game where one person tries to
 A basic understanding of Java and general concepts like conditionals and loops will make this workshop easier, but anyone who is willing to learn along the way can join along!
 
 ## Part 1: Getting Started
-Let's start coding! [Set up a Java project](/guides/place-to-code/#java) first. It takes a few minutes, and gives you a `Main.java` file and a terminal to run it in.
+Let's start coding! [Set up a Java project](/docs/place-to-code/#java) first. It takes a few minutes, and gives you a `Main.java` file and a terminal to run it in.
 
 ## Part 2: The Man Class
 For our hangman game, we will be creating two classes, one of them being a Man class. We could squeeze all the code into a single class, but we find separating the code into two classes to be easier. The Man class will be handling everything related to the hangman, such as the drawing of the hangman, and keeping track of whether it’s dead or alive.
@@ -159,7 +160,7 @@ If we just look at the `case 1:` segment of the code: our code is basically sayi
 
 ## Part 3: Trying out the Man Class
 
-Believe or not, we’re done with the Man class! Before moving onto building the hangman game, let’s test out the hangman first and see if it is printed out correctly. All the test code will be in the main() method because all Java code is run in the main() method. 
+Believe or not, we’re done with the Man class! Before moving onto building the hangman game, let’s test out the hangman first and see if it is printed out correctly. We'll use a `main()` method in `Man` just for this test.
 
 The following code can be added to the bottom of the `Man` class.
 
@@ -175,7 +176,7 @@ public static void main(String[] args) {
 
 By running `Man m = new Man()`, we are calling the constructor we previously wrote to create a `Man` object and assigning it to the variable `m`. We can then test the man's functionality using a for loop, and hanging the man until he is dead. 
 
-Let's try out our Man class. Java is a compiled language: a program first has to be turned into machine code before it can run, and the Java compiler does that. Type `javac Man.java` into the terminal to compile your Man class.
+Let's try out our Man class. The Java compiler turns our code into bytecode for the Java Virtual Machine. Type `javac Man.java` into the terminal to compile your Man class.
 
 This makes a `Man.class` file next to your code.
 
@@ -195,7 +196,7 @@ First off, we want to print a welcome message, just so people know they are play
 System.out.println("Welcome to the ASCII Version of Hangman!");
 ```
 
-Now you’re probably asking how the game knows what word you choose. The console actually has many useful functions for this. First, we want to create a `Console` object and make that `Console` object read in a password which hides the word when typing. Then, we want to store that password into an Array of characters and convert each letter into uppercase using a `for` loop just so it is easier to read when we print out the letters later on.
+Now you’re probably asking how the game knows what word you choose. The console actually has many useful functions for this. First, we want to create a `Console` object and make that `Console` object read in a password which hides the word when typing. Run this in a terminal so `System.console()` is available. Then, we want to store that password into an Array of characters and convert each letter into uppercase using a `for` loop just so it is easier to read when we print out the letters later on.
 
 ```java
 Console c = System.console();
@@ -244,7 +245,7 @@ Ok, now we’re officially ready. Let’s think about the game of hangman for a 
 
 - Someone guesses a letter.
 - If it’s right, then you replace all the letters of the word that corresponds to the correctly guessed letter. If it’s wrong, then you hang the man once.
-- Once all the letters are guessed, they win; otherwise, you win. We can carry over this logic to Java and use a `while` loop.
+- Player 2 wins by guessing all the letters before the sixth wrong guess. Otherwise, Player 1 wins. We can carry over this logic to Java and use a `while` loop.
 - Each iteration of the `while` loop is a turn for the game, carrying out different actions based on the guessed letter.
 - The while loop should only be run when the man is alive, so we set our condition to `m.isAlive()`.
 
@@ -264,11 +265,13 @@ for (int i = 0; i < puzzle.length; i++) {
 System.out.println(); //Line of space 
 ```
 
- Using the scanner we created earlier, we also need to accept the first character of what the user types in and store that to a variable. So even if the user types in a whole word like “ship,” the character ‘s’ will be assigned to the variable. 
+Using the scanner we created earlier, take the first character of what the user types. Even if they type a whole word like “ship,” the first character becomes ‘S’. Pressing Enter without a guess starts the turn over.
 
 ```java  
 System.out.print("Please guess a letter: ");
-char guess = s.nextLine().toUpperCase().charAt(0);
+String input = s.nextLine();
+if (input.isEmpty()) continue;
+char guess = Character.toUpperCase(input.charAt(0));
 ```
 
 Tip: it’s always helpful to name variables to what they actually represent. Code can get extremely confusing if x’s and y’s and everything.
@@ -319,16 +322,135 @@ Guess what, we’re actually done with the game logic! The game can now be playe
 
 Outside the while loop, we need to print out different victory messages according to the status of the man. If the man is still alive, then the word has been guessed correctly and Player 2 wins. If the man is dead, that means Player 2 failed to guess the word, so Player 1 wins. This can be done using an if-else statement.
 
-Add the following code outside of the `while` loop, but still in the `Main` class.
+Add the following code outside of the `while` loop, but still inside the `main` method in `Main.java`.
 
 ```java
 if (m.isAlive()) System.out.println("Success!  Player 2 wins!");
 else System.out.println("Game over!  Player 1 wins!");
 ```
 
-Now we’re done! Try running it by clicking the big green Run button at the top. Go grab a friend or a parent, and see who wins in your very own hangman game! One quick note, when you type in the secret word, you will need to hit “enter” for the Console to register your word.
+Now we’re done! In your terminal, run `javac *.java` and then `java Main`. Go grab a friend or a parent, and see who wins in your very own hangman game! One quick note, when you type in the secret word, you will need to hit “enter” for the Console to register your word.
 
 ![screenshot of hangman game with the word "hackclub"](https://cdn.hackclub.com/01a28feb-d3de-753c-88cf-df7198a6e905/0screen_shot_2020-11-18_at_5.32.09_pm.png)
+
+Something doesn't work? Compare your files with these.
+
+<details>
+<summary>The whole Man.java</summary>
+
+```java
+public class Man {
+  static final int MAX_INCORRECT = 6;
+  int numIncorrect;
+  char[] body;
+
+  public Man() {
+    body = new char[] {' ', ' ', ' ', '\n', ' ', ' ', ' ', '\n', ' ', ' ', ' ', '\n'};
+    numIncorrect = 0;
+  }
+
+  public boolean isAlive() {
+    return numIncorrect < MAX_INCORRECT;
+  }
+
+  public String toString() {
+    return new String(body);
+  }
+
+  public void hang() {
+    numIncorrect++;
+    switch(numIncorrect){
+      case 1:
+        body[1] = 'O';
+        break;
+      case 2:
+        body[5] = '|';
+        break;
+      case 3:
+        body[4] = '\\';
+        break;
+      case 4:
+        body[6] = '/';
+        break;
+      case 5:
+        body[8]='/';
+        break;
+      case 6:
+        body[10] = '\\';
+        break; 
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+<summary>The whole Main.java</summary>
+
+```java
+import java.io.Console;
+import java.util.Scanner;
+
+public class Main {
+  public static void main(String[] args) {
+    System.out.println("Welcome to the ASCII Version of Hangman!");
+
+    Console c = System.console();
+    char[] letters = c.readPassword("Please enter a secret word: ");
+    for(int i=0; i<letters.length; i++) {
+      letters[i] = Character.toUpperCase(letters[i]);
+    }
+
+    char[] puzzle = new char[letters.length];
+    for(int i = 0; i < puzzle.length; i++) {
+      puzzle[i] = '_';
+    }
+
+    Man m = new Man();
+    Scanner s = new Scanner(System.in);
+
+    while (m.isAlive()) {
+      System.out.println("Puzzle to solve: ");
+      for (int i = 0; i < puzzle.length; i++) {
+        System.out.print(puzzle[i] + " ");
+      }
+      System.out.println(); //Line of space 
+
+      System.out.print("Please guess a letter: ");
+      String input = s.nextLine();
+      if (input.isEmpty()) continue;
+      char guess = Character.toUpperCase(input.charAt(0));
+
+      boolean containsGuess = false;
+      for (int i = 0; i < letters.length && !containsGuess; i++) {
+        if (letters[i] == guess) {
+           containsGuess = true;
+           for (int j = 0; j < letters.length; j++) {
+              if (letters[j] == guess) puzzle[j] = guess;
+           }
+           break;
+        }
+      }
+
+      if (!containsGuess) m.hang();
+
+      System.out.println(m);
+
+      boolean checkUnderscore = false;
+      for (int i = 0; i < puzzle.length; i++) {
+        if(puzzle[i] == '_') checkUnderscore=true;
+      }
+      if(!checkUnderscore) break;
+    }
+
+    if (m.isAlive()) System.out.println("Success!  Player 2 wins!");
+    else System.out.println("Game over!  Player 1 wins!");
+  }
+}
+```
+
+</details>
 
 ## Part 6: Hacking
 The fun doesn’t stop here! You may already have some ideas for how to create extensions to improve your game and you should definitely try them out. So, here of some of our ideas and perhaps you can gain some inspiration for more amazing extensions:
@@ -337,4 +459,4 @@ The fun doesn’t stop here! You may already have some ideas for how to create e
 * Make the computer try to guess your word
 * Alternating game between you and a friend until someone loses
 
-Well, you’ve arrived at the end of our project! Try the hacks above, and once you've finished, share it in the `#scrapbook` channel in the [Hack Club Slack](https://hackclub.com/slack). Happy hacking!
+Well, you’ve arrived at the end of our project! Try the hacks above, and once you've finished, share it in the `#ship` channel in the [Hack Club Slack](https://hackclub.com/slack). Happy hacking!

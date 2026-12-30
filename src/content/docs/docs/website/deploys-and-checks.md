@@ -43,7 +43,7 @@ A picture whose own site won't hand it over (it answers 403, say, or the site is
 
 ## The site address
 
-`src/lib/site.ts` says the site lives at `https://workshops.hackclub.com`, unless `SITE_URL` names another address. That address ends up in canonical links, in `og:url` and in the share pictures, so set `SITE_URL` where the site is built if it lives anywhere else. It's also the base for every URL in the API.
+`src/lib/site.ts` says the site lives at `https://workshops.hackclub.com`, unless `SITE_URL` names another address. That address ends up in canonical links, in `og:url` and in the share pictures, so set `SITE_URL` where the site is built if it lives anywhere else. It's also the base for every URL in the API. The addresses in the API docs follow it too.
 
 ## What this doesn't cover
 

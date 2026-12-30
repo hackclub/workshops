@@ -7,7 +7,11 @@ export const docsNav: {
 }[] = [
   {
     label: 'Start',
-    items: [{ label: 'Guides docs', href: '/docs/' }]
+    items: [
+      { label: 'Workshops docs', href: '/docs/' },
+      { label: 'Set up a place to code', href: '/docs/place-to-code/' },
+      { label: 'Learning resources', href: '/docs/learning-resources/' }
+    ]
   },
   {
     label: 'Write a guide',
@@ -65,7 +69,7 @@ export const docsNav: {
     ]
   },
   {
-    label: 'Guides API',
+    label: 'Workshops API',
     items: [
       { label: 'Start here', href: '/docs/api/' },
       { label: 'Your first request', href: '/docs/api/your-first-request/' },
