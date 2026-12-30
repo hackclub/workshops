@@ -4,6 +4,7 @@
 import { existsSync } from 'node:fs'
 import Link from 'next/link'
 import { Fragment, type ReactNode } from 'react'
+import manifest from '../content/workshops.json'
 import {
   Award,
   Certificate,
@@ -42,6 +43,14 @@ import { editUrl, historyUrl } from '../lib/site'
 import { Icon } from './Icon'
 import { Presenter, type Lesson } from './Presenter'
 import { ShareForm } from './ShareForm'
+
+// The form was on every workshop at workshops.hackclub.com, including those whose text here now comes from Jams.
+const onOldHomePage = new Set(
+  Object.values(manifest).flatMap(section => section.slugs)
+)
+const wasWorkshop = ({ id, data }: Entry) =>
+  Boolean(workshopName(data.source)) ||
+  onOldHomePage.has(id.replace(/^guides\//, '').replace(/-/g, '_'))
 
 /** A workshop's old address on this site leads to its page here now, so its source is the original file on GitHub. */
 const workshopName = (source?: string) =>
@@ -376,7 +385,7 @@ function Finish({ entry }: { entry: Entry }) {
           Improve this guide
         </a>
       </div>
-      {workshopName(entry.data.source) && (
+      {wasWorkshop(entry) && (
         <ShareForm workshop={entry.data.title} />
       )}
     </aside>
