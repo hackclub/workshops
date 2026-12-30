@@ -8,10 +8,10 @@ This is the list as it was decided on December 29, 2026, before the fixes were m
 
 - **Changed guides:** every guide that was rewritten or improved says so at the top, with a link to the original. The 61 guides that are mostly new text and only said "small changes" at the end are marked now too.
 - **Program:** guides that come from a Hack Club program say so at the top, like "First made for Shrink".
-- **Missing program links:** these 10 guides come from a program but don't link to it: [Make a Minecraft Mod](https://guides.dino.icu/guides/macondo-docs-en-minecraft-modding/), [Hardware tools and software](https://guides.dino.icu/guides/macondo-hardware-tools-and-software/), [Make a Bill of Materials](https://guides.dino.icu/guides/make-a-bom/), [Ordering your PCB](https://guides.dino.icu/guides/ordering-your-pcb/), [How to make beautiful READMEs](https://guides.dino.icu/guides/beautiful-readmes/), [Bring Down the Cost of a JLCPCB Order](https://guides.dino.icu/guides/jlcpcb-cost-optimizing/), [Write a README and Markdown files](https://guides.dino.icu/guides/markdown-files/), [Write a README that ships](https://guides.dino.icu/guides/embassy-readme/), [Build a website](https://guides.dino.icu/guides/embassy-website/), [Starting a hardware project](https://guides.dino.icu/guides/coral-starting-a-hardware-project/).
+- **Missing program links:** these 10 guides come from a program but don't link to it: [Make a Minecraft Mod](https://workshops.hackclub.com/guides/macondo-docs-en-minecraft-modding/), [Hardware tools and software](https://workshops.hackclub.com/guides/macondo-hardware-tools-and-software/), [Make a Bill of Materials](https://workshops.hackclub.com/guides/make-a-bom/), [Ordering your PCB](https://workshops.hackclub.com/guides/ordering-your-pcb/), [How to make beautiful READMEs](https://workshops.hackclub.com/guides/beautiful-readmes/), [Bring Down the Cost of a JLCPCB Order](https://workshops.hackclub.com/guides/jlcpcb-cost-optimizing/), [Write a README and Markdown files](https://workshops.hackclub.com/guides/markdown-files/), [Write a README that ships](https://workshops.hackclub.com/guides/embassy-readme/), [Build a website](https://workshops.hackclub.com/guides/embassy-website/), [Starting a hardware project](https://workshops.hackclub.com/guides/coral-starting-a-hardware-project/).
 - **Easel:** it gets its own program page and sidebar section. It ended on June 30, 2024. The four Easel guides that stay belong in it: the start, the lexer, the parser and the interpreter. It still needs a logo.
 - **Broken tables:** small tables look broken on every page. The cause is `display: block` with the full width in `src/styles/article.css`, line 71.
-- **Broken picture:** [Give Your Website a Pulse](https://guides.dino.icu/guides/stardance-give-your-website-a-pulse/) has one.
+- **Broken picture:** [Give Your Website a Pulse](https://workshops.hackclub.com/guides/stardance-give-your-website-a-pulse/) has one.
 - **Functional Programming:** parts 2 and 3 are cut too, though PR #42 keeps them.
 - **Old links:** every cut guide's old link goes to the guide named below. Where none is named, the link in PR #42 can stay, unless it leads to a guide that is cut here.
 
@@ -19,13 +19,13 @@ This is the list as it was decided on December 29, 2026, before the fixes were m
 
 ### Web
 
-#### 2. [Archive YouTube videos with Tube Archivist](https://guides.dino.icu/guides/tube-archivist/)
+#### 2. [Archive YouTube videos with Tube Archivist](https://workshops.hackclub.com/guides/tube-archivist/)
 
 Keep, with the new text. Flag that it was rewritten.
 
 **Level and time:** Intermediate, not beginner: it needs Docker and a terminal. 45 minutes, not 45 to 60.
 
-#### 3. [BitEx](https://guides.dino.icu/guides/bitex/)
+#### 3. [BitEx](https://workshops.hackclub.com/guides/bitex/)
 
 Improve. It’s OK but needs fixing:
 
@@ -42,7 +42,7 @@ Found while checking:
 
 **Level and time:** Intermediate, not beginner: the guide asks for HTML, CSS and JavaScript basics. 1 hour is right.
 
-#### 12. [Dashboard](https://guides.dino.icu/guides/dashboard/)
+#### 12. [Dashboard](https://workshops.hackclub.com/guides/dashboard/)
 
 Improve. Good to go once these are fixed:
 
@@ -53,7 +53,7 @@ Improve. Good to go once these are fixed:
 
 **Level and time:** Intermediate, not beginner: it assumes you can code a little. 1 hour, not 45 minutes. The guide itself says around an hour.
 
-#### 19. [Host your own media server with Jellyfin](https://guides.dino.icu/guides/jellyfin/)
+#### 19. [Host your own media server with Jellyfin](https://workshops.hackclub.com/guides/jellyfin/)
 
 Improve. It’s the only Jellyfin guide:
 
@@ -62,7 +62,7 @@ Improve. It’s the only Jellyfin guide:
 
 **Level and time:** Intermediate, not beginner: it needs Docker and a terminal. 1 hour is right once the missing steps are in.
 
-#### 22. [Make a 3D website with Three.js](https://guides.dino.icu/guides/polygon-3d-website/)
+#### 22. [Make a 3D website with Three.js](https://workshops.hackclub.com/guides/polygon-3d-website/)
 
 Improve:
 
@@ -72,7 +72,7 @@ Improve:
 
 **Level and time:** Fine as it is: intermediate, 2 hours.
 
-#### 23. [Make an interactive Christmas tree website](https://guides.dino.icu/guides/interactive-christmas-tree/)
+#### 23. [Make an interactive Christmas tree website](https://workshops.hackclub.com/guides/interactive-christmas-tree/)
 
 Improve:
 
@@ -81,7 +81,7 @@ Improve:
 
 **Level and time:** Fine as it is: beginner, 1 hour. It explains HTML and CSS from the start.
 
-#### 24. [Make Your Own Music Visualizer](https://guides.dino.icu/guides/make-your-own-music-visualizer/)
+#### 24. [Make Your Own Music Visualizer](https://workshops.hackclub.com/guides/make-your-own-music-visualizer/)
 
 Improve. It’s the only visualizer guide:
 
@@ -90,7 +90,7 @@ Improve. It’s the only visualizer guide:
 
 **Level and time:** Intermediate, not beginner: it needs JavaScript. 1 hour is right, but the guide says 1 to 2 hours, so change that line.
 
-#### 27. [Painting App](https://guides.dino.icu/guides/painting-app/)
+#### 27. [Painting App](https://workshops.hackclub.com/guides/painting-app/)
 
 Improve. It’s a full project:
 
@@ -99,7 +99,7 @@ Improve. It’s a full project:
 
 **Level and time:** Intermediate, not beginner: the guide asks for HTML, CSS and JavaScript basics. 1 hour is right.
 
-#### 29. [Pixel Art Pad](https://guides.dino.icu/guides/pixel-art-pad/)
+#### 29. [Pixel Art Pad](https://workshops.hackclub.com/guides/pixel-art-pad/)
 
 Improve, and keep it in Java:
 
@@ -109,7 +109,7 @@ Improve, and keep it in Java:
 
 **Level and time:** Intermediate, not beginner: the guide asks for Java basics. 1 hour, not 45 minutes, with the Processing app to install.
 
-#### 30. [Publishing a Firefox Add-on](https://guides.dino.icu/guides/ship-docs-browser-extensions-firefox/)
+#### 30. [Publishing a Firefox Add-on](https://workshops.hackclub.com/guides/ship-docs-browser-extensions-firefox/)
 
 Improve. It’s the only Firefox guide:
 
@@ -119,7 +119,7 @@ Improve. It’s the only Firefox guide:
 
 **Level and time:** Intermediate, not beginner: you need a finished extension first. 1 hour is right.
 
-#### 31. [Put your API online with Cloudflare Tunnel](https://guides.dino.icu/guides/cloudflare-tunnels-selfhosted/)
+#### 31. [Put your API online with Cloudflare Tunnel](https://workshops.hackclub.com/guides/cloudflare-tunnels-selfhosted/)
 
 Improve. No other guide fully explains how to put an API from your own computer online:
 
@@ -130,7 +130,7 @@ Improve. No other guide fully explains how to put an API from your own computer 
 
 **Level and time:** Intermediate, not beginner: it needs a terminal and a finished API. 30 minutes is right.
 
-#### 34. [Run your own Minecraft server](https://guides.dino.icu/guides/minecraft-server/)
+#### 34. [Run your own Minecraft server](https://workshops.hackclub.com/guides/minecraft-server/)
 
 Improve. It’s the only guide on running a Minecraft server, but it needs a rewrite:
 
@@ -140,7 +140,7 @@ Improve. It’s the only guide on running a Minecraft server, but it needs a rew
 
 **Level and time:** Intermediate, not beginner: it needs Docker and a terminal. 1 hour is right.
 
-#### 36. [Self-hosting basics](https://guides.dino.icu/guides/cloudfall-self-hosting-basics/)
+#### 36. [Self-hosting basics](https://workshops.hackclub.com/guides/cloudfall-self-hosting-basics/)
 
 Improve. It’s a good first guide for a home server:
 
@@ -151,7 +151,7 @@ Improve. It’s a good first guide for a home server:
 
 **Level and time:** Fine as it is: intermediate, 45 minutes.
 
-#### 39. [Sketch Together](https://guides.dino.icu/guides/collaborative-sketch/)
+#### 39. [Sketch Together](https://workshops.hackclub.com/guides/collaborative-sketch/)
 
 Improve. It’s the only guide where friends draw together live:
 
@@ -160,7 +160,7 @@ Improve. It’s the only guide where friends draw together live:
 
 **Level and time:** Intermediate, not beginner: it needs JavaScript and a Firebase project. About 1.5 hours, not 1, so change the line in the guide too.
 
-#### 43. [Weather Grapher](https://guides.dino.icu/guides/weather-grapher/)
+#### 43. [Weather Grapher](https://workshops.hackclub.com/guides/weather-grapher/)
 
 Improve:
 
@@ -170,7 +170,7 @@ Improve:
 
 **Level and time:** Intermediate, not beginner: it asks for JavaScript basics. 1.5 hours is right, but the guide says 20 to 30 minutes, so change that line.
 
-#### 44. [Web Scraper](https://guides.dino.icu/guides/web-scraping/)
+#### 44. [Web Scraper](https://workshops.hackclub.com/guides/web-scraping/)
 
 Improve a lot. It’s the only guide on web scraping:
 
@@ -180,7 +180,7 @@ Improve a lot. It’s the only guide on web scraping:
 
 **Level and time:** Intermediate, not beginner: it needs JavaScript and a terminal. 45 minutes is right once the setup is simpler.
 
-#### 45. [Write a Dockerfile for React and Express](https://guides.dino.icu/guides/dockerfile-react-express/)
+#### 45. [Write a Dockerfile for React and Express](https://workshops.hackclub.com/guides/dockerfile-react-express/)
 
 Improve. No other guide that stays explains how to write a Dockerfile:
 
@@ -193,7 +193,7 @@ Improve. No other guide that stays explains how to write a Dockerfile:
 
 ### Hardware
 
-#### 47. [Bluetooth Messenger Display](https://guides.dino.icu/guides/bluetooth-messenger-display/)
+#### 47. [Bluetooth Messenger Display](https://workshops.hackclub.com/guides/bluetooth-messenger-display/)
 
 Keep and improve:
 
@@ -204,7 +204,7 @@ Keep and improve:
 
 **Level and time:** Intermediate, not beginner: you design and solder a circuit board. About 2.5 hours, not 1, plus the wait for the board.
 
-#### 51. [Build your own BLARE alarm clock](https://guides.dino.icu/guides/stardance-blare-alarm-clock/)
+#### 51. [Build your own BLARE alarm clock](https://workshops.hackclub.com/guides/stardance-blare-alarm-clock/)
 
 Keep and improve. The board and case parts are good, but the code only shows the number 42:
 
@@ -216,7 +216,7 @@ Someone has to test the new code on a real clock before it goes online.
 
 **Level and time:** Intermediate is right, but the guide says no experience is needed, so change that line. 6 hours now, about 8 once the alarm code is in.
 
-#### 55. [Draw animated stripes with Verilog](https://guides.dino.icu/guides/verilog-vga-stripes/)
+#### 55. [Draw animated stripes with Verilog](https://workshops.hackclub.com/guides/verilog-vga-stripes/)
 
 Keep and improve. It’s the only chip design guide:
 
@@ -226,7 +226,7 @@ Keep and improve. It’s the only chip design guide:
 
 **Level and time:** Fine as it is: beginner, 45 minutes.
 
-#### 56. [Electronic Die](https://guides.dino.icu/guides/seven-segment-display/)
+#### 56. [Electronic Die](https://workshops.hackclub.com/guides/seven-segment-display/)
 
 Improve. It’s a nice first Arduino project that runs in the browser:
 
@@ -236,13 +236,13 @@ Improve. It’s a nice first Arduino project that runs in the browser:
 
 **Level and time:** Fine as it is: beginner, 1 hour.
 
-#### 57. [How to Grow a Sprig](https://guides.dino.icu/guides/sprig-how-to-grow-a-sprig/)
+#### 57. [How to Grow a Sprig](https://workshops.hackclub.com/guides/sprig-how-to-grow-a-sprig/)
 
 Keep. One fix: link the two parts libraries it uses, because you can’t follow the steps without them.
 
 **Level and time:** Intermediate, not advanced: it explains each step with pictures. About 1.5 hours, not 4.
 
-#### 59. [Mechanical Keyboard: Design the case](https://guides.dino.icu/guides/jolts-guides-keeb-06-case/)
+#### 59. [Mechanical Keyboard: Design the case](https://workshops.hackclub.com/guides/jolts-guides-keeb-06-case/)
 
 Improve. The keyboard series that stays has no case part without it:
 
@@ -252,7 +252,7 @@ Improve. The keyboard series that stays has no case part without it:
 
 **Level and time:** Fine as it is: intermediate, 2 hours, plus the printing.
 
-#### 60. [Meme Songs with Arduino](https://guides.dino.icu/guides/coffin-dance-arduino/)
+#### 60. [Meme Songs with Arduino](https://workshops.hackclub.com/guides/coffin-dance-arduino/)
 
 Improve. It’s not outdated, and no other guide that stays makes music with an Arduino:
 
@@ -262,7 +262,7 @@ Improve. It’s not outdated, and no other guide that stays makes music with an 
 
 **Level and time:** Fine as it is: beginner, 1 hour.
 
-#### 63. [Spotify Display - A Tutorial](https://guides.dino.icu/guides/spotify-display-a-tutorial/)
+#### 63. [Spotify Display - A Tutorial](https://workshops.hackclub.com/guides/spotify-display-a-tutorial/)
 
 Improve:
 
@@ -273,7 +273,7 @@ Improve:
 
 **Level and time:** Intermediate, not beginner: it needs case design, wiring and code. About 4 hours, not 2 to 3.
 
-#### 74. [Temperature Monitor](https://guides.dino.icu/guides/temperature-monitor/)
+#### 74. [Temperature Monitor](https://workshops.hackclub.com/guides/temperature-monitor/)
 
 Improve:
 
@@ -286,7 +286,7 @@ Improve:
 
 ### Software
 
-#### 78. [An Introduction to 6502 Assembly](https://guides.dino.icu/guides/some-assembly-required-6502/)
+#### 78. [An Introduction to 6502 Assembly](https://workshops.hackclub.com/guides/some-assembly-required-6502/)
 
 Improve:
 
@@ -298,7 +298,7 @@ Improve:
 
 **Level and time:** Intermediate is right. About 1.5 hours, not 1, with the setup and the exercises.
 
-#### 84. [Easel: write a parser](https://guides.dino.icu/guides/easel-writing-a-parser/)
+#### 84. [Easel: write a parser](https://workshops.hackclub.com/guides/easel-writing-a-parser/)
 
 Improve. Without it, the Easel series stops after part 2:
 
@@ -309,7 +309,7 @@ Improve. Without it, the Easel series stops after part 2:
 
 **Level and time:** Intermediate and 2 hours are right, like part 2.
 
-#### 85. [Easel: write an interpreter](https://guides.dino.icu/guides/easel-writing-an-interpreter/)
+#### 85. [Easel: write an interpreter](https://workshops.hackclub.com/guides/easel-writing-an-interpreter/)
 
 Improve. It’s the part where the language finally runs:
 
@@ -318,7 +318,7 @@ Improve. It’s the part where the language finally runs:
 
 **Level and time:** Intermediate and 2 hours are right.
 
-#### 89. [Python Data Viz](https://guides.dino.icu/guides/python-data-viz/)
+#### 89. [Python Data Viz](https://workshops.hackclub.com/guides/python-data-viz/)
 
 Improve:
 
@@ -328,7 +328,7 @@ Improve:
 
 **Level and time:** Beginner is right. 1 hour, not 45 minutes.
 
-#### 92. [Rust: Build a Desktop App with egui](https://guides.dino.icu/guides/rust-egui-desktop-app/)
+#### 92. [Rust: Build a Desktop App with egui](https://workshops.hackclub.com/guides/rust-egui-desktop-app/)
 
 Improve:
 
@@ -337,7 +337,7 @@ Improve:
 
 **Level and time:** Fine as it is: intermediate, 3 hours.
 
-#### 94. [Smart Calculator](https://guides.dino.icu/guides/smart-calculator/)
+#### 94. [Smart Calculator](https://workshops.hackclub.com/guides/smart-calculator/)
 
 Improve:
 
@@ -347,7 +347,7 @@ Improve:
 
 **Level and time:** Fine as it is: beginner, 45 minutes.
 
-#### 95. [Some Assembly Required 3: Writing Assembly](https://guides.dino.icu/guides/some-assembly-required-writing-code/)
+#### 95. [Some Assembly Required 3: Writing Assembly](https://workshops.hackclub.com/guides/some-assembly-required-writing-code/)
 
 Improve:
 
@@ -359,7 +359,7 @@ Improve:
 
 ### Games
 
-#### 105. [Find Bigfoot](https://guides.dino.icu/guides/find-bigfoot/)
+#### 105. [Find Bigfoot](https://workshops.hackclub.com/guides/find-bigfoot/)
 
 Improve:
 
@@ -369,7 +369,7 @@ Improve:
 
 **Level and time:** Fine as it is: beginner, 1 hour.
 
-#### 106. [Make a Roblox game in Luau](https://guides.dino.icu/guides/pixl-270-roblox/)
+#### 106. [Make a Roblox game in Luau](https://workshops.hackclub.com/guides/pixl-270-roblox/)
 
 Improve. It’s the only Roblox guide:
 
@@ -379,7 +379,7 @@ Improve. It’s the only Roblox guide:
 
 **Level and time:** Beginner is right. 1 hour, not 2.
 
-#### 107. [Make a WarioWare Game](https://guides.dino.icu/guides/stardance-make-a-warioware-game/)
+#### 107. [Make a WarioWare Game](https://workshops.hackclub.com/guides/stardance-make-a-warioware-game/)
 
 Improve:
 
@@ -389,7 +389,7 @@ Improve:
 
 **Level and time:** Fine as it is: intermediate, 5 hours.
 
-#### 111. [Maze Game: adding gameplay mechanics](https://guides.dino.icu/guides/sprig-maze-game-mechanics/)
+#### 111. [Maze Game: adding gameplay mechanics](https://workshops.hackclub.com/guides/sprig-maze-game-mechanics/)
 
 Improve. It’s part 2 of the Sprig maze game that stays:
 
@@ -400,7 +400,7 @@ Improve. It’s part 2 of the Sprig maze game that stays:
 
 **Level and time:** Fine as it is: intermediate, 1.5 hours.
 
-#### 113. [Pixel art guide](https://guides.dino.icu/guides/pixl-290-pixel-art/)
+#### 113. [Pixel art guide](https://workshops.hackclub.com/guides/pixl-290-pixel-art/)
 
 Improve:
 
@@ -410,7 +410,7 @@ Improve:
 
 ### Tools
 
-#### 128. [Syncthing](https://guides.dino.icu/guides/stern-docs-syncthing/)
+#### 128. [Syncthing](https://workshops.hackclub.com/guides/stern-docs-syncthing/)
 
 Keep, with the new text. Flag that it was rewritten.
 
@@ -418,7 +418,7 @@ Keep, with the new text. Flag that it was rewritten.
 
 ### Clubs
 
-#### 131. [Explaining Hacking to Teachers](https://guides.dino.icu/guides/club-explaining-hacking/)
+#### 131. [Explaining Hacking to Teachers](https://workshops.hackclub.com/guides/club-explaining-hacking/)
 
 Improve. No other club guide that stays covers this:
 
@@ -427,7 +427,7 @@ Improve. No other club guide that stays covers this:
 
 **Level and time:** Fine as it is: beginner, 5 minutes.
 
-#### 137. [Raising Money for Your Club](https://guides.dino.icu/guides/club-fundraising/)
+#### 137. [Raising Money for Your Club](https://workshops.hackclub.com/guides/club-fundraising/)
 
 Improve. It’s the only guide on raising money:
 
@@ -437,7 +437,7 @@ Improve. It’s the only guide on raising money:
 
 ### PCB
 
-#### 147. [Electronic parts for your first PCB](https://guides.dino.icu/guides/solder-parts/)
+#### 147. [Electronic parts for your first PCB](https://workshops.hackclub.com/guides/solder-parts/)
 
 Improve. No other guide that stays explains the basic parts in one place:
 
@@ -449,7 +449,7 @@ Improve. No other guide that stays explains the basic parts in one place:
 
 ### AI
 
-#### 154. [Build an MCP Tool in JavaScript](https://guides.dino.icu/guides/toolsmith-javascript-mcp/)
+#### 154. [Build an MCP Tool in JavaScript](https://workshops.hackclub.com/guides/toolsmith-javascript-mcp/)
 
 Improve:
 
@@ -460,7 +460,7 @@ Improve:
 
 **Level and time:** Intermediate is right. 1 hour, not 2.
 
-#### 155. [Build an MCP Tool in Python](https://guides.dino.icu/guides/toolsmith-python-mcp/)
+#### 155. [Build an MCP Tool in Python](https://workshops.hackclub.com/guides/toolsmith-python-mcp/)
 
 Keep, with small fixes:
 
@@ -472,7 +472,7 @@ Keep, with small fixes:
 
 **Level and time:** Intermediate is right. 1 hour, not 1 to 2.
 
-#### 161. [Web Search for AI](https://guides.dino.icu/guides/ai-docs-web-search/)
+#### 161. [Web Search for AI](https://workshops.hackclub.com/guides/ai-docs-web-search/)
 
 Improve:
 
@@ -482,7 +482,7 @@ Improve:
 
 ### Terminal
 
-#### 163. [Linux basics](https://guides.dino.icu/guides/linux-basics/)
+#### 163. [Linux basics](https://workshops.hackclub.com/guides/linux-basics/)
 
 Improve. No other guide that stays teaches the basics of the terminal:
 
@@ -492,7 +492,7 @@ Improve. No other guide that stays teaches the basics of the terminal:
 
 **Level and time:** Fine as it is: beginner, 30 minutes.
 
-#### 169. [Rust: Build a Terminal UI with ratatui](https://guides.dino.icu/guides/rust-ratatui-tui/)
+#### 169. [Rust: Build a Terminal UI with ratatui](https://workshops.hackclub.com/guides/rust-ratatui-tui/)
 
 Improve:
 
@@ -502,7 +502,7 @@ Improve:
 
 ### CAD
 
-#### 174. [The Anicept Vex: my adventures with a CoreXY 3D Printer](https://guides.dino.icu/guides/the-anicept-vex-my-adventures-with-a-corexy-3d-printer/)
+#### 174. [The Anicept Vex: my adventures with a CoreXY 3D Printer](https://workshops.hackclub.com/guides/the-anicept-vex-my-adventures-with-a-corexy-3d-printer/)
 
 Improve. It’s the only guide on building a 3D printer:
 
@@ -515,11 +515,11 @@ Improve. It’s the only guide on building a 3D printer:
 
 ## Moves to the docs (2)
 
-#### 123. [Learning resources](https://guides.dino.icu/guides/learning-resources/)
+#### 123. [Learning resources](https://workshops.hackclub.com/guides/learning-resources/)
 
 Move it to the docs, because it’s a good link list but not a guide. Send the old link there, and also the links of cut guides that point to it.
 
-#### 125. [Set up a place to code](https://guides.dino.icu/guides/place-to-code/)
+#### 125. [Set up a place to code](https://workshops.hackclub.com/guides/place-to-code/)
 
 Move it to the docs, as PR #42 already does.
 
@@ -527,159 +527,159 @@ Move it to the docs, as PR #42 already does.
 
 ### Web
 
-- **1.** [Amazing Scrapbook CSS](https://guides.dino.icu/guides/scrapbook-css/): Interesting, but it doesn’t really work anymore.
-- **4.** [Build a backend with Express](https://guides.dino.icu/guides/express-backend/): It feels like a bad guide.
-- **5.** [Build a Chrome extension!](https://guides.dino.icu/guides/popup-chrome-extension/): Send the old link to “Build a small browser extension” instead.
-- **6.** [Build a Collaborative App with Automerge](https://guides.dino.icu/guides/local-first-collaborative-app/): The owner of the project asked for that on December 27.
-- **7.** [Build and publish your first website with HTML and CSS](https://guides.dino.icu/guides/boba-drops/): Not a bad guide, but it was made as a slideshow and only works well as one.
-- **8.** [Code your API in GitHub Codespaces](https://guides.dino.icu/guides/codespaces/): It’s only the setup page for a workshop, and the slides it leads to are missing.
-- **9.** [Color Scheme Generator](https://guides.dino.icu/guides/color-scheme-generator/): Low quality. Send the old link to “React Hooks API” instead of the Web list.
-- **10.** [Create a Christmas clicker game with React](https://guides.dino.icu/guides/react-christmas-clicker/): It stops at a bare counter, its setup command is broken and its pictures are missing.
-- **11.** [Create Your Personal Web-based Operating System](https://guides.dino.icu/guides/webos/): It’s just too hard to follow.
-- **13.** [Dashboard with Next.js](https://guides.dino.icu/guides/nextjs-dashboard/): It’s almost a rewrite, and 12, Dashboard, is the same project. Send the old link there.
-- **14.** [Docker Basics](https://guides.dino.icu/guides/docker-basics/): Bad guide: no code examples, videos, GIFs or photos. Send the old link to “What is a container?” instead.
-- **15.** [DVD and Blu-ray ripping](https://guides.dino.icu/guides/dvd-and-blu-ray-ripping/): Mostly copied text, and it names tools that remove copy protection.
-- **16.** [Functional Programming with JS (Part 1)](https://guides.dino.icu/guides/functional-programming-1/): Cut, and cut parts 2 and 3 of the series too. PR #42 still keeps those two. Send all three old links to JavaScript Basics.
-- **17.** [Getting Started with React](https://guides.dino.icu/guides/getting-started-with-react/): Mini Calendar, Make a personal site in React and React Hooks API already teach React better.
-- **18.** [Hardlinks and Instant Moves (Atomic-Moves)](https://guides.dino.icu/guides/hardlinks-and-instant-moves-atomic-moves/): The setup and examples are only links to another website.
-- **20.** [How Compose works](https://guides.dino.icu/guides/how-compose-works/): It only explains terms and has no example to try.
-- **21.** [Jamming with Muse](https://guides.dino.icu/guides/muse/): It never explains how to write Muse.
-- **25.** [Mastering the Matrix: Crafting Your Own Web-based AR App](https://guides.dino.icu/guides/web-ar/): The template and the 3D files it needs are missing.
-- **26.** [Page Color Picker (advanced guide)](https://guides.dino.icu/guides/widget-page-color-picker/): Chrome blocks the main button’s code, and the guide admits it.
-- **28.** [Personal Site](https://guides.dino.icu/guides/stardance-personal-site/): “Your first site, line by line” does the same with all its code.
-- **32.** [Put your API online with ngrok](https://guides.dino.icu/guides/ngrok-selfhosted/): The Cloudflare Tunnel guide does the same job. Add a short part on ngrok there, for people who want a fixed address without a domain, and send the old link there.
-- **33.** [Rickroll](https://guides.dino.icu/guides/rick-roll/): Cut, together with 138, its leader guide. It only works if a club leader sets up a paid phone account first.
-- **35.** [Self-hosting](https://guides.dino.icu/guides/self-hosting/): It reads like an old encyclopedia page and has nothing to do in it. Send the old link to 36, Self-hosting basics.
-- **37.** [Serverless Contact Form](https://guides.dino.icu/guides/contact-form-serverless/): It’s almost a rewrite. Send the old link to Robotic Emails, which shows how to send mail.
-- **38.** [Setting up a compact HTML app](https://guides.dino.icu/guides/shrink-setting-up-data-uri-app/): It’s only the setup page for Shrink, a program that has ended, and you never build an app in it.
-- **40.** [The Dawgshop](https://guides.dino.icu/guides/dawgshop/): It’s fun, but JavaScript Basics teaches the same trick the current way. Send the old link there.
-- **41.** [Tribute](https://guides.dino.icu/guides/tribute/): It needs a lot of new text. Send the old link to Your first site, line by line.
-- **42.** [VR World](https://guides.dino.icu/guides/vr-worlds/): Cut, without moving parts over. Send the old link to Making 3D Worlds in HTML, which uses the same library in a current version.
+- **1.** [Amazing Scrapbook CSS](https://workshops.hackclub.com/guides/scrapbook-css/): Interesting, but it doesn’t really work anymore.
+- **4.** [Build a backend with Express](https://workshops.hackclub.com/guides/express-backend/): It feels like a bad guide.
+- **5.** [Build a Chrome extension!](https://workshops.hackclub.com/guides/popup-chrome-extension/): Send the old link to “Build a small browser extension” instead.
+- **6.** [Build a Collaborative App with Automerge](https://workshops.hackclub.com/guides/local-first-collaborative-app/): The owner of the project asked for that on December 27.
+- **7.** [Build and publish your first website with HTML and CSS](https://workshops.hackclub.com/guides/boba-drops/): Not a bad guide, but it was made as a slideshow and only works well as one.
+- **8.** [Code your API in GitHub Codespaces](https://workshops.hackclub.com/guides/codespaces/): It’s only the setup page for a workshop, and the slides it leads to are missing.
+- **9.** [Color Scheme Generator](https://workshops.hackclub.com/guides/color-scheme-generator/): Low quality. Send the old link to “React Hooks API” instead of the Web list.
+- **10.** [Create a Christmas clicker game with React](https://workshops.hackclub.com/guides/react-christmas-clicker/): It stops at a bare counter, its setup command is broken and its pictures are missing.
+- **11.** [Create Your Personal Web-based Operating System](https://workshops.hackclub.com/guides/webos/): It’s just too hard to follow.
+- **13.** [Dashboard with Next.js](https://workshops.hackclub.com/guides/nextjs-dashboard/): It’s almost a rewrite, and 12, Dashboard, is the same project. Send the old link there.
+- **14.** [Docker Basics](https://workshops.hackclub.com/guides/docker-basics/): Bad guide: no code examples, videos, GIFs or photos. Send the old link to “What is a container?” instead.
+- **15.** [DVD and Blu-ray ripping](https://workshops.hackclub.com/guides/dvd-and-blu-ray-ripping/): Mostly copied text, and it names tools that remove copy protection.
+- **16.** [Functional Programming with JS (Part 1)](https://workshops.hackclub.com/guides/functional-programming-1/): Cut, and cut parts 2 and 3 of the series too. PR #42 still keeps those two. Send all three old links to JavaScript Basics.
+- **17.** [Getting Started with React](https://workshops.hackclub.com/guides/getting-started-with-react/): Mini Calendar, Make a personal site in React and React Hooks API already teach React better.
+- **18.** [Hardlinks and Instant Moves (Atomic-Moves)](https://workshops.hackclub.com/guides/hardlinks-and-instant-moves-atomic-moves/): The setup and examples are only links to another website.
+- **20.** [How Compose works](https://workshops.hackclub.com/guides/how-compose-works/): It only explains terms and has no example to try.
+- **21.** [Jamming with Muse](https://workshops.hackclub.com/guides/muse/): It never explains how to write Muse.
+- **25.** [Mastering the Matrix: Crafting Your Own Web-based AR App](https://workshops.hackclub.com/guides/web-ar/): The template and the 3D files it needs are missing.
+- **26.** [Page Color Picker (advanced guide)](https://workshops.hackclub.com/guides/widget-page-color-picker/): Chrome blocks the main button’s code, and the guide admits it.
+- **28.** [Personal Site](https://workshops.hackclub.com/guides/stardance-personal-site/): “Your first site, line by line” does the same with all its code.
+- **32.** [Put your API online with ngrok](https://workshops.hackclub.com/guides/ngrok-selfhosted/): The Cloudflare Tunnel guide does the same job. Add a short part on ngrok there, for people who want a fixed address without a domain, and send the old link there.
+- **33.** [Rickroll](https://workshops.hackclub.com/guides/rick-roll/): Cut, together with 138, its leader guide. It only works if a club leader sets up a paid phone account first.
+- **35.** [Self-hosting](https://workshops.hackclub.com/guides/self-hosting/): It reads like an old encyclopedia page and has nothing to do in it. Send the old link to 36, Self-hosting basics.
+- **37.** [Serverless Contact Form](https://workshops.hackclub.com/guides/contact-form-serverless/): It’s almost a rewrite. Send the old link to Robotic Emails, which shows how to send mail.
+- **38.** [Setting up a compact HTML app](https://workshops.hackclub.com/guides/shrink-setting-up-data-uri-app/): It’s only the setup page for Shrink, a program that has ended, and you never build an app in it.
+- **40.** [The Dawgshop](https://workshops.hackclub.com/guides/dawgshop/): It’s fun, but JavaScript Basics teaches the same trick the current way. Send the old link there.
+- **41.** [Tribute](https://workshops.hackclub.com/guides/tribute/): It needs a lot of new text. Send the old link to Your first site, line by line.
+- **42.** [VR World](https://workshops.hackclub.com/guides/vr-worlds/): Cut, without moving parts over. Send the old link to Making 3D Worlds in HTML, which uses the same library in a current version.
 
 ### Hardware
 
-- **46.** [Adding in other components](https://guides.dino.icu/guides/hackpad-adding-components/): Guides that stay already show these parts, with wiring pictures.
-- **48.** [Build a high-altitude balloon payload](https://guides.dino.icu/guides/balloon-payload-build/): It’s written for the Apex launch event and has no pictures.
-- **49.** [Build a USB hub (jam)](https://guides.dino.icu/guides/usb-hub/): The four-part USB hub series that stays covers the same project better and goes up to ordering. Send the old link there.
-- **50.** [Build an I2C sensor board (Hermes)](https://guides.dino.icu/guides/stasis-hermes-i2c-sensor-board/): Fixing it would take too long, and Designing with OLED screens already shows how to connect I2C parts to the same board. Send the old link there.
-- **52.** [Design a mechanical keyboard](https://guides.dino.icu/guides/mechanical-keyboard/): It’s only the start page of the keyboard series. Move its parts list into part 1, and change the cable to micro USB.
-- **53.** [Designing your own projects](https://guides.dino.icu/guides/highway-designing-your-own-project/): It’s an unfinished outline.
-- **54.** [Double Row Keyboards!](https://guides.dino.icu/guides/double-row-keyboards/): The trick is clever, but it’s hard to follow and has no real wiring plan or code. It could become a short tip in the keyboard schematic guide.
-- **58.** [How to Make Your Own Macropad](https://guides.dino.icu/guides/hackpad-macropad/): The Hackpad guide is the newer and more complete one. Send the old link there.
-- **61.** [Plan a custom 3D printer](https://guides.dino.icu/guides/plan-a-3d-printer/): It’s only a short checklist. Send the old link to 174, the Anicept Vex, which stays.
-- **62.** [Split Keyboard](https://guides.dino.icu/guides/split-keyboard/): The Wireless Split Keyboard series covers the same keyboard. Move the layout tips and the firmware link into that series as a last part, and send the old link there.
-- **64.** [Tamagotchi CAD: Design the case](https://guides.dino.icu/guides/fallen-cad-design-the-case/): The complete Tamagotchi series stays. Link the guides on ordering a PCB and designing a case at its end.
-- **65.** [Tamagotchi console: Enclosure](https://guides.dino.icu/guides/jolts-guides-tamagotchi-07-enclosure/): Cut, with the rest of the second Tamagotchi.
-- **66.** [Tamagotchi console: Footprint fixes](https://guides.dino.icu/guides/jolts-guides-tamagotchi-04-footprint-fixes/): Cut, with the rest of the second Tamagotchi.
-- **67.** [Tamagotchi console: Getting started](https://guides.dino.icu/guides/jolts-guides-tamagotchi-01-getting-started/): Cut, with the rest of the second Tamagotchi.
-- **68.** [Tamagotchi console: Order your board](https://guides.dino.icu/guides/jolts-guides-tamagotchi-06-order-your-board/): Cut, with the rest of the second Tamagotchi.
-- **69.** [Tamagotchi console: PCB layout](https://guides.dino.icu/guides/jolts-guides-tamagotchi-03-pcb-layout/): Cut, with the rest of the second Tamagotchi.
-- **70.** [Tamagotchi console: Routing & DRC](https://guides.dino.icu/guides/jolts-guides-tamagotchi-05-routing/): Cut, with the rest of the second Tamagotchi.
-- **71.** [Tamagotchi console: Schematic](https://guides.dino.icu/guides/jolts-guides-tamagotchi-02-schematic/): Cut, with the rest of the second Tamagotchi. The buzzer could become an extra in the series that stays.
-- **72.** [Tamagotchi console: the full build](https://guides.dino.icu/guides/jolts-guides-tamagotchi-index/): It’s a second Tamagotchi with nearly the same parts, and the complete one stays.
-- **73.** [Tamagotchi: the whole build on one page](https://guides.dino.icu/guides/fallen-tamagotchi-tutorial/): It’s an older one-page version of the same build.
-- **75.** [Wire a 555 timer](https://guides.dino.icu/guides/timer-555-circuit/): The Blinky Board guides use the same chip to build a real board. Send the old link there.
-- **76.** [Writing your first app](https://guides.dino.icu/guides/hackxpansion-first-app/): Cut, together with 77 and 146. You need the HackXpansion console, and the program has ended. Its program page can stay.
-- **77.** [Writing your first driver](https://guides.dino.icu/guides/hackxpansion-first-driver/): Cut, together with 76 and 146.
+- **46.** [Adding in other components](https://workshops.hackclub.com/guides/hackpad-adding-components/): Guides that stay already show these parts, with wiring pictures.
+- **48.** [Build a high-altitude balloon payload](https://workshops.hackclub.com/guides/balloon-payload-build/): It’s written for the Apex launch event and has no pictures.
+- **49.** [Build a USB hub (jam)](https://workshops.hackclub.com/guides/usb-hub/): The four-part USB hub series that stays covers the same project better and goes up to ordering. Send the old link there.
+- **50.** [Build an I2C sensor board (Hermes)](https://workshops.hackclub.com/guides/stasis-hermes-i2c-sensor-board/): Fixing it would take too long, and Designing with OLED screens already shows how to connect I2C parts to the same board. Send the old link there.
+- **52.** [Design a mechanical keyboard](https://workshops.hackclub.com/guides/mechanical-keyboard/): It’s only the start page of the keyboard series. Move its parts list into part 1, and change the cable to micro USB.
+- **53.** [Designing your own projects](https://workshops.hackclub.com/guides/highway-designing-your-own-project/): It’s an unfinished outline.
+- **54.** [Double Row Keyboards!](https://workshops.hackclub.com/guides/double-row-keyboards/): The trick is clever, but it’s hard to follow and has no real wiring plan or code. It could become a short tip in the keyboard schematic guide.
+- **58.** [How to Make Your Own Macropad](https://workshops.hackclub.com/guides/hackpad-macropad/): The Hackpad guide is the newer and more complete one. Send the old link there.
+- **61.** [Plan a custom 3D printer](https://workshops.hackclub.com/guides/plan-a-3d-printer/): It’s only a short checklist. Send the old link to 174, the Anicept Vex, which stays.
+- **62.** [Split Keyboard](https://workshops.hackclub.com/guides/split-keyboard/): The Wireless Split Keyboard series covers the same keyboard. Move the layout tips and the firmware link into that series as a last part, and send the old link there.
+- **64.** [Tamagotchi CAD: Design the case](https://workshops.hackclub.com/guides/fallen-cad-design-the-case/): The complete Tamagotchi series stays. Link the guides on ordering a PCB and designing a case at its end.
+- **65.** [Tamagotchi console: Enclosure](https://workshops.hackclub.com/guides/jolts-guides-tamagotchi-07-enclosure/): Cut, with the rest of the second Tamagotchi.
+- **66.** [Tamagotchi console: Footprint fixes](https://workshops.hackclub.com/guides/jolts-guides-tamagotchi-04-footprint-fixes/): Cut, with the rest of the second Tamagotchi.
+- **67.** [Tamagotchi console: Getting started](https://workshops.hackclub.com/guides/jolts-guides-tamagotchi-01-getting-started/): Cut, with the rest of the second Tamagotchi.
+- **68.** [Tamagotchi console: Order your board](https://workshops.hackclub.com/guides/jolts-guides-tamagotchi-06-order-your-board/): Cut, with the rest of the second Tamagotchi.
+- **69.** [Tamagotchi console: PCB layout](https://workshops.hackclub.com/guides/jolts-guides-tamagotchi-03-pcb-layout/): Cut, with the rest of the second Tamagotchi.
+- **70.** [Tamagotchi console: Routing & DRC](https://workshops.hackclub.com/guides/jolts-guides-tamagotchi-05-routing/): Cut, with the rest of the second Tamagotchi.
+- **71.** [Tamagotchi console: Schematic](https://workshops.hackclub.com/guides/jolts-guides-tamagotchi-02-schematic/): Cut, with the rest of the second Tamagotchi. The buzzer could become an extra in the series that stays.
+- **72.** [Tamagotchi console: the full build](https://workshops.hackclub.com/guides/jolts-guides-tamagotchi-index/): It’s a second Tamagotchi with nearly the same parts, and the complete one stays.
+- **73.** [Tamagotchi: the whole build on one page](https://workshops.hackclub.com/guides/fallen-tamagotchi-tutorial/): It’s an older one-page version of the same build.
+- **75.** [Wire a 555 timer](https://workshops.hackclub.com/guides/timer-555-circuit/): The Blinky Board guides use the same chip to build a real board. Send the old link there.
+- **76.** [Writing your first app](https://workshops.hackclub.com/guides/hackxpansion-first-app/): Cut, together with 77 and 146. You need the HackXpansion console, and the program has ended. Its program page can stay.
+- **77.** [Writing your first driver](https://workshops.hackclub.com/guides/hackxpansion-first-driver/): Cut, together with 76 and 146.
 
 ### Software
 
-- **79.** [Browser engine part 1: DOM and CSS](https://guides.dino.icu/guides/braize-browser-engine-dom-css/): Cut, together with 80 and 81.
-- **80.** [Browser engine part 2: layout and paint](https://guides.dino.icu/guides/braize-browser-engine-layout-paint/): Cut, together with 79 and 81.
-- **81.** [Build a tiny browser engine](https://guides.dino.icu/guides/braize-browser-engine/): Cut, with both parts. It’s only an outline without working code.
-- **82.** [Create your own Club Crypto Currency](https://guides.dino.icu/guides/erc-20-token/): The free test money is hard to get, and the wallet advice isn’t safe.
-- **83.** [Easel: read a program](https://guides.dino.icu/guides/easel-decoding-a-program/): It’s mostly story and never gives you the program it talks about.
-- **86.** [Fit a Program inside a QR Code](https://guides.dino.icu/guides/program-in-a-qr-code/): It was made for an event that has ended, and it has no example you build.
-- **87.** [Learn ARM assembly with ARMlite](https://guides.dino.icu/guides/arm-assembly-with-armlite/): 78, An Introduction to 6502 Assembly, teaches the same kind of thing in the browser. Send the old link there.
-- **88.** [Password cracker with Python!](https://guides.dino.icu/guides/passwordcracker/): It’s about guessing other people’s passwords. The Flask login guide explains the same idea from the safe side, so send the old link there.
-- **90.** [Python Turtle](https://guides.dino.icu/guides/python-turtle/): It’s mostly a list of commands. Drawing Shapes with Turtle builds a real drawing program, so send the old link there.
-- **91.** [Reading the Internet](https://guides.dino.icu/guides/read-the-internet/): It all depends on one COVID site with old numbers. The Web Scraper guide, 44, stays and teaches the same thing, so send the old link there.
-- **93.** [Shared Clipboard](https://guides.dino.icu/guides/shared-clipboard/): Making it safe is too much work.
-- **96.** [Some Assembly Required 4: Build an Uppercaser](https://guides.dino.icu/guides/some-assembly-required-uppercaser/): It only works on older Intel Macs and has no steps to run it. Send the old link to 95, Writing Assembly, and take out the links to this part.
-- **97.** [Write a Global Descriptor Table](https://guides.dino.icu/guides/bootos-global-descriptor-table/): One of its tables is wrong. Send the old link to the bootloader guide.
-- **98.** [Write a Krita Plugin in Python](https://guides.dino.icu/guides/krita-plugin/): Few people need it, and someone would have to test the missing files in Krita.
-- **99.** [x86 CPU modes for OS developers](https://guides.dino.icu/guides/bootos-x86-cpu-modes/): Its code doesn’t run by itself. Send the old link to the bootloader guide.
+- **79.** [Browser engine part 1: DOM and CSS](https://workshops.hackclub.com/guides/braize-browser-engine-dom-css/): Cut, together with 80 and 81.
+- **80.** [Browser engine part 2: layout and paint](https://workshops.hackclub.com/guides/braize-browser-engine-layout-paint/): Cut, together with 79 and 81.
+- **81.** [Build a tiny browser engine](https://workshops.hackclub.com/guides/braize-browser-engine/): Cut, with both parts. It’s only an outline without working code.
+- **82.** [Create your own Club Crypto Currency](https://workshops.hackclub.com/guides/erc-20-token/): The free test money is hard to get, and the wallet advice isn’t safe.
+- **83.** [Easel: read a program](https://workshops.hackclub.com/guides/easel-decoding-a-program/): It’s mostly story and never gives you the program it talks about.
+- **86.** [Fit a Program inside a QR Code](https://workshops.hackclub.com/guides/program-in-a-qr-code/): It was made for an event that has ended, and it has no example you build.
+- **87.** [Learn ARM assembly with ARMlite](https://workshops.hackclub.com/guides/arm-assembly-with-armlite/): 78, An Introduction to 6502 Assembly, teaches the same kind of thing in the browser. Send the old link there.
+- **88.** [Password cracker with Python!](https://workshops.hackclub.com/guides/passwordcracker/): It’s about guessing other people’s passwords. The Flask login guide explains the same idea from the safe side, so send the old link there.
+- **90.** [Python Turtle](https://workshops.hackclub.com/guides/python-turtle/): It’s mostly a list of commands. Drawing Shapes with Turtle builds a real drawing program, so send the old link there.
+- **91.** [Reading the Internet](https://workshops.hackclub.com/guides/read-the-internet/): It all depends on one COVID site with old numbers. The Web Scraper guide, 44, stays and teaches the same thing, so send the old link there.
+- **93.** [Shared Clipboard](https://workshops.hackclub.com/guides/shared-clipboard/): Making it safe is too much work.
+- **96.** [Some Assembly Required 4: Build an Uppercaser](https://workshops.hackclub.com/guides/some-assembly-required-uppercaser/): It only works on older Intel Macs and has no steps to run it. Send the old link to 95, Writing Assembly, and take out the links to this part.
+- **97.** [Write a Global Descriptor Table](https://workshops.hackclub.com/guides/bootos-global-descriptor-table/): One of its tables is wrong. Send the old link to the bootloader guide.
+- **98.** [Write a Krita Plugin in Python](https://workshops.hackclub.com/guides/krita-plugin/): Few people need it, and someone would have to test the missing files in Krita.
+- **99.** [x86 CPU modes for OS developers](https://workshops.hackclub.com/guides/bootos-x86-cpu-modes/): Its code doesn’t run by itself. Send the old link to the bootloader guide.
 
 ### Games
 
-- **100.** [Asset Libraries (Sprites, Backgrounds, etc.)](https://guides.dino.icu/guides/asset-libraries-sprites-backgrounds-etc/): It’s just five links. Move them into the Storyboard Quickstart Guide and send the old link there.
-- **101.** [Change Minecraft with Mixins](https://guides.dino.icu/guides/change-minecraft-with-mixins/): The part that does something is left empty. Send the old link to the guide on a first Minecraft command with Fabric.
-- **102.** [Code a pet game with CircuitPython displayio](https://guides.dino.icu/guides/circuitpython-pet-game/): It needs new pictures. Send the old link to the Snake Game in Python.
-- **103.** [Create a 2D game in Unreal Engine](https://guides.dino.icu/guides/unreal-engine-2d-game/): It stops before you can play anything. Send the old link to Getting started with Unreal Engine.
-- **104.** [Dice Game](https://guides.dino.icu/guides/dicegamereactnative/): It needs one person’s old starter project. Send the old link to the React Native app guide.
-- **108.** [Make an AI Game in 40 Lines](https://guides.dino.icu/guides/wizard-orpheus/): The AI model it asks for was shut down in March 2026.
-- **109.** [Make Your First 2D Game with Sprig](https://guides.dino.icu/guides/sprig/): It’s mostly links to slides. Send the old link to Make your first game in Sprig.
-- **110.** [Making games with KABOOM!](https://guides.dino.icu/guides/kaboom/): It’s only a link to slides. Send the old link to Build a game (with explosions!).
-- **112.** [Pac-Man Game](https://guides.dino.icu/guides/pacman-game/): It’s too close to the real game. Send the old link to Maze.
-- **114.** [Rock Paper Scissors](https://guides.dino.icu/guides/rock-paper-scissors/): The code is confusing. Send the old link to Tic Tac Toe.
-- **115.** [Save the Hack Club Bank!](https://guides.dino.icu/guides/save-hack-club-bank/): It needs the password cracker, 88, which is cut too.
+- **100.** [Asset Libraries (Sprites, Backgrounds, etc.)](https://workshops.hackclub.com/guides/asset-libraries-sprites-backgrounds-etc/): It’s just five links. Move them into the Storyboard Quickstart Guide and send the old link there.
+- **101.** [Change Minecraft with Mixins](https://workshops.hackclub.com/guides/change-minecraft-with-mixins/): The part that does something is left empty. Send the old link to the guide on a first Minecraft command with Fabric.
+- **102.** [Code a pet game with CircuitPython displayio](https://workshops.hackclub.com/guides/circuitpython-pet-game/): It needs new pictures. Send the old link to the Snake Game in Python.
+- **103.** [Create a 2D game in Unreal Engine](https://workshops.hackclub.com/guides/unreal-engine-2d-game/): It stops before you can play anything. Send the old link to Getting started with Unreal Engine.
+- **104.** [Dice Game](https://workshops.hackclub.com/guides/dicegamereactnative/): It needs one person’s old starter project. Send the old link to the React Native app guide.
+- **108.** [Make an AI Game in 40 Lines](https://workshops.hackclub.com/guides/wizard-orpheus/): The AI model it asks for was shut down in March 2026.
+- **109.** [Make Your First 2D Game with Sprig](https://workshops.hackclub.com/guides/sprig/): It’s mostly links to slides. Send the old link to Make your first game in Sprig.
+- **110.** [Making games with KABOOM!](https://workshops.hackclub.com/guides/kaboom/): It’s only a link to slides. Send the old link to Build a game (with explosions!).
+- **112.** [Pac-Man Game](https://workshops.hackclub.com/guides/pacman-game/): It’s too close to the real game. Send the old link to Maze.
+- **114.** [Rock Paper Scissors](https://workshops.hackclub.com/guides/rock-paper-scissors/): The code is confusing. Send the old link to Tic Tac Toe.
+- **115.** [Save the Hack Club Bank!](https://workshops.hackclub.com/guides/save-hack-club-bank/): It needs the password cracker, 88, which is cut too.
 
 ### Tools
 
-- **116.** [A guide to git commits](https://guides.dino.icu/guides/a-guide-to-git-commits/): Good Git commits is better. Send the old link there.
-- **117.** [Build a project you can finish](https://guides.dino.icu/guides/pixl-building/): It’s only three short tips.
-- **118.** [Getting unstuck](https://guides.dino.icu/guides/pixl-getting-unstuck/): It’s only a few general tips.
-- **119.** [Hackatime](https://guides.dino.icu/guides/twisted-docs-hackatime/): The Hackatime setup guide from Pixl stays. Send the old link there.
-- **120.** [Hardware design resources](https://guides.dino.icu/guides/stasis-design-resources/): Move its table of screw sizes into Designing for 3D printing, and send the old link to Hardware tools and software.
-- **121.** [How the BitTorrent Protocol Works](https://guides.dino.icu/guides/bittorrent/): It reads like an encyclopedia page and has nothing to do in it.
-- **122.** [How to Write a Guide](https://guides.dino.icu/guides/project-ysws-guide-writing/): It’s about making slides. Send the old link to the site’s own docs on writing a guide.
-- **124.** [Ordering guide](https://guides.dino.icu/guides/hardware-codex-ordering/): Ordering your PCB is better. Send the old link there.
-- **126.** [Sourcing parts](https://guides.dino.icu/guides/hardware-codex-part-sourcing/): Make a Bill of Materials is better. Send the old link there.
-- **127.** [Starting a software project](https://guides.dino.icu/guides/coral-starting-a-software-project/): It’s only a general checklist. Send the old link to Software setup.
-- **129.** [Troubleshooting 101](https://guides.dino.icu/guides/hardware-codex-troubleshooting/): It’s only a few general tips.
+- **116.** [A guide to git commits](https://workshops.hackclub.com/guides/a-guide-to-git-commits/): Good Git commits is better. Send the old link there.
+- **117.** [Build a project you can finish](https://workshops.hackclub.com/guides/pixl-building/): It’s only three short tips.
+- **118.** [Getting unstuck](https://workshops.hackclub.com/guides/pixl-getting-unstuck/): It’s only a few general tips.
+- **119.** [Hackatime](https://workshops.hackclub.com/guides/twisted-docs-hackatime/): The Hackatime setup guide from Pixl stays. Send the old link there.
+- **120.** [Hardware design resources](https://workshops.hackclub.com/guides/stasis-design-resources/): Move its table of screw sizes into Designing for 3D printing, and send the old link to Hardware tools and software.
+- **121.** [How the BitTorrent Protocol Works](https://workshops.hackclub.com/guides/bittorrent/): It reads like an encyclopedia page and has nothing to do in it.
+- **122.** [How to Write a Guide](https://workshops.hackclub.com/guides/project-ysws-guide-writing/): It’s about making slides. Send the old link to the site’s own docs on writing a guide.
+- **124.** [Ordering guide](https://workshops.hackclub.com/guides/hardware-codex-ordering/): Ordering your PCB is better. Send the old link there.
+- **126.** [Sourcing parts](https://workshops.hackclub.com/guides/hardware-codex-part-sourcing/): Make a Bill of Materials is better. Send the old link there.
+- **127.** [Starting a software project](https://workshops.hackclub.com/guides/coral-starting-a-software-project/): It’s only a general checklist. Send the old link to Software setup.
+- **129.** [Troubleshooting 101](https://workshops.hackclub.com/guides/hardware-codex-troubleshooting/): It’s only a few general tips.
 
 ### Clubs
 
-- **130.** [Discussion Meetings](https://guides.dino.icu/guides/club-discussion-meetings/): It’s mostly one story about a bitcoin talk.
-- **132.** [Growing Attendance with Handouts](https://guides.dino.icu/guides/club-growing-attendance/): Send the old link to Marketing Your Club.
-- **133.** [Hardware Meetings with micro:bit](https://guides.dino.icu/guides/club-hardware-meetings/): It still has a placeholder in it.
-- **134.** [Meeting Templates](https://guides.dino.icu/guides/guide-meetings-readme/): The meeting guides that stay already link all four slide templates. Send the old link to Workshop Days.
-- **135.** [Opening Your First Meeting](https://guides.dino.icu/guides/club-first-meeting-talk/): Send the old link to The First Meeting.
-- **136.** [Preparing for Your First Meeting](https://guides.dino.icu/guides/club-first-meeting-prep/): Send the old link to The First Meeting.
-- **138.** [Rickroll Leader Prep](https://guides.dino.icu/guides/rick-roll-leader/): Cut, together with 33, Rickroll.
-- **139.** [Running a Club Fair Booth](https://guides.dino.icu/guides/club-fairs/): Marketing Your Club covers club fairs. Send the old link there.
-- **140.** [Student Sign-ups](https://guides.dino.icu/guides/guide-student-signups/): Send the old link to Marketing Your Club.
-- **141.** [Teaching Git at a Club Meeting](https://guides.dino.icu/guides/club-git-meeting/): Send the old link to Git and GitHub.
-- **142.** [Venue Hunting](https://guides.dino.icu/guides/guide-venue/): It’s about rooms for 24-hour hackathons, not for clubs.
+- **130.** [Discussion Meetings](https://workshops.hackclub.com/guides/club-discussion-meetings/): It’s mostly one story about a bitcoin talk.
+- **132.** [Growing Attendance with Handouts](https://workshops.hackclub.com/guides/club-growing-attendance/): Send the old link to Marketing Your Club.
+- **133.** [Hardware Meetings with micro:bit](https://workshops.hackclub.com/guides/club-hardware-meetings/): It still has a placeholder in it.
+- **134.** [Meeting Templates](https://workshops.hackclub.com/guides/guide-meetings-readme/): The meeting guides that stay already link all four slide templates. Send the old link to Workshop Days.
+- **135.** [Opening Your First Meeting](https://workshops.hackclub.com/guides/club-first-meeting-talk/): Send the old link to The First Meeting.
+- **136.** [Preparing for Your First Meeting](https://workshops.hackclub.com/guides/club-first-meeting-prep/): Send the old link to The First Meeting.
+- **138.** [Rickroll Leader Prep](https://workshops.hackclub.com/guides/rick-roll-leader/): Cut, together with 33, Rickroll.
+- **139.** [Running a Club Fair Booth](https://workshops.hackclub.com/guides/club-fairs/): Marketing Your Club covers club fairs. Send the old link there.
+- **140.** [Student Sign-ups](https://workshops.hackclub.com/guides/guide-student-signups/): Send the old link to Marketing Your Club.
+- **141.** [Teaching Git at a Club Meeting](https://workshops.hackclub.com/guides/club-git-meeting/): Send the old link to Git and GitHub.
+- **142.** [Venue Hunting](https://workshops.hackclub.com/guides/guide-venue/): It’s about rooms for 24-hour hackathons, not for clubs.
 
 ### PCB
 
-- **143.** [Create Your Own eFidget](https://guides.dino.icu/guides/create-your-own-efidget/): The button code is wrong. Send the old link to Hackpad.
-- **144.** [Design an STM32 devboard](https://guides.dino.icu/guides/fabricate-devboard/): A part for USB is missing, and it never says how to program the board. Send the old link to Design an RP2040 devboard.
-- **145.** [Design your first PCB with Solder](https://guides.dino.icu/guides/solder-getting-started/): It’s mostly the rules of the Solder program. Send the old link to the KiCad Tutorial.
-- **146.** [Designing your first module](https://guides.dino.icu/guides/hackxpansion-first-module/): Cut, together with 76 and 77.
-- **148.** [How to Build Your First PCB: A Heart of LEDs](https://guides.dino.icu/guides/sleepover-first-pcb-heart/): The lights skip the resistor that protects them. Send the old link to Blinky Board in KiCad, which uses the same chip.
-- **149.** [Make a Meshtastic LoRa board](https://guides.dino.icu/guides/stasis-meshtastic-lora/): Important radio parts are missing. Send the old link to LoRa Puck.
-- **150.** [Make Your Own Electronic Trash Out Of A Magical Hat](https://guides.dino.icu/guides/components-in-a-cap/): The link to the part picker is missing, and the free board offer is over.
-- **151.** [SparkleTilt: Design a Digital Level PCB](https://guides.dino.icu/guides/sparkletilt-pcb/): The part on programming it never came out, so you can’t use the board. Send the old link to Design an RP2040 devboard.
-- **152.** [Two-sided boards and copper pours](https://guides.dino.icu/guides/solder-advanced-tutorial/): It’s very short. Send the old link to Blinky Board in KiCad, which covers copper pours too.
+- **143.** [Create Your Own eFidget](https://workshops.hackclub.com/guides/create-your-own-efidget/): The button code is wrong. Send the old link to Hackpad.
+- **144.** [Design an STM32 devboard](https://workshops.hackclub.com/guides/fabricate-devboard/): A part for USB is missing, and it never says how to program the board. Send the old link to Design an RP2040 devboard.
+- **145.** [Design your first PCB with Solder](https://workshops.hackclub.com/guides/solder-getting-started/): It’s mostly the rules of the Solder program. Send the old link to the KiCad Tutorial.
+- **146.** [Designing your first module](https://workshops.hackclub.com/guides/hackxpansion-first-module/): Cut, together with 76 and 77.
+- **148.** [How to Build Your First PCB: A Heart of LEDs](https://workshops.hackclub.com/guides/sleepover-first-pcb-heart/): The lights skip the resistor that protects them. Send the old link to Blinky Board in KiCad, which uses the same chip.
+- **149.** [Make a Meshtastic LoRa board](https://workshops.hackclub.com/guides/stasis-meshtastic-lora/): Important radio parts are missing. Send the old link to LoRa Puck.
+- **150.** [Make Your Own Electronic Trash Out Of A Magical Hat](https://workshops.hackclub.com/guides/components-in-a-cap/): The link to the part picker is missing, and the free board offer is over.
+- **151.** [SparkleTilt: Design a Digital Level PCB](https://workshops.hackclub.com/guides/sparkletilt-pcb/): The part on programming it never came out, so you can’t use the board. Send the old link to Design an RP2040 devboard.
+- **152.** [Two-sided boards and copper pours](https://workshops.hackclub.com/guides/solder-advanced-tutorial/): It’s very short. Send the old link to Blinky Board in KiCad, which covers copper pours too.
 
 ### AI
 
-- **153.** [Build a Website around a Teachable Machine Model](https://guides.dino.icu/guides/image-classifier-website/): It stops before the website works. Send the old link to Teachable Machine.
-- **156.** [Create Your Own Comic Book with AI](https://guides.dino.icu/guides/web-ai-comic/): It’s mostly long ChatGPT chats, and it stops in the middle of a sentence.
-- **157.** [Create Your Own Smart AI Voice Companion](https://guides.dino.icu/guides/artificial-intelligence/): It puts the secret OpenAI key where every visitor can see it. Send the old link to Teachable Machine.
-- **158.** [Predict project hours with machine learning](https://guides.dino.icu/guides/catch-fraud-with-machine-learning/): It’s a copy of the rules from Haggle’s own site. Send the old link to the Haggle page, which stays.
-- **159.** [Using Replicate Models](https://guides.dino.icu/guides/ai-docs-replicate/): It has only two short examples, one with lyrics about drinking. Send the old link to Get started with Hack Club AI.
-- **160.** [Using with Vercel AI SDK](https://guides.dino.icu/guides/ai-docs-using-with-vercel-ai-sdk/): Move its few lines into Get started with Hack Club AI, and send the old link there.
+- **153.** [Build a Website around a Teachable Machine Model](https://workshops.hackclub.com/guides/image-classifier-website/): It stops before the website works. Send the old link to Teachable Machine.
+- **156.** [Create Your Own Comic Book with AI](https://workshops.hackclub.com/guides/web-ai-comic/): It’s mostly long ChatGPT chats, and it stops in the middle of a sentence.
+- **157.** [Create Your Own Smart AI Voice Companion](https://workshops.hackclub.com/guides/artificial-intelligence/): It puts the secret OpenAI key where every visitor can see it. Send the old link to Teachable Machine.
+- **158.** [Predict project hours with machine learning](https://workshops.hackclub.com/guides/catch-fraud-with-machine-learning/): It’s a copy of the rules from Haggle’s own site. Send the old link to the Haggle page, which stays.
+- **159.** [Using Replicate Models](https://workshops.hackclub.com/guides/ai-docs-replicate/): It has only two short examples, one with lyrics about drinking. Send the old link to Get started with Hack Club AI.
+- **160.** [Using with Vercel AI SDK](https://workshops.hackclub.com/guides/ai-docs-using-with-vercel-ai-sdk/): Move its few lines into Get started with Hack Club AI, and send the old link there.
 
 ### Terminal
 
-- **162.** [How to fish](https://guides.dino.icu/guides/how-to-fish/): Send the old link to Bash conditionals.
-- **164.** [Linux on a Stick](https://guides.dino.icu/guides/linux-on-a-stick/): It needs a program that nobody updates anymore. Send the old link to Set up Bash on Windows with WSL.
-- **165.** [Make an App That Runs over SSH](https://guides.dino.icu/guides/ssh-app/): It has no code. Send the old link to Making your first TUI with Bubble Tea.
-- **166.** [Rice your Linux desktop 1: install Linux](https://guides.dino.icu/guides/riceathon-part-1-en-us/): Cut, together with 167 and 168. You wipe your disk, and then the computer doesn’t start. Send the old link to the Riceathon page.
-- **167.** [Rice your Linux desktop 2: install more packages](https://guides.dino.icu/guides/riceathon-part-2-en-us/): Cut, together with 166. Send the old link to the Riceathon page.
-- **168.** [Rice your Linux desktop 3: make it yours](https://guides.dino.icu/guides/riceathon-part-3-en-us/): Cut, together with 166. Send the old link to the Riceathon page.
+- **162.** [How to fish](https://workshops.hackclub.com/guides/how-to-fish/): Send the old link to Bash conditionals.
+- **164.** [Linux on a Stick](https://workshops.hackclub.com/guides/linux-on-a-stick/): It needs a program that nobody updates anymore. Send the old link to Set up Bash on Windows with WSL.
+- **165.** [Make an App That Runs over SSH](https://workshops.hackclub.com/guides/ssh-app/): It has no code. Send the old link to Making your first TUI with Bubble Tea.
+- **166.** [Rice your Linux desktop 1: install Linux](https://workshops.hackclub.com/guides/riceathon-part-1-en-us/): Cut, together with 167 and 168. You wipe your disk, and then the computer doesn’t start. Send the old link to the Riceathon page.
+- **167.** [Rice your Linux desktop 2: install more packages](https://workshops.hackclub.com/guides/riceathon-part-2-en-us/): Cut, together with 166. Send the old link to the Riceathon page.
+- **168.** [Rice your Linux desktop 3: make it yours](https://workshops.hackclub.com/guides/riceathon-part-3-en-us/): Cut, together with 166. Send the old link to the Riceathon page.
 
 ### CAD
 
-- **170.** [Decorative CAD](https://guides.dino.icu/guides/decorative-cad/): It’s a collection of tips, and one part is missing. Send the old link to Designing for 3D Printing.
-- **171.** [Design a 1x3 Gridfinity Bin in Onshape](https://guides.dino.icu/guides/shipfinity-onshape/): Send the old link to Design a Gridfinity Bin in FreeCAD.
-- **172.** [Design a mouse in Onshape](https://guides.dino.icu/guides/squeak/): It’s almost only pictures, and it needs someone else’s file.
-- **173.** [Design a Stationery Organiser in CAD](https://guides.dino.icu/guides/jus-study-stationery-organiser/): Send the old link to BakeBuild.
+- **170.** [Decorative CAD](https://workshops.hackclub.com/guides/decorative-cad/): It’s a collection of tips, and one part is missing. Send the old link to Designing for 3D Printing.
+- **171.** [Design a 1x3 Gridfinity Bin in Onshape](https://workshops.hackclub.com/guides/shipfinity-onshape/): Send the old link to Design a Gridfinity Bin in FreeCAD.
+- **172.** [Design a mouse in Onshape](https://workshops.hackclub.com/guides/squeak/): It’s almost only pictures, and it needs someone else’s file.
+- **173.** [Design a Stationery Organiser in CAD](https://workshops.hackclub.com/guides/jus-study-stationery-organiser/): Send the old link to BakeBuild.
 
 ### Bots
 
-- **175.** [Build and Host a Slack Bot with Bolt](https://guides.dino.icu/guides/ship-docs-chat-bots-slack/): Send the old link to Make a Slack Bot.
-- **176.** [Pyramid Bot](https://guides.dino.icu/guides/pyramid-discord-bot/): The bot never answers. Send the old link to Discord Custom Message Bot.
+- **175.** [Build and Host a Slack Bot with Bolt](https://workshops.hackclub.com/guides/ship-docs-chat-bots-slack/): Send the old link to Make a Slack Bot.
+- **176.** [Pyramid Bot](https://workshops.hackclub.com/guides/pyramid-discord-bot/): The bot never answers. Send the old link to Discord Custom Message Bot.

@@ -47,7 +47,7 @@ The docs live in this repo too, in `src/content/docs/docs/`:
 
 Every page on the site also has a plain Markdown copy (add `.md` to its address), and [`/llms.txt`](https://workshops.hackclub.com/llms.txt) maps the whole site for programs that read it.
 
-[docs/guide-flags.md](docs/guide-flags.md) lists the guides that still need work, and [docs/lost-pictures.csv](docs/lost-pictures.csv) the pictures nobody has a copy of any more.
+[docs/README.md](docs/README.md) is for maintainers: how guides are judged, what was taken off and why. [docs/guide-flags.md](docs/guide-flags.md) lists the guides that still need work, and [docs/lost-pictures.csv](docs/lost-pictures.csv) the pictures nobody has a copy of any more.
 
 ## Built with
 
