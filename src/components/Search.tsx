@@ -16,6 +16,7 @@ import {
   useState,
   type ReactNode
 } from 'react'
+import { flushSync } from 'react-dom'
 import { Search as Glass, X } from 'kubai-icons/line'
 import {
   loadLibrary,
@@ -361,7 +362,11 @@ export function Search() {
             type="button"
             className="opener"
             aria-label="Search guides"
-            onClick={() => input.current?.focus()}
+            onClick={() => {
+              // On a phone the input isn't shown until the bar is open, so it has to open before it can take focus.
+              flushSync(start)
+              input.current?.focus()
+            }}
           >
             <Icon icon={Glass} size={18} strokeWidth={2} />
           </button>
