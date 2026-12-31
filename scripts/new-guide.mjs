@@ -1,6 +1,6 @@
 // Makes a new guide. It asks a few questions, checks every answer against the rules the build uses
-// (src/content.config.ts and src/lib/guides.ts), and writes src/content/docs/guides/<slug>.md with
-// the front matter filled in and the body copied from .github/guide-template.md.
+// (src/lib/content.ts and src/lib/guides.ts), and writes src/content/docs/guides/<slug>.md with
+// the front matter filled in and the body copied from .github/templates.
 //
 //   bun run new-guide                      asks each question
 //   bun run new-guide --help            lists the flags, for answering without questions
@@ -565,4 +565,4 @@ ${
   ${isLink ? 2 : 3}. Run bun run dev and open http://localhost:4321/guides/${slug}/ to see it.
   ${isLink ? 3 : 4}. Open a pull request and tick its checklist. The build checks the front matter again.
 
-The full guide to writing one is at http://localhost:4321/write/ (src/content/docs/write/).`)
+The full guide to writing one is at http://localhost:4321/docs/write/ (src/content/docs/docs/write/).`)
