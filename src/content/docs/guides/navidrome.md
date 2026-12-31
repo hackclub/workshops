@@ -15,6 +15,7 @@ difficulty: intermediate
 time: "30 minutes"
 imported: true
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd52-fca2-7fb5-b1a0-d515aed7eac7/navidrome.png"
 ---
 
 

@@ -6,6 +6,7 @@ difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/jellyfin.md
 license: none
+thumbnail: "https://cdn.hackclub.com/01a2cd52-fec6-7dda-aaad-86f3a9cc63bc/stern-docs-jellyfin.png"
 ---
 
 Jellyfin is a free and open-source media server and suite of multimedia applications designed to organize, manage, and share digital media files to networked devices. Jellyfin consists of a server application installed on a machine running Linux, Microsoft Windows, or macOS; and another application running on a client device such as a smartphone, tablet, smart TV, streaming media player, game console or in a web browser. Jellyfin also can serve media to DLNA and Chromecast-enabled devices. It is a fork of Emby.

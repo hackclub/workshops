@@ -6,6 +6,7 @@ difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/immich.md
 license: none
+thumbnail: "https://cdn.hackclub.com/01a2cd52-fdf6-7418-8e2e-ea84a35663c2/stern-docs-immich.png"
 ---
 
 Here is a quick, no-choices path to install Immich and take it for a test drive.
