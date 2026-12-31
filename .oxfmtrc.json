@@ -19,7 +19,6 @@
     "src/content/**",
     "src/styles/code.css",
     "src/lib/code-theme/**",
-    ".cdn-manifest.json",
     "**/*.md",
     "**/*.html"
   ]

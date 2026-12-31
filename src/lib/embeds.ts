@@ -50,9 +50,9 @@
 // address from the captured id only, and returns figure(kind, iframe(address, title), link('Open on ...')).
 // To add a file type: add a line to FILE_KINDS, or to MODEL if media.ts can draw it.
 
-import { readFileSync } from 'node:fs'
 import { readFile, stat } from 'node:fs/promises'
 import path from 'node:path'
+import posters from '../content/youtube-posters.json'
 import { PICTURES, TITLE } from './page-text.mjs'
 import { abs } from './site'
 
@@ -172,20 +172,11 @@ const iframe = (src: string, title: string) =>
   `<iframe src="${esc(src)}" title="${esc(title)}" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`
 
 /** A YouTube video's picture: our own copy on the CDN (scripts/upload-images.mjs makes them), or YouTube's until there is one. */
-let posters: Record<string, string> | undefined
 function posterOf(id: string) {
-  if (!posters) {
-    try {
-      posters = JSON.parse(
-        readFileSync('.cdn-manifest.json', 'utf8')
-      ) as Record<string, string>
-    } catch {
-      posters = {}
-    } // a server that only makes previews has no such file
-  }
-  return (
-    posters[`youtube:${id}`] ?? `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
-  )
+  const own = (posters as Record<string, string>)[id]
+  return own
+    ? `https://cdn.hackclub.com/${own}`
+    : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
 }
 
 // A play button that swaps itself for the player, so a guide with videos doesn't load YouTube until asked.

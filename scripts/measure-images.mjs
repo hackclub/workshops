@@ -23,11 +23,10 @@ for (const file of readdirSync('src/content', { recursive: true }).filter(f =>
 ))
   for (const m of readFileSync(`src/content/${file}`, 'utf8').matchAll(PICTURE))
     used.add(m[1])
-for (const [from, to] of Object.entries(
-  JSON.parse(readFileSync('.cdn-manifest.json', 'utf8'))
+for (const poster of Object.values(
+  JSON.parse(readFileSync('src/content/youtube-posters.json', 'utf8'))
 ))
-  if (from.startsWith('youtube:') && typeof to === 'string')
-    for (const m of to.matchAll(PICTURE)) used.add(m[1])
+  used.add(poster)
 
 async function measure(name) {
   const bytes = /\.(svg|webp)$/i.test(name) ? 8_000_000 : 131_072 // these two are only read whole, and a photo's own notes can come before its size
