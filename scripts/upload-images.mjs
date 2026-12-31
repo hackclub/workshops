@@ -23,13 +23,10 @@
 //      at once, and uploaded in batches. When a site won't answer us, the CDN is asked to fetch the picture
 //      itself (POST /api/v4/upload_from_url).
 //   3c. With --remote, the picture of each YouTube video (its poster) is copied too. No link changes for it: the site
-//      looks it up in .cdn-manifest.json, under "youtube:<id>", so readers don't load anything from YouTube before play.
+//      looks it up in src/content/youtube-posters.json, so readers don't load anything from YouTube before play.
 //   4. Each reference is rewritten to the returned https://cdn.hackclub.com/<id>/<filename> URL.
-//   5. .cdn-manifest.json maps a file's sha256 (or a source URL) to its CDN URL, so nothing is uploaded twice.
-//      A "gone:<url>" entry marks a source that answered 404 or 410, with no other copy found, so it isn't
-//      asked again. A "refused:<url>" entry holds the day a site wouldn't hand the picture over (403, a web
-//      page instead of a picture, no such site, too big). That can change, so it is asked again after 30 days.
-//   6. External images go through a queue that slows down for a source site that asks for it (see below).
+//      A link that already points at the CDN is done, so nothing else has to be remembered between runs.
+//   5. External images go through a queue that slows down for a source site that asks for it (see below).
 //      Tune it with CDN_CONCURRENCY, CDN_PER_HOST, CDN_HOST_GAP_MS, CDN_RETRY_MS, CDN_MAX_TRIES and
 //      CDN_TIME_BUDGET_MIN.
 
@@ -38,7 +35,6 @@ import {
   writeFile,
   readdir,
   realpath,
-  rename,
   unlink
 } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
@@ -48,7 +44,8 @@ import { publicFetch } from '../src/lib/public-fetch.mjs'
 const API = process.env.CDN_API_URL ?? 'https://cdn.hackclub.com/api/v4'
 const ROOT = process.cwd()
 const CONTENT_DIR = path.join(ROOT, process.env.CONTENT_DIR ?? 'src/content')
-const MANIFEST = path.join(ROOT, '.cdn-manifest.json')
+const POSTERS = path.join(CONTENT_DIR, 'youtube-posters.json')
+const CDN = 'https://cdn.hackclub.com/'
 const IMAGE_EXT = /\.(png|jpe?g|gif|webp|avif|svg)$/i
 const BATCH = 40 // the CDN takes 40 files in one request
 const BATCH_BYTES = 60 * 2 ** 20
@@ -189,12 +186,6 @@ function sourceUrl(u) {
   }
 }
 
-const today = () => new Date().toISOString().slice(0, 10)
-const REFUSED_DAYS = 30
-const refusedLately = u =>
-  Date.now() - Date.parse(manifest[`refused:${u}`] ?? '2000-01-01') <
-  REFUSED_DAYS * 86_400_000
-
 // Stop starting new work after this long, so the job always gets to commit what it did.
 const BUDGET_MS = Number(process.env.CDN_TIME_BUDGET_MIN ?? 40) * 60_000
 const started = Date.now()
@@ -257,14 +248,8 @@ async function api(method, route, body, headers = {}, tries = 5) {
   }
 }
 
-const manifest = JSON.parse(await readFile(MANIFEST, 'utf8').catch(() => '{}'))
-// One write at a time, and into place in one go, so a run that is cut off never leaves half a file.
-let saving = Promise.resolve()
-const saveManifest = () =>
-  (saving = saving.then(async () => {
-    await writeFile(`${MANIFEST}.tmp`, JSON.stringify(manifest, null, 2) + '\n')
-    await rename(`${MANIFEST}.tmp`, MANIFEST)
-  }))
+const posters = JSON.parse(await readFile(POSTERS, 'utf8').catch(() => '{}'))
+const moved = {} // a file's sha256, or a source URL -> its CDN URL, so one run never uploads a picture twice
 const files = await walk(CONTENT_DIR)
 
 // Collect work
@@ -313,8 +298,7 @@ for (const file of files) {
 }
 
 // Posters: no guide has a link to change, so they have no refs. The sharpest size only exists for some videos.
-for (const id of videos)
-  if (!manifest[`youtube:${id}`]) remote.set(`youtube:${id}`, [])
+for (const id of videos) if (!posters[id]) remote.set(`youtube:${id}`, [])
 
 console.log(
   `${files.length} guide files, ${local.size} local images, ${attached.size} GitHub attachments, ${remote.size} external images to move`
@@ -322,27 +306,13 @@ console.log(
 
 if (DRY) {
   for (const [abs, info] of local)
-    console.log(
-      `  local  ${path.relative(ROOT, abs)} (${info.size} B)${manifest[info.hash] ? ' already on CDN' : ''}`
-    )
-  for (const u of attached.keys())
-    console.log(
-      `  github ${u}${manifest[u] ? ' already on CDN' : manifest[`gone:${u}`] ? ' gone' : ''}`
-    )
-  for (const u of remote.keys())
-    console.log(
-      `  remote ${u}${manifest[u] ? ' already on CDN' : manifest[`gone:${u}`] ? ' gone' : refusedLately(u) ? ' refused' : ''}`
-    )
+    console.log(`  local  ${path.relative(ROOT, abs)} (${info.size} B)`)
+  for (const u of attached.keys()) console.log(`  github ${u}`)
+  for (const u of remote.keys()) console.log(`  remote ${u}`)
   process.exit(0)
 }
 
-const pending =
-  [...local.values()].filter(i => !manifest[i.hash]).length +
-  [...attached.keys()].filter(u => !manifest[u] && !manifest[`gone:${u}`])
-    .length +
-  [...remote.keys()].filter(
-    u => !manifest[u] && !manifest[`gone:${u}`] && !refusedLately(u)
-  ).length
+const pending = local.size + attached.size + remote.size
 if (!KEY) {
   if (!pending) {
     console.log('Nothing new to upload.')
@@ -378,11 +348,6 @@ const deferred = [] // still rate-limited, or not reached, when the tries or the
 // Download GitHub attachments, so they go up with the local files below. Each one is keyed by its link,
 // and named after the id in the link plus the extension its content type says.
 for (const [u, refs] of attached) {
-  if (manifest[u] || manifest[`gone:${u}`]) {
-    if (manifest[`gone:${u}`]) gone.push(u)
-    local.set(u, { hash: null, src: u, name: '', refs })
-    continue
-  }
   if (outOfTime()) {
     deferred.push(u)
     continue
@@ -397,7 +362,6 @@ for (const [u, refs] of attached) {
     continue
   }
   if (res.status === 404 || res.status === 410) {
-    manifest[`gone:${u}`] = today()
     gone.push(u)
     console.warn(`  gone on GitHub: ${u}`)
     continue
@@ -432,17 +396,9 @@ for (const [u, refs] of attached) {
 
 // Upload local images (and the downloaded attachments) in batches of 40
 const urlFor = new Map() // abs path, attachment url or remote url -> cdn url
-const todo = []
-for (const [abs, info] of local) {
-  if (info.src && manifest[info.src]) urlFor.set(abs, manifest[info.src])
-  else if (info.src && !info.hash) continue // gone
-  else if (manifest[info.hash]) {
-    urlFor.set(abs, manifest[info.hash])
-    if (info.src) manifest[info.src] = manifest[info.hash]
-  } else todo.push([abs, info])
-}
+const todo = [...local]
 // If the CDN refuses (quota full) or the network drops, stop calling it but keep going below,
-// so links and the manifest are still saved for everything that did upload.
+// so links are still saved for everything that did upload.
 let stopped = null
 const call = async (...a) => {
   try {
@@ -518,8 +474,7 @@ while (at < todo.length && !stopped && !outOfTime()) {
       data: () => info.buf ?? readFile(abs),
       done: url => {
         urlFor.set(abs, url)
-        manifest[info.hash] = url
-        if (info.src) manifest[info.src] = url
+        moved[info.hash] = url
       },
       fail: reason => failures.push(`${info.name}: ${reason}`)
     }))
@@ -537,8 +492,8 @@ deferred.push(
 // answers "429 Too Many Requests" gets one request at a time with a growing gap, and its image goes back in the
 // queue with a growing, jittered delay. When the site won't answer us at all, the CDN tries it once from its own
 // address. Images whose source answers 404 or 410 are tried again from the old rescue address and the Internet
-// Archive; only when neither has a copy is the image noted as gone in the manifest and reported, and not asked
-// for again. A site that refuses is not an error of this job: the image is noted, reported and left as it is.
+// Archive; only when neither has a copy is the image reported as gone. A site
+// that refuses is not an error of this job: the image is reported and left as it is.
 const CONCURRENCY = Number(process.env.CDN_CONCURRENCY ?? 24) // downloads in flight, all sites together
 const PER_HOST = Number(process.env.CDN_PER_HOST ?? 6) // downloads in flight from one site
 const BASE_GAP = Number(process.env.CDN_HOST_GAP_MS ?? 1500) // wait between requests to a site that asked us to slow down
@@ -665,7 +620,7 @@ const isPicture = up =>
 // When the original is gone, two other copies are often still around: the old rescue address keeps a
 // cached copy of some pictures, and the Internet Archive has many more. Try those before giving up.
 // The archive is asked one picture at a time. When it doesn't answer, nobody knows yet whether it has a copy, so
-// "unsure" keeps the picture for the next run instead of noting it as gone.
+// "unsure" leaves the picture for the next run instead of reporting it as gone.
 let archive = Promise.resolve()
 let archiveSilent = 0 // lookups in a row without an answer
 const askArchive = src =>
@@ -708,44 +663,27 @@ async function fallbacksFor(u) {
 
 const queue = []
 for (const u of remote.keys()) {
-  if (manifest[u]) {
-    urlFor.set(u, manifest[u])
-    continue
-  }
-  if (manifest[`gone:${u}`]) {
-    gone.push(u)
-    continue
-  }
-  if (refusedLately(u)) {
-    refused.push(u)
-    continue
-  }
   queue.push({ u, tries: 0, readyAt: 0, askCdn: false })
 }
 let copied = 0
 let asking = 0 // pictures the CDN is fetching for us right now
 
-// The site won't hand this picture over. Note the day, so it isn't asked again before 30 days have passed.
+// The site won't hand this picture over.
 function refuse(job, why) {
-  manifest[`refused:${job.u}`] = today()
   refused.push(job.u)
-  console.warn(
-    `  refused by the source (${why}), asked again in ${REFUSED_DAYS} days: ${job.u}`
-  )
+  console.warn(`  refused by the source (${why}): ${job.u}`)
 }
 
 function finish(job, url) {
   urlFor.set(job.u, url)
-  manifest[job.u] = url
-  delete manifest[`refused:${job.u}`]
+  if (job.u.startsWith('youtube:'))
+    posters[job.u.slice(8)] = url.replace(CDN, '')
   copied++
   console.log(
     `  copied ${job.u} -> ${url}${job.src !== sourceUrl(job.u) ? ` (from ${job.src})` : ''}`
   )
 }
 function noteGone(job) {
-  manifest[`gone:${job.u}`] = today()
-  delete manifest[`refused:${job.u}`]
   gone.push(job.u)
   console.warn(`  gone at the source: ${job.u}`)
 }
@@ -805,7 +743,7 @@ let waiting = 0 // bytes
 let lastAdded = 0
 function putInOutbox(job, buf, kind) {
   const hash = createHash('sha256').update(buf).digest('hex')
-  if (manifest[hash]) return finish(job, manifest[hash])
+  if (moved[hash]) return finish(job, moved[hash])
   if (underway.has(hash)) return underway.get(hash).jobs.push(job)
   const item = { hash, buf, jobs: [job], name: fileName(job.src, kind) }
   underway.set(hash, item)
@@ -824,7 +762,7 @@ async function upload(items) {
       data: () => item.buf,
       done: url => {
         settle(item)
-        manifest[item.hash] = url
+        moved[item.hash] = url
         for (const job of item.jobs) finish(job, url)
       },
       fail: reason => {
@@ -836,7 +774,6 @@ async function upload(items) {
       }
     }))
   )
-  await saveManifest()
 }
 
 // The body, or null when it is bigger than the limit. Not every site says the size up front, so count along.
@@ -1032,7 +969,11 @@ for (const file of touched) {
   await writeFile(file, out + text.slice(at))
   console.log(`  rewrote ${changed} link(s) in ${path.relative(ROOT, file)}`)
 }
-await saveManifest()
+if (REMOTE) {
+  const used = [...videos].filter(id => posters[id]).sort()
+  const list = Object.fromEntries(used.map(id => [id, posters[id]]))
+  await writeFile(POSTERS, JSON.stringify(list, null, 2) + '\n')
+}
 
 // Files in public/ are shared site files, so they stay; only a guide's own uploaded pictures are removed.
 const PUBLIC_DIR = path.join(ROOT, 'public') + path.sep

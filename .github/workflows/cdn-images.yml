@@ -29,21 +29,19 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
-      # Pictures in a pull request that isn't merged yet are on the CDN already. Without its manifest they'd go up again.
-      - name: Remember what the open pull request uploaded
+      # Until that pull request is merged, the guides on main still have the old links, and their pictures would go up again.
+      - name: Wait for the open pull request
+        id: open
         if: github.ref == 'refs/heads/main'
         run: |
-          open=$(gh pr list --head cdn-images --state open --json isCrossRepository --jq 'map(select(.isCrossRepository | not)) | length')
-          if [ "$open" != 0 ]; then
-            git fetch --depth 1 origin cdn-images
-            git show FETCH_HEAD:.cdn-manifest.json | jq -s '.[0] + .[1]' .cdn-manifest.json - > "$RUNNER_TEMP/manifest.json"
-            mv "$RUNNER_TEMP/manifest.json" .cdn-manifest.json
-          fi
+          open=$(gh pr list --head cdn-images --state open --json url,isCrossRepository --jq 'map(select(.isCrossRepository | not))[0].url // ""')
+          if [ -n "$open" ]; then echo "::notice::Merge $open first. Merging it starts this again."; fi
+          echo "url=$open" >> "$GITHUB_OUTPUT"
         env:
           GH_TOKEN: ${{ github.token }}
-      # If some images fail, still commit the ones that made it (and the manifest),
-      # so the next run doesn't upload them twice. The last step then fails the job.
+      # If some images fail, still commit the ones that made it. The last step then fails the job.
       - id: upload
+        if: steps.open.outputs.url == ''
         run: |
           if [ -z "$CDN_API_KEY" ]; then echo "::notice::No CDN_API_KEY secret, so no pictures were moved."; exit 0; fi
           node scripts/upload-images.mjs --remote
@@ -52,20 +50,19 @@ jobs:
           CDN_API_KEY: ${{ secrets.CDN_API_KEY }}
       # Notes how big each new picture is, so pages keep the right space free for it. Without it a page still works.
       - name: Measure the new pictures
+        if: steps.open.outputs.url == ''
         run: bun install --frozen-lockfile && bun run measure-pictures
         continue-on-error: true
       - name: Open a pull request with the rewritten links
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && steps.open.outputs.url == ''
         uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
         with:
           branch: cdn-images
-          add-paths: |
-            src/content
-            .cdn-manifest.json
+          add-paths: src/content
           commit-message: 'Move guide images to cdn.hackclub.com'
           title: 'Move guide images to cdn.hackclub.com'
           body: |
-            `cdn-images.yml` copied these pictures to the Hack Club CDN and pointed the guides at the copies. Until this is merged, each run updates it.
+            `cdn-images.yml` copied these pictures to the Hack Club CDN and pointed the guides at the copies. New pictures wait until this is merged.
           labels: automated
           delete-branch: true
       - name: Commit rewritten links to the branch
@@ -74,21 +71,14 @@ jobs:
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A src/content .cdn-manifest.json
+            git add -A src/content
             git commit -m "Move guide images to cdn.hackclub.com"
             # A long run can finish after someone merged something else. Then the plain push is
             # refused and every rewritten link is lost, so put this commit on top of the branch and try again.
             for try in 1 2 3; do
               git push && break
               [ "$try" = 3 ] && exit 1
-              git pull --rebase origin "$GITHUB_REF_NAME" && continue
-              # Someone changed the same lines. Keep the branch's guides and save only the manifest: the next run
-              # then rewrites the links from it without uploading anything twice.
-              git rebase --abort
-              ours=$(git rev-parse HEAD)
-              git reset --hard "origin/$GITHUB_REF_NAME"
-              git checkout "$ours" -- .cdn-manifest.json
-              git diff --cached --quiet || git commit -m "Remember uploaded guide images"
+              git pull --rebase origin "$GITHUB_REF_NAME" || exit 1
             done
           fi
       - name: Fail if some images didn't upload
