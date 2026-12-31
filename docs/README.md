@@ -66,6 +66,6 @@ guides.hackclub.com has one endpoint of its own, `GET /api/guides`: a list of `i
 
 ## Keeping it running
 
-- **Pictures:** `cdn-images.yml` moves new ones to cdn.hackclub.com after a merge. It needs the `CDN_API_KEY` secret.
+- **Pictures:** `cdn-images.yml` moves new ones to cdn.hackclub.com after a merge, and opens a pull request with the new links. It needs the `CDN_API_KEY` secret.
 - **Program statuses:** `sync-program-status.yml` opens a pull request on Mondays when a status is out of date. GitHub Actions has to be allowed to open pull requests.
 - **"Last updated" dates:** they come from git history, so Vercel needs `VERCEL_DEEP_CLONE=true`.
