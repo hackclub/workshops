@@ -9,6 +9,7 @@ source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guide
 license: none
 ysws: cloudfall
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd53-00b2-779a-951c-9a00a43dba1f/stern-docs-syncthing.png"
 ---
 
 [Syncthing](https://syncthing.net/) keeps a folder the same on two or more of your devices. Change a file on your laptop, and it changes on your desktop too. There is no company in the middle and no account to make: your devices talk straight to each other, and everything they send is encrypted.

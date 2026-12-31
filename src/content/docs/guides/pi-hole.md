@@ -16,6 +16,7 @@ difficulty: intermediate
 time: "45 minutes"
 imported: true
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd52-fd4c-7b18-a511-09b5f7057f9d/pi-hole.png"
 ---
 
 

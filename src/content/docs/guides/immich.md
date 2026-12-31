@@ -16,6 +16,7 @@ difficulty: intermediate
 time: "45 minutes"
 imported: true
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd52-fb20-7596-b161-f4888fa18163/immich.png"
 ---
 
 [Immich](https://immich.app) is a photo library like Google Photos, but it runs on your own computer, so your pictures stay with you. In this guide you'll start it with Docker, make your account and upload a first photo.

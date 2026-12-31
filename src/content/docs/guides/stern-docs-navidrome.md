@@ -6,6 +6,7 @@ difficulty: intermediate
 time: "1 hour"
 source: https://github.com/hackclub/stern-docs/blob/main/content/cloudfall/guides/navidrome.md
 license: none
+thumbnail: "https://cdn.hackclub.com/01a2cd52-ff53-7793-a40b-b7e9bb60e148/stern-docs-navidrome.png"
 ---
 
 Navidrome can be used as a standalone server, that allows you to browse and listen to your music collection using a web browser.

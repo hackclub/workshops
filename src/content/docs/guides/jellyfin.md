@@ -15,6 +15,7 @@ languages: ["Bash"]
 difficulty: intermediate
 time: "1 hour"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd52-fbf6-7da4-8468-2f618def8094/jellyfin.png"
 ---
 
 
