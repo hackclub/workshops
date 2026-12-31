@@ -4,6 +4,7 @@
 import { existsSync } from 'node:fs'
 import Link from 'next/link'
 import { Fragment, type ReactNode } from 'react'
+import oldNames from '../content/workshop-names.json'
 import manifest from '../content/workshops.json'
 import {
   Award,
@@ -51,6 +52,11 @@ const onOldHomePage = new Set(
 const wasWorkshop = ({ id, data }: Entry) =>
   Boolean(workshopName(data.source)) ||
   onOldHomePage.has(id.replace(/^guides\//, '').replace(/-/g, '_'))
+
+// Airtable groups projects by the names workshops had on the old site
+const shareName = ({ id, data }: Entry) =>
+  (oldNames as Record<string, string>)[id.replace(/^guides\//, '')] ??
+  data.title
 
 /** A workshop's old address on this site leads to its page here now, so its source is the original file on GitHub. */
 const workshopName = (source?: string) =>
@@ -385,9 +391,7 @@ function Finish({ entry }: { entry: Entry }) {
           Improve this guide
         </a>
       </div>
-      {wasWorkshop(entry) && (
-        <ShareForm workshop={entry.data.title} />
-      )}
+      {wasWorkshop(entry) && <ShareForm workshop={shareName(entry)} />}
     </aside>
   )
 }
