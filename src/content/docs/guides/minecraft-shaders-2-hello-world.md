@@ -15,6 +15,7 @@ difficulty: intermediate
 time: "45 minutes"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2b4a6-95d4-7107-91b8-664b5a3f8696/minecraft-inverted.png"
 ---
 
 Let's get set up with our Minecraft equivalent to a *"Hello, World!"*. First, head over to <a href="https://github.com/ascpixi/minecraft-shader-template" target="_blank">`ascpixi/minecraft-shader-template`</a>. Create a new repository from this template by clicking ![Use this template](https://cdn.hackclub.com/01a2b4a6-651f-7e8e-abb3-0fd617006211/use-this-template.png), and then `Create a new repository`.

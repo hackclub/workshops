@@ -14,6 +14,7 @@ difficulty: intermediate
 time: "2 hours"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a29d45-933c-7293-a31c-fa8f2454c587/english-tokens.png"
 ---
 
 This chapter carries on from [Create Your Own Programming Language](/guides/create-your-own-programming-language/). Do the setup there first: you need the `easel` folder with `package.json`, `easel.js`, `stdlib.js` and `test.easel` in it.

@@ -15,6 +15,7 @@ time: "30 minutes"
 finish: false
 imported: true
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2b49b-3246-774f-bdfc-354cddb02ef5/assembly.png"
 ---
 
 First time ordering from JLCPCB, or PCBs in general? Or do you just need a refresher on ordering PCBs? Either way, you're in the right place!

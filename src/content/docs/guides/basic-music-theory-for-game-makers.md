@@ -12,6 +12,7 @@ category: "Music and sound"
 difficulty: beginner
 time: "30 minutes"
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2b487-566f-7667-ac30-65939f7ffdbe/chords.webp"
 ---
 
 To make music, you need a basic understanding of how it works! If you already know how music works or don't want to learn, you can skip to the [BeepBox guide](/guides/shredder-beepbox-guide/).

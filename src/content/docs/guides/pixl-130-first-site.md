@@ -14,6 +14,7 @@ credits:
   - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
   - { name: "cloudglides", for: "original website guide and MIT copyright holder (2026)", url: "https://github.com/cloudglides" }
 last_checked: "2026-12-19"
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-dc13-7f0d-8417-c9eea5d9238f/pixl-130-first-site.png"
 ---
 
 You're going to build a one-page personal site from two small files, then go through them line by line so you know what each part does. By the end you'll have a page you can change, check on a phone and put online.

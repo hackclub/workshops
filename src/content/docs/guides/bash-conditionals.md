@@ -13,6 +13,7 @@ difficulty: beginner
 time: "30 minutes"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-c501-7b34-9a83-ade22b83ce9f/bash-conditionals.png"
 ---
 
 How did If and Switch statements work again?

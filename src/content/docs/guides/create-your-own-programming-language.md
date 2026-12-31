@@ -17,6 +17,7 @@ imported: true
 build_next: [easel-writing-a-lexer]
 last_checked: 2026-12-30
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-c90d-7827-9daf-73cc0612be01/create-your-own-programming-language.png"
 ---
 
 ## What you'll build

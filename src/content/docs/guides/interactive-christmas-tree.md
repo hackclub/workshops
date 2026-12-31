@@ -11,6 +11,7 @@ ysws: hackmas
 difficulty: beginner
 time: "1 hour"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d239-732b-b835-a29d92fc8bea/interactive-christmas-tree.png"
 ---
 
 Hey everyone! I’m Astra, and I’ll be guiding you through how to make a simple interactive Christmas tree using HTML, CSS, and JavaScript

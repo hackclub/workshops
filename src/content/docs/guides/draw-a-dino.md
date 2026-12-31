@@ -11,6 +11,7 @@ difficulty: beginner
 time: "20 minutes"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-ca40-73d9-9ff2-116d5b1b39a1/draw-a-dino.png"
 ---
 
 Hack Club takes pride in its poorly drawn dinos. In this guide you draw one and propose adding it to the [dinosaurs repo](https://github.com/hackclub/dinosaurs) with a pull request, which is how changes get into almost any project on GitHub. You need a [GitHub account](https://github.com/signup). Everything happens in the browser.

@@ -15,6 +15,7 @@ difficulty: intermediate
 time: "30 minutes"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-db70-7ebe-9ebc-dee95e4077e4/persisting-container-data.png"
 ---
 
 When a container starts, it uses the files and configuration provided by its image. Each container can create, change and delete files without affecting any other container. But when the container is deleted, those changes are deleted with it.

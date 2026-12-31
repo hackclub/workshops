@@ -13,6 +13,7 @@ time: "1.5 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d1a0-7ba5-b36d-97201dca77b2/hono-drizzle-api.png"
 ---
 
 ## Prerequisites

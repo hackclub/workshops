@@ -12,6 +12,7 @@ difficulty: intermediate
 time: "2 hours"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d318-7b36-a590-9a8484e2d03f/julia-fractals.png"
 ---
 
 Fractals. You've seen them. They're beautiful:

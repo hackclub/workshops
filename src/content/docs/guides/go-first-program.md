@@ -15,6 +15,7 @@ difficulty: beginner
 time: "30 minutes"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-cd4b-7e25-816c-9b7230cf848d/go-first-program.png"
 ---
 
 Let's install Go and run your first program with it.

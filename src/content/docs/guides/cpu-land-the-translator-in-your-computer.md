@@ -15,6 +15,7 @@ time: "30 minutes"
 finish: false
 imported: true
 license: MIT
+thumbnail: "https://cdn.hackclub.com/01a2b495-0063-7476-833e-3c491a162ec7/process-virtual-memory-mapping.png"
 ---
 
 *Part 5 of 6 of [Putting the "You" in CPU](https://cpu.land).*

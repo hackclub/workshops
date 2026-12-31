@@ -13,6 +13,7 @@ difficulty: beginner
 time: "3 hours"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/019cfcc5-1cbb-7879-a8b7-1e2bade2a322/sprite-editor.png"
 ---
 
 ### What you'll have by the end of this guide

@@ -13,6 +13,7 @@ difficulty: intermediate
 time: "2-3 hours"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b487-b5da-71fc-8815-f358f3e56f6b/complete.webp"
 ---
 
 Let's make a rhythm game with Godot!

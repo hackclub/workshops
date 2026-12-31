@@ -6,6 +6,7 @@ difficulty: beginner
 time: "2 hours"
 source: https://github.com/hackclub/embassy/blob/main/content/guides/website.md
 license: MIT
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-caeb-75bd-b933-707532bf0bda/embassy-website.png"
 ---
 
 A website is the easiest first project and the easiest to make feel personal. You need a text editor, a browser, and somewhere to put the files.

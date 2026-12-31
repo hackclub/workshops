@@ -16,6 +16,7 @@ difficulty: intermediate
 time: "1 hour plus the wait to get in"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/019d8938-d579-73ee-b439-7311d6a1c441/arewedeadasspng.png"
 ---
 
 > **Note:** Nest is free and doesn't promise that it will always be up. If something seems broken, check the [Nest status page](https://status.hackclub.app/). Read the [Acceptable Use Policy](https://guides.hackclub.app/index.php/Acceptable_Use_Policy) before you start.

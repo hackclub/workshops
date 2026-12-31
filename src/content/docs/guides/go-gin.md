@@ -14,6 +14,7 @@ time: "2 hours"
 imported: true
 last_checked: 2026-12-30
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b499-a265-71bb-a870-bd38d7ae20e3/gin.webp"
 ---
 
 # Gin Web Framework

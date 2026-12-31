@@ -13,6 +13,7 @@ finish: false
 imported: true
 license: "CC BY-SA 4.0"
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d788-7692-bde3-3fc0ef4dcf66/nest-docker.png"
 ---
 
 Docker lets you run an app with its own runtime and libraries. We'll start a small web server with Docker Compose, check its logs and shut it down again.

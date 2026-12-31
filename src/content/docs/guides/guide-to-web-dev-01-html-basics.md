@@ -11,6 +11,7 @@ difficulty: beginner
 time: "30 minutes"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/01-html-basics.md
 license: none
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-cf6f-75ba-a68b-603c3dff3f59/guide-to-web-dev-01-html-basics.png"
 ---
 HTML (HyperText Markup Language) gives a web page its structure: headings, paragraphs, links, images, and so on. You don't need a framework to start. Plain HTML and CSS get you a real site.
 

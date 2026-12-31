@@ -13,6 +13,7 @@ time: "1 hour"
 imported: true
 last_checked: "2026-12-19"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d95f-782e-b9b8-fccfe5b5a656/nextjs-starter.png"
 ---
 
 Hi there! This workshop is an introduction to [React.js](https://react.dev) using [Next.js](https://nextjs.org). It assumes you have some familiarity with HTML and JavaScript, as well as functions, objects and arrays, but you should be able to follow along regardless. If you're having trouble, feel free to ask in the [Hack Club Slack](https://hackclub.com/community)!

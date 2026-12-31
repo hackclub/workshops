@@ -19,6 +19,7 @@ finish: false
 imported: true
 license: "CC BY-SA 4.0, code MIT"
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/019c1b70-326c-79eb-9d2d-2eb4fb7fdaad/image.png"
 ---
 
 ## Computers aren't very smart

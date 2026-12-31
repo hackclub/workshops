@@ -15,6 +15,7 @@ difficulty: intermediate
 time: "45 minutes"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2b487-8b32-7827-8352-0147b740342d/00image-2.webp"
 ---
 
 ### (Intermediate, ~45 min, by Henry Bass)

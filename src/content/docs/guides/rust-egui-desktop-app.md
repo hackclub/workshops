@@ -12,6 +12,7 @@ difficulty: intermediate
 time: "3 hours"
 finish: false
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-dfc4-7aab-9acf-e89c7a0f69ce/rust-egui-desktop-app.png"
 ---
 
 Make a desktop app with egui, then ship it on GitHub Releases using a workflow.

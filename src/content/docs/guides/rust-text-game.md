@@ -15,6 +15,7 @@ time: "1 hour"
 imported: true
 last_checked: 2026-12-19
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e0f7-7ee5-8718-8ba0a020a91d/rust-text-game.png"
 ---
 
 Does programming and/or Rust intrigue you, yet you have no idea how to get started? Do you want to treat the nostalgia for a period that you most likely didn't get to live in?

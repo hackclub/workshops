@@ -13,6 +13,7 @@ difficulty: beginner
 time: "20 minutes"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a29d45-b025-71ab-89d8-dd49bfe097cf/b6705aa0-baec-45f5-89d6-5de604870c84.png"
 ---
 
 Hello! This is Anicetus, and I'm writing this guide because I've been seeing a lot of ugly readmes out there. This guide assumes you know most of the features of Markdown, but that you haven't learned how to make it look _good_. If you're a noob to Markdown, check out [Taran's guide](/guides/markdown-files/)! For example, an ugly readme might look like this:

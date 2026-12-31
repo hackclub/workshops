@@ -13,6 +13,7 @@ time: "1 hour"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e5b4-7063-a8b3-16438c6ba57b/tagless-react-canvas-counter.png"
 ---
 
 Most click counter tutorials use a normal button. This one does not: no `<div>`, no `<button>`, no JSX, no build tools. Just React, a `<canvas>`, and some 2D drawing code.

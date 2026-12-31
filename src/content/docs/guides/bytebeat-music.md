@@ -12,6 +12,7 @@ difficulty: beginner
 time: "1 hour"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-c7fa-7e57-a745-668938e462b9/bytebeat-music.png"
 ---
 
 bytebeat started in september 2011, when a programmer viznut posted a video called

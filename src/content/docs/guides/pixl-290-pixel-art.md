@@ -11,6 +11,7 @@ ysws: pixl
 credits:
   - { name: "Pixl", for: "original guide and MIT copyright holder (2026)", url: "https://github.com/hackclub/pixl" }
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2c693-394e-7ea7-8052-fe7f680b6c95/heart-4-light.png"
 ---
 
 Pixel art is mostly about constraint. Good sprites come from clear shapes and a tight palette, not from being able to draw.

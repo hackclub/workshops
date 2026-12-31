@@ -14,6 +14,7 @@ difficulty: intermediate
 time: "5 hours"
 finish: false
 changed: improved
+thumbnail: "https://cdn.hackclub.com/019e7531-d4f8-7ae2-8822-d79ce11875e8/wario-ware_style_game_3_.png"
 ---
 
 ## How to Make Your First WarioWare-style Game

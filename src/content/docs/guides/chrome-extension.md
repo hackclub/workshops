@@ -13,6 +13,7 @@ time: "45 minutes"
 imported: true
 last_checked: "2026-12-18"
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a28fe8-7c15-72b5-b097-03143b49a43c/0load_unpacked_extension.png"
 ---
 
 We'll build a little notepad in a Chrome popup. Type a note, close the popup and open it again to get your text back.

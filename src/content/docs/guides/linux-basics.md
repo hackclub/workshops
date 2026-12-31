@@ -11,6 +11,7 @@ difficulty: beginner
 time: "30 minutes"
 finish: false
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d426-7336-8ee4-cb24f15b8fd2/linux-basics.png"
 ---
 
 Every computer that you use has an _operating system_. It manages your computer's resources and makes sure that everything running on it, from the internal system tools to the web browser you're using to read this, has time to run. Popular operating systems include Windows, macOS, and Linux!

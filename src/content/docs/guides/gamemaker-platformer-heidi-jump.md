@@ -13,6 +13,7 @@ time: "2 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b498-4455-7b55-bbe0-5e6d5b9a97d7/web-run.png"
 ---
 
 ## heidi jump!

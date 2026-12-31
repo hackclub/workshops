@@ -14,6 +14,7 @@ time: "1.5 hours"
 finish: false
 license: "CC BY-SA 4.0, code MIT"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a29d45-c162-7d17-b2af-9a637c8b6075/50896184-972b4500-1408-11e9-9782-196184d6cd45.jpg"
 ---
 
 # 6502

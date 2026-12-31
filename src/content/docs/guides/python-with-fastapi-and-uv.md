@@ -16,6 +16,7 @@ difficulty: beginner
 time: "30 minutes"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-ddec-7156-913e-9b780df2ef1d/python-with-fastapi-and-uv.png"
 ---
 
 Let's build a simple API with **FastAPI** with Python! Before we get started, make sure you have `uv` [installed](https://docs.astral.sh/uv/getting-started/installation/). This lets us use **virtual environments**, which keeps each project in its own isolated space.

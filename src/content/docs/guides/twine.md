@@ -12,6 +12,7 @@ difficulty: beginner
 time: "1 hour"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a28ff2-522b-7b07-8ba0-f2b99b42df77/9overview-2.png"
 ---
 
 Welcome! In this workshop you'll be creating your very own text adventure using a tool called [Twine](https://twinery.org). It uses an easy-to-follow interface to lay out your story, but you'll also be using some very basic functions called "macros", which we'll be discussing later. We'll write a story about a mysterious message in a chat room and export it as a playable web page.

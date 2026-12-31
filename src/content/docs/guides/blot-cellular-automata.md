@@ -16,6 +16,7 @@ time: "30 minutes"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b487-7476-7526-8d74-ae27e0566902/00image-3.webp"
 ---
 
 [Elementary Cellular Automata](https://en.wikipedia.org/wiki/Elementary_cellular_automaton) is one of the simplest classes of [Cellular Automata](https://en.wikipedia.org/wiki/Cellular_automaton).

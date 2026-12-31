@@ -16,6 +16,7 @@ time: "30 minutes"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b4a7-43e1-7aeb-a91e-df741a227aa8/fog-toomuch.png"
 ---
 
 **Fog** gives the appearance of distant objects fading out into the distance. Fog is quite easy to implement, as we have **depth** information for all on-screen pixels! With that, we can change the color of a pixel depending on the distance from the player.

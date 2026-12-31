@@ -12,6 +12,7 @@ time: "1.5 hours"
 source: "https://macondo.hackclub.com/docs/api-homepage"
 last_checked: 2026-12-30
 changed: improved
+thumbnail: "https://cdn.hackclub.com/019d2ac3-f9c8-7c88-8d6a-ae6302c9cb15/example.jpg"
 ---
 
 By [Nico](mailto:nico@resolution.hackclub.com)

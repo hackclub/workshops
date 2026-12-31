@@ -13,6 +13,7 @@ difficulty: beginner
 time: "2 hours"
 imported: true
 last_checked: 2026-12-19
+thumbnail: "https://cdn.hackclub.com/01a29051-24d8-7e9a-95db-c1cb7f9e209d/5enigma_machine.jpg"
 ---
 
 :::caution[For learning only]

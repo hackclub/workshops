@@ -13,6 +13,7 @@ time: "1 hour"
 imported: true
 last_checked: 2026-12-30
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-cbdc-7d59-b526-bd43eefe14d3/feature-extractor.png"
 ---
 ![The finished feature extractor app classifying video](https://cdn.hackclub.com/01a29d47-d5e0-7e52-a256-7f17f3c4c309/1main.gif)
 

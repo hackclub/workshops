@@ -15,6 +15,7 @@ difficulty: intermediate
 time: "1 hour"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2b4a6-f53c-7b6a-ae00-95cced18a2dd/dotproduct-shading.png"
 ---
 
 Now that we know how Minecraft renders stuff, we can proceed with implementing semi-realistic lighting. We'll use the **diffuse lighting** model - you can read more into the math of that [here](https://learnwebgl.brown37.net/09_lights/lights_diffuse.html).

@@ -17,6 +17,7 @@ time: "30 minutes"
 imported: true
 finish: false
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-ec43-71dc-b416-113eb0eca93b/what-is-a-container.png"
 ---
 
 

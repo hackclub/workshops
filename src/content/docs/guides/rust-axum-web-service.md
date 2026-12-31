@@ -12,6 +12,7 @@ difficulty: advanced
 time: "3 hours"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-de78-702b-995b-eec4d7f4ed0a/rust-axum-web-service.png"
 ---
 
 Build an authenticated HTTP API in Axum

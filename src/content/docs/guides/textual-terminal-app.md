@@ -14,6 +14,7 @@ time: "2 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b5bd-ac39-7a9a-9123-1846dc00aee2/e19940be2ca83b4c_screenshot_2025-12-20_at_23.53.34.avif"
 ---
 
 Hi, I’m Niko! Let’s build an advent calendar you can open in your terminal using Textual.

@@ -15,6 +15,7 @@ difficulty: beginner
 time: "1 hour"
 imported: true
 last_checked: 2026-12-18
+thumbnail: "https://cdn.hackclub.com/01a28feb-468f-71ea-8d9c-855fb4a00251/7feature_branch_tree.png"
 ---
 
 Updated for current tools (checked 2026-12-18).

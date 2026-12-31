@@ -13,6 +13,7 @@ time: "45 minutes"
 imported: true
 last_checked: "2026-12-19"
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a28fee-8bd6-7dc7-9948-a352e0541c75/0pomodoro_pic.png"
 ---
 
 ## Introduction

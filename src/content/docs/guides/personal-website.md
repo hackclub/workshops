@@ -16,6 +16,7 @@ time: "45 minutes"
 imported: true
 last_checked: "2026-12-19"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a28fee-0027-7581-97e2-34fbed5f1763/2dino_site.png"
 ---
 
 Prophet Orpheus, our mascot, is here to guide you through making your own personal website.

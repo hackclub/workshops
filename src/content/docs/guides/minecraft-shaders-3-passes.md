@@ -15,6 +15,7 @@ difficulty: intermediate
 time: "45 minutes"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2b4a6-a7c9-79fc-a16b-6819f0e7a534/sheep-red.png"
 ---
 
 In this chapter, we'll jump right in on how Minecraft renders *things*. There's a lot of things Minecraft can render - blocks (the terrain), entities, the sky, clouds, water, etc...

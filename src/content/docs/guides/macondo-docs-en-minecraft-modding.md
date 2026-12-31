@@ -6,6 +6,7 @@ difficulty: intermediate
 time: "4 hours"
 source: https://github.com/hackclub/macondo/blob/main/content/docs/en/minecraft-modding.md
 license: none
+thumbnail: "https://cdn.hackclub.com/01a2b494-d9ce-7490-9e66-fb2af927cc77/0screen_shot_2021-02-04_at_1.22.45_pm.png"
 ---
 By [@KaiDevrim](https://github.com/KaiDevrim)
 

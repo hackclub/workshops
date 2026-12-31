@@ -14,6 +14,7 @@ time: "1 hour"
 imported: true
 last_checked: 2026-12-19
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a28fea-d6ea-76ef-a9ba-c921c00a6260/0indexjs2.png"
 ---
 
 In this workshop, we will be creating your first npm package and then we will be publishing it. This workshop will be a quick read and will be fun to do 🤠 So let’s get started!

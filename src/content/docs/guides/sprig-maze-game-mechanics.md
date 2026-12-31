@@ -13,6 +13,7 @@ difficulty: intermediate
 time: "1.5 hours"
 finish: false
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e362-73ce-b159-e649b023c826/sprig-maze-game-mechanics.png"
 ---
 
 This follows on from [Make a two-level maze game](/guides/sprig-maze-game-characters-enemies-maps/), so build that first. Functions and sprites are explained in the [Sprig toolkit](/guides/sprig-toolkit-reference/).

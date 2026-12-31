@@ -8,6 +8,7 @@ time: "15 minutes"
 source: https://github.com/hackclub/sprig/blob/main/docs/UPLOAD.md
 license: MIT
 ysws: sprig
+thumbnail: "https://cdn.hackclub.com/01a2b62f-c140-76c7-8a7f-d5462c2aef79/default_screen.jpg"
 ---
 
 So you have it, resting on your desk in front of you, in all of its spriggy glory: the handheld Sprig console!

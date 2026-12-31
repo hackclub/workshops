@@ -14,6 +14,7 @@ difficulty: intermediate
 time: "2 hours"
 finish: false
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a29d45-975e-7f4a-9f9d-a5bace50f683/painter.jpg"
 ---
 
 :::note

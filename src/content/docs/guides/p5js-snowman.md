@@ -13,6 +13,7 @@ difficulty: beginner
 time: "1 hour"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-daed-761c-84bf-517ef867e744/p5js-snowman.png"
 ---
 
 Welcome to the p5.js tutorial page! In this guide, you'll learn the basics of p5.js and make a snowman who's scared of the dark.

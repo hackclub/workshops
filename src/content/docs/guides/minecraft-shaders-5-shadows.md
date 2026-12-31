@@ -16,6 +16,7 @@ time: "1-2 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b4a7-347d-7aa8-aeee-dd652e87a46e/stained-glass-solid.png"
 ---
 
 For most Minecraft shaders, shadows are implemented via something called **shadow mapping**. We render the world from the perspective of the sun/moon, storing color and depth information (how far a block is from the sun/moon).

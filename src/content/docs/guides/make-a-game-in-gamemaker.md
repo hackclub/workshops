@@ -15,6 +15,7 @@ last_checked: 2026-12-30
 license: MIT
 source: "https://github.com/purestellenium/phantom"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d508-756c-9a1a-b197ccf0ac18/make-a-game-in-gamemaker.png"
 ---
 
 In this guide, we'll make a little top-down game called the Legend of Heidi! Reach the flag before a slime catches you. We'll draw our own sprites, so all you need is GameMaker.

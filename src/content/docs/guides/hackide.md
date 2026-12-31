@@ -13,6 +13,7 @@ difficulty: beginner
 time: "45 minutes"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d103-731f-8a24-844294aff6ab/hackide.png"
 ---
 
 In this workshop we will be making a small web based IDE. This is going to be a really cool project that you can show to your friends and other Hack Club members.

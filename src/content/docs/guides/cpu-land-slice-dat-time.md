@@ -15,6 +15,7 @@ time: "15 minutes"
 finish: false
 imported: true
 license: MIT
+thumbnail: "https://cdn.hackclub.com/01a2b492-afb1-7cd2-b9b5-e6eb92d1a19f/keyboard-hardware-interrupt.png"
 ---
 
 *Part 2 of 6 of [Putting the "You" in CPU](https://cpu.land).*

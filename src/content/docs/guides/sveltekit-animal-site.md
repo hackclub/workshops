@@ -13,6 +13,7 @@ time: "1 hour"
 finish: false
 imported: true
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e411-7e24-97ba-cc1138eab2ca/sveltekit-animal-site.png"
 ---
 
 You will build a small website about an animal you like, with a picture, a panel of facts you can click through and a second page, and put it online. You should know the basics of HTML, CSS and JavaScript.

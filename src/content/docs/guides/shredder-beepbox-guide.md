@@ -15,6 +15,7 @@ time: "45 minutes"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b495-7ec5-7edc-ba65-a3840c97408f/beepbox-editor.png"
 ---
 
 ## BeepBox guide

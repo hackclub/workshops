@@ -17,6 +17,7 @@ time: "1 hour"
 imported: true
 last_checked: 2026-12-30
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e96a-7345-a5a1-8235ff6bc47a/typescript-with-hono.png"
 ---
 
 It's time to build an API with TypeScript! Before we get started, make sure you've [installed](https://bun.com/docs/installation) `bun`. You can use `node`, but `bun` is lighter & is easier to work with in my experience.

@@ -13,6 +13,7 @@ time: "2-3 hours"
 last_checked: 2026-12-30
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d3a0-7c4b-8b27-bb49ce9e19c4/kuizzy.png"
 ---
 
 Love [Kahoot](https://kahoot.com/)? I do! Today we're making a Kahoot clone—Kuizzy—using :

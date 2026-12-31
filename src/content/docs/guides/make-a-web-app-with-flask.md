@@ -16,6 +16,7 @@ time: "2 hours"
 license: MIT
 source: "https://github.com/purestellenium/phantom"
 last_checked: 2026-12-19
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d580-757f-ae21-37153b99da8c/make-a-web-app-with-flask.png"
 ---
 
 In this guide you'll build a small notes app. Visitors can read the notes, add a new one with a form, and delete old ones. The notes are saved in a database, so they're still there after you restart the server, and the app also answers with JSON so other programs can read it. Along the way you'll learn the parts that every Flask app is built from.

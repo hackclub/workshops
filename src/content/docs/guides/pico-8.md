@@ -12,6 +12,7 @@ languages: ["Lua"]
 difficulty: beginner
 time: "2 hours"
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a28fee-507f-7276-872c-0182b2b9b08a/8game.png"
 ---
 
 ## Why Pico?

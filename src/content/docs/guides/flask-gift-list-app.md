@@ -13,6 +13,7 @@ time: "4 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-cc97-7fa3-84f1-e7c44a861f45/flask-gift-list-app.png"
 ---
 
 Hi yall! I'm Niko and we're going to build a full stack app in Python, using the Flask framework!

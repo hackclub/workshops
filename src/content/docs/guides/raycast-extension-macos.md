@@ -14,6 +14,7 @@ time: "45 minutes"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b4aa-e20d-7291-b91e-8f578411e432/weather.png"
 ---
 
 Extensions allow you to add extra features to Raycast. Let's build your first Raycast extension to check the weather!

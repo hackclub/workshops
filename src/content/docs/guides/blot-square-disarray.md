@@ -16,6 +16,7 @@ time: "30 minutes"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b487-b7d7-7ba7-a81c-cedbba1f0b49/0260524306-bcaf04e7-a00e-4f98-aaed-01eeebf2c79c.webp"
 ---
 
 > You can follow along in [this editor](https://blot.hackclub.com/editor?guide=square-disarray).

@@ -16,6 +16,7 @@ time: "20 minutes"
 finish: false
 imported: true
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-c632-7b0d-94ec-36c8f6ccc2bf/blot-triangle-mesh.png"
 ---
 
 This guide is based on a tutorial on _[generativeartistry](https://generativeartistry.com/tutorials/triangular-mesh/)_ by [maxwellito](https://maxwellito.com/)

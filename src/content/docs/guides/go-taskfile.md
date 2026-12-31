@@ -14,6 +14,7 @@ difficulty: intermediate
 time: "30 minutes"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-cec6-77c7-8cf6-3cb4438806fb/go-taskfile.png"
 ---
 
 # Taskfile
