@@ -37,8 +37,8 @@ import {
   readFile,
   writeFile,
   readdir,
+  realpath,
   rename,
-  stat,
   unlink
 } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
@@ -82,7 +82,7 @@ async function walk(dir) {
   for (const e of await readdir(dir, { withFileTypes: true })) {
     const p = path.join(dir, e.name)
     if (e.isDirectory()) out.push(...(await walk(p)))
-    else if (/\.mdx?$/.test(e.name)) out.push(p)
+    else if (e.isFile() && /\.mdx?$/.test(e.name)) out.push(p)
   }
   return out
 }
@@ -144,6 +144,19 @@ function localPath(file, url) {
   return rel.startsWith('/')
     ? path.join(ROOT, 'public', rel)
     : path.resolve(path.dirname(file), rel)
+}
+
+// What gets uploaded is public, so a guide can only name a real picture in the guides or in public/. A symlink or a
+// path that leads elsewhere could hold anything, like the CDN key of the job that runs this.
+const REAL_ROOT = await realpath(ROOT)
+async function readPicture(abs) {
+  const inside = [CONTENT_DIR, path.join(ROOT, 'public')].some(dir =>
+    abs.startsWith(dir + path.sep)
+  )
+  const real = path.join(REAL_ROOT, path.relative(ROOT, abs))
+  if (!inside || (await realpath(abs)) !== real) return null
+  const buf = await readFile(abs)
+  return pictureKind(buf) ? buf : null
 }
 
 // The CDN cleans up file names before it stores them, and answers with the clean name. Send it that name
@@ -274,19 +287,23 @@ for (const file of files) {
       remote.get(u).push({ file, ...ref })
     } else if (IMAGE_EXT.test(u.split(/[?#]/)[0])) {
       const abs = localPath(file, u)
-      const s = await stat(abs).catch(() => null)
-      if (!s) {
-        console.warn(`  missing image ${u} in ${path.relative(ROOT, file)}`)
-        continue
-      }
       if (!local.has(abs)) {
-        const hash = createHash('sha256')
-          .update(await readFile(abs))
-          .digest('hex')
+        const where = `${u} in ${path.relative(ROOT, file)}`
+        let buf
+        try {
+          buf = await readPicture(abs)
+        } catch {
+          console.warn(`  missing image ${where}`)
+          continue
+        }
+        if (!buf) {
+          console.warn(`  not a picture of this site, left alone: ${where}`)
+          continue
+        }
         local.set(abs, {
-          hash,
+          hash: createHash('sha256').update(buf).digest('hex'),
           name: cleanName(path.basename(abs)),
-          size: s.size,
+          size: buf.length,
           refs: []
         })
       }

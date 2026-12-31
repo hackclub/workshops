@@ -2,7 +2,13 @@
 // no key and no network.
 import assert from 'node:assert/strict'
 import { spawn } from 'node:child_process'
-import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs'
+import {
+  mkdirSync,
+  mkdtempSync,
+  readFileSync,
+  symlinkSync,
+  writeFileSync
+} from 'node:fs'
 import http from 'node:http'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
@@ -177,6 +183,8 @@ registerHooks({ resolve: (name, context, next) => name.endsWith('/public-fetch.m
     child.on('close', code => resolve({ code, log }))
   })
 
+const PRIVATE =
+  '![l](./link.png) ![f](./folder/outside.png) ![o](../../../../outside.png) ![t](./text.png)'
 let first
 before(async () => {
   mkdirSync(guides, { recursive: true })
@@ -185,9 +193,13 @@ before(async () => {
     (_, i) => `![${i}](https://many.example/${i}/image.png)`
   ).join('\n')
   writeFileSync(path.join(guides, 'step.png'), png('local'))
+  writeFileSync(path.join(root, 'outside.png'), png('outside'))
+  writeFileSync(path.join(guides, 'text.png'), 'CDN_API_KEY=secret')
+  symlinkSync(path.join(root, 'outside.png'), path.join(guides, 'link.png'))
+  symlinkSync(root, path.join(guides, 'folder'))
   writeFileSync(
     path.join(guides, 'a.md'),
-    `---\ntitle: A\nslides_pdf: https://files.example/deck.pdf\n---\nhttps://youtu.be/abcdefghijk\n![local](./step.png)\n${many}
+    `---\ntitle: A\nslides_pdf: https://files.example/deck.pdf\n---\nhttps://youtu.be/abcdefghijk\n![local](./step.png)\n${PRIVATE}\n${many}
 ![one](https://x.example/same-1.png) ![two](https://y.example/same-2.png)
 ![s1](https://slow.example/1.png) ![s2](https://slow.example/2.png) ![s3](https://slow.example/3.png)
 ${Array.from({ length: 12 }, (_, i) => `![b${i}](https://busy.example/${i}.png)`).join(' ')}
@@ -236,6 +248,14 @@ test('stops asking a site that only says no, and leaves its pictures for the nex
   assert.equal(guide().match(/busy\.example/g).length, 12)
   assert.match(first.log, /13 left for the next run/) // and the one the archive said nothing about
   assert.ok(seen.asked.filter(u => u.startsWith('busy.example')).length < 16)
+})
+test('never uploads a file from outside the guides, or one that is no picture', () => {
+  assert.ok(guide().includes(PRIVATE))
+  assert.doesNotMatch(
+    JSON.stringify(seen.batches),
+    /link\.png|outside\.png|text\.png/
+  )
+  assert.equal(first.log.match(/not a picture of this site/g)?.length, 4)
 })
 test('uploads the same picture once', () => {
   const [one, two] = ['one', 'two'].map(
