@@ -1,12 +1,15 @@
 // Makes the full-text search index (public/pagefind/) from the pages `next build` just made. Runs right after it.
 // Only pages whose <main> has data-pagefind-body are in it: the guides and the docs, not the home page or the programs.
 import { existsSync } from 'node:fs'
-import { readdir, readFile, rm } from 'node:fs/promises'
+import { cp, readdir, readFile, rm } from 'node:fs/promises'
 import path from 'node:path'
 import { close, createIndex } from 'pagefind'
 
-const pages = '.next/server/app'
+const app = '.next/server/app'
+const cached = '.next/server/route-cache/APP_PAGE' // Next 16.5 puts them here in builds on Vercel, as <hash>/$/<page>.html
+const pages = existsSync(cached) ? cached : app
 const out = 'public/pagefind'
+const deployed = '.next/output/static' // on Vercel, `next build` has already copied public/ here
 if (!existsSync(pages)) {
   console.error(`No built pages in ${pages}. Run \`bun run build\`.`)
   process.exit(1)
@@ -22,7 +25,8 @@ for (const file of (await readdir(pages, { recursive: true }))
   const content = await readFile(path.join(pages, file), 'utf8')
   if (!content.includes('data-pagefind-body')) continue
   // The page's data for React repeats all of its text after </html>'s content; the search only needs the page.
-  const url = `/${file.replaceAll('\\', '/').replace(/\.html$/, '')}/`
+  const page = file.replaceAll('\\', '/').replace(/^[0-9a-f]{64}\/\$\//, '')
+  const url = `/${page.replace(/\.html$/, '')}/`
   const added = await index.addHTMLFile({ url, content })
   if (added.errors.length)
     throw new Error(`${file}: ${added.errors.join(', ')}`)
@@ -36,5 +40,7 @@ if (!count)
 await rm(out, { recursive: true, force: true })
 const written = await index.writeFiles({ outputPath: out })
 if (written.errors.length) throw new Error(written.errors.join('\n'))
+if (existsSync(deployed))
+  await cp(out, path.join(deployed, 'pagefind'), { recursive: true })
 await close()
 console.log(`Search index: ${count} pages.`)
