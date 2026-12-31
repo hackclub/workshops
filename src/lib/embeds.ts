@@ -53,6 +53,7 @@
 import { readFileSync } from 'node:fs'
 import { readFile, stat } from 'node:fs/promises'
 import path from 'node:path'
+import { PICTURES, TITLE } from './page-text.mjs'
 import { abs } from './site'
 
 const esc = (s: string) =>
@@ -135,17 +136,14 @@ async function picture(tag: string) {
     : ''
   const img = tag
     .replace(/<img/, `<img loading="lazy" decoding="async"${size}`)
-    .replace(/\s*title="[^"]*"/, '')
+    .replace(TITLE, '')
   return `<figure class="media">${img}${caption}</figure>`
 }
-
-// A paragraph that holds nothing but pictures (and the line breaks between them).
-const PICS = /<p>((?:\s*<img\b[^>]*>\s*(?:<br\s*\/?>)?\s*)+)<\/p>/g
 
 async function pictures(html: string) {
   const parts: string[] = []
   let last = 0
-  for (const m of html.matchAll(PICS)) {
+  for (const m of html.matchAll(PICTURES)) {
     parts.push(html.slice(last, m.index))
     const tags = [...m[1].matchAll(/<img\b[^>]*>/g)].map(t => t[0])
     const figs = await Promise.all(tags.map(picture))
@@ -802,14 +800,18 @@ const VIDEO_LINK =
   /<a href="(https:\/\/(?:www\.|m\.)?(?:youtube\.com|youtu\.be|vimeo\.com)\/[^"]+)"/
 async function videosInParagraphs(html: string): Promise<string> {
   const seen = new Set<string>()
-  return replaceAsync(html, /<p>[\s\S]*?<\/p>/g, async p => {
-    const m = p.match(VIDEO_LINK)
-    if (!m || seen.has(m[1])) return p
+  const parts = html.split('</p>')
+  for (const [i, part] of parts.slice(0, -1).entries()) {
+    const start = part.indexOf('<p>')
+    const m = start < 0 ? null : part.slice(start).match(VIDEO_LINK)
+    parts[i] += '</p>'
+    if (!m || seen.has(m[1])) continue
     const fig = await embedFor(m[1])
-    if (!fig) return p
+    if (!fig) continue
     seen.add(m[1])
-    return `${p}\n${fig}`
-  })
+    parts[i] += `\n${fig}`
+  }
+  return parts.join('')
 }
 
 export async function embed(html: string): Promise<string> {

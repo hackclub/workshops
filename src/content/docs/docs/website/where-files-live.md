@@ -38,7 +38,7 @@ Say you want to change the label on a filter, and you open the repository for th
 | API routes | `src/app/api/` |
 | The OpenAPI document | `src/lib/openapi.ts` |
 | Guide templates | `.github/templates/` |
-| Checks and automatic jobs | `.github/workflows/`, `scripts/`, `tests/` |
+| Checks and automatic jobs | `.github/workflows/`, `scripts/` |
 | Finished examples that guides link to as live demos | `examples/`, built into `public/demos/` |
 
 `src/lib/content.ts` reads everything under `src/content/docs/`, and it's the only file that knows the text lives there. (`src/lib/pages.ts` does the same for translations, policies and newsletters.) Guides, programs and these docs all come out of it, and the first part of a page's ID says which kind it is: `guides/`, `ysws/` or `docs/`.

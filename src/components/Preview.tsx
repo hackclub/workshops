@@ -5,7 +5,12 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import matter from 'gray-matter'
 import { renderMarkdown } from '../lib/markdown'
+import { picturesFrom, textUpTo } from '../lib/page-text.mjs'
 import { PageFrame } from './Shell'
+
+const LIMIT = 60_000 // bytes; the longest workshop is 50 KB
+// Front matter can hold lists of lists that are endless once written out, so only plain words are shown.
+const plain = (value: unknown) => (typeof value === 'string' ? value : '')
 
 export const previewMetadata: Metadata = {
   title: 'Preview',
@@ -33,17 +38,17 @@ export async function Preview({
   const folder = `https://raw.githubusercontent.com/${o}/hackclub/${b}/workshops/${s}/`
   const answer = await fetch(`${folder}README.md`, { next: { revalidate: 60 } })
   if (!answer.ok) notFound()
-  const text = await answer.text()
+  const text =
+    (await textUpTo(answer, LIMIT)) ??
+    'This file is too big to preview. A preview can be up to 60 KB.'
   // gray-matter runs "---js" front matter as code, so a stranger's file only gets plain "---" (YAML).
   const { data, content } = /^---\r?\n/.test(text)
     ? matter(text)
     : { data: {} as Record<string, unknown>, content: text }
-  const words = data.name ? content.replace(/^\s*# .+\n/, '') : content // the name is the page's heading already
-  const pictures = words.replace(
-    /(!\[[^\]]*\]\()(?!https?:|\/|#|data:)(?:\.\/)?/g,
-    `$1${folder}`
-  )
-  const { html } = await renderMarkdown(pictures)
+  const name = plain(data.name)
+  const description = plain(data.description)
+  const body = name ? content.replace(/^\s*# .+\n/, '') : content // the name is the page's heading already
+  const { html } = await renderMarkdown(picturesFrom(body, folder))
   return (
     <PageFrame
       title={
@@ -57,10 +62,8 @@ export async function Preview({
             </a>
             . It is not a published guide.
           </p>
-          <h1 id="_top">{String(data.name ?? s)}</h1>
-          {data.description && (
-            <p className="lede">{String(data.description)}</p>
-          )}
+          <h1 id="_top">{name || s}</h1>
+          {description && <p className="lede">{description}</p>}
         </div>
       }
     >

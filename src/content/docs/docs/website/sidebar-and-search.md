@@ -45,7 +45,7 @@ That list is written by hand. So a new page under `src/content/docs/docs/` is on
 { label: 'Run it on your computer', href: '/docs/website/run-it-locally/' },
 ```
 
-Add it to the group where readers would look for it, or start a new group. Everything is open, so keep a group to a handful of items. And check the page by clicking through to it from the menu, though `bun run test` catches a typo in an `href` too.
+Add it to the group where readers would look for it, or start a new group. Everything is open, so keep a group to a handful of items. And check the page by clicking through to it from the menu, because nothing else catches a typo in an `href`.
 
 ## Search
 

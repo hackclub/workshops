@@ -28,6 +28,7 @@ import { SKIP, visit } from 'unist-util-visit'
 import { pageCodeOptions } from './code-blocks.mjs'
 import { embed } from './embeds'
 import { responsiveImages } from './page-images'
+import { closeTags } from './page-text.mjs'
 
 export type Heading = { depth: number; slug: string; text: string }
 export type Rendered = { html: string; headings: Heading[] }
@@ -278,14 +279,11 @@ function rehypeDetails() {
     })
 }
 
-/** <iframe … /> never closes in HTML, so the page after it would end up inside the frame. */
+/** Closes the tags in a guide's own HTML that only close themselves (src/lib/page-text.mjs). */
 function rehypeCloseTags() {
   return (tree: Hast) =>
     visit(tree, 'raw', (node: { value: string }) => {
-      node.value = node.value.replace(
-        /<(iframe|video|audio|textarea|div|span|a|p)\b((?:[^>"']|"[^"]*"|'[^']*')*?)\s*\/>/gi,
-        '<$1$2></$1>'
-      )
+      node.value = closeTags(node.value)
     })
 }
 

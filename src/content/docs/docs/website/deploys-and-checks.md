@@ -7,15 +7,17 @@ You open a pull request and a check starts. A few minutes later it's red, or gre
 
 ## On a pull request
 
-`ci.yml` is called CI. It runs on every pull request and on every push to `main`. On a pull request it does two things.
+`ci.yml` is called CI. It runs on every pull request and on every push to `main`. It has three jobs that run side by side, so each gets its own tick or cross: `lint`, `format` and `build`.
 
-First it checks pictures. It lists the files under `src/content` that your pull request adds or changes, and passes them to `scripts/check-pictures.mjs`. That script fails the check for a picture file that's missing, a file over 8 MB, and a link to `private-user-images.githubusercontent.com`, which stops working after a few minutes. A picture with no alt text only gets a warning. Each problem shows up on its line in the file, in the "Files changed" tab.
+`lint` runs `bun run lint`, and `format` runs `bun run fmt:check`. If `format` is red, run `bun run fmt` and commit what it changes.
 
-Then it runs `bun install`, `bun run lint`, `bun run check`, `bun run build` and `bun run test`. The build is the check that matters most. It fails when a guide breaks the [front matter rules](/docs/write/front-matter/#what-the-build-checks), and it fails when a page or a route throws while it's being made. The tests then go through the built pages and fail on a link, a picture or a redirect of ours that leads nowhere.
+On a pull request, `build` checks pictures first. It lists the files under `src/content` that your pull request adds or changes, and passes them to `scripts/check-pictures.mjs`. That script fails the check for a picture file that's missing, a file over 8 MB, and a link to `private-user-images.githubusercontent.com`, which stops working after a few minutes. A picture with no alt text only gets a warning. Each problem shows up on its line in the file, in the "Files changed" tab.
+
+Then it runs `bun install`, `bun run check` and `bun run build`. The build is the check that matters most. It fails when a guide breaks the [front matter rules](/docs/write/front-matter/#what-the-build-checks), and it fails when a page or a route throws while it's being made.
 
 Imagine you push and the build turns red. Open the log and scroll to the last step that ran. If it's the build, the message names a file and a field, the same way it does on your computer. [Run it on your computer](/docs/website/run-it-locally/#when-the-build-fails) shows what they look like.
 
-A green tick means the site builds and its own links work. It doesn't mean the writing is right, the code samples work or a page looks good. A reviewer reads for those.
+A green tick means the site builds. It doesn't mean the writing is right, the links and code samples work or a page looks good. A reviewer reads for those.
 
 ## After a merge
 
