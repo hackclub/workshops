@@ -1,4 +1,4 @@
-<p align="center"><img width="200" height="200" alt="Hack Club" src="https://assets.hackclub.com/flag-standalone.png"></p>
+<p align="center"><img width="286" alt="Hack Club" src="https://assets.hackclub.com/flag-standalone.png"></p>
 <h1 align="center"><a href="https://workshops.hackclub.com/">Hack Club Workshops</a></h1>
 <p align="center"><i>Every Hack Club guide, workshop, jam and YSWS guide in one place.</i></p>
 
@@ -23,7 +23,7 @@ bun install
 bun run dev
 ```
 
-Open `http://localhost:4321`. Before a pull request, run `bun run lint`, `bun run check`, `bun run build` and `bun run test`, because GitHub runs the same four and it's nicer to find out on your own computer.
+Open `http://localhost:4321`. Before a pull request, run `bun run lint`, `bun run fmt:check`, `bun run check` and `bun run build`, because GitHub runs the same four and it's nicer to find out on your own computer.
 
 ## Write a guide
 
