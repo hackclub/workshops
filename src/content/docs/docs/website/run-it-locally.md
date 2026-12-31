@@ -7,7 +7,7 @@ You've cloned the repository and you'd like to see the site on your own screen b
 
 ## What you need
 
-[Bun](https://bun.sh), Node and Git. GitHub builds the site with Node 22, so use that or something newer. There's no database to install and no API key to find, because the guide library and the JSON feeds are made while the site builds.
+[Bun](https://bun.sh) 1.5, Node 26 and Git, the same versions GitHub and Vercel build the site with. There's no database to install and no API key to find, because the guide library and the JSON feeds are made while the site builds.
 
 ## Start the site
 
