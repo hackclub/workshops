@@ -28,7 +28,7 @@ jobs:
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version-file: package.json
       # Until that pull request is merged, the guides on main still have the old links, and their pictures would go up again.
       - name: Wait for the open pull request
         id: open

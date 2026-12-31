@@ -58,7 +58,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version-file: package.json
 
       # Pictures in the guides and picture files this pull request adds or changes: missing files, files over
       # 8 MB and links that expire fail here, before merge (scripts/check-pictures.mjs).

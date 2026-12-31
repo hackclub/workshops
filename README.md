@@ -14,7 +14,7 @@ Some topics and levels were guessed from titles and descriptions, so a few are p
 
 ## Run it
 
-You need Git, [Node](https://nodejs.org) 22 or newer and [Bun](https://bun.sh). No accounts, tokens or database.
+You need Git, [Node](https://nodejs.org) 26 and [Bun](https://bun.sh) 1.5. No accounts, tokens or database.
 
 ```sh
 git clone https://github.com/hackclub/workshops.git
