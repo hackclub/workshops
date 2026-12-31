@@ -123,6 +123,8 @@ Pressione **Shift + Enter** para executar a célula.
 
 ![Notebook Jupyter com código e exemplo](https://cdn.hackclub.com/019c258d-4365-7d98-a2d8-7662fa85f1d3/0image_from_ios.jpg)
 
+# Gráfico de barras simples!
+
 Em uma nova seção do seu bloco de notas, adicione:
 
 ```python 
@@ -142,7 +144,7 @@ plt.bar(x,y)
 plt.show()
 ``` 
 
-O código acima nomeia cada uma das barras (define os eixos x e y), cria valores aleatórios de Y usando `` `random.randint ()` ``, insere nossos pontos e mostra o gráfico!
+O código acima nomeia cada uma das barras (define os eixos x e y), cria valores aleatórios de Y usando `random.randint()`, insere nossos pontos e mostra o gráfico!
 
 Ao executar o programa novamente, você verá algo assim:
 
@@ -216,9 +218,11 @@ fig,ax=plt.subplots(2,2) #Cria 2 x 2 gráficos de figues
 
 Verifique no seu Editor Jupyter!
 
-# Passo três!
+## Passo três!
 
 *Certifique-se de que as bibliotecas foram carregadas, volte para a Etapa Um, se necessário*.
+
+Coloque o código dos passos três a seis em uma única célula. O Jupyter mostra o gráfico quando a célula termina, então as linhas adicionadas em outra célula não aparecem nele.
 
 Defina o espaçamento do seu eixo x e y...
  ```python
@@ -239,6 +243,8 @@ Aqui vai uma dica:
 O seu gráfico deve parecer com isso...
 
 **![Exemplo após a segunda etapa](https://cdn.hackclub.com/01a2b5c9-f355-7e1e-931b-adf14451417e/exemplo1.png)**
+
+## Passo cinco!
 
 Agora podemos inserir algumas linhas, nesta parte personalize como quiser!
 

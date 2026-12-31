@@ -128,7 +128,7 @@ Once you set the board outline, you should see something like the image below. T
 
 ### Layers
 
-A PCB like a sandwich -- it's made up of many different layers. We're designing a 2-layer PCB, which has the following layers:
+A PCB is like a sandwich -- it's made up of many different layers. We're designing a 2-layer PCB, which has the following layers:
 
 - The **substrate** is in the middle. This makes up the foundation of the PCB, and is usually made of FR-4 (fiberglass).
 - On either side of the substrate are **copper layers** (since this is a 2-layer PCB, there are 2 copper layers: one on top and one on the bottom). In our PCB designer, these are indicated by the `TopLayer` (red) and `BottomLayer` (blue) layers. The copper layers are where electrical connections happen! You should place **traces** (lines that form electrical connections between components) on the `TopLayer` and `BottomLayer`.

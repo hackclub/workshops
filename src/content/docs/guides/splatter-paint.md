@@ -6,7 +6,7 @@ authors:
   - { name: "sahitid", github: "sahitid" }
 source: "https://jams.hackclub.com/jam/splatter-paint"
 topics: [Web]
-languages: ["HTML", "JS", "CSS", "JavaScript"]
+languages: ["HTML", "CSS", "JavaScript"]
 difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28ff1-5243-764b-9668-cd79d0fd5dd3/1final-demo.png"

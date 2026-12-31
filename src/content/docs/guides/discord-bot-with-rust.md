@@ -470,7 +470,7 @@ impl EventHandler for Handler {
 ```
 This implements the `EventHandler` trait for `Handler`. By default all of the event handlers don't do anything, but here we override the `ready` method, so that we can print our bot's username once it's ready.
 
-Since we're defining an `async fn` in the implementation, we have to use the `#[async_trait]` attribute (imported above) to allow it, because [currently Rust does not natively support async traits](https://github.com/rust-lang/rfcs/issues/2739).
+Since we're defining an `async fn` in the implementation, we have to use the `#[async_trait]` attribute (imported above) to match how Serenity declares the trait. Rust now has its own `async fn` in traits, but [it doesn't work with trait objects yet](https://blog.rust-lang.org/2023/12/21/async-fn-rpit-in-traits.html), which Serenity uses to store your handler.
 
 ```rust
 #[group]
@@ -549,7 +549,7 @@ use tokio::sync::Mutex;
 
 This just imports some things we'll be using soon.
 
-Now let's start adding the types for polls. Add this code before `struct General` in `src/main.rs`:
+Now let's start adding the types for polls. Add this code above the `#[group]` line in `src/main.rs`:
 ```rust
 struct PollsKey;
 
@@ -657,7 +657,7 @@ fn error1() -> std::io::Result<()> {
 
 fn error2() -> std::io::Result<()> {
   match do_some_fallible_io_operation() {
-    Ok(_) => Ok(()) // ok, then ok
+    Ok(_) => Ok(()), // ok, then ok
     Err(e) => Err(e), // error? propagate the error
   }
 }
@@ -1028,9 +1028,9 @@ Alright, take a quick break and relax a little before we jump into coding the re
 Now that we have our bot sending properly-formatted messages, the next step is to make it actually react when someone adds a reaction.
 
 Discord sends us 3 reaction related events which we will need to handle:
-1. [reaction_add](https://docs.rs/serenity/0.12.5/serenity/prelude/trait.EventHandler.html#method.reaction_add), which gives us a [`Reaction`](https://docs.rs/serenity/0.12.5/serenity/model/channel/struct.Reaction.html) struct containing the channel and message ID of the reaction, as well as the emoji,
-2. [reaction_remove](https://docs.rs/serenity/0.12.5/serenity/prelude/trait.EventHandler.html#method.reaction_remove), with similar parameters to reaction_add and
-3. [reaction_remove_all](https://docs.rs/serenity/0.12.5/serenity/prelude/trait.EventHandler.html#method.reaction_remove_all), which doesn't give us an emoji but gives us the channel and message ID. (Emoji doesn't make sense here since every reaction is removed.)
+1. [reaction_add](https://docs.rs/serenity/0.12.5/serenity/client/trait.EventHandler.html#method.reaction_add), which gives us a [`Reaction`](https://docs.rs/serenity/0.12.5/serenity/model/channel/struct.Reaction.html) struct containing the channel and message ID of the reaction, as well as the emoji,
+2. [reaction_remove](https://docs.rs/serenity/0.12.5/serenity/client/trait.EventHandler.html#method.reaction_remove), with similar parameters to reaction_add and
+3. [reaction_remove_all](https://docs.rs/serenity/0.12.5/serenity/client/trait.EventHandler.html#method.reaction_remove_all), which doesn't give us an emoji but gives us the channel and message ID. (Emoji doesn't make sense here since every reaction is removed.)
 
 Note that there will probably be a lot of common code shared between these events: for each one we will have to (1) validate the message it is referring to, (2) retrieve the corresponding poll object and (3) perform the action indicated by the event. Therefore, we are going to implement this using macros to reduce code duplication!
 

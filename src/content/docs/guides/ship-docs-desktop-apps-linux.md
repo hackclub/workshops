@@ -50,6 +50,8 @@ On Linux, install `electron-builder` with `npm install --save-dev electron-build
 }
 ```
 
+The `deb` target also needs a `homepage` and an `author` with an email in `package.json`, like `"author": "Your Name <you@example.com>"`.
+
 Then run your build command (e.g., `npx electron-builder --linux`).
 
 ### Tauri Apps

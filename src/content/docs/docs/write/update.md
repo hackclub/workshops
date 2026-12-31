@@ -40,7 +40,7 @@ Use this when you need to run the guide's code, add pictures or rewrite steps.
 
 ## Add pictures
 
-Every picture needs alt text, which says what it shows for people who can't see it, and has to be under 8 MB. The build checks both for everything your pull request changes, and it tells you the line when something's wrong.
+Every picture needs alt text, which says what it shows for people who can't see it, and has to be under 8 MB. A check on your pull request looks at every picture you change and names the line when something's wrong: a file that's too big fails it, and missing alt text gets a warning.
 
 ### In your browser
 

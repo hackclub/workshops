@@ -367,7 +367,7 @@ Here's a bunch of ideas that will help you go a step further:
 Here are a few pointers:
 
 - [The Rust Programming Language - Data Types](https://doc.rust-lang.org/book/ch03-02-data-types.html)
-- [The Rust Programming Language - Patterns and Matching](https://doc.rust-lang.org/book/ch18-00-patterns.html)
+- [The Rust Programming Language - Patterns and Matching](https://doc.rust-lang.org/book/ch19-00-patterns.html)
 - [Are we game yet?](https://arewegameyet.rs)
 
 ### Part 6: Further Reading 📖

@@ -31,7 +31,7 @@ If you can't decide between two levels, pick the harder one. Why? A reader who f
 ### What raises the difficulty
 
 - A tool with a steep learning curve, such as a full CAD program or a PCB editor.
-- A step that needs a skill the guide doesn't teach (soldering, wiring mains power, reading a datasheet).
+- A step that needs a skill the guide doesn't teach (soldering, reading a datasheet).
 - Several parts that must all work before anything runs, so an error can come from any of them.
 - Debugging that the guide expects you to do on your own.
 - Choices with no single correct answer.

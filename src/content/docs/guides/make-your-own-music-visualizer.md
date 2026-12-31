@@ -162,7 +162,7 @@ tada!!!!!!!
 
   * [Beat Detection using Web Audio](http://joesul.li/van/beat-detection-using-web-audio/) is a pretty great article on how you can put beat detection in your project. his use case is vastly different from ours, so you'll need to figure out how to modify his algorithm to fit your project
   * MDN has plenty of articles that'll show you the intricacies of the web audio API. 
-    * [Basic concepts behind Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Basic_concepts_behind_Web_Audio_API) goes into detail on digital audio as a whole. it also might be a better teacher than me :pf:
+    * [Basic concepts behind Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Basic_concepts_behind_Web_Audio_API) goes into detail on digital audio as a whole. it also might be a better teacher than me
     * [Using Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Using_Web_Audio_API)
     * [Advanced techniques](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Advanced_techniques) if you're looking for more advanced stuff
   * my own visualizer uses filters to help separate beats 

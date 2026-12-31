@@ -800,6 +800,8 @@ These proxy TypeSafe's API. Send the same JSON body you would send to TypeSafe, 
 
 :::tip[Using the official SDKs]
 The proxy also serves `/proxy/v1/jev/v1/systemone` and `/proxy/v1/jev/v1/models`, which mirror TypeSafe's own paths. Point the [TypeSafe JavaScript or Python SDK](https://docs.typesafe.ai/sdk) at `https://ai.hackclub.com/proxy/v1/jev` as the base URL and everything works unchanged. See the examples below.
+:::
+
 ### Authentication
 
 ```bash
@@ -1195,6 +1197,8 @@ POST /proxy/v1/ocr
 
 :::tip
 To process a local file, send it as a base64 data URI, e.g. `"document_url": "data:application/pdf;base64,..."` or `"image_url": "data:image/png;base64,..."`. Requests are capped at 20 MB, so for larger files, upload them to a public HTTPS URL instead.
+:::
+
 ### Response Formats
 
 Use these for `document_annotation_format` or `bbox_annotation_format`:
@@ -1269,7 +1273,7 @@ curl https://ai.hackclub.com/proxy/v1/ocr \
 | `pages[].markdown` | string | Extracted content in Markdown format |
 | `pages[].images` | array | Extracted images with bounding boxes |
 | `pages[].dimensions` | object | Page dimensions (width, height) |
-| `document_annotation` | string|null | Formatted response if annotation format was specified |
+| `document_annotation` | string or null | Formatted response if annotation format was specified |
 | `usage_info` | object | Usage information for the request |
 
 ### Features
@@ -1740,6 +1744,8 @@ const response = await fetch('https://ai.hackclub.com/proxy/v1/responses', {
 
 :::note
 The `id` and `status` fields are required for any `assistant` role messages in conversation history.
+:::
+
 ## Token Stats
 
 Get token usage statistics for your account.

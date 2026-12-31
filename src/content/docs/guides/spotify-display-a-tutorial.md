@@ -35,7 +35,7 @@ Hello! This tutorial will be split into two parts, hardware and software. You wi
 This device is relatively simple when it comes to hardware, you will need:
 
 * 1x ESP32 Board (any works, but we will be using the LOLIN C3 mini)
-* 1x 1.8" TFT display (ST7735 or ILI9341)
+* 1x 1.8" TFT display (ST7735)
 * 3x Tactile switches (keyboard switches work too!)
 * 4x M3 Heatset inserts
 * Soldering iron (optional, or else you should use dupont cables)
@@ -266,6 +266,8 @@ while(!sp.is_auth())
 Serial.println("Connected to Spotify!");
 ```
 
+The first time, `sp.begin()` prints a long link. Open the Serial Monitor at 115200 baud, copy the link into your browser and log in to Spotify there. The ESP32 waits until you do.
+
 Remember to put a `delay(ms)` at the end of the loop - Spotify's API has a rate limit! (change ms with 1000 for 1s or 2000 for 2s)
 
 #### General Methods
@@ -273,9 +275,10 @@ Remember to put a `delay(ms)` at the end of the loop - Spotify's API has a rate 
 ```cpp
 sp.current_artist_names(); // returns String of all artists separated by a ','
 sp.current_track_name();   // returns String of song name
-sp.start_resume_playback(); // Calling this method will pause/play the track
-sp.skip();                  // skips current track
-sp.previous();              // goes to previous track
+sp.start_a_users_playback(); // plays the track, or resumes it if it was paused
+sp.pause_playback();        // pauses the track
+sp.skip_to_next();          // skips current track
+sp.skip_to_previous();      // goes to previous track
 sp.is_playing();            // returns a boolean if something is playing currently
 ```
 
@@ -416,6 +419,7 @@ void loop()
     if (lastTrackname != currentTrackname && currentTrackname != "Something went wrong" && currentTrackname != "null") {
         lastTrackname = currentTrackname;
         Serial.println("Track: " + lastTrackname);
+        tft.fillRect(0, 40, tft.width(), tft.height() - 40, ST77XX_BLACK); // clear the old title
         tft.setCursor(10,40);
         tft.write(lastTrackname.c_str());
     }

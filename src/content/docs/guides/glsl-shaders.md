@@ -7,7 +7,7 @@ authors:
 source: "https://jams.hackclub.com/jam/glsl-shaders"
 topics: ["Software"]
 category: "Graphics and art"
-languages: ["GLSL", "C"]
+languages: ["GLSL"]
 difficulty: advanced
 time: "1.5 hours"
 thumbnail: "https://cdn.hackclub.com/01a28feb-7904-706c-a845-d166c5bd85fe/00render-min.gif"
@@ -308,7 +308,7 @@ fragColor = vec4(uv.x, 0.0, uv.y, 1.0);
 
 ## Coding the Mandelbrot set
 
-Hopefully you're still with me, and hopefully you've either miraculously understood everything up until this point, or you are frantically searching on YouTube for a better explanation of the Mandelbrot set(in which case I recommend [this one](https://www.youtube.com/watch?v=GiAj9WW1OfQ), [this one](https://www.youtube.com/watch?v=FFftmWSzgmk), and [The Mandelbrot Set: Atheists’ WORST Nightmare](https://www.youtube.com/watch?v=OlD2rcm971U))(Watch that last one at your own risk)
+Hopefully you're still with me, and hopefully you've either miraculously understood everything up until this point, or you are frantically searching on YouTube for a better explanation of the Mandelbrot set(in which case I recommend [this one](https://www.youtube.com/watch?v=GiAj9WW1OfQ) or [this one](https://www.youtube.com/watch?v=FFftmWSzgmk)).
 
 We are dealing with some pretty high level and abstract mathematical concepts here, so if you want to have a solid foundation going into the end of this guide, make sure you understand the math.
 

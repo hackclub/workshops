@@ -9,6 +9,7 @@ license: "CC BY-SA 4.0"
 topics: [Hardware]
 category: "Arduino and microcontrollers"
 tags: ["Arduino Uno Rev3", "Reference", "arduino uno"]
+languages: ["C++"]
 difficulty: beginner
 time: "20 minutes"
 imported: true

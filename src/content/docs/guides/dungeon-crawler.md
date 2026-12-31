@@ -148,7 +148,7 @@ def drawSquare(x, y, side, color):
 
 - We only want to draw the square if there is a color. If the color is "none", then that space is empty, so we draw nothing.
 - If there is a color, set the color to the passed-in color.
-- Then, add `begin_fill()` and `end_fill()` statements. Every time you draw something in turtle, it needs to be in between these two statements.
+- Then, add `begin_fill()` and `end_fill()` statements. Whatever shape the turtle traces between these two statements gets filled in with the color.
 
 In between the `begin_fill()` and `end_fill()` statements, add a for loop that draws a square:
 
@@ -230,7 +230,7 @@ def drawMap():
 - Each square will have a value that we get from the text file that will represent color. These if statements set each value to a color, and draw the square with that color.
 - `\n` is an escape character that means "new line". If the value is `\n`, we don't want to draw anything since it's not something specifically inputted by the user in the file as something they want to draw. If the number is unknown, we default to drawing a black square.
 - After a square is drawn, we want to move on to the next square—that's what `x+=side` does.
-- After a row is drawn and the inner array completes, we want to go back to the original x coordinate and mode down one `y` amount to start a new row.
+- After a row is drawn and the inner array completes, we want to go back to the original x coordinate and move down one `y` amount to start a new row.
 
 Yay! The `drawMap()` function is done! Now, just under the function, call it:
 

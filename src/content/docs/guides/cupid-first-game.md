@@ -291,7 +291,7 @@ Press <kbd>F5</kbd> and walk into a wall. It blocks you! Hold two arrow keys dia
 
 > **Why?** Checking one axis at a time lets you slide along walls. Undoing both axes together would stop you on diagonal hits.
 
-Look closely against a wall and you'll notice a tiny purple gap. Each frame moves ~3 pixels, so stopping 2 pixels short unfortunately cancels the next step. If you want to see this in bigger detial, feel free to temporarily set `speed` to `1000`.
+Look closely against a wall and you'll notice a tiny purple gap. Each frame moves ~3 pixels, so stopping 2 pixels short unfortunately cancels the next step. If you want to see this in bigger detail, feel free to temporarily set `speed` to `1000`.
 
 
 ## Step 6: Switch to cupid.lua

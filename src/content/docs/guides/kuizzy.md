@@ -30,7 +30,7 @@ If you get stuck anywhere in this workshop, I'm @KhushrajRathod -- feel free to 
 Difficulty: Moderate
 
 This workshop requires a fairly good understanding of Node.js and JavaScript (Functions, Objects, Promises, EventEmitters). 
-Although you should still be able to follow along event with no / little understanding, you might get confused throughout.
+Although you should still be able to follow along even with no / little understanding, you might get confused throughout.
 
 ## Part 1: Preparing Node.js
 
@@ -79,7 +79,7 @@ Explanation:
 * Following that we start socket.io which allows us to connect to our frontend using WebSockets
 * After that we import the built in events and create a new EventEmitter which we'll use later
 
-Set `KUIZZY_HOST_PASSWORD` as a server environment variable in a `.env` file on your own computer (run the server with `node --env-file=.env app.js`), or in your hosting provider's environment settings. Use a long, unique password and never put its value in client JavaScript, a committed `.env` file, or source control. The host enters it at runtime, and Socket.IO sends that input to the server for verification. Public hosting must use HTTPS/WSS so the password is encrypted in transit. If the variable is missing, host login stays disabled.
+Set `KUIZZY_HOST_PASSWORD` as a server environment variable in a `.env` file on your own computer (one line next to `app.js`, like `KUIZZY_HOST_PASSWORD=your-long-password`, then run the server with `node --env-file=.env app.js`), or in your hosting provider's environment settings. Use a long, unique password and never put its value in client JavaScript, a committed `.env` file, or source control. The host enters it at runtime, and Socket.IO sends that input to the server for verification. Public hosting must use HTTPS/WSS so the password is encrypted in transit. If the variable is missing, host login stays disabled.
 
 Next, enter
 

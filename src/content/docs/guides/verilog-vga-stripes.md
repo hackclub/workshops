@@ -342,7 +342,7 @@ This is like importing a library in software programming! We're using a pre-buil
 
 ## Step 21: Create the Moving X Coordinate
 
-Here's where the animation magic begins! We create a new signal called 'moving_x' that combines the current pixel X position with our animation counter. Think of it like this: if we're drawing pixel 100 and our counter is 5, then moving_x = 105. As the counter increases each frame (6, 7, 8...), moving_x becomes 106, 107, 108... This effectively shifts our entire pattern to the right, creating smooth horizontal movement. It's like a conveyor belt - everything moves together at the same speed.
+Here's where the animation magic begins! We create a new signal called 'moving_x' that combines the current pixel X position with our animation counter. Think of it like this: if we're drawing pixel 100 and our counter is 5, then moving_x = 105. As the counter increases each frame (6, 7, 8...), moving_x becomes 106, 107, 108... This effectively shifts our entire pattern to the left, creating smooth horizontal movement. It's like a conveyor belt - everything moves together at the same speed.
 
 ```verilog
   wire [9:0] moving_x = pix_x + counter;
@@ -402,7 +402,7 @@ Blue uses the largest bit (bit 7, which represents 128), creating the widest ver
 
 ## Step 25: Add the Counter Update Logic
 
-Finally, we bring it all to life! This 'always' block is like a loop that runs every time vsync goes from 0 to 1 (the start of each new video frame). 'posedge' means 'positive edge' - the moment when a signal changes from low to high. Since VGA runs at about 60 frames per second, this code runs 60 times per second. If reset is pressed (~rst_n is true), we set counter to 0. Otherwise, we add 1 to counter. This makes our pattern move 1 pixel to the right every frame, creating smooth 60-pixels-per-second animation!
+Finally, we bring it all to life! This 'always' block is like a loop that runs every time vsync goes from 0 to 1 (the start of each new video frame). 'posedge' means 'positive edge' - the moment when a signal changes from low to high. Since VGA runs at about 60 frames per second, this code runs 60 times per second. If reset is pressed (~rst_n is true), we set counter to 0. Otherwise, we add 1 to counter. This makes our pattern move 1 pixel to the left every frame, creating smooth 60-pixels-per-second animation!
 
 ```verilog
   always @(posedge vsync) begin

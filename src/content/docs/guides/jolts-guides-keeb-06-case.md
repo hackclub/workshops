@@ -113,9 +113,9 @@ the keyboard feels and sounds when typing:
 
 ### Sketch the bottom profile
 
-- Click **Sketch** in the top toolbar.
-- Select the top face of your PCB (or the front plane if you prefer) as
-  the sketch plane.
+- Use the **Plane** tool to make an offset plane 4mm below the bottom
+  face of your PCB. That leaves room for the solder joints underneath.
+- Click **Sketch** in the top toolbar and select that plane.
 - Use the **Rectangle** tool to draw the outer boundary of your case.
   Make it 2-4mm larger than the PCB on all sides to leave room for
   walls.
@@ -125,7 +125,8 @@ the keyboard feels and sounds when typing:
 
 - Select your sketch and click **Extrude** in the toolbar.
 - Set the depth to around **3-5mm** for the base plate thickness.
-- Extrude downward (away from the PCB) so the PCB will sit on top.
+- Extrude downward (away from the PCB). The PCB will hang from the top
+  plate by its switches, so it doesn't rest on the base.
 - Click the green checkmark to confirm.
 
 ### Add walls
@@ -133,19 +134,22 @@ the keyboard feels and sounds when typing:
 - Create a new sketch on the top face of the base you just extruded.
 - Draw a rectangle matching the outer boundary of the case.
 - Draw another rectangle slightly inside it (2-3mm inset) to define
-  wall thickness.
-- Select both rectangles. This creates a hollow profile.
-- Extrude the wall profile upward to the height of your PCB plus a few
-  mm to contain it (usually 10-15mm total height depending on your
-  switch and keycap height).
+  wall thickness. Keep the inside of the wall at least 0.5mm away from
+  the PCB, and make the case bigger if it isn't.
+- Select only the ring between the two rectangles. This creates a hollow
+  profile.
+- Extrude the ring upward until it ends 3.5mm above the top face of your
+  PCB. The plate will rest there. That is the usual gap for MX switches in
+  a 1.5mm plate, but check it against your switch's datasheet.
 
 ### Make the top plate
 
 The walls leave the top open, so the switches need a plate to sit in. It's a second part in the same Part Studio.
 
-- Create a new sketch on a plane at switch height, just above the walls.
+- Create a new sketch on the top face of the walls.
 - Draw the outer boundary of the plate. It has the same size as your case.
-- Extrude it to **1.5mm** and choose **New**, so it becomes its own part. MX switches click into a plate of that thickness.
+- Extrude it upward by **1.5mm** and choose **New**, so it becomes its own part. MX switches click into a plate of that thickness.
+- Print the plate before you solder. The switches have to be clipped into it first, as in the [macropad assembly guide](/guides/hackpad-assembly/).
 
 ### Cut the switch holes
 
@@ -158,6 +162,14 @@ The walls leave the top open, so the switches need a plate to sit in. It's a sec
   - Set the X spacing to **19.05mm** (standard MX switch spacing).
   - Set the Y spacing to **19.05mm**.
   - Set the count to match your row and column count.
+- The pattern only fits keys in a straight grid. For staggered rows and
+  keys wider than 1u, place each square over its own switch on the PCB.
+- Keys with a stabilizer need extra cutouts next to the switch hole. Draw
+  your layout in [Keyboard Layout Editor](https://www.keyboard-layout-editor.com/),
+  paste its raw data into [ai03's plate generator](https://kbplate.ai03.com/)
+  and import the DXF it makes into your sketch to get their shape.
+- The Pico on its headers is taller than the gap under the plate. If it sits
+  on the same side as the switches, cut an opening for it too.
 - Click **Finish Sketch**, then **Extrude** with **Remove** mode to cut
   through the top plate.
 
@@ -182,11 +194,15 @@ The walls leave the top open, so the switches need a plate to sit in. It's a sec
 - If you want to screw the top and bottom together rather than glue or
   snap-fit them, add cylindrical bosses for heatset inserts.
 - Create a sketch on the base.
-- Draw small circles (3.5mm diameter for M3 heatset inserts) at each
-  corner and midpoints along the edges.
-- Extrude them upward as cylinders.
+- Draw two circles with the same center at each corner, where they don't
+  touch the PCB. The inner one is the hole for the insert (about 4mm for
+  M3, check the size your inserts ask for). Make the outer one about 8mm.
+  Make the case bigger if there isn't room.
+- Extrude only the ring between them upward, up to the plate, and cut
+  matching 3.4mm holes in the plate for the screws.
 - When you 3D print the case, press M3 heatset inserts into these holes
-  using a soldering iron.
+  using a soldering iron. Work in a room with fresh air and keep your
+  fingers off the insert, because it stays hot for a while.
 
 ## Size limits for 3D printing
 

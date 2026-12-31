@@ -17,7 +17,7 @@ Every page already has a title, a description, a canonical link and a share pict
 
 A page also gets a `keywords` meta tag that includes "Hack Club", so people who spell it `hackclub` still land here. Most search engines ignore that tag, but it costs nothing.
 
-`/guides/` lists every guide on one page. The home page fetches most of its cards only when you filter, which a search engine won't do, so that plain list is how it reaches them all.
+`/guides/` lists every guide on one page. The home page fetches most of its cards with a script after it loads, which a search engine may not wait for, so that plain list is how it reaches them all.
 
 `src/app/sitemap.ts` makes the sitemap at build time, and `/robots.txt` points to it. Link guides, the ones that only open another site, don't get structured data, since the page isn't the content.
 

@@ -15,7 +15,7 @@ finish: false
 changed: improved
 ---
 
-This follows on from [Maze Game: Characters, Enemies and Maps](/guides/sprig-maze-game-characters-enemies-maps/), so build that first. Functions and sprites are explained in the [Sprig toolkit](/guides/sprig-toolkit-reference/).
+This follows on from [Make a two-level maze game](/guides/sprig-maze-game-characters-enemies-maps/), so build that first. Functions and sprites are explained in the [Sprig toolkit](/guides/sprig-toolkit-reference/).
 
 ## Before you start
 
@@ -66,6 +66,13 @@ Search the toolkit for the sprites section, and take a look at the remove functi
 <summary>I've tried my best. Show solution.</summary>
 
 ```js
+const key = "k";
+const lock = "x";
+
+// add art for key and lock to your setLegend, and put one of each on your map
+
+setSolids([ player, wall, lock ]); // Modify this line: the lock blocks the way
+
 afterInput(() => {
   const goalsCovered = tilesWith(player, goal); // tiles that both contain the player and goal
   const keysTaken = tilesWith(player, key); // ADDED: all the keys that the player is on
@@ -148,8 +155,8 @@ Define an array of numbers to represent the step limits for each level, in the s
 It should look something like this:
 ```js
 const levelLimits = [
-    5, // 5 steps for level 0
-    6, // 6 steps for level 1
+    10, // 10 steps for level 0
+    9, // 9 steps for level 1
     4  // etc.
 ]
 ```
@@ -194,8 +201,8 @@ After every input, you'll want to use an `if` statement where you check if the c
 
 ```js
 const levelLimits = [
-    5, // 5 steps for level 0
-    6, // 6 steps for level 1
+    10, // 10 steps for level 0
+    9, // 9 steps for level 1
     4  // etc.
 ]
 
@@ -300,7 +307,7 @@ if (overlappingBluePortals.length >= 1) { // your variable name could be anythin
 <details>
 <summary>How can I teleport the player?</summary>
 
-Take a look at the `Sprites and Tiles` section of the toolkit! (change the x & y values of your player to where the goal is; get the goal's position using `getFirst`!)
+Take a look at the `Sprites and Tiles` section of the toolkit! (remove the player, then use `addSprite` to add it again where the other portal is; get the portal's position using `getFirst`!)
 </details>
 
 <details>
@@ -314,21 +321,19 @@ afterInput(() => {
   // ADDED: teleport the player to the blue portal if they are standing on the red one
   if (redPortalsCovered.length >= 1) {
     const bp = getFirst(bluePortal);
-    const pl = getFirst(player);
 
-    // teleport player to blue portal
-    pl.x = bp.x;
-    pl.y = bp.y;
+    // teleport player to blue portal (changing x and then y could bump into a wall)
+    getFirst(player).remove();
+    addSprite(bp.x, bp.y, player);
   }
 
   // ADDED: teleport the player to the red portal if they are standing on the blue one
   if (bluePortalsCovered.length >= 1) {
     const rp = getFirst(redPortal);
-    const pl = getFirst(player);
 
     // teleport player to red portal
-    pl.x = rp.x;
-    pl.y = rp.y;
+    getFirst(player).remove();
+    addSprite(rp.x, rp.y, player);
   }
   
   /* your other code */
@@ -397,7 +402,7 @@ Add a second player and goal to your game, and make it playable by two people at
 
 Take a look at the `Sprites and Tiles` section of the toolkit, and look back to how we implemented our first player! Make sure to add it in the line with `setSolids`.
 
-Then, duplicate all your movement code for the second player and change the movement keys to IJKL.
+Then, duplicate all your movement code for the second player and change the movement keys to IJKL. Remove the `onInput("j")` reset from part 1, because J now moves player 2.
 
 </details>
 
@@ -447,7 +452,7 @@ onInput("l", () => {
 afterInput(() => {
     const goalsCovered = tilesWith(player, goal).concat(tilesWith(player2, goal)); // MODIFIED: add player2 to list
 
-    if (goalsCovered.length >= 2) { // MODFIED: both player 1 and 2 have to be on the goal
+    if (goalsCovered.length >= 2) { // MODIFIED: both player 1 and 2 have to be on the goal
         // existing code
     }
 })
@@ -598,9 +603,10 @@ Then, call it (like this: `checkGoals()`) inside each `while` loop and `afterInp
 <summary>I've tried my best. Show solution.</summary>
 
 ```js
-// inputs for player movement control
+// inputs for player movement control. each loop also stops when a goal ends the level
 onInput("w", () => {
-  while (getFirst(player).y > 0 
+  const startLevel = level;
+  while (level === startLevel && !won && getFirst(player).y > 0 
          && (getTile(getFirst(player).x, getFirst(player).y -1)[0] == undefined 
              ||  getTile(getFirst(player).x, getFirst(player).y -1)[0].type != wall)) {
   getFirst(player).y -= 1; // negative y is upwards
@@ -609,7 +615,8 @@ onInput("w", () => {
   });
 
 onInput("a", () => {
-  while (getFirst(player).x > 0 
+  const startLevel = level;
+  while (level === startLevel && !won && getFirst(player).x > 0 
          && (getTile(getFirst(player).x-1, getFirst(player).y)[0] == undefined 
              || getTile(getFirst(player).x-1, getFirst(player).y)[0].type != wall)) {
   getFirst(player).x -= 1; // negative x is left
@@ -618,7 +625,8 @@ onInput("a", () => {
   });
 
 onInput("s", () => {
-  while (getFirst(player).y < height() - 1
+  const startLevel = level;
+  while (level === startLevel && !won && getFirst(player).y < height() - 1
          && (getTile(getFirst(player).x, getFirst(player).y +1)[0] == undefined 
              ||  getTile(getFirst(player).x, getFirst(player).y +1)[0].type != wall)) {
   getFirst(player).y += 1; // positive y is downwards
@@ -627,18 +635,14 @@ onInput("s", () => {
   });
 
 onInput("d", () => {
-  while (getFirst(player).x < width() - 1 
+  const startLevel = level;
+  while (level === startLevel && !won && getFirst(player).x < width() - 1 
          && (getTile(getFirst(player).x+1, getFirst(player).y)[0] == undefined 
              || getTile(getFirst(player).x+1, getFirst(player).y)[0].type != wall)) {
   getFirst(player).x += 1; // positive x is right
     checkGoals()
   }
   });
-
-// input to reset level
-onInput("j", () => {
-  resetLevel();
-});
 
 function checkGoals() { // move goal checking to its own function
 const goalsCovered = tilesWith(player, goal); // tiles that both contain the player and goal

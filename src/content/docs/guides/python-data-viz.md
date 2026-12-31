@@ -215,7 +215,7 @@ fig,ax=plt.subplots()
 Here are a few different ways you can use fig:
 ```python
 fig=plt.figure() #creates empty graph returns with num. figues
-fig,ax=plt.subplots(2,2) #creates 2 graph figues
+fig,ax=plt.subplots(2,2) #creates 1 figure with 4 graphs
 ```
 Check it out in your Jupyter Editor!
 
@@ -223,14 +223,16 @@ Check it out in your Jupyter Editor!
 
 ## Step Three!
 
-*Make sure libraries are uploaded, look back @ Step Two if needed*.
+*Make sure libraries are imported, look back @ Step One if needed*.
+
+Put the code from Step Three to Step Six together in one cell. Jupyter shows a graph when its cell finishes, so lines you add from a later cell won't show up on it.
 
 Set up spacing of your x and y axis...
  ```python
  x=np.linspace(0,2,100)
  ```
 
-\*Make sure your libraries are uploaded!
+\*Make sure your libraries are imported!
 
 ## Step Four!
 
@@ -239,7 +241,7 @@ Here's a hint:
 
 `fig,ax=plt._____()`
 
-*Still stuck? Where the underscores are, replace with `fig,ax=plt.subplots()`.*
+*Still stuck? Replace the underscores with `subplots`, so the line reads `fig,ax=plt.subplots()`.*
 
 Your graph should look something like this...
 

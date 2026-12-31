@@ -30,6 +30,8 @@ npm run dev
 
 Abra a pasta `calculadora` no editor e a URL que apareceu no terminal no navegador.
 
+## Parte 3: Construindo o projeto
+
 ### 1) O código inicial
 
 Remova a importação de `./index.css` em `src/main.jsx`. Crie `src/styles.css` para organizar a página e `src/components/components.css` para os botões e o visor.
@@ -239,7 +241,7 @@ Sua visualização deve estar parecida com isto:
 
 ![Preview output do código escrito até agora](https://cdn.hackclub.com/01a28fef-c6bc-7c37-9492-a7ee4b0c4eac/0image.png)
 
-Excelente! Perguntando-se como eles adquiriram cores diferentes, mesmo que fossem o mesmo componente? É por isso que criamos as funções `ehNum()` e `ehIgual()`. Eles verificam qual é o valor das crianças e dão o `nome da classe` de acordo! Não é legal?
+Excelente! Perguntando-se como eles adquiriram cores diferentes, mesmo que fossem o mesmo componente? É por isso que criamos as funções `ehNum()` e `ehIgual()`. Eles verificam qual é o valor de `children` e dão o `nome da classe` de acordo! Não é legal?
 
 Você percebeu que o primeiro componente `Botao` parece diferente dos outros? Isto porque o componente `isInput` é verdadeiro para aquele componente e a maneira como construímos nosso componente `Botao` é verificando se o componente `isInput` é verdadeiro e assim, exibiremos um `div` diferente!
 
@@ -305,7 +307,7 @@ Agora acabamos a UI de nossa calculadora! Agora tudo o que resta é fazer as fun
 
 ![Woohoo, você fez um ótimo trabalho!](https://cdn.hackclub.com/01a2b495-4c81-7640-b28c-b0007944e7dc/giphy.gif)
 
-## 4) Criando as funções de nossa calculadora.
+### 4) Criando as funções de nossa calculadora.
 
 Agora vamos guardar os números e operadores em `input`. Nas próximas etapas, mantenha o `return` com os botões onde aparece `// ...` e coloque as funções novas antes dele.
 
@@ -379,7 +381,7 @@ E aqui nós completamos todas as funções necessárias para que a calculadora f
 
 A última coisa que resta é passar as `props` apropriados para os componentes do `Botao` que completarão nosso projeto!
 
-## 5) Passando as 'props' apropriadas para os Componentes 'Botao'.
+### 5) Passando as 'props' apropriadas para os Componentes 'Botao'.
 
 No primeiro `Botao`, passe a prop `isInput` e coloque `input` entre as tags para mostrar o valor no visor.
 
@@ -459,8 +461,7 @@ Aqui estão algumas ideias para você:
 
 1. Adicionar mais botões à calculadora, tais como quadrado, raiz quadrada, etc.  
 
-2. Adicione o suporte ao teclado à sua calculadora!  
-[Exemplo](https://another-simple-calculator.vercel.app/).
+2. Adicione o suporte ao teclado à sua calculadora!
 
 Confira também estes exemplos legais!
 

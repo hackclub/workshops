@@ -15,7 +15,7 @@ Então, nesse caso, esse workshop é para você! Não importa se você é um ini
 
 **Nota:** Este workshop foi elaborado com todos os tipos de níveis de habilidade em mente e pode levar de 30 minutos a uma hora e meia, dependendo do nível de familiaridade com Rust.
 
-- Se você está familiarizado com programação, sinta-se à vontade para pular para a primeira parte da _Parte 3_.
+- Se você está familiarizado com programação, sinta-se à vontade para passar rápido pela primeira parte da _Parte 3_.
 - Se você também estiver familiarizado com o básico do Rust e com a criação de um novo projeto em Rust, pule para a _Parte 4_.
 - Se você for trabalhar com outras pessoas neste workshop, certifique-se de que esteja familiarizado com o nível de habilidade delas. Esta oficina explica tudo o que está sendo feito com detalhes para acomodar a todos.
 

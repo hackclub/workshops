@@ -72,7 +72,7 @@ Great job! Now it's the time to associate footprints to the symbols. Footprints 
 
 Through-hole (THT) parts have leads that pass through the board. Surface-mount (SMD) parts attach to pads on its surface. Check the dimensions of the actual parts you plan to use before choosing their footprints.
 
-We will be using the THT footprints. Press the following button on the top bar of KiCad:
+We will be using THT footprints for the LEDs and resistors. The battery holder is an SMD part. Press the following button on the top bar of KiCad:
 
 ![The Assign Footprints button above the finished schematic](https://cdn.hackclub.com/01a2b48f-d71b-72a3-8ff3-90e1a89325ad/sch5.png)
 

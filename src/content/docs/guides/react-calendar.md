@@ -27,7 +27,7 @@ The complete components are at the end of the workshop.
 
 ![React image](https://cdn.hackclub.com/01a28fef-d5f1-7d1c-95f5-1c0329ab91d2/0image.png)
 
-You should have some familiarity with HTML and JavaScript as well as programming functions like functions, objects, arrays etc. If you know some basics of React, It will be good for you. If not, I will recommend you [this](https://workshops.hackclub.com/nextjs_starter/) workshop. But don't worry, you should be able to follow along regardless. If you're having trouble, feel free to ask [me](https://app.slack.com/client/T0266FRGM/user_profile/U014ND5P1N2) or anyone in the [Hack Club Slack](https://hackclub.com/slack/)!
+You should have some familiarity with HTML and JavaScript as well as programming functions like functions, objects, arrays etc. If you know some basics of React, It will be good for you. If not, I will recommend you [this](/guides/nextjs-starter/) workshop. But don't worry, you should be able to follow along regardless. If you're having trouble, feel free to ask [me](https://app.slack.com/client/T0266FRGM/user_profile/U014ND5P1N2) or anyone in the [Hack Club Slack](https://hackclub.com/slack/)!
 
 ## Part 2: Setup
 
@@ -211,7 +211,7 @@ import CalendarUI from "./components/CalendarUI";
 ```
 We'll first write the name of the component we want to import and then we specify its filepath which is, in our case, `./components/CalendarUI`.
 
-Then, we treat our component just as an HTML tag and we'll write it in the `return null` of our `App` component.
+Then, we treat our component just as an HTML tag and we'll write it in the `return` of our `App` component.
 
 ```jsx
 return (
@@ -255,7 +255,7 @@ Next, we call the `useState()` and it takes in a value which will be the default
 
 Learn more about [React `useState`](https://react.dev/reference/react/useState).
 
-Now, we can extract the year, month etc from our state and store them in other variables. We'll write these variable below the `useState()` and above the `return null`.
+Now, we can extract the year, month etc from our state and store them in other variables. We'll write these variable below the `useState()` and above the `return`.
 
 ```js
 const year = today.getFullYear();

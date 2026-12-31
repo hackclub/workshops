@@ -253,13 +253,13 @@ Now, we need to implement the `jump` animation!
     top: 125px;
   }
   30% {
-    top: 60px;
-  }
-  50% {
     top: 30px;
   }
+  50% {
+    top: 10px;
+  }
   70% {
-    top: 60px;
+    top: 30px;
   }
   100% {
     top: 125px;

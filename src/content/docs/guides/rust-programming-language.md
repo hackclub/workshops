@@ -244,7 +244,7 @@ match {
 
 The `use` statement at the top works just like in Rust, importing types we'll use in the action code. `grammar;` marks this file as a LALRPOP grammar.
 
-The `match` block configures the built-in lexer. `r"\s*" => {}` tells it to skip whitespace (spaces, tabs, newlines). `r"#[^\n]*" => {}` skips comments starting with `#`. The `_` is a catch-all that accepts any other token. Without the `match` block, whitespace would be significant and our programs would need to be written on a single line!
+The `match` block configures the built-in lexer. `r"\s*" => {}` tells it to skip whitespace (spaces, tabs, newlines). `r"#[^\n]*" => {}` skips comments starting with `#`. The `_` is a catch-all that accepts any other token. LALRPOP skips whitespace by default, but that default turns off as soon as you add a skip rule of your own. That's why we list whitespace here next to the comments.
 
 ### Statements and semicolons
 

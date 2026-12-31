@@ -435,7 +435,7 @@ update()
 
 Let's make a few more changes to our `pointToColor` function, just to understand what's going on. First, try adding
 
-`point = point.div(constant)`
+`point = point.sub(constant)`
 
 To the top of `pointToColor`:
 
@@ -540,7 +540,7 @@ Your script should now look like this:
 
   // Turn a point on the complex plane into a color
   function pointToColor(point) {
-    point = point.sub(constant)
+    point = point.div(constant)
 
     var red = point.re * 255
     var green = point.im * 255

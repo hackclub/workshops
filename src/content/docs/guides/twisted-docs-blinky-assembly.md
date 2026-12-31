@@ -22,6 +22,7 @@ This is for the 9 V Blinky Board kit pictured below with a 555 timer and a 4017 
 ### Step 2: Learn to Solder
 - If you’re new to soldering, please check out some of the ‘how to solder’ guides like this one before you start.
 - Refer to [Adafruit’s Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering).
+- The iron is hot enough to burn you badly, so put it back in its stand whenever you aren't using it. Wear safety glasses, also when you trim leads, and work somewhere with fresh air. Wash your hands when you're done.
 
 ### Step 3: Insert Chips
 - Start by adding the chips into the board. Both the 555 (U2) and the 4017 (U4) have indications of where the top of the chip is.

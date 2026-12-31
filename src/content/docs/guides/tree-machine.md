@@ -216,7 +216,7 @@ Let’s break down what `branch` is doing.
 
 1.  First it draws a line
 2.  _If_ any more lines need to be drawn…
-    1.  Translate/scale (move/zoom) do the end of that line
+    1.  Translate/scale (move/zoom) to the end of that line
     2.  Repeat for the next “depth” level (depth-1)
 
 That last step—where we call `branch` _again_—is **recursion**. The function repeats itself, one level down.

@@ -212,12 +212,14 @@ Now, we are going to need a function that handles the mouse coordinates.
 ```javascript
 // Handle Mouse Coordinates
 function setMouseCoordinates(event) {
+  boundings = canvas.getBoundingClientRect();
   mouseX = event.clientX - boundings.left;
   mouseY = event.clientY - boundings.top;
 }
 ```
 
-- First we take the `mouseX` variable (declared earlier), and we use the method `event.clientX` to get the horizontal coordinate within the application's viewport at which the event occurred (as opposed to the coordinate within the page). This given coordinate is subtracted from the left coordinate of the `boundings`.
+- First we measure `boundings` again, because the canvas moves when you scroll or resize the window.
+- Then we take the `mouseX` variable (declared earlier), and we use the method `event.clientX` to get the horizontal coordinate within the application's viewport at which the event occurred (as opposed to the coordinate within the page). This given coordinate is subtracted from the left coordinate of the `boundings`.
 - We do the same thing but with the variable `mouseY` and using `event.clientY`.
 
 The next thing we need to do is to add a clear functionality.

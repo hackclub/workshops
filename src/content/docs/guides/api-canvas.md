@@ -177,7 +177,7 @@ Woohoo!!! That was a lot of confusing work, but now we've got our Express server
 
 First, a little more background info on how APIs work:
 
-There are are 9 types of HTTP requests. If you're curious, you can [see a list of them](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods), but we're not going to be using all 9. The most common HTTP requests are `GET`, `POST`, `PUT`, AND `PATCH`. The 2 most common HTTP requests by far, and the only ones we're going to use in this workshop, are `GET` and `POST`.
+There are 9 types of HTTP requests. If you're curious, you can [see a list of them](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods), but we're not going to be using all 9. The most common HTTP requests are `GET`, `POST`, `PUT`, AND `PATCH`. The 2 most common HTTP requests by far, and the only ones we're going to use in this workshop, are `GET` and `POST`.
 
 - `GET` is used to "get"—view, download, etc—some data without changing it
 - `POST` is used to submit new data
@@ -208,7 +208,7 @@ If you see a website that's entirely blank except for the words `Hi there!`, the
 
 Let's write an API endpoint that actually changes some content on your browser.
 
-There's a problem, though. Remember how I said that the code in `index.js` runs on the server and everything else runs in the browser? Changing content that's loaded in your browser needs to be done _client-side_—but we won't know to make our changes client-side unless the we receive an HTTP request on the _server-side_, and right now there's no way for the server and the client to communicate.
+There's a problem, though. Remember how I said that the code in `index.js` runs on the server and everything else runs in the browser? Changing content that's loaded in your browser needs to be done _client-side_—but we won't know to make our changes client-side unless we receive an HTTP request on the _server-side_, and right now there's no way for the server and the client to communicate.
 
 We need to open a line of communication between the server and the client. Luckily, an awesome library called `socket.io` does just that.
 

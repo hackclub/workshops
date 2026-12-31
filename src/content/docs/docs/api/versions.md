@@ -43,11 +43,12 @@ The document is built from the same code that makes the files, but it's a descri
 
 ## Licences and credit
 
-The API describes guides. It doesn't give you the right to reuse their text or pictures, and each guide's `license` field says what its source states. Today's values are `"CC BY-SA 4.0"` for about a third of the guides, `"MIT"`, `"No license in the source repo"`, `"none"` and `null`. They mean different things, so read them one at a time.
+The API describes guides. It doesn't give you the right to reuse their text or pictures, and each guide's `license` field says what its source states. Today's values are `"CC BY-SA 4.0"` for about a third of the guides, `"CC BY-SA 4.0, code MIT"`, `"MIT"`, `"none"` and `null`. They mean different things, so read them one at a time.
 
 - `"CC BY-SA 4.0"` lets you reuse the text if you credit the author and share what you make under the same licence.
 - `"MIT"` is a permissive licence, usually for code. You keep the licence notice.
-- `"No license in the source repo"` and `"none"` mean the source didn't state a licence we can point to. Don't assume you can copy those guides. Ask the author.
+- `"CC BY-SA 4.0, code MIT"` means the first licence covers the text and the second covers the code.
+- `"none"` means the source didn't state a licence we can point to. Don't assume you can copy those guides. Ask the author.
 - `null` means the guide doesn't state a different licence from the site's own.
 
 If you show guide titles and links, link back to the guide's `url` so readers can find the original. If you show a guide's content, follow its `license` and credit its `authors` and `credits`. We're describing what the field means, so check the licence text itself for the exact terms.

@@ -29,7 +29,7 @@ You can hear what the finished song might sound like on the [original guide page
 
 ## 01 sound
 
-to play sounds, a speaker moves back and forth, and digital audio tells it how to move through
+to play sounds, a speaker moves back and forth, and digital audio tells it how to move through a
 list of numbers called samples.
 
 in bytebeat, you'll write a formula that makes those samples. the computer counts a number `t` that starts at 0 and goes up by one 8,000 times a second. each
@@ -77,7 +77,7 @@ go to the [editor](https://bytebeat.hackclub.com/editor) and see how `t` sounds.
 **pitch** is how high or low a sound is. the faster the speaker moves back and forth, the
 higher it sounds.
 
-to raise the pitch, make the wave repeat faster. `t * 2` climbs twice as fast as `t`, so it wraps around twice as often and wil play a higher note. same steps as
+to raise the pitch, make the wave repeat faster. `t * 2` climbs twice as fast as `t`, so it wraps around twice as often and will play a higher note. same steps as
 before: `t * 2` reaches 256 in only 128 samples, so one climb is 128 samples, and
 8000 ÷ 128 = 62.5 climbs a second:
 
@@ -90,11 +90,11 @@ t * 2
 as the frequency is 31.25 hz times the number, every time you double the number, the note will go
 up one octave. try changing the 2 to a 4, then 8, then 16 while it plays.
 
-values in between will accordingly give notes that are higgher. `t * 3` plays a fifth above `t * 2`.
+values in between will accordingly give notes that are higher. `t * 3` plays a fifth above `t * 2`.
 
 the sawtooth is one example waveform. the short sequence `& 128` keeps a single bit of the result, so the
-output jumps between 0 and 128 with nothing in between. this is what's called a square wave, when a note
-is kept with only hollower sound, like an old game console.
+output jumps between 0 and 128 with nothing in between. this is what's called a square wave. it plays the
+same note with a hollower sound, like an old game console.
 
 ```js
 t * 4 & 128
@@ -111,10 +111,10 @@ t * 6 & 64
 
 ## 03 rhythm
 
-rhythm needs something that changes much slower than the sound. `>>` wil shift
+rhythm needs something that changes much slower than the sound. `>>` will shift
 the bits of a number to the right, which divides by a power of two and drops the
 remainder. `t >> 11` is `t` divided by 2048, so it goes up by one
-every 2048 samples(which is about a quarter of a second). that's what's called a beat counter.
+every 2048 samples (which is about a quarter of a second). that's what's called a beat counter.
 
 `& 1` keeps the lowest bit, so `t >> 11 & 1` goes 0, 1, 0,
 1, one step per beat. multiply a sound by it and the sound turns off and on:
@@ -215,7 +215,7 @@ so the total stays under 256. if it goes over, it wraps around and crackles.
 
 songs move between chords. this picks a root note every two seconds and builds a chord on
 it. the three parts are root ÷ 8, root × 5 ÷ 32 and root × 3 ÷ 16. that's the same 4 : 5 :
-6 shape, an octave under the melody:
+6 shape, an octave above the low note of the melody:
 
 ```js
 root = [24, 32, 24, 36][t >> 14 & 3]

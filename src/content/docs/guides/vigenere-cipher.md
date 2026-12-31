@@ -291,7 +291,7 @@ def encrypt(plain, key):
   # Loop over every character in our plaintext
   for (plain_index, plain_character) in enumerate(plain):
     # Encrypt our plain character with our key character
-    cipher_character = encrypt_character(key, plain_character)
+    cipher_character = encrypt_character(plain_character, key)
 
     # Add our new cipher character to the end of our ciphertext
     cipher += cipher_character
@@ -837,7 +837,7 @@ while True:
 
 Computing begins with cryptography.
 
-I mean that literally—the first practical _computationally-universal_ computers were created for the sole purpose of breaking ciphers during World War II, by a grand team of visionaries like Alan Turing and John von Neumann.
+I mean that almost literally: some of the first programmable electronic computers were created to break ciphers during World War II, by codebreakers and engineers like Max Newman and Tommy Flowers.
 
 In the 1920s, the German government began to secure their communications with an elaborate mechanical cipher machine called the Enigma. This machine had much in common with the Vigenere cipher you just wrote, and it was thought by many to be practically unbreakable.
 
@@ -859,6 +859,3 @@ Cryptography is such a powerful tool that for a time, the US government even [cl
 
 But of course, tools are neither good nor evil—that part is up to the user.
 
-<!--stackedit_data:
-eyJoaXN0b3J5IjpbLTE3OTI1MjcwOTZdfQ==
--->

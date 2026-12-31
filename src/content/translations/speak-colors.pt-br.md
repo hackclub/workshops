@@ -146,6 +146,9 @@ function mostraResultado() {
     const cor = fala.resultString.trim().replace(/[.!?]+$/, '').split(' ').pop().toUpperCase()
     if (!CSS.supports('color', cor)) return
     background(cor)
+    const [vermelho, verde, azul] = get(0, 0)
+    const escuro = vermelho * 0.299 + verde * 0.587 + azul * 0.114 < 128
+    fill(escuro ? 255 : 25)
     text(cor, width / 2, height / 2)
     console.log(cor)
   }
@@ -155,6 +158,7 @@ function mostraResultado() {
 - Como precisamos usar o nome da cor em vários lugares, estamos definindo-o como uma variável, para que não tenhamos que fazer o split/pop/upperCase várias vezes.
 - Definir o fundo é tão simples quanto `background(cor)`. Obrigado, p5!
 - Adicionar texto na tela funciona exatamente como as instruções. Porque queremos centralizá-lo horizontalmente e verticalmente, definimos a coordenada x para `width / 2` (portanto, o ponto médio da largura da tela) e y para `height / 2` (o mesmo para a altura da tela).
+- Uma cor escura como `navy` esconderia o texto escuro. Por isso, lemos o brilho do fundo e escolhemos branco ou cinza escuro para as letras.
 - A linha `console.log` é totalmente opcional, mas permite que você veja o que está sendo transcrito em seu [console JavaScript](https://developers.google.com/web/tools/chrome-devtools/console/log).
 
 ##  Concluindo 
@@ -194,6 +198,9 @@ function mostraResultado() {
     const cor = fala.resultString.trim().replace(/[.!?]+$/, '').split(' ').pop().toUpperCase()
     if (!CSS.supports('color', cor)) return
     background(cor)
+    const [vermelho, verde, azul] = get(0, 0)
+    const escuro = vermelho * 0.299 + verde * 0.587 + azul * 0.114 < 128
+    fill(escuro ? 255 : 25)
     text(cor, width / 2, height / 2)
     console.log(cor)
   }
@@ -208,7 +215,7 @@ Clique em **Ouvir** e diga “blue” e depois “pink”. A tela deve mudar de 
 
 Algumas ideias para levar isso adiante:
 
-- Suportar nomes de cores com várias palavras. Dica: em vez de dizer a última palavra, talvez descubra como remover os espaços?
+- Suportar nomes de cores com várias palavras. Dica: em vez de pegar a última palavra, talvez descubra como remover os espaços?
 - Como mencionado anteriormente, use suas próprias cores. 👀
 - Tente acompanhar todas as cores, talvez mostrando elas simultaneamente?
 

@@ -208,7 +208,7 @@ row = connection.execute(
 
 The database treats the username as data, so quotes or SQL keywords in it cannot rewrite the query. If a row comes back, use your password library's [verification function](https://werkzeug.palletsprojects.com/en/stable/utils/#werkzeug.security.check_password_hash) to check the entered password against the stored hash. Only sign the user in if that check succeeds.
 
-For more background, read this guide to [preventing SQL injection attacks](https://www.ptsecurity.com/ww-en/analytics/knowledge-base/how-to-prevent-sql-injection-attacks/).
+For more background, read this guide to [preventing SQL injection attacks](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html).
 
 <img src="https://cdn.hackclub.com/01a2b49a-4fa9-70b3-870d-01f9119dcb3d/hackerman.jpg" alt="hacker man image" width="500px" />
 

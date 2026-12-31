@@ -127,6 +127,8 @@ You have a few options to run your Go program:
    ./my-first-go
    ```
 
+   On Windows, type `.\my-first-go.exe` instead.
+
 Congratulations, you've just run your first Go program! You should see "Hello, World!" printed in your terminal.
 
 A few things you could try doing next:

@@ -534,7 +534,7 @@ Try a small town, then a word that isn't a city. You should see a message instea
 
 ## 6. Put it online
 
-Your app has no secrets in it, so anyone may see the code. [Put your page online](/docs/place-to-code/#put-your-page-online) and open the link on your phone. The weather data is free for projects like this one that don't make money. Open-Meteo asks you to name them, so add this line under your card:
+Your app has no secrets in it, so anyone may see the code. [Put your page online](/docs/place-to-code/#put-your-page-online) and open the link on your phone. The weather data is free for projects like this one that don't make money. Open-Meteo asks you to name them, so add this line at the end of the `container` `<div>`, after `main-weather`:
 
 ```html
 <p>Weather data by <a href="https://open-meteo.com/">Open-Meteo.com</a></p>

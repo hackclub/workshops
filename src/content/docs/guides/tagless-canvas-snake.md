@@ -75,7 +75,7 @@ canvas.width = GRID * CELL;
 canvas.height = GRID * CELL;
 ```
 
-The game logic works in **grid coordinates** (0–19 in each axis). The canvas works in **pixels** . Multiplying by `CELL` converts between them means that a 20×20 grid with 20px cells gives a 400×400 canvas.
+The game logic works in **grid coordinates** (0–19 in each axis). The canvas works in **pixels**. Multiplying by `CELL` converts one to the other, so a 20×20 grid with 20px cells gives a 400×400 canvas.
 
 `TICK_MS` controls speed. The snake moves once every 110ms.
 

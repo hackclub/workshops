@@ -67,8 +67,8 @@ accessible if we use the official footprints.
 
 - You can download it from
   [github](https://github.com/mito-keyboard/mito-simplified/blob/main/modified-XIAO-nRF52840-SMD.kicad_mod),
-  move it into your KiCad project folder, and add it like the OPL
-  library.
+  move it into a new folder called `xiao.pretty` in your KiCad project
+  folder, and add that folder like the OPL footprint library.
 
 ### Switches and mousebites
 
@@ -158,7 +158,7 @@ have to connect one pin per column and one pin per row, drastically
 reducing the number of pins needed for a keyboard.
 
 The matrix works by giving power to each column one at a time and
-checking which keys are pressed down in that row. The matrix will
+checking which keys are pressed down in that column. The matrix will
 represent our final keyboard layout on our PCB, in this example if we
 have 4 rows and 5 columns, and one lonely thumb button in the 5th column
 and the 5th row, in our matrix in the schematic. We will have the same
@@ -196,6 +196,16 @@ is like one unit:
 Adding a battery is really easy because the Xiao already has battery
 management built in. We need to add two pads where the battery can be
 connected to the PCB.
+
+:::caution[Lithium batteries can catch fire]
+Use a single-cell 3.7 V LiPo with a built-in protection circuit, one for
+each half, and check that its datasheet allows the charging current of the
+XIAO. Check plus and minus with a multimeter before you connect it, because
+wire colors and plugs aren't always the same way round. Unplug USB while you
+solder the battery, do one wire at a time and never let the two bare ends
+touch. Don't use a battery that is swollen, bent or punctured, and stay
+nearby while it charges.
+:::
 
 #### Add test points and VBAT
 

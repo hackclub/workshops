@@ -20,11 +20,10 @@ Hack Club AI is for teens 18 and under. Read the [current rules and limits](http
 
 1. Open [Hack Club AI](https://ai.hackclub.com/) and choose **Sign in with Hack Club**. Follow the prompts to sign in or set up your account and complete any requested identity verification.
 2. Open the [dashboard](https://ai.hackclub.com/dashboard). In the API keys section, create a key and give it a name you'll recognize, like `first-chat`.
-3. Copy the new key into a password manager. In a Bash terminal (Git Bash on Windows works too), run the line below. Paste the key at the prompt and press Enter. It's normal for nothing to appear while you paste.
+3. Copy the new key into a password manager. In a Bash terminal (Git Bash on Windows works too, and on a Mac run `bash` first), run the line below. Paste the key at the prompt and press Enter. It's normal for nothing to appear while you paste.
 
 ```bash
-read -rs -p "Hack Club AI key: " HC_AI_KEY
-echo
+read -rs -p "Hack Club AI key: " HC_AI_KEY; echo
 ```
 
 The shell now holds the key in `HC_AI_KEY` for this session. The curl command below sends it in the `Authorization` header as a Bearer token.

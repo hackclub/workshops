@@ -40,7 +40,7 @@ A Pi Zero 2 W is handy if the finished project has to fit into a small space. Bu
 
 ## Prepare the SD card
 
-Use **Raspberry Pi Imager**, the official tool from the Raspberry Pi Foundation, to write the operating system onto your SD card. Download it from [raspberrypi.com/software](https://www.raspberrypi.com/software/) and install it on your computer.
+Use **Raspberry Pi Imager**, the official tool from Raspberry Pi, to write the operating system onto your SD card. Download it from [raspberrypi.com/software](https://www.raspberrypi.com/software/) and install it on your computer.
 
 Using an SD card adapter connect the SD card to your computer.
 

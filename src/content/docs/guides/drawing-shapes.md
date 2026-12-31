@@ -217,7 +217,7 @@ def switchShape(x, y):
 ```
 
 - First, we create a function called `switchShape()`, which takes in x and y coordinates as parameters.
-- Then, we use the [`global`](https://www.programiz.com/python-programming/global-keyword) keyword to be able to modify the `itemNum` and `maxItem` global variables we definined at the beginning of this workshop inside this function.
+- Then, we use the [`global`](https://www.programiz.com/python-programming/global-keyword) keyword to be able to modify the `itemNum` and `maxItem` global variables we defined at the beginning of this workshop inside this function.
 
 Next, continue the function with the following code:
 
@@ -232,7 +232,7 @@ def switchShape(x, y):
     itemNum = 0
 ```
 
-Here, we're just incrementing the `itemNum` variable by 1 and resetting it to 0 if it's greater than the `maxItem`.
+Here, we're just incrementing the `itemNum` variable by 1 and resetting it to 0 once it reaches `maxItem`.
 
 ### Drawing Shapes
 
@@ -317,7 +317,7 @@ def alternativeControlShape():
   switchShape(x, y)
 ```
 
-These functions get the current mouse position and call their respective function of switching the shape or size.
+These functions get the current mouse position and call their respective function of switching the color or shape.
 
 Next, let turtle know of these alternate controls.
 

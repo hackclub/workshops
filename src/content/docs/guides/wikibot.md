@@ -1,6 +1,6 @@
 ---
 title: "WikiBot"
-description: "Build a WhatsApp bot with Twilio APIs, in 30 minutes 🕐"
+description: "Build a WhatsApp bot with Twilio APIs, in an hour 🕐"
 type: workshop
 authors:
   - { name: "jajoosam", github: "jajoosam" }

@@ -31,7 +31,7 @@ If you're already familiar with how to make a GitHub repository and get it onto 
 First, if you don't already have GitHub Desktop, download it here: https://desktop.github.com/download/
 
 Proceed with logging into the app with your GitHub account and following the instructions until you get to this screen:  
-![Image|520](https://cdn.hackclub.com/01a2b494-ed6d-7327-a532-15fd1e133764/lets-get-started.webp)  
+![GitHub Desktop's Let's get started screen](https://cdn.hackclub.com/01a2b494-ed6d-7327-a532-15fd1e133764/lets-get-started.webp)  
 Click "Create a New Repository on your Hard Drive..." and a few fields should appear:  
 
 - **Name**: Pick a nice name for your project (and repo folder) - if you don't have one yet, "onekey-rng" should be fine!
@@ -104,7 +104,7 @@ Script elements are where your JavaScript code will live! Inside the script tag,
 </head>
 ```
 We just added an event listener - that's a piece of JavaScript code that listens for when certain events happen! In this case, the event was a key! Now if you check your website, when you press a key, a little window should pop up saying "You pressed a key!"  
-![292](https://cdn.hackclub.com/019f19de-3f65-7251-818c-1c291a4413a1/f49qxes.png)  
+![A popup that says You pressed a key!](https://cdn.hackclub.com/019f19de-3f65-7251-818c-1c291a4413a1/f49qxes.png)  
 But this is any key pressed - we only want ONE KEY to do anything... let's pick the O key!
 ```html
 <head>

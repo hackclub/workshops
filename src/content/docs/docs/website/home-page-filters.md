@@ -5,7 +5,7 @@ description: How the home page's tabs and filters work, what goes in the address
 
 Someone sends you a link to `/?topic=Hardware&section=PCB%20design&level=beginner`, and the home page opens already filtered. How does that work, and where would you change it? Every choice on the home page goes into the address, and the page reads the address when it loads. That's the whole trick.
 
-The code is `src/components/library/GuideLibrary.tsx`. The page itself arrives with the first 24 guides, so it shows right away, and the browser fetches the rest from `/library.json` when a filter or the search needs them.
+The code is `src/components/library/GuideLibrary.tsx`. The page itself arrives with a few beginner guides and up to six guides for each topic, so it shows right away, and the browser fetches the rest from `/library.json` just after.
 
 ## The tabs and the bar
 
@@ -39,9 +39,7 @@ The big search box you see on a program's page isn't on the home page. The heade
 | `ysws` | A program's slug, such as `tty` |
 | `sort` | `az`, `easy`, `short` or `new` |
 
-The page reads the address once, when it loads, and then writes it back after every change. What if a link has a value that doesn't exist, like `level=expert`? The page ignores it and shows the list without that filter. A `ysws` that isn't in the Program dropdown is ignored too, so a link never lands on an empty list. And `sort=az` is the default, so it never appears in the address.
-
-There's one more, `focus=search`, which puts the cursor in the search box when the page opens. Nothing on the site links to it today, but the code still understands it.
+The page reads the address when it loads and when a link changes it, and writes it back after every change you make. What if a link has a value that doesn't exist, like `level=expert`? The page ignores it and shows the list without that filter. A `ysws` that isn't in the Program dropdown is ignored too, so a link never lands on an empty list. And `sort=az` is the default, so it never appears in the address.
 
 ### Time bands
 
@@ -64,7 +62,7 @@ A guide with no readable time has no minutes, so no band matches it. A time filt
 
 Every word you type has to match the start of a word somewhere in the guide's title, description, topics, languages, tags or program name. They can be in any order. So `ard led` finds an Arduino LED guide, but `rduino` finds nothing, because it doesn't start a word. The header search matches the same way, which is why its count and the home page's count agree.
 
-The list shows 24 guides at a time, and a button under it adds 24 more. Any change to the filters starts the list again from the top.
+A filtered list shows 24 guides at a time, and a button under it adds 24 more. Any change to the filters starts the list again from the top.
 
 ## Sections and categories
 

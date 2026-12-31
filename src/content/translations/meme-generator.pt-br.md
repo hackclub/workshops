@@ -448,7 +448,7 @@ Aqui vão algumas sugestões do que você pode adicionar:
 
 1. Tente adicionar um [seletor de cores](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/color), para que o usuário possa mudar a cor do textoCima/textoBaixo.
 2. Adicione o recurso arrastar e soltar, utilizando a [API de Drag and Drop do HTML5](https://web.dev/drag-and-drop/).
-3. Utilize [Flexbox](https://developer.mozilla.org/pt-BR/docs/Learn/CSS/CSS_layout/Flexbox) criar um layout bacana.
+3. Utilize [Flexbox](https://developer.mozilla.org/pt-BR/docs/Learn/CSS/CSS_layout/Flexbox) para criar um layout bacana.
 4. Utilize uma API a fim obter modelos para memes, como o disponibilizado pela [ImgFlip](https://imgflip.com/api).
 5. Adicione botões de baixar e compartilhar para mostrar a todos seu meme incrível!
 

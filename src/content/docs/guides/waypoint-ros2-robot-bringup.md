@@ -181,6 +181,8 @@ ros2 topic pub -1 /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 0.0}, angular: 
 
 For positive `linear.x`, both sides should request forward movement. For positive `angular.z`, the robot should request a counter-clockwise turn using the convention you documented for left and right. If a side turns the wrong way, correct that side's inversion value in configuration. If a motor only turns one direction, inspect that driver's two direction inputs, the physical wiring, and the motor-driver channel before changing the ROS mixing math.
 
+With the example settings, `0.25` rad/s asks for only about 4 percent motor output, which may be too little to turn the wheels. If nothing moves, raise `angular.z` in small steps while the robot stays on the stand.
+
 ## 10. Check Odometry, TF, and Path
 
 With movement commands arriving, inspect the open-loop odometry messages:

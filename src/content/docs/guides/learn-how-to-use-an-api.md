@@ -6,6 +6,7 @@ authors:
   - { name: "Macondo" }
 ysws: macondo
 topics: [Web]
+languages: ["JavaScript", "HTML", "CSS"]
 difficulty: intermediate
 time: "1.5 hours"
 source: "https://macondo.hackclub.com/docs/api-homepage"
@@ -82,9 +83,9 @@ Make a new folder for the project, and inside it create three empty files: `inde
 
 ## Part 1: The background image
 
-The first feature is a daily background image from the **APOD** (Astronomy Picture of the Day) API. Sign up for a free API key at [api.nasa.gov](https://api.nasa.gov/) so you don't get rate-limited while testing.
+The first feature is a daily background image from the **APOD** (Astronomy Picture of the Day) API. It's free and you don't need an API key.
 
-There is **no safe way** to hide an API key in a static HTML/CSS/JS site. The browser can always inspect the source. A public NASA APOD key does not expose private data, but someone else can copy it and use up its request quota. For a key that grants access to private data or paid services, keep it on a server and make the API call through a server route or proxy. Do not put secret keys in browser code.
+Many other APIs do ask for a key, and there is **no safe way** to hide one in a static HTML/CSS/JS site. The browser can always inspect the source. For a key that grants access to private data or paid services, keep it on a server and make the API call through a server route or proxy. Do not put secret keys in browser code.
 
 Start with a normal HTML template that links your CSS and JS:
 
@@ -140,20 +141,23 @@ p {
 
 Now we're ready to pull the image from the NASA API. We'll write a function that calls APOD and returns the image URL.
 
-Why can't we just put the API URL directly into a CSS `background-image`? Because the NASA API doesn't return raw image bytes, it returns a JSON object with the title, description, copyright, URL, and more. Here's a sample response:
+Why can't we just put the API URL directly into a CSS `background-image`? Because the NASA API doesn't return raw image bytes, it returns JSON with the title, description, copyright, URL, and more. Here's a sample response:
 
 ```json
-{
-  "copyright": "Juan Carlos Casado",
-  "date": "2026-03-20",
-  "explanation": "The defining astronomical moment of the equinox today is at 14:46 UTC...",
-  "hdurl": "https://apod.nasa.gov/apod/image/2603/equinox-3k-jcc.jpg",
-  "media_type": "image",
-  "service_version": "v1",
-  "title": "Spring Equinox at Teide Observatory",
-  "url": "https://apod.nasa.gov/apod/image/2603/equinox-3k-jcc_1087c.jpg"
-}
+[
+  {
+    "date": "2026-12-31",
+    "title": "A Year of Launches",
+    "media_type": "image",
+    "explanation": "<strong>Explanation:</strong> Tonight there will be celebrations...",
+    "copyright": "<a href=\"https://www.instagram.com/stevenmadow\">Steven Madow</a>",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+    "hdurl": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg"
+  }
+]
 ```
+
+The square brackets mean the response is a list. We ask for one picture, so the list has one item. `hdurl` is the picture itself, and `url` is the web page about it.
 
 When a function calls an API, you mark it `async`. `async` lets a function pause on `await` without freezing the rest of your page. That doesn't matter much here, but on interactive pages it does, so JavaScript requires it any time you `await` something.
 
@@ -164,14 +168,13 @@ const background = document.getElementById("background");
 
 async function getBackground() {
   const url =
-    "https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY";
-  // Replace this with your own key from api.nasa.gov.
+    "https://science.nasa.gov/wp-json/wp/v2/apod-basic?per_page=1";
 }
 ```
 
 Now we need to actually call the API. When something can fail (and a network call always can), wrap it in a `try`/`catch` block. The `try` runs first, and if anything throws, the `catch` runs instead. This keeps a hiccup from the API from crashing your whole page.
 
-Inside the `try`, we use `fetch`. `fetch` makes the HTTP request and waits for a response. We then check the response's `ok` property, which is `true` for any status in the 200 range. If it's good, we parse the JSON and double-check that `media_type` is `"image"` (APOD occasionally returns a video, which we can't use as a background).
+Inside the `try`, we use `fetch`. `fetch` makes the HTTP request and waits for a response. We then check the response's `ok` property, which is `true` for any status in the 200 range. If it's good, we parse the JSON, take the first item of the list and check that it has a picture.
 
 Add this inside `getBackground`:
 
@@ -182,15 +185,15 @@ try {
     throw new Error(`Response status: ${response.status}`);
   }
 
-  const result = await response.json();
+  const [result] = await response.json();
   console.log(result);
 
-  if (result.media_type !== "image") {
-    console.log("APOD returned a non-image media type.");
+  if (!result?.hdurl) {
+    console.log("APOD has no picture today.");
     return null;
   }
 
-  return result.url;
+  return result.hdurl;
 } catch (error) {
   console.log(error.message);
   return null;
@@ -458,8 +461,8 @@ navigator.geolocation.getCurrentPosition(
 
 A few things that go wrong with this exact project, and the fixes:
 
-- **Background never appears, the page is just black.** Open the DevTools console. If you see a `403`, your NASA key is rate-limited (every IP gets a small daily allowance on `DEMO_KEY`); register your own at [api.nasa.gov](https://api.nasa.gov/) and paste it into `getBackground`.
-- **APOD returned a non-image media type.** APOD is sometimes a YouTube video. The `if (result.media_type !== "image")` check we wrote handles this, but it means today's response just has nothing for you to render. Wait a day, or fall back to `result.hdurl` from a previous date.
+- **Background never appears, the page is just blank.** Open the DevTools console. If you see a `Response status`, NASA's server had a problem, so try again later. If you see an image address instead, the picture may still be loading, because some of them are large.
+- **The background is a still from a video.** Some days APOD is a video. `hdurl` is then a frame from it.
 - **Geolocation prompt never shows up.** Check the site’s location permission and use HTTPS or localhost. You can test with the sample coordinates if you prefer to keep your location private.
 - **CORS error in the console.** Open-Meteo and APOD both allow browser CORS, so this usually means you typo'd the URL or accidentally called a different endpoint. Double-check by pasting the URL straight into a browser tab.
 - **`Uncaught ReferenceError: background is not defined`.** Your `<script>` tag ran before the `#background` div existed. Either keep `defer` on the script tag, or move the script tag below the div in the HTML.

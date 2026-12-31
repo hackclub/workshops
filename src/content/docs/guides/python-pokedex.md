@@ -145,8 +145,8 @@ Lastly, we should give some options to the user (you can always add your own!).
 - View owned Pokemon
 - View Pokedex (unique Pokemon)
 - Save file
-- Exit
-- Quit Program
+- Next encounter
+- Exit Program
 
 The menu goes inside the big loop, after the catching loop. It's indented by four spaces, level with `catches_left = 3`, so it runs once the catching is over. We can print out these options first,
 ```py

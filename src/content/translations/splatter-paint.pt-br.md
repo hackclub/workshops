@@ -86,7 +86,7 @@ var caminho = new Path.Circle({
   radius: 10
 })
 ```
-Se você rodar seu projeto agora e mover seu mouse, você verá... nada. Você está, de fato, desenhando círculos, mas os círculos são atualmente transparentes. Portanto, vamos dar-lhes um pouco de cor. Após o trecho de código anterior, ainda na função "mouseMove", acrescente:
+Se você rodar seu projeto agora e mover seu mouse, você verá... nada. Você está, de fato, desenhando círculos, mas os círculos são atualmente transparentes. Portanto, vamos dar-lhes um pouco de cor. Após o trecho de código anterior, ainda na função `onMouseMove`, acrescente:
 
 ```js
 caminho.fillColor = {

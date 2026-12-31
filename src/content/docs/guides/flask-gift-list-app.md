@@ -281,10 +281,10 @@ Confused? Don't worry, here's whats happening:
 
 - `body` applies styles to the entire page. These are what we call selectors!
   - `margin: 0` and `padding: 0` remove the browser's default spacing to make our content container the main container. This is an example of a modifier.
-  - `font-family` sets the font for all text on the page. 
 
 - `.content` targets the main container we created earlier, specifically the class we assigned to it!
   - `text-align: center` centers the text inside the container.
+  - `font-family` sets the font for all text inside the container.
 
 All CSS modifiers must end with a semicolon!
 
@@ -751,6 +751,8 @@ def index():
 ```
 
 Feel free to add rate limits wherever!
+
+Once your app is online, it may sit behind your host's proxy. Then every visitor can look like the same address, and they all share one limit. If that happens, raise the limit or set up Flask's [ProxyFix](https://flask.palletsprojects.com/en/stable/deploying/proxy_fix/).
 
 **You MUST define limiter before all of your routes, or you will face errors!**
 

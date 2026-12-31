@@ -38,10 +38,11 @@ But first, here's an overview about the differences between Cartesian and CoreXY
 1. Always buy your power supply from a trusted brand. Never ever buy from a no-name or knockoff brand. Mean Well is the best brand on the market and are widely used for their safety and quality.  
 2. Never solder AC wire connections. Use spade disconnect connectors for your power inlet and spade terminals for your PSU. More about this later.  
 3. Never tin (add a shell of solder around) your wires. Tinned wires under a screw can start a fire. Due to a process called creep, the solder deforms and wires can come loose and start electrical fires. Instead, you must use ferrules or even just twist the wire before putting it in.  
-4. Never modify the PSU. There are capacitors inside that carry enough voltage to kill you. This is not a joke. Never open it unless you know exactly where not to touch it and are wearing electrical gloves.  
+4. Never modify the PSU. There are capacitors inside that carry enough voltage to kill you. This is not a joke. Never open it, even when it is unplugged.  
 5. Quadruple-check all wire connections and make sure everything is tight, and re-tighten every day for the next two weeks of operation.  
 6. Never leave the 3D printer unattended for long periods of time. The truth is, this is a DIY 3D printer cobbled together by (likely) an amateur. Things can go wrong that you would never expect, and if you don't catch it, you could pay severely.  
-7. Use the right size wires. If you use a gauge of wire too low to power your PSU or mainboard, it could start a fire. 12 to 16 AWG (3mm<sup>2</sup> to 1.5mm<sup>2</sup>) is great for your 3D printer. Anything smaller than 18 AWG (~0.8mm<sup>2</sup>) is likely not to work.
+7. Use the right size wires. If the wire to your PSU or mainboard is too thin, it could start a fire. 12 to 16 AWG (3mm<sup>2</sup> to 1.5mm<sup>2</sup>) is great for your 3D printer. Anything smaller than 18 AWG (~0.8mm<sup>2</sup>) is likely not to work.
+8. Connect the earth (ground) pin of the power inlet to the earth terminal on your PSU and to the metal frame. If a live wire comes loose and touches an unearthed frame, the whole printer can shock you.
 
 ## About CoreXY's
 
@@ -87,7 +88,7 @@ Here's a very simple BOM and explanation to get you on your feet:
 ### Printhead
 | Part                        | Cost        | Notes                                                                                                                               |
 |-----------------------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| Hotend                      | $20         | An E3D V6 clone is good for non-high-speed printing, otherwise check out the TZ E6/V6                                               |
+| Hotend                      | $20         | An E3D V6 clone is good for non-high-speed printing, otherwise check out the TZ E3/V6                                               |
 | Extruder                    | $40         | The Orbiter v2 is very good, also the Sherpa Mini                                                                                   |
 | Part cooling fans           | $10         | Please get two 5015's. I'm begging you.                                                                                             |
 | Heat sink fan               | $3          | 3010 is good for basically everything. If you plan to print super fast maybe 4010.                                                  |
@@ -110,7 +111,7 @@ The hotend is a crucial component, and you should dedicate much time to research
 Tip:
 Print speed = (flow rate ÷ line width) ÷ layer height
 e.g. (15 ÷ 0.4) ÷ 0.2 ≈ 180
-or (15 ÷ 0.6) ÷ 0.3 ≈ 125
+or (15 ÷ 0.6) ÷ 0.2 ≈ 125
 ```
 This is decent, but not very fast. If this speed is OK with you, go ahead! The E3D V6 is a favorite among many, and you'll be in good company.  
 But I know one thing for sure: it wasn't fast enough for me.
@@ -121,7 +122,7 @@ Originally, I was actually planning to use a $90 Phaetus Rapido hotend, rated up
 
 Extruders, while a fundamental part of any printer, aren't quite as nitpicky. The Orbiter line is quite good from what I've seen, with their most recent being the Orbiter v2.5. In my opinion, v2.0 is plenty good enough for any scenario, and v1.5 should work well for slower printers. Many people feel, however, that the Orbiters are overpriced. The v2.0 I bought for my printer cost $40 and some change, which might be hard on a tight budget. In that case, you might check out the Sherpa Mini, beloved by many. To be clear, I haven't done very much research on the Sherpa line, so exactly what it can do is outside my scope.
 
-The ADXL345 is an accelerometer, which just means it tells you how fast you're going in all three directions. It's used for input shaping, a complicated and interesting process that is explained very well [here](https://all3dp.com/2/klipper-input-shaping-simply-explained/). I mounted mine butt-awful on the front of the printhead, but it should work lol
+The ADXL345 is an accelerometer, which just means it measures acceleration in all three directions. It's used for input shaping, a complicated and interesting process that is explained very well [here](https://all3dp.com/2/klipper-input-shaping-simply-explained/). I mounted mine butt-awful on the front of the printhead, but it should work lol
 
 Printhead lights, while totally optional, can help illuminate your prints, whether for timelapses or simply for checking on prints. Vorons use these, in the form of small PCBs mounted at an angle to the hotend. Alternatively, you can simply wire small LED bulbs and add resistors so that you can wire them directly to your 24V output.
 
@@ -209,7 +210,7 @@ Here's my belted Z-axis (two screw, not 3) if it gives you an idea of how it wor
 | 12AWG (~3.5mm<sup>2</sup>) wire | $5       | Two meters is a good safe number                                     |
 | **Total**                       | **~$155-195** |                                                                 |
 
-The very best PSU brand is Mean Well. They make the most high-quality ones out there. Never buy a knockoff or a sketchy-looking PSU! You could kill yourself. I am not joking. I got mine from DigiKey, mostly since I had high seas (hack club's 2024 fall event) credits and didn't want a sketchy one from AliExpress.
+The very best PSU brand is Mean Well. They make the most high-quality ones out there. Never buy a knockoff or a sketchy-looking PSU! You could kill yourself. I am not joking. I got mine from DigiKey, mostly since I had high seas (Hack Club's 2024 fall event) credits and didn't want a sketchy one from AliExpress.
 
 The most popular mainboard out there is the BigTreeTech SKR Mini E3 V3. It's super powerful, small, and has a ton of features. It's fast and has dual Z motor outputs, for only $30.
 

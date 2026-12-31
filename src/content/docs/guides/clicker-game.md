@@ -29,7 +29,7 @@ In this workshop, we'll be building a clicker game! By the end of this workshop,
 
 ## Getting started
 
-Open the [starter project in StackBlitz](https://stackblitz.com/github/fazin-ahamed/hackclub-guides/tree/main/examples/clicker-game/starter). It installs everything and starts the game in a preview on the right. Press **Fork** at the top to save your own copy (you'll need a free StackBlitz account to keep it). If you'd rather work on your own computer, download the [starter folder](https://github.com/hackclub/workshops/tree/main/examples/clicker-game/starter) and run `npm install` and then `npm run dev` in it.
+Open the [starter project in StackBlitz](https://stackblitz.com/github/hackclub/workshops/tree/main/examples/clicker-game/starter). It installs everything and starts the game in a preview on the right. Press **Fork** at the top to save your own copy (you'll need a free StackBlitz account to keep it). If you'd rather work on your own computer, download the [starter folder](https://github.com/hackclub/workshops/tree/main/examples/clicker-game/starter) and run `npm install` and then `npm run dev` in it.
 
 If you see a red screen with some white text in the center, you're good to go! Right now, the game doesn't really do a whole lot - if we click the screen or press any keys, nothing happens.  
 

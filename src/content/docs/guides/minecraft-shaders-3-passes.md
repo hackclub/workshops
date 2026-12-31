@@ -84,14 +84,15 @@ Dividing `gl_Position.xy` by two moves the vertices halfway toward the center of
 
 ...thus making the sheep small! And thus - each `.fsh` and `.vsh` file (or **program**) determines how a given layer is rendered. Usually, these programs are executed in this sequence:
 
-```mermaid
-flowchart TB
-  opaque["gbuffers (opaque)"] --> deferred["deferred"] --> translucent["gbuffers (translucent)"] --> composite["composite"] --> final["final"]
-```
+1. gbuffers (opaque)
+2. deferred
+3. gbuffers (translucent)
+4. composite
+5. final
 
 The g-buffer programs write to shared textures as Minecraft draws the scene. By the time `composite` runs, it can read those textures to apply effects like shadows and reflections.
 
-These programs are written in in **GLSL**. It works similar to C or C++ - with a few tweaks to make it specialized for shading! They run completely on the GPU, but are given data from Minecraft's game world via...
+These programs are written in **GLSL**. It works similar to C or C++ - with a few tweaks to make it specialized for shading! They run completely on the GPU, but are given data from Minecraft's game world via...
 
 ## Uniforms
 
@@ -99,7 +100,7 @@ A **uniform** is a variable that stays constant during the execution of `main`. 
 
 ```glsl
 uniform sampler2D gtexture; // the texture atlas for the entity
-uniform vec4 entityColor; // a tint to apply to the entity. This is used for e.g. the color of sheep's wool!
+uniform vec4 entityColor; // a tint to apply to the entity. This is used for e.g. the red flash when a mob gets hurt!
 ```
 
 Using uniforms, we can get information from the game world from the GPU. There are a LOT of uniforms we have on hand - click [here](https://shaders.properties/current/reference/uniforms/overview/) for a complete list.

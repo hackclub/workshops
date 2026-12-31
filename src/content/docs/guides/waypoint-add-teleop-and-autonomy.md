@@ -36,7 +36,7 @@ ros2 run teleop_twist_keyboard teleop_twist_keyboard \
   --ros-args -p speed:=0.08 -p turn:=0.35
 ```
 
-Press `k` to send a stop command. Releasing a key sends no message. If key repeat stops, the motor node's watchdog zeros the outputs after `command_timeout_s`. Check that on a stand before floor driving. Exit teleop with `Ctrl+C` before trying autonomy. If you want actual key-press and key-release events later, use the optional [event-based keyboard teleop guide](https://waypoint.hackclub.com/extras/event-based-keyboard-teleop/) after standard teleop works.
+Press `k` to send a stop command. Releasing a key sends no message. If key repeat stops, the motor node's watchdog zeros the outputs after `command_timeout_s`. Check that on a stand before floor driving. With the example motor settings, a turn of `0.35` rad/s asks for only about 6 percent output, so you may need to raise the turn speed in small steps on the stand before the wheels move. Exit teleop with `Ctrl+C` before trying autonomy. If you want actual key-press and key-release events later, use the optional [event-based keyboard teleop guide](https://waypoint.hackclub.com/extras/event-based-keyboard-teleop/) after standard teleop works.
 
 ## Design Your Autonomous Routine
 

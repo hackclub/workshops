@@ -375,7 +375,7 @@ def stretches(chance, threshold=0.4, width=1, min_seconds=3, max_gap=0):
     return [(start, end) for start, end in merged if end - start >= min_seconds]
 ```
 
-A stretch from second 8 to second 11 is seconds 8, 9 and 10. In `predict.py`, replace your `stretches` function with `from stretches import stretches` and call `stretches(chance, threshold=0.4, min_seconds=3)`.
+A stretch from second 8 to second 11 is seconds 8, 9 and 10. In `predict.py`, replace your `stretches` function with `from stretches import stretches` and call `stretches(model.predict_proba(seconds)[:, 1], threshold=0.4, min_seconds=3)`.
 
 ### Score yourself
 
@@ -523,7 +523,7 @@ On the real timelapses the first model scored about 0.34. This part has the idea
 
 ### Set up
 
-Install LightGBM with `python -m pip install lightgbm`. Save the helper as `better.py`. It reuses `cv.py`, and it trains on any table with one row per second:
+Install LightGBM with `python -m pip install lightgbm`. On a Mac, also run `brew install libomp`, which LightGBM needs. Save the helper as `better.py`. It reuses `cv.py`, and it trains on any table with one row per second:
 
 ```python
 import numpy as np
@@ -792,7 +792,7 @@ def frame_numbers(folder):
     return np.array(rows)
 ```
 
-`frame_numbers("test/frames/<id>")` gives one row per second. Train videos don't come with frames. Make them for the videos you want, with the FFmpeg command in [Start Caught Slacking](#start-caught-slacking) (step 5), run `frame_numbers` once on each, and `np.save` the results so you never redo it. Then stack them next to the `change` columns and train as in [Beat the baseline](#beat-the-baseline). Check that each table has the same number of rows as the corresponding labels.
+Pass it a folder of frames, like `frame_numbers("frames/<id>")`, and you get one row per second. The `train/` and `test/` folders from this guide don't hold any frames. Make them for the videos you want, with the FFmpeg command in [Start Caught Slacking](#start-caught-slacking) (step 5), run `frame_numbers` once on each, and `np.save` the results so you never redo it. Then stack them next to the `change` columns and train as in [Beat the baseline](#beat-the-baseline). Check that each table has the same number of rows as the corresponding labels.
 
 Try other things a frame can tell you: how much of it is dark (a dark-theme editor against a bright game), how many sharp edges it has (text), the color histogram.
 

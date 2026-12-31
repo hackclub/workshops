@@ -39,8 +39,7 @@ Stasis was a Hack Club program that has ended, so its points, tiers and prizes n
 - An Android phone or a computer with Bluetooth. An iPhone doesn't work here, because it can't use this kind of Bluetooth connection
 
 **Optional (for portability)**
-- Lithium Coin Battery (×2)
-- Battery Holder (×2)
+- A USB power bank and cable. The board gets its power through USB, and coin cells are too weak for an ESP32 with Bluetooth on
 
 ---
 

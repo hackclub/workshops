@@ -1300,7 +1300,7 @@ function frequency(pitch) {
 }
 
 function line() {
-  y = height / 2 + Number(vol_slider.value) * Math.sin(x * 2 * Math.PI * freq * (0.5 * noteCount));
+  y = height / 2 + (vol_slider.value / 100) * 40 * Math.sin(x * 2 * Math.PI * freq * (0.5 * noteCount));
   ctx.lineTo(x, y);
   ctx.strokeStyle = color_picker.value;
   ctx.stroke();

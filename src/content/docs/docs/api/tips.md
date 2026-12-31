@@ -9,11 +9,11 @@ Your program ran fine yesterday and today it throws an error you don't understan
 
 Many guides leave fields out, so check before you use them. `difficulty`, `time`, `minutes`, `ysws`, `program`, `source`, `license`, `lastChecked`, `thumbnail`, `slides` and `video` can all be `null`. `external` is `null` for every guide except the link guides. `minutes` is `null` when `time` is missing or can't be read as a length, so compare with `!== null` before you do any maths on it.
 
-`topics`, `languages`, `tags`, `credits` and `buildNext` are arrays, and they can be empty. Test them with `.includes()` or `.length`. A third of the guides have an empty `languages` list.
+`topics`, `languages`, `tags`, `credits` and `buildNext` are arrays, and they can be empty. Test them with `.includes()` or `.length`. About a quarter of the guides have an empty `languages` list.
 
 Here's the trap people hit most. Say you want guides of an hour or less, and you write `g.minutes <= 60`. In JavaScript, `null <= 60` is `true`, so a guide with no time sneaks in. The same filter in Python raises an error, because `None <= 60` isn't allowed. Check for `null` first in both.
 
-Then there's a rarer one. A `time` can be text that isn't a time at all. One guide has `"n/a"`, and its `minutes` is `null`. Show `time` to readers and sort on `minutes`, and the two won't clash.
+Then there's a rarer one. A `time` can be text that isn't a time at all. If a guide says `"a weekend"`, its `minutes` is `null`. Show `time` to readers and sort on `minutes`, and the two won't clash.
 
 Most guides have `unverified: true`. Does that mean they're wrong? No. It means nobody has put a `lastChecked` date on them yet. And a `license` other than the site's own is the licence the original source states, so read it before you reuse text or pictures.
 
@@ -28,7 +28,7 @@ Most guides have `unverified: true`. Does that mean they're wrong? No. It means 
 | An address without `.json`, or with a slash on the end | `404` |
 | A slug in capitals, like `/api/v1/topics/Hardware.json` | `404`. Slugs are lower case. |
 | `http://` instead of `https://` | A redirect to the `https://` address |
-| Anything but `GET` or `HEAD` | Not part of the API. The live host answers a `POST` with the same file and changes nothing. |
+| Anything but `GET` or `HEAD` | Not part of the API. It changes nothing. |
 
 The files are static, so there's no such thing as a bad request. A typo in the address is a 404, and that's the only error the server itself gives you. The rest come from your code or your network.
 
@@ -44,7 +44,7 @@ The files change when the site is rebuilt, which happens whenever a guide is add
 
 Keep a copy in your own app. Fetching `guides.json` when the app starts, or once a day, is plenty. [How fresh is the data](/docs/api/how-fresh-is-the-data/) has the details, including a script that downloads the big file only when something has changed.
 
-The live host asks caches to hold an API file for five minutes in the browser and an hour in a shared cache (`Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`). It also sends an `ETag` and a `Last-Modified`, so a cache can check cheaply whether a file changed.
+The live host asks caches to hold an API file for five minutes in the browser and an hour in a shared cache (`Cache-Control: public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`). It also sends an `ETag`, so a cache can check cheaply whether a file changed.
 
 ## From a web page
 

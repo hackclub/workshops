@@ -198,7 +198,7 @@ Explanation:
 - Add a `<script src="frontend.js"></script>` just before body ends
 
 <details>
-    <summary> This is how the `index.html` file should look now: </summary>
+    <summary> This is how the <code>index.html</code> file should look now: </summary>
 
 ```html
 <!DOCTYPE html>
@@ -382,7 +382,7 @@ socket.send(JSON.stringify({
 
 
 <details>
-    <summary> This is how your `index.ts` file should look now: </summary>
+    <summary> This is how your <code>index.ts</code> file should look now: </summary>
 
 ```ts title="index.ts"
 let users: WebSocket[] = []
@@ -471,7 +471,7 @@ addMessages(msg.data)
 ```
 
 <details>
-    <summary> Here's how `frontend.js` should look now </summary>
+    <summary> Here's how <code>frontend.js</code> should look now </summary>
 
 ```js
 let ws

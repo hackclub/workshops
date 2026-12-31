@@ -219,7 +219,7 @@ Based on our iterations through the teaching process, we found that it was signi
 
 ### Dealing with Instructor Conflicts
 
-There are instances where instructors will do things that require a stern talk. In this case, the leader of the camp should discuss this gently with them, and if that is not enough, your teacher advisor or other adult figure can step in. Be aware of your surroundings and mannerisms; you don't want to students to see this conflict.
+There are instances where instructors will do things that require a stern talk. In this case, the leader of the camp should discuss this gently with them, and if that is not enough, your teacher advisor or other adult figure can step in. Be aware of your surroundings and mannerisms; you don't want students to see this conflict.
 
 ## Sample Schedule
 
@@ -229,7 +229,7 @@ An important distinction is that we always had one outdoor break every single da
 
 What's not shown on the schedule is that we gave snacks to student 1-2 times a day, typically before and after the break.
 
-We also always had people checking students in and out. Students would grab their name tags at check-in, and we'd take the name tags back after their checked out to do head counts and make sure that students didn't lose their name tag between days.
+We also always had people checking students in and out. Students would grab their name tags at check-in, and we'd take the name tags back after they checked out to do head counts and make sure that students didn't lose their name tag between days.
 
 ### Brief Timeline
 

@@ -11,7 +11,7 @@ license: MIT
 ysws: waypoint
 topics: ["Hardware", "Terminal"]
 category: "Robotics"
-order: 2
+order: 3
 languages: [Bash, Python]
 difficulty: intermediate
 time: "1 hour"
@@ -182,7 +182,7 @@ source install/setup.bash
 
 The first source loads the ROS 2 underlay for the current terminal. The second loads your workspace overlay, which tells this terminal about the package you just built. Run both commands again in each fresh terminal.
 
-colcon creates build/, install/, and log/. The install/ folder is the built workspace ROS uses. --symlink-install makes Python edits faster to iterate on while you write the package.
+colcon creates build/, install/, and log/. The install/ folder is the built workspace ROS uses. `--symlink-install` makes Python edits faster to iterate on while you write the package.
 
 ## Check that ROS can find it
 

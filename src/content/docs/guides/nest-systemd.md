@@ -45,5 +45,5 @@ RestartSec=5
 WantedBy=multi-user.target
 ```
 
-1. Enable and start your project using `systemctl enable --now cool-slack-bot.service`, then check if it's running with `systemctl status cool-slack-bot.service`.
-1. If you need to view the latest logs for the service, use `journalctl -eu cool-slack-bot.service`.
+4. Enable and start your project using `systemctl enable --now cool-slack-bot.service`, then check if it's running with `systemctl status cool-slack-bot.service`.
+5. If you need to view the latest logs for the service, use `journalctl -eu cool-slack-bot.service`.

@@ -3,6 +3,7 @@ title: Hackatime Extension
 description: "Build an editor extension that tracks your coding time for Hackatime."
 topics: ["Tools"]
 category: "Software"
+languages: ["TypeScript"]
 difficulty: advanced
 time: "1.5 hours"
 source: https://github.com/hackclub/ship/blob/main/content/docs/extenstions/hackatime.mdx

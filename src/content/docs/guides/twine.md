@@ -42,7 +42,7 @@ You should see your opening lines. Close the preview tab to return to the story 
 
 ## Adding new passages
 
-So far, our story is pretty simple: It's just one passage! For this to be an adventure, we're probably going to want a bit more. Thankfully, this is pretty easy to do in Twine. This is also going to be the first we use what's called "syntax", which refers to special instructions that computer programs use to understand what you want to do.
+So far, our story is pretty simple: It's just one passage! For this to be an adventure, we're probably going to want a bit more. Thankfully, this is pretty easy to do in Twine. This is also going to be the first time we use what's called "syntax", which refers to special instructions that computer programs use to understand what you want to do.
 
 Let's open up our first passage again by double clicking on it. So far, we've written about the #meta channel on Slack. Let's add a link to the #random channel. To create a new passage, it's pretty simple: With a special syntax, we tell Twine what the title of our new passage is. Our new passage is going to be called "random". We'll create a couple of blank lines in the editor, and then enter this: `[[random]]`.
 
@@ -105,7 +105,7 @@ A [Harlowe macro](https://twine2.neocities.org/#markup_macro) can change text wh
 
 Let's break down this syntax into two parts:
 
-- `(color: red + white)` - We start with a regular bracket, and then type out the word `color`, followed the colon. This is the macro call, which tells Twine that we want to do. After the colon, we put our color. In their case, they've highlighted that Twine will combine colors if you use a `+` symbol in between color names, so you can have a wide range of colors. We'll experiment with that in a second. After the last color, we put a closing bracket, to show we've finished the macro call.
+- `(color: red + white)` - We start with a regular bracket, and then type out the word `color`, followed by a colon. This is the macro call, which tells Twine what we want to do. After the colon, we put our color. In their case, they've highlighted that Twine will combine colors if you use a `+` symbol in between color names, so you can have a wide range of colors. We'll experiment with that in a second. After the last color, we put a closing bracket, to show we've finished the macro call.
 - `[Pink]` After that, there's a single square bracket, followed by the word "Pink", and then a closing square bracket. This is the text we want Twine to color, which in this case is `red + white`, which makes pink. Any amount of text can go in-between the opening and closing square brackets. Let's add this to our story:
 
 ![Passage editor with color macro](https://cdn.hackclub.com/01a28ff2-5aff-7ed5-a893-d2e22e123ae1/6editor-5.png)

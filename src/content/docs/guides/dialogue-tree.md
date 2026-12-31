@@ -82,8 +82,8 @@ public class Choice
 }
 ```
 
-- Each "Choice" object to have a "answer" string that will be displayed when they are gone to on the dialogue tree.
-- Each "Choice" object will also have a list of other connecting choices and a list of strings that will be displayed when the respective choice is chosen.
+- Each "Choice" object will have an "answer" string that will be displayed when they are gone to on the dialogue tree.
+- Each "Choice" object will also have a list of other connecting choices and a list of strings, which are the options shown to the user, one for each connecting choice.
 - Don't worry if this seems confusing! It will make more sense later on.
 
 ### Constructor
@@ -214,14 +214,14 @@ Choice choice2 = new Choice("You go further in.");
 Choice choice3 = new Choice("You exit the cave and walk away.");
 ```
 
-First, we create these three choices. Every choice has the connection string that displays when the choice is picked.
+First, we create these three choices. Every choice has the answer string that displays when the choice is picked.
 
 ```csharp
 Connect(choice1, choice2, "Explore.");
 Connect(choice1, choice3, "Leave.");
 ```
 
-The string in `choice1` is displayed, and then the user is prompted with two choices: Explore or Leave. When a choice is picked, the connecting string is displayed. So, if the user picks Explore, the `choice2` string of going further in is displayed. What we are doing here is creating choices and connecting them.
+The string in `choice1` is displayed, and then the user is prompted with two choices: Explore or Leave. When a choice is picked, the string of the choice it leads to is displayed. So, if the user picks Explore, the `choice2` string of going further in is displayed. What we are doing here is creating choices and connecting them.
 
 ```csharp
 Choice choice4 = new Choice("There is ancient text written on the wall!");
@@ -466,7 +466,7 @@ public class Choice
 
 ## Hacking
 
-The fun doesn't stop here! Here are some ways you can expand on this proejct:
+The fun doesn't stop here! Here are some ways you can expand on this project:
 
 - Make Certain Paths Hidden
 - Add Color to the Text

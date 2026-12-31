@@ -26,7 +26,7 @@ The **XIAO ESP32-C3** is a tiny computer called a microcontroller (MCU). It runs
 
 ## Add the XIAO
 
-Press **A** to open the symbol library and search for `XIAO-ESP32-C3`. Click it, then click anywhere on the sheet to place it.
+Press **A** to open the symbol library and search for `XIAO-ESP32-C3`. The part from our library is listed as `XIAO-ESP32-C3-SMD`. Click it, then click anywhere on the sheet to place it.
 
 ![The XIAO-ESP32-C3 placed on the schematic sheet.](https://cdn.hackclub.com/01a28fe5-4d57-79b2-8bda-32b1de3f9790/schematic-xiao.png)
 
@@ -101,7 +101,7 @@ Press **W** to start drawing wires:
 
 Press **A** and search for `Battery_Cell` in the symbol library. Click it, then place it to the right of the XIAO.
 
-The XIAO has built-in charging for a single 3.7 V LiPo cell. Check the + and − contacts against [Seeed's battery diagram](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/#battery-usage) before connecting the battery. This lets the board run wirelessly, and it charges the battery automatically whenever you plug in USB-C!
+The XIAO has built-in charging for a single 3.7 V LiPo cell. Check the + and − contacts against [Seeed's battery diagram](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/#battery-usage) before connecting the battery. Use a cell with a built-in protection circuit, unplug USB first and never let the two battery wires touch. The battery lets the board run wirelessly, and it charges the battery automatically whenever you plug in USB-C!
 
 Press **W** to start drawing wires:
 

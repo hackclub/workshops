@@ -115,7 +115,7 @@ A 2.8" module draws about 55-60 mA, mostly backlight, so one screen is fine from
 
 For touch, some resistive touch layers give you 4 raw pads (X+, X-, Y+, Y-) to read with analog pins. Others add an XPT2046 chip on the same SPI bus, with its own chip-select pin (`T_CS`). TFT_eSPI supports it via `TOUCH_CS`.
 
-- Microcontroller: `MCU_Module:RaspberryPi_Pico` is built into KiCad. XIAO symbols aren't, so use the one from your program's care package (Starbie's has the XIAO ESP32-C3).
+- Microcontroller: `MCU_Module:RaspberryPi_Pico` is built into KiCad. XIAO symbols aren't, so add Seeed's [OPL KiCad library](https://github.com/Seeed-Studio/OPL_Kicad_Library), or use the one from your program's care package (Starbie's has the XIAO ESP32-C3).
 - Screen: `Connector_Generic:Conn_01x08` for an 8-pin module. Label each pin with the text tool, **in the exact order shown on your module's listing or datasheet**. Pin orders differ between sellers.
 - Press `L` and add net labels (`TFT_SCK`, `TFT_MOSI`, `TFT_CS`, `TFT_DC`, `TFT_RST`, `TFT_BL`) on both the connector and the microcontroller. Same name means connected.
 - Press `P` for power: `+3V3` on VCC, `GND` on GND. Power points up, ground points down.

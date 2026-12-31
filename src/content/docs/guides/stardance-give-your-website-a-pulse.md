@@ -36,7 +36,7 @@ i have divided this guide into small stages so nothing gets tangled.
 
 vite gives us a local server that refreshes when we edit the page, then bundles the files for github pages. anything we send to the browser is public, including [vite variables](https://vite.dev/guide/env-and-mode) with a `VITE_` prefix. even a github secret gets exposed if you build it into your javascript.
 
-we'll use NASA's public [`DEMO_KEY`](https://github.com/nasa/apod-api) for this experiment. it's shared and rate limited. keep personal keys on a backend you control.
+NASA's [picture of the day API](https://github.com/nasa/apod-api) doesn't need a key. if you use an API that does, keep the key on a backend you control.
 
 ## Project Setup
 
@@ -136,10 +136,10 @@ start `src/main.js` with these lines. the import connects our stylesheet. we'll 
 
 ```javascript
 import "./style.css";
-const API_KEY = "DEMO_KEY";
+const COUNT = 1;
 ```
 
-if the shared key hits its limit or NASA returns an error, jump to [the complete code](#the-complete-code) and use the sample to try the same layout tasks.
+`COUNT` is how many pictures we ask for. if NASA returns an error, jump to [the complete code](#the-complete-code) and use the sample to try the same layout tasks.
 
 ### show something while loading
 
@@ -159,10 +159,10 @@ document.querySelector("#app").innerHTML = "<p>loading...</p>";
 `fetch` makes a network request to the nasa api in the background.
 
 ```javascript
-fetch(`https://api.nasa.gov/planetary/apod?api_key=${API_KEY}`)
+fetch(`https://science.nasa.gov/wp-json/wp/v2/apod-basic?per_page=${COUNT}`)
 ```
 
-notice the backticks instead of quotes. that’s because we’re embedding `${API_KEY}` inside the url. the `${}` syntax replaces the variable with its actual value at runtime.
+notice the backticks instead of quotes. that’s because we’re embedding `${COUNT}` inside the url. the `${}` syntax replaces the variable with its actual value at runtime.
 
 for example:
 
@@ -192,32 +192,35 @@ once you have tried, here is how it works:
 
 now you actually have the data in your hands. but before i show you what to do with it, here is a task:
 
-**task 4:** you have `data` available now, which is the object nasa sent back. how do you think you would display just the title on the page? remember what you learned in task 2 about `innerHTML`. give it a try before moving on.
+**task 4:** you have `data` available now, which is the picture nasa sent back. how do you think you would display just the title on the page? remember what you learned in task 2 about `innerHTML`. give it a try before moving on.
 
 chain this onto the previous `.then` in `main.js`, then open your browser console to see what NASA sent back.
 
 ```javascript
-.then(data => {
+.then(([data]) => {
     console.log(data);
 })
 ```
 
+nasa sends a list of pictures, even when you ask for one. the square brackets in `([data])` take the first one out.
+
 > **note:** these `.then()` blocks cannot float around by themselves. they must be chained directly onto the back of your `fetch()` statement like a continuous pipeline as shown in the complete code
 
-you will see fields like `data.title`, `data.url`, `data.explanation`, and `data.media_type`. it should look something like this:
+you will see fields like `data.title`, `data.hdurl`, `data.explanation`, and `data.media_type`. it should look something like this (NASA has added a few fields since this screenshot):
 
 ![The data from the API in the browser's console](https://cdn.hackclub.com/019e7aa7-7d36-769a-85c8-bd3b7f5c1100/2026-05-25%20(6).png)  
 the fields we care about are:
 
 -   `data.title`: the name of today’s image
--   `data.url`: the image or video URL
--   `data.explanation`: the description
+-   `data.hdurl`: the image URL
+-   `data.url`: the web page about it
+-   `data.explanation`: the description, written in HTML
 -   `data.media_type`: tells us if it’s `"image"` or `"video"`
 
 **task 5:** replace the last `.then` with this. `textContent` treats the title as plain text, even if it includes characters like `<`.
 
 ```javascript
-.then(data => {
+.then(([data]) => {
   document.querySelector("#app").textContent = data.title;
 })
 ```
@@ -227,11 +230,11 @@ the fields we care about are:
 **task 6:** try creating an `h1`, an `img` and a `p` inside the same callback. use `document.createElement`, set the image's `src` and give the paragraph some text.
 
 ```javascript
-.then(data => {
+.then(([data]) => {
   const heading = document.createElement("h1");
   heading.textContent = data.title;
   const image = document.createElement("img");
-  image.src = data.url;
+  image.src = data.hdurl;
   image.alt = data.title;
   const caption = document.createElement("p");
   caption.textContent = data.explanation;
@@ -239,11 +242,11 @@ the fields we care about are:
 })
 ```
 
-the image might be huge right now. we'll fix that with css.
+the image might be huge right now. we'll fix that with css. you'll also see tags like `<a>` in the explanation. the complete code turns them into plain text.
 
 ### handle image or video
 
-NASA sometimes sends a link to a video player. an `img` can't display that, and a player page won't work as a video file either. check `data.media_type` and make a link for videos. keep the heading, media and explanation together by calling `replaceChildren` once at the end.
+sometimes the picture of the day is a video. an `img` can't display that. check `data.media_type` and link to NASA's page (`data.url`) for videos. keep the heading, media and explanation together by calling `replaceChildren` once at the end.
 
 ### handle errors
 
@@ -256,7 +259,7 @@ replace everything in `src/main.js` with this. if you've got this far, take a si
 ```javascript
 import "./style.css";
 
-const API_KEY = "DEMO_KEY";
+const COUNT = 1;
 const app = document.querySelector("#app");
 const sample = {
   title: "Practice view: a crescent moon",
@@ -264,18 +267,22 @@ const sample = {
   explanation: "This is a CSS sketch. Try loading the page again later for NASA’s picture."
 };
 
+function plainText(html) {
+  return new DOMParser().parseFromString(html, "text/html").body.textContent;
+}
+
 function show(data) {
   const heading = document.createElement("h1");
   heading.textContent = data.title;
   const caption = document.createElement("p");
-  caption.textContent = data.explanation;
+  caption.textContent = plainText(data.explanation);
 
   let media;
   if (data.media_type === "sample") {
     media = document.createElement("div");
     media.className = "moon";
   } else {
-    const url = new URL(data.url);
+    const url = new URL(data.media_type === "image" ? data.hdurl : data.url);
     if (url.protocol !== "https:") throw new Error("Expected an HTTPS link");
     if (data.media_type === "image") {
       media = document.createElement("img");
@@ -292,12 +299,12 @@ function show(data) {
 }
 
 app.textContent = "loading...";
-fetch(`https://api.nasa.gov/planetary/apod?api_key=${API_KEY}`)
+fetch(`https://science.nasa.gov/wp-json/wp/v2/apod-basic?per_page=${COUNT}`)
   .then(response => {
     if (!response.ok) throw new Error(`NASA returned ${response.status}`);
     return response.json();
   })
-  .then(show)
+  .then(([data]) => show(data))
   .catch(error => {
     console.warn(error);
     show(sample);
@@ -545,7 +552,7 @@ go to the actions tab on github and watch it run. when you see a green checkmark
 | error | cause | fix |
 | --- | --- | --- |
 | `cannot set properties of null` | `querySelector` found nothing | make sure `<div id="app">` exists in `index.html` and the script tag is below it in `<body>` |
-| you see the practice moon instead of NASA's picture | the request to NASA failed, often because too many people use `DEMO_KEY` at once | open the console to read the reason, then try again later |
+| you see the practice moon instead of NASA's picture | the request to NASA failed | open the console to read the reason, then try again later |
 | blank page | a typo in `main.js` stops everything | open the console. it names the file and the line |
 | still seeing vite demo page | old scaffold code still in `main.js` or `style.css` | select all and replace completely |
 | 404 on github pages | wrong base path in `vite.config.js` | make sure `base` matches your exact repo name |

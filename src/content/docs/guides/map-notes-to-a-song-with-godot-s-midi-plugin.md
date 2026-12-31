@@ -9,6 +9,7 @@ license: none
 ysws: shredder
 topics: [Games]
 category: "Music and sound"
+languages: ["GDScript"]
 difficulty: intermediate
 time: "2-3 hours"
 imported: true

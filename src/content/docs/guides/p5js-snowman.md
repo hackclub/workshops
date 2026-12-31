@@ -292,7 +292,7 @@ if (keyIsDown("Space")) {
 }
 ```
 
-(Want to use a different key? Take a look at the [KeyboardEvent.key](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_key_values) list!)
+(Want to use a different key? Take a look at the [KeyboardEvent.code](https://developer.mozilla.org/en-US/docs/Web/API/UI_Events/Keyboard_event_code_values) list!)
 
 For the smiley face, turn that smiley face into a frown by setting its start and stop values to `PI` and `TWO_PI` for the upper half of the ellipse.
 

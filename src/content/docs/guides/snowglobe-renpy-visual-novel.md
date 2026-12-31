@@ -232,8 +232,8 @@ The base of your text adventure works, now it's your story to shape. Here are so
 
 1. More choices, add a second menu inside one of your endings to branch even further.
 2. More characters, define another Character the same way you defined Eileen, using a different letter.
-3. Music, play music "file.mp3" at the top of a label plays a song in the background.
-4. A point system, default points = 0 near the top, then $ points += 1 inside a choice, then later check if points > 2: to react to how the player has been playing.
+3. Music, `play music "file.mp3"` at the top of a label plays a song in the background.
+4. A point system, `default points = 0` near the top, then `$ points += 1` inside a choice, then later check `if points > 2:` to react to how the player has been playing.
 5. Your own art, drop a picture into the images folder and show it by its filename, no drawing skills required if you find free art online (just make sure you're allowed to use it).
 
 ### Draw or Find Art

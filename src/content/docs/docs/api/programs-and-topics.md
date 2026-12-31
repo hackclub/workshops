@@ -48,7 +48,7 @@ How do you get a program's guides? You can look each `guideSlugs` entry up in `g
 
 ### Things that look odd
 
-A running program can still have `guideCount: 0`. Advent is one right now. A program page exists, but no guides are listed under it yet. Check the count before you show a list that might be empty.
+A running program can still have `guideCount: 0`. Molten is one right now. Its page exists, but its guides are on its own site. Check the count before you show a list that might be empty.
 
 Most programs leave `submit` and `help` empty. They're there for the programs that fill them in. Don't build something that needs either one to exist.
 
@@ -66,14 +66,14 @@ Every topic in `topics.json` and `topics/{slug}.json` has `slug`, `name`, `descr
   "name": "CAD",
   "description": "Design parts and cases, then print or cut them.",
   "url": "https://workshops.hackclub.com/?topic=CAD",
-  "guideCount": 11,
-  "guideSlugs": ["guides/3d-armory", "guides/bakebuild", "..."]
+  "guideCount": 16,
+  "guideSlugs": ["guides/3d-armory", "guides/3d-club-village", "..."]
 }
 ```
 
-Not every topic has a description. One that isn't in the site's own topic list, like APIs or Writing, comes back with an empty string. Topics come in the order the home page shows them, with the unlisted ones last.
+A topic that isn't in the site's own topic list comes back with an empty string for its description. Topics come in the order the home page shows them, with the unlisted ones last.
 
-A topic is every topic any guide uses, so a topic with only one or two guides still gets an entry. The home page leaves a few small ones off its tabs, but the API doesn't. So the list can be longer than the tabs you see.
+A topic is every topic any guide uses, so a topic with only one or two guides still gets an entry. The home page gives no tab to a topic that is never a guide's main one, but the API lists it. So the list can be longer than the tabs you see.
 
 ## Search index
 

@@ -18,7 +18,7 @@ changed: improved
 
 # 6502
 
-If you're new to assembly, it's worth going through the [guide](/guides/some-assembly-required-how-a-cpu-works/) first before exploring this section. The 6502 was developed by MOS Technology and it powered a number of computers like the Apple 2 and Nintendo Entertainment System (NES). It was released significantly cheaper than its competitors (back in 1975) and has helped drive the computer evolution. Although you don't need to learn 6502 to code, it is pretty cool to see what happens "under the hood". If you want to, you can even write games for the [NES](https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System)!
+If you're new to assembly, it's worth going through the [guide](/guides/some-assembly-required-how-a-cpu-works/) first before exploring this section. The 6502 was developed by MOS Technology and it powered a number of computers like the Apple 2 and Nintendo Entertainment System (NES). It was released significantly cheaper than its competitors (back in 1975) and has helped drive the computer evolution. Although you don't need to learn 6502 to code, it is pretty cool to see what happens "under the hood". If you want to, you can even write games for the [NES](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System)!
 
 I also highly recommend taking some time to go through the [Easy 6502 Guide](https://skilldrick.github.io/easy6502/) by [@skilldrick](https://twitter.com/skilldrick). It took me about 6 hours to complete all the exercises and understand the concepts, but you can definitely go through it in less time.
 
@@ -78,7 +78,7 @@ The 6502 processor has over 50 instructions that are either arithmetic in nature
 
 | Instruction | Description                                                                       |
 |-------------|-----------------------------------------------------------------------------------|
-| LDX         | Adding argument to Register X (LDA would go to Register A and LDY for Register Y) |
+| LDX         | Load argument into Register X (LDA would go to Register A and LDY for Register Y) |
 | STX *       | Store data at Register X to memory address * (STY for Y and STA for A)            |
 | CPX         | Compare argument with data in Register X (CPY for Y and CMP for A)                |
 | INC         | Increment argument by 1 (INX and INY increment Register X and Y by 1)             |
@@ -128,7 +128,7 @@ Being able to load values to registers is no use if you cannot use that data lat
 ```
 ADC #$02
 ```
-_Adds the number $02(=2) to the value at Register A. Note: This instruction can only be performed to data in Register A, not Register X or Y._
+_Adds the number $02(=2) to the value at Register A. It also adds the carry flag, so run `CLC` (clear carry) first to add exactly 2. Note: This instruction can only be performed to data in Register A, not Register X or Y._
 
 **Subtraction**
 ```
@@ -138,7 +138,7 @@ SBC #$01
 <summary><i>What do you think this does?</i></summary>
 
 <br />
-<i>Subtracts the number $01(=1) from value in Register A. Note: This instruction can only be performed to data in Register A, not Register X or Y.</i>
+<i>Subtracts the number $01(=1) from value in Register A. Run <code>SEC</code> (set carry) first, or it subtracts one more. Note: This instruction can only be performed to data in Register A, not Register X or Y.</i>
 
 </details>
 
@@ -375,7 +375,7 @@ We also need a processor that actually understands the instructions given. We ca
 
 <p align="center">
   <br />
-  <video width="460" height="300" src="https://cdn.hackclub.com/019c2065-edc0-75c4-b306-6e28cf96b758/video.mp4">
+  <video controls width="460" height="300" src="https://cdn.hackclub.com/019c2065-edc0-75c4-b306-6e28cf96b758/video.mp4">
   <br />
 </p>
 <br />
@@ -474,7 +474,7 @@ _Links that I found helpful when learning this_
 - https://skilldrick.github.io/easy6502/ (easy to learn guide)
 - https://www.youtube.com/watch?v=yEiNs7pKNh8 (source for the introduction section)
 - https://en.wikibooks.org/wiki/6502_Assembly
-- https://www.masswerk.at/6502/6502_instruction_set.htm (instruction set)
+- https://www.masswerk.at/6502/6502_instruction_set.html (instruction set)
 - https://codeburst.io/an-introduction-to-6502-assembly-and-low-level-programming-7c11fa6b9cb9
 
 Other Code Examples

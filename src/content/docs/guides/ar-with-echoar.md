@@ -210,7 +210,7 @@ Now that you have downloaded your model, add the file to your project and give i
 
 ## Finished Product
 
-Voila!! You finished! If you are a little confused with something, please feel free to dm me on the HackClub Slack, `@aadit`.
+Voila!! You finished! If you are a little confused with something, please feel free to dm me on the Hack Club Slack, `@aadit`.
 
 ![Congratulations image](https://cdn.hackclub.com/01a2b5be-748b-78fd-92c2-a3d9591ef6dd/0unknown.png)
 

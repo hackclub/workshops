@@ -10,6 +10,7 @@ ysws: forge
 topics: ["PCB", "Hardware"]
 category: "Boards to build"
 tags: ["rp2040", "lora"]
+languages: ["C++"]
 difficulty: advanced
 time: "6-8 hours"
 imported: true

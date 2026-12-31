@@ -81,7 +81,7 @@ Without Docker, copy the command for your system and run it. It installs the tun
 
 ### With Docker instead
 
-I would highly recommend using Docker if you plan to run more than one tunnel on your computer. Install it for [Mac](https://docs.docker.com/desktop/setup/install/mac-install/), [Windows](https://docs.docker.com/desktop/setup/install/windows-install/), or [Linux](https://docs.docker.com/desktop/setup/install/linux/).
+I would highly recommend using Docker if you plan to run more than one tunnel on your computer. Install it for [Mac](https://docs.docker.com/desktop/setup/install/mac-install/), [Windows](https://docs.docker.com/desktop/setup/install/windows-install/), or [Linux](https://docs.docker.com/engine/install/).
 
 The setup command Cloudflare provides for Docker looks something like this:
 

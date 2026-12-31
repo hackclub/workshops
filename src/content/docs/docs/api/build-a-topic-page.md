@@ -172,7 +172,7 @@ for (const t of topics.topics) {
 console.log(`Saved ${topics.topics.length} topics into the api folder`);
 ```
 
-Run `node copy-api.mjs`. You should see `Saved 11 topics into the api folder`, or however many topics there are, and an `api` folder of about 450 KB. Then change one line in `learn.html`:
+Run `node copy-api.mjs`. You should see `Saved 11 topics into the api folder`, or however many topics there are, and an `api` folder of roughly half a megabyte. Then change one line in `learn.html`:
 
 ```js
   const API = './api';

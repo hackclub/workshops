@@ -16,7 +16,7 @@ Vamos construir algo semelhante a isso. 👇
 
 ![App de Tarefas Final](https://cdn.hackclub.com/019c258c-156e-7069-bf45-453ad59a823c/0todo_app.png)
 
-Este workshop deve levar cerca de uma hora para ser concluído.
+Este workshop deve levar cerca de duas horas para ser concluído.
 
 ## Pré-requisitos
 

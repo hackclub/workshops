@@ -113,6 +113,8 @@ Here’s how the six parts fit together.
 
     This is the scary part. Be humble, and show that you respect their time! Be clear on what you want to ask [I asked for some career advice -> an hour for lunch]. They are doing you a favor and you should be accommodating to that [be flexible schedule-wise].
 
+    A video call or a visit to a club meeting is the safest way to talk to someone you don't know yet. Tell a parent or guardian before you meet anyone in person, meet somewhere public and bring a trusted adult.
+
 ---
 
 6. **The Closer**  

@@ -270,11 +270,11 @@ while gameStart == "yes":
     typewriter("What would you like for your toppings? Potatoes or Champignon Mushrooms")
 
     pizza_choice = input("Please choose one > ")
-    pop.play()
 
     if pizza_choice == "Potatoes":
         print("You chose " + pizza_choice + "! That's delicious! Coming right up!")
         add_points(30)
+        pop.play()
         print_points()
 
     elif pizza_choice == "Champignon Mushrooms":
@@ -641,5 +641,5 @@ There are plenty of amazing YouTube videos to learn more about programming with 
 
 The [Python documentation](https://docs.python.org/3/tutorial/) can also play a great role in your exploration.
 
-Feeling stuck? Want new challenges or prompts? Head on over to HackClub's Slack where you can connect with a wonderful community of
+Feeling stuck? Want new challenges or prompts? Head on over to Hack Club's Slack where you can connect with a wonderful community of
 creators and get feedback and help!

@@ -40,7 +40,7 @@ This is a simple project that connects a DHT22 sensor to an Arduino Uno, so you 
 
 ## The Arduino Sketch
 
-Before you upload the sketch, install the **DHT sensor library** by Adafruit in the Arduino IDE: open **Sketch > Include Library > Manage Libraries**, search for `DHT sensor library`, and click **Install**. This provides the `DHT.h` header the sketch includes.
+Before you upload the sketch, install the **DHT sensor library** by Adafruit in the Arduino IDE: open **Sketch > Include Library > Manage Libraries**, search for `DHT sensor library`, and click **Install**. If it asks about missing dependencies, choose **Install All**, because the library needs `Adafruit Unified Sensor` too. This provides the `DHT.h` header the sketch includes.
 
 Then make a new sketch and paste this in:
 

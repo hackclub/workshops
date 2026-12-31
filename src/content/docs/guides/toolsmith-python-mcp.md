@@ -41,6 +41,8 @@ Install FastMCP, which makes building MCP servers much easier, and `requests`, w
 pip install fastmcp requests
 ```
 
+If `pip` isn't found or says the environment is externally managed, [make a virtual environment](/docs/place-to-code/#add-a-package) and run the command in there.
+
 I'm going to call my project `mcp-weather-server`.
 
 > If `python3` doesn't work on your system, try `python`. On some systems, both commands point to the same Python installation.
@@ -144,7 +146,7 @@ if __name__ == "__main__":
 
 ## Test it in the inspector
 
-MCP comes with a really cool inspector. It's free and needs no account, but it needs [Node.js](https://nodejs.org/). To run it, enter the following command:
+MCP comes with a really cool inspector. It's free and needs no account, but it needs the newest LTS version of [Node.js](https://nodejs.org/). To run it, enter the following command:
 
 ```bash
 npx @modelcontextprotocol/inspector python3 mcp_weather_server.py
@@ -152,9 +154,9 @@ npx @modelcontextprotocol/inspector python3 mcp_weather_server.py
 
 It opens in your browser, or shows you an address to open. Then:
 
-1. Click **Connect**.
-2. Open the **Tools** tab and click **List Tools**. Your `get_weather` tool shows up.
-3. Click it, type a city like Berlin and click **Run Tool**.
+1. Turn on the switch on your server's card to connect.
+2. Open the **Tools** tab. Your `get_weather` tool shows up.
+3. Click it, type a city like Berlin and click **Execute Tool**.
 
 - [ ] You see the weather for your city as text, with things like `temp_C` in it.
 
@@ -164,7 +166,7 @@ It opens in your browser, or shows you an address to open. Then:
 
 You can skip this part if the inspector showed you the weather. Your tool works. Claude accounts are only for people who are 18 or older, so use another app that supports MCP if you're younger.
 
-FastMCP makes it incredibly easy to install your server in Claude Desktop. Just run this single command:
+FastMCP makes it incredibly easy to install your server in Claude Desktop. First [install uv](https://docs.astral.sh/uv/getting-started/installation/), which Claude Desktop uses to run your server (on a Mac, use `brew install uv` so Claude Desktop can find it). Then run this single command:
 
 ```bash
 fastmcp install claude-desktop mcp_weather_server.py --with requests

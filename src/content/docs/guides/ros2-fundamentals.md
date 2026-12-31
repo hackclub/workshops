@@ -11,7 +11,7 @@ license: MIT
 ysws: waypoint
 topics: ["Hardware", "Terminal"]
 category: "Robotics"
-order: 3
+order: 2
 languages: [Bash, Python]
 difficulty: intermediate
 time: "1 hour"
@@ -40,7 +40,7 @@ Expected results:
 
 - printenv ROS_DISTRO prints jazzy.
 - which ros2 prints a path ending in ros2.
-- ros2 --help lists command groups such as node, topic, interface, and run.
+- `ros2 --help` lists command groups such as node, topic, interface, and run.
 
 The source command changes the current shell. It does not install new files or affect terminals that are already open. /opt/ros/jazzy/setup.bash is the ROS 2 underlay: the installed ROS system that a workspace can build on top of.
 

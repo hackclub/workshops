@@ -37,7 +37,7 @@ There are many different assembly languages, depending on the processor you want
 
 - **Z80** is another one you might know - remember those TI-8X calculators you may have used in school? Well, to program those, you'd use the Z80 assembly language!
 
-- **RISC-V** is a simpler assembly language, made for educational and research purposes. RISC stands for "Reduced Instruction Set Compiler". Its goal is to use a smaller instruction set than most other assembly languages.
+- **RISC-V** is a simpler assembly language, made for educational and research purposes. RISC stands for "Reduced Instruction Set Computer". Its goal is to use a smaller instruction set than most other assembly languages.
 
 Given that the processor on my MacBook Pro is an Intel X86 64 bit processor, I will be using **X86-64** assembly code to demonstrate assembly concepts. These concepts will translate across different assembly languages.
 
@@ -117,7 +117,7 @@ This is done with the [ASCII table](https://www.asciitable.com/)!
 
 In order to represent those ASCII numbers in just `0`s and `1`s, we have to convert our base 10 number (let's say we're working with `A`, which maps to `65` on the ASCII table) into a base 2 number (`01000001`). We have to represent this number in binary because, as we learned earlier, computer data is represented physically by electrical signals being on or off, which maps directly to `1`s and `0`s.
 
-Our ASCII table goes up to the number 255. In binary, `11111111` is 255. So 8 bits covers all of the ASCII characters!
+ASCII goes up to the number 127, and extended versions of the table go up to 255. In binary, `11111111` is 255. So 8 bits covers all of the ASCII characters!
 
 _Note: For more information on number systems and converting to binary, see [the math section](/guides/some-assembly-required-math/#the-math-section), but for now it's totally fine to hand wave this part!_
 
@@ -155,7 +155,7 @@ The data saved in registers are:
 1. Letters (`"M"`)
 1. Memory addresses (`0x12345678`)
 
-The computer stores those numbers as [bits](/guides/some-assembly-required-writing-code/), and the amount of bits a register can hold depends on the processor.
+The computer stores those numbers as [bits](#data), and the amount of bits a register can hold depends on the processor.
 
 Have you heard of **32-bit** or **64-bit**? That's referring to the size of the registers in the processor! So a 64-bit processor has twice the room in a single register as 32-bit processors, which looks like:
 
@@ -169,9 +169,9 @@ Whereas 32 bit would be:
 00001010111110000110001101010001
 ```
 
-64-bit registers can hold a number up to a whopping $18,446,744,073,709,551,615$.
+64-bit registers can hold a number up to a whopping 18,446,744,073,709,551,615.
 
-32-bit, on the other hand, can hold up to the number $4,294,967,295$.
+32-bit, on the other hand, can hold up to the number 4,294,967,295.
 
 That's **18 quintillion** vs. **4 billion**. Quite a difference, eh?
 
@@ -408,22 +408,22 @@ Now that we have some basic math under our belt, let's try to map a real equatio
 </p>
 <p align="center">
   <span>
-    $y = mx + b$
+    <em>y = mx + b</em>
   </span>
 </p>
 <br />
 
 We don't need to get into great detail about this equation, but this is the formula for finding the equation of a straight line. Here's how it works.
 
-$m$ is the slope. If it's above 1, it means your line is going up faster. If it's between 0 and 1, it's going up slower. If it's negative, it's going downwards.
+*m* is the slope. If it's above 1, it means your line is going up faster. If it's between 0 and 1, it's going up slower. If it's negative, it's going downwards.
 
-$b$ is the intercept. Every line will always eventually hit the $y$ axis, unless it's a line that's straight up and down. The $b$ intercept is where your line intersect the $y$ axis.
+*b* is the intercept. Every line will always eventually hit the *y* axis, unless it's a line that's straight up and down. The *b* intercept is where your line intersect the *y* axis.
 
-If you fill in $m$ & $b$ in the equation, you're left with $x$ & $y$ variables. Those $x$ and $y$ variables map directly to the the $x$ and $y$ coordinates of the point on the graph.
+If you fill in *m* & *b* in the equation, you're left with *x* & *y* variables. Those *x* and *y* variables map directly to the *x* and *y* coordinates of the point on the graph.
 
-To get any point on the straight line, you plug in $x$ into the equation and you get the $y$ coordinate!
+To get any point on the straight line, you plug in *x* into the equation and you get the *y* coordinate!
 
-Let's assume we have a line represented by the slope-intercept equation $y = 2x + 4$. The assembly below will calculate the value of $y$ when you plug $3$ in for $x$. Here's how it would look:
+Let's assume we have a line represented by the slope-intercept equation *y = 2x + 4*. The assembly below will calculate the value of *y* when you plug `3` in for *x*. Here's how it would look:
 
 <br />
 
@@ -493,7 +493,7 @@ sub rcx, 11 ; This line will be skipped since we are jumping to .addNumbers
 
 In our example, when the program sees the `jmp` instruction, the instruction pointer would update so that it points to the line after `.addNumbers`, which is `mov rax, 3`.
 
-As a note, memory addresses are in <a href="https://github.com/hackclub/some-assembly-required/blob/main/guide/math/number-systems.md">hexadecimal</a> format, so the memory address `0x00000011` you see on the third instruction below actually maps to `17` in decimal, which is how we usually talk about numbers. For now, it's totally OK to hand wave this - we'll explain hexadecimal a little bit later.
+As a note, memory addresses are in <a href="/guides/some-assembly-required-math/#hexadecimal-base-16">hexadecimal</a> format, so the memory address `0x00000011` you see on the third instruction below actually maps to `17` in decimal, which is how we usually talk about numbers. If you skipped that part, it's totally OK to hand wave this for now.
 
 <p align="center">
   <br />
@@ -592,7 +592,7 @@ add rbx, 1 ; We only get to this line if the jump is not executed
 
 When talking about conditional jumps, we should talk about flags. As we briefly mentioned, flags are stored in another special register, `eflags`, that we don't access directly. The flags get automatically set for us for many reasons, like when instructions perform arithmetic and logical operations, or when we use the `cmp` instruction.
 
-There are 5 flags on an x86-64 processor, but let's talk about the zero flag, or `ZF`.
+There are several flags on an x86-64 processor, but let's talk about the zero flag, or `ZF`.
 
 After an operation, if the result **is** `0`, the `ZF` flag gets set to `1`. If the result **is not** `0`, the flag gets set to `0`.
 
@@ -617,7 +617,7 @@ _In assembly, we're adding `1` to the contents of the register `rax`. At the end
 <summary><i>In this example, what do you think the value of the <code>ZF</code> flag will be?</i></summary>
 
 <br />
-<i>Since the result of the proceeding arithmetic operation was <code>4</code>, <code>ZF</code> is <code>0</code>.</i>
+<i>Since the result of the preceding arithmetic operation was <code>4</code>, <code>ZF</code> is <code>0</code>.</i>
 </details>
 <br />
 
@@ -635,7 +635,7 @@ _In assembly, we're subtracting `1` to the contents of the register `rax`. At th
 <summary><i>In this example, what do you think the value of the <code>ZF</code> flag will be?</i></summary>
 
 <br />
-<i>Since the result of the proceeding arithmetic operation was <code>0</code>, <code>ZF</code> is <code>1</code>.</i>
+<i>Since the result of the preceding arithmetic operation was <code>0</code>, <code>ZF</code> is <code>1</code>.</i>
 </details>
 
 <br />
@@ -651,7 +651,7 @@ This is best explained with an example. Like, what if we wanted to calculate the
 As a reminder:
   - a bit has 2 possibilities, `1` or `0`
   - a byte is 8 bits
-  - given that, $2^8$ is the number of possibilities you can store in a byte
+  - given that, `2^8` is the number of possibilities you can store in a byte
 
 So what would that look like in JavaScript?
 
@@ -703,9 +703,9 @@ See what we did there?
 
 First we set up our "variables", just like in our JavaScript example. It appears that we have one extra variable, `rdx` (our counter), but the JavaScript example also defines a `counter` inside the header of the `for` loop.
 
-Next, we made a label, which we will be able to jump back to. We do our multiplication math, just like in the JavaScript `for` loop. Then, we manually increment our `rdx` counter, which is happening in the JavaScript `for` loop header with `i++`.
+Next, we made a label, which we will be able to jump back to. We do our multiplication math, just like in the JavaScript `for` loop. Then, we manually increment our `rdx` counter, which is happening in the JavaScript `for` loop header with `counter++`.
 
-Now we `cmp` compare our `rdx` counter with our `rax` exponent, which in the JavaScript example is `i < exponent`. As we recently learned, this sets our zero flag in the eflags register, which our conditional jumps then can look at. So if our `rdx` counter is less than (`jl`) the `rax` exponent, we jump back to `.calculatePower`. Wooooo!
+Now we `cmp` compare our `rdx` counter with our `rax` exponent, which in the JavaScript example is `counter < exponent`. As we recently learned, this sets flags in the eflags register, which our conditional jumps then can look at. So if our `rdx` counter is less than (`jl`) the `rax` exponent, we jump back to `.calculatePower`. Wooooo!
 
 <br />
 
@@ -845,6 +845,7 @@ In assembly, we don't have actual functions, but we can simulate them pretty wel
 ; X86-64 Intel Syntax Assembly
 call .addNumbers
 call .doSomethingElse
+; a whole program has to exit here, or it would run on into .addNumbers
 
 .addNumbers
   mov rax, 3
@@ -866,18 +867,16 @@ Remember our **instruction pointer**? As a reminder, it's a register that the CP
 
 When we use the `call` instruction, it's similar to a jump (`jmp`) instruction, but it's actually doing multiple things underneath:
 
-1. It **pushes** what would have been the next instruction onto something called the **stack**.
+1. It **pushes** what would have been the next instruction onto the **stack**.
 1. It then updates the instruction pointer to point at the memory address of the first instruction inside of the `.addNumbers` label.
 
-Let's hand-wave the pushing onto the stack for now, as we'll talk about that in the next section. What you need to know right now is that it is saving where we currently are in memory for later.
+That's the same stack we just used with `push` and `pop`. It is saving where we currently are in memory for later.
 
 At the end of our "function", we call `ret`, short for return. If you haven't guessed already, this returns us back to the next instruction after our original `call`!
 
 It does this by **popping** our previous memory address off of the stack and into the instruction pointer.
 
 Now we can simulate functions! This is actually what C functions end up compiling down to in assembly. If it's good enough for C, it's good enough for me!
-
-Let's get back to the stack. What the heck is this pushing and popping business?
 
 <br />
 
@@ -898,7 +897,7 @@ Let's take this JavaScript code, for example, where we're doing our handy dandy 
 </p>
 <p align="center">
   <span>
-    $y = mx + b$
+    <em>y = mx + b</em>
   </span>
 </p>
 <br />
@@ -934,6 +933,7 @@ push 2 ; b
 ; The stack is now (top) b, x, m (bottom)
 
 call .getSlopeIntercept ; after this call, rax will contain our return value (17)
+; a whole program has to exit here, or it would run on into .getSlopeIntercept
 
 .getSlopeIntercept:
   ; call put the address to go back to on top of our arguments,

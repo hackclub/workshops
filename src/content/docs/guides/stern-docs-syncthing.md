@@ -63,13 +63,13 @@ Put a file in the folder on one device. When both pages say **Up to Date**, look
 
 ## 5. Keep it running
 
-Syncthing only syncs while it runs on both devices. On most Linux systems you can start it each time you log in:
+Syncthing only syncs while it runs on both devices. On most Linux systems you can start it each time you log in. Stop the one in your terminal with Ctrl+C first, because only one can run at a time:
 
 ```sh
 systemctl --user enable --now syncthing.service
 ```
 
-On macOS with Homebrew, use `brew services start syncthing`. For Windows, see [starting Syncthing automatically](https://docs.syncthing.net/users/autostart.html).
+On macOS with Homebrew, stop it the same way and use `brew services start syncthing`. For Windows, see [starting Syncthing automatically](https://docs.syncthing.net/users/autostart.html).
 
 :::tip[Running it on a server]
 A small server or Raspberry Pi that is always on makes a good third device, because your laptop and phone can then sync at different times. Keep the control page private: reach it through an SSH tunnel with `ssh -L 9090:127.0.0.1:8384 you@your-server`, then open `http://127.0.0.1:9090`.

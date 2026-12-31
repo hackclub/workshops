@@ -6,7 +6,7 @@ authors:
   - { name: "shubhampatilsd", github: "shubhampatilsd" }
 source: "https://jams.hackclub.com/jam/3d-website"
 topics: [Web]
-languages: ["HTML", "CSS", "JavaScript"]
+languages: ["HTML"]
 difficulty: beginner
 time: "45 minutes"
 thumbnail: "https://cdn.hackclub.com/01a28fe7-3bbc-742f-afe3-3fcaecd786d0/0slide_16_9_-_1thumbnail.png"

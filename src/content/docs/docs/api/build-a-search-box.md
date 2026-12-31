@@ -106,7 +106,7 @@ We build the links with `textContent` and not by pasting strings into the page. 
 ## Test it
 
 - **Nothing shows up for a word you know exists.** Check the spelling. The match is on whole text, so `ardiuno` won't find anything.
-- **The count says 0 loaded.** The fetch failed. Look at the console.
+- **The count stays empty.** The fetch failed. Look at the console.
 - **Some guides say "time not set".** Some guides really don't have a time or difficulty. It's null in the data, and the page handles it.
 
 ## What this doesn't cover

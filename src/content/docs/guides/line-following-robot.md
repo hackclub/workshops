@@ -77,7 +77,7 @@ Secure the battery with a strap so it can't shift into the wheels or pull on the
 ### Populating the top plate:
 
 The _top plate holds the Arduino on a breadboard, motor driver, and the on/off switch._
-Mark where the holes need to be and drill all the holes, in order to connect the parts with nuts and bolts. Using a powered hand drill makes the whole process really fast and clean. The breadboard can be mounted using the double sided tape that it comes with.
+Mark where the holes need to be and drill all the holes, in order to connect the parts with nuts and bolts. Using a powered hand drill makes the whole process really fast and clean. Clamp the plate down and wear safety glasses while you drill. The breadboard can be mounted using the double sided tape that it comes with.
 
 Mount the switch where you can easily stop the robot.
 

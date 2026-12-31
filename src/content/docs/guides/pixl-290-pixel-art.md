@@ -13,7 +13,7 @@ credits:
 changed: improved
 ---
 
-^ Pixel art is mostly about constraint. Good sprites come from clear shapes and a tight palette, not from being able to draw.
+Pixel art is mostly about constraint. Good sprites come from clear shapes and a tight palette, not from being able to draw.
 
 ## Recommended software
 

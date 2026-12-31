@@ -33,7 +33,7 @@ Here's how it works:
 
 ## Setting Up Your Project
 
-We'll be writing this in JavaScript with NodeJS. You can install NodeJS from [https://nodejs.org/](https://nodejs.org/)
+We'll be writing this in JavaScript with NodeJS. You can install NodeJS from [https://nodejs.org/](https://nodejs.org/). Get the newest LTS version, because the inspector we use later refuses to work with older ones.
 
 I'm going to call my project `mcp-weather-server`.
 
@@ -153,9 +153,9 @@ npx @modelcontextprotocol/inspector node index.js
 
 It opens in your browser, or shows you an address to open. Then:
 
-1. Click **Connect**.
-2. Open the **Tools** tab and click **List Tools**. Your `weather` tool shows up.
-3. Click it, type a city like Berlin and click **Run Tool**.
+1. Turn on the switch on your server's card to connect.
+2. Open the **Tools** tab. Your `weather` tool shows up.
+3. Click it, type a city like Berlin and click **Execute Tool**.
 
 - [ ] You see the weather for your city as text, with things like `temp_C` in it.
 - [ ] If you get an error about `import`, check that your `package.json` has `"type": "module"`.

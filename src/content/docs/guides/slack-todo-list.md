@@ -46,7 +46,7 @@ Socket Mode lets your bot connect to Slack, instead of Slack having to find your
 - Choose **Slash Commands** in the app's sidebar.
 
 - Click "Create new command" and fill in the details for your command:
-    - Command: /todolist (Note: If you're using the hackclub workspace, you'll need to use a different name for your command, such as /yournametodolist)
+    - Command: /todolist (Note: If you're using the Hack Club workspace, you'll need to use a different name for your command, such as /yournametodolist)
     - Short Description: Show your todo list
 
 The picture also has a Request URL. You won't see that field, because Socket Mode doesn't need one.

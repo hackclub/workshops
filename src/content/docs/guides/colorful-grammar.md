@@ -96,7 +96,7 @@ body {
 
 to your `style.css` file.
 
-Save, and the textarea fills the whole screen! But if you type too much, it’ll shift a little bit to the right, obscuring some of the text. We can fix this by adding `padding: 0;` to the `textarea` block.
+Save, and the textarea fills the whole screen! But if you type too much, it’ll shift a little bit to the right, obscuring some of the text. We can fix this by adding `padding: 0;` to the `textarea` block. Add `resize: none;` too, so the resize handle in the corner goes away.
 
 Now the textarea fills the whole screen without overflowing!
 

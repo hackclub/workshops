@@ -167,7 +167,7 @@ commands = {
 }
 ```
 
-And let's also add the `myname` and `end` functions that we reference in this list. You can put these anywhere you want, but I recommend adding them near the operation functions so that the code looks neater:
+And let's also add the `myname` and `end` functions that we reference in this list. Put these above the `commands` list, near the operation functions. Python needs to know a function before the list can use it:
 
 ```python
 def myname(): 
@@ -197,7 +197,7 @@ while True:
   text=input('enter your queries:')
 ```
 
-In Python, `input()` is a function that waits for user input in the console. So right now, this code will print out 'enter your queries:' and then wait for the user to say something before running the rest of the code. Try it out yourself! Click the green "Run" button and see what happens.
+In Python, `input()` is a function that waits for user input in the console. So right now, this code will print out 'enter your queries:' and then wait for the user to say something before running the rest of the code. Try it out yourself! Save the file, run it and see what happens.
 
 But we don't want to just allow for user input; we want to respond to it too! Inside of the `while True` loop, add:
 
@@ -241,7 +241,7 @@ Test it with a few sentences:
 - [ ] `what is your name` gives the name
 - [ ] `tell me a joke` gives "Sorry, this is beyond my ability", and only once
 
-That's it! You did it! Click the green "Run" button at the top of the page to see the result. The program should ask you for an input, and if you enter something with a valid operation word and two numbers, it should calculate that for you!
+That's it! You did it! Save the file and run it to see the result. The program should ask you for an input, and if you enter something with a valid operation word and two numbers, it should calculate that for you!
 
 ## Hack It ;)
 

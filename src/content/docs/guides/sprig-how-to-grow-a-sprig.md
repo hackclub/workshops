@@ -301,7 +301,7 @@ The Pico will show up as a USB device.
 
 ![The Pico as a drive called RPI-RP2](https://cdn.hackclub.com/01a295ae-1527-78ce-88fd-55252a50ff62/196720590-a6f986ed-9c6d-4e2a-b514-baffa38864a2.png)
 
-Download the UF2 of our [SprigOS from GitHub](https://github.com/hackclub/sprig/blob/main/pico-os.uf2) and drop it onto the RPI-RP2.
+Download the [UF2 from the Sprig site](https://sprig.hackclub.com/pico-os.uf2) and drop it onto the RPI-RP2. That file is Spade, the newer firmware that replaced the Kaluma version.
 
 We can now load games onto our Pico from the serial port.
 

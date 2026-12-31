@@ -66,15 +66,15 @@ The number will be whatever the site has today. A new file, `seen.json`, now sit
 You don't have to wait for a new guide to find out whether the script notices one. Fake the change instead. Open `seen.json` in an editor. Each guide is on its own line.
 
 1. Delete one line in the middle of the list, one that starts with `"guides/`. To the script, that guide now looks new.
-2. Find a line whose date isn't `null`, such as `"guides/atari-breakout": "2026-12-19",`, and change the date to an old one. That guide now looks checked again.
+2. Find a line whose date isn't `null`, such as `"guides/atari-breakout": "2026-12-30",`, and change the date to an old one. That guide now looks checked again.
 3. Right under `"guides": {`, add the line `"guides/old-guide": null,`. A guide in your file that isn't on the site looks gone.
 
 Save, and run the script again. You should see something like this:
 
 ```txt
 1 new, 1 checked again, 1 gone
-+ Dodge (beginner, 1 hour) https://workshops.hackclub.com/guides/dodge/
-~ Atari Breakout: checked 2026-12-19
++ Dodge (beginner, 1.5 hours) https://workshops.hackclub.com/guides/dodge/
+~ Atari Breakout: checked 2026-12-30
 - guides/old-guide
 ```
 

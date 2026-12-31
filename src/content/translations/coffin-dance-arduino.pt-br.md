@@ -283,6 +283,6 @@ Aqui estão alguns ramos do projeto que se baseiam no código escrito nesta ofic
 
 - **Terceiro Piezo**: [demo e código](https://www.tinkercad.com/things/6U6wSm5wYdt-danca-do-caixao-3-piezos)
 - **All Star, do Smash Mouth**: [demo e código](https://www.tinkercad.com/things/6hY87OtBXFx-all-star-smash-mouth)
-- **Cordeões falsos**: [demo e código](https://www.tinkercad.com/things/0Uo4P6fplaZ-danca-do-caixao-acordes-falsos)
+- **Acordes falsos**: [demo e código](https://www.tinkercad.com/things/0Uo4P6fplaZ-danca-do-caixao-acordes-falsos)
 
 Agora que você terminou de construir este maravilhoso projeto, compartilhe sua bela criação com outras pessoas! Lembre-se, é só mandar a URL do seu projeto!

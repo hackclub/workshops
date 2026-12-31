@@ -54,7 +54,7 @@ Next, add these two `<script>` tags. These are simply some JavaScript libraries 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
 ```
 
-If you want to read about everything that Bootstrap has to offer, the [documentation](https://getbootstrap.com/docs/4.1/getting-started/introduction/) is the best place to start.
+If you want to read about everything that Bootstrap has to offer, the [documentation](https://getbootstrap.com/docs/4.5/getting-started/introduction/) is the best place to start.
 
 ## Building the User Interface   
 Inside of the `<body>` tag, add a `<h1>` tag with property `style="text-align:center;"` that displays "Weather Grapher" with `class="mt-3"`. This class adds a slight margin to the top so it doesn't look too cramped on the screen. 
@@ -90,11 +90,11 @@ Add a `<button>` with a label of "Graph" with attributes `class="btn btn-outline
 
 We're almost done with HTML!  
 
-Add another `<div>` after the first `<div>` and also center it using `justify-content`. Nest another `<div>` inside with the styling `position: relative; width: 140vh; height: 85vh;` so it's big enough to hold the chart. A vh unit represents 1% of the width/height of the viewport. 
+Add another `<div>` after the first `<div>` and also center it using `justify-content`. Nest another `<div>` inside with the styling `position: relative; width: 140vh; height: 85vh;` so it's big enough to hold the chart. A vh unit represents 1% of the height of the viewport. 
 
 Inside of this, add a `<canvas>` element with an `id` of `myChart` and the same width and height as its parent `<div>`. The canvas will hold the chart once we add it in our Javascript. We have to nest the canvas inside of a `<div>` for us to adjust its size. We also have to nest that inside yet another `<div>` for us to center it. Once we implement the chart in Javascript, feel free to play around with the size and adjust it to your liking. 
 
-At this point, the body of your HTML file should look like this: 
+At this point, the body of your HTML file should look like this, with the script tag from the starter still last: 
 
 ```html
 <body>
@@ -110,6 +110,7 @@ At this point, the body of your HTML file should look like this:
       <canvas id='myChart' width='140vh' height='85vh'></canvas>
     </div>
   </div>
+  <script src="script.js"></script>
 </body> 
 ```
 This is what we've built so far:   

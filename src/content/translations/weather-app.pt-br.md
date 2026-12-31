@@ -14,7 +14,7 @@ Aqui está como ficará a versão final:
 
 ![app final](https://cdn.hackclub.com/01a2b5ca-dbad-7cfd-95e9-c13f74f3a2e9/final.PNG)
 
-Ao final deste workshop, você terá aprendido como usar as APIs da web, e você poderá expandi-lás ainda mais criativamente em projetos futuros. Você também aprenderá alguns fundamentos do JavaScript, bem como alguns bons truques de CSS para fazer belos designs.
+Ao final deste workshop, você terá aprendido como usar as APIs da web, e você poderá expandi-las ainda mais criativamente em projetos futuros. Você também aprenderá alguns fundamentos do JavaScript, bem como alguns bons truques de CSS para fazer belos designs.
 
 ## 1. Pré-requisitos
 

@@ -134,7 +134,7 @@ execute(node, scope) {
 }
 ```
 
-[`node.constructor`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/constructor) returns the class that the node is a child of, effectively letting us check what class it belongs to.
+[`node.constructor`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/constructor) returns the class that the node was made from, effectively letting us check what class it belongs to.
 
 Do you notice something? Compare this to `Parser.stmt()`, and you'll notice that they basically match up! This makes sense since statements make changes to state.
 
@@ -437,7 +437,7 @@ Hey, I think we forgot one last node in `execute()`! Let's add it now:
 
   type = "Set"
 
-name is *Identifier*
+caller is *Identifier*
 
 property is *Identifier*
 
@@ -456,11 +456,11 @@ Of course, with a setter, one has to have a getter. That sounds like a duty for 
 
 **`Ast.Get`**
 
-  name = "Get"
+  type = "Get"
 
-caller is *Identifier*
+caller is *Expression*
 
-property is *Identifier*
+property is *Identifier*, or *Expression* when isExpr is true
 
 isExpr is *boolean*
 
@@ -477,10 +477,6 @@ case Ast.Get:
 ```
 
 We're finally going to make use of that extra `isExpr` property we've attached to our getter nodes!
-
-:::note
-Sorry if you've been following along with the built-in editor :( [Working on it!](https://github.com/hackclub/langjam/issues/3)
-:::
 
 But also, notice the last part of this - we have a special case for properties that actually happen to be functions - we make sure to _bind_ the function to the caller. What does this mean exactly? Well, let me give you a quick example in JavaScript. Run `node` in a terminal somewhere:
 
@@ -535,7 +531,7 @@ import stdlib, { EaselError } from './stdlib.js'
 // ...
 
 if (location) {
-  const program = await readFile(location)
+  const program = await readFile(location, 'utf8')
 
   const lexer = new Lexer(program)
   try {
@@ -570,9 +566,11 @@ Place this in `test.easel` and run `node easel.js test.easel --dbg`!
 ```plaintext
 ink("Hello, world!")
 ink(round(random(0, 100)))
+```
 
----
+Your number will be different, but it prints something like this:
 
+```plaintext
 Hello, world!
 42
 ```
@@ -654,7 +652,7 @@ Array.prototype.get = function ([index]) {
 }
 ```
 
-Go ahead and run `node easel.js program.easel --dbg`.
+Save this as `program.easel`, then go ahead and run `node easel.js program.easel --dbg`.
 
 ```plaintext
 prepare rows as 64
@@ -753,27 +751,23 @@ sketch painting {
 
 painting()
 
----
-
-~ ...
-
-{ r: 0, g: 255, b: 0}
-{ r: 0, g: 0, b: 0 }
-{ r: 0, g: 255, b: 0 }
-{ r: 0, g: 255, b: 0 }
-{ r: 0, g: 255, b: 0 }
-
-~ ...
-
+~ Count the squares that are lit
+prepare lit as 0
+loop i through (0, cells.length) {
+  if (cells[i].live) {
+    prepare lit as lit + 1
+  }
+}
+ink("Squares lit:", lit)
 ```
+
+You'll see `Squares lit:` and a number. It changes each time you run it, because the starting pattern is random.
 
 Congrats. You, you just wrote a programming language. That was pretty magical, wasn't it?
 
 ![Illustration](https://cdn.hackclub.com/01a29d45-97e4-74c6-bebc-207bdc61e19d/wizard.png)
 
 ## What about... interactivity?
-
-*If you're running the web editor, this part won't work quite yet, unfortunately. :(*
 
 What happened to interactivity? What if we don't want to run a program from a file? Let's add a REPL (read, evaluate, print, loop) now.
 
@@ -786,11 +780,7 @@ Orpheus: This reminds me... we should get an easel in the terminal working. Or
   that could be a challenge for you.
 :::
 
-It's actually quite easy to do, and we have left a placeholder for it, if you remember in part one!
-
-![Code with a comment, Interactive REPL time, underlined](https://cdn.hackclub.com/01a29d45-98bb-7b78-ad1a-23462908f8d8/repl-time.png)
-
-Let's head on over and fill that sad and empty else-statement now. The obvious first step: let's set up the interpreter and the scope.
+It's actually quite easy to do. Right now `easel.js` does nothing when you don't give it a file, so let's add an else-statement to `if (location)`. The obvious first step: let's set up the interpreter and the scope.
 
 ```js
 //  ...
@@ -878,4 +868,4 @@ The only difference here, frankly, is that we introduce `hadError`. The logic is
 And that's really all! Now you can fire up a terminal, run `node easel.js`, and boom! you have an interpreter that reads line by line.
 
 
-_The complete code here is at [interpreter.js](https://github.com/hackclub/langjam/blob/main/easel/interpreter.js)._
+_The Easel repository has its own [interpreter.js](https://github.com/hackclub/easel/blob/main/languages/easel/interpreter.js) to compare with. It differs from this chapter in a few details._

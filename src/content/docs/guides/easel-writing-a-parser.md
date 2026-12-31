@@ -30,19 +30,15 @@ Parsers take these tokens and in turn output a tree of sorts that describes how 
 prepare rows as 50
 ```
 
-```mermaid
+```plaintext
+Tokens
+  { type: Keyword,    value: 'prepare', content: 'prepare', line: 1, column: 7 }
+  { type: Identifier, value: 'rows',    content: 'rows',    line: 1, column: 12 }
+  { type: Keyword,    value: 'as',      content: 'as',      line: 1, column: 15 }
+  { type: Number,     value: '50',      content: 50,        line: 1, column: 18 }
 
-flowchart LR
-    subgraph nodes
-    node["\`<pre>{ type: Var, name: 'rows', value: { type: Literal, value: 50 } }</pre>\`"]
-    end
-    subgraph tokens
-    token1["\`<pre>{ type: Keyword, value: 'prepare', content: 'prepare', line: 1, column: 8 }</pre>\`"] --> node
-    token2["\`<pre>{ type: Identifier, value: 'rows', content: 'rows', line: 1, column: 13 }</pre>\`"] --> node
-    token3["\`<pre>{ type: Keyword, value: 'as', content: 'as', line: 1, column: 16 }</pre>\`"] --> node
-    token4["\`<pre>{ type: Number, value: 50, content: 50, line: 1, column: 19 }</pre>\`"] --> node
-    end
-
+become one node
+  { type: Var, name: 'rows', value: { type: Literal, value: 50 } }
 ```
 
 We took four tokens and smooshed them into one _node_. The four tokens described the syntax of our program but the node describes what the syntax actually does - creates a variable with a value of 50!
@@ -407,7 +403,7 @@ parse() {
 }
 ```
 
-We should, of course, start using our parser in `easel.js`:
+We should, of course, start using our parser in `easel.js`. Add the import at the top, then replace everything below the `const location = ...` line with the `if (location)` block:
 
 ```js
 import { Parser } from './parser.js'
@@ -415,7 +411,7 @@ import { Parser } from './parser.js'
 // ...
 
 if (location) {
-  const program = await readFile(location)
+  const program = await readFile(location, 'utf8')
 
   const lexer = new Lexer(program)
   try {
@@ -451,7 +447,7 @@ Try it out with `node easel.js test.easel --dbg`! It's not really a complete pro
 ```js
 [
   {
-    type: 'Literal',
+    type: 'Array',
     value: [
       {
         type: 'Binary',
@@ -1202,6 +1198,6 @@ Awesome! We've got a parser working. Clap yourself on the back - that wasn't so 
 
 That was definitely longer than writing a lexer, for sure, but rev up - we're going to see our programming language in action in the next part and get Conway's Game of Life running (eventually)!
 
-_The complete code here is at [parser.js](https://github.com/hackclub/langjam/blob/main/easel/parser.js)._
+_The Easel repository has its own [parser.js](https://github.com/hackclub/easel/blob/main/languages/easel/parser.js) to compare with. It differs from this chapter in a few details._
 
 Next, [write an interpreter](/guides/easel-writing-an-interpreter/) that runs your syntax tree.

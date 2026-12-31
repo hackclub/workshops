@@ -106,7 +106,7 @@ Run it with `node one.mjs`. You should see:
 
 ```txt
 Atari Breakout
-beginner 45 minutes
+intermediate 1.5 hours
 https://workshops.hackclub.com/guides/atari-breakout/
 ```
 

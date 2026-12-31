@@ -152,7 +152,7 @@ Head over to the sound tab (🔉 )—and use your mouse to draw something like t
 
 It's high pitched, and pretty irritating 🤯
 
-How do we play this sound at the right time though? We'll use conditions in our code, so that this sound only plays when our sprite is on grass. The code would look like this, add this yo your `_draw()` function:
+How do we play this sound at the right time though? We'll use conditions in our code, so that this sound only plays when our sprite is on grass. The code would look like this, add this to your `_draw()` function:
 
 ```lua
 if(mget(x/8,y/8)==2) sfx(0)

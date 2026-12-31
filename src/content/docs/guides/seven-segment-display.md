@@ -130,7 +130,7 @@ Let us start with dragging the Arduino board.
 
 ![draging](https://cdn.hackclub.com/01a28ff0-af2f-7ff7-b5e5-23803dfc7ffb/0draggin_the_arduino.gif)
 
-The next component is our seven segment display. You can get it by typing the name in the search box provided. After finding it, just drag it from there to the workspace and place it beside the Arduino board. Also, drag a push-button and 7 resistors onto the screen. You will find them just by typing the name in the search box. Drag it and place it on the workspace.
+The next component is our seven segment display. You can get it by typing the name in the search box provided. After finding it, just drag it from there to the workspace and place it beside the Arduino board. Click the display and make sure it's set to common **anode**, not cathode, or the digits won't light up. Also, drag a push-button and 7 resistors onto the screen. You will find them just by typing the name in the search box. Drag it and place it on the workspace.
 
 So far, our workspace will be looking like this.
 
@@ -287,7 +287,7 @@ The `INPUT_PULLUP` is written to enable the internal pull-up resistor.
 
 The next command we used is `digitalWrite(pin number, HIGH/LOW)`. If the pin has been configured as an `OUTPUT` with `pinMode()`, its voltage will be set to the corresponding value: 5V for `HIGH`, 0V (ground) for `LOW`.
 
-[`randomSeed()`](https://www.arduino.cc/reference/en/language/functions/random-numbers/randomseed/) initializes the pseudo-random number generator, causing it to start at an arbitrary point in its random sequence.
+[`randomSeed()`](https://docs.arduino.cc/language-reference/en/functions/random-numbers/randomSeed/) initializes the pseudo-random number generator, causing it to start at an arbitrary point in its random sequence.
 
 You can find furthermore reference [here](https://www.arduino.cc/en/Tutorial/Foundations/DigitalPins).
 

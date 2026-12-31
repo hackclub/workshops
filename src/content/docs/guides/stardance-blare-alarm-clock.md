@@ -22,7 +22,7 @@ changed: improved
 In this guide you design and build your own alarm clock, from the first idea to the code that wakes you up. It was first written for BLARE, a Hack Club program that has ended, so you buy the parts yourself now.
 
 :::caution[The alarm code is new]
-The code in the Firmware section was added later, and nobody has tested it on a finished clock yet. If something doesn't work on yours, please [report it](https://github.com/fazin-ahamed/hackclub-guides/issues).
+The code in the Firmware section was added later, and nobody has tested it on a finished clock yet. If something doesn't work on yours, please [report it](https://github.com/hackclub/workshops/issues).
 :::
 
 ### What you'll build
@@ -32,7 +32,7 @@ A fully functional alarm clock to help get you out of bed in the morning, includ
 - Code to get your alarm clock up and running
 
 ### Shopping list
-This is what the clock in this guide uses. Compare a few shops, because prices differ a lot:
+This is the full kit BLARE used. The clock in this guide only needs 4 of the switches and keycaps, and no diodes; the rest are for a design with more keys. Compare a few shops, because prices differ a lot:
 
 - 1x [Seeed XIAO ESP32C3](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started)
 - 12x [MX-Style Keyboard Switches](https://cdn.shopify.com/s/files/1/0565/8070/2297/files/SPEC-KS-3Y10B050NW-X1-Yellow_Switch.pdf?v=1675841028)

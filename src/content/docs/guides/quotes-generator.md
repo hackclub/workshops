@@ -19,7 +19,7 @@ changed: improved
 
 In this workshop, we'll build a random quotes generator in React that fetches its quotes from an API. By the end, you'll have handled API data in React and used two React Hooks, `useState` and `useEffect`.
 
-![Quotes Generator](https://cdn.hackclub.com/01a28fef-a942-7f8b-8358-9bfd8d659a31/0image.png)]
+![Quotes Generator](https://cdn.hackclub.com/01a28fef-a942-7f8b-8358-9bfd8d659a31/0image.png)
 
 Here's the [original source code](https://codesandbox.io/s/random-quotes-generator-rzfit). This version uses a different quotes API.
 

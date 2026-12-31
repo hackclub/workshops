@@ -18,7 +18,7 @@ changed: improved
 What you'll build
 ![A pattern of overlapping circles that fades from pink to red](https://cdn.hackclub.com/01a28feb-278e-7f07-a680-0a17bd02cad5/1sample1.png)
 
-Links to a live demo and the final code below. This workshop should take around 1 hour.
+Links to a live demo and the final code below. This workshop should take around 1.5 hours.
 
 [Final code](https://github.com/hackclub/workshops/tree/main/examples/geometric-pattern/final) · [Live Demo](/demos/geometric-pattern/)
 
@@ -135,7 +135,7 @@ function draw() {
 
 Save and refresh the page to see the updated website.
 
-In this example, the first two arguments we pass to the circle function are the x and y coordinates of the center of the circle. We've passed in `width/2` and `height/2`, respectively, which means the center of the circle will also be the center of the canvas. The last argument is the diameter of the circle. Since we want to draw a circle, we're passing the same value for both.
+In this example, the first two arguments we pass to the circle function are the x and y coordinates of the center of the circle. We've passed in `width/2` and `height/2`, respectively, which means the center of the circle will also be the center of the canvas. The last argument is the diameter of the circle.
 
 You can play around with these values to get a better feel of how this function works.
 
@@ -482,7 +482,7 @@ Save and refresh, and let your eyes be assaulted by this faux pas.
 
 ### Changing Color between Rows
 
-While this looks pretty cool, let's make the rows different colors. We can get the gradient effect by setting a starting color, and incrementing the R, G, and B values each time we go through the for loop.
+While this looks pretty cool, let's make the rows different colors. We can get the gradient effect by setting a starting color, and incrementing the R, G, and B values each time we go through the `y` while-loop.
 
 Let's do this by first declaring variables to store each of the R, G, and B values at the top of the file:
 
@@ -711,5 +711,5 @@ Ideas:
 
 **Examples:**
 
-- [Orpheus Remix](http://prophetorpheus.github.io/geometric_pattern/version2.html)
+- [Orpheus Remix](http://prophetorpheus.github.io/geometric_pattern/version2.html) (flashing colors)
 - [Irene's Bouncing Ball](https://strik0za.github.io/geometric_pattern/)

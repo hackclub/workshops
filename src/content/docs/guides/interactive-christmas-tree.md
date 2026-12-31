@@ -92,7 +92,7 @@ We're going to be making some `div`s. The `<div>` tag is a powerful and flexible
 </body>
 ```
 
-You can then insert other elements inside the `div`s and attributes put onto said `div` will also be put onto those elements as well! This is called inheritance which will be important in the next section.
+You can then insert other elements inside the `div`s. Some styles you put on a `div`, like the text color and font, are passed on to the elements inside it as well! This is called inheritance which will be important in the next section.
 
 Here's how it looks populated!
 

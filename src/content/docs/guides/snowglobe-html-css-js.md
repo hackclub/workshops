@@ -69,7 +69,7 @@ The skeleton of every HTML page. You'll type it so many times it stops feeling l
 </html>
 ```
 
-> Tags come in pairs: <body> opens, </body> closes. The slash makes it a closing tag.
+> Tags come in pairs: `<body>` opens, `</body>` closes. The slash makes it a closing tag.
 
 ### A heading and a line under it
 
@@ -185,7 +185,7 @@ A snowglobe needs a picture of a snowglobe. Download ours with the button below,
 </html>
 ```
 
-> src="snowglobe.png" with no slashes means the file sits right next to index.html.
+> `src="snowglobe.png"` with no slashes means the file sits right next to index.html.
 
 ### A button, and somewhere to put the message
 

@@ -30,9 +30,9 @@ They grow as guides are added. A bot that downloads `guides.json` every minute m
 
 ## What the host sends
 
-Open the headers of a live response with `curl -I https://workshops.hackclub.com/api/v1/stats.json` and you'll see `Content-Type`, an `ETag`, a `Last-Modified` and a `Cache-Control`.
+Open the headers of a live response with `curl -I https://workshops.hackclub.com/api/v1/stats.json` and you'll see `Content-Type`, an `ETag` and a `Cache-Control`.
 
-That `Cache-Control` is `public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`, which means five minutes in a browser, an hour in a shared cache, and up to a day of serving an old copy while a new one is fetched. The site's code and `vercel.json` ask for the same, and the live host's Caddy config adds it to every API file. So a file you fetched can be up to five minutes old in your browser, and longer behind a shared cache.
+That `Cache-Control` is `public, max-age=300, s-maxage=3600, stale-while-revalidate=86400`, which means five minutes in a browser, an hour in a shared cache, and up to a day of serving an old copy while a new one is fetched. Both `next.config.ts` and `src/lib/api.ts` set it, for every API file. So a file you fetched can be up to five minutes old in your browser, and longer behind a shared cache.
 
 What you can count on is the `ETag`. It changes when the file changes, and you can send it back:
 
@@ -40,7 +40,7 @@ What you can count on is the `ETag`. It changes when the file changes, and you c
 curl -s -o /dev/null -w "%{http_code}\n" -H 'If-None-Match: "the-etag-you-saw"' https://workshops.hackclub.com/api/v1/stats.json
 ```
 
-If the file is the same, the host answers `304 Not Modified` with no body. We tried this against the live site, and it works. Browsers and many HTTP libraries do it for you. A plain `fetch` in Node doesn't keep a cache, so there you do the checking yourself.
+If the file is the same, the host answers `304 Not Modified` with no body. Browsers and many HTTP libraries do it for you. A plain `fetch` in Node doesn't keep a cache, so there you do the checking yourself.
 
 ## Keep a copy
 
@@ -118,10 +118,10 @@ Why compare `generatedAt` and not `guideCount`? A count only changes when guides
 
 ## How often to check
 
-Once when your program starts, or once a day, is plenty. Builds happen when people merge, which isn't every minute, and a check that costs 485 bytes is cheap anyway. If your app is a web page that many people open, don't have each visitor's browser download `guides.json` from the live site. Save a copy of the file with your own site, and refresh it on a schedule.
+Once when your program starts, or once a day, is plenty. Builds happen when people merge, which isn't every minute, and a check that costs under a kilobyte is cheap anyway. If your app is a web page that many people open, don't have each visitor's browser download `guides.json` from the live site. Save a copy of the file with your own site, and refresh it on a schedule.
 
 ## What this doesn't cover
 
 There's no way to be told when something changes. The API has no webhooks and no feed, so you have to ask. It also can't say what changed. You compare two lists yourself, and [Get told about new guides](/docs/api/watch-for-new-guides/) shows how. And there's no "date added" on a guide. Nothing in the content records one.
 
-The live host's cache and CORS headers are set where the files are served, not in this repository. [How the API is built](/docs/website/how-the-api-is-built/#headers) lists them.
+The cache and CORS headers are set in this repository. [How the API is built](/docs/website/how-the-api-is-built/#headers) lists them.

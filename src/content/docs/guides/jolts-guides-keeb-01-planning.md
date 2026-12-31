@@ -103,11 +103,11 @@ This is what a 60% keyboard with 61 keys needs. If your layout has more or fewer
 
 | Part | How many | About | Good to know |
 |---|---|---|---|
-| Raspberry Pi Pico | 1 | $4 | The brain of the keyboard |
+| Raspberry Pi Pico | 1 | $4 | The brain of the keyboard. Get two 20-pin headers too, if yours comes without them |
 | MX-style switches | 61 | $20 | Linear, tactile or clicky |
 | DSA keycaps | 61 | $15 | Every row has the same height |
 | [1N4148 diodes](https://www.lcsc.com/product-detail/C14516.html) | 61 | $2 | One per switch |
-| PCB stabilizers | 4 | $3 | For keys that are 2u or wider |
+| PCB stabilizers | 5 | $3 | For keys that are 2u or wider. A standard 61-key layout has five: backspace, enter, both shifts and spacebar |
 | Micro-USB cable | 1 | $3 | It has to carry data, not only power |
 | Your PCB | 1 | $10 | From a PCB factory, with shipping |
 | 3D printed case | 1 | $5 | Printed at home or by a service |

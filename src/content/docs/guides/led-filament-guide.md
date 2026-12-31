@@ -28,7 +28,7 @@ There are three kinds you'll come across:
 
 - **Flexible 3 V filaments** ("nOOds", "LED noodles"): 60-600 mm long, about 1.5-2 mm thick, coated in coloured silicone. You can bend them into letters and shapes. These are the best place to start.
 - **Rigid filaments** (usually 38 mm long): a ceramic or glass strip, sold in 3 V and 12 V versions. They work well for seven-segment digits, but snap like thin china.
-- **Filaments pulled from mains bulbs**: these need roughly 55-100 V. **Skip these until you're experienced**, because the voltages can give you a real shock.
+- **Filaments pulled from mains bulbs**: these need roughly 55-100 V. **Don't use these, and never open or rewire a mains bulb.** The voltages can seriously injure or kill you.
 
 Each filament has two metal tabs. **The tab with a tiny hole is the anode (+).** Wire it backwards and it stays dark, so double-check which pad is the anode in your schematic and footprint.
 
@@ -318,7 +318,7 @@ Use the circuits in this guide as a starting point and design your own thing. So
 
 1. **Floating seven-segment clock.** Build four digits from 38 mm rigid filaments (28 segments), with chained 74HC595 shift registers feeding one MOSFET per segment and an ESP32 that keeps time over Wi-Fi with NTP. Budget the power for every segment lit at once, and add an encoder to set the brightness. See Jay Hamlin's [test-tube clock](https://hackaday.io/project/184731-using-led-filaments-to-make-a-digital-clock), the [12 V Maxitron digits](https://hackaday.io/project/182655-led-filament-based-seven-segment-displays) and andypugh's ["Charlotte's Web" clock](https://www.instructables.com/Charlottes-Web-Style-LED-Filament-Clock/).
 2. **Animated neon-style sign.** Spell a word in flexible filaments with one MOSFET channel per letter, and write firmware that animates it: a typewriter reveal, a flicker-on like a real neon tube and a slow breathe. Design the PCB to sit behind a 3D-printed channel, with strain relief for every filament lead.
-3. **Battery candle lantern.** Three or more filaments that flicker out of sync, each on the two-transistor constant-current circuit from Kevin Walters' Instructable, so the brightness holds steady as a LiPo runs down. Add a USB charging circuit for the battery and an encoder for brightness. The [upcycled light](https://magazine.raspberrypi.com/articles/upcycled-light) in HackSpace is good inspiration.
+3. **Battery candle lantern.** Three or more filaments that flicker out of sync, each on the two-transistor constant-current circuit from Kevin Walters' Instructable, so the brightness holds steady as a LiPo runs down. Use a LiPo cell with built-in protection, add a USB charging circuit made for LiPo cells, and an encoder for brightness. The [upcycled light](https://magazine.raspberrypi.com/articles/upcycled-light) in HackSpace is good inspiration.
 4. **Sunrise alarm lamp.** A cluster of filaments that fades up over 20-30 minutes before your alarm, with a DS3231 real-time clock so it keeps time without Wi-Fi, an encoder and button to set the alarm, and a light sensor so it never glares at night. Use gamma-corrected PWM so the fade looks smooth at the dim end.
 5. **Ring clock.** One filament per minute and one per hour (72 in all), driven by chained shift registers and MOSFETs. Routing 72 channels is a real layout job. See [FilamenTIME](https://hackaday.com/2025/03/25/led-filaments-become-attractive-time-piece/) (72 filaments, 9 shift registers).
 

@@ -14,7 +14,7 @@ credits:
 changed: improved
 ---
 
-^ Roblox hands you multiplayer networking, server hosting and cross-platform clients for free, which is most of the hard part of a multiplayer game.
+Roblox hands you multiplayer networking, server hosting and cross-platform clients for free, which is most of the hard part of a multiplayer game.
 
 ## Getting started
 

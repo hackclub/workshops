@@ -316,7 +316,7 @@ Now select everything and click on the Lock button
 
 <img alt="The four keyholes selected, with the Lock button in the toolbar" src="https://cdn.hackclub.com/01a2b496-1d38-7a17-9688-006e558e1d93/fusionlock.png" style="max-width: 24rem" />
 
-Go back to KiCAD PCB editor and measure the dimensions of your board with the ruler tool. Click on one end of your Edge.Cuts and click again on the other end. You can also select your Edge.Cuts and find the width and height in the bottom right.
+Go back to KiCAD PCB editor and measure how far the switches are from the edge of the board. With the ruler tool, click on the bottom left corner of your Edge.Cuts, then on the bottom left corner of the yellow square around the nearest switch. Write down the x and y distances.
 
 <img alt="The Measure Tool button in KiCad" src="https://cdn.hackclub.com/01a2b495-211c-72ed-91ec-216852ee07bc/ruler.png" style="max-width: 24rem" />
 <img alt="Measuring from a switch to the corner of the board in KiCad" src="https://cdn.hackclub.com/01a2b496-2669-72ec-a527-ca7bfdd86c33/swoffset.png" style="max-width: 24rem" />

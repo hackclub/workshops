@@ -4,7 +4,7 @@ description: "Tidy package metadata, prove your assets install, add an RViz mode
 type: guide
 authors:
   - { name: "Hack Club" }
-source: "https://github.com/hackclub/waypoint/blob/main/website/src/content/docs/guides/ros2-package-guide/polish.md"
+source: "https://github.com/hackclub/waypoint/blob/547c4b14fe41ae982a4442ac985433237b54e39c/website/src/content/docs/guides/ros2-package-guide/polish.md"
 ysws: waypoint
 topics: ["Hardware"]
 category: "Robotics"

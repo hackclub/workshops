@@ -333,7 +333,7 @@ Use these as starting points and design your own thing. Mix inputs, change the c
 - **Desk weather station.** An AHT20 and a BMP280 share the I2C bus with an HT16K33 backpack, and a button cycles through temperature, humidity and pressure, with min and max since midnight. Inspiration: [LM35 seven-segment thermometer](https://www.instructables.com/Simple-Seven-Segment-Temperature-Display-Using-Ard/).
 - **Two-player reaction game.** Each player gets a button, the display lights up after a random delay, and it shows who was faster in milliseconds. Pressing too early counts as a false start, and the best time is saved to flash.
 - **Scoreboard.** Two pairs of large digits driven by your own transistors, buttons for each player and a game clock. Big digits draw more current, so size the transistors and power traces for it. Inspiration: [big multiplexed displays with shift registers](https://www.instructables.com/Multiplexing-7-Segment-displays-with-Arduino-and-S/).
-- **Scrolling name badge.** A 14-segment backpack that scrolls your name and messages picked with a button, on a LiPo with a USB charging circuit.
+- **Scrolling name badge.** A 14-segment backpack that scrolls your name and messages picked with a button, on a LiPo with a USB charging circuit. Use a cell with built-in protection and a ready-made charger board.
 - **Bare-display clock.** Skip the module: drive a 4-digit display with your own transistors, multiplex it in firmware, and add a DS3231 real-time clock and buttons to set the time.
 
 ## Sources

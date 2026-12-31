@@ -27,7 +27,7 @@ In this workshop, we will make the Tic Tac Toe game in Python that you can play 
 
 ### Printing the board
 
-First, we need a board to play the game of course. Let's draw on in the terminal! But wait, you can't really draw in the terminal. What we can do though is print horizontal lines with Hyphen `--` and vertical lines with pipes `|`.
+First, we need a board to play the game of course. Let's draw one in the terminal! But wait, you can't really draw in the terminal. What we can do though is print horizontal lines with Hyphen `--` and vertical lines with pipes `|`.
 
 ```text
    |   |   
@@ -159,9 +159,9 @@ But, we never checked if a player has won or players have run out of moves. Let'
 
 ### Checking for win: Magic Square
 
-This is the most exciting part of the game, we are gonna find out which player wins. There are 8 ways a player can win in this game, which are the straight lines in 3 vertical rows, 3 columns or 2 diagonal combinations. 
+This is the most exciting part of the game, we are gonna find out which player wins. There are 8 ways a player can win in this game, which are the straight lines in 3 rows, 3 columns or 2 diagonal combinations. 
 
-There are a few possible ways we could check for a win. One on of the most common trick is having an array of possible winning combinations, which as you can probably already guess, would be a long list of array with 8 combinations. Then cross checking it with our board to find a match. While it does work, it's neither efficient nor fun. 
+There are a few possible ways we could check for a win. One of the most common tricks is having an array of possible winning combinations, which as you can probably already guess, would be a long list of array with 8 combinations. Then cross checking it with our board to find a match. While it does work, it's neither efficient nor fun. 
 What we are going to use is a [Magic Square](https://en.wikipedia.org/wiki/Magic_square) ✨. It's a square grid of numbers that when added up in rows or columns or diagonally, always sums up to a magic number. Which in our case is going to be 15. This photo from Wikipedia illustrates it nicely:
 
 ![A magic square: every row, column and diagonal adds up to 15](https://cdn.hackclub.com/01a2b495-c325-7226-b341-4d62cbabd83c/1280px-Magicsquareexample.svg.png)

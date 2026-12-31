@@ -15,7 +15,7 @@ thumbnail: "https://cdn.hackclub.com/01a28fec-b057-7c3d-a4aa-e00dfa45a22b/0final
 imported: true
 ---
 
-Have you ever heard about the popular BBC micro:bit? In this workshop we are going to work with BBC micro:bit and create a basis **Flappy Bird Game** using it. Check out the final project.
+Have you ever heard about the popular BBC micro:bit? In this workshop we are going to work with BBC micro:bit and create a basic **Flappy Bird Game** using it. Check out the final project.
 
 ![Final Project](https://cdn.hackclub.com/01a28fec-b057-7c3d-a4aa-e00dfa45a22b/0final_output.gif)
 
@@ -23,7 +23,7 @@ Here's the [demo/code](https://makecode.microbit.org/_i6g2xLFeTTfP).
 
 ## How to play...
 
-The objective is to direct a flying bird :bird: which is moving continuously to the right, between sets of obstacles. If the player touches an obstacle, they lose. You can check the original Flappy Bird Game [here](https://flappybird.io/).
+The objective is to direct a flying bird 🐦 which is moving continuously to the right, between sets of obstacles. If the player touches an obstacle, they lose. You can check the original Flappy Bird Game [here](https://flappybird.io/).
 
 ## Prerequisites
 
@@ -378,7 +378,7 @@ It's time for you to take charge.
 
 - We can play music using the micro:bit. You can explore it [here](https://makecode.microbit.org/reference/music/play-tone). Try to add sound when the bird is hit by an obstacle.
 
-- As said, micro:bit is wonderful. It has so many built-in sensors. An accelerometer can check how the micro:bit is moving. Try to control the bird by tilting the micro:bit. You can use the `input.rotate()` function to find how much the micro:bit is tilted in different directions. You can learn more [here](https://makecode.microbit.org/reference/input/rotation).
+- As said, micro:bit is wonderful. It has so many built-in sensors. An accelerometer can check how the micro:bit is moving. Try to control the bird by tilting the micro:bit. You can use the `input.rotation()` function to find how much the micro:bit is tilted in different directions. You can learn more [here](https://makecode.microbit.org/reference/input/rotation).
 
 ## Inspiration
 

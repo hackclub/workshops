@@ -97,7 +97,7 @@ The yellow-ish eyes and ears below are the FR4 exposed. It lets backlit light sh
 
 So you can make some pretty cool things by having LEDs on the PCB that shine through! Kai's [badge](https://github.com/KaiPereira/Alchemical-Cosmological-Badges) is a great example.
 
-In order to expose the FR4, export it as F.Mask.
+In order to expose the FR4, export it as F.Mask. Keep copper traces and fills out of that area on both sides, or you'll see copper instead of FR4.
 
 ![The Image Converter with the F.Mask layer circled](https://cdn.hackclub.com/01a0201c-5d50-7ee1-b3cb-de98124074fa/kicadfr42.png)
 

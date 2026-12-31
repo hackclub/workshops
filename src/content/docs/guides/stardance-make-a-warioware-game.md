@@ -65,7 +65,7 @@ Once you create your account or enter into your existing one, click the plus sig
 
 ![An arrow to the plus button at the top right of GitHub](https://cdn.hackclub.com/019e74c6-223d-7956-8a30-49178b1caeda/image.png)
 
-Name it whatever you like. For me, I am going to name it “WarioWareGame.” Make sure to make the repo public so the reviewers can see your work. Finish creating the repo by clicking “create repository”
+Name it whatever you like. For me, I am going to name it “WarioWareGame.” Make sure to make the repo public so other people can see your work. Finish creating the repo by clicking “create repository”
 
 ![GitHub's new repository page with arrows to the name, the visibility and the Create repository button](https://cdn.hackclub.com/019e74c6-4009-751f-9a22-dcbf7fb1e89e/image.png)
 
@@ -121,7 +121,7 @@ Now we can roll into the real fun stuff!
 > ### Before continuing..
 > 
 > To track your time coding on Godot, I recommend reading this short [article](https://hackatime.hackclub.com/docs/editors/godot) on how to download Wakatime as an extension so your Godot project can sync to hackatime.  
-> To track your time making art for your game, use [Lapse](https://lapse.hackclub.com/) by Hackclub to record hours.
+> To track your time making art for your game, use [Lapse](https://lapse.hackclub.com/) by Hack Club to record hours.
 
 > ALSO, please complete this before starting your game: ![Godot's Project Settings: General, Window, then Mode & Aspect](https://cdn.hackclub.com/019f13f8-54a7-77e3-b54f-fdf998c7c7ca/ezgif.com-video-to-gif-converter_1_.gif) This will allow your game to be properly displayed like shown in the viewport.
 
@@ -229,19 +229,19 @@ It should have navigated you to the “TitleScreen” node’s script.
 
 ![The script with a new function for the start button](https://cdn.hackclub.com/019e757d-1669-71ef-805c-9dda5018136c/screenshot_2026-05-29_at_4.46.03___pm.png)
 
-Under the “func \_on\_button\_pressed() -> void:” we want to add “get\_tree().change\_scene\_to\_file(”???”)” where ??? is the location of the next scene we created in your local computer. It should look like this:
+Under the “func \_on\_start\_pressed() -> void:” we want to add “get\_tree().change\_scene\_to\_file(”???”)” where ??? is the location of the next scene we created in your local computer. It should look like this:
 
 ```gdscript
-func _on_button_pressed() -> void:
+func _on_start_pressed() -> void:
 	get_tree().change_scene_to_file("res://scenes/timer_screen.tscn")
 ```
 
 > OPTIONAL: It is your choice if you want to add a scene for the Settings button to navigate to. It would be preferred.
 
-For the quit button, under the “func \_on\_button\_pressed() -> void:” we want to add “get\_tree().quit()” to quit our game.
+For the quit button, connect its “pressed()” signal to “TitleScreen” the same way. Under the “func \_on\_quit\_pressed() -> void:” we want to add “get\_tree().quit()” to quit our game.
 
 ```gdscript
-func _on_button_pressed() -> void:
+func _on_quit_pressed() -> void:
 	get_tree().quit()
 ```
 
@@ -482,7 +482,7 @@ Now we need to make another timer. This will be for the minigames instead of the
 
 You might notice a few similarities.
 
-For our new timer, you’ll need to make a new scene, add a RichLabelText, and attach a script to the whole scene’s node:
+For our new timer, you’ll need to make a new scene, add a RichTextLabel, and attach a script to the whole scene’s node:
 
 ```gdscript
 extends Node2D
@@ -576,11 +576,11 @@ Add a TextureRect to the 2D Scene. This will act as the background. Change its t
 
 ![The TextureRect above the StaticBody2D in the scene tree](https://cdn.hackclub.com/019e76e8-cc92-713a-bbd9-9512eda6b412/screenshot_2026-05-29_at_11.23.36___pm.png)
 
-Name the TextureRect “Background” so we can navigate through our nodes easily. Add a “Parallex2D” node to our 2D scene. Add our “Background” node to it. The “Parallex2D” node is responsible for animating the background into having a scrolling effect, so rename it to “ScrollingBackground.” This is optional.
+Name the TextureRect “Background” so we can navigate through our nodes easily. Add a “Parallax2D” node to our 2D scene. Add our “Background” node to it. The “Parallax2D” node is responsible for animating the background into having a scrolling effect, so rename it to “ScrollingBackground.” This is optional.
 
 ![The Background node inside a Parallax2D node](https://cdn.hackclub.com/019e770c-5da8-7492-9e83-f0b0f9d622dd/screenshot_2026-05-30_at_12.02.26___am.png)
 
-For the Parallex2D node, go to the right of the screen and click the “Repeat” menu. Change the Repeat Size x to 1000.0. As you can notice it stretches the background image to the right. Now, Change its AutoScroll x setting to 100.0.
+For the Parallax2D node, go to the right of the screen and click the “Repeat” menu. Change the Repeat Size x to 1000.0. As you can notice it stretches the background image to the right. Now, Change its AutoScroll x setting to 100.0.
 
 ![The background repeated to the right, with the Repeat Size settings](https://cdn.hackclub.com/019e7a1b-d2e1-7aef-afca-ac8c96888e22/screenshot_2026-05-30_at_2.18.13___pm.png)
 
@@ -649,7 +649,7 @@ Set the animation to “Cubic” as shown below.
 
 ![The animation's menu with Cubic selected](https://cdn.hackclub.com/019e7b68-87c9-7951-acbb-f7491131441c/29.png)
 
-Double click the loop button in the animation track to make the animation loop!
+Double click the loop button in the animation track to make the animation loop! Then turn on “Autoplay on Load”, the button next to the animation’s name, so it starts by itself in the game.
 
 ![The loop button circled in the animation panel](https://cdn.hackclub.com/019e7b68-8a6b-7a57-b439-6b62b6d13bb0/30.png)
 
@@ -894,7 +894,7 @@ Make sure to:
 
 1.  Give the game a creative title
 2.  Make sure the Kind of Project is **HTML**
-3.  Upload the Archive.zip or the compressed file.
+3.  Upload the Archive.zip or the compressed file, then tick **This file will be played in the browser** under it.
 4.  Make the game a Draft, and then make the game public after saving.
 
 ![Arrows to the Title and Kind of project fields on itch.io](https://cdn.hackclub.com/019e7b91-c4ee-73ba-86a7-09b9705db506/6.png)  

@@ -291,7 +291,7 @@ Hello world in Arduino (Adafruit_NeoPixel):
 ```cpp
 #include <Adafruit_NeoPixel.h>
 
-#define PIN D6         // XIAO RP2040 (Pico: 6)
+#define PIN D6         // XIAO RP2040 (Pico: 0)
 #define NUM_PIXELS 8
 
 Adafruit_NeoPixel strip(NUM_PIXELS, PIN, NEO_GRB + NEO_KHZ800);

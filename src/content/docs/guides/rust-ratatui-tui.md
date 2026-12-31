@@ -218,7 +218,7 @@ There's a fair amount happening here so let's break it down:
 - **Raw mode** turns off the terminal's line buffering and echoing, so we can read individual key presses as they happen rather than waiting for the user to hit Enter.
 - **The alternate screen** is a separate buffer your terminal can switch to. When the app exits, your old shell prompt is exactly where you left it. This is what `vim` and `less` use too.
 - We call `fetch_pr` *before* booting the terminal so that any error message from `gh` shows up normally instead of getting eaten by the alternate screen.
-- The setup and teardown are kept symmetrical. The `result` variable holds the outcome of `run_app` but we deliberately tear down the terminal first before propagating it, otherwise a panic or error would leave your terminal in a broken state.
+- The setup and teardown are kept symmetrical. The `result` variable holds the outcome of `run_app` but we deliberately tear down the terminal first before propagating it, otherwise an error would leave your terminal in a broken state.
 
 The `enable_raw_mode`, `EnterAlternateScreen` and friends are the bits of boilerplate every crossterm-based TUI starts with. Copy them once, never write them again.
 
@@ -341,7 +341,7 @@ Layouts in ratatui are vector-based. You give it a region (the full window in th
 - `Min(0)` for the comments. Take whatever space is left over.
 - `Length(1)` for the help line at the bottom. Just one row.
 
-`chunks` is now a `Vec<Rect>` you can index into. `chunks[0]` is the header area and so on.
+`chunks` is now a list of `Rect`s you can index into. `chunks[0]` is the header area and so on.
 
 There are other constraint types like `Constraint::Percentage(50)` and `Constraint::Ratio(1, 3)`. Mix and match as you need.
 
@@ -432,4 +432,3 @@ If you've got time to spare:
 - Add mouse support by handling `Event::Mouse`
 - Render Markdown comments using [tui-markdown](https://lib.rs/tui-markdown)
 - Throw your app on [crates.io](https://crates.io) so others can `cargo install` it!
-- Try something like [dioxus-tui](https://docs.rs/dioxus-tui/latest/dioxus_tui/)

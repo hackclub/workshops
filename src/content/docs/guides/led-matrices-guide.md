@@ -348,7 +348,7 @@ The driver uses MicroPython's `framebuf`, so `pixel`, `line`, `rect` and `scroll
 
 Use these as starting points for a design of your own.
 
-- **Battery name badge.** A 4-in-1 module that scrolls your name and a few messages, cycled with a button and kept in flash. Design in a LiPo with a USB charging circuit, and work out the brightness that gets you through a whole day.
+- **Battery name badge.** A 4-in-1 module that scrolls your name and a few messages, cycled with a button and kept in flash. Design in a LiPo cell with built-in protection and a USB charging circuit made for LiPo cells, and work out the brightness that gets you through a whole day.
 - **Robot eyes.** Two single modules that blink, glance around and react: a distance sensor makes them follow whoever is in front, and they fall asleep after a minute with no movement. The [MD_MAX72XX examples](https://github.com/MajicDesigns/MD_MAX72XX/tree/main/examples) include RobotEyes to learn from.
 - **Pong on a 32x8 court.** Two encoders as paddles on a 4-in-1 module, a ball that speeds up with every hit and the score shown between rounds. The loop has to read both encoders without ever blocking. There's a SimplePong example in the same folder.
 - **Night-aware alarm clock.** The time on a 4-in-1 with a DS3231 real-time clock, buttons to set the time and alarm, a buzzer, and a BH1750 light sensor that dims the display at night.

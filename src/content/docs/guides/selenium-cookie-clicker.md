@@ -112,7 +112,7 @@ finally:
     driver.quit()
 ```
 
-Run `python main.py` from your project folder. Once you’ve bought a cursor, check that the cookie count changes even during the one-second pause.
+Run `python main.py` from your project folder. One cursor only makes a cookie every ten seconds. Once you own ten or so, check that the cookie count changes even during the one-second pause.
 
 
 ## What You've Learned

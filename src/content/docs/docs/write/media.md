@@ -23,7 +23,7 @@ For pictures side by side, put them on lines right under each other, with no emp
 
 Each picture has to stay under 8 MB. That matters, because a phone photo is often several megabytes, so shrink it first. When you open a pull request, a check fails on a missing picture file, a file over 8 MB, or a `private-user-images.githubusercontent.com` link, which stops working after a few minutes. After the pull request is merged, the pictures move to the Hack Club CDN by themselves, so they load fast. That covers picture files next to the guide and links GitHub gave you for a dragged-in picture. You don't run anything, and the guide's links are changed to the CDN copies for you.
 
-Put the picture next to the guide in `src/content/docs/guides/`, or in a folder named after it, like `src/content/docs/guides/blink/`, and link it as `./board.png` or `./blink/board.png`. And if you can't add files, drag the picture into your pull request's description and use the link GitHub gives you. It moves to the CDN after merge like a file does. [Update a guide](/docs/write/update/#add-pictures) has the steps. On your own computer, `npm run update-guide -- <guide> --image <file>` copies and shrinks a picture for you.
+Put the picture next to the guide in `src/content/docs/guides/`, or in a folder named after it, like `src/content/docs/guides/blink/`, and link it as `./board.png` or `./blink/board.png`. And if you can't add files, drag the picture into your pull request's description and use the link GitHub gives you. It moves to the CDN after merge like a file does. [Update a guide](/docs/write/update/#add-pictures) has the steps. On your own computer, `bun run update-guide <guide> --image <file>` copies and shrinks a picture for you.
 
 ## Short clips
 
@@ -49,7 +49,7 @@ Watch [how the wiring goes together](https://youtu.be/dQw4w9WgXcQ) before you st
 
 YouTube links can be `watch?v=` addresses, `youtu.be` links, or `shorts`, `embed` and `live` addresses, and they can start partway through with `?t=90`.
 
-A video for the whole guide belongs in the front matter as [`video:`](/docs/write/front-matter/), which shows it above the guide. There it has to be YouTube or a video file. A Vimeo link in `video:` shows nothing at all, so put Vimeo in the body.
+A video for the whole guide belongs in the front matter as [`video:`](/docs/write/front-matter/), which shows it above the guide. There it has to be YouTube or a video file. A Vimeo link in `video:` gets a plain link and no player, so put Vimeo in the body.
 
 A video file you host yourself, such as an `.mp4`, `.webm` or `.mov` address on its own line, gets a normal video player.
 
@@ -82,7 +82,7 @@ slides_pdf: "https://cdn.hackclub.com/…/slides.pdf"
 notes: "https://cdn.hackclub.com/…/notes.pdf"
 ```
 
-For a workshop in parts, list each part's files under `parts:`. The number belongs to the heading `## Part 2: …`, which gets a "Slides" link to that part's deck.
+For a workshop in parts, list each part's files under `parts:`. The number belongs to the heading `## Part 2: …`, which gets a "Slides for part 2" link to that part's deck.
 
 ```yaml
 parts:

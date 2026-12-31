@@ -129,8 +129,8 @@ Stabilizers need to be placed in the schematic too so they get
 footprints on the PCB.
 
 Only add a stabilizer for each key that is **2u or wider** (spacebar,
-backspace, left shift, enter). For a standard 60% layout, that's
-usually 3-4 stabilizers.
+backspace, both shifts, enter). For a standard 61-key layout, that's
+5 stabilizers.
 
 ### Place MX_stab symbols
 

@@ -237,7 +237,7 @@ if true then
 end
 ```
 
-If the boolean between the `if` and `then` is `true` then the up to `end` is run. Otherwise, Pico just skips the whole expression.
+If the boolean between the `if` and `then` is `true` then the code up to `end` is run. Otherwise, Pico just skips the whole expression.
 
 We can get that boolean with the `btn` function, which returns `true` or `false` depending on whether a button is pressed.
 
@@ -412,7 +412,7 @@ function _update()
 end
 ```
 
-If you run the program now you'll notice that nothing appears - that's because we need to actually display the drops that we add. But if you think about it, we can't just magically display the whole table and install must call the `spr` function for every element in it. This is where the `for` loop comes in: it lets you execute a bit of code for every item in a list.
+If you run the program now you'll notice that nothing appears - that's because we need to actually display the drops that we add. But if you think about it, we can't just magically display the whole table and instead must call the `spr` function for every element in it. This is where the `for` loop comes in: it lets you execute a bit of code for every item in a list.
 
 ```lua
 function _draw()

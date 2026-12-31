@@ -19,6 +19,8 @@ Hello, I’m William! We’ll start with a 150 mm ruler in Autodesk Fusion, cut 
 
 <img src="https://cdn.hackclub.com/01a2b496-e9d1-77cd-a2ea-2d6373761184/d0917dbd29c0218a_527321254-671ef482-5fce-4c28-94b9-5f2684285427.avif" alt="A black 3D-printed ruler with numbers from 1 to 14" />
 
+You need [Autodesk Fusion](https://www.autodesk.com/products/fusion-360/personal) installed on your computer. Check which free licence you qualify for (personal or education) before you download it.
+
 ## 1. Find your way around Fusion
 
 ### Fusion 360 UI

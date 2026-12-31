@@ -165,7 +165,7 @@ At this point, your `<img>` should look like this:
 />
 ```
 
-Congratulations, you have a working game now! You're all done! Now you can go to [FGL](https://fgl.com) and sell your game to sponsors and make millions of dollars!
+Congratulations, you have a working game now! You're all done! Now you can go sell your game to sponsors and make millions of dollars!
 
 ## Hiding Bigfoot
 

@@ -48,9 +48,9 @@ PICO-8 uses a language called Lua, which is simple and readable. The screen is a
 
 Click inside the console, then press `Esc` to open the editor. Run your code with `Ctrl+R`. From the running game, press `Esc` twice to get back to the editor. Look for these tabs at the top.
 
-- **Code editor** (the &lt;/&gt; icon) - where you write Lua code
+- **Code editor** (the `()` icon) - where you write Lua code
 - **Sprite editor** (the face icon) - where you draw your ship and enemies
-- **Sound editor** (the note icon) - for sound effects later
+- **Sound editor** (the speaker icon) - for sound effects later
 
 **Prediction**
 

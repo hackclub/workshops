@@ -311,7 +311,7 @@ function handleEnd() {
 
 At the end we hide the test with `display = 'none'` and show the results with `display = 'block'`.
 
-Type the whole text once. For a quicker check, make `text` shorter.
+Type the whole text once. For a quicker check, make `text` shorter, but keep it long enough to take more than a second. The clock counts whole seconds, so at 0 seconds your speed would be `Infinity`.
 
 <details>
 <summary>The whole script.js</summary>

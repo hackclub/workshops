@@ -71,16 +71,14 @@ When a user runs one of these commands, the bot can show information, send messa
 
 ## Set up your Slack app
 
-First, let’s name your bot! Give it a unique name to ensure it doesn’t overlap with anything already on slack:
-
- 
+First, let’s name your bot! Give it a unique name to ensure it doesn’t overlap with anything already on slack. This guide uses “My cool bot” as the example.
 
 Before you can write any code, you need to register your bot with Slack and grab the tokens it’ll use to authenticate.
 
 ### 1\. Create the app
 
 1.  Go to the Slack Apps dashboard: [https://api.slack.com/apps](https://api.slack.com/apps) and click **Create New App → From scratch**.
-2.  Call it My cool bot and pick the Hack Club workspace.
+2.  Type your bot’s name and pick the Hack Club workspace.
 3.  Click **Create App**.
 
 ### 2\. Enable Socket Mode

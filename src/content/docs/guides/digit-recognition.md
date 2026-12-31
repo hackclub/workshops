@@ -466,20 +466,18 @@ model.fit(X_train, Y_train,
 *   **`verbose=1`**: show a progress bar.
 *   **`validation_data`**: after each epoch, test the model on images it isn't training on.
 
-    Epoch 1/4
-    469/469 [==============================] - 4s 9ms/step - loss: 0.2838 - accuracy: 0.9189 - val_loss: 0.1467 - val_accuracy: 0.9574
-    Epoch 2/4
-    469/469 [==============================] - 4s 8ms/step - loss: 0.1214 - accuracy: 0.9649 - val_loss: 0.0964 - val_accuracy: 0.9710
-    Epoch 3/4
-    469/469 [==============================] - 4s 9ms/step - loss: 0.0843 - accuracy: 0.9746 - val_loss: 0.0776 - val_accuracy: 0.9753
-    Epoch 4/4
-    469/469 [==============================] - 4s 9ms/step - loss: 0.0638 - accuracy: 0.9807 - val_loss: 0.0700 - val_accuracy: 0.9790
+```
+Epoch 1/4
+469/469 [==============================] - 4s 9ms/step - loss: 0.2838 - accuracy: 0.9189 - val_loss: 0.1467 - val_accuracy: 0.9574
+Epoch 2/4
+469/469 [==============================] - 4s 8ms/step - loss: 0.1214 - accuracy: 0.9649 - val_loss: 0.0964 - val_accuracy: 0.9710
+Epoch 3/4
+469/469 [==============================] - 4s 9ms/step - loss: 0.0843 - accuracy: 0.9746 - val_loss: 0.0776 - val_accuracy: 0.9753
+Epoch 4/4
+469/469 [==============================] - 4s 9ms/step - loss: 0.0638 - accuracy: 0.9807 - val_loss: 0.0700 - val_accuracy: 0.9790
 
-
-
-
-
-    <tensorflow.python.keras.callbacks.History at 0x7f3ab2457da0>
+<tensorflow.python.keras.callbacks.History at 0x7f3ab2457da0>
+```
 
 
 

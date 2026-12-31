@@ -83,7 +83,7 @@ Say you only want the Embassy guides. You could filter `guides.json` yourself, b
 | `/api/v1/guides/by-program/{slug}.json` | [`/api/v1/guides/by-program/embassy.json`](/api/v1/guides/by-program/embassy.json) |
 | `/api/v1/guides/by-topic/{slug}.json` | [`/api/v1/guides/by-topic/hardware.json`](/api/v1/guides/by-topic/hardware.json) |
 
-Both are wrapped like the other lists, with `apiVersion`, `generatedAt`, `count` and a `guides` array. A program with no guides gives `count: 0` and an empty array, so a program like Advent, which has no guides here yet, answers with nothing in the list. A slug that doesn't exist gives a 404.
+Both are wrapped like the other lists, with `apiVersion`, `generatedAt`, `count` and a `guides` array. A program with no guides gives `count: 0` and an empty array, so a program like Molten, which has no guides here, answers with nothing in the list. A slug that doesn't exist gives a 404.
 
 A guide with two topics turns up in both topics' lists, so the counts add up to more than the number of guides.
 

@@ -434,7 +434,7 @@ const subAlgos = [
   // start root + end rush
   (len, rootPitch) => {
     const pattern = empty(len);
-    pattern[0] = rootPitch;
+    pattern[0] = { pitch: rootPitch };
     const endChoices = [-2, -4, -6, -8, -10];
     takeRandom(randRange(1, 5), endChoices).forEach((index) => {
       pattern[len + index] = randSub(rootPitch);

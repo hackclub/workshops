@@ -480,7 +480,7 @@ section {
 
 ### Stagger Your Cards
 
-The CSS above uses a variable called --i to delay each card a little more than the last. Hand it to each card from your .map(), using its position in the list.
+The CSS above uses a variable called `--i` to delay each card a little more than the last. Hand it to each card from your .map(), using its position in the list.
 
 1. Pass `style={{ "--i": i }}` to each card.
 2. Change the parameter in `ProjectCard` to `{ name, blurb, link, style }` and put `style={style}` on the `<article>`.
@@ -592,7 +592,7 @@ Go back to the three words in `DESIGN.md`. Do your colors, fonts, words and soun
 Here are a bunch of ways to push it further. Pick the ones that fit your story, mix them, or ignore all of them and do something nobody's thought of.
 
 1. Draw your own art. Doodle on paper, take a photo, and use it as a background, a border, or a little character that follows the story.
-2. A custom cursor. cursor: url("star.png"), auto; in your CSS turns the mouse into anything.
+2. A custom cursor. `cursor: url("star.png"), auto;` in your CSS turns the mouse into anything.
 3. A theme toggle. Store dark or light in useState and swap your CSS variables. Or go further: a day and night version, or seasons.
 4. A loading screen that sets the mood before the story starts.
 5. An easter egg. A secret key combo, a hidden button, a character that reacts if you click it 10 times.

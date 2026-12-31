@@ -240,8 +240,8 @@ client.on(Events.MessageCreate, (message) => {
 
 - The if statement checks if the message starts with `!get`
 - The first line in the if statement gets rid of the `!get` part of the message to isolate the message
-- The second line gets the message in the JSON file.
-- The third line has the bot send the message in the Discord channel.
+- The next two lines look for a message saved under that name by this user.
+- The last line has the bot send the message in the Discord channel, or a note if there isn't one.
 
 ## Delete Command
 
@@ -267,9 +267,10 @@ client.on(Events.MessageCreate, (message) => {
 
 - As usual, the if statement makes sure the message starts with `!delete`
 - The first line in the if statement isolates the message
-- The second line deletes the message in the JSON
-- The third line updates the JSON with the message now deleted
-- The fourth line sends a message to let the user know the message was deleted
+- The second line stops there if the user hasn't saved anything yet
+- The third line deletes the message
+- The fourth line updates the JSON file with the message now deleted
+- The last line sends a message to let the user know the message was deleted
 
 ## List Command
 

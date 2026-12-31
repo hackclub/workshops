@@ -299,7 +299,7 @@ And to display it, guess what? That's already taken care of by our familiar frie
 
 ### Moving the Enemy
 
-Much like how we made the player move by changing its position incrementally, we'll modifying the position of the enemy within the `draw()` function.
+Much like how we made the player move by changing its position incrementally, we'll be modifying the position of the enemy within the `draw()` function.
 
 Let's make it come towards the player, and have it drop down to the bottom of the canvas:
 
@@ -678,7 +678,7 @@ Now, go ahead and replace our existing `background()` call in `draw()` with `bac
 
 ```diff
 // in the draw function...
--background(0, 50, 100);
+-background(0, 0, 100);
 +background(backgroundImage);
 ```
 
@@ -706,7 +706,7 @@ enemy.addImage(enemyImage)
 enemy.rotationSpeed = 4.0
 ```
 
-Your game should now look pretty much identical to our target GIF. Rock on :punch:.
+Your game should now look pretty much identical to our target GIF. Rock on!
 
 Feel free to customize the enemy's rotation speed to make it faster/slower!
 
@@ -809,7 +809,6 @@ Infinite possibilities await you! [p5.js documentation](https://p5js.org/referen
 - [Patrick Dodge](http://katielattaa.github.io/dodge/)
 - [Dodge with Levels](https://gabriellazrak.github.io/dodge/)
 - [Collect Poo](https://jocyhe.github.io/collectpoo/index.html)
-- [Ragdoll Laser Dodge](http://www.roundgames.com/game/Ragdoll+Laser+Dodge)
 
 ## Attributions
 

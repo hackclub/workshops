@@ -288,7 +288,17 @@ For this part you'll need an assembled, checked board and a USB data cable. Let'
 
 1. Back up the board's current files. Follow the CircuitPython installation steps for the [Waveshare ESP32-S3-Zero](https://circuitpython.org/board/waveshare_esp32_s3_zero/) or [XIAO ESP32S3](https://circuitpython.org/board/seeed_xiao_esp32s3/). Wait for the `CIRCUITPY` drive.
 2. Download the [CircuitPython library bundle](https://circuitpython.org/libraries) matching your installed major version. Copy its `lib/adafruit_midi` folder into `CIRCUITPY/lib`.
-3. Save the following as `code.py` on `CIRCUITPY`. `board.IO13` is GPIO13 on the Waveshare example. Change it to your pad's pin. For example, use `board.D0` **only if** you wired your XIAO pad to D0 (GPIO1). Keep your fingers off the pad while the board starts so it can measure the untouched value.
+3. USB MIDI is [off by default](https://docs.circuitpython.org/en/latest/shared-bindings/usb_midi/) on these boards, because the chip only has room for a few USB devices at once. Save this as `boot.py` on `CIRCUITPY`, then press the board's reset button. It turns off the keyboard and mouse device to make room for MIDI.
+
+   ```python title="boot.py"
+   import usb_hid
+   import usb_midi
+
+   usb_hid.disable()
+   usb_midi.enable()
+   ```
+
+4. Save the following as `code.py` on `CIRCUITPY`. `board.IO13` is GPIO13 on the Waveshare example. Change it to your pad's pin. For example, use `board.D0` **only if** you wired your XIAO pad to D0 (GPIO1). Keep your fingers off the pad while the board starts so it can measure the untouched value.
 
 ```python
 import time
