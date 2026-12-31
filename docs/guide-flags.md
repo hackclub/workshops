@@ -20,9 +20,7 @@ A review or a code check alone doesn’t earn a `last_checked` date. Record that
 
 ### Lost pictures
 
-- [ ] [Teaching Kids to Code](https://github.com/hackclub/workshops/blob/main/src/content/docs/guides/club-teaching-kids-to-code.md): 7
 - [ ] [Web Chat](https://github.com/hackclub/workshops/blob/main/src/content/docs/guides/web-chat.md): 6
-- [ ] [Running a Hack Camp](https://github.com/hackclub/workshops/blob/main/src/content/docs/guides/club-hack-camp.md): 6
 - [ ] [Animated 3D Models](https://github.com/hackclub/workshops/blob/main/src/content/docs/guides/3d-models-with-zdog.md): 1
 - [ ] [Web Login](https://github.com/hackclub/workshops/blob/main/src/content/docs/guides/login-auth.md): 1
 - [ ] [Space Bar Games](https://github.com/hackclub/workshops/blob/main/src/content/docs/guides/space-game.md): 1
