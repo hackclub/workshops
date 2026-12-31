@@ -42,9 +42,9 @@ A high quality guide has you build or do something real, explains why each step 
 ## Taking a guide off
 
 1. Delete its file in `src/content/docs/guides/` and its translations.
-2. Add a line to [cut-guides.csv](cut-guides.csv). A test fails if a guide on that list comes back.
+2. Add a line to [cut-guides.csv](cut-guides.csv).
 3. Send its old address somewhere useful: `src/lib/redirects.mjs` for `/guides/<name>`, and `src/lib/old-addresses.mjs` for the address it had on workshops or jams.
-4. Fix links to it (`build_next`, `next` and links in the text), then run `bun run build` and `bun run test`.
+4. Fix links to it (`build_next`, `next` and links in the text), then run `bun run build`.
 
 A merged guide keeps its old address the same way, pointed at the guide that took it in.
 

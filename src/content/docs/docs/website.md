@@ -16,7 +16,7 @@ bun install
 bun run dev
 ```
 
-Open `http://localhost:4321`. Change something, save, and the page updates. Before you open a pull request, run `bun run lint`, `bun run check`, `bun run build` and `bun run test`. [Run it on your computer](/docs/website/run-it-locally/) explains why, and what to do when they complain.
+Open `http://localhost:4321`. Change something, save, and the page updates. Before you open a pull request, run `bun run lint`, `bun run fmt:check`, `bun run check` and `bun run build`. [Run it on your computer](/docs/website/run-it-locally/) explains why, and what to do when they complain.
 
 ## Which page do you need?
 
@@ -41,7 +41,7 @@ Writing guides has its own section, and so does using the API from your own code
 ## Before you open a pull request
 
 - [ ] The change is focused, and the description says what a reader or maintainer gets from it.
-- [ ] `bun run lint`, `bun run check`, `bun run build` and `bun run test` all pass.
+- [ ] `bun run lint`, `bun run fmt:check`, `bun run check` and `bun run build` all pass.
 - [ ] A visual change looks right in the light and dark themes and on a narrow screen, and it respects reduced-motion settings.
 - [ ] A content or API change is reflected in the guide or program page and in the API docs.
 - [ ] No credentials, API keys or build output are committed.

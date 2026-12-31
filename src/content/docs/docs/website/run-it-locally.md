@@ -30,12 +30,12 @@ Before a pull request, run these four:
 
 ```sh
 bun run lint
+bun run fmt:check
 bun run check
 bun run build
-bun run test
 ```
 
-`bun run lint` finds common React and Next.js slips. `bun run check` has TypeScript look for mistakes in the code. `bun run build` makes every page and every API file into `.next/`, and then the search index. It also stops if a guide breaks the [front matter rules](/docs/write/front-matter/#what-the-build-checks). `bun run test` (not `bun test`, which starts Bun's own test runner) looks through the built site for links, pictures and redirects that lead nowhere.
+`bun run lint` finds common React and Next.js slips. `bun run fmt:check` fails when a file isn't formatted, and `bun run fmt` fixes it. `bun run check` has TypeScript look for mistakes in the code. `bun run build` makes every page and every API file into `.next/`, and then the search index. It also stops if a guide breaks the [front matter rules](/docs/write/front-matter/#what-the-build-checks).
 
 GitHub runs all four on every pull request.
 
@@ -50,7 +50,7 @@ Some guides need fixing:
 
 The message names the file and what to change. The same check catches a missing `difficulty` or `topics`, a `ysws` that isn't a program (it lists the programs that do exist), a `build_next` that names a guide that isn't there, and a link guide with a missing or wrong `url`. Fix the line and run the build again.
 
-It doesn't catch everything. A typo in a topic name goes straight through, and so does a link to another site that no longer works. Those need a person.
+It doesn't catch everything. A typo in a topic name goes straight through, and so does a link that leads nowhere. Those need a person.
 
 ## The other scripts
 
@@ -67,7 +67,7 @@ Some scripts aren't in `package.json` because you run them rarely. `scripts/buil
    git switch -c fix-sidebar-icon
    ```
 
-3. Make the change, then run `bun run lint`, `bun run check`, `bun run build` and `bun run test`.
+3. Make the change, then run `bun run lint`, `bun run fmt:check`, `bun run check` and `bun run build`.
 4. Commit, push, and open a pull request against `main` on `hackclub/workshops`. Say what changed, and add screenshots if people will see it.
 
 A new or updated tutorial follows the [Write a guide](/docs/write/) steps instead. For a code or API change, name the page or endpoint it touches, so the reviewer knows what to open.
