@@ -1,0 +1,33 @@
+body {
+  font-family: system-ui, sans-serif;
+  text-align: center;
+}
+
+#game {
+  /* The mole is placed relative to this box */
+  position: relative;
+  width: 320px;
+  height: 320px;
+  margin: 0 auto;
+  background: #7ab55c;
+  border-radius: 16px;
+}
+
+#mole {
+  /* Change left and top in your JS to move the mole */
+  position: absolute;
+  left: 128px;
+  top: 128px;
+  width: 64px;
+  height: 64px;
+  border: 0;
+  background: none;
+  font-size: 48px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+#mole:disabled {
+  opacity: 0.4;
+  cursor: default;
+}

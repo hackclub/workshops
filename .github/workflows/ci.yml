@@ -1,3 +1,4 @@
+# Checks every pull request and every merge. A guide with a missing or wrong field fails here.
 name: CI
 
 on:
@@ -16,14 +17,36 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # so a pull request can be compared with its base for the picture check
 
       - name: Setup Bun
-        uses: oven-sh/setup-bun@v2
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      # Pictures in the guides and picture files this pull request adds or changes: missing files, files over
+      # 8 MB and links that expire fail here, before merge (scripts/check-pictures.mjs).
+      - name: Check pictures
+        if: github.event_name == 'pull_request'
+        run: |
+          git diff --name-only --diff-filter=AM "origin/${{ github.base_ref }}...HEAD" -- src/content > changed.txt
+          if [ -s changed.txt ]; then node scripts/check-pictures.mjs $(cat changed.txt); else echo "No guide files changed."; fi
 
       - name: Install dependencies
         run: bun install --frozen-lockfile
 
+      - name: Lint
+        run: bun run lint
+
+      - name: Check types
+        run: bun run check
+
       - name: Build
         run: bun run build
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Test
+        run: bun run test

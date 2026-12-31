@@ -1,0 +1,547 @@
+---
+title: "Jogo da Memória"
+description: "Crie seu próprio jogo da memória utilizando JavaScript"
+lang: "pt-BR"
+source: "https://workshops.hackclub.com/memory_game/pt-br/"
+authors:
+  - { name: "giridhar7632", github: "giridhar7632" }
+  - { name: "vitorvavolizza", github: "vitorvavolizza" }
+---
+
+O jogo da memória é um jogo de cartas simples em que você precisa combinar pares virando 2 cartas por vez. Neste workshop, vamos construir um jogo de memória simples utilizando JavaScript. Dê uma olhada no projeto final e no código.
+
+![Projeto Final](https://cdn.hackclub.com/01a2b5c9-eee2-7b41-9d8e-dcf1943b3d63/final.gif)
+
+## Como jogar...
+
+### Regras
+
+- Você vai começar virando uma carta.
+- Se a próxima carta que você virar for igual a primeira, você ganha +1 em sua pontuação.
+- Essas cartas então desaparecem.
+- Se a próxima carta que você virar não combinar com a outra, as cartas viram de volta.
+- O jogo continua até que você combine todas as cartas do tabuleiro.
+
+## Pré-requisitos
+
+![pré-requisitos](https://cdn.hackclub.com/019c258d-6d1f-7a76-8964-6e915e6022b7/0prerequisites.png)
+Conhecimento básico de HTML5, CSS3 e JavaScript. Usaremos algumas funções embutidas do JavaScript. Além disso, o estilo será o mais simples possível.
+
+## Configuração
+
+Você precisa de três arquivos: `index.html`, `style.css` e `script.js`. [Prepare uma página web](/docs/place-to-code/#a-web-page) (em inglês), no navegador ou no seu próprio computador, para ter os três.
+
+Vamos montar um tabuleiro de 3 × 4 cartas. Os links das imagens já estão no código. Se preferir usar suas próprias imagens, escolha seis figuras quadradas e use cada uma duas vezes.
+
+Depois de configurar, vamos prosseguir.
+
+## O HTML
+
+Vamos criar o esboço do nosso jogo.
+
+Altere o `title` para alguma coisa divertida e crie um `h1` dentro do `body`. Depois, crie um parágrafo com um `span` de id `pontuacao`.
+
+```html
+<h1>~ Jogo da Memória ~</h1>
+<p>Pontuação: <span id="pontuacao"></span></p>
+```
+
+Crie um elemento `div` com uma classe de `tabuleiro`. Vamos criar o tabuleiro do jogo usando JavaScript dentro deste `div`.
+
+```html
+<div class="tabuleiro"></div>
+```
+
+O seu arquivo `index.html` vai parecer com isso no final:
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Jogo da Memória</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <h1>~ Jogo da Memória ~</h1>
+    <p>Pontuação: <span id="pontuacao"></span></p>
+    <div class="tabuleiro"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
+```
+
+Atualize a página para verificar se todas as tags estão funcionando.
+
+![Saída CSS](https://cdn.hackclub.com/01a2b5c9-ef89-73b3-8588-1ebc913548b5/inicio.png)
+
+Em `style.css`, organize as cartas em quatro colunas. A largura máxima de 400 px dá até 100 px para cada carta.
+
+```css
+body { font-family: sans-serif; text-align: center; }
+.tabuleiro {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 400px;
+  margin: auto;
+}
+.tabuleiro img { width: 100%; aspect-ratio: 1; cursor: pointer; }
+```
+
+Concluímos o esboço do nosso projeto. Agora vá para o arquivo `script.js` e vamos começar a criar o jogo.
+
+## O JavaScript
+
+Crie um DOM [event-listener](https://developer.mozilla.org/en-US/docs/Web/API/EventListener) para o evento [DOMContentLoaded](https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event). Todo o nosso código JavaScript estará dentro do listener de eventos, que será executado depois que o conteúdo da página da web for carregado.
+
+```javascript
+document.addEventListener('DOMContentLoaded', () => {
+  // O código vai aqui...
+})
+```
+
+Dentro do listener de eventos, crie um array para as cartas que usaremos no jogo. Adicione duas de cada carta para o jogador poder combiná-las. Os links públicos para as imagens são fornecidos no código abaixo. Se você baixou as imagens ou usou suas próprias imagens, adicione o caminho relativo às imagens. Além disso, nomeie-as como desejar.
+
+```javascript
+document.addEventListener('DOMContentLoaded', () => {
+  const arrayDeCartas = [
+    {
+      name: '1',
+      img: 'https://cdn.hackclub.com/01a2b5be-b905-7994-b05a-40d6fb5100d4/11.png'
+    },
+    {
+      name: '2',
+      img: 'https://cdn.hackclub.com/01a2b5be-c74a-7fdf-a364-8035993321b7/22.png'
+    },
+    {
+      name: '3',
+      img: 'https://cdn.hackclub.com/01a2b5be-d78c-7e0b-858d-8c71b1ed9aeb/33.png'
+    },
+    {
+      name: '4',
+      img: 'https://cdn.hackclub.com/01a2b5be-ea66-7569-a9cc-84ff3aad8c95/44.png'
+    },
+    {
+      name: '5',
+      img: 'https://cdn.hackclub.com/01a2b5ca-1bd6-7495-a877-70ecd4f3d89d/55.png'
+    },
+    {
+      name: '6',
+      img: 'https://cdn.hackclub.com/01a2b5ca-3f08-7032-a3c8-a7a5a298aaba/06.png'
+    },
+    {
+      name: '1',
+      img: 'https://cdn.hackclub.com/01a2b5be-b905-7994-b05a-40d6fb5100d4/11.png'
+    },
+    {
+      name: '2',
+      img: 'https://cdn.hackclub.com/01a2b5be-c74a-7fdf-a364-8035993321b7/22.png'
+    },
+    {
+      name: '3',
+      img: 'https://cdn.hackclub.com/01a2b5be-d78c-7e0b-858d-8c71b1ed9aeb/33.png'
+    },
+    {
+      name: '4',
+      img: 'https://cdn.hackclub.com/01a2b5be-ea66-7569-a9cc-84ff3aad8c95/44.png'
+    },
+    {
+      name: '5',
+      img: 'https://cdn.hackclub.com/01a2b5ca-1bd6-7495-a877-70ecd4f3d89d/55.png'
+    },
+    {
+      name: '6',
+      img: 'https://cdn.hackclub.com/01a2b5ca-3f08-7032-a3c8-a7a5a298aaba/06.png'
+    }
+  ]
+
+  // O código vai aqui...
+})
+```
+
+Agora estamos prontos para criar nosso tabuleiro do jogo.
+
+## Tabuleiro
+
+Lembre-se, vamos codificar tudo após o `arrayDeCartas`.
+
+Agora temos que criar quatro constantes:
+
+- `tabuleiro`: O elemento `div` com a classe `tabuleiro` usando o [querySelector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector).
+- `resultado`: O `span` com um id de `pontuacao`, para adicionarmos a pontuação ao vivo.
+- `placeholder`: O placeholder da imagem. O placeholder representa a parte de trás das cartas.
+- `branco`: para a imagem em branco. No lugar de uma imagem vazia, uma imagem branca é mostrada.
+
+```javascript
+const tabuleiro = document.querySelector('.tabuleiro')
+const resultado = document.querySelector('#pontuacao')
+const placeholder = 'https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png'
+const branco = 'https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png'
+```
+
+Agora crie uma função `criarTabuleiro()` e itere sobre os elementos do `arrayDeCartas` usando um loop `for` e adicione as cartas ao nosso tabuleiro.
+
+```js
+function criarTabuleiro() {
+  for (let i = 0; i < arrayDeCartas.length; i++) {
+    // o Código vai aqui...
+  }
+}
+```
+
+Crie um elemento `img` usando `document.createElement` para cada carta.
+
+```js
+const carta = document.createElement('img')
+```
+
+Usando `setAttribute()`, adicione os atributos `src` e `data-id` à imagem. Vamos primeiro definir o atributo `src` para a imagem do placeholder (ou seja, vamos assumir a imagem do placeholder como uma carta invertida). O link para a imagem do placeholder é fornecido no código, caso contrário, adicione o caminho relativo à imagem.
+
+```js
+carta.setAttribute('src', placeholder)
+carta.setAttribute('data-id', i)
+```
+
+**Explicação:**
+
+- [createElement()](https://developer.mozilla.org/en-US/docs/Web/API/Document/createElement) cria o elemento HTML especificado pela tagName.
+- [setAttribute()](https://developer.mozilla.org/en-US/docs/Web/API/Element/setAttribute) define o valor de um atributo no elemento especificado.
+- [data-attribute](https://developer.mozilla.org/en-US/docs/Learn/HTML/Howto/Use_data_attributes) nos permite armazenar informações extras sobre o padrão da tag HTML.
+
+Para cada clique chamar `viraCarta`, vamos adicionar um listener. Deixe esta linha comentada até criar a função.
+
+```js
+// carta.addEventListener('click', viraCarta)
+```
+
+Depois, adicione a `carta` no `tabuleiro` usando `appendChild()`.
+
+```js
+tabuleiro.appendChild(carta)
+```
+
+O método [appendChild()](https://developer.mozilla.org/en-US/docs/Web/API/Node/appendChild) adiciona um nó ao final da lista de filhos de um pai especificado.
+
+Confira a função inteira. Mantenha as quatro constantes que já declarou acima dela.
+
+```javascript
+function criarTabuleiro() {
+  for (let i = 0; i < arrayDeCartas.length; i++) {
+    const carta = document.createElement('img')
+    carta.setAttribute('src', placeholder)
+    carta.setAttribute('data-id', i)
+    // carta.addEventListener('click', viraCarta)
+    tabuleiro.appendChild(carta)
+  }
+}
+```
+
+Depois de definir a função, chame ela com:
+
+```js
+criarTabuleiro()
+```
+
+Atualize a página e veja o seu tabuleiro do jogo.
+
+Os cartões estão virados para baixo (ou seja, estão mostrando a imagem de placeholder).
+
+![Saída temporária](https://cdn.hackclub.com/01a2b5c9-f005-7bc3-90c8-00ec23ce24e9/tabuleiro.png)
+
+## viraCarta
+
+Quando uma carta é clicada, vamos virá-la.
+
+Vamos guardar os nomes e os índices das cartas viradas em dois arrays. Um terceiro array guarda os pares encontrados. Declare os três dentro de `DOMContentLoaded`, antes de chamar `criarTabuleiro()`.
+
+```js
+let cartasClicadas = []
+let cartasClicadasId = []
+const cartasCombinadas = []
+```
+
+Crie a funcão `viraCarta()`. Depois, dentro dela, crie a variável `cartaId`, que é o atributo `data-id` de uma carta clicada, usando `getAttribute()`.
+
+```js
+function viraCarta() {
+  const cartaId = this.getAttribute('data-id')
+  // O Código vai aqui...
+}
+```
+
+Agora adicione o nome deste cartão no array `cartasClicadas` baseado no `cartaId` usando o método `push()`. Coloque também o id deste cartão (ou seja, `cartaId`) na matriz `cartasClicadasId`.
+
+```js
+cartasClicadas.push(arrayDeCartas[cartaId].name)
+cartasClicadasId.push(cartaId)
+```
+
+Em seguida, adicione a parte frontal do cartão. A imagem no `arrayDeCartas` correspondente ao `cartaId`, usando `setAttribute`.
+
+```js
+this.setAttribute('src', arrayDeCartas[cartaId].img)
+```
+
+Ao virar duas cartas, espere meio segundo para o jogador conseguir vê-las. Durante esse tempo, ignore novos cliques. Para isso, coloque `if (cartasClicadas.length === 2) return` no início de `viraCarta` e o trecho abaixo no fim.
+
+```js
+if (cartasClicadas.length === 2) {
+  setTimeout(checarPorCombinacao, 500)
+}
+```
+
+**Explicação:**
+
+- [getAttribute()](https://developer.mozilla.org/en-US/docs/Web/API/Element/getAttribute) retorna o valor de um atributo especificado no elemento.
+- [push()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push) adiciona um ou mais elementos ao final de um array e retorna o novo comprimento do array.
+- [setTimeout()](https://developer.mozilla.org/en-US/docs/Web/API/WindowOrWorkerGlobalScope/setTimeout) define um cronômetro que executa uma função ou parte do código especificado quando o cronômetro expira.
+
+A função `viraCarta` ficará assim:
+
+```js
+function viraCarta() {
+  if (cartasClicadas.length === 2) return
+  const cartaId = this.getAttribute('data-id')
+  cartasClicadas.push(arrayDeCartas[cartaId].name)
+  cartasClicadasId.push(cartaId)
+  this.setAttribute('src', arrayDeCartas[cartaId].img)
+  if (cartasClicadas.length === 2) {
+    setTimeout(checarPorCombinacao, 500)
+  }
+}
+```
+
+Descomente `carta.addEventListener('click', viraCarta)` e, por enquanto, comente só a linha de `setTimeout`. Salve e clique em três cartas. As duas primeiras devem virar e a terceira deve esperar.
+
+![Flip card](https://cdn.hackclub.com/01a2b5c9-f0bc-741c-93c2-09bc1a25d030/firstv.gif)
+
+Criamos um tabuleiro de jogo que funciona!
+
+![Yeeess !!](https://cdn.hackclub.com/019c258d-7717-7df0-8618-a62145422f23/0woo__.gif)
+
+Agora que temos as cartas viradas, vamos lidar com a lógica de correspondência.
+
+## Como conferir os pares
+
+Quando clicamos na primeira carta, ela precisa esperar até que outra carta seja virada. Então, agora, quando o usuário clicar na segunda carta, verificaremos se ela é compatível.
+
+Para fazer isso, vamos criar uma função `checarPorCombinacao()`. Dentro da função, selecionaremos todas as imagens que criamos usando `querySelectorAll()` e definiremos um array `cartas`. Também obteremos os dois elementos do array `cartasClicadasId` em duas variáveis `primeiraCarta` e `segundaCarta` respectivamente.
+
+```js
+function checarPorCombinacao() {
+  const cartas = tabuleiro.querySelectorAll('img')
+  const primeiraCarta = cartasClicadasId[0]
+  const segundaCarta = cartasClicadasId[1]
+  // código seguinte...
+}
+```
+
+Quando terminar a função abaixo, descomente a linha de `setTimeout` em `viraCarta` e atualize a página.
+
+Se você clicar duas vezes na mesma carta, o jogo vai mostrar um aviso e virar a carta de volta.
+
+```js
+if (primeiraCarta === segundaCarta) {
+  cartas[primeiraCarta].setAttribute('src', placeholder)
+  cartas[segundaCarta].setAttribute('src', placeholder)
+  alert('Você clicou na mesma carta!')
+}
+```
+
+Se as duas cartas forem iguais, você ganha um ponto! Vamos trocar as imagens por espaços em branco e guardar o par em `cartasCombinadas` com `push()`. O tamanho desse array é a sua pontuação.
+
+```js
+else if (cartasClicadas[0] === cartasClicadas[1]) {
+  cartas[primeiraCarta].setAttribute('src', branco)
+  cartas[segundaCarta].setAttribute('src', branco)
+  cartasCombinadas.push(cartasClicadas)
+}
+```
+
+Assim que tivermos uma correspondência, os cartões em branco ainda serão "clicáveis" e isso é uma falha no que diz respeito à experiência do usuário.
+
+![clicável](https://cdn.hackclub.com/01a2b5c9-f16d-71cc-8df2-8f00f9253c65/secondv.gif)
+
+Para que as cartas encontradas não respondam mais a cliques, adicione estas duas linhas logo após `cartasCombinadas.push(cartasClicadas)`, dentro do mesmo `else if`.
+
+```javascript
+  cartas[primeiraCarta].removeEventListener('click', viraCarta)
+  cartas[segundaCarta].removeEventListener('click', viraCarta)
+```
+
+Se a próxima carta que você virar não corresponder, as cartas voltam como estavam. O jogo continua até que você combine todas as cartas do tabuleiro.
+
+```js
+else {
+  cartas[primeiraCarta].setAttribute('src', placeholder)
+  cartas[segundaCarta].setAttribute('src', placeholder)
+}
+```
+
+Ainda dentro da função, temos que adicionar a pontuação ao vivo na `pontuacao` usando `textContent`. Após a lógica ser executada, temos que limpar os arrays `cartasClicadas` e `cartasClicadasId` sempre.
+
+```js
+cartasClicadas = []
+cartasClicadasId = []
+resultado.textContent = cartasCombinadas.length
+```
+
+Vamos checar também se o jogador achou todos os pares de cartas. Para isso, checaremos se o tamanho do array `cartasCombinadas` é igual a quantidade de cartas dividida por 2.
+
+```js
+if  (cartasCombinadas.length === arrayDeCartas.length/2) {
+  resultado.textContent = 'Parabéns! Você encontrou todas as cartas!'
+}
+```
+
+Confira o `script.js` completo antes de embaralhar as cartas.
+
+```js
+document.addEventListener('DOMContentLoaded', () => {
+  const arrayDeCartas = [
+    {
+      name: '1',
+      img: 'https://cdn.hackclub.com/01a2b5be-b905-7994-b05a-40d6fb5100d4/11.png'
+    },
+    {
+      name: '2',
+      img: 'https://cdn.hackclub.com/01a2b5be-c74a-7fdf-a364-8035993321b7/22.png'
+    },
+    {
+      name: '3',
+      img: 'https://cdn.hackclub.com/01a2b5be-d78c-7e0b-858d-8c71b1ed9aeb/33.png'
+    },
+    {
+      name: '4',
+      img: 'https://cdn.hackclub.com/01a2b5be-ea66-7569-a9cc-84ff3aad8c95/44.png'
+    },
+    {
+      name: '5',
+      img: 'https://cdn.hackclub.com/01a2b5ca-1bd6-7495-a877-70ecd4f3d89d/55.png'
+    },
+    {
+      name: '6',
+      img: 'https://cdn.hackclub.com/01a2b5ca-3f08-7032-a3c8-a7a5a298aaba/06.png'
+    },
+    {
+      name: '1',
+      img: 'https://cdn.hackclub.com/01a2b5be-b905-7994-b05a-40d6fb5100d4/11.png'
+    },
+    {
+      name: '2',
+      img: 'https://cdn.hackclub.com/01a2b5be-c74a-7fdf-a364-8035993321b7/22.png'
+    },
+    {
+      name: '3',
+      img: 'https://cdn.hackclub.com/01a2b5be-d78c-7e0b-858d-8c71b1ed9aeb/33.png'
+    },
+    {
+      name: '4',
+      img: 'https://cdn.hackclub.com/01a2b5be-ea66-7569-a9cc-84ff3aad8c95/44.png'
+    },
+    {
+      name: '5',
+      img: 'https://cdn.hackclub.com/01a2b5ca-1bd6-7495-a877-70ecd4f3d89d/55.png'
+    },
+    {
+      name: '6',
+      img: 'https://cdn.hackclub.com/01a2b5ca-3f08-7032-a3c8-a7a5a298aaba/06.png'
+    }
+  ]
+
+  const tabuleiro = document.querySelector('.tabuleiro')
+  const resultado = document.querySelector('#pontuacao')
+  const placeholder = 'https://cdn.hackclub.com/01a2b5ca-4e42-7050-8d1c-8fb1bb232199/7placeholder.png'
+  const branco = 'https://cdn.hackclub.com/01a2b5ca-5d3f-7f60-8581-f42c19c3791f/6blank.png'
+
+  // Cria tabuleiro do jogo
+  function criarTabuleiro() {
+    for (let i = 0; i < arrayDeCartas.length; i++) {
+      const carta = document.createElement('img')
+      carta.setAttribute('src', placeholder)
+      carta.setAttribute('data-id', i)
+      carta.addEventListener('click', viraCarta)
+      tabuleiro.appendChild(carta)
+    }
+  }
+
+  let cartasClicadas = []
+  let cartasClicadasId = []
+  const cartasCombinadas = []
+  function viraCarta() {
+    if (cartasClicadas.length === 2) return
+    const cartaId = this.getAttribute('data-id')
+    cartasClicadas.push(arrayDeCartas[cartaId].name)
+    cartasClicadasId.push(cartaId)
+    this.setAttribute('src', arrayDeCartas[cartaId].img)
+    if (cartasClicadas.length === 2) {
+      setTimeout(checarPorCombinacao, 500)
+    }
+  }
+  function checarPorCombinacao() {
+    const cartas = tabuleiro.querySelectorAll('img')
+    const primeiraCarta = cartasClicadasId[0]
+    const segundaCarta = cartasClicadasId[1]
+    if (primeiraCarta === segundaCarta) {
+      cartas[primeiraCarta].setAttribute('src', placeholder)
+      cartas[segundaCarta].setAttribute('src', placeholder)
+      alert('Você clicou na mesma carta!')
+    }
+    else if (cartasClicadas[0] === cartasClicadas[1]) {
+      cartas[primeiraCarta].setAttribute('src', branco)
+      cartas[segundaCarta].setAttribute('src', branco)
+      cartasCombinadas.push(cartasClicadas)
+      cartas[primeiraCarta].removeEventListener('click', viraCarta)
+      cartas[segundaCarta].removeEventListener('click', viraCarta)
+    }
+    else {
+      cartas[primeiraCarta].setAttribute('src', placeholder)
+      cartas[segundaCarta].setAttribute('src', placeholder)
+    }
+    cartasClicadas = []
+    cartasClicadasId = []
+    resultado.textContent = cartasCombinadas.length
+    if (cartasCombinadas.length === arrayDeCartas.length / 2) {
+      resultado.textContent = 'Parabéns! Você encontrou todas as cartas!'
+    }
+  }
+
+  criarTabuleiro()
+})
+```
+
+Reparou que os pares estão sempre nas mesmas posições? Vamos embaralhar as cartas antes de montar o tabuleiro. Começando pela última posição, trocamos a carta atual por uma sorteada entre a primeira e a atual.
+
+![Placa não aleatória](https://cdn.hackclub.com/01a2b5c9-f20f-7728-a2b9-fcba297266da/shuffle.png)
+
+Adicione o seguinte trecho de código logo após o `arrayDeCartas`, antes das constantes que criamos.
+
+```javascript
+for (let i = arrayDeCartas.length - 1; i > 0; i--) {
+  const j = Math.floor(Math.random() * (i + 1))
+  const temporaria = arrayDeCartas[i]
+  arrayDeCartas[i] = arrayDeCartas[j]
+  arrayDeCartas[j] = temporaria
+}
+```
+
+Ebaaaa! Terminamos nosso jogo da memória.
+
+![Hooray !!!](https://cdn.hackclub.com/019c258d-be00-7966-a35a-2430c5268379/0hooray.gif)
+
+![resultado final](https://cdn.hackclub.com/01a2b5c9-eee2-7b41-9d8e-dcf1943b3d63/final.gif)
+
+## Hackeando
+
+Agora, é sua vez de personalizar.
+
+- Use sua criatividade e mude completamente os estilos. Você pode usar qualquer tema e criar diferentes jogos de cartas.
+- O jogo consiste em um número par de cartas, você pode adicionar diferentes níveis com as diferentes dimensões do tabuleiro, por exemplo: 3 x 4, 4 x 4, 6 x 4, etc.
+- Para obter mais funcionalidade do jogo, você pode adicionar um cronômetro que acompanha o número de movimentos.
+- Você também pode adicionar o modo de dois jogadores com mais número de cartas.
+- Também existem muitas maneiras de criar o tabuleiro. Se você é bom em JavaScript, use o método `innerHTML` para adicionar cartas ao tabuleiro.
+
+Espero que você tenha amado esse workshop! :) <br>
+
+Atualize a página para jogar de novo. Teste um par errado, um par certo e dois cliques na mesma carta. O placar só deve subir quando você encontrar duas cartas distintas com a mesma imagem.

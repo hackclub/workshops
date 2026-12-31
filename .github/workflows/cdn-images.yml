@@ -1,0 +1,69 @@
+# Moves images from merged guides to the Hack Club CDN: files next to a guide, pictures pasted as GitHub
+# attachment links (github.com/user-attachments/assets/...), and (--remote) pictures that still load from
+# somewhere else, like raw.githubusercontent.com or a program's own site. Contributors never run anything.
+# Started by hand on a branch ("Run workflow", then pick it), it does the same for that branch before it is merged.
+# Runs after merge (not on PRs), because GitHub doesn't give secrets to PRs from forks.
+# Setup: Settings > Secrets and variables > Actions > New repository secret, name CDN_API_KEY. Until then it does nothing.
+# Some source sites rate-limit the CDN's downloads. The script queues those images and backs off,
+# and whatever is still waiting when it stops is picked up by the daily run below.
+name: Upload guide images to CDN
+on:
+  push:
+    branches: [main]
+    paths: ['src/content/**']
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: cdn-images
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      # If some images fail, still commit the ones that made it (and the manifest),
+      # so the next run doesn't upload them twice. The last step then fails the job.
+      - id: upload
+        run: |
+          if [ -z "$CDN_API_KEY" ]; then echo "::notice::No CDN_API_KEY secret, so no pictures were moved."; exit 0; fi
+          node scripts/upload-images.mjs --remote
+        continue-on-error: true
+        env:
+          CDN_API_KEY: ${{ secrets.CDN_API_KEY }}
+      # Notes how big each new picture is, so pages keep the right space free for it. Without it a page still works.
+      - name: Measure the new pictures
+        run: bun install --frozen-lockfile && bun run measure-pictures
+        continue-on-error: true
+      - name: Commit rewritten links
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A src/content .cdn-manifest.json
+            git commit -m "Move guide images to cdn.hackclub.com"
+            # A long run can finish after someone merged something else. Then the plain push is
+            # refused and every rewritten link is lost, so put this commit on top of the branch and try again.
+            for try in 1 2 3; do
+              git push && break
+              [ "$try" = 3 ] && exit 1
+              git pull --rebase origin "$GITHUB_REF_NAME" && continue
+              # Someone changed the same lines. Keep the branch's guides and save only the manifest: the next run
+              # then rewrites the links from it without uploading anything twice.
+              git rebase --abort
+              ours=$(git rev-parse HEAD)
+              git reset --hard "origin/$GITHUB_REF_NAME"
+              git checkout "$ours" -- .cdn-manifest.json
+              git diff --cached --quiet || git commit -m "Remember uploaded guide images"
+            done
+          fi
+      - name: Fail if some images didn't upload
+        if: steps.upload.outcome == 'failure'
+        run: |
+          echo "Some images failed to upload. See the upload step's log."
+          exit 1

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Thunderstorm</title>
+
+<style>
+  body {
+    background: MidnightBlue;
+  }
+
+  #ground {
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 100px;
+
+    background: black;
+  }
+
+  #thing {
+    position: absolute;
+
+    left: 40px;
+    bottom: 90px;
+
+    height: 300px;
+    width: 300px;
+  }
+</style>
+
+<body>
+  <div id="ground"></div>
+  <img id="thing" src="thing.svg" alt="" />
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+
+<script>
+  var rain = new Howl({
+    src: 'rain.mp3',
+    loop: true,
+    volume: 0.2
+  })
+
+  var bigThunder = new Howl({
+    src: 'thunder_start.mp3',
+    volume: 0.5
+  })
+
+  function playBigThunder() {
+    console.log('Playing Big Thunder')
+    bigThunder.play()
+  }
+
+  var thunder = new Howl({
+    src: ['thunder_sprites.mp3'],
+    // Four sprites, each 8 seconds
+    sprite: {
+      a: [0, 8000],
+      b: [8000, 8000],
+      c: [16000, 8000],
+      d: [24000, 8000]
+    },
+    volume: 0.5
+  })
+
+  function playRandomThunder() {
+    console.log('Playing Random Thunder')
+    // This will create a random number between 0 and 4 and round it down
+    var index = Math.floor(Math.random() * 4)
+    // This will pick 'a' for index=0, 'b' for index=1, etc.
+    var sprite = 'abcd'[index]
+    // This will play the randomly-chosen thunder sprite
+    thunder.play(sprite)
+  }
+
+  var body = document.body
+
+  var nextFlash = 0
+  function flashOn() {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    if (performance.now() < nextFlash) return
+    nextFlash = performance.now() + 500
+    console.log('Flashing On')
+    body.style.background = 'white'
+
+    // setTimeout will call flashOff after 50ms
+    setTimeout(flashOff, 50)
+
+    // There is a 75% chance that each flash will trigger another flash
+    if (Math.random() < 0.75) {
+      setTimeout(flashOn, 500 + Math.random() * 500)
+    }
+  }
+
+  function flashOff() {
+    console.log('Flashing Off')
+    body.style.background = 'MidnightBlue'
+  }
+
+  var firstClick = true
+
+  function click() {
+    console.log('Clicking')
+    flashOn()
+
+    // If this is the first click, start the rain and set firstClick to false.
+    if (firstClick) {
+      rain.play()
+      firstClick = false
+
+      // Play the starting thunder after a 1000ms delay
+      setTimeout(playBigThunder, 1000)
+    }
+    // Otherwise, play thunder after a random delay between 2000ms and 5000ms
+    else {
+      var delay = 2000 + Math.floor(Math.random() * 3000)
+      setTimeout(playRandomThunder, delay)
+    }
+  }
+
+  // This Event Listener will trigger a flash with every click
+  window.addEventListener('click', click)
+</script>

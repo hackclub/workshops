@@ -1,0 +1,104 @@
+/* The policies, the newsletters and the retired workshops (src/app/(plain)/[...path]). */
+
+/* No sidebar beside these: the text keeps a guide's width, in the middle or next to "On this page". */
+html:has(.plain-head) {
+  --sl-content-width: 45rem;
+}
+@media (min-width: 72rem) {
+  html:has(.plain-head):has(.right-sidebar-container) .main-pane {
+    --sl-content-margin-inline: auto 0;
+    order: 1;
+    width: min(
+      calc(100% - var(--sl-sidebar-width)),
+      calc(
+        var(--sl-content-width) +
+          (100% - var(--sl-content-width) - var(--sl-sidebar-width)) / 2
+      )
+    );
+  }
+}
+.plain-head h1#_top {
+  margin-top: 0.85rem;
+}
+.plain-head > h1#_top:first-child {
+  margin-top: 0;
+}
+.plain-head .lede + .lede {
+  margin-top: 0.25rem;
+}
+
+/* A list of issues, by year. */
+.issues section + section {
+  margin-top: 2.25rem;
+}
+.issues h2 {
+  margin: 0 0 0.5rem;
+  font-family: var(--hc-font-sans);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--g-ink);
+}
+.issues ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--g-rule);
+}
+.issues li {
+  margin: 0;
+  border-bottom: 1px solid var(--g-rule);
+}
+.issues a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  text-decoration: none;
+  color: var(--g-ink);
+}
+.issues .name {
+  font-weight: 600;
+  text-wrap: pretty;
+}
+.issues time {
+  flex: none;
+  font-size: 0.925rem;
+  color: var(--g-muted);
+  font-variant-numeric: tabular-nums;
+}
+.issues a:hover .name {
+  color: var(--g-red-text);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* The issue before and after this one. */
+.neighbours {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--g-rule);
+}
+.neighbours a {
+  display: grid;
+  gap: 0.15rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--g-ink);
+}
+.neighbours span {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--g-muted);
+}
+.neighbours .newer {
+  margin-inline-start: auto;
+  text-align: end;
+}
+.neighbours a:hover {
+  color: var(--g-red-text);
+}

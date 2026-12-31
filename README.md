@@ -1,56 +1,58 @@
-<p align="center"><img width="200px" height="200px" alt="Hack Club icon" src="https://assets.hackclub.com/flag-standalone.png"></a>
+<p align="center"><img width="200" height="200" alt="Hack Club" src="https://assets.hackclub.com/flag-standalone.png"></p>
 <h1 align="center"><a href="https://workshops.hackclub.com/">Hack Club Workshops</a></h1>
-<p align="center"><i>A set of high-quality coding tutorials for Hack Club meetings.</i></p>
+<p align="center"><i>Every Hack Club guide, workshop, jam and YSWS guide in one place.</i></p>
 
-### Introduction
+At [Hack Club](https://hackclub.com/) meetings, we [believe in](https://hackclub.com/philosophy/) everyone learning what they're interested in, at their own pace. This is the library for that: hundreds of guides, for a club meeting or on your own. You can sort them by skill level, topic, language and program, so you can ask for "a beginner Python guide that takes under an hour" and actually get one.
 
-At [Hack Club](https://hackclub.com/) meetings, we [believe in](https://hackclub.com/philosophy/)
-everyone learning what they’re interested in, at their own pace.
-[Hack Club Workshops](https://workshops.hackclub.com/) is our repository of high-quality coding tutorials, intended for use at Hack Club meetings.
+## Where the guides came from
 
-The content lives in [hackclub/hackclub](https://github.com/hackclub/hackclub)—this is just the website.
+The workshops used to live in [hackclub/hackclub](https://github.com/hackclub/hackclub/tree/main/workshops), and this repo was just the website. Now the text is here too, next to the guides from [jams.hackclub.com](https://github.com/hackclub/jams) and [guides.hackclub.com](https://github.com/hackclub/guides), and the ones that only lived on the pages and repos of individual YSWS programs.
 
-### Development environment setup
+Each guide keeps its authors and a link to where it first lived, and workshop text stays [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), like in the original repo.
 
-The stack: [Next.js](https://nextjs.org) & [Theme UI](https://theme-ui.com), with [Hack Club Theme](https://github.com/hackclub/theme) packages & [Hack Club Markdown](https://github.com/hackclub/markdown).
+Some topics and levels were guessed from titles and descriptions, so a few are probably wrong. If you spot one, fix it. That's a good first pull request.
 
-Stuff you need installed ahead of time:
+## Run it
 
-- Git
-- Bun
-- An operating system (we hope)
-- A GitHub personal access token
+You need Git, [Node](https://nodejs.org) 22 or newer and [Bun](https://bun.sh). No accounts, tokens or database.
 
-Clone it!
+```sh
+git clone https://github.com/hackclub/workshops.git
+cd workshops
+bun install
+bun run dev
+```
 
-    $ git clone https://github.com/hackclub/workshops
+Open `http://localhost:4321`. Before a pull request, run `bun run lint`, `bun run check`, `bun run build` and `bun run test`, because GitHub runs the same four and it's nicer to find out on your own computer.
 
-Go into the directory!
+## Write a guide
 
-    $ cd workshops
+A guide is one Markdown file in `src/content/docs/guides/`. The quickest way to start is:
 
-Install dependencies!
+```sh
+bun run new-guide
+```
 
-    $ bun install
+It asks a few questions and writes the file for you. The fields at the top are checked when the site builds, so a missing one shows up as an error on your pull request and not as a broken page.
 
-Create a `.env` file!
+One tip: keep it small. If you can't say what the reader ends up with in one sentence, it's probably two guides.
 
-    $ touch .env
+## Docs
 
-Create a [GitHub personal access token](https://github.com/settings/tokens) and add the token to `.env`!
+The docs live in this repo too, in `src/content/docs/docs/`:
 
-    $ GITHUB=ghp_token
+- [Write a guide](src/content/docs/docs/write/index.md) for templates, fields, pictures, style and the checklist
+- [Website](src/content/docs/docs/website.md) for how the site is built and how to change it
+- [JSON API](src/content/docs/docs/api/index.md) for getting the guides as data, free and with no key
 
-Run it!
+Every page on the site also has a plain Markdown copy (add `.md` to its address), and [`/llms.txt`](https://workshops.hackclub.com/llms.txt) maps the whole site for programs that read it.
 
-    $ bun run dev
+[docs/README.md](docs/README.md) is for maintainers: how guides are judged, what was taken off and why. [docs/guide-flags.md](docs/guide-flags.md) lists the guides that still need work, and [docs/lost-pictures.csv](docs/lost-pictures.csv) the pictures nobody has a copy of any more.
 
-Open it!
+## Built with
 
-    $ open http://localhost:3000
+[Next.js](https://nextjs.org) and [Pagefind](https://pagefind.app), with a layout that started from [Starlight](https://starlight.astro.build), styled with Hack Club's colors and fonts from [`@hackclub/tokens` and `@hackclub/css-base`](https://github.com/hackclub/theme). The icons are [Kubai Icons](https://icons.kubai.design) (MIT).
 
-### License
+## License
 
-This project is licensed under the MIT license. Please see [`LICENSE.md`](LICENSE.md) for the full text.
-
-MIT License
+The site's code is under the MIT license. Please see [`LICENSE.md`](LICENSE.md) for the full text. Each guide's page says what its own text is under.

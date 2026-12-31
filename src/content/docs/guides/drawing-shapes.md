@@ -1,0 +1,462 @@
+---
+title: "Drawing Shapes with Turtle"
+description: "Make a shape drawing program with Python Turtle!"
+type: workshop
+authors:
+  - { name: "JakeGerber", github: "JakeGerber" }
+source: "https://workshops.hackclub.com/drawing_shapes/"
+license: "CC BY-SA 4.0"
+topics: ["Software"]
+category: "Graphics and art"
+languages: ["Python"]
+difficulty: beginner
+time: "1 hour"
+thumbnail: "https://cdn.hackclub.com/01a28fea-4773-7b36-891e-dc1191eb1dd4/0screenshot__1391_.png"
+imported: true
+---
+
+I like to draw, you like to draw, so let's create a drawing program with shapes such as circles, squares, and triangles! It will turn out really cool.
+
+<img src="https://cdn.hackclub.com/01a28fea-4773-7b36-891e-dc1191eb1dd4/0screenshot__1391_.png" width="580" alt="Drawing Example">
+
+
+## Setting up
+
+[Set up Python](/docs/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
+
+Once that's ready, let's do this!
+
+<img src="https://cdn.hackclub.com/01a2b488-0f07-77e8-b9e8-696ef1c9a373/giphy.gif" width="380" alt="Cool Gif">
+
+### Importing Libraries
+
+Let's begin by importing the `turtle` and `math` libraries. At the top of the `main.py` file, add:
+
+```python
+import turtle
+import math
+```
+
+We will be drawing to the screen using the [turtle library](https://www.geeksforgeeks.org/turtle-programming-python/)! `turtle` allows us to draw to the screen like a whiteboard. We can go to specific spots on the screen, draw lines and dots, create filled in shapes, change the drawing color, and more. You'll get to see it in action soon!
+
+The `math` library just provides an easy way to do math in python. We'll use it to make some calculations in a bit.
+
+### Creating Variables
+
+Next, let's create some initial variables:
+
+```python
+squareWidth = 20
+circleRadius = 10
+triangleLength = 20
+```
+
+We are creating variables for the width of the square, radius of the circle, and length of the triangle. They will be used in the drawing process later.
+
+Under those variables, add these variables:
+ 
+```python
+itemNum = 0
+maxItem = 3
+```
+
+The amount of shapes we have will be under `maxItem` and `itemNum` is where we will start (the index in the array). This will make more sense when we draw the items later on.
+
+Finally, add these variables:
+
+```python
+colorNum = 0 
+colors = ["red", "green", "blue", "yellow", "orange", "purple", "grey", "black"]
+```
+
+The variable `colorNum` is the index we are starting at with the array of "colors". We will handle switching between colors later on.
+
+### Initializing The Turtle
+
+Next, let's initialize the turtle.
+
+<img src="https://cdn.hackclub.com/01a2b488-0392-7742-b6b5-221f325e06e6/tenor.gif" width="380" alt="Turtle Gif">
+
+After everything you wrote, at the bottom of the file, add:
+
+```python
+turtle.hideturtle()
+turtle.speed(0)
+turtle.up()
+turtle.color(colors[colorNum])
+```
+
+Here, we're:
+
+- hiding the turtle cursor, which shows up by default
+- setting the speed to 0 so it will draw instantly
+- lifting the pen so it won't draw while moving
+- starting with the first color in our list, red
+
+## Drawing the Shapes
+
+I know you're eager to get into the meat of the program, so let's do it.
+
+### Drawing the Circle
+
+We are going to create the circle function. Look at the "o". I know it's a pretty cool circle.
+
+<img src="https://cdn.hackclub.com/01a28fea-4caa-778d-b2ba-21f9cc3f10e8/0screenshot__1392_.png" width="380" alt="Circle Example">
+
+At the bottom of the file, add:
+
+```python
+def circle(x, y): 
+  turtle.begin_fill()
+  turtle.end_fill()
+```
+
+- First, we define the function, which passes in x and y coordinates as parameters
+- Inside the function, we add `begin_fill()` and `end_fill()` statements. These mark the path we want to fill. If you only want an outline, you can draw with the pen down and skip them.
+
+Move the turtle into place before starting the fill, then draw the circle between the two statements.
+
+```python
+def circle(x, y): 
+  turtle.goto(x, y-circleRadius)
+  turtle.begin_fill()
+  turtle.circle(circleRadius) 
+  turtle.end_fill()
+```
+
+- First, we go to the location of where we will draw. It is offset so it'll be centered at the mouse point.
+- Then, we draw the circle with `turtle.circle()`!
+
+### Drawing the Square
+
+Next, let's create the square function.
+
+<img src="https://cdn.hackclub.com/01a28fea-4f20-72e9-a2af-13d4bb9050b9/0screenshot__1393_.png" width="380" alt="Square Example">
+
+Under the `circle()` function, add:
+
+```python
+def square(x, y):
+  turtle.goto(x-(squareWidth/2), y-(squareWidth/2))
+  turtle.setheading(0)
+  turtle.begin_fill()
+  turtle.end_fill()
+```
+
+This looks similar to the `circle()` function, except the `goto` statement is optimized for a square, and then we set the direction of the turtle to face right.
+
+Next, just before the `end_fill()` statement but after everything else, add:
+
+```python
+def square(x, y):
+  turtle.goto(x-(squareWidth/2), y-(squareWidth/2))
+  turtle.setheading(0)
+  turtle.begin_fill()
+  
+  for x in range(4):
+    turtle.forward(squareWidth)
+    turtle.left(90) 
+  turtle.end_fill()
+```
+
+Here, we're:
+
+- Running a for loop 4 times, to account for each side of a square
+- Moving the turtle along the square, so that it draws the square.
+
+### Drawing the Triangle
+
+Next, let's create the triangle function.
+
+<img src="https://cdn.hackclub.com/01a28fea-51b4-790d-b29a-414b3b4980cd/0screenshot__1394_.png" width="380" alt="Triangle Example">
+
+After the `square()` function, add:
+
+```python
+def triangle(x, y):
+  turtle.goto(x-(triangleLength/2), y-((triangleLength *math.sqrt(3))/6))
+  turtle.setheading(0)
+  turtle.begin_fill()
+  turtle.end_fill()
+```
+
+Again, similar to the previous functions, except the `goto()` statement optimizes for a triangle.
+
+Next, in between the `begin_fill()` and `end_fill()` statements, add:
+
+```python
+def triangle(x, y):
+  turtle.goto(x-(triangleLength/2), y-((triangleLength *math.sqrt(3))/6))
+  turtle.setheading(0)
+
+  turtle.begin_fill()
+  for x in range(3):
+    turtle.forward(triangleLength)
+    turtle.left(120) 
+  turtle.end_fill()
+
+  turtle.setheading(0)
+```
+
+Just like how we drew the square, we're drawing the 3 sides of the triangle.
+
+## Finishing Up the Shapes
+
+<img src="https://cdn.hackclub.com/01a2b488-04d1-7bc2-b506-b3f910bbfdb8/tenor.gif" width="380" alt="Almost There Gif">
+
+We are done making the shapes, but that's useless if we can't switch between them! Let's add that.
+
+### Switching Between Shapes
+
+At the bottom of the Python file, after every function you wrote, add:
+
+```python
+def switchShape(x, y):
+  global itemNum
+  global maxItem
+```
+
+- First, we create a function called `switchShape()`, which takes in x and y coordinates as parameters.
+- Then, we use the [`global`](https://www.programiz.com/python-programming/global-keyword) keyword to be able to modify the `itemNum` and `maxItem` global variables we defined at the beginning of this workshop inside this function.
+
+Next, continue the function with the following code:
+
+```python
+def switchShape(x, y):
+  global itemNum
+  global maxItem
+
+  itemNum += 1
+
+  if (itemNum >= maxItem):
+    itemNum = 0
+```
+
+Here, we're just incrementing the `itemNum` variable by 1 and resetting it to 0 once it reaches `maxItem`.
+
+### Drawing Shapes
+
+Next, let's add a function for drawing shapes. At the bottom of the file, add:
+
+```python
+def drawItem(x, y): 
+  global itemNum
+  if (itemNum == 0):
+    circle(x, y)
+  elif (itemNum == 1):
+    square(x, y)
+  elif (itemNum == 2):
+    triangle(x, y)
+  else:
+    print(itemNum)
+```
+
+- First, we use the `global` keyword again to access the `itemNum` variable.
+- If the variable is 0, we draw a circle.
+- If it's 1, we draw a square.
+- If it's 2, we draw a triangle.
+- Otherwise, we print the number to the console since we don't have a shape for it.
+
+### Switching Between Colors
+
+Next, let's add a function to switch between colors.
+
+<img src="https://cdn.hackclub.com/01a28fea-5410-79a6-b5c1-ccfc7c2d36ec/0screenshot__1395_.png" width="380" alt="Switch Colors Example">
+
+At the bottom of the file, add:
+
+```python
+def switchColor(x, y):
+  global colorNum
+  global colors
+
+  colorNum += 1
+
+  if (colorNum >= len(colors)):
+    colorNum = 0
+    
+
+  turtle.color(colors[colorNum])
+```
+
+- First, we access the global `colorNum` and `colors` variables.
+- Then, we increment the `colorNum` by 1.
+- If `colorNum` is greater than or equal to the number of items in the `colors` array, we reset it to 0
+- Then, we set the turtle's drawing color to the color at the index of the current `colorNum` in the `colors` array.
+
+## Clicking On Screen
+
+<img src="https://cdn.hackclub.com/01a2b488-0ff9-7cab-b412-733b8ec973d1/giphy.gif" width="380" alt="Clicking Screen Gif">
+
+We're almost done! Now, we want to add some code that will handle the user clicking on the screen to draw something. At the bottom of the file, after every function, add:
+
+```python
+turtle.onscreenclick(drawItem, 1)
+turtle.onscreenclick(switchColor, 2)
+turtle.onscreenclick(switchShape, 3)
+```
+
+- We call the `turtle.onscreenclick()` function, which is run when it detects that the screen has been clicked.
+- If the user clicks the left mouse button (1), we draw the current shape.
+- If the user clicks on the middle button (2), we switch the color.
+- If the user clicks on the right button (3), we switch the shape.
+
+## Alternative Controls
+
+In case your middle mouse button and right click do not work, let's make some alternative keyboard controls. At the bottom of the file, add:
+
+```python
+def alternativeControlColor():
+  canvas = turtle.getcanvas()
+  x, y = canvas.winfo_pointerx(), canvas.winfo_pointery()
+  switchColor(x, y)
+
+def alternativeControlShape():
+  canvas = turtle.getcanvas()
+  x, y = canvas.winfo_pointerx(), canvas.winfo_pointery()
+  switchShape(x, y)
+```
+
+These functions get the current mouse position and call their respective function of switching the color or shape.
+
+Next, let turtle know of these alternate controls.
+
+```python
+turtle.onkey(alternativeControlColor, "s")
+turtle.onkey(alternativeControlShape, "d")
+```
+
+Similar to the `onscreenclick()` function, the `onkey` function will automatically run when turtle detects that the user pressed a key. We link the color control to `s` and the shape control to `d`.
+
+Finally, at the bottom, add:
+
+```python
+turtle.listen()
+turtle.mainloop()
+```
+
+These two lines make our turtle program run.
+
+## You're done!
+
+You are done! Congrats!
+
+<img src="https://cdn.hackclub.com/01a2b488-1823-755c-a454-6de71714d970/giphy.gif" width="380" alt="Done Gif">
+
+<details>
+
+<summary> Final source code: </summary>
+
+```python
+import turtle
+import math 
+
+squareWidth = 20
+circleRadius = 10
+triangleLength = 20
+
+itemNum = 0
+maxItem = 3
+
+colorNum = 0 
+colors = ["red", "green", "blue", "yellow", "orange", "purple", "grey", "black"]
+
+turtle.hideturtle()
+turtle.speed(0)
+turtle.up()
+turtle.color(colors[colorNum])
+
+  
+def drawItem(x, y): 
+  global itemNum
+  if (itemNum == 0):
+    circle(x, y)
+  elif (itemNum == 1):
+    square(x, y)
+  elif (itemNum == 2):
+    triangle(x, y)
+  else:
+    print(itemNum)
+
+def circle(x, y): 
+  turtle.goto(x, y-circleRadius)
+  turtle.begin_fill()
+  turtle.circle(circleRadius) 
+  turtle.end_fill()
+
+def square(x, y):
+  turtle.goto(x-(squareWidth/2), y-(squareWidth/2))
+  turtle.setheading(0)
+  turtle.begin_fill()
+  for x in range(4):
+    turtle.forward(squareWidth)
+    turtle.left(90) 
+  turtle.end_fill()
+
+def triangle(x, y):
+  turtle.goto(x-(triangleLength/2), y-((triangleLength *math.sqrt(3))/6))
+  turtle.setheading(0)
+
+  turtle.begin_fill()
+  for x in range(3):
+    turtle.forward(triangleLength)
+    turtle.left(120) 
+  turtle.end_fill()
+
+  turtle.setheading(0)  
+
+  
+def switchColor(x, y):
+  global colorNum
+  global colors
+
+  colorNum += 1
+
+  if (colorNum >= len(colors)):
+    colorNum = 0
+    
+
+  turtle.color(colors[colorNum])
+
+def switchShape(x, y):
+  global itemNum
+  global maxItem
+
+  itemNum += 1
+
+  if (itemNum >= maxItem):
+    itemNum = 0
+ 
+  
+turtle.onscreenclick(drawItem, 1)
+turtle.onscreenclick(switchColor, 2)
+turtle.onscreenclick(switchShape, 3)
+
+
+def alternativeControlColor():
+  canvas = turtle.getcanvas()
+  x, y = canvas.winfo_pointerx(), canvas.winfo_pointery()
+  switchColor(x, y)
+
+def alternativeControlShape():
+  canvas = turtle.getcanvas()
+  x, y = canvas.winfo_pointerx(), canvas.winfo_pointery()
+  switchShape(x, y)
+
+
+turtle.onkey(alternativeControlColor, "s")
+turtle.onkey(alternativeControlShape, "d")
+
+turtle.listen()
+turtle.mainloop()
+```
+
+</details>
+
+## Hacking
+
+The fun doesn't stop here! Here are some things you can do to take this project further:
+
+- Get a Random Color Every Time
+- Create Even More Shapes
+- Add More Sizes for the Shapes

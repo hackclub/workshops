@@ -14,9 +14,12 @@
     "package-lock.json",
     "yarn.lock",
     "bun.lock",
-    "conduct/**",
-    "privacy/**",
-    "safeguarding/**",
+    "public/**",
+    "examples/**",
+    "src/content/**",
+    "src/styles/code.css",
+    "src/lib/code-theme/**",
+    ".cdn-manifest.json",
     "**/*.md",
     "**/*.html"
   ]
