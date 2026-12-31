@@ -230,7 +230,7 @@ where, in this case, the standard server port 25565 will be exposed on your host
 >     # ... image and environment section
 >     volumes:
 >       # attach the relative directory 'data' to the container's /data path
->       - ./data:data
+>       - ./data:/data
 > ```
 
 > [!NOTE]

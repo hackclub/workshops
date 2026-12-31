@@ -96,11 +96,12 @@ bundle --version
 
 Use Ruby 3.4 for the same setup as the publishing workflow below. If Ruby is missing, follow the [Jekyll installation guide](https://jekyllrb.com/docs/installation/). If only Bundler is missing, run `gem install bundler`.
 
-The starter's `Gemfile` points Bundler to `tonic-starter.gemspec`. Before installing, give `spec.authors` and `spec.summary` real values and change the Jekyll dependency to these two lines. This gets us the Dart Sass converter that supports `@use`.
+The starter's `Gemfile` points Bundler to `tonic-starter.gemspec`. Before installing, give `spec.authors` and `spec.summary` real values and change the Jekyll dependency to these three lines. They get us the Dart Sass converter that supports `@use`, and `bigdecimal`, which Jekyll needs but Ruby 3.4 no longer includes.
 
 ```ruby
 spec.add_runtime_dependency "jekyll", "~> 4.4"
 spec.add_runtime_dependency "jekyll-sass-converter", "~> 3.0"
+spec.add_runtime_dependency "bigdecimal"
 ```
 
 To see what the Tonic starter looks like, type in these commands. The first fetches the gems your project lists, and the second builds your site and serves it.
@@ -683,6 +684,7 @@ Gem::Specification.new do |spec|
 
   spec.add_runtime_dependency "jekyll", "~> 4.4"
   spec.add_runtime_dependency "jekyll-sass-converter", "~> 3.0"
+  spec.add_runtime_dependency "bigdecimal"
 
   spec.add_development_dependency "bundler"
 end

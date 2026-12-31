@@ -123,6 +123,20 @@ function Page() {
 export default Page;
 ```
 
+### Adding a loading screen
+
+Some of our pages will have to wait for the database. Create `loading.tsx` in the `app` directory, next to `layout.tsx`:
+
+```tsx
+function Loading() {
+  return <p>Loading...</p>;
+}
+
+export default Loading;
+```
+
+Next.js shows this [loading screen](https://nextjs.org/docs/app/api-reference/file-conventions/loading) on any page that isn’t ready yet. Don’t skip it: without it, `npm run build` stops with an error on the pages that wait for a request.
+
 ### Creating the dynamic blog route
 
 We have all the major tabs created, but we still need to create each individual blog page. You could certainly create one folder containing a `page.tsx` for each blog post you have, but that would be extremely tedious, repetitive, and hard to manage. What if you have 100 posts — are you going to create 100 structurally identical files? Of course not.
@@ -463,9 +477,11 @@ import { postBlog } from "./actions";
 import { initAuth } from "@/lib/auth";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
+import { connection } from "next/server";
 import PostForm from "@/components/PostForm";
 
 async function Page() {
+  await connection();
   const requestHeaders = await headers();
   const auth = await initAuth();
   const session = await auth.api.getSession({ headers: requestHeaders });
@@ -483,7 +499,7 @@ async function Page() {
 export default Page;
 ```
 
-Remember the user authorization thing I mentioned before? The page reads the incoming headers first, so it waits for a request before connecting to MongoDB. Better Auth uses the cookie in those headers to look up the user (`session.user`). It redirects the user back to the homepage if they’re not signed in, or if their email doesn’t match yours. The server action repeats this check because a page guard alone does not protect an action called directly.
+Remember the user authorization thing I mentioned before? `await connection()` makes the page [wait for a request](https://nextjs.org/docs/app/api-reference/functions/connection) before connecting to MongoDB. Better Auth uses the cookie in those headers to look up the user (`session.user`). It redirects the user back to the homepage if they’re not signed in, or if their email doesn’t match yours. The server action repeats this check because a page guard alone does not protect an action called directly.
 
 For a multi-author blog, replace the owner email check in both the page and the server action with the same explicit allowlist. Do not remove the action-level authorization check.
 
@@ -568,8 +584,10 @@ import type { PostType } from "@/app/post/actions";
 import { redirect } from "next/navigation";
 import Post from "@/lib/PostModel";
 import dbConnect from "@/lib/mongoose";
+import { connection } from "next/server";
 
 async function Page({ params }: { params: Promise<{ id: string }> }) {
+  await connection();
   const { id } = await params;
   await dbConnect();
   const post = (await Post.findOne({ id: id })) as PostType;
@@ -628,7 +646,7 @@ async function Page() {
 export default Page;
 ```
 
-`await connection()` tells Next.js to [wait for a request](https://nextjs.org/docs/app/api-reference/functions/connection) before running the query. That keeps the list fresh after deployment. The `revalidatePath("/blogs")` call in the server action also invalidates the list after a new post.
+Here `await connection()` makes sure the query runs again for each request. That keeps the list fresh after deployment. The `revalidatePath("/blogs")` call in the server action also invalidates the list after a new post.
 
 Similar to the blog page, we’re connecting to the database and fetching all the items in the Post Mongoose model by using the `find` method with no argument, sorted by created date. A `Link` to the post page will be displayed instead if there are no posts.
 

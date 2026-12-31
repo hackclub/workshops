@@ -38,7 +38,7 @@ app.get("/", (c) => {
 export default app;
 ```
 
-Run `bun dev` and open the address printed by [Wrangler](https://developers.cloudflare.com/workers/get-started/guide/), usually `http://localhost:8787`. If the terminal shows a different port, use that in the examples below. You should see “Hello Hono!”.
+Run `bun dev` and open the address it prints, usually `http://localhost:5173`. The template uses [`cf`](https://developers.cloudflare.com/cf/), Cloudflare’s command line tool, to run your API. If the terminal shows a different port, use that in the examples below. You should see “Hello Hono!”.
 
 To add more routes, just add more `app.get()`, `app.post()`, etc. calls:
 
@@ -105,7 +105,7 @@ import { cors } from "hono/cors";
 
 app.use(
   cors({
-    origin: "http://localhost:5173", // replace with your frontend’s origin
+    origin: "http://localhost:3000", // replace with your frontend’s origin
   }),
 );
 ```
@@ -118,17 +118,30 @@ There are many types of databases: you might have heard of PostgreSQL, MySQL, SQ
 
 Let's build a simple reminders API! It will support creating and listing reminders. (As a challenge, after you complete this guide, implement updating, deleting, and completing reminders too!)
 
-To set up D1, we need to configure Cloudflare Workers to let it know we need a D1 database. Run this command: `bunx wrangler d1 create hono-reminders`. You can change `hono-reminders` to whatever you want to call your database.
+To set up D1, sign in to Cloudflare and create a database. You can change `hono-reminders` to whatever you want to call it.
 
-Wrangler will ask you these questions, to which you should answer:
-
-```plaintext
-✔ Would you like Wrangler to add it on your behalf? … yes
-✔ What binding name would you like to use? … MY_DB
-✔ For local dev, do you want to connect to the remote resource instead of a local resource? … no
+```bash
+bunx cf auth login
+bunx cf d1 create --name hono-reminders
 ```
 
-This will automatically update your `wrangler.jsonc` configuration file with your changes. Finally, we need to let TypeScript know about our new database by running this command: `bun cf-typegen`. This will generate the required TypeScript declarations that let us use your D1 database in code.
+The second command prints the details of your new database. Copy its `uuid`, which is the database's ID.
+
+Next, let Cloudflare Workers know about the database. Open `cloudflare.config.ts` and add `bindings` to the import at the top:
+
+```typescript
+import { bindings, defineConfig } from "cf/config";
+```
+
+Then add the database inside `env`, with your own ID:
+
+```typescript
+env: {
+  MY_DB: bindings.d1({ id: "YOUR_DATABASE_ID" }),
+},
+```
+
+`MY_DB` is the name our code will use for it. Finally, run `bun run typecheck`. It creates the TypeScript types that let us use the database in code.
 
 ## Using our database
 
@@ -137,7 +150,7 @@ Now we're ready to use our database in our code! Go back to your `src/index.ts` 
 ```typescript
 // Replace your `const app = new Hono()` with this line
 
-const app = new Hono<{Bindings: CloudflareBindings}>()
+const app = new Hono<{Bindings: Env}>()
 
 // Add the following type and API endpoints
 
@@ -173,7 +186,7 @@ If you know SQL, the de facto language used to query databases, you'll understan
 
 ## Database schema
 
-Now, if you navigate to `http://localhost:8787/reminders`, you'll see... an `Internal Server Error`! This is because we didn't tell the database what types to expect beforehand, so it has no idea what a "reminder" is. We must first define a _schema_, which informs the database of the _tables_, or types, that will be stored.
+Now, if you navigate to `http://localhost:5173/reminders`, you'll see... an `Internal Server Error`! This is because we didn't tell the database what types to expect beforehand, so it has no idea what a "reminder" is. We must first define a _schema_, which informs the database of the _tables_, or types, that will be stored.
 
 Create a text file called `init.sql` and write the following:
 
@@ -185,11 +198,15 @@ CREATE TABLE IF NOT EXISTS reminders (
 );
 ```
 
-This creates a table called `reminders` with three fields: `id`, `text`, and `due_at`. Now, run this command to apply the schema to the database: `bunx wrangler d1 execute MY_DB --local --file init.sql`.
+This creates a table called `reminders` with three fields: `id`, `text`, and `due_at`. Now apply the schema to the database, again with your own ID:
 
-> The `--local` in the command means to execute on the local copy of the database, which is created automatically by Wrangler to streamline development. The `--remote` command, which we'll use later, runs the script on the actual database on Cloudflare's servers.
+```bash
+bunx cf d1 raw YOUR_DATABASE_ID --sql="$(cat init.sql)" --local
+```
 
-Now if you refresh your browser, you should see an empty array! If you make a POST request to `http://localhost:8787/reminders` with a JSON body like `{"text": "do homework", "due_at": 1774944592}`, you'll see your newly created reminder in your browser when you refresh again. (You can use cURL, Python, or any other tool to make the request.)
+> `--local` means to run it on the local copy of the database, which `bun dev` uses while you're developing. Without it, `cf` works on the real database on Cloudflare's servers.
+
+Now if you refresh your browser, you should see an empty array! If you make a POST request to `http://localhost:5173/reminders` with a JSON body like `{"text": "do homework", "due_at": 1774944592}`, you'll see your newly created reminder in your browser when you refresh again. (You can use cURL, Python, or any other tool to make the request.)
 
 ## Testing your API
 
@@ -213,10 +230,11 @@ Now, just run `bun test` to see how they do!
 
 ## Deploying
 
-Keep this example local unless you want a public demo. Anyone with the URL can read and create reminders. Use only test data. For a public demo, make sure your remote database is set up and deploy the Worker:
+Keep this example local unless you want a public demo. Anyone with the URL can read and create reminders. Use only test data. For a public demo, create the table in your remote database, then deploy the Worker:
 
 ```bash
+bunx cf d1 query YOUR_DATABASE_ID --sql="$(cat init.sql)"
 bun run deploy
 ```
 
-Follow Wrangler’s login prompts. Apply the schema to the remote database with `bunx wrangler d1 execute MY_DB --remote --file init.sql`. Check the database name before confirming. Open `/reminders` at the deployed URL to verify that it returns a list.
+Check the database ID before running the first command, because it changes the real database. Open `/reminders` at the deployed URL to verify that it returns a list.

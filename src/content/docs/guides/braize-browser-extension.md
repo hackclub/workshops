@@ -147,16 +147,23 @@ Make a new folder called `word-swapper` with two files. In `manifest.json`, `mat
 In `content.js`, a `TreeWalker` visits every piece of text on the page. We skip code, styles and boxes that someone is typing in.
 
 ```js
-const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-let textNode = walker.nextNode();
+function swapWords() {
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let textNode = walker.nextNode();
 
-while (textNode) {
-  const parent = textNode.parentElement;
-  if (!parent.isContentEditable && !parent.closest('script, style, textarea')) {
-    textNode.nodeValue = textNode.nodeValue.replaceAll('Rust', 'Blazing Fast');
+  while (textNode) {
+    const parent = textNode.parentElement;
+    if (!parent.isContentEditable && !parent.closest('script, style, textarea')) {
+      textNode.nodeValue = textNode.nodeValue.replaceAll('Rust', 'Blazing Fast');
+    }
+    textNode = walker.nextNode();
   }
-  textNode = walker.nextNode();
 }
+
+swapWords();
+new MutationObserver(swapWords).observe(document, { childList: true, subtree: true });
 ```
+
+Many sites, including our test page, redraw parts of themselves after they load, which would bring the old words back. The `MutationObserver` on the last line runs `swapWords` again whenever something is added to the page.
 
 Load the new folder the same way as the first one and open the [Rust test page](https://widget.hackclub.com/rust-test/). The words should already be swapped. Then pick your own two words and your own page.
