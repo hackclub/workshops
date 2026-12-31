@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto'
 import path from 'node:path'
 import sharp from 'sharp'
 import { coverSvg, lookFor } from './covers'
+import { publicFetch } from './public-fetch.mjs'
 
 // One picture at a time and no cache: hundreds are made in a row during the build, so keep memory flat.
 sharp.cache(false)
@@ -62,12 +63,12 @@ async function thumbnailCard(url?: string) {
       ? await readFile(path.join(process.cwd(), 'public', url))
       : Buffer.from(
           await (
-            await fetch(url, { signal: AbortSignal.timeout(20_000) }).then(
-              r => {
-                if (!r.ok) throw new Error(`${r.status}`)
-                return r
-              }
-            )
+            await publicFetch(url, {
+              signal: AbortSignal.timeout(20_000)
+            }).then(r => {
+              if (!r.ok) throw new Error(`${r.status}`)
+              return r
+            })
           ).arrayBuffer()
         )
     const png = await sharp(input, { animated: false })

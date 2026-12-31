@@ -43,6 +43,7 @@ import {
 } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
 import path from 'node:path'
+import { publicFetch } from '../src/lib/public-fetch.mjs'
 
 const API = process.env.CDN_API_URL ?? 'https://cdn.hackclub.com/api/v4'
 const ROOT = process.cwd()
@@ -371,10 +372,7 @@ for (const [u, refs] of attached) {
   }
   let res
   try {
-    res = await fetch(u, {
-      redirect: 'follow',
-      signal: AbortSignal.timeout(60_000)
-    })
+    res = await publicFetch(u, { signal: AbortSignal.timeout(60_000) })
   } catch (e) {
     failures.push(
       `${u}: download failed (${e.message}), the next run tries again`
@@ -842,13 +840,11 @@ async function readBody(res) {
 async function download(job, h, hs) {
   let res, buf
   try {
-    res = await fetch(job.src, {
-      redirect: 'follow',
-      signal: AbortSignal.timeout(180_000)
-    })
+    res = await publicFetch(job.src, { signal: AbortSignal.timeout(180_000) })
     if (res.ok) buf = await readBody(res)
     else await res.body?.cancel()
   } catch (e) {
+    if (e.code === 'ENOTPUBLIC') return refuse(job, e.message)
     // No such site, a bad certificate, a line that dropped: once more, then let the CDN try from its side.
     if (job.tries) return again(job, { askCdn: true })
     return later(job, h, e.cause?.code ?? e.message)

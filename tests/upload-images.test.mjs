@@ -144,7 +144,13 @@ const manifest = () =>
 const run = () =>
   new Promise(resolve => {
     const base = `http://127.0.0.1:${server.address().port}`
-    const hook = `const real = fetch; globalThis.fetch = (u, o) => real(String(u).replace(/^https:\\/\\//, '${base}/'), o);`
+    // Guide pictures go through publicFetch, which would rightly refuse the pretend sites on 127.0.0.1.
+    const hook = `import { registerHooks } from 'node:module'
+const real = fetch
+globalThis.fetch = (u, o) => real(String(u).replace(/^https:\\/\\//, '${base}/'), o)
+registerHooks({ resolve: (name, context, next) => name.endsWith('/public-fetch.mjs')
+  ? { url: 'data:text/javascript,export const publicFetch = (u, o) => fetch(u, o)', shortCircuit: true }
+  : next(name, context) })`
     const child = spawn(
       process.execPath,
       [
