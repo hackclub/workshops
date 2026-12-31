@@ -76,8 +76,7 @@ function request(url, signal, allowed) {
   return new Promise((resolve, reject) => {
     if (!/^https?:$/.test(url.protocol))
       throw new Error(`can't fetch ${url.protocol} addresses`)
-    if (net.isIP(host) && !allowed(host))
-      throw notPublic(host) // no lookup happens for these
+    if (net.isIP(host) && !allowed(host)) throw notPublic(host) // no lookup happens for these
     ;(url.protocol === 'https:' ? https : http)
       .get(
         url,

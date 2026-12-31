@@ -87,8 +87,10 @@ export function sectionOf(g: SectionPage, topic = g.topic): string | undefined {
   const { rules } = setFor(topic)
   // The title decides first; the description only when no rule matches the title
   // ("Build a USB Hub" is a PCB, even if its description mentions a keyboard).
-  return (rules.find(([, re]) => re.test(g.title)) ??
-    rules.find(([, re]) => re.test(g.description ?? '')))?.[0]
+  return (
+    rules.find(([, re]) => re.test(g.title)) ??
+    rules.find(([, re]) => re.test(g.description ?? ''))
+  )?.[0]
 }
 
 // Guides sorted into subcategories. null means splitting doesn't help (fewer than two), so the list stays flat.
