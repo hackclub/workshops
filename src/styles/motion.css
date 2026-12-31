@@ -43,7 +43,7 @@
 }
 
 /* ---------- Moving between pages ---------- */
-/* The header and the sidebar stay put while the page in the middle settles in from a soft blur. React starts these
+/* The header and the sidebar stay put while the page in the middle rises in. React starts these
    (<ViewTransition> in Shell.tsx, PageHead.tsx and GuideLibrary.tsx); a class in brackets is one it was given there. */
 @media (prefers-reduced-motion: no-preference) {
   header.header {
@@ -109,8 +109,7 @@
 @keyframes m-settle-in {
   from {
     opacity: 0;
-    transform: translateY(10px) scale(0.995);
-    filter: blur(6px);
+    transform: translateY(10px);
   }
 }
 
@@ -166,7 +165,7 @@
     opacity: 1;
   }
   nav.sidebar details[open] > ul > li {
-    animation: m-rise-in var(--m-slow) var(--m-fluid) both;
+    animation: m-rise-in var(--m-slow) var(--m-fluid) backwards;
   }
   nav.sidebar details[open] > ul > li:nth-child(-n + 12) {
     animation-delay: calc((sibling-index() - 1) * 16ms);
@@ -202,12 +201,12 @@ nav.sidebar a[data-status]:hover::before {
 }
 
 /* ---------- The guide list ---------- */
-/* Rows and cards rise in, a few at a time, whenever the list changes (src/components/library/GuideLibrary.tsx). */
+/* Cards rise in, a few at a time, whenever the list changes (src/components/library/GuideLibrary.tsx). Only the ones
+   near the top of the list do: each card that moves is a layer of its own, and the rest are off the screen. */
 @media (prefers-reduced-motion: no-preference) {
-  .library .rows > li,
-  .library .resume > li,
-  .library .cards > li {
-    animation: m-settle-in var(--m-slow) var(--m-fluid) both;
-    animation-delay: calc(min(var(--i, sibling-index()), 10) * 28ms);
+  .library .all > .cards > li:nth-child(-n + 12),
+  .library .topic-row:nth-child(-n + 5) .cards > li {
+    animation: m-settle-in var(--m-slow) var(--m-fluid) backwards;
+    animation-delay: calc(min(sibling-index(), 10) * 28ms);
   }
 }
