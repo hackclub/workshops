@@ -54,26 +54,31 @@
 	 * (most commonly a paragraph), siblings of that list item are spaced
 	 * consistently.
 	 */
+  /* These are two selectors so that no :has() sits in front of a bare :last-child. That made Chrome restyle the
+     whole page whenever anything was added to it or removed. */
+  .sl-markdown-content
+    :is(ol, ul)
+    > li
+    > :last-child:not(
+      a,
+      strong,
+      em,
+      del,
+      span,
+      input,
+      code,
+      br,
+      script,
+      ol,
+      ul,
+      :where(.not-content *)
+    ),
   .sl-markdown-content
     :is(ol, ul):has(
       > li > :not(a, strong, em, del, span, input, code, br, script, ol, ul)
     )
     > li
-    > :is(
-      :last-child:not(
-        a,
-        strong,
-        em,
-        del,
-        span,
-        input,
-        code,
-        br,
-        script,
-        :where(.not-content *)
-      ),
-      :not(script):has(~ script:last-child):not(:has(~ :not(script)))
-    ) {
+    > :is(ol, ul):last-child:not(:where(.not-content *)) {
     margin-bottom: 1.25rem;
   }
 

@@ -227,7 +227,7 @@
   border-radius: 0.75rem;
   color: var(--g-soft);
   text-decoration: none;
-  animation: f-in var(--m-slow) var(--m-fluid) both;
+  animation: f-in var(--m-slow) var(--m-fluid) backwards;
   animation-delay: calc(min(var(--i, 0), 12) * 18ms);
 }
 :where(.find) .scroll a.row[data-active] {
@@ -342,7 +342,7 @@
   flex-wrap: wrap;
   gap: 0.35rem;
   padding: 0.1rem 0.5rem 0.5rem;
-  animation: f-in var(--m-slow) var(--m-fluid) both;
+  animation: f-in var(--m-slow) var(--m-fluid) backwards;
   animation-delay: calc(min(var(--i, 0), 12) * 18ms);
 }
 :where(.find) .scroll a.chip {
@@ -391,7 +391,6 @@
   from {
     opacity: 0;
     translate: 0 6px;
-    filter: blur(3px);
   }
 }
 @keyframes f-pulse {
