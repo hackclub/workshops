@@ -1,4 +1,4 @@
 {
   "github": { "silent": true },
-  "installCommand": "bunx bun@1.5.0 install --frozen-lockfile"
+  "installCommand": "npx -y bun@1.5.0 install --frozen-lockfile"
 }
