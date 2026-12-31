@@ -66,6 +66,18 @@ Quick bullets:
 - We hold camp between mid-June and mid-July every year
 - In total, we raised ~$12K in 2017 & 2018 and ~$10k in 2019. We run the club primarily off of this money (we were able to run CincyHacks 2018 and CincyHacks Jr. 2019 off of it!)
 
+![Instructors in green and red shirts posing together with an adult in a blue shirt](https://cdn.hackclub.com/01a2cd50-04a3-72f6-a525-d226256212b6/instructors.jpg)
+
+![An instructor leaning over a table to help a student at a laptop](https://cdn.hackclub.com/01a2cd50-057a-74d6-ba2e-f74978fb7e99/helping.jpg)
+
+![Students and instructors standing on the lawn during an outdoor break](https://cdn.hackclub.com/01a2cd50-0623-7037-bff0-7bbbc0887e3c/outdoor-break.jpg)
+
+![Students working on laptops with an instructor beside them](https://cdn.hackclub.com/01a2cd50-06e8-7e74-afdf-29e913ecf081/small-group.jpg)
+
+![Students in blue Hack Camp shirts laughing at their tables](https://cdn.hackclub.com/01a2cd50-07a6-7d7e-8f9b-fad7ce0401ea/campers.jpg)
+
+![A group in green Hack Camp shirts posing outside the venue](https://cdn.hackclub.com/01a2cd50-086c-785a-8a7c-91348c9f310a/team.jpg)
+
 From now on, I will refer to Mason Hack Camp as Camp. Everything here is simply my experience with camps!
 
 ## Camp ≠ Hackathon
