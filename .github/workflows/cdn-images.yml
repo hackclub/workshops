@@ -1,7 +1,8 @@
 # Moves images from merged guides to the Hack Club CDN: files next to a guide, pictures pasted as GitHub
 # attachment links (github.com/user-attachments/assets/...), and (--remote) pictures that still load from
 # somewhere else, like raw.githubusercontent.com or a program's own site. Contributors never run anything.
-# Started by hand on a branch ("Run workflow", then pick it), it does the same for that branch before it is merged.
+# main only takes reviewed changes, so the new links go into a pull request. Started by hand on a branch
+# ("Run workflow", then pick it), it commits them to that branch.
 # Runs after merge (not on PRs), because GitHub doesn't give secrets to PRs from forks.
 # Setup: Settings > Secrets and variables > Actions > New repository secret, name CDN_API_KEY. Until then it does nothing.
 # Some source sites rate-limit the CDN's downloads. The script queues those images and backs off,
@@ -16,6 +17,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pull-requests: write
 concurrency: cdn-images
 jobs:
   upload:
@@ -27,6 +29,18 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 22
+      # Pictures in a pull request that isn't merged yet are on the CDN already. Without its manifest they'd go up again.
+      - name: Remember what the open pull request uploaded
+        if: github.ref == 'refs/heads/main'
+        run: |
+          open=$(gh pr list --head cdn-images --state open --json isCrossRepository --jq 'map(select(.isCrossRepository | not)) | length')
+          if [ "$open" != 0 ]; then
+            git fetch --depth 1 origin cdn-images
+            git show FETCH_HEAD:.cdn-manifest.json | jq -s '.[0] + .[1]' .cdn-manifest.json - > "$RUNNER_TEMP/manifest.json"
+            mv "$RUNNER_TEMP/manifest.json" .cdn-manifest.json
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
       # If some images fail, still commit the ones that made it (and the manifest),
       # so the next run doesn't upload them twice. The last step then fails the job.
       - id: upload
@@ -40,7 +54,22 @@ jobs:
       - name: Measure the new pictures
         run: bun install --frozen-lockfile && bun run measure-pictures
         continue-on-error: true
-      - name: Commit rewritten links
+      - name: Open a pull request with the rewritten links
+        if: github.ref == 'refs/heads/main'
+        uses: peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77 # v8.1.5
+        with:
+          branch: cdn-images
+          add-paths: |
+            src/content
+            .cdn-manifest.json
+          commit-message: 'Move guide images to cdn.hackclub.com'
+          title: 'Move guide images to cdn.hackclub.com'
+          body: |
+            `cdn-images.yml` copied these pictures to the Hack Club CDN and pointed the guides at the copies. Until this is merged, each run updates it.
+          labels: automated
+          delete-branch: true
+      - name: Commit rewritten links to the branch
+        if: github.ref != 'refs/heads/main'
         run: |
           if [ -n "$(git status --porcelain)" ]; then
             git config user.name "github-actions[bot]"
