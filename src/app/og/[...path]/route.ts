@@ -18,7 +18,6 @@ export async function GET(
   ))!
   const guide = id.startsWith('guides/')
   const image = await ogImage({
-    id,
     title: d.title,
     topic: guide ? (d.topics[0] ?? '') : '',
     label: ogLabel(id, d.topics),

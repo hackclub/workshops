@@ -13,6 +13,7 @@ time: "1 hour"
 finish: false
 imported: true
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e519-7a50-8d55-b3f79335b8ba/tagless-css-only-site.png"
 ---
 
 A web page is normally full of tags like `<h1>`, `<p>` and `<div>`. In this guide you build one with an empty `<body>`. Every word, line and dot on it comes from CSS.

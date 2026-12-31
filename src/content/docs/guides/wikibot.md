@@ -13,6 +13,7 @@ time: "1 hour"
 imported: true
 last_checked: "2026-12-27"
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a29d4e-22b6-786f-afb1-0b580c0d8f4b/4demo.png"
 ---
 Let’s build a WhatsApp bot that looks up a topic and texts you back a short summary. Ask it about raccoons 🦝
 

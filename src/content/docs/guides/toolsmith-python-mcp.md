@@ -11,6 +11,7 @@ languages: [Python]
 difficulty: intermediate
 time: "1 hour"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e8c5-7e96-b1de-5df1f606c920/toolsmith-python-mcp.png"
 ---
 
 Want to teach an AI how to check the weather? You're in the right place. This guide walks you through building a simple tool using FastMCP, which makes it incredibly easy to create MCP (Model Context Protocol) servers that let your code talk directly to AI assistants.

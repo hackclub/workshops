@@ -11,6 +11,7 @@ languages: ["JavaScript"]
 difficulty: intermediate
 time: "45 minutes"
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-eae9-741c-858c-5f684137eea8/web-scraping.png"
 ---
 
 Some websites have an API, so your code can ask them for data. Most don't. The data is right there on the page, but only for people to read. A **web scraper** is a program that reads the page for you and picks out the parts you want.

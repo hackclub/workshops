@@ -14,6 +14,7 @@ difficulty: advanced
 time: "3 hours"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e072-7a3c-bd6e-6d485eb0847d/rust-programming-language.png"
 ---
 
 Design a small Ruby-inspired language using LALRPOP, then write an interpreter for it.

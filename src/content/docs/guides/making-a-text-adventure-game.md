@@ -15,6 +15,7 @@ time: "2 hours"
 last_checked: "2026-12-19"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d627-74a1-9839-8e86d255d31b/making-a-text-adventure-game.png"
 ---
 
 This guide is self-contained. It has two parts: first, the Python basics you need, then a text adventure game built one room at a time. You don't need any other guide or channel to follow along.

@@ -13,6 +13,7 @@ time: "1.5 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d9f4-7684-b947-00e38e3964ea/one-key-gambling-game.png"
 ---
 
 let's go gambling! _ding ding ding_ aw dang it _ding ding ding_ aw dang it

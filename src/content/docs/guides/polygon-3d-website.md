@@ -12,6 +12,7 @@ ysws: polygon
 difficulty: intermediate
 time: "2 hours"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a29d45-9e7e-7834-a9fd-563277512b35/image7.png"
 ---
 
 In this guide you'll make a 3D website from **scratch**: a cube with your own picture on it, a donut, a sky full of stars, and text that you scroll through. It has 3 parts.

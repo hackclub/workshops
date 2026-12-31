@@ -133,13 +133,11 @@ async function title(t: string) {
 }
 
 export async function ogImage({
-  id,
   title: t,
   topic,
   label,
   thumbnail
 }: {
-  id: string
   title: string
   topic: string
   label: string
@@ -150,7 +148,7 @@ export async function ogImage({
   const thumb = await thumbnailCard(thumbnail)
   const cover = thumb
     ? `<image href="${thumb}" width="800" height="450" preserveAspectRatio="xMidYMid slice"/>`
-    : coverSvg(id, topic).replace('<svg ', '<svg x="0" y="0" ')
+    : coverSvg(topic).replace('<svg ', '<svg x="0" y="0" ')
   // The background: the topic's deep colour, a soft dot pattern, and the picture as a large rounded card that
   // runs off the bottom right corner, its top edge tucked just under the end of the title.
   const bg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">

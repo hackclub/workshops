@@ -17,6 +17,7 @@ time: "1.5 hours"
 last_checked: "2026-12-19"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d6db-7b58-a00e-05b4bb4f8835/making-an-api-in-c-with-mongoose.png"
 ---
 
 This guide is aimed towards people who want to build their **own API in C**!

@@ -16,6 +16,7 @@ time: "30 minutes"
 finish: false
 imported: true
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2c8a2-083b-7246-939d-37c7e59c3093/blot-joy-division-waves.png"
 ---
 
 The cover of Joy Division's first album shows white waves stacked on black. It's based on [real data](https://www.scientificamerican.com/blog/sa-visual/pop-culture-pulsar-origin-story-of-joy-division-s-unknown-pleasures-album-cover-video/), but we'll try to make a simpler version.

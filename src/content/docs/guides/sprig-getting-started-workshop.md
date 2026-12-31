@@ -7,6 +7,7 @@ time: "1 hour"
 source: https://github.com/hackclub/sprig/blob/main/docs/GETTING_STARTED.md
 license: MIT
 ysws: sprig
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e230-7a60-ae6a-a2b0cba091ce/sprig-getting-started-workshop.png"
 ---
 
 > [!WARNING]

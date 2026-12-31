@@ -14,6 +14,7 @@ difficulty: intermediate
 time: "4+ hours"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b495-2c8b-7fff-8e5b-b9d127932f50/finished.png"
 ---
 
 For your first game, you're going to build **Coin Chase** in [LÖVE](https://love2d.org/). You play as a pink square dodging bouncing slimes and grabbing spinning coins in a walled room. Along the way you'll learn how drawing, movement, collisions, animated sprites, sound, and saving all fit together.

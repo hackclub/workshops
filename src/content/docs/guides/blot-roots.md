@@ -16,6 +16,7 @@ time: "45 minutes"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-c59b-7e54-9a0f-68fc093e7234/blot-roots.png"
 ---
 
 Let's walk through the process of how the following image was generated:

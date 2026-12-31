@@ -13,6 +13,7 @@ time: "30 minutes"
 finish: false
 imported: true
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-c763-71ab-8725-3717796dc7e9/braize-browser-extension.png"
 ---
 
 Your first extension needs one job. Let's save the current page's title and address in Chrome and highlight its headings so you can see what you've saved. Close the popup, open it again, and your last bookmark should still be there.

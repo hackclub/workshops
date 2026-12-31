@@ -13,6 +13,7 @@ time: "2 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b487-4c90-70b5-8267-865b868a9ac6/workshop-banner.png"
 ---
 
 This workshop will _hopefully_ teach you how to make a simple blog using [Astro](https://astro.build) in about 2 hours :3

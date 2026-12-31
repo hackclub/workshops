@@ -14,6 +14,7 @@ difficulty: intermediate
 time: "45 minutes"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b5bd-e3af-76e3-a78b-e6ad35c815b0/05-todo.png"
 ---
 
 I first came across OpenTUI while looking at how OpenCode builds its terminal interface. If you know a little React, you can use the same ideas to build a todo list right in your terminal!

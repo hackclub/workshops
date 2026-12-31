@@ -13,6 +13,7 @@ time: "10 minutes per feature"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-dcae-7fe9-8eef-3f12bd8383db/playground-godot-pet-extras.png"
 ---
 
 Each section adds one feature to the pet from the [main Godot pet guide](/guides/playground-godot-pet/). Pick the ones you want.

@@ -15,6 +15,7 @@ time: "30 minutes"
 finish: false
 imported: true
 license: MIT
+thumbnail: "https://cdn.hackclub.com/01a2b5bd-5ef4-7324-b5b5-3596b6a277b8/elf-section-header-table-diagram.png"
 ---
 
 *Part 4 of 6 of [Putting the "You" in CPU](https://cpu.land).*

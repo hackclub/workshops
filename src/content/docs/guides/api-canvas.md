@@ -13,6 +13,7 @@ time: "1 hour"
 imported: true
 last_checked: 2026-12-30
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-c465-761e-a6e7-85b0a6a71b1a/api-canvas.png"
 ---
 ![15-second gif of a simple website being changed beyond recognition](https://cdn.hackclub.com/01a29d45-c954-7569-869a-782de5b15ded/hc-api-workshop-demo.gif)
 

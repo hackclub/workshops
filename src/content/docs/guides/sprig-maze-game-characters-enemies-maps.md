@@ -15,6 +15,7 @@ time: "1 hour"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e2e1-79ca-b177-88d060c02a7c/sprig-maze-game-characters-enemies-maps.png"
 ---
 
 Open [Sprig](https://sprig.hackclub.com/) and start a new game. Clear the starter code in your new file. You’ll get a player through two mazes, then make the game restartable.

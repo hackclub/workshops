@@ -14,6 +14,7 @@ difficulty: intermediate
 time: "1 hour"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b5bd-e06c-7023-bbf3-700d2eae795d/03-final.png"
 ---
 
 Hello and Welcome!

@@ -15,6 +15,7 @@ time: "45 minutes"
 finish: false
 imported: true
 license: MIT
+thumbnail: "https://cdn.hackclub.com/01a2b48f-d1aa-749d-83c4-247056f3aacc/init-process-tree.png"
 ---
 
 *Part 6 of 6 of [Putting the "You" in CPU](https://cpu.land).*

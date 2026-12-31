@@ -14,7 +14,7 @@ export async function GET(
   const guide = (await workshops()).get(
     (await params).file.replace(/\.svg$/, '')
   )!
-  return new Response(coverSvg(guide.id, guide.data.topics[0] ?? ''), {
+  return new Response(coverSvg(guide.data.topics[0] ?? ''), {
     headers: {
       'Content-Type': 'image/svg+xml; charset=utf-8',
       'Access-Control-Allow-Origin': '*'

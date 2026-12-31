@@ -15,6 +15,7 @@ time: "2 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-c6e5-7805-be7c-ea5f014c4772/bootos-make-a-bootloader.png"
 ---
 
 > **Disclaimer:** This guide is meant for people with very little experience. This isn't telling you how exactly to make a bootloader, it is teaching you the concepts associated. If you follow along and have a curious mind, this will not just teach you how to make a bootloader, but extremely important concepts in osdev.

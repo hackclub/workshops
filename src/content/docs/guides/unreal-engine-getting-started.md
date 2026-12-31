@@ -13,6 +13,7 @@ time: "1 hour plus the download"
 finish: false
 imported: true
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2b5bd-fae8-7373-9301-04a776f10dfa/NewProject.png"
 ---
 
 ## Installation

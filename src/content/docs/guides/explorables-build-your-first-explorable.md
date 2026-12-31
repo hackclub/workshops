@@ -14,6 +14,7 @@ difficulty: beginner
 time: "1.5 hours"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-cb63-7fe8-85cc-86b49dffd62c/explorables-build-your-first-explorable.png"
 ---
 
 ## So, you want to build an explorable?

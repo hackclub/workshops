@@ -13,6 +13,7 @@ time: "1 hour"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-ea40-79be-98d4-de9c93c355ff/waffles-javascript.png"
 ---
 
 You know HTML and CSS. HTML builds the page. CSS styles the page. JavaScript makes the page do things.

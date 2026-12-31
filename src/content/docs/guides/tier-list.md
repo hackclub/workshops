@@ -10,6 +10,7 @@ languages: ["TypeScript"]
 difficulty: intermediate
 time: "60 minutes"
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2b495-c620-71f7-a0b1-8dd821a4d5f7/Slide-16-9-1.png"
 ---
 
 ![The finished tier list with the tiers S to F and five programming language logos](https://cdn.hackclub.com/01a2b495-c620-71f7-a0b1-8dd821a4d5f7/Slide-16-9-1.png)

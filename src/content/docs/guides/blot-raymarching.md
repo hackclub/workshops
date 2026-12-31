@@ -16,6 +16,7 @@ time: "2 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b487-a285-7fd4-b0f7-b71190cdd008/0image.png"
 ---
 
 The goal of this guide will be to simulate 3D environments, with realistic lighting and shadows. By the end, you should have something like this:

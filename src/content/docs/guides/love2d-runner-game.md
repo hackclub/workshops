@@ -13,6 +13,7 @@ time: "1 hour"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2c8a2-08f3-71f3-a843-371a42f02916/love2d-runner-game.png"
 ---
 
 Hi chat! I'm Ivie, and today I'm gonna be showing yall how to make a simple game in Love2d using Lua :3

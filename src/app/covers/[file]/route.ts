@@ -16,7 +16,7 @@ export async function GET(
   const entry = (await getPage(
     `guides/${(await params).file.replace(/\.svg$/, '')}`
   ))!
-  return new Response(coverSvg(entry.id, entry.data.topics[0] ?? ''), {
+  return new Response(coverSvg(entry.data.topics[0] ?? ''), {
     headers: { 'Content-Type': 'image/svg+xml; charset=utf-8' }
   })
 }

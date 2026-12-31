@@ -16,6 +16,7 @@ difficulty: beginner
 time: "45 minutes"
 finish: false
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-c980-763d-8d93-e765e1d6cd19/design-a-playful-interface.png"
 ---
 
 A playful interface can feel friendly and lively without making every part compete for attention. Start with a clear task, then use a small set of consistent visual rules to make the page easy to understand. After the six steps, you'll build a small page that puts them all to work. It helps to know a little HTML and CSS first.

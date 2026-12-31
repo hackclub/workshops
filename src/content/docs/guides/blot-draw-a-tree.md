@@ -16,6 +16,7 @@ time: "45 minutes"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a29f7d-e601-748b-a862-6a639a4f4d96/8d00c3b5-8d93-4e98-9b24-75ee00a85a87.png"
 ---
 
 Open a blank [Blot editor](https://blot.hackclub.com/editor). Run each example as you go. There’s a complete tree at the end.

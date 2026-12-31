@@ -13,6 +13,7 @@ time: "3 to 4 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b495-49f3-7ba4-a81d-eebea5139e87/react-web-design.jpg"
 ---
 
 In this guide, you'll build a personal website in React that actually looks like someone made it, not like every other template on the internet. You'll learn the React basics (components, props, and state) while making real design choices: your colors, your sizes, your fonts, the story your site tells, and how it moves and sounds. By the end (about 3-4 hours), you'll have a site that is very much yours, live on the internet, with a README that explains how you built it.

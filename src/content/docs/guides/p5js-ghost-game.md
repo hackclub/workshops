@@ -13,6 +13,7 @@ time: "2 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-da60-781c-bd32-58d66c2a0305/p5js-ghost-game.png"
 ---
 
 ## Set up

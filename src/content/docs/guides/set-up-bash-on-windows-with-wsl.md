@@ -13,6 +13,7 @@ difficulty: beginner
 time: "1 hour"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b495-9a41-7abb-a4be-2fd8110f3653/gimp-open.png"
 ---
 
 Learn how to set up WSL and build Bash scripts without having to run a Virtual Machine!

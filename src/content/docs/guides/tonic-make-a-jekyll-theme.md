@@ -16,6 +16,7 @@ finish: false
 imported: true
 license: MIT
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e792-797f-b5f8-b335e14d3978/tonic-make-a-jekyll-theme.png"
 ---
 
 In this guide you will build your own Jekyll theme, from a starter repository to a published site. It starts from the [tonic-starter](https://github.com/hackclub/tonic-starter) template.

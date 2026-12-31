@@ -13,6 +13,7 @@ finish: false
 imported: true
 license: "CC BY-SA 4.0"
 changed: rewritten
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d7fa-7890-a586-2c4c26c286ac/nest-pm2.png"
 ---
 
 Building a Discord or Slack bot? PM2 can keep it running after you close the terminal, restart it if it crashes and restore it when your Linux server boots.

@@ -10,6 +10,7 @@ time: "45 minutes"
 source: https://github.com/hackclub/guide-to-web-dev/blob/main/guide/03-javascript-basics.md
 license: none
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-d073-7881-8eea-90de617e7514/guide-to-web-dev-03-javascript-basics.png"
 ---
 JavaScript makes a page interactive. It can respond to clicks, change content, fetch data, and more. HTML and CSS show the page. JavaScript makes the page do things.
 

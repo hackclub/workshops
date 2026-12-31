@@ -16,6 +16,7 @@ time: "30 minutes"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b487-617e-7e9e-a4e1-8e32c300bcf9/0image.png"
 ---
 
 _This tutorial is aimed at beginners, but it works best if you have a little prior programming experience._

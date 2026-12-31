@@ -17,6 +17,7 @@ time: "2 hours"
 finish: false
 license: "CC BY-SA 4.0, code MIT"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/019c1e52-462f-7132-9662-84c78b17e453/image.png"
 ---
 
 ## A multitude of assembly languages

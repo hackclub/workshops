@@ -14,6 +14,7 @@ difficulty: intermediate
 time: "2 hours"
 finish: false
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a29d45-9625-70c8-a731-2f959d6bdc3d/binop.png"
 ---
 
 Ok. We have a bunch of nice tokens now.

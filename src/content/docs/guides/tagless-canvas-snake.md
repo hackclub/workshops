@@ -12,6 +12,7 @@ difficulty: beginner
 time: "1 hour"
 finish: false
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e4a1-722b-b511-45037e0d0acb/tagless-canvas-snake.png"
 ---
 
 We're gonna build Snake using the oh so great `<canvas>`. We'll draw everything with JavaScript.

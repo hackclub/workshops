@@ -13,6 +13,7 @@ time: "About an hour"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e19b-74ee-b195-45c704bf73e1/snowglobe-html-css-js.png"
 ---
 
 You're going to build a small winter page with three files and no frameworks: a snowglobe that shakes when you press it and hands you a kind message picked at random. Everything here is plain HTML, CSS, and JavaScript, the three things every website is made of.

@@ -13,6 +13,7 @@ difficulty: beginner
 time: "1 hour"
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e708-7c4e-9a3f-00357e3514e1/that-was-easy.png"
 ---
 
 ![A page with a large red button that says Easy](https://cdn.hackclub.com/01a28ff2-156c-7bf2-b61a-422340dd8149/2final.png)

@@ -18,6 +18,7 @@ finish: false
 imported: true
 license: "CC BY-SA 4.0, code MIT"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/019c1f10-dc0c-7835-8d33-037acf5c9209/image.png"
 ---
 
 ## The Math Section

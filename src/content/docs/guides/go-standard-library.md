@@ -16,6 +16,7 @@ time: "1 hour"
 imported: true
 last_checked: 2026-12-19
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-cdfd-7768-b3c3-757ec711d37b/go-standard-library.png"
 ---
 
 Alright, let's build an API with Go with just the standard library! To start, go install `go` from [the site](https://go.dev/dl/) and check that it's working with `go version`. You should see something like the following:

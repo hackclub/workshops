@@ -13,6 +13,7 @@ time: "1 hour"
 imported: true
 finish: false
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-eb91-7bae-9a1f-58c04627d3ae/webcomponents.png"
 ---
 
 ## Before You Start

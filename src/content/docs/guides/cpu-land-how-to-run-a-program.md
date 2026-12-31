@@ -15,6 +15,7 @@ time: "45 minutes"
 finish: false
 imported: true
 license: MIT
+thumbnail: "https://cdn.hackclub.com/01a2b48f-2c0b-744d-811b-3bf7f62665e7/linux-program-execution-process.png"
 ---
 
 *Part 3 of 6 of [Putting the "You" in CPU](https://cpu.land).*

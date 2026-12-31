@@ -16,6 +16,7 @@ time: "45 minutes"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2b487-8737-77b0-86c3-e13f58cfa874/0250635645-9ce96217-bc5e-49cc-87b2-178681188eb3.webp"
 ---
 
 > You can follow along in this editor: https://blot.hackclub.com/editor?guide=leaf

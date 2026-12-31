@@ -15,6 +15,7 @@ time: "2 hours"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/019e7aac-6c87-73b2-9dad-07e80067f865/2026-05-26.png"
 ---
 
 ## Introduction

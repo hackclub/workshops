@@ -14,6 +14,7 @@ time: "1 hour"
 finish: false
 imported: true
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a29d4b-fbc7-7868-929e-3b43cf76f196/0image1.png"
 ---
 
 You found the tutorial! 🎉

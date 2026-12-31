@@ -11,6 +11,7 @@ languages: ["HTML", "CSS"]
 difficulty: beginner
 time: "1 hour"
 imported: true
+thumbnail: "https://cdn.hackclub.com/01a28fee-c40a-722e-8ffe-4d9411ecbf8f/2p_final.png"
 ---
 
 _This workshop has been retired and is no longer maintained or recommended._

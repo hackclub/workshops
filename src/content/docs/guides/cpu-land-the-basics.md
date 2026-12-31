@@ -15,6 +15,7 @@ time: "30 minutes"
 finish: false
 imported: true
 license: MIT
+thumbnail: "https://cdn.hackclub.com/01a2b494-b9f3-7778-b0b8-82c13b6144de/assembly-to-machine-code-translation.png"
 ---
 
 *Part 1 of 6 of [Putting the "You" in CPU](https://cpu.land).*

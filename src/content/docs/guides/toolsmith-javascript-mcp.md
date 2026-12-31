@@ -11,6 +11,7 @@ languages: [JavaScript]
 difficulty: intermediate
 time: "1 hour"
 changed: improved
+thumbnail: "https://cdn.hackclub.com/01a2cd3c-e81c-7e57-9ce1-042e46229b68/toolsmith-javascript-mcp.png"
 ---
 
 Want to teach an AI how to check the weather? You're in the right place. This guide walks you through building a simple tool using the Model Context Protocol (MCP), which lets your code talk directly to AI assistants.
