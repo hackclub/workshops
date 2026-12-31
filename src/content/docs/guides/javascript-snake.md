@@ -289,6 +289,7 @@ let repeat = window.setInterval(main, interval);
 ```
 This line starts an interval on the ```window``` object. It repeats the function specified in its first argument and takes a duration in the second argument. Arguments in JavaScript are variables passed to a function. They can be used in a function when otherwise the variable would not be available. The ```repeat``` variable is used to clear the interval too, as seen above. Every ```interval``` milliseconds, ```main()``` will repeat automatically!
 
+![A function with its parameters marked as slots for input, and a call to it with its arguments marked as the values that go into the slots](https://cdn.hackclub.com/01a2cd3b-ec52-7189-a5fe-55c5c3f9ac91/arguments.jpg)
 
 Let's create our ```moveSnake()``` function now. This function moves our snake in ```moveDirection```. Its right here and you should add it after the last bracket of ```main()```:
 ```javascript
@@ -362,6 +363,8 @@ document.addEventListener('keydown', event => {
 ```
 
 The listener only intercepts keys in our direction map. A new direction can’t be the reverse of the last move, or we’d double back on ourselves.
+
+![A cartoon of an event listener: a stick figure who hears that a button was clicked, a key was pressed and a file finished loading](https://cdn.hackclub.com/01a2cd3b-ecd8-79d2-a906-c2276e8f7c8c/event-listener.png)
 
 Now lets make our ```checkFood()``` function. Add this right before ```function render() {```:
 ```javascript

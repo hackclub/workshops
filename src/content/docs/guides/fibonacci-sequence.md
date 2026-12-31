@@ -138,6 +138,8 @@ wn.exitonclick()
 
 Run `python main.py`, and you'll see squares that grow as they wind around each other. Click the window to close it.
 
+![Green squares of growing size, each one next to the last](https://cdn.hackclub.com/01a2cd3b-e818-7979-be84-8a29c2d86e09/squares.png)
+
 Yay! You've completed the first section of this project!
 
 Now, let's write some functions for creating the Golden Spiral.

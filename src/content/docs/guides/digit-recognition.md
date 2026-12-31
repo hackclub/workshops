@@ -92,6 +92,7 @@ for i in range(9):
 plt.tight_layout()
 ```
 
+![Nine handwritten digits from the training set in a grid, each titled with its class](https://cdn.hackclub.com/01a2cd3b-e650-7a95-a070-299135689dc2/samples.png)
 
 The `plt.imshow` function converts the digit matrix (all the images are stored as matrices, as we'll soon see) into a visible image. Curious to see what the raw data looks like? Let's take a look. Add these two `print` statements in a new cell and click the Play button to run the cell.
 
@@ -544,9 +545,7 @@ for i, correct in enumerate(correct_indices[:9]):
 plt.tight_layout()
 ```
 
-
-
-
+![Nine digits the model read correctly, with the prediction matching the class above each one](https://cdn.hackclub.com/01a2cd3b-e6f6-759e-bc40-e82381a16c4d/correct.png)
 
 ```py
 plt.figure()
@@ -558,8 +557,7 @@ for i, incorrect in enumerate(incorrect_indices[:9]):
 plt.tight_layout()
 ```
 
-
-
+![Nine digits the model got wrong, such as a 4 read as a 9](https://cdn.hackclub.com/01a2cd3b-e782-798c-8272-5a41b3721471/incorrect.png)
 
 I find it super interesting to see how numbers that even people might mix up causes trouble for our neural network too! 
 
