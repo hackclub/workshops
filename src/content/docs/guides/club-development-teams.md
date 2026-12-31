@@ -57,6 +57,8 @@ Projects can also help others find your club. Ask the partner if they’d like t
 
 Well, here’s some examples of things that the development teams at the Mason Hack Club have made in the past, and even some testimonials from development team members:
 
+![The Hack Camp 2019 website, with its menu on the left and the dates of the camp](https://cdn.hackclub.com/01a2cd3b-e5c2-7866-a047-364ce455a8b4/hack-camp.png)
+
 [_Mason Hack Camp 2019 website_](https://web.archive.org/web/20201024151413/https://camp.masonhackclub.com/)  
 
 ![A website banner by a Mason Hack Club development team, with a school orchestra](https://cdn.hackclub.com/01a29d47-eb79-7062-b70c-0d17da204244/0pasted_image_1.png)

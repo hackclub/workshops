@@ -29,6 +29,8 @@ Let me give a brief idea of what we are going to do. We are going to make a gree
 
 To break it down a bit more, the leaves and stem will be made out of multiple boxes or rectangles, with tiny circles on either end of the rectangle. Finally, a star on top of the center.
 
+![The tree drawn as outlines, so you can see the stacked rectangles it is made of](https://cdn.hackclub.com/01a2cd3b-eddc-732d-8a1c-c47403e1167a/outlines.png)
+
 # Shall we start coding?
 
 [Set up Python](/docs/place-to-code/#python) on your own computer and make a file called `main.py`. The drawing opens in its own window, so an online editor won't do.
@@ -224,6 +226,7 @@ box1(pen, "#4F4553", -15, y - 40, 30, 40) #Stem of the tree
 ```
 Now we make a stem for the tree by passing desired values for each parameter. Color will be a shade of brown (#4F4553) and the rest as you see above.
 
+![Only the stem of the tree, on the maroon background](https://cdn.hackclub.com/01a2cd3b-eecd-753d-846d-6b5277f3f5fa/stem.png)
 
 Next thing we are gonna make is the tree leaves with tiny balls on either sides.
 It is as easy as it sounds. See if the code is understandable.
@@ -257,11 +260,14 @@ box1(pen, "#05A167", x, y, width, height) # Box for the leaves of tree
 ```
 Now we draw one complete green color filled box for first layer of leaves.
 
+![The stem with one green layer on top](https://cdn.hackclub.com/01a2cd3b-ef5e-7edb-8832-fc954105b0d6/leaves.png)
+
 ```python
 balls(pen, "#fc045b", x, y, 5) # Decorative balls
 ```
 This statement draws a small ball of radius 5 with a shade of red (#fc045b) filled in it.
 
+![The first layer with a red ball at its left end](https://cdn.hackclub.com/01a2cd3b-efe0-7dd5-a7e2-cae94534813a/one-ball.png)
 
 Now we need one more tiny ball on the right end of the christmas tree, right ?
 
@@ -269,11 +275,16 @@ Now we need one more tiny ball on the right end of the christmas tree, right ?
 balls(pen, "#fc045b", -x, y, 5)
 ```
 So we draw another ball with the same dimensions but we pass a different value for x coordinate. We pass `-x` instead of `x`. This helps to position the ball on the right end instead of the left.
+
+![The first layer with a red ball at both ends](https://cdn.hackclub.com/01a2cd3b-f067-70a4-a41b-bcb74802bbe9/two-balls.png)
+
 ```python
 y = y + height
 ```
 Finally, the above line helps to move the turtle up to the top of each rectangle so that the next rectangle it draws will be stacked on top of the one before it.
 Repeating the above step over and over again will give us rectangles stacked on top of each other such that the ones on top are slightly smaller than the one directly under it. We also have tiny red balls on either side.
+
+![The whole tree, with a red ball at both ends of every layer](https://cdn.hackclub.com/01a2cd3b-f0f9-72d2-99fc-9ad5b8baca57/tree.png)
 
 Next, let's create a star on top of the tree.
 Note that once the loop is done, `y` is the height of the top of the tree.
@@ -282,6 +293,8 @@ Note that once the loop is done, `y` is the height of the top of the tree.
 star(pen, "#e5f614", 0, y + 12, 20)
 ```
 The above code will draw a yellow star on top of the tree. Our turtle starts halfway along the horizontal stroke of the star. Starting at `x = 0` centres it, and `y + 12` lets its bottom points overlap the top of the tree. You can tweak the parameters to see how the positioning and size varies.
+
+![The tree with a yellow star on top](https://cdn.hackclub.com/01a2cd3b-f182-78dd-ac4f-9d292609415f/star.png)
 
 Wow! The tree is done. Now for the final touch, the greetings.
 

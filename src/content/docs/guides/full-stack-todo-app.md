@@ -242,6 +242,8 @@ CRUD stands for Create, Read, Update, and Delete.
 
 These are the four most basic operations that can be performed with most traditional database systems, and they are the backbone for interacting with any database. 
 
+![A diagram of a database with four operations under it: create, read, update and delete](https://cdn.hackclub.com/01a2cd3b-e89b-796f-844c-f77cfa5abc9b/crud.png)
+
 If you want to learn more theory about CRUD, check it [here](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)
 
 ## Creating Todo App
@@ -442,6 +444,8 @@ export default App;
 
 Looks good, doesn't it!
 
+![The app with First Todo typed into the box next to the Add Todo button](https://cdn.hackclub.com/01a2cd3b-e916-76cd-8833-3602761f9698/input.png)
+
 The data you added through the `input` will be appended to our Firebase Database! You can watch it arrive on the Realtime Database page in the console.
 
 ### Creating Todo List
@@ -596,6 +600,8 @@ function App() {
 export default App;
 ```
 
+![Two todos listed under the box for adding new ones](https://cdn.hackclub.com/01a2cd3b-e99b-7a98-816f-237a0030bb38/list.png)
+
 So far, we have done **Create** and **Read** operations. Halfway done!!! 🙌
 
 Let's continue to work with **Update** and **Delete** operations.
@@ -721,6 +727,8 @@ The above code updates the `completed` in the database.
 
 Go to your browser and check whether it's working.
 
+![The first of two todos ticked off](https://cdn.hackclub.com/01a2cd3b-ea13-70df-b065-c6e5b4762990/completed.png)
+
 Also, let's add styling for the completed tasks before our `completeTodo()` function.
 
 ```jsx
@@ -775,6 +783,8 @@ export default function Todo({ todo }) {
 </details>
 
 Now our completed tasks will be styled accordingly.
+
+![The completed todo is grey and struck through](https://cdn.hackclub.com/01a2cd3b-eaa7-7557-9084-aac1250cefd0/struck-off.png)
 
 Let's add functionality to our `delete` button.
 
@@ -840,6 +850,8 @@ export default Todo
 </details>
 
 That's it, folks! We completed our Full-stack Todo App. ✌
+
+![The list after the first todo was deleted, with only the second one left](https://cdn.hackclub.com/01a2cd3b-eb52-7c5d-8225-e12c48a765cc/deleted.png)
 
 To see the "real-time" part, open the same URL in two tabs in the same browser profile. Add a todo in one tab, check it off in the other, then delete it. Both lists should follow along. A private window gets its own empty list.
 

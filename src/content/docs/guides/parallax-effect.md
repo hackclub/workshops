@@ -174,6 +174,7 @@ function hrparallax(layer, distance, speed) {
 The `hrparallax` function makes the layer translate along x-direction as you scroll vertically.
 The positive value translates rightwards and negative value translates leftwards. Discover more about `translateX()` [here](https://developer.mozilla.org/en-US/docs/web/css/transform-function/translateX).
 
+![translateX(-70px) moves a box to the left of its normal place and translateX(70px) moves it to the right](https://cdn.hackclub.com/01a2cd3b-ed56-7bf0-a1fb-f2ffe0026caa/translate-x.png)
 
 Add the following code inside the event listener.
 
